@@ -14,7 +14,11 @@ export type AffiliatePartner =
   | 'hotels'
   | 'hotels-seasonal'
   | 'hotels-budget'
-  | 'cars'
+  /**
+   * DiscoverCars car rental (Vesa 29.11.2026). `destination` = pickup airport
+   * IATA. Built by discoverCarsUrl(): no dates, no language parameter.
+   */
+  | 'discovercars'
   /**
    * Lomarengas (Adtraction, flat fee per cabin booking) — the network's cabin
    * partner. `destination` is a FULL lomarengas.fi deep URL passed as `?dest=`
@@ -42,7 +46,7 @@ export interface AffiliateCTAProps
   /** Placement tag — a-z, 0-9, underscore. Max 50. e.g. 'hero_cta', 'card_book'. */
   sid: string;
   /**
-   * For hotels/cars: search query passed as `?ss=...`.
+   * For hotels: search query passed as `?ss=...`. For discovercars: pickup airport IATA.
    * For activities: GYG path appended to the Worker path — product (`…-tNNNNN`),
    * category (`…/…-tcNNN`) or location (`rovaniemi-l2653`). Never search words.
    */
@@ -56,7 +60,6 @@ const REDIRECT_HOST = 'https://go.laplandvibes.com';
 
 type _Lang = "en" | "fi" | "de" | "ja" | "es" | "pt-BR" | "zh-CN" | "ko" | "fr" | "it" | "nl" | "sv";
 const HOTELS_LOCALE: Record<_Lang, string> = { en: "en_US", fi: "fi_FI", de: "de_DE", ja: "ja_JP", es: "es_ES", "pt-BR": "pt_BR", "zh-CN": "zh_CN", ko: "ko_KR", fr: "fr_FR", it: "it_IT", nl: "nl_NL", sv: "sv_SE" };
-const CARS_LANG: Record<_Lang, string> = { en: "en", fi: "fi", de: "de", ja: "ja", es: "es", "pt-BR": "pt", "zh-CN": "zh", ko: "ko", fr: "fr", it: "it", nl: "nl", sv: "sv" };
 /**
  * Worker `?language=` codes (same table as shared/gyg/picks.ts). The Worker's
  * handleGyg turns the code into GetYourGuide's `<lang>-<country>/` PATH prefix
@@ -128,23 +131,55 @@ export function buildAffiliateHref({
     if (query) for (const [k, v] of Object.entries(query)) if (v) params.set(k, v);
     return `${REDIRECT_HOST}/go/activities${path ? `/${path}` : ''}?${params.toString()}`;
   }
+  if (partner === 'discovercars') {
+    return discoverCarsUrl(destination || query?.pickup_location || 'RVN', lang, sid);
+  }
   const params = new URLSearchParams({ sid, ...(query || {}) });
-  // 🔴 cars käyttää pickup_location=IATA, EI ss:ää. Mitattu 2026-08-03:
-  // Worker rakentaa pickup_locationista EB-tulossivun (plc=61893 jne.),
-  // mutta ss=IATA valui EB:n ?location=-TEKSTIHAKUUN, jonka EB pudottaa
-  // tyhjaksi etusivuksi (sama vikaluokka kuin ENF->Enfidha-tapaus 25.7.).
   if (destination) {
-    if (partner === 'cars') params.set('pickup_location', destination);
     // Lomarengas deep-links by URL, not by search text — ss would be dropped.
-    else if (partner === 'lomarengas') params.set('dest', destination);
+    if (partner === 'lomarengas') params.set('dest', destination);
     else params.set('ss', anchorHotelsSs(partner, destination));
   }
   if (partner === "hotels" || partner === "hotels-seasonal" || partner === "hotels-budget") {
     params.set("locale", HOTELS_LOCALE[lang]);
-  } else if (partner === "cars") {
-    params.set("lang", CARS_LANG[lang]);
   }
   return `${REDIRECT_HOST}/go/${partner}?${params.toString()}`;
+}
+
+// ─── Car rental: DiscoverCars ───────────────────────────────────────────
+// Vesa 29.11.2026: every car button on the site goes to DiscoverCars;
+// EconomyBookings (/go/cars) stays only on social posts. The Worker reads only
+// pickup_location (IATA) or dest. Dates, a return place or lang= in the address
+// would be dropped, so none are sent and no copy may promise pre-filled dates.
+// Without an airport the reader would land on the DiscoverCars front page, so
+// every link carries one. Non-English readers also get `dest` = the airport
+// page in their own language (the Worker lets dest win and keeps the tracked
+// Travelpayouts link); English has no prefix on discovercars.com.
+// Same table as laplandvibes-app-new/src/data/carRentalCompare.ts.
+
+/** Airport codes the Worker's DiscoverCars route serves → discovercars.com city slug. */
+const DISCOVERCARS_CITY: Record<string, string> = {
+  RVN: 'rovaniemi', KTT: 'kittila', IVL: 'ivalo', KEM: 'kemi', KAO: 'kuusamo',
+  HEL: 'helsinki', OUL: 'oulu', TMP: 'tampere', TKU: 'turku', KUO: 'kuopio',
+  VAA: 'vaasa', KOK: 'kokkola', POR: 'pori',
+};
+
+/** discovercars.com language prefixes (Swedish is /se/, Brazilian Portuguese /br/). */
+const DISCOVERCARS_PREFIX: Partial<Record<_Lang, string>> = {
+  fi: 'fi', sv: 'se', de: 'de', fr: 'fr', es: 'es', it: 'it', nl: 'nl',
+  ja: 'ja', ko: 'ko', 'zh-CN': 'zh', 'pt-BR': 'br',
+};
+
+export function discoverCarsUrl(iata: string, lang: _Lang, sid: string): string {
+  // Enontekiö has no DiscoverCars page; the Worker sends ENF to Kittilä too.
+  let code = iata.toUpperCase();
+  if (code === 'ENF') code = 'KTT';
+  if (!DISCOVERCARS_CITY[code]) code = 'RVN';
+  const base = `${REDIRECT_HOST}/go/discovercars?sid=${encodeURIComponent(cleanSid(sid))}&pickup_location=${code}`;
+  const prefix = DISCOVERCARS_PREFIX[lang];
+  if (!prefix) return base;
+  const dest = `https://www.discovercars.com/${prefix}/finland/${DISCOVERCARS_CITY[code]}/${code.toLowerCase()}`;
+  return `${base}&dest=${encodeURIComponent(dest)}`;
 }
 
 export default function AffiliateCTA({

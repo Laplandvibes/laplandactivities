@@ -707,7 +707,7 @@ export default function FishingPage() {
               <Clamp text={c.gettingThere.body} more={c.readMore} lang={lang} className="text-snow/75 text-sm leading-relaxed" />
               <div className="flex flex-wrap gap-3 mt-6">
                 <AffiliateCTA
-                  partner="cars"
+                  partner="discovercars"
                   sid="fishing_getting_there"
                   destination="RVN"
                   className="inline-flex items-center gap-2 bg-[#DB2777] hover:bg-[#BE185D] text-white px-5 py-2.5 rounded-full text-sm font-semibold transition-all"
@@ -716,7 +716,7 @@ export default function FishingPage() {
                   {c.gettingThere.cta}
                 </AffiliateCTA>
                 <AffiliateCTA
-                  partner="cars"
+                  partner="discovercars"
                   sid="fishing_getting_there_ktt"
                   destination="KTT"
                   className="inline-flex items-center gap-2 border border-snow/40 hover:border-snow text-snow px-5 py-2.5 rounded-full text-sm font-semibold transition-all"
@@ -724,7 +724,7 @@ export default function FishingPage() {
                   Kittilä (KTT)
                 </AffiliateCTA>
                 <AffiliateCTA
-                  partner="cars"
+                  partner="discovercars"
                   sid="fishing_getting_there_ivl"
                   destination="IVL"
                   className="inline-flex items-center gap-2 border border-snow/40 hover:border-snow text-snow px-5 py-2.5 rounded-full text-sm font-semibold transition-all"

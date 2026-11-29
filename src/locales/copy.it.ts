@@ -303,7 +303,7 @@ const it: SectionCopy = {
     browseTours: 'Sfoglia i tour',
     stayNearby: 'Alloggio vicino', stayNearbyDesc: 'Iglù di vetro, baite, hotel ski-in, prenoti prima il letto, i migliori si esauriscono in fretta.',
     compareHotels: 'Confronta gli hotel',
-    rentCar: 'Noleggia un\'auto', rentCarDesc: 'Confronti oltre 600 fornitori negli aeroporti di Rovaniemi, Kittilä, Ivalo e Kemi. Pneumatici invernali inclusi.',
+    rentCar: 'Noleggia un\'auto', rentCarDesc: 'Confronti gli autonoleggi negli aeroporti di Rovaniemi, Kittilä, Ivalo e Kemi. Pneumatici invernali inclusi.',
     findBestPrice: 'Trova il miglior prezzo',
     disclaimer: 'ⓘ Questa pagina contiene link di affiliazione. LaplandVibes può ricevere una commissione sulle Sue prenotazioni, senza alcun costo aggiuntivo per Lei.',
   },
@@ -414,7 +414,7 @@ const it: SectionCopy = {
     thingsToDoIn: 'cose da fare a', moreSoon: 'Altre attività in arrivo per',
     sleepInPrefix: 'Dormi a', sleepInBlurb: 'Iglù di vetro, baite, hotel ski-in, Trip.com raccoglie le tariffe migliori.',
     compareHotels: 'Confronta gli hotel',
-    driveYourself: 'Guidi Lei', driveYourselfBlurb: 'La Lapponia è vasta e i noleggi sono già con pneumatici invernali. Confronti oltre 600 fornitori.',
+    driveYourself: 'Guidi Lei', driveYourselfBlurb: 'La Lapponia è vasta e i noleggi sono già con pneumatici invernali. Confronti gli autonoleggi dell’aeroporto più vicino.',
     findBestPrice: 'Trova il miglior prezzo',
     keepExploringKicker: 'Continui a esplorare', otherDestinationsH2: 'Altre destinazioni', allDestinations: 'Tutte le destinazioni',
     tipsByDestination: {
@@ -487,7 +487,7 @@ const it: SectionCopy = {
       "I prezzi non sono riportati perché cambiano; il prezzo aggiornato compare prima della prenotazione.",
     ],
     earnH2: "Come guadagniamo",
-    earnBody: "Quando Lei prenota tramite un link di questo sito, il partner (GetYourGuide, Sembo, Trip.com o EconomyBookings) ci riconosce una commissione. Lei paga lo stesso prezzo del sito del partner. Alcune schede partner sono spazi a pagamento e sono segnalate come tali. La commissione non decide mai una raccomandazione: un'attività che delude viene rimossa.",
+    earnBody: "Quando Lei prenota tramite un link di questo sito, il partner (GetYourGuide, Sembo, Trip.com o DiscoverCars) ci riconosce una commissione. Lei paga lo stesso prezzo del sito del partner. Alcune schede partner sono spazi a pagamento e sono segnalate come tali. La commissione non decide mai una raccomandazione: un'attività che delude viene rimossa.",
     notH2: "Cosa non facciamo",
     notItems: [
       "Non gestiamo prenotazioni né pagamenti; il contratto è con l'operatore o con la piattaforma di prenotazione.",

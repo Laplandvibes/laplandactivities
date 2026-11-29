@@ -303,7 +303,7 @@ const nl: SectionCopy = {
     browseTours: 'Bekijk tours',
     stayNearby: 'Overnachten in de buurt', stayNearbyDesc: 'Glazen iglo\'s, houten hutten, ski-in-hotels, boek eerst het bed, de beste zijn snel weg.',
     compareHotels: 'Hotels vergelijken',
-    rentCar: 'Auto huren', rentCarDesc: 'Vergelijk 600+ aanbieders op de luchthavens Rovaniemi, Kittilä, Ivalo en Kemi. Winterbanden inbegrepen.',
+    rentCar: 'Auto huren', rentCarDesc: 'Vergelijk verhuurbedrijven op de luchthavens Rovaniemi, Kittilä, Ivalo en Kemi. Winterbanden inbegrepen.',
     findBestPrice: 'Beste prijs vinden',
     disclaimer: 'ⓘ Deze pagina bevat affiliate-links. LaplandVibes kan een commissie ontvangen bij uw boeking, zonder extra kosten voor u.',
   },
@@ -414,7 +414,7 @@ const nl: SectionCopy = {
     thingsToDoIn: 'dingen om te doen in', moreSoon: 'Meer activiteiten binnenkort voor',
     sleepInPrefix: 'Slaap in', sleepInBlurb: 'Glazen iglo\'s, houten hutten, ski-in-hotels, Trip.com bundelt de beste tarieven.',
     compareHotels: 'Hotels vergelijken',
-    driveYourself: 'Zelf rijden', driveYourselfBlurb: 'Lapland is uitgestrekt en huurauto\'s zijn al voorzien van winterbanden. Vergelijk 600+ aanbieders.',
+    driveYourself: 'Zelf rijden', driveYourselfBlurb: 'Lapland is uitgestrekt en huurauto\'s zijn al voorzien van winterbanden. Vergelijk verhuurbedrijven op de dichtstbijzijnde luchthaven.',
     findBestPrice: 'Beste prijs vinden',
     keepExploringKicker: 'Blijf verkennen', otherDestinationsH2: 'Andere bestemmingen', allDestinations: 'Alle bestemmingen',
     tipsByDestination: {
@@ -487,7 +487,7 @@ const nl: SectionCopy = {
       "Prijzen staan hier niet omdat zij veranderen; de actuele prijs verschijnt vóór het boeken.",
     ],
     earnH2: "Hoe wij geld verdienen",
-    earnBody: "Wanneer u via een link op deze site boekt, betaalt de partner (GetYourGuide, Sembo, Trip.com of EconomyBookings) ons een commissie. U betaalt dezelfde prijs als op de site van de partner. Enkele partnerkaarten zijn betaalde plaatsingen en zijn als zodanig gemarkeerd. Commissie bepaalt nooit een aanbeveling: een activiteit die tegenvalt, wordt verwijderd.",
+    earnBody: "Wanneer u via een link op deze site boekt, betaalt de partner (GetYourGuide, Sembo, Trip.com of DiscoverCars) ons een commissie. U betaalt dezelfde prijs als op de site van de partner. Enkele partnerkaarten zijn betaalde plaatsingen en zijn als zodanig gemarkeerd. Commissie bepaalt nooit een aanbeveling: een activiteit die tegenvalt, wordt verwijderd.",
     notH2: "Wat wij niet doen",
     notItems: [
       "Wij nemen zelf geen boekingen of betalingen aan; uw overeenkomst is met de aanbieder of het boekingsplatform.",

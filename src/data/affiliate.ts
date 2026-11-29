@@ -71,21 +71,20 @@ export const GYG_CATEGORY_PATH: Record<string, string> = {
   fishing:           'lapland-finland-l2652/fishing-tours-tc62',
 };
 
-// Lähin EconomyBookingsin PALVELEMA kenttä per kohde (auditti 2026-08-03:
+// Lähin DiscoverCars-reitin PALVELEMA kenttä per kohde (auditti 2026-08-03:
 // jokainen kohdesivu tarjosi kovakoodattua RVN-noutoa — Levin vieraalle
-// tarjottiin Rovaniemeä vaikka Kittilä on 15 min päässä). Worker EB_PLC
-// kattaa RVN/KTT/IVL/KEM (+ etelän kentät); tuntematon koodi putoaa
-// hiljaa RVN:ään, joten tänne EI kirjoiteta kenttiä joita EB ei palvele:
-// KAO (Kuusamo) puuttuu EB:n valikoimasta → ruka/posio pysyvät RVN:ssä
-// tietoisesti, ei vahingossa.
+// tarjottiin Rovaniemeä vaikka Kittilä on 15 min päässä). 29.11.2026 alkaen
+// autonapit vievät DiscoverCarsiin (Vesa), jonka Worker-reitti kattaa
+// RVN/KTT/IVL/KEM/KAO (+ etelän kentät); tuntematon koodi putoaa RVN:ään.
+// KAO (Kuusamo) on nyt mukana, joten Ruka ja Posio saavat lähimmän kentän.
 export const CARS_IATA: Record<string, string> = {
   rovaniemi:  'RVN',
   levi:       'KTT',
   yllas:      'KTT',
   saariselka: 'IVL',
   inari:      'IVL',
-  ruka:       'RVN',
-  posio:      'RVN',
+  ruka:       'KAO',
+  posio:      'KAO',
   tornio:     'KEM',
   'pyha-luosto': 'RVN',
   kemijarvi:  'RVN',

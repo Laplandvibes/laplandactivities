@@ -99,7 +99,7 @@ export default function BookingCTA({
           </AffiliateCTA>
 
           <AffiliateCTA
-            partner="cars"
+            partner="discovercars"
             sid={`bookcta_cars_${tag}`}
             destination={pickupIata}
             className="group rounded-2xl bg-deep-night/70 hover:bg-deep-night/95 border border-aurora-green/40 hover:border-aurora-green p-6 backdrop-blur-sm transition-all"

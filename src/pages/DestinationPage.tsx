@@ -335,7 +335,7 @@ export default function DestinationPage() {
             <span className="inline-flex items-center gap-1 text-arctic-cyan text-sm font-semibold group-hover:translate-x-1 transition-transform">{c.compareHotels} <ArrowRight className="w-4 h-4" /></span>
           </AffiliateCTA>
           <AffiliateCTA
-            partner="cars"
+            partner="discovercars"
             sid={`crossell_${slug}_cars`}
             destination={carsIata}
             className="group rounded-2xl lv-surface hover:border-aurora-green/50 p-6 sm:p-8 transition-all"

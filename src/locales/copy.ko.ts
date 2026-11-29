@@ -303,7 +303,7 @@ const ko: SectionCopy = {
     browseTours: '투어 둘러보기',
     stayNearby: '인근 숙소', stayNearbyDesc: '글래스 이글루, 로그 캐빈, 스키인 호텔, 좋은 곳은 빨리 매진되니 방을 먼저 잡으세요.',
     compareHotels: '호텔 비교',
-    rentCar: '렌터카', rentCarDesc: '로바니에미, 키틸래, 이발로, 케미 공항에서 600여 공급업체 비교. 윈터 타이어 포함.',
+    rentCar: '렌터카', rentCarDesc: '로바니에미, 키틸래, 이발로, 케미 공항의 렌터카 업체 비교. 윈터 타이어 포함.',
     findBestPrice: '최저가 찾기',
     disclaimer: 'ⓘ 이 페이지는 제휴 링크를 포함합니다. LaplandVibes는 예약 시 수수료를 받을 수 있으며, 추가 비용은 없습니다.',
   },
@@ -417,7 +417,7 @@ const ko: SectionCopy = {
     moreSoon: '추가 액티비티가 곧 -',
     sleepInPrefix: '에서 숙박', sleepInBlurb: '글래스 이글루, 로그 캐빈, 스키인 호텔, Trip.com이 최저가를 모아드립니다.',
     compareHotels: '호텔 비교',
-    driveYourself: '직접 운전', driveYourselfBlurb: '라플란드는 광활하며 렌터카는 이미 윈터 타이어가 장착되어 있습니다. 600여 공급업체 비교.',
+    driveYourself: '직접 운전', driveYourselfBlurb: '라플란드는 광활하며 렌터카는 이미 윈터 타이어가 장착되어 있습니다. 가장 가까운 공항의 렌터카 업체를 비교하세요.',
     findBestPrice: '최저가 찾기',
     keepExploringKicker: '계속 탐색', otherDestinationsH2: '다른 목적지', allDestinations: '모든 목적지',
     tipsByDestination: {
@@ -490,7 +490,7 @@ const ko: SectionCopy = {
       "가격은 바뀌기 때문에 여기에 적지 않습니다. 예약 전에 최신 가격이 표시됩니다.",
     ],
     earnH2: "수익 구조",
-    earnBody: "이 사이트의 링크로 예약하시면 제휴사(GetYourGuide, Sembo, Trip.com, EconomyBookings)가 저희에게 수수료를 지급합니다. 고객님이 내는 가격은 제휴사 사이트와 같습니다. 일부 파트너 카드는 유료 광고 자리이며 그렇게 표시되어 있습니다. 수수료가 추천을 좌우하는 일은 없습니다. 실망스러운 활동은 삭제합니다.",
+    earnBody: "이 사이트의 링크로 예약하시면 제휴사(GetYourGuide, Sembo, Trip.com, DiscoverCars)가 저희에게 수수료를 지급합니다. 고객님이 내는 가격은 제휴사 사이트와 같습니다. 일부 파트너 카드는 유료 광고 자리이며 그렇게 표시되어 있습니다. 수수료가 추천을 좌우하는 일은 없습니다. 실망스러운 활동은 삭제합니다.",
     notH2: "저희가 하지 않는 일",
     notItems: [
       "예약이나 결제를 직접 받지 않습니다. 계약은 운영사 또는 예약 플랫폼과 이루어집니다.",
