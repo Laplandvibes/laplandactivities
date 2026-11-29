@@ -24,9 +24,21 @@ import { localizeCategory } from '../locales/data';
 import { categoryGuide } from '../data/guideI18n';
 import { CATEGORY_VIDEO } from '../data/heroVideo';
 import { SEASON_WORD, SEASON_SECTIONS, SEASON_ICON, currentSeason, inSeason as isInSeason, counterpartSeason } from '../i18n/seasonWords';
+import GiftsGearLink, { type GearLabel } from '../components/GiftsGearLink';
 
 // Categories that are inherently single-season — no split, no season chrome.
 const SINGLE_SEASON = new Set(['northern-lights', 'winter-sports', 'summer']);
+
+// Varusteet Lappiin -hylly (laplandgifts.com/gear/, 29.11.2026) niille luokille, joiden
+// "ota mukaan" -kappale puhuu vaatteista. Hylly valitaan kappaleen tilanteesta: kelkka ja
+// eläinsafari = haalari lainataan, kerrokset tuodaan; revontulet = paikallaan seisominen
+// pakkasessa (lämmittimet, termospullo, punavalolamppu); laskettelu = laskettelulasit.
+const GEAR_BY_CATEGORY: Record<string, GearLabel> = {
+  adventure: 'layersOverall',
+  animals: 'layersGloves',
+  'northern-lights': 'cold',
+  'winter-sports': 'slopes',
+};
 
 export default function CategoryPage() {
   const { slug } = useParams<{ slug: string }>();
@@ -297,6 +309,11 @@ export default function CategoryPage() {
                 <p className="text-snow/80 text-sm sm:text-base leading-relaxed">{guide.choosing}</p>
                 <p className="text-snow/80 text-sm sm:text-base leading-relaxed">{guide.bring}</p>
               </div>
+              {slug && GEAR_BY_CATEGORY[slug] && (
+                <div className="mt-6">
+                  <GiftsGearLink lang={lang} label={GEAR_BY_CATEGORY[slug]} surface={`category_bring_${slug}`} />
+                </div>
+              )}
             </div>
           </div>
         </section>
