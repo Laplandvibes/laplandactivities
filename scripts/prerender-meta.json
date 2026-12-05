@@ -184,7 +184,7 @@
     },
     "ko": {
       "title": "라플란드 여행: 10개 지역 79가지 액티비티",
-      "description": "로바니에미, 레비, 윙래스, 사리셀카 등 10개 지역의 스노모빌 사파리, 허스키 썸매, 오로라 투어, 스모크 사우나를 현지 운영사 가격으로 예약하세요.",
+      "description": "로바니에미, 레비, 윌래스, 사리셀카 등 10개 지역의 스노모빌 사파리, 허스키 썰매, 오로라 투어, 스모크 사우나를 현지 운영사 가격으로 예약하세요.",
       "faq": [
         {
           "q": "라플란드에서는 어떤 액티비티를 할 수 있나요?",
@@ -711,6 +711,56 @@
     "sv": {
       "title": "Cookiepolicy",
       "description": "Vilka cookies laplandactivities.fi använder, varför de används och hur du ändrar ditt samtycke. LaPeso Oys cookieinformation enligt GDPR och ePrivacy."
+    }
+  },
+  "/how-we-compare": {
+    "en": {
+      "title": "How we compare Lapland tours: sources and dates",
+      "description": "Every figure on a checked tour comes from the operator's own page, with the date we read it. What “not stated” means, how we order tours and how we make money."
+    },
+    "fi": {
+      "title": "Miten vertailemme Lapin retkiä: lähteet ja lukupäivät",
+      "description": "Tarkistetun retken luvut on luettu järjestäjän omalta sivulta, ja lukupäivä näkyy. Mitä ”ei kerrottu” tarkoittaa, miten järjestys syntyy ja mistä saamme rahaa."
+    },
+    "de": {
+      "title": "So vergleichen wir Touren in Lappland: Quellen und Stand",
+      "description": "Jede Angabe einer geprüften Tour stammt von der Seite des Veranstalters, mit Abrufdatum. Was „nicht angegeben“ heißt, wie wir sortieren und wie wir verdienen."
+    },
+    "ja": {
+      "title": "ラップランドのツアー比較方法：出典と確認日",
+      "description": "確認済みツアーの数値はすべて催行会社の公式サイトから取り、確認日も示しています。「記載なし」の意味、並び順の決め方、収益の仕組みも説明します。"
+    },
+    "es": {
+      "title": "Cómo comparamos excursiones en Laponia: fuentes y fechas",
+      "description": "Cada cifra de una excursión verificada sale del sitio del operador, con su fecha de consulta. Qué significa «no indicado», cómo se ordena y cómo ganamos dinero."
+    },
+    "pt-BR": {
+      "title": "Como comparamos passeios na Lapônia: fontes e datas",
+      "description": "Cada número de um passeio verificado vem do site da operadora, com a data da consulta. O que significa “não informado”, como ordenamos e como ganhamos dinheiro."
+    },
+    "zh-CN": {
+      "title": "我们如何比较拉普兰行程：来源与查阅日期",
+      "description": "经核实的行程，每个数字都来自运营商官网，并注明我们的查阅日期。本页还说明“未注明”的含义、排序如何决定，以及我们如何获得收入。"
+    },
+    "ko": {
+      "title": "라플란드 투어 비교 방법: 출처와 확인 날짜",
+      "description": "확인된 투어의 모든 수치는 운영사 공식 페이지에서 가져오며, 확인한 날짜도 함께 표시합니다. '명시되지 않음'의 뜻, 순서를 정하는 방식, 수익 구조도 설명합니다."
+    },
+    "fr": {
+      "title": "Comparer les excursions en Laponie : sources et dates",
+      "description": "Chaque chiffre vérifié vient de la page de l'opérateur, avec sa date de relevé. Ce que signifie « non précisé », l'ordre des cartes et nos revenus."
+    },
+    "it": {
+      "title": "Come confrontiamo le escursioni in Lapponia: fonti e date",
+      "description": "Ogni dato verificato viene dalla pagina dell'operatore, con la data di lettura. Cosa significa «non indicato», come nasce l'ordine e come guadagniamo."
+    },
+    "nl": {
+      "title": "Zo vergelijken wij tours in Lapland: bronnen en datums",
+      "description": "Elk gegeven bij een gecontroleerde tour komt van de site van de aanbieder zelf, met datum. Wat ‘niet vermeld’ betekent, hoe wij sorteren en hoe wij verdienen."
+    },
+    "sv": {
+      "title": "Så jämför vi turer i Lappland: källor och datum",
+      "description": "Varje uppgift om en kontrollerad tur kommer från arrangörens egen sida, med läsdatum. Vad ”anges inte” betyder, hur ordningen bestäms och hur vi tjänar pengar."
     }
   },
   "/categories/adventure": {

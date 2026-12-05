@@ -31,6 +31,7 @@ export default function PageBreadcrumb({ variant = 'band' }: { variant?: 'band' 
     '/about': c.about,
     '/fishing': c.fishing,
     '/bear-kuusamo': COPY[lang].bearKuusamo.breadcrumb,
+    '/how-we-compare': COPY[lang].trust.page.breadcrumb,
   };
   return (
     <Breadcrumbs

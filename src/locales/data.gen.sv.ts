@@ -131,7 +131,7 @@ const d: LangData = {
   "activities": {
     "rov-aurora-snowmobile": {
       "title": "Norrskenssafari med snöskoter",
-      "description": "Jaga norrsken på en spännande snöskotertur genom den arktiska vildmarken. Inklusive varm dryck vid en lägereld under norrskenet.",
+      "description": "En kvällstur med snöskoter på leder genom skog och tundra, två personer per snöskoter. Norrsken är möjligt men utlovas aldrig.",
       "highlights": [
         "Norrskensskådning",
         "Paus vid lägerelden",
@@ -347,7 +347,7 @@ const d: LangData = {
     },
     "lev-husky-safari": {
       "title": "Huskysafari i Levi",
-      "description": "Kör ditt eget huskyspann genom den tysta vildmarken runt Levi. En 15 km lång led genom tillfrusna skogar med paus för lägereldskaffe.",
+      "description": "Cirka 15 km bakom ett huskyspann nära Levi, två personer per släde som turas om att köra. Efteråt träffar du hundarna och värmer dig vid elden.",
       "highlights": [
         "Kör din egen släde",
         "15 km led",
@@ -454,8 +454,8 @@ const d: LangData = {
       "category": "Vintersport"
     },
     "yll-aurora-hunt": {
-      "title": "Norrskensjakt från Ylläsfjället",
-      "description": "Ylläs har en av Finlands mörkaste och klaraste natthimlar. Jaga norrskenet med erfarna guider som känner till de bästa utsiktsplatserna på och kring fjället.",
+      "title": "Norrskensfototur från Ylläs",
+      "description": "En buss tar dig till flera norrskensplatser runt Ylläs medan guiden fotograferar ditt sällskap. Norrsken kan inte garanteras.",
       "highlights": [
         "Dark Sky-område",
         "Erfarna guider",
@@ -467,7 +467,7 @@ const d: LangData = {
     },
     "yll-snowmobile": {
       "title": "Snöskotersafari genom vildmarken",
-      "description": "Kör genom den orörda vildmarken mellan Ylläs- och Pallasfjällen. Rutterna går genom tillfrusna myrar, boreala skogar och öppna fjällandskap.",
+      "description": "En hel dag på avlägsna snöskoterleder runt Ylläs: uppför sluttningar, över älvar, förbi sjöar och myrar, med soppa till lunch i skogen.",
       "highlights": [
         "Vildmarksrutt",
         "Fjällandskap",
@@ -779,7 +779,7 @@ const d: LangData = {
     },
     "ruk-husky": {
       "title": "Huskysafari i Ruka",
-      "description": "Kör ditt eget spann av alaskanska huskies genom Rukas skogar. Besök kenneln och träffa hundarna innan turen.",
+      "description": "En 10 km lång huskytur i Ruka: de som är över 15 styr släden, övriga åker med. Efteråt träffar du ditt spann, sedan blir det kokkaffe och korv vid elden.",
       "highlights": [
         "Kör din egen släde",
         "Kennelbesök",

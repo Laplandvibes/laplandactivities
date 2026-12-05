@@ -131,7 +131,7 @@ const d: LangData = {
   "activities": {
     "rov-aurora-snowmobile": {
       "title": "Safari motoneige sous les aurores boréales",
-      "description": "Chasse aux aurores boréales lors d'une virée en motoneige à travers la nature arctique. Pause boissons chaudes au feu de camp sous les aurores.",
+      "description": "Une sortie en motoneige en soirée sur des pistes de forêt et de toundra, à deux par motoneige. Les aurores boréales sont possibles, mais jamais promises.",
       "highlights": [
         "Observation des aurores",
         "Pause au feu de camp",
@@ -347,7 +347,7 @@ const d: LangData = {
     },
     "lev-husky-safari": {
       "title": "Safari en traîneau de huskies à Levi",
-      "description": "Conduisez votre propre attelage de huskies à travers la nature silencieuse autour de Levi. Sentier de 15 km à travers des forêts gelées avec pause café au feu de camp.",
+      "description": "Environ 15 km derrière un attelage de huskies près de Levi, à deux par traîneau en se relayant à la conduite. Ensuite, vous rencontrez les chiens et vous vous réchauffez près du feu.",
       "highlights": [
         "Pilotez votre propre traîneau",
         "Sentier de 15 km",
@@ -454,8 +454,8 @@ const d: LangData = {
       "category": "Sports d'hiver"
     },
     "yll-aurora-hunt": {
-      "title": "Chasse aux aurores depuis le fjäll Ylläs",
-      "description": "Ylläs offre un des ciels nocturnes les plus sombres et dégagés de Finlande. Partez à la chasse aux aurores avec des guides experts qui connaissent les meilleurs points de vue autour du fjäll.",
+      "title": "Sortie photo aux aurores boréales depuis Ylläs",
+      "description": "Un bus vous emmène vers plusieurs sites d'observation des aurores autour d'Ylläs pendant que le guide photographie votre groupe. Les aurores boréales ne peuvent pas être garanties.",
       "highlights": [
         "Zone Dark Sky",
         "Guides experts",
@@ -467,7 +467,7 @@ const d: LangData = {
     },
     "yll-snowmobile": {
       "title": "Safari motoneige en pleine nature",
-      "description": "Roulez à travers la nature préservée entre les fjälls Ylläs et Pallas. Les itinéraires traversent marais gelés, forêts boréales et paysages de fjäll dégagés.",
+      "description": "Une journée entière sur des pistes de motoneige isolées autour d'Ylläs : on monte des pentes, on traverse des rivières, on longe lacs et tourbières, avec une soupe en forêt pour le déjeuner.",
       "highlights": [
         "Itinéraire sauvage",
         "Paysages de fjäll",
@@ -779,7 +779,7 @@ const d: LangData = {
     },
     "ruk-husky": {
       "title": "Safari en traîneau de huskies à Ruka",
-      "description": "Conduisez votre propre attelage de huskies de l'Alaska à travers la forêt de Ruka. Visitez le chenil et rencontrez les chiens avant de partir.",
+      "description": "Une balade de 10 km en traîneau à huskies à Ruka : les conducteurs de plus de 15 ans dirigent le traîneau, les autres sont passagers. Ensuite, vous rencontrez votre attelage, puis vous prenez un café préparé sur le feu de camp et des saucisses.",
       "highlights": [
         "Pilotez votre propre traîneau",
         "Visite du chenil",

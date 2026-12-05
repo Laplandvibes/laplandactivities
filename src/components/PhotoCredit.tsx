@@ -118,7 +118,7 @@ export function PhotoCreditList() {
   const entries = Object.entries(PHOTO_CREDITS_COMMONS());
   return (
     <section className="mt-12">
-      <h2 className="font-heading text-2xl text-snow tracking-wide mb-3">{LIST_TITLE[lang] ?? LIST_TITLE.en}</h2>
+      <h2 className="font-heading text-2xl text-snow tracking-wide mb-3 max-lg:text-center">{LIST_TITLE[lang] ?? LIST_TITLE.en}</h2>
       <p className="text-snow/65 text-sm leading-relaxed mb-4">{LIST_LEAD[lang] ?? LIST_LEAD.en}</p>
       <ul className="columns-1 sm:columns-2 gap-6 text-[12px] leading-relaxed text-snow/60">
         {entries.map(([src, c]) => (

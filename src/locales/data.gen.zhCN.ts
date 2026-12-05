@@ -131,7 +131,7 @@ const d: LangData = {
   "activities": {
     "rov-aurora-snowmobile": {
       "title": "极光雪地摩托探险之旅",
-      "description": "在北极荒野中乘雪地摩托追逐极光，体验刺激的夜骑。在极光下围着篝火享用热饮稍作休息。",
+      "description": "晚间乘雪地摩托穿行于森林与苔原小径，每台雪地摩托 2 人。有可能看到北极光，但从不承诺。",
       "highlights": [
         "观赏极光",
         "篝火休憩",
@@ -347,7 +347,7 @@ const d: LangData = {
     },
     "lev-husky-safari": {
       "title": "Levi 哈士奇探险之旅",
-      "description": "驾驭自己的哈士奇队穿越 Levi 周围寂静的荒野。15 公里路线穿行于冰封森林，途中在篝火旁稍作咖啡休憩。",
+      "description": "在 Levi 附近由哈士奇犬队拉着雪橇行进约 15 公里，每架雪橇 2 人，轮流驾驭。结束后与雪橇犬们见面，并在篝火旁取暖。",
       "highlights": [
         "亲自驾驭雪橇",
         "15 公里路线",
@@ -454,8 +454,8 @@ const d: LangData = {
       "category": "冬季运动"
     },
     "yll-aurora-hunt": {
-      "title": "从 Ylläs 山追逐极光",
-      "description": "Ylläs 拥有芬兰数一数二黑暗清澈的夜空。在熟悉山上及周边最佳观赏点的资深向导带领下追逐极光。",
+      "title": "从 Ylläs 出发的北极光摄影之旅",
+      "description": "大巴载您前往 Ylläs 周边多个北极光观测点，向导为您的团队拍照。无法保证能看到北极光。",
       "highlights": [
         "黑暗无光害夜空",
         "资深向导",
@@ -467,7 +467,7 @@ const d: LangData = {
     },
     "yll-snowmobile": {
       "title": "荒野雪地摩托探险之旅",
-      "description": "骑行穿越 Ylläs 与 Pallas 两山之间未受侵扰的原始自然。路线穿越冰封沼泽、北方针叶林和开阔的山地景观。",
+      "description": "在 Ylläs 周边偏远的雪地摩托道上度过一整天：爬上山坡，越过河流，经过湖泊和沼泽，并在森林里吃汤品午餐。",
       "highlights": [
         "荒野路线",
         "山地景观",
@@ -779,7 +779,7 @@ const d: LangData = {
     },
     "ruk-husky": {
       "title": "Ruka 哈士奇探险之旅",
-      "description": "驾驭您自己的阿拉斯加哈士奇队穿越 Ruka 的森林。出发前先参观犬舍并与犬只相见。",
+      "description": "在 Ruka 乘哈士奇雪橇行进 10 公里：超过 15 岁的人驾驭雪橇，其他人随行乘坐。结束后与您的雪橇犬队见面，再到篝火旁喝壶煮咖啡、吃香肠。",
       "highlights": [
         "亲自驾驭雪橇",
         "参观犬舍",

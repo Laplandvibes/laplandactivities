@@ -545,7 +545,7 @@ const es: SectionCopy = {
       "Existe como producto real y reservable de un operador con nombre, o como lugar público gratuito, por ejemplo un parque nacional.",
       "Comprobamos la temporada, la duración y lo que incluye en la página del operador o de GetYourGuide antes de publicarla.",
       "No publicamos nada que no podamos describir con nuestras propias palabras.",
-      "No imprimimos precios porque cambian; el precio actual aparece antes de reservar.",
+      "Cuando una excursión muestra un precio, lo consultamos en la página del propio operador y lo mostramos durante siete días; pasado ese plazo, le indicamos dónde ver el precio actual.",
     ],
     earnH2: "Cómo ganamos dinero",
     earnBody: "Cuando usted reserva a través de un enlace de este sitio, el socio (GetYourGuide, Sembo, Trip.com o DiscoverCars) nos paga una comisión. Usted paga el mismo precio que en la web del socio. Algunas tarjetas de socios son espacios pagados y están señaladas como tales. La comisión nunca decide una recomendación: una actividad que decepciona se retira.",
@@ -568,6 +568,147 @@ const es: SectionCopy = {
     termsLink: "condiciones de uso",
     termsAfter: ".",
     backHome: "Volver al inicio",
+    methodLink: "Cómo comparamos las excursiones",
+  },
+  trust: {
+    "toggle": "Datos clave y para quién no es",
+    "operator": "Operador",
+    "price": "Precio",
+    "duration": "Duración",
+    "age": "Edad",
+    "group": "Tamaño del grupo",
+    "notFor": "No es para",
+    "notStated": "no indicado",
+    "priceAged": "consulte el precio actual en la página del operador",
+    "source": "Datos consultados en la página del propio operador, {host}, el {date}.",
+    "bookingNote": "El botón de reserva abre GetYourGuide, donde el precio puede ser distinto.",
+    "methodLink": "Cómo comparamos",
+    "facts": {
+      "rov-aurora-snowmobile": {
+        "price": "159 € por adulto (13–99 años) en todas las fechas de diciembre de 2026",
+        "duration": "4–5 horas en total, unas 2 horas en motonieve",
+        "age": "Desde los 6 años. Para conducir se necesitan 18 años o más y licencia de conducir de automóvil (clase B). Los menores de 15 años van en un trineo remolcado por el guía; desde los 15 años y con al menos 140 cm de estatura, en la motonieve como pasajeros.",
+        "group": "Hasta 8 participantes: 4 motonieves por guía, 2 personas por motonieve",
+        "notFor": [
+          "Niños menores de 6 años",
+          "Embarazadas o personas con problemas de espalda, cuello u otros trastornos musculoesqueléticos",
+          "Conducir sin licencia clase B o con menos de 18 años",
+          "Ver la aurora boreal con certeza: el operador no la garantiza",
+          "Quien no quiera hacerse cargo de los daños: el conductor responde hasta por 950 € por motonieve (0 € con la exención de daños opcional)"
+        ]
+      },
+      "lev-husky-safari": {
+        "price": "336,92 € por adulto en trineo compartido, 417,99 € conduciendo solo, 231,63 € por niño de 4 a 12 años (salida del 4 de enero de 2027, cargos incluidos)",
+        "duration": "Unas 3 horas. Recogida y regreso en el centro de Levi (Hissitie 11)",
+        "age": "Desde los 4 años. Precio de adulto desde los 13.",
+        "group": null,
+        "notFor": [
+          "Niños menores de 4 años",
+          "Una jauría solo para usted al precio compartido: dos personas comparten la jauría y cambian de conductor a mitad del recorrido, y conducir solo cuesta más",
+          "Reservar el mismo día: por lo general, las reservas deben hacerse y confirmarse a más tardar a las 18:00 del día anterior"
+        ]
+      },
+      "ruk-husky": {
+        "price": "170 € por persona (del 24 al 26 de diciembre de 2026)",
+        "duration": "2 horas, con cerca de 1 hora en el trineo",
+        "age": "Para conducir hay que tener más de 15 años; los más jóvenes van como pasajeros (tarifa infantil de 1 a 14 años)",
+        "group": "4–10 personas",
+        "notFor": [
+          "Quien no pueda físicamente dirigir y controlar un trineo de perros según las instrucciones",
+          "Conducir el trineo si no tiene más de 15 años",
+          "Tener la salida garantizada: si a las 16:00 del día anterior han reservado menos de 4 personas en total, se cancela y se le devuelve el dinero",
+          "Quien no tenga ropa de invierno: la ropa de abrigo no está incluida"
+        ]
+      },
+      "yll-snowmobile": {
+        "price": "Precio base 259 €, 2 personas por motonieve; conducir solo cuesta 90 € más por persona",
+        "duration": "6 horas, de las cuales unas 4–5 horas de conducción",
+        "age": "No es para niños menores de 13 años. Para conducir se necesitan 18 años o más y licencia de conducir clase B. Los pasajeros de al menos 140 cm de estatura pagan precio de adulto.",
+        "group": "Al menos 2 adultos que pagan tarifa completa; máximo no indicado",
+        "notFor": [
+          "Niños menores de 13 años",
+          "Embarazadas o personas con un sistema musculoesquelético frágil (el operador no lo recomienda)",
+          "Conducir sin licencia clase B o con menos de 18 años",
+          "Quien no quiera hacerse cargo de los daños: hasta 990 € por persona y motonieve, o 150 € con un seguro de 20 €"
+        ]
+      },
+      "yll-aurora-hunt": {
+        "price": "Precio base 119 €",
+        "duration": "4 horas, unos 200 km en autobús",
+        "age": null,
+        "group": null,
+        "notFor": [
+          "Ver la aurora boreal con certeza: el operador no puede garantizarla",
+          "Niños pequeños, a criterio de los padres: la salida implica estar al aire libre y terminar tarde"
+        ]
+      }
+    },
+    "page": {
+      "metaTitle": "Cómo comparamos excursiones en Laponia: fuentes y fechas",
+      "metaDescription": "Cada cifra de una excursión verificada sale del sitio del operador, con su fecha de consulta. Qué significa «no indicado», cómo se ordena y cómo ganamos dinero.",
+      "breadcrumb": "Cómo comparamos",
+      "eyebrow": "Método",
+      "h1": "Cómo comparamos las excursiones",
+      "lead": "Una cifra que no se puede comprobar es una suposición. En las excursiones verificadas, cada cifra indica dónde y cuándo la consultamos.",
+      "sections": [
+        {
+          "q": "¿De dónde salen las cifras?",
+          "a": "Del sitio web del propio operador, consultado en la fecha indicada.",
+          "body": [
+            "Abrimos la excursión a la que lleva el botón de reserva y comprobamos quién la opera realmente. Luego consultamos la misma excursión en el sitio web de ese operador: precio, duración, límites de edad, tamaño del grupo y las condiciones que fija.",
+            "El sitio web y la fecha aparecen junto a las cifras. No llenamos los vacíos con plataformas de reserva, reseñas ni lo que recordamos."
+          ]
+        },
+        {
+          "q": "¿Qué significa «no indicado»?",
+          "a": "El operador no lo dice en su propia página.",
+          "body": [
+            "Si la página del operador no da el tamaño del grupo, la tarjeta dice «no indicado». No adivinamos una cifra típica en su lugar.",
+            "Si ese dato es importante para usted, consúltelo con el operador antes de reservar."
+          ]
+        },
+        {
+          "q": "¿Por qué a veces desaparece el precio?",
+          "a": "Mostramos un precio durante siete días después de consultarlo.",
+          "body": [
+            "Los precios cambian según la temporada y la fecha. Pasados siete días, la fila del precio lo remite a la página del operador en lugar de mostrar una cifra antigua.",
+            "El botón de reserva abre GetYourGuide. Allí el precio puede ser distinto del que figura en el sitio web del operador, y el que usted paga es el precio de la página de reserva."
+          ]
+        },
+        {
+          "q": "¿Cómo decidimos para quién no es cada excursión?",
+          "a": "Solo a partir de las condiciones del propio operador.",
+          "body": [
+            "Las edades mínimas, las licencias de conducir, el embarazo, la salud y el tamaño mínimo del grupo salen de lo que escribe el operador. Si solo desaconseja algo, lo indicamos así.",
+            "No agregamos límites propios. Si falta una condición, es que el operador no la indicó."
+          ]
+        },
+        {
+          "q": "¿Cómo se decide el orden?",
+          "a": "Primero por temporada, luego por nuestra redacción. Nunca por la comisión.",
+          "body": [
+            "En una página de destino, las excursiones de la temporada actual van primero y, dentro de ellas, el orden lo elige nuestra redacción.",
+            "Si una página de destino tiene una tarjeta pagada por un socio, esta lleva la marca de socio y ocupa un lugar fijo después de la primera excursión. La comisión no sube ni baja ninguna excursión en la lista."
+          ]
+        },
+        {
+          "q": "¿Cómo ganamos dinero?",
+          "a": "Con una comisión cuando usted reserva a través de nuestro enlace.",
+          "body": [
+            "Cuando usted reserva a través de nuestro enlace, GetYourGuide nos paga una comisión. Usted paga el mismo precio que en el sitio web de GetYourGuide.",
+            "La comisión no cambia las cifras que mostramos ni lo que escribimos en «No es para»."
+          ]
+        }
+      ],
+      "correctionH2": "¿Hay un dato incorrecto sobre su excursión?",
+      "correctionA": "Avísenos y lo comprobaremos con su propia página.",
+      "correctionPre": "Envíe el nombre de la excursión, el dato correcto y un enlace a su página a ",
+      "correctionPost": ". Volvemos a consultar su página y actualizamos la tarjeta con la nueva fecha de consulta.",
+      "correctionForm": "También puede usar el formulario «¿Ha visto un error?» al pie de cada página.",
+      "checkedH2": "Excursiones con datos verificados",
+      "checkedLead": "Estas tarjetas muestran cifras consultadas en la página del propio operador, con la fecha. Las demás tarjetas llevan nuestra descripción editorial, sin una fuente para cada cifra.",
+      "backHome": "Volver al inicio"
+    }
   },
   bearKuusamo: {
     metaTitle: "Bear Kuusamo: observación ética de osos",

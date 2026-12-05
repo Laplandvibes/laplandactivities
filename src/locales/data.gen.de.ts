@@ -191,7 +191,7 @@ const d: LangData = {
     },
     "rov-aurora-snowmobile": {
       "title": "Schneemobil-Safari unter dem Nordlicht",
-      "description": "Jagen Sie das Nordlicht bei einer aufregenden Schneemobiltour durch die arktische Natur. Pause mit heißen Getränken am Lagerfeuer unter dem Polarlicht.",
+      "description": "Eine Schneemobilfahrt am Abend auf Wegen durch Wald und Tundra, zwei Personen pro Schneemobil. Nordlichter sind möglich, werden aber nie versprochen.",
       "highlights": [
         "Nordlichtbeobachtung",
         "Pause am Lagerfeuer",
@@ -407,7 +407,7 @@ const d: LangData = {
     },
     "lev-husky-safari": {
       "title": "Husky-Safari in Levi",
-      "description": "Führen Sie Ihr eigenes Huskygespann durch die stille Natur rund um Levi. Strecke von 15 km durch gefrorene Wälder mit Kaffeepause am Lagerfeuer.",
+      "description": "Rund 15 km hinter einem Huskygespann bei Levi, zwei Personen pro Schlitten, die sich beim Lenken abwechseln. Danach lernen Sie die Hunde kennen und wärmen sich am Feuer auf.",
       "highlights": [
         "Lenken Sie Ihren eigenen Schlitten",
         "Strecke von 15 km",
@@ -514,8 +514,8 @@ const d: LangData = {
       "category": "Wintersport"
     },
     "yll-aurora-hunt": {
-      "title": "Nordlichtjagd vom Fjäll Ylläs",
-      "description": "Ylläs hat einen der dunkelsten, klarsten Nachthimmel Finnlands. Jagen Sie das Nordlicht mit erfahrenen Guides, die die besten Beobachtungspunkte auf und rund um den Fjäll kennen.",
+      "title": "Nordlicht-Fototour ab Ylläs",
+      "description": "Ein Bus bringt Sie zu mehreren Plätzen für die Nordlichtbeobachtung rund um Ylläs, während der Guide Ihre Gruppe fotografiert. Nordlichter können nicht garantiert werden.",
       "highlights": [
         "Dark-Sky-Gebiet",
         "Erfahrene Guides",
@@ -527,7 +527,7 @@ const d: LangData = {
     },
     "yll-snowmobile": {
       "title": "Schneemobil-Safari in die Wildnis",
-      "description": "Fahren Sie durch die unberührte Natur zwischen den Fjälls Ylläs und Pallas. Die Strecken führen durch gefrorene Moore, Borealwälder und offene Fjäll-Landschaften.",
+      "description": "Ein ganzer Tag auf abgelegenen Schneemobilstrecken rund um Ylläs: Hänge hinauf, über Flüsse, vorbei an Seen und Mooren, mit Suppe zum Mittagessen im Wald.",
       "highlights": [
         "Wildnisstrecke",
         "Fjäll-Landschaften",
@@ -839,7 +839,7 @@ const d: LangData = {
     },
     "ruk-husky": {
       "title": "Husky-Safari in Ruka",
-      "description": "Lenken Sie Ihr eigenes Gespann aus Alaska-Huskys durch den Wald von Ruka. Besuchen Sie den Zwinger und treffen Sie die Hunde vor der Tour.",
+      "description": "Eine 10 km lange Huskyfahrt in Ruka: Wer über 15 ist, lenkt den Schlitten, die anderen fahren mit. Danach lernen Sie Ihr Hundegespann kennen, und es gibt Kaffee vom Lagerfeuer und Würstchen.",
       "highlights": [
         "Lenken Sie Ihren eigenen Schlitten",
         "Zwingerbesuch",

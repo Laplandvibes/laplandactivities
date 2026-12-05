@@ -305,7 +305,7 @@ const en: SectionCopy = {
       "It exists as a real, bookable product from a named operator, or as a free public place such as a national park.",
       "We check the season, the duration and what is included against the operator or GetYourGuide page before we list it.",
       "We do not list anything we cannot describe in our own words.",
-      "Prices are not printed here because they change; the live price shows before you book.",
+      "Where a tour shows a price, we read it on the operator's own page and show it for seven days; after that we point you to the live price.",
     ],
     earnH2: "How we make money",
     earnBody: "When you book through a link on this site, the partner (GetYourGuide, Sembo, Trip.com or DiscoverCars) pays us a commission. You pay the same price as on the partner site. A few partner cards are paid placements and are marked as such. Commission never decides a recommendation: an activity that disappoints is removed.",
@@ -328,6 +328,147 @@ const en: SectionCopy = {
     termsLink: "Terms of Use",
     termsAfter: ".",
     backHome: "Back to home",
+    methodLink: "How we compare tours",
+  },
+  trust: {
+    "toggle": "Facts and who it's not for",
+    "operator": "Operator",
+    "price": "Price",
+    "duration": "Duration",
+    "age": "Age",
+    "group": "Group size",
+    "notFor": "Not for",
+    "notStated": "not stated",
+    "priceAged": "check the current price on the operator's page",
+    "source": "Source: the operator's own website, {host}, read on {date}.",
+    "bookingNote": "The booking button opens GetYourGuide, where the price may differ.",
+    "methodLink": "How we compare",
+    "facts": {
+      "rov-aurora-snowmobile": {
+        "price": "€159 per adult (ages 13–99) on every date in December 2026",
+        "duration": "4–5 hours in total, about 2 hours on the snowmobile",
+        "age": "From 6. Drivers must be 18 or over and hold a car driving licence (category B). Children under 15 ride in a sled towed by the guide; those aged 15 or over and at least 140 cm tall ride on the snowmobile as passengers.",
+        "group": "Up to 8 guests: 4 snowmobiles per guide, 2 people per snowmobile",
+        "notFor": [
+          "Children under 6",
+          "Pregnant travellers, or anyone with back, neck or other musculoskeletal problems",
+          "Driving without a B licence or under 18",
+          "Seeing the northern lights for certain: the operator does not guarantee them",
+          "Anyone not willing to cover damage: the driver is liable for up to €950 per snowmobile (an optional waiver lowers it to €0)"
+        ]
+      },
+      "lev-husky-safari": {
+        "price": "€336.92 per adult sharing a sled, €417.99 driving alone, €231.63 per child aged 4–12 (departure on 4 January 2027, fees included)",
+        "duration": "About 3 hours. Pick-up from and return to Levi centre (Hissitie 11)",
+        "age": "From 4. Adult price from 13.",
+        "group": null,
+        "notFor": [
+          "Children under 4",
+          "A team of your own at the shared price: two people share a team and swap drivers halfway, and driving alone costs more",
+          "Same-day bookings: bookings should generally be made and confirmed by 18:00 the day before"
+        ]
+      },
+      "ruk-husky": {
+        "price": "€170 per person (24–26 December 2026)",
+        "duration": "2 hours, of which about 1 hour on the sled",
+        "age": "Drivers must be over 15; younger children ride as passengers (child ticket for ages 1–14)",
+        "group": "4–10 people",
+        "notFor": [
+          "Anyone not physically able to steer and control a dog sled as instructed",
+          "Driving the sled unless you are over 15",
+          "A guaranteed departure: if fewer than 4 people in total have booked by 16:00 the day before, the trip is cancelled and your money refunded",
+          "Anyone without winter clothing: warm winter clothes are not included"
+        ]
+      },
+      "yll-snowmobile": {
+        "price": "€259 base price, 2 people per snowmobile; driving alone costs €90 more per person",
+        "duration": "6 hours, including about 4–5 hours of driving",
+        "age": "Not for children under 13. Drivers must be 18 or over and hold a car driving licence (category B). Passengers at least 140 cm tall pay the adult price.",
+        "group": "At least 2 full-paying adults; no maximum stated",
+        "notFor": [
+          "Children under 13",
+          "Pregnant travellers, or anyone with a fragile musculoskeletal system (the operator does not recommend it)",
+          "Driving without a B licence or under 18",
+          "Anyone not willing to cover damage: you are liable for up to €990 per person per snowmobile, or €150 with the €20 insurance"
+        ]
+      },
+      "yll-aurora-hunt": {
+        "price": "€119 base price",
+        "duration": "4 hours, about 200 km by bus",
+        "age": null,
+        "group": null,
+        "notFor": [
+          "Seeing the northern lights for certain: the operator cannot guarantee them",
+          "Small children, at their parents' discretion: the trip means time outdoors and a late finish"
+        ]
+      }
+    },
+    "page": {
+      "metaTitle": "How we compare Lapland tours: sources and dates",
+      "metaDescription": "Every figure on a checked tour comes from the operator's own page, with the date we read it. What “not stated” means, how we order tours and how we make money.",
+      "breadcrumb": "How we compare",
+      "eyebrow": "Method",
+      "h1": "How we compare tours",
+      "lead": "A figure you cannot check is a guess. On checked tours, every figure shows where we read it and when.",
+      "sections": [
+        {
+          "q": "Where do the figures come from?",
+          "a": "From the operator's own website, read on the date shown.",
+          "body": [
+            "We open the tour behind the booking button and check who actually runs it. Then we look up the same tour on that operator's own website and read the price, duration, age limits, group size and the conditions they set.",
+            "The website and the date sit next to the figures. We do not fill gaps from booking platforms, reviews or memory."
+          ]
+        },
+        {
+          "q": "What does “not stated” mean?",
+          "a": "The operator does not say it on their own page.",
+          "body": [
+            "If the operator's page gives no group size, the card says “not stated”. We do not guess a typical figure for them.",
+            "If the detail matters to you, ask the operator before you book."
+          ]
+        },
+        {
+          "q": "Why does the price sometimes disappear?",
+          "a": "We show a price for seven days after reading it.",
+          "body": [
+            "Prices change with the season and the date. After seven days the price row sends you to the operator's page instead of showing an old figure.",
+            "The booking button opens GetYourGuide. Its price can differ from the operator's own website, and the price on the booking page is the one you pay."
+          ]
+        },
+        {
+          "q": "How do you decide who a tour is not for?",
+          "a": "Only from the operator's own conditions.",
+          "body": [
+            "Minimum ages, driving licences, pregnancy, health and minimum group sizes come from what the operator writes. If they only advise against something, we say so.",
+            "We do not add limits of our own. If a condition is missing, the operator has not stated it."
+          ]
+        },
+        {
+          "q": "How is the order decided?",
+          "a": "By season first, then by our editors. Never by commission.",
+          "body": [
+            "On a destination page, tours for the current season come first, and within them the order is our editorial choice.",
+            "If a destination page has a paid partner card, it is marked as a partner and has a fixed place after the first tour. Commission does not move any tour up or down the list."
+          ]
+        },
+        {
+          "q": "How do you earn money?",
+          "a": "A commission when you book through our link.",
+          "body": [
+            "When you book through our link, GetYourGuide pays us a commission. You pay the same price as on GetYourGuide's own website.",
+            "The commission does not change the figures we show or what we write under “Not for”."
+          ]
+        }
+      ],
+      "correctionH2": "Is a detail about your tour wrong?",
+      "correctionA": "Tell us, and we will check it against your own page.",
+      "correctionPre": "Send the tour name, the correct detail and a link to your page to ",
+      "correctionPost": ". We read your page again and update the card with the new reading date.",
+      "correctionForm": "You can also use the “Spotted an Error?” form at the bottom of every page.",
+      "checkedH2": "Tours with checked facts",
+      "checkedLead": "These cards show figures read from the operator's own page, with the date. Other cards carry our editorial description without a source for each figure.",
+      "backHome": "Back to home"
+    }
   },
   fishing: {
     chooser: { kicker: 'Pick your way', ice: 'Ice fishing', iceSub: 'Free, no permit. An auger, a short rod and a frozen lake.', rivers: 'Salmon & grayling rivers', riversSub: 'Permit needed. Tornio open, Teno closed in 2026.', norway: 'Sea & king crab', norwaySub: 'Across in Norway: sea fishing is free, king crab only with a guide.' },

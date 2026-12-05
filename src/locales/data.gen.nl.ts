@@ -131,7 +131,7 @@ const d: LangData = {
   "activities": {
     "rov-aurora-snowmobile": {
       "title": "Noorderlicht-sneeuwscootersafari",
-      "description": "Jaag op het noorderlicht tijdens een opwindende sneeuwscootertocht door de arctische wildernis. Inclusief warme drank bij een kampvuur onder het noorderlicht.",
+      "description": "Een avondtocht per sneeuwscooter over paden door bos en toendra, twee personen per sneeuwscooter. Het noorderlicht is mogelijk, maar wordt nooit beloofd.",
       "highlights": [
         "Noorderlicht spotten",
         "Kampvuurpauze",
@@ -347,7 +347,7 @@ const d: LangData = {
     },
     "lev-husky-safari": {
       "title": "Levi husky-safari",
-      "description": "Bestuur uw eigen huskyteam door de stille wildernis rond Levi. 15 km trail door bevroren bossen met een pauze voor kampvuurkoffie.",
+      "description": "Ongeveer 15 km achter een huskyteam bij Levi, twee personen per slee die om de beurt sturen. Daarna maakt u kennis met de honden en warmt u op bij het vuur.",
       "highlights": [
         "Rijd uw eigen slee",
         "15 km trail",
@@ -454,8 +454,8 @@ const d: LangData = {
       "category": "Wintersport"
     },
     "yll-aurora-hunt": {
-      "title": "Noorderlichtjacht vanaf de Ylläs-fjäll",
-      "description": "Ylläs heeft een van de donkerste, helderste nachthemels van Finland. Jaag op het noorderlicht met ervaren gidsen die de beste uitkijkpunten op en rond de fjäll kennen.",
+      "title": "Noorderlicht-fototocht vanuit Ylläs",
+      "description": "Een bus brengt u naar verschillende noorderlichtplekken rond Ylläs, terwijl de gids uw groep fotografeert. Het noorderlicht kan niet worden gegarandeerd.",
       "highlights": [
         "Dark Sky-gebied",
         "Ervaren gidsen",
@@ -467,7 +467,7 @@ const d: LangData = {
     },
     "yll-snowmobile": {
       "title": "Sneeuwscooter-safari door de wildernis",
-      "description": "Rijd door de ongerepte wildernis tussen de Ylläs- en Pallas-fjälls. Routes voeren door bevroren moerassen, boreale bossen en open fjäll-landschappen.",
+      "description": "Een hele dag over afgelegen sneeuwscooterroutes rond Ylläs: hellingen op, rivieren over, langs meren en moerassen, met een soeplunch in het bos.",
       "highlights": [
         "Wildernisroute",
         "Fjäll-landschappen",
@@ -779,7 +779,7 @@ const d: LangData = {
     },
     "ruk-husky": {
       "title": "Ruka husky-safari",
-      "description": "Bestuur uw eigen team van Alaskaanse husky's door het Ruka-bos. Bezoek de kennel en ontmoet de honden voor uw rit.",
+      "description": "Een huskytocht van 10 km in Ruka: wie ouder is dan 15 bestuurt de slee, de anderen rijden mee. Daarna maakt u kennis met uw hondenspan en krijgt u kampvuurkoffie en worstjes.",
       "highlights": [
         "Rijd uw eigen slee",
         "Kennelbezoek",

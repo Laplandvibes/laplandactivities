@@ -545,7 +545,7 @@ const ptBR: SectionCopy = {
       "Ela existe como produto real e reservável de uma operadora identificada, ou como lugar público gratuito, por exemplo um parque nacional.",
       "Conferimos temporada, duração e o que está incluído na página da operadora ou do GetYourGuide antes de listar.",
       "Não listamos nada que não consigamos descrever com nossas próprias palavras.",
-      "Não publicamos preços porque eles mudam; o preço atual aparece antes de você reservar.",
+      "Quando um passeio mostra preço, nós o consultamos na página da própria operadora e o mostramos por sete dias; depois disso, indicamos onde ver o preço atualizado.",
     ],
     earnH2: "Como ganhamos dinheiro",
     earnBody: "Quando você reserva por um link deste site, o parceiro (GetYourGuide, Sembo, Trip.com ou DiscoverCars) nos paga uma comissão. Você paga o mesmo preço do site do parceiro. Alguns cartões de parceiros são espaços pagos e estão marcados como tal. A comissão nunca decide uma recomendação: uma atividade que decepciona é removida.",
@@ -568,6 +568,147 @@ const ptBR: SectionCopy = {
     termsLink: "termos de uso",
     termsAfter: ".",
     backHome: "Voltar ao início",
+    methodLink: "Como comparamos os passeios",
+  },
+  trust: {
+    "toggle": "Dados principais e para quem não serve",
+    "operator": "Operadora",
+    "price": "Preço",
+    "duration": "Duração",
+    "age": "Idade",
+    "group": "Tamanho do grupo",
+    "notFor": "Não serve para",
+    "notStated": "não informado",
+    "priceAged": "confira o preço atual na página da operadora",
+    "source": "Dados consultados na página da própria operadora, {host}, em {date}.",
+    "bookingNote": "O botão de reserva abre o GetYourGuide, onde o preço pode ser diferente.",
+    "methodLink": "Como comparamos",
+    "facts": {
+      "rov-aurora-snowmobile": {
+        "price": "159 € por adulto (13–99 anos) em todas as datas de dezembro de 2026",
+        "duration": "4–5 horas no total, cerca de 2 horas no snowmobile",
+        "age": "A partir de 6 anos. Para dirigir é preciso ter 18 anos ou mais e carteira de habilitação categoria B. Menores de 15 anos vão em um trenó puxado pelo guia; a partir de 15 anos e com pelo menos 140 cm de altura, no snowmobile como passageiros.",
+        "group": "Até 8 participantes: 4 snowmobiles por guia, 2 pessoas por snowmobile",
+        "notFor": [
+          "Crianças com menos de 6 anos",
+          "Gestantes ou quem tem problemas nas costas, no pescoço ou outros distúrbios musculoesqueléticos",
+          "Dirigir sem carteira de habilitação categoria B ou com menos de 18 anos",
+          "Ver a aurora boreal com certeza: a operadora não garante",
+          "Quem não quer arcar com danos: o condutor responde por até 950 € por snowmobile (0 € com a proteção opcional)"
+        ]
+      },
+      "lev-husky-safari": {
+        "price": "336,92 € por adulto em trenó compartilhado, 417,99 € conduzindo sozinho, 231,63 € por criança de 4 a 12 anos (saída em 4 de janeiro de 2027, taxas incluídas)",
+        "duration": "Cerca de 3 horas. Embarque e retorno no centro de Levi (Hissitie 11)",
+        "age": "A partir de 4 anos. Preço de adulto a partir de 13.",
+        "group": null,
+        "notFor": [
+          "Crianças com menos de 4 anos",
+          "Uma matilha só sua pelo preço compartilhado: duas pessoas dividem a matilha e trocam de condutor no meio do percurso, e conduzir sozinho custa mais",
+          "Reservar no mesmo dia: em geral, as reservas devem ser feitas e confirmadas até as 18h do dia anterior"
+        ]
+      },
+      "ruk-husky": {
+        "price": "170 € por pessoa (de 24 a 26 de dezembro de 2026)",
+        "duration": "2 horas, das quais cerca de 1 hora no trenó",
+        "age": "Para conduzir é preciso ter mais de 15 anos; os mais novos vão como passageiros (ingresso infantil de 1 a 14 anos)",
+        "group": "4–10 pessoas",
+        "notFor": [
+          "Quem não tem condições físicas de guiar e controlar um trenó de cães conforme as instruções",
+          "Conduzir o trenó se você não tiver mais de 15 anos",
+          "Ter a saída garantida: se menos de 4 pessoas no total tiverem reservado até as 16h do dia anterior, o passeio é cancelado e seu dinheiro é devolvido",
+          "Quem não tem roupa de inverno: roupas quentes não estão incluídas"
+        ]
+      },
+      "yll-snowmobile": {
+        "price": "Preço base 259 €, 2 pessoas por snowmobile; dirigir sozinho custa 90 € a mais por pessoa",
+        "duration": "6 horas, das quais cerca de 4–5 horas dirigindo",
+        "age": "Não é para crianças com menos de 13 anos. Para dirigir é preciso ter 18 anos ou mais e carteira de habilitação categoria B. Passageiros com pelo menos 140 cm de altura pagam o preço de adulto.",
+        "group": "Pelo menos 2 adultos pagando o valor integral; máximo não informado",
+        "notFor": [
+          "Crianças com menos de 13 anos",
+          "Gestantes ou quem tem o sistema musculoesquelético frágil (a operadora não recomenda)",
+          "Dirigir sem carteira de habilitação categoria B ou com menos de 18 anos",
+          "Quem não quer arcar com danos: até 990 € por pessoa por snowmobile, ou 150 € com um seguro de 20 €"
+        ]
+      },
+      "yll-aurora-hunt": {
+        "price": "Preço base 119 €",
+        "duration": "4 horas, cerca de 200 km de ônibus",
+        "age": null,
+        "group": null,
+        "notFor": [
+          "Ver a aurora boreal com certeza: a operadora não pode garantir",
+          "Crianças pequenas, a critério dos pais: o passeio é ao ar livre e termina tarde"
+        ]
+      }
+    },
+    "page": {
+      "metaTitle": "Como comparamos passeios na Lapônia: fontes e datas",
+      "metaDescription": "Cada número de um passeio verificado vem do site da operadora, com a data da consulta. O que significa “não informado”, como ordenamos e como ganhamos dinheiro.",
+      "breadcrumb": "Como comparamos",
+      "eyebrow": "Método",
+      "h1": "Como comparamos os passeios",
+      "lead": "Um número que não dá para conferir é um palpite. Nos passeios verificados, cada número mostra onde e quando o consultamos.",
+      "sections": [
+        {
+          "q": "De onde vêm os números?",
+          "a": "Do site da própria operadora, consultado na data indicada.",
+          "body": [
+            "Abrimos o passeio para o qual o botão de reserva leva e conferimos quem realmente o opera. Depois consultamos o mesmo passeio no site dessa operadora: preço, duração, limites de idade, tamanho do grupo e as condições que ela define.",
+            "O site e a data ficam ao lado dos números. Não preenchemos lacunas com plataformas de reserva, avaliações nem memória."
+          ]
+        },
+        {
+          "q": "O que significa “não informado”?",
+          "a": "A operadora não informa isso na própria página.",
+          "body": [
+            "Se a página da operadora não traz o tamanho do grupo, o cartão diz “não informado”. Não tentamos adivinhar um número típico por ela.",
+            "Se esse detalhe for importante para você, pergunte à operadora antes de reservar."
+          ]
+        },
+        {
+          "q": "Por que o preço às vezes some?",
+          "a": "Mostramos um preço por sete dias depois de consultá-lo.",
+          "body": [
+            "Os preços mudam conforme a temporada e a data. Depois de sete dias, a linha do preço leva você à página da operadora em vez de mostrar um número antigo.",
+            "O botão de reserva abre o GetYourGuide. O preço lá pode ser diferente do que aparece no site da própria operadora, e o que você paga é o preço da página de reserva."
+          ]
+        },
+        {
+          "q": "Como decidimos para quem um passeio não serve?",
+          "a": "Só com base nas condições da própria operadora.",
+          "body": [
+            "Idades mínimas, carteiras de habilitação, gravidez, saúde e tamanho mínimo do grupo vêm do que a operadora escreve. Se ela apenas desaconselha algo, dizemos isso.",
+            "Não acrescentamos limites nossos. Se uma condição não aparece, é porque a operadora não a informou."
+          ]
+        },
+        {
+          "q": "Como a ordem é definida?",
+          "a": "Primeiro pela temporada, depois pela nossa equipe editorial. Nunca pela comissão.",
+          "body": [
+            "Na página de um destino, os passeios da temporada atual vêm primeiro e, entre eles, a ordem é escolha da nossa equipe editorial.",
+            "Se a página de um destino tem um cartão pago por um parceiro, ele é marcado como parceiro e fica em uma posição fixa depois do primeiro passeio. A comissão não move nenhum passeio para cima nem para baixo na lista."
+          ]
+        },
+        {
+          "q": "Como ganhamos dinheiro?",
+          "a": "Com uma comissão quando você reserva pelo nosso link.",
+          "body": [
+            "Quando você reserva pelo nosso link, o GetYourGuide nos paga uma comissão. Você paga o mesmo preço do site do próprio GetYourGuide.",
+            "A comissão não muda os números que mostramos nem o que escrevemos em “Não serve para”."
+          ]
+        }
+      ],
+      "correctionH2": "Alguma informação do seu passeio está errada?",
+      "correctionA": "Avise-nos e vamos conferir com a sua própria página.",
+      "correctionPre": "Envie o nome do passeio, a informação correta e o link da sua página para ",
+      "correctionPost": ". Lemos sua página de novo e atualizamos o cartão com a nova data de consulta.",
+      "correctionForm": "Você também pode usar o formulário “Encontrou um erro?” no rodapé de cada página.",
+      "checkedH2": "Passeios com dados verificados",
+      "checkedLead": "Estes cartões mostram números consultados na página da própria operadora, com a data. Os demais cartões trazem nossa descrição editorial, sem fonte para cada número.",
+      "backHome": "Voltar ao início"
+    }
   },
   bearKuusamo: {
     metaTitle: "Bear Kuusamo: observação ética de ursos",

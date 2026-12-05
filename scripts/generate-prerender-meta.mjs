@@ -141,11 +141,14 @@ async function main() {
     { path: '/privacy', key: 'privacy' },
     { path: '/terms', key: 'terms' },
     { path: '/cookie-policy', key: 'cookie' },
+    // [LV-LUOTTAMUS] 5.12.2026: menetelmäsivu, teksti COPY[lang].trust.page (pistepolku).
+    { path: '/how-we-compare', key: 'trust.page' },
   ];
   for (const { path, key } of copyPages) {
     const byLang = {};
     for (const lang of LANGS) {
-      const sec = (COPY[lang] && COPY[lang][key]) || (COPY.en && COPY.en[key]) || {};
+      const pick = (obj) => key.split('.').reduce((o, k) => (o && o[k]) || undefined, obj);
+      const sec = pick(COPY[lang]) || pick(COPY.en) || {};
       const entry = {};
       if (sec.metaTitle) entry.title = sec.metaTitle;
       // As written: the page renders COPY[lang][key].metaDescription unchanged.

@@ -191,7 +191,7 @@ const d: LangData = {
     },
     "rov-aurora-snowmobile": {
       "title": "Revontulisafari moottorikelkalla",
-      "description": "Jahtaa revontulia jännittävällä moottorikelkka-ajelulla arktisessa erämaassa. Lämpimien juomien tauko nuotiolla revontulien alla.",
+      "description": "Iltaretki moottorikelkoilla metsä- ja tundraurilla, kaksi henkeä kelkassa. Revontulet ovat mahdollisia, mutta niitä ei luvata.",
       "highlights": [
         "Revontulien tarkkailu",
         "Nuotiotauko",
@@ -407,7 +407,7 @@ const d: LangData = {
     },
     "lev-husky-safari": {
       "title": "Levin huskysafari",
-      "description": "Ohjaa omaa huskyvaljakkoasi hiljaisen luonnon halki Levin ympäristössä. 15 km:n reitti jäätyneiden metsien lomassa kahvitauolla nuotiolla.",
+      "description": "Noin 15 km huskyvaljakolla Levin lähellä, kaksi henkeä reessä vuorotellen ohjastaen. Lopuksi tapaat koirat ja lämmittelet tulen ääressä.",
       "highlights": [
         "Ohjaat omaa rekeäsi",
         "15 km:n reitti",
@@ -514,8 +514,8 @@ const d: LangData = {
       "category": "Talviurheilu"
     },
     "yll-aurora-hunt": {
-      "title": "Revontulijahti Ylläs-tunturilta",
-      "description": "Ylläksen taivas on yksi Suomen pimeimmistä ja kirkkaimmista. Jahtaa revontulia kokeneiden oppaiden kanssa, jotka tuntevat parhaat tarkkailupaikat tunturilla ja sen ympäristössä.",
+      "title": "Revontulten kuvausretki Ylläkseltä",
+      "description": "Bussi vie useaan revontulipaikkaan Ylläksen ympäristössä, ja opas ottaa ryhmästä valokuvia. Revontulia ei voida luvata.",
       "highlights": [
         "Dark Sky -alue",
         "Kokeneet oppaat",
@@ -527,7 +527,7 @@ const d: LangData = {
     },
     "yll-snowmobile": {
       "title": "Moottorikelkkasafari erämaassa",
-      "description": "Aja koskemattomassa luonnossa Ylläs- ja Pallas-tunturien välillä. Reitit kulkevat jäätyneiden soiden, boreaalisten metsien ja avoimien tunturimaisemien halki.",
+      "description": "Koko päivä moottorikelkoilla syrjäisillä urilla Ylläksen ympäristössä: rinteitä ylös, jokien yli, järvien ja soiden ohi, keittolounas metsässä.",
       "highlights": [
         "Erämaareitti",
         "Tunturimaisemat",
@@ -839,7 +839,7 @@ const d: LangData = {
     },
     "ruk-husky": {
       "title": "Rukan huskysafari",
-      "description": "Ohjaa omaa alaskanhuskyvaljakkoasi Rukan metsän halki. Vieraile kennelillä ja tapaa koirat ennen retkeä.",
+      "description": "10 km:n huskyajelu Rukalla: yli 15-vuotiaat ohjastavat, muut matkustavat kyydissä. Lopuksi tapaat valjakkosi koirat, ja nuotiolla on nokipannukahvia ja makkaraa.",
       "highlights": [
         "Ohjaat omaa rekeäsi",
         "Kennelvierailu",

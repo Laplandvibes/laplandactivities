@@ -545,7 +545,7 @@ const de: SectionCopy = {
       "Sie existiert als echtes, buchbares Produkt eines namentlich genannten Veranstalters oder als frei zugänglicher Ort wie ein Nationalpark.",
       "Wir prüfen Saison, Dauer und Leistungen auf der Seite des Veranstalters oder bei GetYourGuide, bevor wir sie aufnehmen.",
       "Wir listen nichts, was wir nicht mit eigenen Worten beschreiben können.",
-      "Preise drucken wir nicht ab, weil sie sich ändern; der aktuelle Preis erscheint vor der Buchung.",
+      "Zeigt eine Tour einen Preis, haben wir ihn auf der eigenen Seite des Veranstalters gelesen und zeigen ihn sieben Tage lang; danach verweisen wir Sie auf den aktuellen Preis.",
     ],
     earnH2: "Womit wir Geld verdienen",
     earnBody: "Wenn Sie über einen Link auf dieser Seite buchen, zahlt uns der Partner (GetYourGuide, Sembo, Trip.com oder DiscoverCars) eine Provision. Sie zahlen denselben Preis wie auf der Partnerseite. Einige Partnerkarten sind bezahlte Platzierungen und als solche gekennzeichnet. Die Provision entscheidet nie über eine Empfehlung: Eine Aktivität, die enttäuscht, wird entfernt.",
@@ -568,6 +568,147 @@ const de: SectionCopy = {
     termsLink: "Nutzungsbedingungen",
     termsAfter: ".",
     backHome: "Zurück zur Startseite",
+    methodLink: "So vergleichen wir Touren",
+  },
+  trust: {
+    "toggle": "Fakten und für wen nicht geeignet",
+    "operator": "Veranstalter",
+    "price": "Preis",
+    "duration": "Dauer",
+    "age": "Alter",
+    "group": "Gruppengröße",
+    "notFor": "Nicht geeignet für",
+    "notStated": "nicht angegeben",
+    "priceAged": "Den aktuellen Preis finden Sie auf der Seite des Veranstalters",
+    "source": "Am {date} auf der eigenen Seite des Veranstalters {host} gelesen.",
+    "bookingNote": "Der Buchungsbutton öffnet GetYourGuide, dort kann der Preis abweichen.",
+    "methodLink": "So vergleichen wir",
+    "facts": {
+      "rov-aurora-snowmobile": {
+        "price": "159 € pro Erwachsenen (13–99 Jahre) an allen Terminen im Dezember 2026",
+        "duration": "Insgesamt 4–5 Stunden, davon etwa 2 Stunden auf dem Schneemobil",
+        "age": "Ab 6 Jahren. Wer selbst fährt, muss mindestens 18 Jahre alt sein und einen Führerschein der Klasse B (Pkw) haben. Kinder unter 15 sitzen in einem Schlitten, den der Guide zieht; ab 15 Jahren und mit mindestens 140 cm Körpergröße fahren sie als Mitfahrer auf dem Schneemobil.",
+        "group": "Bis zu 8 Gäste: 4 Schneemobile pro Guide, 2 Personen pro Schneemobil",
+        "notFor": [
+          "Kinder unter 6 Jahren",
+          "Schwangere sowie Personen mit Rücken-, Nacken- oder anderen Beschwerden des Bewegungsapparats",
+          "Selbst fahren ohne Führerschein der Klasse B oder unter 18 Jahren",
+          "Nordlichter mit Sicherheit sehen: Der Veranstalter garantiert sie nicht",
+          "Wer nicht für Schäden haften möchte: Der Fahrer haftet mit bis zu 950 € pro Schneemobil (eine optionale Haftungsfreistellung senkt den Betrag auf 0 €)"
+        ]
+      },
+      "lev-husky-safari": {
+        "price": "336,92 € pro Erwachsenen bei geteiltem Schlitten, 417,99 € bei Alleinfahrt, 231,63 € pro Kind von 4 bis 12 Jahren (Abfahrt am 4. Januar 2027, Gebühren inklusive)",
+        "duration": "Etwa 3 Stunden. Abholung im Zentrum von Levi (Hissitie 11) und Rückfahrt dorthin",
+        "age": "Ab 4 Jahren. Erwachsenenpreis ab 13 Jahren.",
+        "group": null,
+        "notFor": [
+          "Kinder unter 4 Jahren",
+          "Ein eigenes Gespann zum geteilten Preis: Zwei Personen teilen sich ein Gespann und wechseln sich auf halber Strecke beim Lenken ab, und allein zu fahren kostet mehr",
+          "Buchungen am selben Tag: Eine Buchung sollte in der Regel bis 18:00 Uhr am Vortag vorgenommen und bestätigt werden"
+        ]
+      },
+      "ruk-husky": {
+        "price": "170 € pro Person (24.–26. Dezember 2026)",
+        "duration": "2 Stunden, davon etwa 1 Stunde im Schlitten",
+        "age": "Lenken dürfen nur Personen über 15; jüngere Kinder fahren als Passagiere mit (Kinderticket für 1–14 Jahre)",
+        "group": "4–10 Personen",
+        "notFor": [
+          "Personen, die einen Hundeschlitten körperlich nicht nach Anweisung lenken und kontrollieren können",
+          "Den Schlitten selbst lenken, wenn Sie nicht über 15 sind",
+          "Eine garantierte Durchführung: Haben bis 16:00 Uhr am Vortag insgesamt weniger als 4 Personen gebucht, fällt die Tour aus und Sie erhalten Ihr Geld zurück",
+          "Wer keine Winterkleidung hat: Warme Winterkleidung ist nicht inbegriffen"
+        ]
+      },
+      "yll-snowmobile": {
+        "price": "259 € Grundpreis, 2 Personen pro Schneemobil; allein zu fahren kostet 90 € mehr pro Person",
+        "duration": "6 Stunden, davon etwa 4–5 Stunden Fahrzeit",
+        "age": "Nicht für Kinder unter 13 Jahren. Wer selbst fährt, muss mindestens 18 Jahre alt sein und einen Führerschein der Klasse B haben. Mitfahrer mit mindestens 140 cm Körpergröße zahlen den Erwachsenenpreis.",
+        "group": "Mindestens 2 Erwachsene zum vollen Preis; keine Höchstzahl angegeben",
+        "notFor": [
+          "Kinder unter 13 Jahren",
+          "Schwangere sowie Personen mit empfindlichem Bewegungsapparat (der Veranstalter empfiehlt es nicht)",
+          "Selbst fahren ohne Führerschein der Klasse B oder unter 18 Jahren",
+          "Wer nicht für Schäden haften möchte: bis zu 990 € pro Person und Schneemobil, mit einer Versicherung für 20 € sind es 150 €"
+        ]
+      },
+      "yll-aurora-hunt": {
+        "price": "119 € Grundpreis",
+        "duration": "4 Stunden, etwa 200 km mit dem Bus",
+        "age": null,
+        "group": null,
+        "notFor": [
+          "Nordlichter mit Sicherheit sehen: Der Veranstalter kann sie nicht garantieren",
+          "Kleine Kinder, nach Ermessen der Eltern: Die Tour bedeutet Zeit im Freien und endet spät"
+        ]
+      }
+    },
+    "page": {
+      "metaTitle": "So vergleichen wir Touren in Lappland: Quellen und Stand",
+      "metaDescription": "Jede Angabe einer geprüften Tour stammt von der Seite des Veranstalters, mit Abrufdatum. Was „nicht angegeben“ heißt, wie wir sortieren und wie wir verdienen.",
+      "breadcrumb": "So vergleichen wir",
+      "eyebrow": "Methode",
+      "h1": "So vergleichen wir Touren",
+      "lead": "Eine Angabe, die man nicht prüfen kann, ist eine Vermutung. Bei geprüften Touren steht bei jeder Angabe, wo und wann wir sie gelesen haben.",
+      "sections": [
+        {
+          "q": "Woher stammen die Angaben?",
+          "a": "Von der eigenen Website des Veranstalters, gelesen am angegebenen Datum.",
+          "body": [
+            "Wir öffnen die Tour hinter dem Buchungsbutton und prüfen, wer sie tatsächlich durchführt. Dann lesen wir dieselbe Tour auf der eigenen Website dieses Veranstalters: Preis, Dauer, Altersgrenzen, Gruppengröße und die Bedingungen, die er festlegt.",
+            "Website und Datum stehen direkt neben den Angaben. Lücken füllen wir nicht mit Angaben von Buchungsplattformen, aus Bewertungen oder aus dem Gedächtnis."
+          ]
+        },
+        {
+          "q": "Was bedeutet „nicht angegeben“?",
+          "a": "Der Veranstalter nennt es nicht auf seiner eigenen Seite.",
+          "body": [
+            "Nennt die Seite des Veranstalters keine Gruppengröße, steht auf der Karte „nicht angegeben“. Wir raten keinen typischen Wert für ihn.",
+            "Wenn Ihnen die Angabe wichtig ist, fragen Sie den Veranstalter vor der Buchung."
+          ]
+        },
+        {
+          "q": "Warum verschwindet der Preis manchmal?",
+          "a": "Wir zeigen einen Preis sieben Tage lang, nachdem wir ihn gelesen haben.",
+          "body": [
+            "Preise ändern sich mit Saison und Datum. Nach sieben Tagen verweist die Preiszeile auf die Seite des Veranstalters, statt eine alte Zahl zu zeigen.",
+            "Der Buchungsbutton öffnet GetYourGuide. Der Preis dort kann von dem auf der eigenen Website des Veranstalters abweichen, und Sie zahlen den Preis, der auf der Buchungsseite steht."
+          ]
+        },
+        {
+          "q": "Wie entscheiden wir, für wen eine Tour nicht geeignet ist?",
+          "a": "Nur anhand der eigenen Bedingungen des Veranstalters.",
+          "body": [
+            "Mindestalter, Führerscheine, Schwangerschaft, Gesundheit und Mindestgruppengrößen übernehmen wir aus dem, was der Veranstalter schreibt. Rät er von etwas nur ab, schreiben wir es auch so.",
+            "Eigene Einschränkungen fügen wir nicht hinzu. Fehlt eine Bedingung, hat der Veranstalter sie nicht genannt."
+          ]
+        },
+        {
+          "q": "Wie entsteht die Reihenfolge?",
+          "a": "Zuerst nach Saison, dann nach Wahl unserer Redaktion. Nie nach Provision.",
+          "body": [
+            "Auf der Seite eines Reiseziels stehen die Touren der aktuellen Saison vorn, und innerhalb davon bestimmt unsere Redaktion die Reihenfolge.",
+            "Gibt es auf der Seite eines Reiseziels eine bezahlte Partnerkarte, ist sie als Partner gekennzeichnet und hat einen festen Platz nach der ersten Tour. Die Provision verschiebt keine Tour in der Liste nach oben oder unten."
+          ]
+        },
+        {
+          "q": "Womit verdienen wir Geld?",
+          "a": "Mit einer Provision, wenn Sie über unseren Link buchen.",
+          "body": [
+            "Wenn Sie über unseren Link buchen, zahlt uns GetYourGuide eine Provision. Sie zahlen denselben Preis wie auf der eigenen Website von GetYourGuide.",
+            "Die Provision ändert weder die Angaben, die wir zeigen, noch das, was wir unter „Nicht geeignet für“ schreiben."
+          ]
+        }
+      ],
+      "correctionH2": "Ist eine Angabe zu Ihrer Tour falsch?",
+      "correctionA": "Schreiben Sie uns, dann prüfen wir sie anhand Ihrer eigenen Seite.",
+      "correctionPre": "Senden Sie den Namen der Tour, die richtige Angabe und einen Link zu Ihrer Seite an ",
+      "correctionPost": ". Wir lesen Ihre Seite erneut und aktualisieren die Karte mit dem neuen Abrufdatum.",
+      "correctionForm": "Sie können auch das Formular „Einen Fehler entdeckt?“ unten auf jeder Seite verwenden.",
+      "checkedH2": "Touren mit geprüften Angaben",
+      "checkedLead": "Diese Karten zeigen Angaben von der eigenen Seite des Veranstalters, mit Datum. Andere Karten enthalten unsere redaktionelle Beschreibung ohne Quelle für jede einzelne Angabe.",
+      "backHome": "Zurück zur Startseite"
+    }
   },
   bearKuusamo: {
     metaTitle: "Bear Kuusamo: Bärenbeobachtung am Rand Lapplands",

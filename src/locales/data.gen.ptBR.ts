@@ -131,7 +131,7 @@ const d: LangData = {
   "activities": {
     "rov-aurora-snowmobile": {
       "title": "Safári de snowmobile sob a aurora boreal",
-      "description": "Persiga a aurora boreal em um emocionante passeio de snowmobile pela natureza ártica. Pausa com bebidas quentes ao lado da fogueira sob a aurora.",
+      "description": "Um passeio de snowmobile à noite por trilhas de floresta e tundra, duas pessoas por snowmobile. A aurora boreal é possível, mas nunca é prometida.",
       "highlights": [
         "Observação da aurora",
         "Pausa na fogueira",
@@ -347,7 +347,7 @@ const d: LangData = {
     },
     "lev-husky-safari": {
       "title": "Safári de husky de Levi",
-      "description": "Conduza sua própria matilha de huskies pela natureza silenciosa ao redor de Levi. Percurso de 15 km entre florestas congeladas com pausa para café na fogueira.",
+      "description": "Cerca de 15 km atrás de uma matilha de huskies perto de Levi, duas pessoas por trenó se revezando na condução. Depois você conhece os cães e se aquece perto do fogo.",
       "highlights": [
         "Conduza seu trenó",
         "Percurso de 15 km",
@@ -454,8 +454,8 @@ const d: LangData = {
       "category": "Esportes de inverno"
     },
     "yll-aurora-hunt": {
-      "title": "Caça à aurora a partir do monte Ylläs",
-      "description": "Ylläs tem um dos céus noturnos mais escuros e limpos da Finlândia. Persiga a aurora com guias experientes que conhecem os melhores pontos de observação no monte e ao seu redor.",
+      "title": "Tour fotográfico da aurora boreal a partir de Ylläs",
+      "description": "Um ônibus leva você a vários pontos de observação da aurora ao redor de Ylläs enquanto o guia fotografa o seu grupo. A aurora boreal não pode ser garantida.",
       "highlights": [
         "Zona Dark Sky",
         "Guias experientes",
@@ -467,7 +467,7 @@ const d: LangData = {
     },
     "yll-snowmobile": {
       "title": "Safári de snowmobile na natureza selvagem",
-      "description": "Cavalgue pela natureza intocada entre os montes Ylläs e Pallas. As trilhas atravessam pântanos congelados, florestas boreais e paisagens abertas de montanha.",
+      "description": "Um dia inteiro em trilhas remotas de snowmobile ao redor de Ylläs: subindo morros, cruzando rios, passando por lagos e pântanos, com almoço de sopa na floresta.",
       "highlights": [
         "Percurso selvagem",
         "Paisagens de montanha",
@@ -779,7 +779,7 @@ const d: LangData = {
     },
     "ruk-husky": {
       "title": "Safári de husky de Ruka",
-      "description": "Conduza sua matilha de huskies do Alasca pela floresta de Ruka. Visite o canil e conheça os cães antes do passeio.",
+      "description": "Um passeio de 10 km com huskies em Ruka: quem tem mais de 15 anos conduz o trenó, os outros vão como passageiros. Depois você conhece sua matilha e toma um café feito na fogueira, com salsichas.",
       "highlights": [
         "Conduza seu trenó",
         "Visita ao canil",

@@ -131,7 +131,7 @@ const d: LangData = {
   "activities": {
     "rov-aurora-snowmobile": {
       "title": "Safari in motoslitta sotto l'aurora boreale",
-      "description": "Insegua l'aurora boreale durante un'emozionante uscita in motoslitta nella natura artica. Pausa con bevande calde accanto al fuoco sotto l'aurora.",
+      "description": "Un'uscita serale in motoslitta su piste tra bosco e tundra, due persone per motoslitta. L'aurora boreale è possibile, ma non è mai promessa.",
       "highlights": [
         "Avvistamento aurora",
         "Pausa al falò",
@@ -347,7 +347,7 @@ const d: LangData = {
     },
     "lev-husky-safari": {
       "title": "Safari husky di Levi",
-      "description": "Conduca la propria muta di husky attraverso la natura silenziosa intorno a Levi. Percorso di 15 km tra foreste gelate con pausa caffè al falò.",
+      "description": "Circa 15 km dietro una muta di husky vicino a Levi, due persone per slitta che si alternano alla guida. Al termine conosce i cani e si scalda accanto al fuoco.",
       "highlights": [
         "Guidi la sua slitta",
         "Percorso di 15 km",
@@ -454,8 +454,8 @@ const d: LangData = {
       "category": "Sport invernali"
     },
     "yll-aurora-hunt": {
-      "title": "Caccia all'aurora dal fjell Ylläs",
-      "description": "Ylläs ha uno dei cieli notturni più bui e limpidi della Finlandia. Insegua l'aurora con guide esperte che conoscono i migliori punti di osservazione sul e attorno al fjell.",
+      "title": "Tour fotografico dell'aurora boreale da Ylläs",
+      "description": "Un autobus La porta in diversi punti di osservazione dell'aurora intorno a Ylläs, mentre la guida fotografa il Suo gruppo. L'aurora boreale non può essere garantita.",
       "highlights": [
         "Zona Dark Sky",
         "Guide esperte",
@@ -467,7 +467,7 @@ const d: LangData = {
     },
     "yll-snowmobile": {
       "title": "Safari in motoslitta nella natura selvaggia",
-      "description": "Cavalchi nella natura incontaminata tra i fjell Ylläs e Pallas. I percorsi attraversano paludi gelate, foreste boreali e paesaggi di fjell aperti.",
+      "description": "Una giornata intera su piste per motoslitta isolate intorno a Ylläs: su per i pendii, attraverso i fiumi, lungo laghi e paludi, con pranzo a base di zuppa nel bosco.",
       "highlights": [
         "Percorso selvaggio",
         "Paesaggi di fjell",
@@ -779,7 +779,7 @@ const d: LangData = {
     },
     "ruk-husky": {
       "title": "Safari husky di Ruka",
-      "description": "Guidi la sua muta di husky dell'Alaska attraverso la foresta di Ruka. Visiti il canile e incontri i cani prima dell'uscita.",
+      "description": "Un giro di 10 km con gli husky a Ruka: chi ha più di 15 anni guida la slitta, gli altri viaggiano come passeggeri. Poi conosce la Sua muta; accanto al fuoco, caffè fatto nel bricco e salsicce.",
       "highlights": [
         "Guidi la sua slitta",
         "Visita al canile",

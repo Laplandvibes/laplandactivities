@@ -1,6 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
-import { CheckCircle2, XCircle, Mail } from 'lucide-react';
+import { CheckCircle2, XCircle, Mail, ArrowRight } from 'lucide-react';
 import PageBreadcrumb from '../components/PageBreadcrumb';
 import { PhotoCreditList } from '../components/PhotoCredit';
 import { useLang, useLocalePath } from '../i18n/useLang';
@@ -51,8 +51,8 @@ export default function AboutPage() {
       <main className="pt-16 pb-20 bg-deep-night min-h-screen">
         <PageBreadcrumb />
         <div className="max-w-3xl mx-auto px-4 sm:px-6 pt-8">
-          <p className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase mb-3">{c.eyebrow}</p>
-          <h1 className="font-heading text-5xl sm:text-6xl text-snow tracking-wide mb-5">{c.h1}</h1>
+          <p className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase mb-3 max-lg:text-center">{c.eyebrow}</p>
+          <h1 className="font-heading text-5xl sm:text-6xl text-snow tracking-wide mb-5 max-lg:text-center text-balance">{c.h1}</h1>
           <p className="text-snow/80 text-lg leading-relaxed mb-10">{c.lead}</p>
 
           {/* Kuka: aito valokuva perustajasta, ei kuvituskuvaa. */}
@@ -67,13 +67,13 @@ export default function AboutPage() {
               className="w-40 h-40 rounded-2xl object-cover border border-white/10 shadow-lg shadow-black/30"
             />
             <div>
-              <h2 className="font-heading text-3xl text-snow tracking-wide mb-3">{c.whoH2}</h2>
+              <h2 className="font-heading text-3xl text-snow tracking-wide mb-3 max-lg:text-center">{c.whoH2}</h2>
               <p className="text-snow/80 leading-relaxed">{c.whoBody}</p>
             </div>
           </section>
 
           <section className="mb-12">
-            <h2 className="font-heading text-3xl text-snow tracking-wide mb-4">{c.howH2}</h2>
+            <h2 className="font-heading text-3xl text-snow tracking-wide mb-4 max-lg:text-center">{c.howH2}</h2>
             <ul className="space-y-3">
               {c.howItems.map((item) => (
                 <li key={item} className="flex items-start gap-3 text-snow/80 leading-relaxed">
@@ -82,15 +82,23 @@ export default function AboutPage() {
                 </li>
               ))}
             </ul>
+            {/* [LV-LUOTTAMUS] 5.12.2026: menetelmä lähteistä, lukupäivistä ja "ei kerrottu" -merkinnästä. */}
+            <Link
+              to={to('/how-we-compare')}
+              className="lv-tap mt-4 inline-flex items-center gap-1.5 min-h-11 font-semibold text-vibe-pink hover:underline"
+              data-umami-event="about_method"
+            >
+              {c.methodLink} <ArrowRight className="w-4 h-4" aria-hidden="true" />
+            </Link>
           </section>
 
           <section className="mb-12 rounded-2xl border border-vibe-pink/25 bg-vibe-pink/5 p-6 sm:p-8">
-            <h2 className="font-heading text-3xl text-snow tracking-wide mb-3">{c.earnH2}</h2>
+            <h2 className="font-heading text-3xl text-snow tracking-wide mb-3 max-lg:text-center">{c.earnH2}</h2>
             <p className="text-snow/80 leading-relaxed">{c.earnBody}</p>
           </section>
 
           <section className="mb-12">
-            <h2 className="font-heading text-3xl text-snow tracking-wide mb-4">{c.notH2}</h2>
+            <h2 className="font-heading text-3xl text-snow tracking-wide mb-4 max-lg:text-center">{c.notH2}</h2>
             <ul className="space-y-3">
               {c.notItems.map((item) => (
                 <li key={item} className="flex items-start gap-3 text-snow/80 leading-relaxed">
@@ -103,7 +111,7 @@ export default function AboutPage() {
 
           <section className="mb-12 grid grid-cols-1 sm:grid-cols-2 gap-6">
             <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-6">
-              <h2 className="font-heading text-2xl text-snow tracking-wide mb-4">{c.factsH2}</h2>
+              <h2 className="font-heading text-2xl text-snow tracking-wide mb-4 max-lg:text-center">{c.factsH2}</h2>
               <dl className="space-y-2 text-sm">
                 {c.facts.map((f) => (
                   <div key={f.label} className="flex justify-between gap-4 border-b border-white/5 pb-2">
@@ -116,7 +124,7 @@ export default function AboutPage() {
               </dl>
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-6">
-              <h2 className="font-heading text-2xl text-snow tracking-wide mb-3">{c.contactH2}</h2>
+              <h2 className="font-heading text-2xl text-snow tracking-wide mb-3 max-lg:text-center">{c.contactH2}</h2>
               <p className="text-snow/75 text-sm leading-relaxed mb-4">{c.contactBody}</p>
               <a href="mailto:info@laplandvibes.com" className="lv-tap inline-flex items-center gap-2 rounded-full bg-[#DB2777] hover:bg-[#BE185D] text-white px-5 py-2.5 text-sm font-semibold transition-colors">
                 <Mail className="w-4 h-4" aria-hidden="true" /> info@laplandvibes.com

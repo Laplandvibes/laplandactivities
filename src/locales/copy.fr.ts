@@ -484,7 +484,7 @@ const fr: SectionCopy = {
       "Elle existe comme produit réel et réservable chez un opérateur nommé, ou comme lieu public gratuit, par exemple un parc national.",
       "Nous vérifions la saison, la durée et le contenu sur la page de l'opérateur ou de GetYourGuide avant de la publier.",
       "Nous ne publions rien que nous ne puissions décrire avec nos propres mots.",
-      "Les prix ne figurent pas ici parce qu'ils changent ; le prix à jour s'affiche avant la réservation.",
+      "Quand une excursion affiche un prix, nous l'avons relevé sur la page de l'opérateur et l'affichons pendant sept jours ; ensuite, nous vous renvoyons vers le prix à jour.",
     ],
     earnH2: "Comment nous gagnons de l'argent",
     earnBody: "Lorsque vous réservez via un lien de ce site, le partenaire (GetYourGuide, Sembo, Trip.com ou DiscoverCars) nous verse une commission. Vous payez le même prix que sur le site du partenaire. Quelques cartes partenaires sont des emplacements payés et signalés comme tels. La commission ne décide jamais d'une recommandation : une activité décevante est retirée.",
@@ -507,6 +507,147 @@ const fr: SectionCopy = {
     termsLink: "conditions d'utilisation",
     termsAfter: ".",
     backHome: "Retour à l'accueil",
+    methodLink: "Comment nous comparons les excursions",
+  },
+  trust: {
+    "toggle": "Infos clés et à qui cela ne convient pas",
+    "operator": "Opérateur",
+    "price": "Prix",
+    "duration": "Durée",
+    "age": "Âge",
+    "group": "Taille du groupe",
+    "notFor": "Ne convient pas",
+    "notStated": "non précisé",
+    "priceAged": "consultez le prix actuel sur la page de l'opérateur",
+    "source": "Données relevées sur la page de l'opérateur, {host}, le {date}.",
+    "bookingNote": "Le bouton de réservation ouvre GetYourGuide, où le prix peut être différent.",
+    "methodLink": "Comment nous comparons",
+    "facts": {
+      "rov-aurora-snowmobile": {
+        "price": "159 € par adulte (13–99 ans) à toutes les dates de décembre 2026",
+        "duration": "4–5 heures au total, dont environ 2 heures en motoneige",
+        "age": "Dès 6 ans. Pour conduire, il faut avoir 18 ans ou plus et le permis B (voiture). Les enfants de moins de 15 ans voyagent dans un traîneau tiré par le guide ; à partir de 15 ans et 140 cm minimum, sur la motoneige comme passagers.",
+        "group": "Jusqu'à 8 participants : 4 motoneiges par guide, 2 personnes par motoneige",
+        "notFor": [
+          "Enfants de moins de 6 ans",
+          "Femmes enceintes ou personnes ayant des problèmes de dos, de nuque ou d'autres troubles musculo-squelettiques",
+          "Conduire sans permis B ou avant 18 ans",
+          "Voir à coup sûr des aurores boréales : l'opérateur ne les garantit pas",
+          "Personnes ne souhaitant pas prendre en charge les dommages : le conducteur est responsable jusqu'à 950 € par motoneige (0 € avec le rachat de franchise en option)"
+        ]
+      },
+      "lev-husky-safari": {
+        "price": "336,92 € par adulte en traîneau partagé, 417,99 € en solo, 231,63 € par enfant de 4 à 12 ans (départ du 4 janvier 2027, frais inclus)",
+        "duration": "Environ 3 heures. Prise en charge et retour au centre de Levi (Hissitie 11)",
+        "age": "Dès 4 ans. Tarif adulte à partir de 13 ans.",
+        "group": null,
+        "notFor": [
+          "Enfants de moins de 4 ans",
+          "Un attelage pour vous seul au tarif partagé : deux personnes se partagent un attelage et changent de conducteur à mi-parcours, et conduire seul coûte plus cher",
+          "Réserver le jour même : en général, les réservations doivent être faites et confirmées au plus tard la veille à 18 h"
+        ]
+      },
+      "ruk-husky": {
+        "price": "170 € par personne (du 24 au 26 décembre 2026)",
+        "duration": "2 heures, dont environ 1 heure en traîneau",
+        "age": "Pour conduire, il faut avoir plus de 15 ans ; les plus jeunes sont passagers (billet enfant de 1 à 14 ans)",
+        "group": "4–10 personnes",
+        "notFor": [
+          "Personnes physiquement incapables de diriger et de maîtriser un traîneau à chiens selon les consignes",
+          "Conduire le traîneau si vous n'avez pas plus de 15 ans",
+          "Être sûr que la sortie aura lieu : si, la veille à 16 h, moins de 4 personnes au total ont réservé, elle est annulée et le montant vous est remboursé",
+          "Personnes sans vêtements d'hiver : les vêtements chauds ne sont pas inclus"
+        ]
+      },
+      "yll-snowmobile": {
+        "price": "Prix de base 259 €, 2 personnes par motoneige ; conduire seul coûte 90 € de plus par personne",
+        "duration": "6 heures, dont environ 4–5 heures de conduite",
+        "age": "Ne convient pas aux enfants de moins de 13 ans. Pour conduire, il faut avoir 18 ans ou plus et le permis B. Les passagers mesurant au moins 140 cm paient le tarif adulte.",
+        "group": "Au moins 2 adultes payant plein tarif ; maximum non précisé",
+        "notFor": [
+          "Enfants de moins de 13 ans",
+          "Femmes enceintes ou personnes ayant un système musculo-squelettique fragile (l'opérateur le déconseille)",
+          "Conduire sans permis B ou avant 18 ans",
+          "Personnes ne souhaitant pas prendre en charge les dommages : jusqu'à 990 € par personne et par motoneige, ou 150 € avec une assurance à 20 €"
+        ]
+      },
+      "yll-aurora-hunt": {
+        "price": "Prix de base 119 €",
+        "duration": "4 heures, environ 200 km en bus",
+        "age": null,
+        "group": null,
+        "notFor": [
+          "Voir à coup sûr des aurores boréales : l'opérateur ne peut pas les garantir",
+          "Jeunes enfants, selon l'appréciation des parents : la sortie se passe dehors et se termine tard"
+        ]
+      }
+    },
+    "page": {
+      "metaTitle": "Comparer les excursions en Laponie : sources et dates",
+      "metaDescription": "Chaque chiffre vérifié vient de la page de l'opérateur, avec sa date de relevé. Ce que signifie « non précisé », l'ordre des cartes et nos revenus.",
+      "breadcrumb": "Comment nous comparons",
+      "eyebrow": "Méthode",
+      "h1": "Comment nous comparons les excursions",
+      "lead": "Un chiffre qu'on ne peut pas vérifier est une supposition. Sur les excursions vérifiées, chaque chiffre indique où et quand nous l'avons relevé.",
+      "sections": [
+        {
+          "q": "D'où viennent les chiffres ?",
+          "a": "Du site de l'opérateur lui-même, consulté à la date indiquée.",
+          "body": [
+            "Nous ouvrons l'offre vers laquelle mène le bouton de réservation et vérifions qui l'organise réellement. Puis nous consultons la même excursion sur le site de cet opérateur : prix, durée, limites d'âge, taille du groupe et conditions qu'il fixe.",
+            "Le site et la date figurent à côté des chiffres. Nous ne comblons pas les manques avec des plateformes de réservation, des avis ou nos souvenirs."
+          ]
+        },
+        {
+          "q": "Que signifie « non précisé » ?",
+          "a": "L'opérateur ne l'indique pas sur sa propre page.",
+          "body": [
+            "Si la page de l'opérateur ne donne pas de taille de groupe, la carte affiche « non précisé ». Nous ne devinons pas de chiffre type à sa place.",
+            "Si ce détail compte pour vous, demandez-le à l'opérateur avant de réserver."
+          ]
+        },
+        {
+          "q": "Pourquoi le prix disparaît-il parfois ?",
+          "a": "Nous affichons un prix pendant sept jours après l'avoir relevé.",
+          "body": [
+            "Les prix varient selon la saison et la date. Au bout de sept jours, la ligne du prix vous renvoie vers la page de l'opérateur au lieu d'afficher un ancien chiffre.",
+            "Le bouton de réservation ouvre GetYourGuide. Son prix peut différer de celui du site de l'opérateur, et c'est le prix de la page de réservation que vous payez."
+          ]
+        },
+        {
+          "q": "Comment décidons-nous à qui une excursion ne convient pas ?",
+          "a": "Uniquement d'après les conditions de l'opérateur.",
+          "body": [
+            "Âges minimums, permis de conduire, grossesse, santé et taille minimale du groupe viennent de ce qu'écrit l'opérateur. S'il se contente de déconseiller quelque chose, nous le précisons.",
+            "Nous n'ajoutons aucune limite de notre côté. Si une condition manque, c'est que l'opérateur ne l'a pas indiquée."
+          ]
+        },
+        {
+          "q": "Comment l'ordre est-il fixé ?",
+          "a": "D'abord par saison, puis par notre rédaction. Jamais selon la commission.",
+          "body": [
+            "Sur une page de destination, les excursions de la saison en cours passent en premier, et leur ordre est un choix de notre rédaction.",
+            "Si une page de destination comporte une carte de partenaire payant, celle-ci est signalée comme partenaire et occupe une place fixe après la première excursion. La commission ne fait monter ni descendre aucune excursion dans la liste."
+          ]
+        },
+        {
+          "q": "Comment gagnons-nous de l'argent ?",
+          "a": "Par une commission quand vous réservez via notre lien.",
+          "body": [
+            "Quand vous réservez via notre lien, GetYourGuide nous verse une commission. Vous payez le même prix que sur le site de GetYourGuide.",
+            "La commission ne change ni les chiffres que nous affichons ni ce que nous écrivons sous « Ne convient pas »."
+          ]
+        }
+      ],
+      "correctionH2": "Une information sur votre excursion est erronée ?",
+      "correctionA": "Signalez-le-nous et nous la vérifierons sur votre propre page.",
+      "correctionPre": "Envoyez le nom de l'excursion, l'information correcte et un lien vers votre page à ",
+      "correctionPost": ". Nous relisons votre page et mettons la carte à jour avec la nouvelle date de relevé.",
+      "correctionForm": "Vous pouvez aussi utiliser le formulaire « Repéré une erreur ? » en bas de chaque page.",
+      "checkedH2": "Excursions aux informations vérifiées",
+      "checkedLead": "Ces cartes affichent des chiffres relevés sur la page de l'opérateur, avec la date. Les autres cartes présentent notre description éditoriale, sans source pour chaque chiffre.",
+      "backHome": "Retour à l'accueil"
+    }
   },
   bearKuusamo: {
     metaTitle: "Bear Kuusamo : observation des ours en Finlande",

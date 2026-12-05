@@ -25,7 +25,7 @@ export const activities: Activity[] = [
   {
     id: 'rov-aurora-snowmobile',
     title: 'Aurora Borealis Snowmobile Safari',
-    operator: 'Lapland Safaris',
+    operator: 'Arctic GM', // [LV-LUOTTAMUS] GYG-tuotteen järjestäjä luettu 5.12.2026 (data/luottamus.ts)
     destination: 'Rovaniemi',
     destinationSlug: 'rovaniemi',
     category: 'Northern Lights',
@@ -34,7 +34,7 @@ export const activities: Activity[] = [
     duration: '3 hours',
     difficulty: 'Moderate',
     season: ['winter'],
-    description: 'Chase the northern lights on a thrilling snowmobile ride through the arctic wilderness. Includes warm drinks by a campfire under the aurora.',
+    description: "An evening snowmobile ride on forest and tundra trails, two people per snowmobile. The northern lights are possible but never promised.",
     groupSize: '2-12',
     highlights: ['Northern lights viewing', 'Campfire break', 'Warm gear provided'],
     featured: true,
@@ -320,7 +320,7 @@ export const activities: Activity[] = [
   {
     id: 'lev-husky-safari',
     title: 'Levi Husky Safari',
-    operator: 'Levi Husky Park',
+    operator: 'Polar Lights Tours', // [LV-LUOTTAMUS] GYG-tuotteen järjestäjä luettu 5.12.2026 (data/luottamus.ts)
     destination: 'Levi',
     destinationSlug: 'levi',
     category: 'Animal Experiences',
@@ -329,7 +329,7 @@ export const activities: Activity[] = [
     duration: '3 hours',
     difficulty: 'Easy',
     season: ['winter', 'spring'],
-    description: 'Mush your own husky team through the silent wilderness around Levi. 15 km trail through frozen forests with a break for campfire coffee.',
+    description: "About 15 km behind a husky team near Levi, two people per sled taking turns to drive. Afterwards you meet the dogs and warm up by the fire.",
     groupSize: '2-8',
     highlights: ['Drive your own sled', '15 km trail', 'Campfire break'],
   },
@@ -466,8 +466,8 @@ export const activities: Activity[] = [
   },
   {
     id: 'yll-aurora-hunt',
-    title: 'Northern Lights Hunt from Ylläs Fell',
-    operator: 'SnowFun Safaris',
+    title: "Northern Lights Photo Tour from Ylläs",
+    operator: 'Safartica', // [LV-LUOTTAMUS] GYG-tuotteen järjestäjä luettu 5.12.2026 (data/luottamus.ts)
     destination: 'Ylläs',
     destinationSlug: 'yllas',
     category: 'Northern Lights',
@@ -476,14 +476,14 @@ export const activities: Activity[] = [
     duration: '3 hours',
     difficulty: 'Easy',
     season: ['autumn', 'winter'],
-    description: 'Ylläs has one of the darkest, clearest night skies in Finland. Chase the aurora with expert guides who know the best viewpoints on and around the fell.',
+    description: "A bus takes you to several aurora spots around Ylläs while the guide photographs your group. The northern lights cannot be guaranteed.",
     groupSize: '4-12',
     highlights: ['Dark Sky area', 'Expert guides', 'Fell-top views'],
   },
   {
     id: 'yll-snowmobile',
     title: 'Snowmobile Safari Through Wilderness',
-    operator: 'SnowFun Safaris',
+    operator: 'Safartica', // [LV-LUOTTAMUS] GYG-tuotteen järjestäjä luettu 5.12.2026 (data/luottamus.ts)
     destination: 'Ylläs',
     destinationSlug: 'yllas',
     category: 'Adventure',
@@ -492,7 +492,7 @@ export const activities: Activity[] = [
     duration: '3 hours',
     difficulty: 'Moderate',
     season: ['winter'],
-    description: 'Ride through the pristine wilderness between Ylläs and Pallas fells. Routes pass through frozen marshes, boreal forests, and open fell landscapes.',
+    description: "A full day on remote snowmobile tracks around Ylläs: up hills, across rivers, past lakes and bogs, with a soup lunch in the forest.",
     groupSize: '2-8',
     highlights: ['Wilderness route', 'Fell landscapes', 'Warm gear included'],
   },
@@ -908,7 +908,7 @@ export const activities: Activity[] = [
   {
     id: 'ruk-husky',
     title: 'Ruka Husky Safari',
-    operator: 'Erä-Susi Huskies',
+    operator: 'Lammintupa', // [LV-LUOTTAMUS] GYG-tuotteen järjestäjä luettu 5.12.2026 (data/luottamus.ts)
     destination: 'Ruka',
     destinationSlug: 'ruka',
     category: 'Animal Experiences',
@@ -917,7 +917,7 @@ export const activities: Activity[] = [
     duration: '3 hours',
     difficulty: 'Easy',
     season: ['winter', 'spring'],
-    description: 'Mush your own team of Alaskan huskies through the Ruka forest. Visit the kennel and meet the dogs before your ride.',
+    description: "A 10 km husky ride at Ruka: drivers over 15 steer the sled, others ride along. Afterwards you meet your dog team and have campfire coffee and sausages.",
     groupSize: '2-8',
     highlights: ['Drive your own sled', 'Kennel visit', 'Forest trails'],
   },

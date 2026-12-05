@@ -11,6 +11,8 @@ import { useLang, useLocalePath } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
 import { localizeActivity, localizeDestination } from '../locales/data';
 import { getDestinationBySlug } from '../data/destinations';
+import TrustFacts from './TrustFacts';
+import { luottamusTieto } from '../data/luottamus';
 
 export default function ActivityCard({ activity: rawActivity, image }: { activity: Activity; image?: string }) {
   const lang = useLang();
@@ -86,11 +88,20 @@ export default function ActivityCard({ activity: rawActivity, image }: { activit
         <h3 className="font-body text-[17px] font-bold text-snow mb-2 group-hover:text-vibe-pink transition-colors leading-snug tracking-tight">
           {activity.title}
         </h3>
-        <p className="text-snow/80 text-sm leading-relaxed mb-4 line-clamp-2 flex-1 break-words">
+        <p className="text-snow/80 text-sm leading-relaxed mb-4 line-clamp-2 break-words">
           {activity.description}
         </p>
+        {/* Tila ja katkaisu erikseen (5.12.2026): flex-1 suoraan katkaistussa kappaleessa venytti sen korkeaksi, kun
+            rivin sisarkortti oli pidempi (kaksirivinen otsikko tai avattu faktapaneeli), ja kolmas rivi näkyi
+            katkaisupisteiden jälkeen ("Revontulia e… voida luvata."). Venyvä tyhjä tila pitää napit alareunassa. */}
+        <div className="flex-1" aria-hidden="true" />
 
-        {activity.highlights.length > 0 && (
+        {/* [LV-LUOTTAMUS] 5.12.2026: tarkistetulla kortilla korostussirujen tilalla faktapaneeli
+            (järjestäjän omalta sivulta luetut luvut, lähde ja lukupäivä). Sirut ovat toimituksen
+            tekstiä ilman lähdettä, joten niitä ei näytetä samassa kortissa tarkistettujen lukujen kanssa. */}
+        {luottamusTieto(rawActivity.id) ? (
+          <TrustFacts activityId={rawActivity.id} />
+        ) : activity.highlights.length > 0 && (
           <div className="flex flex-nowrap gap-1.5 mb-4 min-w-0">
             {activity.highlights.slice(0, 2).map((h) => (
               <span

@@ -240,6 +240,53 @@ export type SectionCopy = {
     termsLink: string;
     termsAfter: string;
     backHome: string;
+    /** Linkki menetelmäsivulle /how-we-compare (5.12.2026). */
+    methodLink: string;
+  };
+  /**
+   * [LV-LUOTTAMUS] 5.12.2026: faktapaneeli tarkistetuissa korteissa + menetelmäsivu /how-we-compare.
+   * Järjestäjä, lähde ja lukupäivä ovat kielettömiä (src/data/luottamus.ts); täällä vain teksti.
+   */
+  trust: {
+    /** Kortin avattavan paneelin otsikko. */
+    toggle: string;
+    operator: string;
+    price: string;
+    duration: string;
+    age: string;
+    group: string;
+    notFor: string;
+    /** Arvo, kun järjestäjä ei kerro tietoa omalla sivullaan. */
+    notStated: string;
+    /** Hintarivin arvo, kun hinnan lukupäivästä on yli 7 päivää. */
+    priceAged: string;
+    /** Lähderivi: {host} = järjestäjän sivu (linkki), {date} = lukupäivä. */
+    source: string;
+    /** Varausnapin hintaero: nappi avaa GetYourGuiden. */
+    bookingNote: string;
+    methodLink: string;
+    /** Retkikohtaiset arvot. null = järjestäjä ei kerro ⇒ näytetään notStated. */
+    facts: Record<string, { price: string; duration: string; age: string | null; group: string | null; notFor: string[] }>;
+    page: {
+      metaTitle: string;
+      metaDescription: string;
+      breadcrumb: string;
+      eyebrow: string;
+      h1: string;
+      lead: string;
+      /** Kysymys, lyhyt vastaus, 1–3 kappaletta. */
+      sections: { q: string; a: string; body: string[] }[];
+      correctionH2: string;
+      correctionA: string;
+      /** Ennen ja jälkeen sähköpostiosoitteen. */
+      correctionPre: string;
+      correctionPost: string;
+      /** Toinen kappale: alatunnisteen lomake. */
+      correctionForm: string;
+      checkedH2: string;
+      checkedLead: string;
+      backHome: string;
+    };
   };
   fishing: {
     metaTitle: string;

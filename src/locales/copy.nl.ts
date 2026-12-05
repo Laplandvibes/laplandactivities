@@ -484,7 +484,7 @@ const nl: SectionCopy = {
       "Zij bestaat als echt, boekbaar product van een met naam genoemde aanbieder, of als vrij toegankelijke plek zoals een nationaal park.",
       "Wij controleren seizoen, duur en wat is inbegrepen op de pagina van de aanbieder of GetYourGuide voordat wij haar opnemen.",
       "Wij tonen niets wat wij niet in eigen woorden kunnen beschrijven.",
-      "Prijzen staan hier niet omdat zij veranderen; de actuele prijs verschijnt vóór het boeken.",
+      "Toont een tour een prijs, dan hebben wij die op de eigen pagina van de aanbieder gelezen en tonen wij hem zeven dagen; daarna verwijzen wij u naar de actuele prijs.",
     ],
     earnH2: "Hoe wij geld verdienen",
     earnBody: "Wanneer u via een link op deze site boekt, betaalt de partner (GetYourGuide, Sembo, Trip.com of DiscoverCars) ons een commissie. U betaalt dezelfde prijs als op de site van de partner. Enkele partnerkaarten zijn betaalde plaatsingen en zijn als zodanig gemarkeerd. Commissie bepaalt nooit een aanbeveling: een activiteit die tegenvalt, wordt verwijderd.",
@@ -507,6 +507,147 @@ const nl: SectionCopy = {
     termsLink: "gebruiksvoorwaarden",
     termsAfter: ".",
     backHome: "Terug naar home",
+    methodLink: "Zo vergelijken wij tours",
+  },
+  trust: {
+    "toggle": "Feiten en voor wie niet geschikt",
+    "operator": "Aanbieder",
+    "price": "Prijs",
+    "duration": "Duur",
+    "age": "Leeftijd",
+    "group": "Groepsgrootte",
+    "notFor": "Niet geschikt voor",
+    "notStated": "niet vermeld",
+    "priceAged": "bekijk de actuele prijs op de pagina van de aanbieder",
+    "source": "Op {date} gelezen op {host}, de eigen site van de aanbieder.",
+    "bookingNote": "De boekingsknop opent GetYourGuide, waar de prijs kan afwijken.",
+    "methodLink": "Zo vergelijken wij",
+    "facts": {
+      "rov-aurora-snowmobile": {
+        "price": "€ 159 per volwassene (13–99 jaar) op alle data in december 2026",
+        "duration": "4–5 uur in totaal, waarvan ongeveer 2 uur op de sneeuwscooter",
+        "age": "Vanaf 6 jaar. Bestuurders moeten minstens 18 zijn en een autorijbewijs (rijbewijs B) hebben. Kinderen onder 15 zitten in een slee die de gids trekt; vanaf 15 jaar en minstens 140 cm lang rijden ze als passagier mee op de sneeuwscooter.",
+        "group": "Maximaal 8 gasten: 4 sneeuwscooters per gids, 2 personen per sneeuwscooter",
+        "notFor": [
+          "Kinderen onder 6 jaar",
+          "Zwangere reizigers en mensen met rug-, nek- of andere klachten aan het bewegingsapparaat",
+          "Zelf rijden zonder rijbewijs B of onder 18 jaar",
+          "Het noorderlicht zeker zien: de aanbieder garandeert het niet",
+          "Wie niet voor schade wil opdraaien: de bestuurder is aansprakelijk voor maximaal € 950 per sneeuwscooter (met de optionele afkoop van het eigen risico wordt dat € 0)"
+        ]
+      },
+      "lev-husky-safari": {
+        "price": "€ 336,92 per volwassene bij een gedeelde slee, € 417,99 als u alleen rijdt, € 231,63 per kind van 4–12 jaar (vertrek op 4 januari 2027, inclusief kosten)",
+        "duration": "Ongeveer 3 uur. Ophalen in en terugbrengen naar het centrum van Levi (Hissitie 11)",
+        "age": "Vanaf 4 jaar. Volwassenenprijs vanaf 13 jaar.",
+        "group": null,
+        "notFor": [
+          "Kinderen onder 4 jaar",
+          "Een eigen team voor de gedeelde prijs: twee personen delen een team en wisselen halverwege van bestuurder, en wie alleen rijdt, betaalt meer",
+          "Boeken op dezelfde dag: een boeking moet in de regel uiterlijk om 18.00 uur de dag ervoor gemaakt en bevestigd zijn"
+        ]
+      },
+      "ruk-husky": {
+        "price": "€ 170 per persoon (24–26 december 2026)",
+        "duration": "2 uur, waarvan ongeveer 1 uur op de slee",
+        "age": "Bestuurders moeten ouder dan 15 zijn; jongere kinderen rijden mee als passagier (kinderticket voor 1–14 jaar)",
+        "group": "4–10 personen",
+        "notFor": [
+          "Wie lichamelijk niet in staat is een hondenslee volgens de instructies te besturen en onder controle te houden",
+          "Zelf de slee besturen als u niet ouder bent dan 15",
+          "Een gegarandeerd vertrek: als er om 16.00 uur de dag ervoor in totaal minder dan 4 personen hebben geboekt, wordt de tocht geannuleerd en krijgt u uw geld terug",
+          "Wie geen winterkleding heeft: warme winterkleding is niet inbegrepen"
+        ]
+      },
+      "yll-snowmobile": {
+        "price": "Basisprijs € 259, 2 personen per sneeuwscooter; wie alleen rijdt, betaalt € 90 meer per persoon",
+        "duration": "6 uur, waarvan ongeveer 4–5 uur rijden",
+        "age": "Niet voor kinderen onder 13 jaar. Bestuurders moeten minstens 18 zijn en een rijbewijs B hebben. Passagiers van minstens 140 cm betalen de volwassenenprijs.",
+        "group": "Minstens 2 volwassenen die de volle prijs betalen; geen maximum vermeld",
+        "notFor": [
+          "Kinderen onder 13 jaar",
+          "Zwangere reizigers en mensen met een kwetsbaar bewegingsapparaat (de aanbieder raadt het niet aan)",
+          "Zelf rijden zonder rijbewijs B of onder 18 jaar",
+          "Wie niet voor schade wil opdraaien: maximaal € 990 per persoon per sneeuwscooter, of € 150 met een verzekering van € 20"
+        ]
+      },
+      "yll-aurora-hunt": {
+        "price": "Basisprijs € 119",
+        "duration": "4 uur, ongeveer 200 km met de bus",
+        "age": null,
+        "group": null,
+        "notFor": [
+          "Het noorderlicht zeker zien: de aanbieder kan het niet garanderen",
+          "Kleine kinderen, ter beoordeling van de ouders: u brengt tijd buiten door en de tocht eindigt laat"
+        ]
+      }
+    },
+    "page": {
+      "metaTitle": "Zo vergelijken wij tours in Lapland: bronnen en datums",
+      "metaDescription": "Elk gegeven bij een gecontroleerde tour komt van de site van de aanbieder zelf, met datum. Wat ‘niet vermeld’ betekent, hoe wij sorteren en hoe wij verdienen.",
+      "breadcrumb": "Zo vergelijken wij",
+      "eyebrow": "Methode",
+      "h1": "Zo vergelijken wij tours",
+      "lead": "Een gegeven dat niet te controleren is, is een gok. Bij gecontroleerde tours staat bij elk gegeven waar en wanneer wij het lazen.",
+      "sections": [
+        {
+          "q": "Waar komen de gegevens vandaan?",
+          "a": "Van de eigen website van de aanbieder, gelezen op de vermelde datum.",
+          "body": [
+            "Wij openen de tour achter de boekingsknop en kijken wie hem echt organiseert. Daarna lezen wij dezelfde tour op de eigen website van die aanbieder: prijs, duur, leeftijdsgrenzen, groepsgrootte en de voorwaarden die de aanbieder stelt.",
+            "De website en de datum staan naast de gegevens. Ontbrekende gegevens vullen wij niet aan vanuit boekingsplatforms, reviews of ons geheugen."
+          ]
+        },
+        {
+          "q": "Wat betekent ‘niet vermeld’?",
+          "a": "De aanbieder vermeldt het niet op de eigen pagina.",
+          "body": [
+            "Staat er op de pagina van de aanbieder geen groepsgrootte, dan staat er op de kaart ‘niet vermeld’. Wij gokken niet naar een gebruikelijk getal namens de aanbieder.",
+            "Is dat gegeven belangrijk voor u, vraag het dan aan de aanbieder voordat u boekt."
+          ]
+        },
+        {
+          "q": "Waarom verdwijnt de prijs soms?",
+          "a": "Wij tonen een prijs zeven dagen lang nadat wij hem hebben gelezen.",
+          "body": [
+            "Prijzen veranderen met het seizoen en de datum. Na zeven dagen verwijst de prijsregel naar de pagina van de aanbieder in plaats van een oud bedrag te tonen.",
+            "De boekingsknop opent GetYourGuide. De prijs daar kan afwijken van die op de eigen website van de aanbieder, en u betaalt de prijs op de boekingspagina."
+          ]
+        },
+        {
+          "q": "Hoe bepalen wij voor wie een tour niet geschikt is?",
+          "a": "Alleen op basis van de eigen voorwaarden van de aanbieder.",
+          "body": [
+            "Minimumleeftijden, rijbewijzen, zwangerschap, gezondheid en minimale groepsgroottes nemen wij over uit wat de aanbieder schrijft. Raadt de aanbieder iets alleen af, dan zeggen wij dat ook zo.",
+            "Wij voegen geen eigen beperkingen toe. Ontbreekt een voorwaarde, dan heeft de aanbieder die niet vermeld."
+          ]
+        },
+        {
+          "q": "Hoe komt de volgorde tot stand?",
+          "a": "Eerst op seizoen, dan door onze redactie. Nooit op basis van commissie.",
+          "body": [
+            "Op een bestemmingspagina staan de tours van het huidige seizoen bovenaan, en daarbinnen bepaalt onze redactie de volgorde.",
+            "Staat er op een bestemmingspagina een betaalde partnerkaart, dan is die als partner gemarkeerd en heeft die een vaste plek na de eerste tour. Commissie verschuift geen enkele tour omhoog of omlaag in de lijst."
+          ]
+        },
+        {
+          "q": "Hoe verdienen wij geld?",
+          "a": "Met commissie wanneer u via onze link boekt.",
+          "body": [
+            "Wanneer u via onze link boekt, betaalt GetYourGuide ons een commissie. U betaalt dezelfde prijs als op de eigen website van GetYourGuide.",
+            "De commissie verandert niets aan de gegevens die wij tonen of aan wat wij onder ‘Niet geschikt voor’ schrijven."
+          ]
+        }
+      ],
+      "correctionH2": "Klopt een gegeven over uw tour niet?",
+      "correctionA": "Laat het ons weten, dan controleren wij het aan de hand van uw eigen pagina.",
+      "correctionPre": "Stuur de naam van de tour, het juiste gegeven en een link naar uw pagina naar ",
+      "correctionPost": ". Wij lezen uw pagina opnieuw en werken de kaart bij met de nieuwe datum.",
+      "correctionForm": "U kunt ook het formulier ‘Een fout gezien?’ onderaan elke pagina gebruiken.",
+      "checkedH2": "Tours met gecontroleerde gegevens",
+      "checkedLead": "Deze kaarten tonen gegevens van de eigen pagina van de aanbieder, met datum. Andere kaarten bevatten onze redactionele beschrijving zonder bron per gegeven.",
+      "backHome": "Terug naar home"
+    }
   },
   bearKuusamo: {
     metaTitle: "Bear Kuusamo: ethisch beren kijken in Finland",

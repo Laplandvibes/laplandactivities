@@ -562,7 +562,7 @@ const fi: SectionCopy = {
       "Se on nimetyn järjestäjän oikea, varattava tuote tai ilmainen julkinen kohde, kuten kansallispuisto.",
       "Tarkistamme kauden, keston ja sisällön järjestäjän tai GetYourGuiden sivulta ennen listausta.",
       "Emme listaa mitään, mitä emme osaa kuvata omin sanoin.",
-      "Emme julkaise hintoja tässä, koska ne vaihtuvat; ajantasainen hinta näkyy ennen varausta.",
+      "Kun retkellä näkyy hinta, se on luettu järjestäjän omalta sivulta ja näkyy seitsemän päivää. Sen jälkeen ohjaamme ajantasaiseen hintaan.",
     ],
     earnH2: "Mistä saamme rahaa",
     earnBody: "Kun varaat tämän sivuston linkin kautta, kumppani (GetYourGuide, Sembo, Trip.com tai DiscoverCars) maksaa meille provision. Sinä maksat saman hinnan kuin kumppanin omalla sivulla. Muutama kumppanikortti on maksettu mainospaikka, ja ne on merkitty. Provisio ei koskaan ratkaise suositusta: pettymyksen tuottanut retki poistetaan.",
@@ -585,6 +585,147 @@ const fi: SectionCopy = {
     termsLink: "käyttöehdoista",
     termsAfter: ".",
     backHome: "Takaisin etusivulle",
+    methodLink: "Miten vertailemme retkiä",
+  },
+  trust: {
+    "toggle": "Faktat ja kenelle retki ei sovi",
+    "operator": "Järjestäjä",
+    "price": "Hinta",
+    "duration": "Kesto",
+    "age": "Ikäraja",
+    "group": "Ryhmäkoko",
+    "notFor": "Ei sovi",
+    "notStated": "ei kerrottu",
+    "priceAged": "katso ajantasainen hinta järjestäjän sivulta",
+    "source": "Luettu {date} järjestäjän omalta sivulta {host}.",
+    "bookingNote": "Varausnappi avaa GetYourGuiden, jossa hinta voi poiketa järjestäjän omasta hinnasta.",
+    "methodLink": "Miten vertailemme",
+    "facts": {
+      "rov-aurora-snowmobile": {
+        "price": "159 € aikuiselta (13–99 v) kaikkina joulukuun 2026 päivinä",
+        "duration": "4–5 tuntia, josta moottorikelkalla noin 2 tuntia",
+        "age": "6 vuotta. Kuljettajan on oltava vähintään 18-vuotias, ja hänellä on oltava henkilöauton ajokortti (B). Alle 15-vuotiaat istuvat oppaan vetämässä reessä, 15 vuotta täyttäneet ja vähintään 140 cm pitkät kelkan kyydissä.",
+        "group": "Enintään 8 asiakasta: 4 kelkkaa opasta kohden, 2 henkeä kelkassa",
+        "notFor": [
+          "Alle 6-vuotiaat",
+          "Raskaana olevat ja ne, joilla on selkä-, niska- tai muita tuki- ja liikuntaelinvaivoja",
+          "Kelkan ajaminen ilman henkilöauton ajokorttia (B) tai alle 18-vuotiaana",
+          "Varma revontulien näkeminen: järjestäjä ei lupaa niitä",
+          "Ne, jotka eivät halua vastata vahingoista: kuljettajan omavastuu on enintään 950 € kelkkaa kohden (vapaaehtoinen lisäturva laskee sen nollaan)"
+        ]
+      },
+      "lev-husky-safari": {
+        "price": "336,92 € aikuiselta jaetulla reellä, 417,99 € yksin ajaen, 231,63 € 4–12-vuotiaalta lapselta (lähtö 4.1.2027, maksut sisältyvät)",
+        "duration": "Noin 3 tuntia. Nouto Levin keskustasta (Hissitie 11) ja paluu samaan paikkaan",
+        "age": "4 vuotta. Aikuisen hinta 13-vuotiaasta alkaen.",
+        "group": null,
+        "notFor": [
+          "Alle 4-vuotiaat",
+          "Oma valjakko jaetun reen hinnalla: kaksi henkeä jakaa valjakon ja vaihtaa ohjastajaa puolivälissä, ja yksin ajaminen maksaa enemmän",
+          "Saman päivän varaus: varaus on yleensä tehtävä ja vahvistettava edellisenä päivänä klo 18.00 mennessä"
+        ]
+      },
+      "ruk-husky": {
+        "price": "170 € henkilöltä (24.–26.12.2026)",
+        "duration": "2 tuntia, josta reessä noin tunti",
+        "age": "Ohjastajan on oltava yli 15-vuotias, nuoremmat ovat kyydissä matkustajina (lapsilippu 1–14-vuotiaille)",
+        "group": "4–10 henkeä",
+        "notFor": [
+          "Ne, jotka eivät pysty fyysisesti ohjaamaan ja hallitsemaan koiravaljakkoa ohjeiden mukaan",
+          "Reen ohjastaminen, jos et ole yli 15-vuotias",
+          "Varma lähtö: jos edellisenä päivänä klo 16.00 mennessä varanneita on yhteensä alle 4, retki perutaan ja maksu palautetaan",
+          "Ne, joilla ei ole talvivaatteita: lämpimät talvivaatteet eivät sisälly hintaan"
+        ]
+      },
+      "yll-snowmobile": {
+        "price": "259 € perushinta, 2 henkeä kelkassa; yksin ajaminen maksaa 90 € enemmän henkilöltä",
+        "duration": "6 tuntia, josta ajoa noin 4–5 tuntia",
+        "age": "13 vuotta. Kuljettajan on oltava vähintään 18-vuotias, ja hänellä on oltava henkilöauton ajokortti (B). Vähintään 140 cm pitkä matkustaja maksaa aikuisen hinnan.",
+        "group": "Vähintään 2 täyttä hintaa maksavaa aikuista; enimmäismäärää ei kerrottu",
+        "notFor": [
+          "Alle 13-vuotiaat",
+          "Raskaana olevat ja ne, joiden tuki- ja liikuntaelimistö on hauras (järjestäjä ei suosittele)",
+          "Kelkan ajaminen ilman henkilöauton ajokorttia (B) tai alle 18-vuotiaana",
+          "Ne, jotka eivät halua vastata vahingoista: omavastuu on enintään 990 € henkilöä ja kelkkaa kohden, 20 euron vakuutuksella 150 €"
+        ]
+      },
+      "yll-aurora-hunt": {
+        "price": "119 € perushinta",
+        "duration": "4 tuntia, bussilla noin 200 km",
+        "age": null,
+        "group": null,
+        "notFor": [
+          "Varma revontulien näkeminen: järjestäjä ei voi luvata niitä",
+          "Pienet lapset vanhempien harkinnan mukaan: retkellä ollaan ulkona, ja se päättyy myöhään"
+        ]
+      }
+    },
+    "page": {
+      "metaTitle": "Miten vertailemme Lapin retkiä: lähteet ja lukupäivät",
+      "metaDescription": "Tarkistetun retken luvut on luettu järjestäjän omalta sivulta, ja lukupäivä näkyy. Mitä ”ei kerrottu” tarkoittaa, miten järjestys syntyy ja mistä saamme rahaa.",
+      "breadcrumb": "Miten vertailemme",
+      "eyebrow": "Menetelmä",
+      "h1": "Miten vertailemme retkiä",
+      "lead": "Luku, jota ei voi tarkistaa, on arvaus. Tarkistetuilla retkillä jokaisen luvun vieressä kerrotaan, mistä ja milloin se luettiin.",
+      "sections": [
+        {
+          "q": "Mistä luvut tulevat?",
+          "a": "Järjestäjän omalta sivulta, ja lukupäivä näkyy.",
+          "body": [
+            "Avaamme varausnapin takana olevan retken ja katsomme, kuka sen oikeasti järjestää. Sitten etsimme saman retken järjestäjän omalta sivulta ja luemme sieltä hinnan, keston, ikärajat, ryhmäkoon ja järjestäjän omat ehdot.",
+            "Sivuston osoite ja lukupäivä ovat lukujen vieressä. Emme täydennä puuttuvia tietoja varauspalveluista, arvosteluista emmekä muistista."
+          ]
+        },
+        {
+          "q": "Mitä ”ei kerrottu” tarkoittaa?",
+          "a": "Järjestäjä ei kerro asiaa omalla sivullaan.",
+          "body": [
+            "Jos järjestäjän sivulla ei ole ryhmäkokoa, kortissa lukee ”ei kerrottu”. Emme arvaa tyypillistä lukua järjestäjän puolesta.",
+            "Jos tieto on sinulle tärkeä, kysy sitä järjestäjältä ennen varausta."
+          ]
+        },
+        {
+          "q": "Miksi hinta joskus puuttuu?",
+          "a": "Näytämme hinnan seitsemän päivää lukupäivästä.",
+          "body": [
+            "Hinnat vaihtuvat kauden ja päivän mukaan. Seitsemän päivän jälkeen hintarivi ohjaa järjestäjän sivulle vanhan luvun sijaan.",
+            "Varausnappi avaa GetYourGuiden. Siellä hinta voi olla eri kuin järjestäjän omalla sivulla, ja maksat varaussivulla näkyvän hinnan."
+          ]
+        },
+        {
+          "q": "Miten päätämme, kenelle retki ei sovi?",
+          "a": "Vain järjestäjän omien ehtojen perusteella.",
+          "body": [
+            "Ikärajat, ajokortit, raskaus, terveys ja ryhmän vähimmäiskoko tulevat siitä, mitä järjestäjä kirjoittaa. Jos järjestäjä vain neuvoo välttämään jotakin, kerromme sen neuvona emmekä kieltona.",
+            "Emme lisää omia rajoituksia. Jos ehto puuttuu, järjestäjä ei ole kertonut sitä."
+          ]
+        },
+        {
+          "q": "Miten järjestys syntyy?",
+          "a": "Ensin kausi, sitten toimituksen valinta. Ei koskaan provision mukaan.",
+          "body": [
+            "Kohdesivulla meneillään olevan kauden retket ovat ensin, ja niiden järjestyksen valitsee toimitus.",
+            "Jos kohdesivulla on maksettu kumppanikortti, se on merkitty kumppaniksi, ja sillä on kiinteä paikka ensimmäisen retken jälkeen. Provisio ei siirrä yhtään retkeä listalla ylös eikä alas."
+          ]
+        },
+        {
+          "q": "Mistä saamme rahaa?",
+          "a": "Provisiosta, kun varaat linkkimme kautta.",
+          "body": [
+            "Kun varaat linkkimme kautta, GetYourGuide maksaa meille provision. Sinä maksat saman hinnan kuin GetYourGuiden omalla sivulla.",
+            "Provisio ei muuta näyttämiämme lukuja eikä sitä, mitä kirjoitamme kohtaan ”Ei sovi”."
+          ]
+        }
+      ],
+      "correctionH2": "Onko retkesi tiedoissa virhe?",
+      "correctionA": "Kerro meille, niin tarkistamme sen omalta sivultasi.",
+      "correctionPre": "Lähetä retken nimi, oikea tieto ja linkki sivullesi osoitteeseen ",
+      "correctionPost": ". Luemme sivusi uudelleen ja päivitämme kortin uudella lukupäivällä.",
+      "correctionForm": "Voit käyttää myös jokaisen sivun alalaidan ”Huomasitko virheen?” -lomaketta.",
+      "checkedH2": "Retket, joiden tiedot on tarkistettu",
+      "checkedLead": "Näissä korteissa luvut on luettu järjestäjän omalta sivulta, ja lukupäivä näkyy. Muissa korteissa on toimituksen kuvaus ilman lukukohtaista lähdettä.",
+      "backHome": "Takaisin etusivulle"
+    }
   },
   bearKuusamo: {
     metaTitle: "Bear Kuusamo: eettistä karhunkatselua Lapin rajalla",

@@ -131,7 +131,7 @@ const d: LangData = {
   "activities": {
     "rov-aurora-snowmobile": {
       "title": "Safari en motonieve bajo la aurora boreal",
-      "description": "Persiga la aurora boreal durante una emocionante salida en motonieve por la naturaleza ártica. Pausa con bebidas calientes junto a una hoguera bajo la aurora.",
+      "description": "Una salida nocturna en motonieve por senderos de bosque y tundra, dos personas por motonieve. La aurora boreal es posible, pero nunca se promete.",
       "highlights": [
         "Avistamiento de auroras",
         "Pausa en la hoguera",
@@ -347,7 +347,7 @@ const d: LangData = {
     },
     "lev-husky-safari": {
       "title": "Safari de huskies de Levi",
-      "description": "Conduzca su propia jauría de huskies a través de la naturaleza silenciosa que rodea Levi. Recorrido de 15 km entre bosques helados con pausa para café en la hoguera.",
+      "description": "Unos 15 km detrás de una jauría de huskies cerca de Levi, dos personas por trineo turnándose para conducir. Al final conoce a los perros y entra en calor junto al fuego.",
       "highlights": [
         "Conduzca su propio trineo",
         "Recorrido de 15 km",
@@ -454,8 +454,8 @@ const d: LangData = {
       "category": "Deportes de invierno"
     },
     "yll-aurora-hunt": {
-      "title": "Caza de auroras desde el fjell Ylläs",
-      "description": "Ylläs tiene uno de los cielos nocturnos más oscuros y despejados de Finlandia. Persiga la aurora con guías expertos que conocen los mejores puntos de observación sobre el fjell y sus alrededores.",
+      "title": "Tour fotográfico de auroras boreales desde Ylläs",
+      "description": "Un autobús lo lleva a varios puntos de observación de auroras alrededor de Ylläs mientras el guía fotografía a su grupo. La aurora boreal no se puede garantizar.",
       "highlights": [
         "Zona Dark Sky",
         "Guías expertos",
@@ -467,7 +467,7 @@ const d: LangData = {
     },
     "yll-snowmobile": {
       "title": "Safari en motonieve por la naturaleza salvaje",
-      "description": "Cabalgue por la naturaleza virgen entre los fjells Ylläs y Pallas. Los recorridos atraviesan turberas heladas, bosques boreales y paisajes abiertos de fjell.",
+      "description": "Un día completo por pistas remotas de motonieve alrededor de Ylläs: subiendo colinas, cruzando ríos, pasando junto a lagos y turberas, con almuerzo de sopa en el bosque.",
       "highlights": [
         "Recorrido salvaje",
         "Paisajes de fjell",
@@ -779,7 +779,7 @@ const d: LangData = {
     },
     "ruk-husky": {
       "title": "Safari de huskies de Ruka",
-      "description": "Conduzca su propia jauría de huskies de Alaska a través del bosque de Ruka. Visite el criadero y conozca a los perros antes de la salida.",
+      "description": "Un paseo de 10 km con huskies en Ruka: quienes tienen más de 15 años conducen el trineo y los demás van como pasajeros. Después conoce a su jauría, y junto al fuego hay café hervido y salchichas.",
       "highlights": [
         "Conduzca su propio trineo",
         "Visita al criadero",

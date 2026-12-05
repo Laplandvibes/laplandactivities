@@ -305,7 +305,7 @@ const sv: SectionCopy = {
       "Den finns som en riktig, bokningsbar produkt hos en namngiven arrangör eller som en fri plats, till exempel en nationalpark.",
       "Vi kontrollerar säsong, längd och vad som ingår mot arrangörens eller GetYourGuides sida innan vi listar den.",
       "Vi listar inget som vi inte kan beskriva med egna ord.",
-      "Priser trycks inte här eftersom de ändras; det aktuella priset visas innan du bokar.",
+      "När en tur visar ett pris har vi läst det på arrangörens egen sida, och vi visar det i sju dagar; därefter hänvisar vi dig till det aktuella priset.",
     ],
     earnH2: "Så tjänar vi pengar",
     earnBody: "När du bokar via en länk på sajten betalar partnern (GetYourGuide, Sembo, Trip.com eller DiscoverCars) oss en provision. Du betalar samma pris som på partnerns egen sida. Några partnerkort är betalda placeringar och är märkta som sådana. Provisionen avgör aldrig vad vi rekommenderar: en aktivitet som gör besviken tas bort.",
@@ -328,6 +328,147 @@ const sv: SectionCopy = {
     termsLink: "användarvillkor",
     termsAfter: ".",
     backHome: "Tillbaka till startsidan",
+    methodLink: "Så jämför vi turer",
+  },
+  trust: {
+    "toggle": "Fakta och vem den inte passar",
+    "operator": "Arrangör",
+    "price": "Pris",
+    "duration": "Längd",
+    "age": "Ålder",
+    "group": "Gruppstorlek",
+    "notFor": "Passar inte för",
+    "notStated": "anges inte",
+    "priceAged": "se aktuellt pris på arrangörens sida",
+    "source": "Läst på arrangörens egen sida {host} den {date}.",
+    "bookingNote": "Bokningsknappen öppnar GetYourGuide, där priset kan vara ett annat.",
+    "methodLink": "Så jämför vi",
+    "facts": {
+      "rov-aurora-snowmobile": {
+        "price": "159 € per vuxen (13–99 år) på alla datum i december 2026",
+        "duration": "4–5 timmar totalt, varav cirka 2 timmar på snöskotern",
+        "age": "Från 6 år. Föraren måste vara minst 18 år och ha körkort för bil (behörighet B). Barn under 15 åker i en släde som guiden drar; från 15 år och minst 140 cm långa åker de med som passagerare på snöskotern.",
+        "group": "Högst 8 gäster: 4 snöskotrar per guide, 2 personer per snöskoter",
+        "notFor": [
+          "Barn under 6 år",
+          "Gravida och personer med besvär i rygg, nacke eller andra delar av rörelseapparaten",
+          "Att köra utan körkort med behörighet B eller om du är under 18 år",
+          "Att säkert få se norrsken: arrangören garanterar det inte",
+          "Den som inte vill stå för skador: föraren ansvarar för upp till 950 € per snöskoter (en frivillig självriskeliminering sänker det till 0 €)"
+        ]
+      },
+      "lev-husky-safari": {
+        "price": "336,92 € per vuxen som delar släde, 417,99 € om du kör ensam, 231,63 € per barn 4–12 år (avgång 4 januari 2027, avgifter ingår)",
+        "duration": "Cirka 3 timmar. Upphämtning och avlämning i Levi centrum (Hissitie 11)",
+        "age": "Från 4 år. Vuxenpris från 13 år.",
+        "group": null,
+        "notFor": [
+          "Barn under 4 år",
+          "Eget spann till det delade priset: två personer delar ett spann och byter förare halvvägs, och att köra ensam kostar mer",
+          "Bokning samma dag: bokningen ska i regel göras och bekräftas senast kl. 18.00 dagen innan"
+        ]
+      },
+      "ruk-husky": {
+        "price": "170 € per person (24–26 december 2026)",
+        "duration": "2 timmar, varav cirka 1 timme i släden",
+        "age": "Föraren måste vara över 15 år; yngre barn åker med som passagerare (barnbiljett för 1–14 år)",
+        "group": "4–10 personer",
+        "notFor": [
+          "Den som fysiskt inte klarar att styra och kontrollera en hundsläde enligt instruktionerna",
+          "Att köra släden om du inte är över 15 år",
+          "En garanterad avgång: om färre än 4 personer totalt har bokat senast kl. 16.00 dagen innan ställs turen in och du får tillbaka dina pengar",
+          "Den som saknar vinterkläder: varma vinterkläder ingår inte"
+        ]
+      },
+      "yll-snowmobile": {
+        "price": "Grundpris 259 €, 2 personer per snöskoter; att köra ensam kostar 90 € mer per person",
+        "duration": "6 timmar, varav cirka 4–5 timmars körning",
+        "age": "Inte för barn under 13 år. Föraren måste vara minst 18 år och ha körkort för bil (behörighet B). Passagerare som är minst 140 cm långa betalar vuxenpris.",
+        "group": "Minst 2 vuxna som betalar fullt pris; inget maxantal anges",
+        "notFor": [
+          "Barn under 13 år",
+          "Gravida och personer med skör rörelseapparat (arrangören rekommenderar det inte)",
+          "Att köra utan körkort med behörighet B eller om du är under 18 år",
+          "Den som inte vill stå för skador: upp till 990 € per person och snöskoter, eller 150 € med en försäkring för 20 €"
+        ]
+      },
+      "yll-aurora-hunt": {
+        "price": "Grundpris 119 €",
+        "duration": "4 timmar, cirka 200 km med buss",
+        "age": null,
+        "group": null,
+        "notFor": [
+          "Att säkert få se norrsken: arrangören kan inte garantera det",
+          "Små barn, enligt föräldrarnas bedömning: turen innebär tid utomhus och slutar sent"
+        ]
+      }
+    },
+    "page": {
+      "metaTitle": "Så jämför vi turer i Lappland: källor och datum",
+      "metaDescription": "Varje uppgift om en kontrollerad tur kommer från arrangörens egen sida, med läsdatum. Vad ”anges inte” betyder, hur ordningen bestäms och hur vi tjänar pengar.",
+      "breadcrumb": "Så jämför vi",
+      "eyebrow": "Metod",
+      "h1": "Så jämför vi turer",
+      "lead": "En uppgift som inte går att kontrollera är en gissning. På kontrollerade turer visar varje uppgift var och när vi läste den.",
+      "sections": [
+        {
+          "q": "Var kommer uppgifterna ifrån?",
+          "a": "Från arrangörens egen webbplats, lästa det datum som visas.",
+          "body": [
+            "Vi öppnar turen bakom bokningsknappen och kontrollerar vem som faktiskt arrangerar den. Sedan läser vi samma tur på arrangörens egen webbplats: pris, längd, åldersgränser, gruppstorlek och de villkor arrangören ställer.",
+            "Webbplatsen och datumet står bredvid uppgifterna. Vi fyller inte i luckor med uppgifter från bokningsplattformar, recensioner eller minnet."
+          ]
+        },
+        {
+          "q": "Vad betyder ”anges inte”?",
+          "a": "Arrangören anger det inte på sin egen sida.",
+          "body": [
+            "Om arrangörens sida inte anger någon gruppstorlek står det ”anges inte” på kortet. Vi gissar inte fram en typisk siffra åt arrangören.",
+            "Om uppgiften är viktig för dig, fråga arrangören innan du bokar."
+          ]
+        },
+        {
+          "q": "Varför försvinner priset ibland?",
+          "a": "Vi visar ett pris i sju dagar efter att vi har läst det.",
+          "body": [
+            "Priser ändras med säsong och datum. Efter sju dagar hänvisar prisraden till arrangörens sida i stället för att visa en gammal siffra.",
+            "Bokningsknappen öppnar GetYourGuide. Priset där kan skilja sig från det på arrangörens egen webbplats, och det är priset på bokningssidan du betalar."
+          ]
+        },
+        {
+          "q": "Hur avgör vi vem en tur inte passar för?",
+          "a": "Bara utifrån arrangörens egna villkor.",
+          "body": [
+            "Åldersgränser, körkort, graviditet, hälsa och minsta gruppstorlek hämtar vi från det arrangören skriver. Om arrangören bara avråder från något skriver vi just det.",
+            "Vi lägger inte till egna begränsningar. Om ett villkor saknas har arrangören inte angett det."
+          ]
+        },
+        {
+          "q": "Hur bestäms ordningen?",
+          "a": "Först efter säsong, sedan av vår redaktion. Aldrig efter provision.",
+          "body": [
+            "På sidan för ett resmål kommer turerna för den aktuella säsongen först, och inom dem väljer vår redaktion ordningen.",
+            "Om sidan för ett resmål har ett betalt partnerkort är det märkt som partner och har en fast plats efter den första turen. Provisionen flyttar ingen tur uppåt eller nedåt i listan."
+          ]
+        },
+        {
+          "q": "Hur tjänar vi pengar?",
+          "a": "På provision när du bokar via vår länk.",
+          "body": [
+            "När du bokar via vår länk betalar GetYourGuide oss en provision. Du betalar samma pris som på GetYourGuides egen webbplats.",
+            "Provisionen ändrar varken uppgifterna vi visar eller vad vi skriver under ”Passar inte för”."
+          ]
+        }
+      ],
+      "correctionH2": "Är en uppgift om din tur fel?",
+      "correctionA": "Säg till, så kontrollerar vi den mot din egen sida.",
+      "correctionPre": "Skicka turens namn, den rätta uppgiften och en länk till din sida till ",
+      "correctionPost": ". Vi läser din sida igen och uppdaterar kortet med det nya läsdatumet.",
+      "correctionForm": "Du kan också använda formuläret ”Hittade du ett fel?” längst ned på varje sida.",
+      "checkedH2": "Turer med kontrollerade uppgifter",
+      "checkedLead": "De här korten visar uppgifter som vi läst på arrangörens egen sida, med datum. Övriga kort har vår redaktionella beskrivning utan källa för varje enskild uppgift.",
+      "backHome": "Tillbaka till startsidan"
+    }
   },
   fishing: {
     chooser: { kicker: 'Välj ditt sätt', ice: 'Pimpelfiske', iceSub: 'Gratis, inget tillstånd. Isborr, kort spö och en frusen sjö.', rivers: 'Lax- och harrälvar', riversSub: 'Tillstånd krävs. Torne älv öppen, Tana stängd 2026.', norway: 'Hav och kungskrabba', norwaySub: 'På norska sidan: havsfiske är fritt, kungskrabba bara med guide.' },

@@ -11,6 +11,7 @@ const DestinationPage = lazy(() => import('./pages/DestinationPage'))
 const CategoriesIndex = lazy(() => import('./pages/CategoriesIndex'))
 const CategoryPage = lazy(() => import('./pages/CategoryPage'))
 const AboutPage = lazy(() => import('./pages/AboutPage'))
+const HowWeComparePage = lazy(() => import('./pages/HowWeComparePage'))
 const FishingPage = lazy(() => import('./pages/FishingPage'))
 const BearKuusamoPage = lazy(() => import('./pages/BearKuusamoPage'))
 const NotFound = lazy(() => import('./pages/NotFound'))
@@ -119,8 +120,11 @@ export default function App() {
           <Route path="/fi/categories/:slug" element={<CategoryPage />} />
           <Route path="/de/categories/:slug" element={<CategoryPage />} />
           <Route path="/about" element={<AboutPage />} />
+          <Route path="/how-we-compare" element={<HowWeComparePage />} />
           <Route path="/fi/about" element={<AboutPage />} />
+          <Route path="/fi/how-we-compare" element={<HowWeComparePage />} />
           <Route path="/de/about" element={<AboutPage />} />
+          <Route path="/de/how-we-compare" element={<HowWeComparePage />} />
           <Route path="/fishing" element={<FishingPage />} />
           <Route path="/fi/fishing" element={<FishingPage />} />
           <Route path="/de/fishing" element={<FishingPage />} />
@@ -142,6 +146,7 @@ export default function App() {
           <Route path="/ja/categories" element={<CategoriesIndex />} />
           <Route path="/ja/categories/:slug" element={<CategoryPage />} />
           <Route path="/ja/about" element={<AboutPage />} />
+          <Route path="/ja/how-we-compare" element={<HowWeComparePage />} />
           <Route path="/ja/fishing" element={<FishingPage />} />
           <Route path="/ja/bear-kuusamo" element={<BearKuusamoPage />} />
           <Route path="/ja/privacy" element={<Privacy />} />
@@ -153,6 +158,7 @@ export default function App() {
           <Route path="/es/categories" element={<CategoriesIndex />} />
           <Route path="/es/categories/:slug" element={<CategoryPage />} />
           <Route path="/es/about" element={<AboutPage />} />
+          <Route path="/es/how-we-compare" element={<HowWeComparePage />} />
           <Route path="/es/fishing" element={<FishingPage />} />
           <Route path="/es/bear-kuusamo" element={<BearKuusamoPage />} />
           <Route path="/es/privacy" element={<Privacy />} />
@@ -164,6 +170,7 @@ export default function App() {
           <Route path="/br/categories" element={<CategoriesIndex />} />
           <Route path="/br/categories/:slug" element={<CategoryPage />} />
           <Route path="/br/about" element={<AboutPage />} />
+          <Route path="/br/how-we-compare" element={<HowWeComparePage />} />
           <Route path="/br/fishing" element={<FishingPage />} />
           <Route path="/br/bear-kuusamo" element={<BearKuusamoPage />} />
           <Route path="/br/privacy" element={<Privacy />} />
@@ -175,6 +182,7 @@ export default function App() {
           <Route path="/cn/categories" element={<CategoriesIndex />} />
           <Route path="/cn/categories/:slug" element={<CategoryPage />} />
           <Route path="/cn/about" element={<AboutPage />} />
+          <Route path="/cn/how-we-compare" element={<HowWeComparePage />} />
           <Route path="/cn/fishing" element={<FishingPage />} />
           <Route path="/cn/bear-kuusamo" element={<BearKuusamoPage />} />
           <Route path="/cn/privacy" element={<Privacy />} />
@@ -186,6 +194,7 @@ export default function App() {
           <Route path="/kr/categories" element={<CategoriesIndex />} />
           <Route path="/kr/categories/:slug" element={<CategoryPage />} />
           <Route path="/kr/about" element={<AboutPage />} />
+          <Route path="/kr/how-we-compare" element={<HowWeComparePage />} />
           <Route path="/kr/fishing" element={<FishingPage />} />
           <Route path="/kr/bear-kuusamo" element={<BearKuusamoPage />} />
           <Route path="/kr/privacy" element={<Privacy />} />
@@ -197,6 +206,7 @@ export default function App() {
           <Route path="/fr/categories" element={<CategoriesIndex />} />
           <Route path="/fr/categories/:slug" element={<CategoryPage />} />
           <Route path="/fr/about" element={<AboutPage />} />
+          <Route path="/fr/how-we-compare" element={<HowWeComparePage />} />
           <Route path="/fr/fishing" element={<FishingPage />} />
           <Route path="/fr/bear-kuusamo" element={<BearKuusamoPage />} />
           <Route path="/fr/privacy" element={<Privacy />} />
@@ -208,6 +218,7 @@ export default function App() {
           <Route path="/it/categories" element={<CategoriesIndex />} />
           <Route path="/it/categories/:slug" element={<CategoryPage />} />
           <Route path="/it/about" element={<AboutPage />} />
+          <Route path="/it/how-we-compare" element={<HowWeComparePage />} />
           <Route path="/it/fishing" element={<FishingPage />} />
           <Route path="/it/bear-kuusamo" element={<BearKuusamoPage />} />
           <Route path="/it/privacy" element={<Privacy />} />
@@ -219,6 +230,7 @@ export default function App() {
           <Route path="/nl/categories" element={<CategoriesIndex />} />
           <Route path="/nl/categories/:slug" element={<CategoryPage />} />
           <Route path="/nl/about" element={<AboutPage />} />
+          <Route path="/nl/how-we-compare" element={<HowWeComparePage />} />
           <Route path="/nl/fishing" element={<FishingPage />} />
           <Route path="/nl/bear-kuusamo" element={<BearKuusamoPage />} />
           <Route path="/nl/privacy" element={<Privacy />} />
@@ -230,6 +242,7 @@ export default function App() {
           <Route path="/sv/categories" element={<CategoriesIndex />} />
           <Route path="/sv/categories/:slug" element={<CategoryPage />} />
           <Route path="/sv/about" element={<AboutPage />} />
+          <Route path="/sv/how-we-compare" element={<HowWeComparePage />} />
           <Route path="/sv/fishing" element={<FishingPage />} />
           <Route path="/sv/bear-kuusamo" element={<BearKuusamoPage />} />
           <Route path="/sv/privacy" element={<Privacy />} />

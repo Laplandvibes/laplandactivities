@@ -484,7 +484,7 @@ const it: SectionCopy = {
       "Esiste come prodotto reale e prenotabile di un operatore con nome e cognome, oppure come luogo pubblico gratuito, per esempio un parco nazionale.",
       "Prima di pubblicarla verifichiamo stagione, durata e cosa è incluso sulla pagina dell'operatore o di GetYourGuide.",
       "Non pubblichiamo nulla che non sappiamo descrivere con parole nostre.",
-      "I prezzi non sono riportati perché cambiano; il prezzo aggiornato compare prima della prenotazione.",
+      "Quando un'escursione mostra un prezzo, l'abbiamo letto sulla pagina dell'operatore e lo mostriamo per sette giorni; dopo La rimandiamo al prezzo aggiornato.",
     ],
     earnH2: "Come guadagniamo",
     earnBody: "Quando Lei prenota tramite un link di questo sito, il partner (GetYourGuide, Sembo, Trip.com o DiscoverCars) ci riconosce una commissione. Lei paga lo stesso prezzo del sito del partner. Alcune schede partner sono spazi a pagamento e sono segnalate come tali. La commissione non decide mai una raccomandazione: un'attività che delude viene rimossa.",
@@ -507,6 +507,147 @@ const it: SectionCopy = {
     termsLink: "termini di utilizzo",
     termsAfter: ".",
     backHome: "Torna alla home",
+    methodLink: "Come confrontiamo le escursioni",
+  },
+  trust: {
+    "toggle": "Dati chiave e a chi non è adatto",
+    "operator": "Operatore",
+    "price": "Prezzo",
+    "duration": "Durata",
+    "age": "Età",
+    "group": "Dimensione del gruppo",
+    "notFor": "Non adatto a",
+    "notStated": "non indicato",
+    "priceAged": "verifichi il prezzo aggiornato sulla pagina dell'operatore",
+    "source": "Dati rilevati sulla pagina dell'operatore, {host}, il {date}.",
+    "bookingNote": "Il pulsante di prenotazione apre GetYourGuide, dove il prezzo può essere diverso.",
+    "methodLink": "Come confrontiamo",
+    "facts": {
+      "rov-aurora-snowmobile": {
+        "price": "159 € per adulto (13–99 anni) in tutte le date di dicembre 2026",
+        "duration": "4–5 ore in tutto, di cui circa 2 ore in motoslitta",
+        "age": "Dai 6 anni. Per guidare servono almeno 18 anni e la patente B (auto). Sotto i 15 anni si viaggia su una slitta trainata dalla guida; dai 15 anni e con almeno 140 cm di altezza, sulla motoslitta come passeggeri.",
+        "group": "Fino a 8 partecipanti: 4 motoslitte per guida, 2 persone per motoslitta",
+        "notFor": [
+          "Bambini sotto i 6 anni",
+          "Donne in gravidanza o chi ha problemi alla schiena, al collo o altri disturbi muscoloscheletrici",
+          "Guidare senza patente B o prima dei 18 anni",
+          "Vedere di sicuro l'aurora boreale: l'operatore non la garantisce",
+          "Chi non vuole rispondere dei danni: chi guida ne risponde fino a 950 € per motoslitta (0 € con l'azzeramento franchigia facoltativo)"
+        ]
+      },
+      "lev-husky-safari": {
+        "price": "336,92 € per adulto in slitta condivisa, 417,99 € guidando da soli, 231,63 € per bambino di 4–12 anni (partenza del 4 gennaio 2027, spese incluse)",
+        "duration": "Circa 3 ore. Prelievo e rientro nel centro di Levi (Hissitie 11)",
+        "age": "Dai 4 anni. Prezzo adulti dai 13 anni.",
+        "group": null,
+        "notFor": [
+          "Bambini sotto i 4 anni",
+          "Una muta tutta per sé al prezzo condiviso: due persone condividono la muta e si danno il cambio alla guida a metà percorso, e guidare da soli costa di più",
+          "Prenotare in giornata: di norma le prenotazioni vanno fatte e confermate entro le 18:00 del giorno prima"
+        ]
+      },
+      "ruk-husky": {
+        "price": "170 € a persona (dal 24 al 26 dicembre 2026)",
+        "duration": "2 ore, di cui circa 1 ora in slitta",
+        "age": "Per guidare la slitta bisogna avere più di 15 anni; i più piccoli viaggiano come passeggeri (biglietto bambini 1–14 anni)",
+        "group": "4–10 persone",
+        "notFor": [
+          "Chi non è fisicamente in grado di guidare e controllare una slitta trainata dai cani secondo le istruzioni",
+          "Guidare la slitta se non ha più di 15 anni",
+          "Avere la partenza garantita: se entro le 16:00 del giorno prima hanno prenotato meno di 4 persone in tutto, l'uscita viene annullata e Le viene rimborsato l'importo",
+          "Chi non ha abbigliamento invernale: i vestiti caldi non sono inclusi"
+        ]
+      },
+      "yll-snowmobile": {
+        "price": "Prezzo base 259 €, 2 persone per motoslitta; guidare da soli costa 90 € in più a persona",
+        "duration": "6 ore, di cui circa 4–5 ore di guida",
+        "age": "Non adatto ai bambini sotto i 13 anni. Per guidare servono almeno 18 anni e la patente B. I passeggeri alti almeno 140 cm pagano il prezzo adulti.",
+        "group": "Almeno 2 adulti a tariffa intera; massimo non indicato",
+        "notFor": [
+          "Bambini sotto i 13 anni",
+          "Donne in gravidanza o chi ha un apparato muscoloscheletrico fragile (l'operatore lo sconsiglia)",
+          "Guidare senza patente B o prima dei 18 anni",
+          "Chi non vuole rispondere dei danni: fino a 990 € a persona per motoslitta, oppure 150 € con un'assicurazione da 20 €"
+        ]
+      },
+      "yll-aurora-hunt": {
+        "price": "Prezzo base 119 €",
+        "duration": "4 ore, circa 200 km in autobus",
+        "age": null,
+        "group": null,
+        "notFor": [
+          "Vedere di sicuro l'aurora boreale: l'operatore non può garantirla",
+          "Bambini piccoli, a giudizio dei genitori: si sta all'aperto e si rientra tardi"
+        ]
+      }
+    },
+    "page": {
+      "metaTitle": "Come confrontiamo le escursioni in Lapponia: fonti e date",
+      "metaDescription": "Ogni dato verificato viene dalla pagina dell'operatore, con la data di lettura. Cosa significa «non indicato», come nasce l'ordine e come guadagniamo.",
+      "breadcrumb": "Come confrontiamo",
+      "eyebrow": "Metodo",
+      "h1": "Come confrontiamo le escursioni",
+      "lead": "Un dato che non si può verificare è una supposizione. Nelle escursioni verificate, ogni dato indica dove e quando l'abbiamo letto.",
+      "sections": [
+        {
+          "q": "Da dove vengono i dati?",
+          "a": "Dal sito dell'operatore stesso, consultato nella data indicata.",
+          "body": [
+            "Apriamo l'escursione a cui rimanda il pulsante di prenotazione e verifichiamo chi la organizza davvero. Poi consultiamo la stessa escursione sul sito di quell'operatore: prezzo, durata, limiti di età, dimensione del gruppo e le condizioni che stabilisce.",
+            "Il sito e la data compaiono accanto ai dati. Non colmiamo le lacune con piattaforme di prenotazione, recensioni o ricordi."
+          ]
+        },
+        {
+          "q": "Cosa significa «non indicato»?",
+          "a": "L'operatore non lo dice sulla propria pagina.",
+          "body": [
+            "Se la pagina dell'operatore non indica la dimensione del gruppo, la scheda riporta «non indicato». Non tiriamo a indovinare un numero tipico al suo posto.",
+            "Se per Lei il dettaglio è importante, lo chieda all'operatore prima di prenotare."
+          ]
+        },
+        {
+          "q": "Perché a volte il prezzo scompare?",
+          "a": "Mostriamo un prezzo per sette giorni dopo averlo letto.",
+          "body": [
+            "I prezzi cambiano con la stagione e la data. Dopo sette giorni la riga del prezzo La rimanda alla pagina dell'operatore invece di mostrare un dato vecchio.",
+            "Il pulsante di prenotazione apre GetYourGuide. Lì il prezzo può essere diverso da quello del sito dell'operatore, e quello che paga è il prezzo della pagina di prenotazione."
+          ]
+        },
+        {
+          "q": "Come decidiamo a chi non è adatta un'escursione?",
+          "a": "Solo in base alle condizioni dell'operatore.",
+          "body": [
+            "Età minime, patenti, gravidanza, salute e numero minimo di partecipanti vengono da ciò che scrive l'operatore. Se si limita a sconsigliare qualcosa, lo diciamo.",
+            "Non aggiungiamo limiti nostri. Se una condizione manca, l'operatore non l'ha indicata."
+          ]
+        },
+        {
+          "q": "Come si decide l'ordine?",
+          "a": "Prima la stagione, poi la nostra redazione. Mai la commissione.",
+          "body": [
+            "In una pagina di destinazione le escursioni della stagione in corso vengono per prime, e al loro interno l'ordine è una scelta della nostra redazione.",
+            "Se in una pagina di destinazione c'è la scheda di un partner a pagamento, è segnalata come partner e ha un posto fisso dopo la prima escursione. La commissione non sposta nessuna escursione in alto o in basso nell'elenco."
+          ]
+        },
+        {
+          "q": "Come guadagniamo?",
+          "a": "Con una commissione quando prenota tramite il nostro link.",
+          "body": [
+            "Quando Lei prenota tramite il nostro link, GetYourGuide ci riconosce una commissione. Lei paga lo stesso prezzo del sito di GetYourGuide.",
+            "La commissione non cambia i dati che mostriamo né ciò che scriviamo alla voce «Non adatto a»."
+          ]
+        }
+      ],
+      "correctionH2": "Un dato della Sua escursione è sbagliato?",
+      "correctionA": "Ce lo segnali e lo verificheremo sulla Sua pagina.",
+      "correctionPre": "Invii il nome dell'escursione, il dato corretto e un link alla Sua pagina a ",
+      "correctionPost": ". Rileggiamo la Sua pagina e aggiorniamo la scheda con la nuova data di lettura.",
+      "correctionForm": "Può usare anche il modulo «Notato un errore?» in fondo a ogni pagina.",
+      "checkedH2": "Escursioni con dati verificati",
+      "checkedLead": "Queste schede mostrano dati letti sulla pagina dell'operatore, con la data. Le altre schede riportano la nostra descrizione redazionale, senza una fonte per ogni dato.",
+      "backHome": "Torna alla home"
+    }
   },
   bearKuusamo: {
     metaTitle: "Bear Kuusamo: osservazione degli orsi in Finlandia",
