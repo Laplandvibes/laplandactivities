@@ -2,3 +2,8 @@
 https://laplandactivities.online/* https://laplandactivities.fi/:splat 301
 https://www.laplandactivities.online/* https://laplandactivities.fi/:splat 301
 https://www.laplandactivities.fi/* https://laplandactivities.fi/:splat 301
+
+# [LV-ULKOINEN-VARAUS] The booking page /varaa/<id> (any language): the shell prerendered at /varaa/ (scripts/routes.json,
+# noindex) answers every activity; the page reads the activity from the portal. A rewrite, not a redirect: the address stays.
+/varaa/:id /varaa/ 200
+/:lang/varaa/:id /:lang/varaa/ 200

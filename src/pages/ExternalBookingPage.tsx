@@ -1,0 +1,257 @@
+import { useCallback, useEffect, useRef, useState } from 'react';
+import { Helmet } from 'react-helmet-async';
+import { Link, useLocation, useParams } from 'react-router-dom';
+import { CalendarDays, Clock, MapPin } from 'lucide-react';
+import { useHtmlLang, useLang, useLocalePath } from '../i18n/useLang';
+import { VARAA, fill } from '../locales/varaa';
+import {
+  PORTAL_ORIGIN, bokunFunnelStep, bokunLoaderUrl, durationText, entryOf, isBookingPath, openingUrl, parseBooking, type ExternalBooking,
+} from '../lib/externalBooking';
+
+/**
+ * [LV-FUNNEL] Umami events of the page, a local helper as everywhere in the network (memory _jobs/06-mittaus.md); never
+ * breaks the page. `ulkovaraus_view` when a bookable activity is shown, `ulkovaraus_submit` when the traveller opens the
+ * booking engine (the same names as the portal's window), then Bókun's own steps as `ulkovaraus_step` (`step`: item, cart,
+ * checkout, payment; once each) and a finished booking as `ulkovaraus_success` (src/lib/externalBooking.ts bokunFunnelStep).
+ * The commission is still counted from the portal's log of openings and the company's own report, never from these.
+ */
+function track(event: string, data?: Record<string, unknown>) {
+  try {
+    (window as unknown as { umami?: { track: (e: string, d?: unknown) => void } }).umami?.track(event, data);
+  } catch { /* ignore */ }
+}
+
+type Load = { kind: 'loading' } | { kind: 'ready'; booking: ExternalBooking } | { kind: 'missing' } | { kind: 'error' };
+
+/** Bókun's loader keeps one channel per page: a second channel needs a page of its own (its own words: an alert). */
+const activeChannel = (): string | undefined =>
+  (window as unknown as { __BokunWidgetsLoader?: { bookingChannelUUID?: string } }).__BokunWidgetsLoader?.bookingChannelUUID;
+
+/**
+ * The document was loaded on a booking page: only that page's Content-Security-Policy (public/_headers, /varaa/*) lets
+ * Bókun's script run. A page reached inside the app without a load of its own is loaded again before the script.
+ */
+function loadedOnBookingPage(): boolean {
+  const nav = performance.getEntriesByType?.('navigation')[0] as PerformanceNavigationTiming | undefined;
+  try {
+    return isBookingPath(new URL(nav?.name ?? window.location.href).pathname);
+  } catch {
+    return false;
+  }
+}
+
+/** How long the page waits for Bókun's frame before it says the calendar did not open. */
+const OPEN_TIMEOUT_MS = 20_000;
+
+/**
+ * [LV-ULKOINEN-VARAUS] /varaa/<id>: the booking page of an activity booked in the company's own booking system (7.12.2026,
+ * src/lib/externalBooking.ts). The page says who sells (the company, by name and business ID) and that the company is paid,
+ * and embeds the company's Bókun booking engine on LaplandVibes' sales channel: calendar, cart and checkout open here, and
+ * the traveller is never sent to the company's own pages. Bókun's script loads only when the traveller opens the calendar
+ * (its session cookie `bokunSessionId` is set then, cookie policy), and the opening is counted in the portal's log.
+ * Not indexed (noindex): the page is reached from the app's and the hub's "Varaa" buttons.
+ */
+export default function ExternalBookingPage() {
+  const { id = '' } = useParams();
+  const lang = useLang();
+  const htmlLang = useHtmlLang();
+  const to = useLocalePath();
+  const { search } = useLocation();
+  const t = VARAA[lang];
+  const [attempt, setAttempt] = useState(0);
+  // The answer of the read for this activity, language and attempt; a newer read shows "loading" until its own answer.
+  const readKey = `${id}|${lang}|${attempt}`;
+  const [result, setResult] = useState<{ key: string; load: Load }>({ key: '', load: { kind: 'loading' } });
+  const load: Load = result.key === readKey ? result.load : { kind: 'loading' };
+  const [open, setOpen] = useState(false);
+  const [failed, setFailed] = useState(false);
+  const widgetRef = useRef<HTMLDivElement | null>(null);
+  const viewed = useRef(false);
+  const entry = entryOf(search);
+
+  useEffect(() => {
+    // `alive` is false once this read is replaced (another language, a retry) or the page is left: its answer is dropped.
+    let alive = true;
+    const key = readKey;
+    const done = (next: Load) => { if (alive) setResult({ key, load: next }); };
+    const ctrl = new AbortController();
+    const timer = window.setTimeout(() => ctrl.abort(), 10_000);
+    fetch(`${PORTAL_ORIGIN}/api/public/booking/${encodeURIComponent(id)}`, { signal: ctrl.signal, credentials: 'omit' })
+      .then(async (res) => {
+        if (res.status === 404) return done({ kind: 'missing' });
+        if (!res.ok) return done({ kind: 'error' });
+        const booking = parseBooking(await res.json(), lang);
+        done(booking ? { kind: 'ready', booking } : { kind: 'missing' });
+      })
+      .catch(() => done({ kind: 'error' }))
+      .finally(() => window.clearTimeout(timer));
+    return () => { alive = false; window.clearTimeout(timer); ctrl.abort(); };
+  }, [id, lang, readKey]);
+
+  const booking = load.kind === 'ready' ? load.booking : null;
+
+  useEffect(() => {
+    if (!booking || viewed.current) return;
+    viewed.current = true;
+    track('ulkovaraus_view', { surface: entry.src, ...(entry.site ? { site: entry.site } : {}), mode: 'external', system: booking.system });
+  }, [booking, entry.src, entry.site]);
+
+  const openCalendar = useCallback(() => {
+    if (!booking) return;
+    track('ulkovaraus_submit', { surface: entry.src, ...(entry.site ? { site: entry.site } : {}), mode: 'external', system: booking.system });
+    // The portal's count of openings: no body and no headers of its own, so no preflight; its answer is not needed.
+    try {
+      void fetch(openingUrl(booking.id, entry, lang), { method: 'POST', keepalive: true, credentials: 'omit' }).catch(() => {});
+    } catch { /* ignore */ }
+    setOpen(true);
+  }, [booking, entry, lang]);
+
+  // Bókun's loader after the widget's element is on the page: the loader reads the elements that are there when it runs.
+  useEffect(() => {
+    if (!open || !booking) return;
+    const active = activeChannel();
+    if ((active && active !== booking.channel) || !loadedOnBookingPage()) {
+      window.location.reload();
+      return;
+    }
+    if (!document.querySelector('script[data-lv-bokun]')) {
+      const s = document.createElement('script');
+      s.src = bokunLoaderUrl(booking.channel);
+      s.async = true;
+      s.dataset.lvBokun = booking.channel;
+      s.onerror = () => setFailed(true);
+      document.body.appendChild(s);
+    }
+    const started = Date.now();
+    const timer = window.setInterval(() => {
+      if (widgetRef.current?.querySelector('iframe')) window.clearInterval(timer);
+      else if (Date.now() - started > OPEN_TIMEOUT_MS) {
+        window.clearInterval(timer);
+        setFailed(true);
+      }
+    }, 500);
+    return () => window.clearInterval(timer);
+  }, [open, booking]);
+
+  // Bókun's own steps from its frames, each once per page: where in the booking a traveller stops.
+  const stepsSeen = useRef(new Set<string>());
+  useEffect(() => {
+    if (!open || !booking) return;
+    const base = { surface: entry.src, ...(entry.site ? { site: entry.site } : {}), mode: 'external', system: booking.system };
+    const onMessage = (e: MessageEvent) => {
+      const step = bokunFunnelStep(e.origin, e.data);
+      if (!step || stepsSeen.current.has(step)) return;
+      stepsSeen.current.add(step);
+      if (step === 'purchase') track('ulkovaraus_success', base);
+      else track('ulkovaraus_step', { ...base, step });
+    };
+    window.addEventListener('message', onMessage);
+    return () => window.removeEventListener('message', onMessage);
+  }, [open, booking, entry.src, entry.site]);
+
+  const cookieHref = to('/cookie-policy');
+
+  return (
+    <div className="pt-16 pb-20 bg-deep-night min-h-screen">
+      <Helmet>
+        <title>{booking ? fill(t.metaTitle, { title: booking.title }) : t.eyebrow}</title>
+        <meta name="robots" content="noindex, nofollow" />
+      </Helmet>
+      <div className="max-w-3xl mx-auto px-4 sm:px-6 pt-8" data-external-booking>
+        {load.kind === 'loading' && (
+          <div aria-busy="true" className="space-y-4">
+            <div className="h-4 w-28 rounded bg-white/10" />
+            <div className="h-12 w-3/4 rounded bg-white/10" />
+            <div className="h-64 rounded-3xl bg-white/[0.06]" />
+          </div>
+        )}
+
+        {(load.kind === 'missing' || load.kind === 'error') && (
+          <section className="rounded-2xl border border-white/10 bg-white/[0.04] p-6 sm:p-8" data-external-state={load.kind}>
+            <h1 className="font-heading text-4xl sm:text-5xl text-snow tracking-wide mb-4 text-balance">
+              {load.kind === 'missing' ? t.notFoundTitle : t.errorTitle}
+            </h1>
+            <p className="text-snow/85 text-lg leading-relaxed mb-6 text-pretty">{load.kind === 'missing' ? t.notFoundBody : t.errorBody}</p>
+            {load.kind === 'missing' ? (
+              <Link to={to('/')} className="inline-flex min-h-[44px] items-center font-semibold text-[#BAE6FD] underline underline-offset-4">
+                {t.notFoundLink}
+              </Link>
+            ) : (
+              <button type="button" onClick={() => setAttempt((n) => n + 1)} className="inline-flex min-h-[44px] items-center rounded-full border border-white/20 px-5 font-semibold text-snow hover:bg-white/10">
+                {t.retry}
+              </button>
+            )}
+          </section>
+        )}
+
+        {booking && (
+          <>
+            <p className="text-snow/65 text-xs font-semibold tracking-[0.25em] uppercase mb-3">{t.eyebrow}</p>
+            <h1 className="font-heading text-4xl sm:text-6xl text-snow tracking-wide mb-4 text-balance">{booking.title}</h1>
+            {(booking.durationMinutes || booking.meetingPlace) && (
+              <ul className="flex flex-wrap gap-x-6 gap-y-2 text-snow/85 text-base mb-6">
+                {booking.durationMinutes && (
+                  <li className="inline-flex items-center gap-2">
+                    <Clock className="w-4 h-4 text-[#BAE6FD]" aria-hidden="true" />
+                    {fill(t.duration, { d: durationText(booking.durationMinutes, htmlLang) })}
+                  </li>
+                )}
+                {booking.meetingPlace && (
+                  <li className="inline-flex items-center gap-2">
+                    <MapPin className="w-4 h-4 text-[#BAE6FD]" aria-hidden="true" />
+                    {fill(t.meeting, { place: booking.meetingPlace })}
+                  </li>
+                )}
+              </ul>
+            )}
+            {booking.summary && <p className="text-snow/85 text-lg leading-relaxed mb-6 text-pretty">{booking.summary}</p>}
+            {booking.image && (
+              <img src={booking.image} alt="" width={1200} height={675} loading="eager" decoding="async" className="w-full aspect-[16/9] object-cover rounded-3xl mb-6" />
+            )}
+
+            <section aria-labelledby="lv-myyja" className="mb-6 rounded-2xl border border-white/10 bg-white/[0.04] p-5 sm:p-7" data-external-seller>
+              <p id="lv-myyja" className="text-snow/65 text-xs font-semibold tracking-[0.2em] uppercase mb-2">{t.sellerLabel}</p>
+              <p className="text-snow text-2xl font-semibold leading-snug text-balance">{booking.company.name}</p>
+              {booking.company.businessId && <p className="text-snow/80 text-base mb-3 [word-break:keep-all]">{fill(t.businessId, { id: booking.company.businessId })}</p>}
+              <p className="text-snow/85 text-base leading-relaxed mb-2 text-pretty">{fill(t.sellerBody, { system: booking.systemName })}</p>
+              <p className="text-snow/70 text-sm leading-relaxed text-pretty">{t.notSeller}</p>
+            </section>
+
+            {/* The booking engine on a paper sheet: Bókun's frames are white, and this is the page's one light surface. */}
+            <section aria-labelledby="lv-kalenteri" className="rounded-3xl bg-[#F3F6FA] text-deep-night p-5 sm:p-7 shadow-[0_32px_64px_-32px_rgba(0,0,0,0.75)]" data-external-calendar>
+              <h2 id="lv-kalenteri" className="font-heading text-3xl sm:text-4xl tracking-wide mb-2 text-[#0F172A] inline-flex items-center gap-3">
+                <CalendarDays className="w-7 h-7" aria-hidden="true" />
+                {t.calendarTitle}
+              </h2>
+              <p className="text-[#334155] text-base leading-relaxed mb-5 text-pretty">{t.calendarLead}</p>
+              {!open && (
+                <button type="button" onClick={openCalendar} data-external-open
+                  className="inline-flex min-h-[48px] w-full sm:w-auto items-center justify-center rounded-full bg-[#DB2777] hover:bg-[#BE185D] px-7 text-base font-semibold text-white transition-colors">
+                  {t.open}
+                </button>
+              )}
+              {open && (
+                <div className="-mx-2 sm:mx-0">
+                  <div ref={widgetRef} key={booking.widget} className="bokunWidget min-h-[640px] rounded-2xl bg-white" data-src={booking.widget} />
+                  {failed && (
+                    <div role="alert" className="mt-4 rounded-2xl border border-[#DCE4EE] bg-white p-4 text-[#0F172A]">
+                      <p className="mb-3 text-pretty">{t.failed}</p>
+                      <button type="button" onClick={() => window.location.reload()} className="inline-flex min-h-[44px] items-center rounded-full border border-[#94A3B8] px-5 font-semibold text-[#0F172A]">
+                        {t.reload}
+                      </button>
+                    </div>
+                  )}
+                </div>
+              )}
+              <p className="mt-5 text-[#475569] text-sm leading-relaxed text-pretty">
+                {fill(t.privacy, { system: booking.systemName })}{' '}
+                <Link to={cookieHref} className="font-semibold text-[#002F6C] underline underline-offset-4">{t.cookieLink}</Link>
+              </p>
+              <p className="mt-2 text-[#475569] text-sm leading-relaxed text-pretty">{t.commission}</p>
+            </section>
+          </>
+        )}
+      </div>
+    </div>
+  );
+}

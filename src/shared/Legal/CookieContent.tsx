@@ -47,6 +47,12 @@ interface CookieContentProps {
    * PrivacyContentissa. Oletus false. Teksti tiedoston lopussa haravointimerkin alla (META_PIXEL_COOKIES).
    */
   metaPixel?: boolean;
+  /**
+   * Yrityksen oman varausjärjestelmän (Bókun) varauskalenteri aktiviteetin varaussivulla /varaa/<id>: kortti ja taulukkorivi
+   * evästeestä bokunSessionId_<kanava>. Vain laplandactivities.fi, jonka varaussivu upottaa Bókunin (7.12.2026). Oletus false.
+   * Teksti tiedoston lopussa haravointimerkin alla (BOKUN_COOKIES).
+   */
+  bokunBooking?: boolean;
 }
 
 interface CookieCopy {
@@ -759,12 +765,14 @@ export default function CookieContent({
   flightSearch = false,
   youtubeEmbeds = false,
   metaPixel = false,
+  bokunBooking = false,
 }: CookieContentProps) {
   const t = COPY[lang] ?? COPY.en;
   const rec = SESSION_RECORDING[lang] ?? SESSION_RECORDING.en;
   const fl = FLIGHT_SEARCH[lang] ?? FLIGHT_SEARCH.en;
   const yt = YOUTUBE_COOKIES[lang] ?? YOUTUBE_COOKIES.en;
   const mp = META_PIXEL_COOKIES[lang] ?? META_PIXEL_COOKIES.en;
+  const bk = BOKUN_COOKIES[lang] ?? BOKUN_COOKIES.en;
   const consentKey = `${siteId}_cookie_consent`;
   const popupKey = `${siteId}_newsletter_popup`;
   /* Label/description separator. ja + zh-CN take the fullwidth colon with no space; fr puts a no-break
@@ -919,6 +927,7 @@ export default function CookieContent({
         ]
       : []),
     ...(youtubeEmbeds ? [{ name: 'youtube-nocookie.com, …', type: yt.badge, purpose: yt.purpose, duration: yt.dur }] : []),
+    ...(bokunBooking ? [{ name: 'bokunSessionId_*', type: bk.badge, purpose: bk.purpose, duration: bk.dur }] : []),
   ];
 
   const email = <a href="mailto:info@laplandvibes.com" className="text-vibe-pink">info@laplandvibes.com</a>;
@@ -1027,6 +1036,18 @@ export default function CookieContent({
                   </div>
                   <p className="text-sm">{yt.body(siteName, <a href={`https://policies.google.com/privacy?hl=${lang}`} target="_blank" rel="noopener" className="text-vibe-pink">{yt.googlePrivacy}</a>)}</p>
                   <Erotinrivi className="text-xs text-snow/70 mt-2 font-mono" osat={['youtube-nocookie.com', yt.dur]} />
+                </div>
+              )}
+
+              {/* Yrityksen varausjärjestelmä (Bókun), vain laplandactivities.fi:n varaussivu (bokunBooking) */}
+              {bokunBooking && (
+                <div className="rounded-xl p-5" style={{ background: 'rgba(0,47,108,0.12)', border: '1px solid rgba(0,47,108,0.30)' }}>
+                  <div className="flex flex-wrap items-center gap-2 mb-2">
+                    <span className="text-xs font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">{bk.badge}</span>
+                    <span className="text-snow/80 font-medium text-sm">{bk.note}</span>
+                  </div>
+                  <p className="text-sm">{bk.body}</p>
+                  <Erotinrivi className="text-xs text-snow/70 mt-2 font-mono" osat={['bokunSessionId_*', bk.dur]} />
                 </div>
               )}
 
@@ -1682,5 +1703,108 @@ const META_PIXEL_COOKIES: Record<Lang, MetaPixelCookieCopy> = {
     pFbp: 'Meta-pixeln (endast med samtycke): låter Meta skilja din webbläsare från andra när vi mäter våra annonser på Facebook och Instagram',
     pFr: 'Meta (facebook.com, tredjepartscookie, endast om din webbläsare tillåter cookies från Facebook): mätning av våra annonser och visning av dem för personer som sannolikt är intresserade',
     pFbc: 'Meta-pixeln (endast med samtycke och endast om du kommer via en länk från Facebook eller Instagram med klick-id:t fbclid i adressen, till exempel från vår annons): sparar klick-id:t så att Meta kan koppla ditt besök till annonsen',
+  },
+};
+
+/**
+ * Yrityksen oman varausjärjestelmän (Bókun) varauskalenteri, vain `bokunBooking`-propilla (laplandactivities.fi:n varaussivu
+ * /varaa/<id>, 7.12.2026). Mitattu selaimessa 7.12.2026 (Snowtrail Safarisin julkinen kanava, ei varausta): ennen kalenterin
+ * avaamista ei yhtään pyyntöä Bókunille; avattaessa Bókunin skripti asettaa sivuston omaan domainiin evästeen
+ * bokunSessionId_<kanava> (satunnainen istuntotunnus, voimassa 20 minuuttia) eikä jätä merkintöjä localStorageen tai
+ * sessionStorageen. Kalenteri, ostoskori ja kassa ovat kehyksiä osoitteessa widgets.bokun.io, jonne Bókun voi tallentaa omia
+ * tietojaan: ne kuvataan Bókunin omana asiana, nimiä ei luetella.
+ */
+interface BokunCookieCopy {
+  badge: string;
+  note: string;
+  body: string;
+  purpose: string;
+  dur: string;
+}
+
+const BOKUN_COOKIES: Record<Lang, BokunCookieCopy> = {
+  en: {
+    badge: 'Booking system',
+    note: 'Necessary, only when you open a booking calendar',
+    body: "On an activity's booking page you can open the booking calendar of the company's own booking system, Bókun. Nothing is loaded from Bókun before you open it. When you do, Bókun's script stores the cookie bokunSessionId_* on this site's domain: a random session ID that keeps your cart and booking together for 20 minutes. The booking cannot work without it, so it needs no consent. The calendar, the cart and the checkout are Bókun frames on widgets.bokun.io, where Bókun may store information of its own under its own privacy policy. The details you enter for the booking go to the company and to Bókun, not to us.",
+    purpose: 'Bókun booking system (only when you open a booking calendar): keeps your cart and booking together',
+    dur: '20 minutes',
+  },
+  fi: {
+    badge: 'Varausjärjestelmä',
+    note: 'Välttämätön, vain kun avaat varauskalenterin',
+    body: 'Aktiviteetin varaussivulla voit avata yrityksen oman varausjärjestelmän, Bókunin, varauskalenterin. Bókunista ei ladata mitään ennen kuin avaat kalenterin. Kun avaat sen, Bókunin skripti tallentaa tämän sivuston domainiin evästeen bokunSessionId_*: satunnaisen istuntotunnuksen, joka pitää ostoskorisi ja varauksesi koossa 20 minuuttia. Varaus ei toimi ilman sitä, joten se ei vaadi suostumusta. Kalenteri, ostoskori ja kassa ovat Bókunin kehyksiä osoitteessa widgets.bokun.io, jonne Bókun voi tallentaa omia tietojaan oman tietosuojakäytäntönsä mukaan. Varaukseen antamasi tiedot menevät yritykselle ja Bókunille, eivät meille.',
+    purpose: 'Bókun-varausjärjestelmä (vain kun avaat varauskalenterin): pitää ostoskorin ja varauksen koossa',
+    dur: '20 minuuttia',
+  },
+  de: {
+    badge: 'Buchungssystem',
+    note: 'Erforderlich, nur wenn Sie einen Buchungskalender öffnen',
+    body: 'Auf der Buchungsseite einer Aktivität können Sie den Buchungskalender von Bókun öffnen, dem eigenen Buchungssystem des Unternehmens. Bevor Sie ihn öffnen, wird nichts von Bókun geladen. Wenn Sie ihn öffnen, speichert das Skript von Bókun auf der Domain dieser Website das Cookie bokunSessionId_*: eine zufällige Sitzungs-ID, die Ihren Warenkorb und Ihre Buchung 20 Minuten lang zusammenhält. Ohne dieses Cookie funktioniert die Buchung nicht, daher ist keine Einwilligung nötig. Kalender, Warenkorb und Kasse sind Bókun-Frames auf widgets.bokun.io, wo Bókun nach seiner eigenen Datenschutzrichtlinie eigene Informationen speichern kann. Ihre Angaben zur Buchung gehen an das Unternehmen und an Bókun, nicht an uns.',
+    purpose: 'Buchungssystem Bókun (nur wenn Sie einen Buchungskalender öffnen): hält Warenkorb und Buchung zusammen',
+    dur: '20 Minuten',
+  },
+  ja: {
+    badge: '予約システム',
+    note: '必須。予約カレンダーを開いたときのみ',
+    body: 'アクティビティの予約ページでは、事業者自身の予約システム「Bókun」の予約カレンダーを開くことができます。開くまでは Bókun から何も読み込みません。開くと、Bókun のスクリプトが本サイトのドメインにクッキー bokunSessionId_* を保存します。これはカートと予約を20分間まとめておくためのランダムなセッションIDです。これがないと予約が機能しないため、同意は必要ありません。カレンダー、カート、決済画面は widgets.bokun.io 上の Bókun のフレームで、Bókun は同社のプライバシーポリシーに基づき、そこに独自の情報を保存することがあります。予約時に入力した情報は事業者と Bókun に送られ、当サイトには送られません。',
+    purpose: 'Bókun 予約システム（予約カレンダーを開いたときのみ）：カートと予約をまとめておく',
+    dur: '20分',
+  },
+  es: {
+    badge: 'Sistema de reservas',
+    note: 'Necesaria, solo al abrir un calendario de reservas',
+    body: 'En la página de reserva de una actividad puede abrir el calendario de reservas del propio sistema de reservas de la empresa, Bókun. No se carga nada de Bókun antes de que lo abra. Al abrirlo, el script de Bókun guarda en el dominio de este sitio la cookie bokunSessionId_*: un identificador de sesión aleatorio que mantiene juntas su cesta y su reserva durante 20 minutos. La reserva no funciona sin ella, por lo que no requiere consentimiento. El calendario, la cesta y la caja son marcos de Bókun en widgets.bokun.io, donde Bókun puede guardar información propia conforme a su política de privacidad. Los datos que introduzca en la reserva van a la empresa y a Bókun, no a nosotros.',
+    purpose: 'Sistema de reservas Bókun (solo al abrir un calendario de reservas): mantiene juntas la cesta y la reserva',
+    dur: '20 minutos',
+  },
+  'pt-BR': {
+    badge: 'Sistema de reservas',
+    note: 'Necessário, só quando você abre um calendário de reservas',
+    body: 'Na página de reserva de uma atividade, você pode abrir o calendário de reservas do próprio sistema de reservas da empresa, o Bókun. Nada é carregado do Bókun antes de você abri-lo. Quando você abre, o script do Bókun salva no domínio deste site o cookie bokunSessionId_*: um identificador de sessão aleatório que mantém seu carrinho e sua reserva juntos por 20 minutos. A reserva não funciona sem ele, por isso ele não precisa de consentimento. O calendário, o carrinho e o caixa são quadros do Bókun em widgets.bokun.io, onde o Bókun pode salvar informações próprias segundo a política de privacidade dele. Os dados que você informa na reserva vão para a empresa e para o Bókun, não para nós.',
+    purpose: 'Sistema de reservas Bókun (só quando você abre um calendário de reservas): mantém o carrinho e a reserva juntos',
+    dur: '20 minutos',
+  },
+  'zh-CN': {
+    badge: '预订系统',
+    note: '必需，仅在您打开预订日历时',
+    body: '在活动的预订页面上，您可以打开商家自己的预订系统 Bókun 的预订日历。在您打开之前，不会从 Bókun 加载任何内容。打开后，Bókun 的脚本会在本网站的域名下保存 Cookie bokunSessionId_*：这是一个随机会话标识，用于在 20 分钟内保留您的购物车和预订。没有它预订无法进行，因此无需征得同意。日历、购物车和结账页面都是 widgets.bokun.io 上的 Bókun 框架，Bókun 可能会根据其隐私政策在那里保存自己的信息。您为预订填写的信息将发送给商家和 Bókun，而不是我们。',
+    purpose: 'Bókun 预订系统（仅在您打开预订日历时）：保留购物车和预订',
+    dur: '20 分钟',
+  },
+  ko: {
+    badge: '예약 시스템',
+    note: '필수, 예약 캘린더를 열 때에만',
+    body: '액티비티 예약 페이지에서는 업체 자체 예약 시스템인 Bókun의 예약 캘린더를 열 수 있습니다. 캘린더를 열기 전에는 Bókun에서 아무것도 불러오지 않습니다. 캘린더를 열면 Bókun의 스크립트가 이 사이트의 도메인에 쿠키 bokunSessionId_*를 저장합니다. 이는 장바구니와 예약을 20분 동안 유지하는 무작위 세션 ID입니다. 이 쿠키 없이는 예약이 작동하지 않으므로 동의가 필요하지 않습니다. 캘린더, 장바구니, 결제 화면은 widgets.bokun.io에 있는 Bókun의 프레임이며, Bókun은 자체 개인정보 처리방침에 따라 그곳에 자체 정보를 저장할 수 있습니다. 예약 시 입력한 정보는 저희가 아니라 업체와 Bókun에 전달됩니다.',
+    purpose: 'Bókun 예약 시스템(예약 캘린더를 열 때에만): 장바구니와 예약을 유지',
+    dur: '20분',
+  },
+  fr: {
+    badge: 'Système de réservation',
+    note: 'Nécessaire, uniquement lorsque vous ouvrez un calendrier de réservation',
+    body: 'Sur la page de réservation d’une activité, vous pouvez ouvrir le calendrier de réservation du système de réservation de l’entreprise, Bókun. Rien n’est chargé depuis Bókun avant que vous ne l’ouvriez. Lorsque vous l’ouvrez, le script de Bókun dépose sur le domaine de ce site le cookie bokunSessionId_* : un identifiant de session aléatoire qui conserve votre panier et votre réservation pendant 20 minutes. La réservation ne fonctionne pas sans lui, il ne nécessite donc pas de consentement. Le calendrier, le panier et la caisse sont des cadres Bókun sur widgets.bokun.io, où Bókun peut enregistrer ses propres informations selon sa politique de confidentialité. Les informations que vous saisissez pour la réservation vont à l’entreprise et à Bókun, pas à nous.',
+    purpose: 'Système de réservation Bókun (uniquement lorsque vous ouvrez un calendrier de réservation) : conserve le panier et la réservation',
+    dur: '20 minutes',
+  },
+  it: {
+    badge: 'Sistema di prenotazione',
+    note: 'Necessario, solo quando apre un calendario delle prenotazioni',
+    body: 'Nella pagina di prenotazione di un’attività può aprire il calendario delle prenotazioni del sistema di prenotazione dell’azienda, Bókun. Prima che lo apra, da Bókun non viene caricato nulla. Quando lo apre, lo script di Bókun salva sul dominio di questo sito il cookie bokunSessionId_*: un identificativo di sessione casuale che tiene insieme il carrello e la prenotazione per 20 minuti. Senza di esso la prenotazione non funziona, quindi non richiede consenso. Il calendario, il carrello e la cassa sono frame di Bókun su widgets.bokun.io, dove Bókun può salvare informazioni proprie secondo la sua informativa sulla privacy. I dati che inserisce per la prenotazione vanno all’azienda e a Bókun, non a noi.',
+    purpose: 'Sistema di prenotazione Bókun (solo quando apre un calendario delle prenotazioni): tiene insieme il carrello e la prenotazione',
+    dur: '20 minuti',
+  },
+  nl: {
+    badge: 'Boekingssysteem',
+    note: 'Noodzakelijk, alleen wanneer u een boekingskalender opent',
+    body: 'Op de boekingspagina van een activiteit kunt u de boekingskalender openen van het eigen boekingssysteem van het bedrijf, Bókun. Voordat u hem opent, wordt er niets van Bókun geladen. Wanneer u hem opent, plaatst het script van Bókun op het domein van deze site de cookie bokunSessionId_*: een willekeurige sessie-ID die uw winkelmandje en uw boeking 20 minuten bij elkaar houdt. Zonder deze cookie werkt de boeking niet, dus is er geen toestemming voor nodig. De kalender, het winkelmandje en de kassa zijn frames van Bókun op widgets.bokun.io, waar Bókun volgens zijn eigen privacybeleid eigen gegevens kan opslaan. De gegevens die u voor de boeking invult, gaan naar het bedrijf en naar Bókun, niet naar ons.',
+    purpose: 'Boekingssysteem Bókun (alleen wanneer u een boekingskalender opent): houdt winkelmandje en boeking bij elkaar',
+    dur: '20 minuten',
+  },
+  sv: {
+    badge: 'Bokningssystem',
+    note: 'Nödvändig, bara när du öppnar en bokningskalender',
+    body: 'På en aktivitets bokningssida kan du öppna bokningskalendern i företagets eget bokningssystem, Bókun. Inget laddas från Bókun innan du öppnar den. När du öppnar den sparar Bókuns skript cookien bokunSessionId_* på den här webbplatsens domän: ett slumpmässigt sessions-id som håller ihop din varukorg och din bokning i 20 minuter. Bokningen fungerar inte utan den, så den kräver inget samtycke. Kalendern, varukorgen och kassan är Bókun-ramar på widgets.bokun.io, där Bókun kan spara egna uppgifter enligt sin egen integritetspolicy. Uppgifterna du fyller i för bokningen går till företaget och till Bókun, inte till oss.',
+    purpose: 'Bokningssystemet Bókun (bara när du öppnar en bokningskalender): håller ihop varukorg och bokning',
+    dur: '20 minuter',
   },
 };

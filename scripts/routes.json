@@ -359,5 +359,25 @@
         "key": "fishing"
       }
     ]
+  },
+  {
+    "path": "/varaa",
+    "fallbackTitle": "Booking",
+    "fallbackTitleByLang": {
+      "fi": "Varaus",
+      "de": "Buchung",
+      "ja": "予約",
+      "es": "Reserva",
+      "pt-BR": "Reserva",
+      "zh-CN": "预订",
+      "ko": "예약",
+      "fr": "Réservation",
+      "it": "Prenotazione",
+      "nl": "Boeking",
+      "sv": "Bokning",
+      "en": "Booking"
+    },
+    "robots": "noindex, nofollow",
+    "noSitemap": true
   }
 ]
