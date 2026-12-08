@@ -340,12 +340,18 @@ const en: SectionCopy = {
     "notFor": "Not for",
     "notStated": "not stated",
     "priceAged": "check the current price on the operator's page",
+    "priceRead": "Price checked on {date}",
+    "prices": {
+      "rov-aurora-snowmobile": { "one": "{price} per adult (ages 13–99) for departures between {from} and {to}", "range": "{price} per adult (ages 13–99) depending on the date, for departures between {from} and {to}" },
+      "ruk-husky": { "one": "{price} per person for departures between {from} and {to}", "range": "{price} per person depending on the date, for departures between {from} and {to}" },
+      "yll-snowmobile": { "one": "{base} base price, 2 people per snowmobile; driving alone costs {extra} more per person" },
+      "yll-aurora-hunt": { "one": "{base} base price" }
+    },
     "source": "Source: the operator's own website, {host}, read on {date}.",
     "bookingNote": "The booking button opens GetYourGuide, where the price may differ.",
     "methodLink": "How we compare",
     "facts": {
       "rov-aurora-snowmobile": {
-        "price": "€159 per adult (ages 13–99) on every date in December 2026",
         "duration": "4–5 hours in total, about 2 hours on the snowmobile",
         "age": "From 6. Drivers must be 18 or over and hold a car driving licence (category B). Children under 15 ride in a sled towed by the guide; those aged 15 or over and at least 140 cm tall ride on the snowmobile as passengers.",
         "group": "Up to 8 guests: 4 snowmobiles per guide, 2 people per snowmobile",
@@ -358,7 +364,6 @@ const en: SectionCopy = {
         ]
       },
       "lev-husky-safari": {
-        "price": "€336.92 per adult sharing a sled, €417.99 driving alone, €231.63 per child aged 4–12 (departure on 4 January 2027, fees included)",
         "duration": "About 3 hours. Pick-up from and return to Levi centre (Hissitie 11)",
         "age": "From 4. Adult price from 13.",
         "group": null,
@@ -369,7 +374,6 @@ const en: SectionCopy = {
         ]
       },
       "ruk-husky": {
-        "price": "€170 per person (24–26 December 2026)",
         "duration": "2 hours, of which about 1 hour on the sled",
         "age": "Drivers must be over 15; younger children ride as passengers (child ticket for ages 1–14)",
         "group": "4–10 people",
@@ -381,7 +385,6 @@ const en: SectionCopy = {
         ]
       },
       "yll-snowmobile": {
-        "price": "€259 base price, 2 people per snowmobile; driving alone costs €90 more per person",
         "duration": "6 hours, including about 4–5 hours of driving",
         "age": "Not for children under 13. Drivers must be 18 or over and hold a car driving licence (category B). Passengers at least 140 cm tall pay the adult price.",
         "group": "At least 2 full-paying adults; no maximum stated",
@@ -393,7 +396,6 @@ const en: SectionCopy = {
         ]
       },
       "yll-aurora-hunt": {
-        "price": "€119 base price",
         "duration": "4 hours, about 200 km by bus",
         "age": null,
         "group": null,

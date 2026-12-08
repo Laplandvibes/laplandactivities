@@ -258,15 +258,24 @@ export type SectionCopy = {
     notFor: string;
     /** Arvo, kun järjestäjä ei kerro tietoa omalla sivullaan. */
     notStated: string;
-    /** Hintarivin arvo, kun hinnan lukupäivästä on yli 7 päivää. */
+    /** Hintarivin arvo, kun hinnan lukupäivästä on yli 7 päivää tai hintaa ei lueta koneella. */
     priceAged: string;
+    /** Hintarivin toinen rivi: {date} = hinnan lukupäivä (viikkoajo, src/data/hinnat.ts). */
+    priceRead: string;
+    /**
+     * Hintarivin pohjat retkittäin (8.12.2026 alkaen luvut tulevat viikkoajosta, eivät tekstistä).
+     * Bókun-retki: {price} = hinta tai hintaväli lukijan kielen euromuodossa, {from}/{to} = ensimmäinen ja
+     * viimeinen luettu vapaa lähtö; `one` kun kaikilla lähdöillä sama hinta, `range` kun hinta vaihtelee.
+     * Sivulta luettu retki: {base} = perushinta, {extra} = yksinajon lisä; vain `one`.
+     */
+    prices: Record<string, { one: string; range?: string }>;
     /** Lähderivi: {host} = järjestäjän sivu (linkki), {date} = lukupäivä. */
     source: string;
     /** Varausnapin hintaero: nappi avaa GetYourGuiden. */
     bookingNote: string;
     methodLink: string;
     /** Retkikohtaiset arvot. null = järjestäjä ei kerro ⇒ näytetään notStated. */
-    facts: Record<string, { price: string; duration: string; age: string | null; group: string | null; notFor: string[] }>;
+    facts: Record<string, { duration: string; age: string | null; group: string | null; notFor: string[] }>;
     page: {
       metaTitle: string;
       metaDescription: string;

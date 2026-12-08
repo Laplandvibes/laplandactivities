@@ -580,12 +580,18 @@ const ja: SectionCopy = {
     "notFor": "向かない人",
     "notStated": "記載なし",
     "priceAged": "最新の料金は催行会社のページでご確認ください",
+    "priceRead": "{date}時点の料金",
+    "prices": {
+      "rov-aurora-snowmobile": { "one": "大人ひとり{price}（13〜99歳）、{from}〜{to}の出発日", "range": "大人ひとり{price}（13〜99歳、日により異なる）、{from}〜{to}の出発日" },
+      "ruk-husky": { "one": "ひとり{price}、{from}〜{to}の出発日", "range": "ひとり{price}（日により異なる）、{from}〜{to}の出発日" },
+      "yll-snowmobile": { "one": "基本料金{base}、スノーモービルは2人乗り。単独で運転する場合はひとりあたり{extra}追加" },
+      "yll-aurora-hunt": { "one": "基本料金{base}" }
+    },
     "source": "{date}に催行会社の公式サイト {host} で確認しました。",
     "bookingNote": "予約ボタンを押すとGetYourGuideが開きます。そこでは料金が異なる場合があります。",
     "methodLink": "比較の方法",
     "facts": {
       "rov-aurora-snowmobile": {
-        "price": "大人ひとり159ユーロ（13〜99歳）、2026年12月のすべての出発日",
         "duration": "全体で4〜5時間、スノーモービル乗車は約2時間",
         "age": "6歳から。運転者は18歳以上で、普通自動車免許（Bクラス）が必要です。15歳未満はガイドが引くそりに乗ります。15歳以上かつ身長140cm以上なら、スノーモービルに同乗できます。",
         "group": "最大8名：ガイドごとにスノーモービル4台、各台2人乗り",
@@ -598,7 +604,6 @@ const ja: SectionCopy = {
         ]
       },
       "lev-husky-safari": {
-        "price": "そりを相乗りする大人ひとり336.92ユーロ、単独で運転する場合417.99ユーロ、4〜12歳の子どもひとり231.63ユーロ（2027年1月4日出発、諸料金込み）",
         "duration": "約3時間。送迎はレヴィ中心部（Hissitie 11）発着",
         "age": "4歳から。13歳から大人料金。",
         "group": null,
@@ -609,7 +614,6 @@ const ja: SectionCopy = {
         ]
       },
       "ruk-husky": {
-        "price": "ひとり170ユーロ（2026年12月24日〜26日）",
         "duration": "2時間、うちそりに乗るのは約1時間",
         "age": "そりを操縦できるのは15歳を超える方です。それより年下のお子さまは乗客として同乗します（1〜14歳は子ども料金）",
         "group": "4〜10名",
@@ -621,7 +625,6 @@ const ja: SectionCopy = {
         ]
       },
       "yll-snowmobile": {
-        "price": "基本料金259ユーロ、スノーモービルは2人乗り。単独で運転する場合はひとりあたり90ユーロ追加",
         "duration": "6時間、うち運転は約4〜5時間",
         "age": "13歳未満のお子さま向けではありません。運転者は18歳以上で、B免許が必要です。身長140cm以上の同乗者は大人料金です。",
         "group": "正規料金を支払う大人2名以上。最大人数の記載なし",
@@ -633,7 +636,6 @@ const ja: SectionCopy = {
         ]
       },
       "yll-aurora-hunt": {
-        "price": "基本料金119ユーロ",
         "duration": "4時間、バスで約200km移動",
         "age": null,
         "group": null,

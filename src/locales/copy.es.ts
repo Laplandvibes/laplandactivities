@@ -580,12 +580,18 @@ const es: SectionCopy = {
     "notFor": "No es para",
     "notStated": "no indicado",
     "priceAged": "consulte el precio actual en la página del operador",
+    "priceRead": "Precio consultado el {date}",
+    "prices": {
+      "rov-aurora-snowmobile": { "one": "{price} por adulto (13–99 años) para salidas entre el {from} y el {to}", "range": "{price} por adulto (13–99 años) según la fecha, para salidas entre el {from} y el {to}" },
+      "ruk-husky": { "one": "{price} por persona para salidas entre el {from} y el {to}", "range": "{price} por persona según la fecha, para salidas entre el {from} y el {to}" },
+      "yll-snowmobile": { "one": "Precio base {base}, 2 personas por motonieve; conducir solo cuesta {extra} más por persona" },
+      "yll-aurora-hunt": { "one": "Precio base {base}" }
+    },
     "source": "Datos consultados en la página del propio operador, {host}, el {date}.",
     "bookingNote": "El botón de reserva abre GetYourGuide, donde el precio puede ser distinto.",
     "methodLink": "Cómo comparamos",
     "facts": {
       "rov-aurora-snowmobile": {
-        "price": "159 € por adulto (13–99 años) en todas las fechas de diciembre de 2026",
         "duration": "4–5 horas en total, unas 2 horas en motonieve",
         "age": "Desde los 6 años. Para conducir se necesitan 18 años o más y licencia de conducir de automóvil (clase B). Los menores de 15 años van en un trineo remolcado por el guía; desde los 15 años y con al menos 140 cm de estatura, en la motonieve como pasajeros.",
         "group": "Hasta 8 participantes: 4 motonieves por guía, 2 personas por motonieve",
@@ -598,7 +604,6 @@ const es: SectionCopy = {
         ]
       },
       "lev-husky-safari": {
-        "price": "336,92 € por adulto en trineo compartido, 417,99 € conduciendo solo, 231,63 € por niño de 4 a 12 años (salida del 4 de enero de 2027, cargos incluidos)",
         "duration": "Unas 3 horas. Recogida y regreso en el centro de Levi (Hissitie 11)",
         "age": "Desde los 4 años. Precio de adulto desde los 13.",
         "group": null,
@@ -609,7 +614,6 @@ const es: SectionCopy = {
         ]
       },
       "ruk-husky": {
-        "price": "170 € por persona (del 24 al 26 de diciembre de 2026)",
         "duration": "2 horas, con cerca de 1 hora en el trineo",
         "age": "Para conducir hay que tener más de 15 años; los más jóvenes van como pasajeros (tarifa infantil de 1 a 14 años)",
         "group": "4–10 personas",
@@ -621,7 +625,6 @@ const es: SectionCopy = {
         ]
       },
       "yll-snowmobile": {
-        "price": "Precio base 259 €, 2 personas por motonieve; conducir solo cuesta 90 € más por persona",
         "duration": "6 horas, de las cuales unas 4–5 horas de conducción",
         "age": "No es para niños menores de 13 años. Para conducir se necesitan 18 años o más y licencia de conducir clase B. Los pasajeros de al menos 140 cm de estatura pagan precio de adulto.",
         "group": "Al menos 2 adultos que pagan tarifa completa; máximo no indicado",
@@ -633,7 +636,6 @@ const es: SectionCopy = {
         ]
       },
       "yll-aurora-hunt": {
-        "price": "Precio base 119 €",
         "duration": "4 horas, unos 200 km en autobús",
         "age": null,
         "group": null,

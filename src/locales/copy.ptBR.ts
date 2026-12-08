@@ -580,12 +580,18 @@ const ptBR: SectionCopy = {
     "notFor": "Não serve para",
     "notStated": "não informado",
     "priceAged": "confira o preço atual na página da operadora",
+    "priceRead": "Preço consultado em {date}",
+    "prices": {
+      "rov-aurora-snowmobile": { "one": "{price} por adulto (13–99 anos) para saídas entre {from} e {to}", "range": "{price} por adulto (13–99 anos) conforme a data, para saídas entre {from} e {to}" },
+      "ruk-husky": { "one": "{price} por pessoa para saídas entre {from} e {to}", "range": "{price} por pessoa conforme a data, para saídas entre {from} e {to}" },
+      "yll-snowmobile": { "one": "Preço base {base}, 2 pessoas por snowmobile; dirigir sozinho custa {extra} a mais por pessoa" },
+      "yll-aurora-hunt": { "one": "Preço base {base}" }
+    },
     "source": "Dados consultados na página da própria operadora, {host}, em {date}.",
     "bookingNote": "O botão de reserva abre o GetYourGuide, onde o preço pode ser diferente.",
     "methodLink": "Como comparamos",
     "facts": {
       "rov-aurora-snowmobile": {
-        "price": "159 € por adulto (13–99 anos) em todas as datas de dezembro de 2026",
         "duration": "4–5 horas no total, cerca de 2 horas no snowmobile",
         "age": "A partir de 6 anos. Para dirigir é preciso ter 18 anos ou mais e carteira de habilitação categoria B. Menores de 15 anos vão em um trenó puxado pelo guia; a partir de 15 anos e com pelo menos 140 cm de altura, no snowmobile como passageiros.",
         "group": "Até 8 participantes: 4 snowmobiles por guia, 2 pessoas por snowmobile",
@@ -598,7 +604,6 @@ const ptBR: SectionCopy = {
         ]
       },
       "lev-husky-safari": {
-        "price": "336,92 € por adulto em trenó compartilhado, 417,99 € conduzindo sozinho, 231,63 € por criança de 4 a 12 anos (saída em 4 de janeiro de 2027, taxas incluídas)",
         "duration": "Cerca de 3 horas. Embarque e retorno no centro de Levi (Hissitie 11)",
         "age": "A partir de 4 anos. Preço de adulto a partir de 13.",
         "group": null,
@@ -609,7 +614,6 @@ const ptBR: SectionCopy = {
         ]
       },
       "ruk-husky": {
-        "price": "170 € por pessoa (de 24 a 26 de dezembro de 2026)",
         "duration": "2 horas, das quais cerca de 1 hora no trenó",
         "age": "Para conduzir é preciso ter mais de 15 anos; os mais novos vão como passageiros (ingresso infantil de 1 a 14 anos)",
         "group": "4–10 pessoas",
@@ -621,7 +625,6 @@ const ptBR: SectionCopy = {
         ]
       },
       "yll-snowmobile": {
-        "price": "Preço base 259 €, 2 pessoas por snowmobile; dirigir sozinho custa 90 € a mais por pessoa",
         "duration": "6 horas, das quais cerca de 4–5 horas dirigindo",
         "age": "Não é para crianças com menos de 13 anos. Para dirigir é preciso ter 18 anos ou mais e carteira de habilitação categoria B. Passageiros com pelo menos 140 cm de altura pagam o preço de adulto.",
         "group": "Pelo menos 2 adultos pagando o valor integral; máximo não informado",
@@ -633,7 +636,6 @@ const ptBR: SectionCopy = {
         ]
       },
       "yll-aurora-hunt": {
-        "price": "Preço base 119 €",
         "duration": "4 horas, cerca de 200 km de ônibus",
         "age": null,
         "group": null,

@@ -522,12 +522,18 @@ const ko: SectionCopy = {
     "notFor": "맞지 않는 분",
     "notStated": "명시되지 않음",
     "priceAged": "최신 가격은 운영사 페이지에서 확인해 주세요",
+    "priceRead": "가격 확인일 {date}",
+    "prices": {
+      "rov-aurora-snowmobile": { "one": "성인 {price}(13~99세), {from}~{to} 출발 기준", "range": "성인 {price}(13~99세, 날짜별 상이), {from}~{to} 출발 기준" },
+      "ruk-husky": { "one": "인당 {price}, {from}~{to} 출발 기준", "range": "인당 {price}(날짜별 상이), {from}~{to} 출발 기준" },
+      "yll-snowmobile": { "one": "기본 요금 {base}(스노모빌 한 대에 2명), 혼자 운전하면 인당 {extra} 추가" },
+      "yll-aurora-hunt": { "one": "기본 요금 {base}" }
+    },
     "source": "운영사 공식 페이지 {host}에서 {date}에 확인했습니다.",
     "bookingNote": "예약 버튼을 누르면 GetYourGuide가 열리며, 그곳의 가격은 다를 수 있습니다.",
     "methodLink": "비교 방법",
     "facts": {
       "rov-aurora-snowmobile": {
-        "price": "성인 159유로(13~99세), 2026년 12월 모든 날짜",
         "duration": "총 4~5시간, 스노모빌 탑승은 약 2시간",
         "age": "6세부터. 운전자는 18세 이상이고 자동차 운전면허(B등급)가 있어야 합니다. 15세 미만은 가이드가 끄는 썰매에 타고, 15세 이상이면서 키가 140cm 이상이면 스노모빌에 승객으로 탑니다.",
         "group": "최대 8명: 가이드당 스노모빌 4대, 한 대에 2명",
@@ -540,7 +546,6 @@ const ko: SectionCopy = {
         ]
       },
       "lev-husky-safari": {
-        "price": "썰매를 함께 타는 성인 336.92유로, 혼자 운전 시 417.99유로, 4~12세 어린이 231.63유로(2027년 1월 4일 출발, 수수료 포함)",
         "duration": "약 3시간. 레비 중심가(Hissitie 11)에서 출발해 같은 곳으로 돌아옵니다",
         "age": "4세부터. 성인 요금은 13세부터.",
         "group": null,
@@ -551,7 +556,6 @@ const ko: SectionCopy = {
         ]
       },
       "ruk-husky": {
-        "price": "인당 170유로(2026년 12월 24~26일)",
         "duration": "2시간, 그중 썰매 탑승은 약 1시간",
         "age": "썰매 운전은 15세가 넘어야 하며, 더 어린 아이는 승객으로 탑니다(1~14세는 어린이 요금)",
         "group": "4~10명",
@@ -563,7 +567,6 @@ const ko: SectionCopy = {
         ]
       },
       "yll-snowmobile": {
-        "price": "기본 요금 259유로(스노모빌 한 대에 2명), 혼자 운전하면 인당 90유로 추가",
         "duration": "6시간, 그중 주행은 약 4~5시간",
         "age": "13세 미만 어린이는 대상이 아닙니다. 운전자는 18세 이상이고 B등급 면허가 있어야 합니다. 키 140cm 이상인 동승자는 성인 요금을 냅니다.",
         "group": "정가를 내는 성인 최소 2명, 최대 인원은 명시되지 않음",
@@ -575,7 +578,6 @@ const ko: SectionCopy = {
         ]
       },
       "yll-aurora-hunt": {
-        "price": "기본 요금 119유로",
         "duration": "4시간, 버스로 약 200km 이동",
         "age": null,
         "group": null,

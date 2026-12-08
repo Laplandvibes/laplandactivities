@@ -4,7 +4,8 @@ import { ChevronDown, ListChecks, ArrowRight } from 'lucide-react';
 import { useLang, useLocalePath } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
 import { withReferral } from '../lib/referral';
-import { hintaTuore, lukupaivaKielella, luottamusTieto } from '../data/luottamus';
+import { lukupaivaKielella, luottamusTieto } from '../data/luottamus';
+import { hintaRivi } from '../data/hintaRivi';
 
 /**
  * [LV-FUNNEL] Paikallinen Umami-apuri (ei jaettua importtia). Ei saa koskaan rikkoa korttia.
@@ -64,12 +65,13 @@ export default function TrustFacts({ activityId, avoinna = false, menetelmaLinkk
   const opened = useRef(false);
   if (!tieto || !f) return null;
 
-  const tuore = hintaTuore(tieto.hinnatLuettu);
+  // [LV-HINNAT] 8.12.2026: hinta viikkoajon luvuista (src/data/hinnat.ts), vain ≤ 7 pv lukupäivästä.
+  const hinta = hintaRivi(activityId, lang, t.prices);
   const pvm = lukupaivaKielella(tieto.luettu, lang);
   const [ennen, jalkeen = ''] = t.source.split('{host}');
-  const rows: { label: string; value: string | null }[] = [
+  const rows: { label: string; value: string | null; alarivi?: string }[] = [
     { label: t.operator, value: tieto.jarjestaja },
-    { label: t.price, value: tuore ? f.price : t.priceAged },
+    { label: t.price, value: hinta ? hinta.teksti : t.priceAged, alarivi: hinta ? t.priceRead.replace('{date}', hinta.luettu) : undefined },
     { label: t.duration, value: f.duration },
     { label: t.age, value: f.age },
     { label: t.group, value: f.group },
@@ -100,6 +102,7 @@ export default function TrustFacts({ activityId, avoinna = false, menetelmaLinkk
               <dt className="text-[13px] font-semibold text-snow/70">{r.label}</dt>
               <dd className={`text-base leading-snug text-balance ${r.value ? 'text-snow' : 'text-snow/75 italic'}`}>
                 {r.value ? virkkeet(r.value).map((v) => <span key={v} className="block">{sido(v)}</span>) : t.notStated}
+                {r.alarivi && <span className="block mt-0.5 text-[15px] text-snow/70">{sido(r.alarivi)}</span>}
               </dd>
             </div>
           ))}

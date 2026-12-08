@@ -519,12 +519,18 @@ const it: SectionCopy = {
     "notFor": "Non adatto a",
     "notStated": "non indicato",
     "priceAged": "verifichi il prezzo aggiornato sulla pagina dell'operatore",
+    "priceRead": "Prezzo rilevato in data {date}",
+    "prices": {
+      "rov-aurora-snowmobile": { "one": "{price} per adulto (13–99 anni) per le partenze nel periodo {from} – {to}", "range": "{price} per adulto (13–99 anni) in base alla data, per le partenze nel periodo {from} – {to}" },
+      "ruk-husky": { "one": "{price} a persona per le partenze nel periodo {from} – {to}", "range": "{price} a persona in base alla data, per le partenze nel periodo {from} – {to}" },
+      "yll-snowmobile": { "one": "Prezzo base {base}, 2 persone per motoslitta; guidare da soli costa {extra} in più a persona" },
+      "yll-aurora-hunt": { "one": "Prezzo base {base}" }
+    },
     "source": "Dati rilevati sulla pagina dell'operatore, {host}, il {date}.",
     "bookingNote": "Il pulsante di prenotazione apre GetYourGuide, dove il prezzo può essere diverso.",
     "methodLink": "Come confrontiamo",
     "facts": {
       "rov-aurora-snowmobile": {
-        "price": "159 € per adulto (13–99 anni) in tutte le date di dicembre 2026",
         "duration": "4–5 ore in tutto, di cui circa 2 ore in motoslitta",
         "age": "Dai 6 anni. Per guidare servono almeno 18 anni e la patente B (auto). Sotto i 15 anni si viaggia su una slitta trainata dalla guida; dai 15 anni e con almeno 140 cm di altezza, sulla motoslitta come passeggeri.",
         "group": "Fino a 8 partecipanti: 4 motoslitte per guida, 2 persone per motoslitta",
@@ -537,7 +543,6 @@ const it: SectionCopy = {
         ]
       },
       "lev-husky-safari": {
-        "price": "336,92 € per adulto in slitta condivisa, 417,99 € guidando da soli, 231,63 € per bambino di 4–12 anni (partenza del 4 gennaio 2027, spese incluse)",
         "duration": "Circa 3 ore. Prelievo e rientro nel centro di Levi (Hissitie 11)",
         "age": "Dai 4 anni. Prezzo adulti dai 13 anni.",
         "group": null,
@@ -548,7 +553,6 @@ const it: SectionCopy = {
         ]
       },
       "ruk-husky": {
-        "price": "170 € a persona (dal 24 al 26 dicembre 2026)",
         "duration": "2 ore, di cui circa 1 ora in slitta",
         "age": "Per guidare la slitta bisogna avere più di 15 anni; i più piccoli viaggiano come passeggeri (biglietto bambini 1–14 anni)",
         "group": "4–10 persone",
@@ -560,7 +564,6 @@ const it: SectionCopy = {
         ]
       },
       "yll-snowmobile": {
-        "price": "Prezzo base 259 €, 2 persone per motoslitta; guidare da soli costa 90 € in più a persona",
         "duration": "6 ore, di cui circa 4–5 ore di guida",
         "age": "Non adatto ai bambini sotto i 13 anni. Per guidare servono almeno 18 anni e la patente B. I passeggeri alti almeno 140 cm pagano il prezzo adulti.",
         "group": "Almeno 2 adulti a tariffa intera; massimo non indicato",
@@ -572,7 +575,6 @@ const it: SectionCopy = {
         ]
       },
       "yll-aurora-hunt": {
-        "price": "Prezzo base 119 €",
         "duration": "4 ore, circa 200 km in autobus",
         "age": null,
         "group": null,

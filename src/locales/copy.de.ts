@@ -580,12 +580,18 @@ const de: SectionCopy = {
     "notFor": "Nicht geeignet für",
     "notStated": "nicht angegeben",
     "priceAged": "Den aktuellen Preis finden Sie auf der Seite des Veranstalters",
+    "priceRead": "Preis abgerufen am {date}",
+    "prices": {
+      "rov-aurora-snowmobile": { "one": "{price} pro Erwachsenen (13–99 Jahre) für Termine zwischen dem {from} und dem {to}", "range": "{price} pro Erwachsenen (13–99 Jahre), je nach Termin zwischen dem {from} und dem {to}" },
+      "ruk-husky": { "one": "{price} pro Person für Termine zwischen dem {from} und dem {to}", "range": "{price} pro Person, je nach Termin zwischen dem {from} und dem {to}" },
+      "yll-snowmobile": { "one": "{base} Grundpreis, 2 Personen pro Schneemobil; allein zu fahren kostet {extra} mehr pro Person" },
+      "yll-aurora-hunt": { "one": "{base} Grundpreis" }
+    },
     "source": "Am {date} auf der eigenen Seite des Veranstalters {host} gelesen.",
     "bookingNote": "Der Buchungsbutton öffnet GetYourGuide, dort kann der Preis abweichen.",
     "methodLink": "So vergleichen wir",
     "facts": {
       "rov-aurora-snowmobile": {
-        "price": "159 € pro Erwachsenen (13–99 Jahre) an allen Terminen im Dezember 2026",
         "duration": "Insgesamt 4–5 Stunden, davon etwa 2 Stunden auf dem Schneemobil",
         "age": "Ab 6 Jahren. Wer selbst fährt, muss mindestens 18 Jahre alt sein und einen Führerschein der Klasse B (Pkw) haben. Kinder unter 15 sitzen in einem Schlitten, den der Guide zieht; ab 15 Jahren und mit mindestens 140 cm Körpergröße fahren sie als Mitfahrer auf dem Schneemobil.",
         "group": "Bis zu 8 Gäste: 4 Schneemobile pro Guide, 2 Personen pro Schneemobil",
@@ -598,7 +604,6 @@ const de: SectionCopy = {
         ]
       },
       "lev-husky-safari": {
-        "price": "336,92 € pro Erwachsenen bei geteiltem Schlitten, 417,99 € bei Alleinfahrt, 231,63 € pro Kind von 4 bis 12 Jahren (Abfahrt am 4. Januar 2027, Gebühren inklusive)",
         "duration": "Etwa 3 Stunden. Abholung im Zentrum von Levi (Hissitie 11) und Rückfahrt dorthin",
         "age": "Ab 4 Jahren. Erwachsenenpreis ab 13 Jahren.",
         "group": null,
@@ -609,7 +614,6 @@ const de: SectionCopy = {
         ]
       },
       "ruk-husky": {
-        "price": "170 € pro Person (24.–26. Dezember 2026)",
         "duration": "2 Stunden, davon etwa 1 Stunde im Schlitten",
         "age": "Lenken dürfen nur Personen über 15; jüngere Kinder fahren als Passagiere mit (Kinderticket für 1–14 Jahre)",
         "group": "4–10 Personen",
@@ -621,7 +625,6 @@ const de: SectionCopy = {
         ]
       },
       "yll-snowmobile": {
-        "price": "259 € Grundpreis, 2 Personen pro Schneemobil; allein zu fahren kostet 90 € mehr pro Person",
         "duration": "6 Stunden, davon etwa 4–5 Stunden Fahrzeit",
         "age": "Nicht für Kinder unter 13 Jahren. Wer selbst fährt, muss mindestens 18 Jahre alt sein und einen Führerschein der Klasse B haben. Mitfahrer mit mindestens 140 cm Körpergröße zahlen den Erwachsenenpreis.",
         "group": "Mindestens 2 Erwachsene zum vollen Preis; keine Höchstzahl angegeben",
@@ -633,7 +636,6 @@ const de: SectionCopy = {
         ]
       },
       "yll-aurora-hunt": {
-        "price": "119 € Grundpreis",
         "duration": "4 Stunden, etwa 200 km mit dem Bus",
         "age": null,
         "group": null,

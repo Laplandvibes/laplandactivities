@@ -580,12 +580,18 @@ const zhCN: SectionCopy = {
     "notFor": "不适合人群",
     "notStated": "未注明",
     "priceAged": "请到运营商页面查看最新价格",
+    "priceRead": "价格截至{date}",
+    "prices": {
+      "rov-aurora-snowmobile": { "one": "每位成人 {price}（13–99 岁），适用于{from}至{to}期间出发", "range": "每位成人 {price}（13–99 岁），视日期而定，适用于{from}至{to}期间出发" },
+      "ruk-husky": { "one": "每人 {price}，适用于{from}至{to}期间出发", "range": "每人 {price}，视日期而定，适用于{from}至{to}期间出发" },
+      "yll-snowmobile": { "one": "基本价 {base}，每台雪地摩托 2 人；独自驾驶每人加收 {extra}" },
+      "yll-aurora-hunt": { "one": "基本价 {base}" }
+    },
     "source": "于{date}在运营商官网 {host} 查阅。",
     "bookingNote": "预订按钮会打开 GetYourGuide，那里的价格可能不同。",
     "methodLink": "我们如何比较",
     "facts": {
       "rov-aurora-snowmobile": {
-        "price": "每位成人 159 欧元（13–99 岁），适用于2026年12月所有日期",
         "duration": "全程 4–5 小时，其中骑雪地摩托约 2 小时",
         "age": "6 岁起。驾驶者须年满 18 岁并持有汽车驾照（B 类）。未满 15 岁的儿童乘坐向导牵引的雪橇；年满 15 岁且身高至少 140 厘米者，可作为乘客坐上雪地摩托。",
         "group": "最多 8 位客人：每位向导带 4 台雪地摩托，每台 2 人",
@@ -598,7 +604,6 @@ const zhCN: SectionCopy = {
         ]
       },
       "lev-husky-safari": {
-        "price": "共乘雪橇的成人每位 336.92 欧元，独自驾驶 417.99 欧元，4–12 岁儿童每位 231.63 欧元（2027年1月4日出发，含各项费用）",
         "duration": "约 3 小时。接送地点为 Levi 中心（Hissitie 11）",
         "age": "4 岁起。13 岁起按成人价。",
         "group": null,
@@ -609,7 +614,6 @@ const zhCN: SectionCopy = {
         ]
       },
       "ruk-husky": {
-        "price": "每人 170 欧元（2026年12月24日至26日）",
         "duration": "2 小时，其中乘坐雪橇约 1 小时",
         "age": "驾驭雪橇者须超过 15 岁；更小的孩子作为乘客同乘（1–14 岁购买儿童票）",
         "group": "4–10 人",
@@ -621,7 +625,6 @@ const zhCN: SectionCopy = {
         ]
       },
       "yll-snowmobile": {
-        "price": "基本价 259 欧元，每台雪地摩托 2 人；独自驾驶每人加收 90 欧元",
         "duration": "6 小时，其中驾驶约 4–5 小时",
         "age": "不适合未满 13 岁的儿童。驾驶者须年满 18 岁并持有 B 类驾照。身高至少 140 厘米的乘客按成人价付费。",
         "group": "至少 2 位支付全价的成人；未注明人数上限",
@@ -633,7 +636,6 @@ const zhCN: SectionCopy = {
         ]
       },
       "yll-aurora-hunt": {
-        "price": "基本价 119 欧元",
         "duration": "4 小时，乘大巴约 200 公里",
         "age": null,
         "group": null,

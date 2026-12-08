@@ -519,12 +519,18 @@ const nl: SectionCopy = {
     "notFor": "Niet geschikt voor",
     "notStated": "niet vermeld",
     "priceAged": "bekijk de actuele prijs op de pagina van de aanbieder",
+    "priceRead": "Prijs gecontroleerd op {date}",
+    "prices": {
+      "rov-aurora-snowmobile": { "one": "{price} per volwassene (13–99 jaar) voor tochten tussen {from} en {to}", "range": "{price} per volwassene (13–99 jaar), afhankelijk van de vertrekdatum tussen {from} en {to}" },
+      "ruk-husky": { "one": "{price} per persoon voor tochten tussen {from} en {to}", "range": "{price} per persoon, afhankelijk van de vertrekdatum tussen {from} en {to}" },
+      "yll-snowmobile": { "one": "Basisprijs {base}, 2 personen per sneeuwscooter; wie alleen rijdt, betaalt {extra} meer per persoon" },
+      "yll-aurora-hunt": { "one": "Basisprijs {base}" }
+    },
     "source": "Op {date} gelezen op {host}, de eigen site van de aanbieder.",
     "bookingNote": "De boekingsknop opent GetYourGuide, waar de prijs kan afwijken.",
     "methodLink": "Zo vergelijken wij",
     "facts": {
       "rov-aurora-snowmobile": {
-        "price": "€ 159 per volwassene (13–99 jaar) op alle data in december 2026",
         "duration": "4–5 uur in totaal, waarvan ongeveer 2 uur op de sneeuwscooter",
         "age": "Vanaf 6 jaar. Bestuurders moeten minstens 18 zijn en een autorijbewijs (rijbewijs B) hebben. Kinderen onder 15 zitten in een slee die de gids trekt; vanaf 15 jaar en minstens 140 cm lang rijden ze als passagier mee op de sneeuwscooter.",
         "group": "Maximaal 8 gasten: 4 sneeuwscooters per gids, 2 personen per sneeuwscooter",
@@ -537,7 +543,6 @@ const nl: SectionCopy = {
         ]
       },
       "lev-husky-safari": {
-        "price": "€ 336,92 per volwassene bij een gedeelde slee, € 417,99 als u alleen rijdt, € 231,63 per kind van 4–12 jaar (vertrek op 4 januari 2027, inclusief kosten)",
         "duration": "Ongeveer 3 uur. Ophalen in en terugbrengen naar het centrum van Levi (Hissitie 11)",
         "age": "Vanaf 4 jaar. Volwassenenprijs vanaf 13 jaar.",
         "group": null,
@@ -548,7 +553,6 @@ const nl: SectionCopy = {
         ]
       },
       "ruk-husky": {
-        "price": "€ 170 per persoon (24–26 december 2026)",
         "duration": "2 uur, waarvan ongeveer 1 uur op de slee",
         "age": "Bestuurders moeten ouder dan 15 zijn; jongere kinderen rijden mee als passagier (kinderticket voor 1–14 jaar)",
         "group": "4–10 personen",
@@ -560,7 +564,6 @@ const nl: SectionCopy = {
         ]
       },
       "yll-snowmobile": {
-        "price": "Basisprijs € 259, 2 personen per sneeuwscooter; wie alleen rijdt, betaalt € 90 meer per persoon",
         "duration": "6 uur, waarvan ongeveer 4–5 uur rijden",
         "age": "Niet voor kinderen onder 13 jaar. Bestuurders moeten minstens 18 zijn en een rijbewijs B hebben. Passagiers van minstens 140 cm betalen de volwassenenprijs.",
         "group": "Minstens 2 volwassenen die de volle prijs betalen; geen maximum vermeld",
@@ -572,7 +575,6 @@ const nl: SectionCopy = {
         ]
       },
       "yll-aurora-hunt": {
-        "price": "Basisprijs € 119",
         "duration": "4 uur, ongeveer 200 km met de bus",
         "age": null,
         "group": null,

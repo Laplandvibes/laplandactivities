@@ -24,7 +24,11 @@
  * 🔴 Hinta näkyy vain HINTA_TUORE_PV päivää lukupäivästä (sama sääntö kuin GetYourGuide-
  * hinnoissa, lv_permanent_rules §40). Sen jälkeen rivi ohjaa järjestäjän sivulle. Tarkistus
  * tehdään selaimessa piirrettäessä (createRoot, ei hydraatiota), joten vanha build ei näytä
- * vanhaa hintaa. Uusi luku = päivitä `hinnatLuettu` ja hinnat 12 kielitiedostoon samalla kertaa.
+ * vanhaa hintaa.
+ * 8.12.2026 (Vesa: "A: viikkoluku"): hinnat eivät ole enää tekstissä vaan luvuissa src/data/hinnat.ts,
+ * jonka scripts/lue-hinnat.mjs kirjoittaa joka torstai (Windowsin ajastin "LV Activities Hinnat").
+ * Paneelin teksti muotoillaan luvuista: src/data/hintaRivi.ts + copy.<kieli>.ts trust.prices.
+ * Polar Lights Tours (FareHarbor) ei ole luvussa: FareHarborin robots.txt kieltää koneluvun ⇒ ei hintaa.
  */
 
 export const HINTA_TUORE_PV = 7;
@@ -38,47 +42,41 @@ export interface Jarjestajatieto {
   lahdeNimi: string;
   /** Päivä, jolloin muut luvut kuin hinta luettiin (ISO). */
   luettu: string;
-  /** Päivä, jolloin hinta luettiin (ISO). Hinta piilotetaan HINTA_TUORE_PV päivän jälkeen. */
-  hinnatLuettu: string;
   /** GetYourGuide-tuote, jonka järjestäjäksi tämä nimi luettiin GYG:n tuotesivulta. */
   gygTuote: string;
 }
 
 export const LUOTTAMUS: Record<string, Jarjestajatieto> = {
-  // Rovaniemi. Hinta järjestäjän oman Bókun-varauskalenterin joulukuun päivistä (sama kaikilla).
+  // Rovaniemi. Hinta viikoittain järjestäjän Bókun-varauskalenterista (src/data/hinnat.ts).
   'rov-aurora-snowmobile': {
     jarjestaja: 'Arctic GM',
     lahde: 'https://www.arcticgm.com/tour/rovaniemi-snowmobile-evening-safari-northern-lights-opportunity-small-group',
     lahdeNimi: 'arcticgm.com',
     luettu: '2026-12-05',
-    hinnatLuettu: '2026-12-05',
     gygTuote: 't1120706',
   },
-  // Levi. Hinnat järjestäjän FareHarbor-varauksesta 4.1.2027 lähdölle (joulukuussa lähtöjä vain 28.12.).
+  // Levi. Ei hintaa: FareHarborin robots.txt kieltää koneluvun, paneeli ohjaa järjestäjän sivulle.
   'lev-husky-safari': {
     jarjestaja: 'Polar Lights Tours',
     lahde: 'https://polarlightstours.fi/husky-experiences/',
     lahdeNimi: 'polarlightstours.fi',
     luettu: '2026-12-05',
-    hinnatLuettu: '2026-12-05',
     gygTuote: 't510769',
   },
-  // Ruka. Hinta järjestäjän Bókun-kalenterista 24.–26.12.2026 (kausi alkaa 23.12.).
+  // Ruka. Hinta viikoittain järjestäjän Bókun-kalenterista (src/data/hinnat.ts).
   'ruk-husky': {
     jarjestaja: 'Lammintupa',
     lahde: 'https://lammintupa.fi/huskysafari-10km/',
     lahdeNimi: 'lammintupa.fi',
     luettu: '2026-12-05',
-    hinnatLuettu: '2026-12-05',
     gygTuote: 't1107156',
   },
-  // Ylläs. Perushinta suoraan järjestäjän sivulta.
+  // Ylläs. Perushinta viikoittain järjestäjän retkisivulta (src/data/hinnat.ts).
   'yll-snowmobile': {
     jarjestaja: 'Safartica',
     lahde: 'https://www.safartica.com/experience/escape-to-wilderness-full-day-snowmobile-safari-in-yllas/',
     lahdeNimi: 'safartica.com',
     luettu: '2026-12-05',
-    hinnatLuettu: '2026-12-05',
     gygTuote: 't96006',
   },
   'yll-aurora-hunt': {
@@ -86,7 +84,6 @@ export const LUOTTAMUS: Record<string, Jarjestajatieto> = {
     lahde: 'https://www.safartica.com/experience/seeking-northern-lights-photo-tour-yllas/',
     lahdeNimi: 'safartica.com',
     luettu: '2026-12-05',
-    hinnatLuettu: '2026-12-05',
     gygTuote: 't672280',
   },
 };
@@ -98,8 +95,8 @@ function paiva(iso: string): number {
 }
 
 /** Onko hinta yhä näytettävä: enintään HINTA_TUORE_PV päivää lukupäivästä. */
-export function hintaTuore(hinnatLuettu: string, nyt: Date = new Date()): boolean {
-  const ika = (nyt.getTime() - paiva(hinnatLuettu)) / 86_400_000;
+export function hintaTuore(luettu: string, nyt: Date = new Date()): boolean {
+  const ika = (nyt.getTime() - paiva(luettu)) / 86_400_000;
   return ika >= -1 && ika <= HINTA_TUORE_PV + 0.5;
 }
 
@@ -108,6 +105,14 @@ const PAIVAKIELI: Record<string, string> = {
   en: 'en-GB', fi: 'fi-FI', de: 'de-DE', ja: 'ja-JP', es: 'es-ES', 'pt-BR': 'pt-BR',
   'zh-CN': 'zh-CN', ko: 'ko-KR', fr: 'fr-FR', it: 'it-IT', nl: 'nl-NL', sv: 'sv-SE',
 };
+
+/** Lähtöpäivä lukijan kielellä hintarivillä: "9.12.2026" / "9 December 2026" / "2026年12月9日". */
+export function lahtoPaivaKielella(iso: string, lang: string): string {
+  const o: Intl.DateTimeFormatOptions = lang === 'fi'
+    ? { day: 'numeric', month: 'numeric', year: 'numeric', timeZone: 'UTC' }
+    : { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' };
+  return new Intl.DateTimeFormat(PAIVAKIELI[lang] ?? 'en-GB', o).format(new Date(paiva(iso)));
+}
 
 /** Lukupäivä lukijan kielellä, esim. "5.12.2026" / "5 Dec 2026" / "2026年12月5日". */
 export function lukupaivaKielella(iso: string, lang: string): string {

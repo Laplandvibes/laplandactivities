@@ -340,12 +340,18 @@ const sv: SectionCopy = {
     "notFor": "Passar inte för",
     "notStated": "anges inte",
     "priceAged": "se aktuellt pris på arrangörens sida",
+    "priceRead": "Priset hämtat {date}",
+    "prices": {
+      "rov-aurora-snowmobile": { "one": "{price} per vuxen (13–99 år) för avgångar mellan {from} och {to}", "range": "{price} per vuxen (13–99 år) beroende på datum, för avgångar mellan {from} och {to}" },
+      "ruk-husky": { "one": "{price} per person för avgångar mellan {from} och {to}", "range": "{price} per person beroende på datum, för avgångar mellan {from} och {to}" },
+      "yll-snowmobile": { "one": "Grundpris {base}, 2 personer per snöskoter; att köra ensam kostar {extra} mer per person" },
+      "yll-aurora-hunt": { "one": "Grundpris {base}" }
+    },
     "source": "Läst på arrangörens egen sida {host} den {date}.",
     "bookingNote": "Bokningsknappen öppnar GetYourGuide, där priset kan vara ett annat.",
     "methodLink": "Så jämför vi",
     "facts": {
       "rov-aurora-snowmobile": {
-        "price": "159 € per vuxen (13–99 år) på alla datum i december 2026",
         "duration": "4–5 timmar totalt, varav cirka 2 timmar på snöskotern",
         "age": "Från 6 år. Föraren måste vara minst 18 år och ha körkort för bil (behörighet B). Barn under 15 åker i en släde som guiden drar; från 15 år och minst 140 cm långa åker de med som passagerare på snöskotern.",
         "group": "Högst 8 gäster: 4 snöskotrar per guide, 2 personer per snöskoter",
@@ -358,7 +364,6 @@ const sv: SectionCopy = {
         ]
       },
       "lev-husky-safari": {
-        "price": "336,92 € per vuxen som delar släde, 417,99 € om du kör ensam, 231,63 € per barn 4–12 år (avgång 4 januari 2027, avgifter ingår)",
         "duration": "Cirka 3 timmar. Upphämtning och avlämning i Levi centrum (Hissitie 11)",
         "age": "Från 4 år. Vuxenpris från 13 år.",
         "group": null,
@@ -369,7 +374,6 @@ const sv: SectionCopy = {
         ]
       },
       "ruk-husky": {
-        "price": "170 € per person (24–26 december 2026)",
         "duration": "2 timmar, varav cirka 1 timme i släden",
         "age": "Föraren måste vara över 15 år; yngre barn åker med som passagerare (barnbiljett för 1–14 år)",
         "group": "4–10 personer",
@@ -381,7 +385,6 @@ const sv: SectionCopy = {
         ]
       },
       "yll-snowmobile": {
-        "price": "Grundpris 259 €, 2 personer per snöskoter; att köra ensam kostar 90 € mer per person",
         "duration": "6 timmar, varav cirka 4–5 timmars körning",
         "age": "Inte för barn under 13 år. Föraren måste vara minst 18 år och ha körkort för bil (behörighet B). Passagerare som är minst 140 cm långa betalar vuxenpris.",
         "group": "Minst 2 vuxna som betalar fullt pris; inget maxantal anges",
@@ -393,7 +396,6 @@ const sv: SectionCopy = {
         ]
       },
       "yll-aurora-hunt": {
-        "price": "Grundpris 119 €",
         "duration": "4 timmar, cirka 200 km med buss",
         "age": null,
         "group": null,

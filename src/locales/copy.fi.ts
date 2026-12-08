@@ -597,12 +597,18 @@ const fi: SectionCopy = {
     "notFor": "Ei sovi",
     "notStated": "ei kerrottu",
     "priceAged": "katso ajantasainen hinta järjestäjän sivulta",
+    "priceRead": "Hinta luettu {date}",
+    "prices": {
+      "rov-aurora-snowmobile": { "one": "{price} aikuiselta (13–99 v) lähdöille {from}–{to}", "range": "{price} aikuiselta (13–99 v) lähdöille {from}–{to}, päivästä riippuen" },
+      "ruk-husky": { "one": "{price} henkilöltä lähdöille {from}–{to}", "range": "{price} henkilöltä lähdöille {from}–{to}, päivästä riippuen" },
+      "yll-snowmobile": { "one": "{base} perushinta, 2 henkeä kelkassa; yksin ajaminen maksaa {extra} enemmän henkilöltä" },
+      "yll-aurora-hunt": { "one": "{base} perushinta" }
+    },
     "source": "Luettu {date} järjestäjän omalta sivulta {host}.",
     "bookingNote": "Varausnappi avaa GetYourGuiden, jossa hinta voi poiketa järjestäjän omasta hinnasta.",
     "methodLink": "Miten vertailemme",
     "facts": {
       "rov-aurora-snowmobile": {
-        "price": "159 € aikuiselta (13–99 v) kaikkina joulukuun 2026 päivinä",
         "duration": "4–5 tuntia, josta moottorikelkalla noin 2 tuntia",
         "age": "6 vuotta. Kuljettajan on oltava vähintään 18-vuotias, ja hänellä on oltava henkilöauton ajokortti (B). Alle 15-vuotiaat istuvat oppaan vetämässä reessä, 15 vuotta täyttäneet ja vähintään 140 cm pitkät kelkan kyydissä.",
         "group": "Enintään 8 asiakasta: 4 kelkkaa opasta kohden, 2 henkeä kelkassa",
@@ -615,7 +621,6 @@ const fi: SectionCopy = {
         ]
       },
       "lev-husky-safari": {
-        "price": "336,92 € aikuiselta jaetulla reellä, 417,99 € yksin ajaen, 231,63 € 4–12-vuotiaalta lapselta (lähtö 4.1.2027, maksut sisältyvät)",
         "duration": "Noin 3 tuntia. Nouto Levin keskustasta (Hissitie 11) ja paluu samaan paikkaan",
         "age": "4 vuotta. Aikuisen hinta 13-vuotiaasta alkaen.",
         "group": null,
@@ -626,7 +631,6 @@ const fi: SectionCopy = {
         ]
       },
       "ruk-husky": {
-        "price": "170 € henkilöltä (24.–26.12.2026)",
         "duration": "2 tuntia, josta reessä noin tunti",
         "age": "Ohjastajan on oltava yli 15-vuotias, nuoremmat ovat kyydissä matkustajina (lapsilippu 1–14-vuotiaille)",
         "group": "4–10 henkeä",
@@ -638,7 +642,6 @@ const fi: SectionCopy = {
         ]
       },
       "yll-snowmobile": {
-        "price": "259 € perushinta, 2 henkeä kelkassa; yksin ajaminen maksaa 90 € enemmän henkilöltä",
         "duration": "6 tuntia, josta ajoa noin 4–5 tuntia",
         "age": "13 vuotta. Kuljettajan on oltava vähintään 18-vuotias, ja hänellä on oltava henkilöauton ajokortti (B). Vähintään 140 cm pitkä matkustaja maksaa aikuisen hinnan.",
         "group": "Vähintään 2 täyttä hintaa maksavaa aikuista; enimmäismäärää ei kerrottu",
@@ -650,7 +653,6 @@ const fi: SectionCopy = {
         ]
       },
       "yll-aurora-hunt": {
-        "price": "119 € perushinta",
         "duration": "4 tuntia, bussilla noin 200 km",
         "age": null,
         "group": null,
