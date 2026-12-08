@@ -4,6 +4,11 @@ import { gygAvailable } from '../shared/gyg/picks';
 export interface Activity {
   id: string;
   title: string;
+  /**
+   * Yritys, jonka retken kortin nappi avaa (GetYourGuide-tuotteen tarjoaja, virallisen sivun
+   * ylläpitäjä tai maksettu kumppani). Tyhjä = nappi avaa monen järjestäjän listan tai retki on
+   * omatoiminen. Lähde ja lukupäivä: src/data/jarjestajat.json; portti scripts/assert-jarjestajat.mjs.
+   */
   operator: string;
   destination: string;
   destinationSlug: string;
@@ -42,7 +47,7 @@ export const activities: Activity[] = [
   {
     id: 'rov-santa-village',
     title: 'Santa Claus Village Experience',
-    operator: 'Santa Claus Village',
+    operator: 'Wonderlapland',
     destination: 'Rovaniemi',
     destinationSlug: 'rovaniemi',
     category: 'Culture & Heritage',
@@ -59,7 +64,7 @@ export const activities: Activity[] = [
   {
     id: 'rov-husky-safari',
     title: 'Husky Safari & Kennel Visit',
-    operator: 'Beyond Arctic',
+    operator: '',
     destination: 'Rovaniemi',
     destinationSlug: 'rovaniemi',
     category: 'Animal Experiences',
@@ -76,7 +81,7 @@ export const activities: Activity[] = [
   {
     id: 'rov-reindeer-farm',
     title: 'Reindeer Farm & Sleigh Ride',
-    operator: 'Sirmakko Reindeer Farm',
+    operator: 'Arctic Circle Snowmobile Park',
     destination: 'Rovaniemi',
     destinationSlug: 'rovaniemi',
     category: 'Animal Experiences',
@@ -92,7 +97,7 @@ export const activities: Activity[] = [
   {
     id: 'rov-husky-summer',
     title: 'Summer Husky Kennel Visit & Puppy Meet',
-    operator: 'Rovaniemi husky kennels',
+    operator: '',
     destination: 'Rovaniemi',
     destinationSlug: 'rovaniemi',
     category: 'Animal Experiences',
@@ -108,7 +113,7 @@ export const activities: Activity[] = [
   {
     id: 'rov-snowmobile-full',
     title: 'Full-Day Wilderness Snowmobile Expedition',
-    operator: 'Arctic Circle Snowmobile Park',
+    operator: 'Wild About Lapland',
     destination: 'Rovaniemi',
     destinationSlug: 'rovaniemi',
     category: 'Adventure',
@@ -125,7 +130,7 @@ export const activities: Activity[] = [
   {
     id: 'rov-ice-karting',
     title: 'Family Snowmobile & Ice Karting Combo',
-    operator: 'Arctic Circle Snowmobile Park',
+    operator: 'Access Lapland',
     destination: 'Rovaniemi',
     destinationSlug: 'rovaniemi',
     category: 'Adventure',
@@ -157,7 +162,7 @@ export const activities: Activity[] = [
   {
     id: 'rov-ranua-zoo',
     title: 'Ranua Wildlife Park - Polar Bears',
-    operator: 'Ranua Wildlife Park',
+    operator: 'SV Travel Rovaniemi',
     destination: 'Rovaniemi',
     destinationSlug: 'rovaniemi',
     category: 'Animal Experiences',
@@ -173,7 +178,7 @@ export const activities: Activity[] = [
   {
     id: 'rov-ice-floating',
     title: 'Arctic Ice Floating Experience',
-    operator: 'Beyond Arctic',
+    operator: 'Nordic Adventures',
     destination: 'Rovaniemi',
     destinationSlug: 'rovaniemi',
     category: 'Wellness',
@@ -221,7 +226,7 @@ export const activities: Activity[] = [
   {
     id: 'rov-ounasvaara-ski',
     title: 'Ounasvaara Skiing & Snowboarding',
-    operator: 'Ounasvaara Ski Resort',
+    operator: 'Ounasvaara Outdoor Resort',
     destination: 'Rovaniemi',
     destinationSlug: 'rovaniemi',
     category: 'Winter Sports',
@@ -237,7 +242,7 @@ export const activities: Activity[] = [
   {
     id: 'rov-campfire-dinner',
     title: 'Wilderness Campfire Dinner',
-    operator: 'Local wilderness guides',
+    operator: '',
     destination: 'Rovaniemi',
     destinationSlug: 'rovaniemi',
     category: 'Food & Drink',
@@ -272,7 +277,7 @@ export const activities: Activity[] = [
   {
     id: 'lev-ice-karting',
     title: 'Ice Karting on Frozen Lake',
-    operator: 'Local activity operators',
+    operator: 'Ice Karting Levi',
     destination: 'Levi',
     destinationSlug: 'levi',
     category: 'Adventure',
@@ -304,7 +309,7 @@ export const activities: Activity[] = [
   {
     id: 'lev-samiland',
     title: 'Samiland Reindeer & Culture',
-    operator: 'Samiland',
+    operator: 'Polar Star Travel',
     destination: 'Levi',
     destinationSlug: 'levi',
     category: 'Animal Experiences',
@@ -336,7 +341,7 @@ export const activities: Activity[] = [
   {
     id: 'lev-snowmobile',
     title: 'Snowmobile Safari to Reindeer Farm',
-    operator: 'Lapland Safaris',
+    operator: '',
     destination: 'Levi',
     destinationSlug: 'levi',
     category: 'Adventure',
@@ -352,7 +357,7 @@ export const activities: Activity[] = [
   {
     id: 'lev-aurora-photo',
     title: 'Northern Lights Photography Tour',
-    operator: 'Local photography guides',
+    operator: 'Wonderlapland',
     destination: 'Levi',
     destinationSlug: 'levi',
     category: 'Northern Lights',
@@ -368,7 +373,7 @@ export const activities: Activity[] = [
   {
     id: 'lev-midnight-sun-golf',
     title: 'Midnight Sun Golf',
-    operator: 'Levi Golf & Country Club',
+    operator: 'Levi Golf',
     destination: 'Levi',
     destinationSlug: 'levi',
     category: 'Summer Adventures',
@@ -384,7 +389,7 @@ export const activities: Activity[] = [
   {
     id: 'lev-ice-fishing',
     title: 'Ice Fishing on Frozen Lake',
-    operator: 'Lapland Safaris',
+    operator: 'Beyond Arctic',
     destination: 'Levi',
     destinationSlug: 'levi',
     category: 'Adventure',
@@ -400,7 +405,7 @@ export const activities: Activity[] = [
   {
     id: 'lev-fatbike',
     title: 'Fat Bike Tour Through Snow Forest',
-    operator: 'Local activity operators',
+    operator: 'Polar Star Travel',
     destination: 'Levi',
     destinationSlug: 'levi',
     category: 'Winter Sports',
@@ -432,7 +437,7 @@ export const activities: Activity[] = [
   {
     id: 'lev-kota-dinner',
     title: 'Lappish Kammi Dinner by Open Fire',
-    operator: 'Saamen Kammi',
+    operator: '',
     destination: 'Levi',
     destinationSlug: 'levi',
     category: 'Food & Drink',
@@ -499,7 +504,7 @@ export const activities: Activity[] = [
   {
     id: 'yll-pallas-hike',
     title: 'Pallas-Yllästunturi National Park Hike',
-    operator: 'Ylläs Experience',
+    operator: 'Metsähallitus',
     destination: 'Ylläs',
     destinationSlug: 'yllas',
     category: 'Summer Adventures',
@@ -515,7 +520,7 @@ export const activities: Activity[] = [
   {
     id: 'yll-husky',
     title: 'Husky Day Safari in Pallas-Yllästunturi National Park',
-    operator: 'Pallas Husky',
+    operator: '',
     destination: 'Ylläs',
     destinationSlug: 'yllas',
     category: 'Animal Experiences',
@@ -531,7 +536,7 @@ export const activities: Activity[] = [
   {
     id: 'yll-snowshoe',
     title: 'Snowshoeing in Ancient Forest',
-    operator: 'SnowFun Safaris',
+    operator: 'Safartica',
     destination: 'Ylläs',
     destinationSlug: 'yllas',
     category: 'Winter Sports',
@@ -563,7 +568,7 @@ export const activities: Activity[] = [
   {
     id: 'yll-reindeer',
     title: 'Reindeer Sleigh Ride in Ylläs',
-    operator: 'SnowFun Safaris',
+    operator: '',
     destination: 'Ylläs',
     destinationSlug: 'yllas',
     category: 'Animal Experiences',
@@ -579,7 +584,7 @@ export const activities: Activity[] = [
   {
     id: 'yll-cross-country',
     title: 'Cross-Country Skiing in Pallas',
-    operator: 'Ylläs Ski Resort',
+    operator: '',
     destination: 'Ylläs',
     destinationSlug: 'yllas',
     category: 'Winter Sports',
@@ -597,7 +602,7 @@ export const activities: Activity[] = [
   {
     id: 'saa-gold-panning',
     title: 'Gold Panning at Tankavaara',
-    operator: 'Tankavaara Gold Village',
+    operator: '',
     destination: 'Saariselkä',
     destinationSlug: 'saariselka',
     category: 'Culture & Heritage',
@@ -613,7 +618,7 @@ export const activities: Activity[] = [
   {
     id: 'saa-amethyst-mine',
     title: 'Amethyst Mine Day Trip (Luosto)',
-    operator: 'Amethyst Mine Lapland',
+    operator: 'UniQ Lapland',
     destination: 'Saariselkä',
     destinationSlug: 'saariselka',
     category: 'Culture & Heritage',
@@ -646,7 +651,7 @@ export const activities: Activity[] = [
   {
     id: 'saa-kiilopaa-sauna',
     title: 'Kiilopää Smoke Sauna & Ice Swim',
-    operator: 'Suomen Latu Kiilopää',
+    operator: '',
     destination: 'Saariselkä',
     destinationSlug: 'saariselka',
     category: 'Wellness',
@@ -662,7 +667,7 @@ export const activities: Activity[] = [
   {
     id: 'saa-snowmobile',
     title: 'Snowmobile Safari in Saariselkä Wilderness',
-    operator: 'Lapland Safaris',
+    operator: 'Lapland Welcome',
     destination: 'Saariselkä',
     destinationSlug: 'saariselka',
     category: 'Adventure',
@@ -678,7 +683,7 @@ export const activities: Activity[] = [
   {
     id: 'saa-aurora-hunt',
     title: 'Northern Lights Bus Tour from Saariselkä',
-    operator: 'Lapland Safaris',
+    operator: 'Arctic Timetravels',
     destination: 'Saariselkä',
     destinationSlug: 'saariselka',
     category: 'Northern Lights',
@@ -694,7 +699,7 @@ export const activities: Activity[] = [
   {
     id: 'saa-ice-fishing',
     title: 'Arctic Ice Fishing Experience',
-    operator: 'Lapland Safaris',
+    operator: 'Arctic Tours',
     destination: 'Saariselkä',
     destinationSlug: 'saariselka',
     category: 'Adventure',
@@ -744,7 +749,7 @@ export const activities: Activity[] = [
   {
     id: 'ina-midnight-kayak',
     title: 'Midnight Sun Kayaking on Lake Inari',
-    operator: 'Local guides',
+    operator: '',
     destination: 'Inari',
     destinationSlug: 'inari',
     category: 'Summer Adventures',
@@ -760,7 +765,7 @@ export const activities: Activity[] = [
   {
     id: 'ina-sami-experience',
     title: 'Authentic Sámi Reindeer Herding',
-    operator: 'Local reindeer-herding families',
+    operator: 'Finntation',
     destination: 'Inari',
     destinationSlug: 'inari',
     category: 'Animal Experiences',
@@ -792,7 +797,7 @@ export const activities: Activity[] = [
   {
     id: 'ina-aurora',
     title: 'Northern Lights Hunt from Inari',
-    operator: 'Local aurora guides',
+    operator: 'Arctic Guides',
     destination: 'Inari',
     destinationSlug: 'inari',
     category: 'Northern Lights',
@@ -808,7 +813,7 @@ export const activities: Activity[] = [
   {
     id: 'ina-berry-foraging',
     title: 'Wild Berry & Mushroom Foraging',
-    operator: 'Local nature guides',
+    operator: '',
     destination: 'Inari',
     destinationSlug: 'inari',
     category: 'Food & Drink',
@@ -826,7 +831,7 @@ export const activities: Activity[] = [
   {
     id: 'ruk-ski-resort',
     title: 'Ruka Ski Resort',
-    operator: 'Ruka Ski Resort',
+    operator: 'Rukakeskus',
     destination: 'Ruka',
     destinationSlug: 'ruka',
     category: 'Winter Sports',
@@ -859,7 +864,7 @@ export const activities: Activity[] = [
   {
     id: 'ruk-bear-watching',
     title: 'Wild Bear Watching from Hide',
-    operator: 'Local wildlife guides',
+    operator: 'Bear Kuusamo',
     destination: 'Ruka',
     destinationSlug: 'ruka',
     category: 'Animal Experiences',
@@ -876,7 +881,7 @@ export const activities: Activity[] = [
   {
     id: 'ruk-river-rafting',
     title: 'White Water Rafting on Kitka River',
-    operator: 'Ruka Adventures',
+    operator: '',
     destination: 'Ruka',
     destinationSlug: 'ruka',
     category: 'Adventure',
@@ -892,7 +897,7 @@ export const activities: Activity[] = [
   {
     id: 'ruk-snowmobile',
     title: 'Snowmobile Safari Through Ruka Wilderness',
-    operator: 'Ruka Safaris',
+    operator: 'Lammintupa',
     destination: 'Ruka',
     destinationSlug: 'ruka',
     category: 'Adventure',
@@ -924,7 +929,7 @@ export const activities: Activity[] = [
   {
     id: 'ruk-ice-climbing',
     title: 'Ice Climbing at Korouoma Canyon',
-    operator: 'Bliss Adventure',
+    operator: '',
     destination: 'Ruka',
     destinationSlug: 'ruka',
     category: 'Adventure',
@@ -940,7 +945,7 @@ export const activities: Activity[] = [
   {
     id: 'ruk-aurora',
     title: 'Northern Lights Snowshoe Hike',
-    operator: 'Ruka Safaris',
+    operator: 'Ruka Adventures',
     destination: 'Ruka',
     destinationSlug: 'ruka',
     category: 'Northern Lights',
@@ -974,7 +979,7 @@ export const activities: Activity[] = [
   {
     id: 'pos-korouoma',
     title: 'Korouoma Canyon & Frozen Waterfalls',
-    operator: 'Local wilderness guides',
+    operator: 'Wild About Lapland',
     destination: 'Posio',
     destinationSlug: 'posio',
     category: 'Adventure',
@@ -1008,7 +1013,7 @@ export const activities: Activity[] = [
   {
     id: 'tor-icebreaker',
     title: 'Icebreaker Sampo Cruise',
-    operator: 'Icebreaker Sampo',
+    operator: 'The Icebreaking Company',
     destination: 'Tornio',
     destinationSlug: 'tornio',
     category: 'Adventure',
@@ -1025,7 +1030,7 @@ export const activities: Activity[] = [
   {
     id: 'tor-snowcastle',
     title: 'LumiLinna SnowCastle Kemi',
-    operator: 'SnowCastle',
+    operator: 'The Icebreaking Company',
     destination: 'Tornio',
     destinationSlug: 'tornio',
     category: 'Culture & Heritage',
@@ -1057,7 +1062,7 @@ export const activities: Activity[] = [
   {
     id: 'tor-salmon-fishing',
     title: 'Tornionjoki Salmon Fishing',
-    operator: 'Local fishing guides',
+    operator: '',
     destination: 'Tornio',
     destinationSlug: 'tornio',
     category: 'Summer Adventures',
@@ -1073,7 +1078,7 @@ export const activities: Activity[] = [
   {
     id: 'tor-whitefish-festival',
     title: 'Kukkolankoski Whitefish Experience',
-    operator: 'Local guides at Kukkolankoski',
+    operator: 'Kukkolankoski',
     destination: 'Tornio',
     destinationSlug: 'tornio',
     category: 'Food & Drink',
@@ -1091,7 +1096,7 @@ export const activities: Activity[] = [
     // differences plus the two-countries-one-town experience (Vesa 2026-07-24).
     id: 'tor-haparanda-shopping',
     title: 'Haparanda Border Shopping Day',
-    operator: 'IKEA Haparanda & border shops',
+    operator: '',
     destination: 'Tornio',
     destinationSlug: 'tornio',
     category: 'Culture & Heritage',
@@ -1109,7 +1114,7 @@ export const activities: Activity[] = [
   {
     id: 'pyh-amethyst-mine',
     title: 'Lampivaara Amethyst Mine',
-    operator: 'Amethyst Mine Lapland',
+    operator: 'UniQ Lapland',
     destination: 'Pyhä-Luosto',
     destinationSlug: 'pyha-luosto',
     category: 'Culture & Heritage',
@@ -1157,7 +1162,7 @@ export const activities: Activity[] = [
   {
     id: 'pyh-aurora-snowshoe',
     title: 'Northern Lights Snowshoe Tour in Luosto',
-    operator: 'Lapland Safaris Luosto',
+    operator: '',
     destination: 'Pyhä-Luosto',
     destinationSlug: 'pyha-luosto',
     category: 'Northern Lights',
@@ -1175,7 +1180,7 @@ export const activities: Activity[] = [
   {
     id: 'kem-ice-fishing',
     title: 'Ice Fishing on Lake Kemijärvi',
-    operator: 'Local ice-fishing guides',
+    operator: '',
     destination: 'Kemijärvi',
     destinationSlug: 'kemijarvi',
     category: 'Fishing & Ice Fishing',
@@ -1191,7 +1196,7 @@ export const activities: Activity[] = [
   {
     id: 'kem-husky-safari',
     title: 'Husky Self-Drive Safari',
-    operator: 'Local husky farm',
+    operator: '',
     destination: 'Kemijärvi',
     destinationSlug: 'kemijarvi',
     category: 'Animal Experiences',
@@ -1240,7 +1245,7 @@ export const activities: Activity[] = [
   {
     id: 'act-ice-fishing-great',
     title: 'Great Ice Fishing Experience',
-    operator: 'Local ice-fishing guides',
+    operator: 'Sunny Safari',
     destination: 'Rovaniemi',
     destinationSlug: 'rovaniemi',
     category: 'Fishing & Ice Fishing',
@@ -1257,7 +1262,7 @@ export const activities: Activity[] = [
   {
     id: 'act-ice-fishing-rovaniemi',
     title: 'Rovaniemi Ice Fishing',
-    operator: 'Local ice-fishing guides',
+    operator: 'Wild About Lapland',
     destination: 'Rovaniemi',
     destinationSlug: 'rovaniemi',
     category: 'Fishing & Ice Fishing',
@@ -1273,7 +1278,7 @@ export const activities: Activity[] = [
   {
     id: 'act-ice-fishing-smallgroup',
     title: 'Small-Group Arctic Ice Fishing',
-    operator: 'Local ice-fishing guides',
+    operator: '',
     destination: 'Rovaniemi',
     destinationSlug: 'rovaniemi',
     category: 'Fishing & Ice Fishing',
@@ -1289,7 +1294,7 @@ export const activities: Activity[] = [
   {
     id: 'act-kingcrab-kirkenes-saariselka',
     title: 'King Crab Safari from Saariselkä to Kirkenes',
-    operator: 'Local king crab guides (Kirkenes crossing)',
+    operator: 'Strange World Tour',
     destination: 'Saariselkä → Kirkenes',
     destinationSlug: 'saariselka',
     category: 'Fishing & Ice Fishing',
@@ -1306,7 +1311,7 @@ export const activities: Activity[] = [
   {
     id: 'act-kingcrab-rib-kirkenes',
     title: 'Kirkenes Summer King Crab RIB Safari',
-    operator: 'Local king crab guides (Kirkenes)',
+    operator: 'Destination Tromsø',
     destination: 'Saariselkä → Kirkenes',
     destinationSlug: 'saariselka',
     category: 'Fishing & Ice Fishing',
@@ -1403,7 +1408,9 @@ export const OFFICIAL_SITE: Record<string, string> = {
   'ruk-karhunkierros': 'https://www.luontoon.fi/en/trails/karhunkierros-trail-kuusamo-10791-en',
   'yll-pallas-hike': 'https://www.luontoon.fi/en/destinations/pallas-yllastunturi-national-park',
   'pyh-national-park': 'https://www.luontoon.fi/en/destinations/pyha-luosto-national-park',
-  'tor-snowcastle': 'https://www.snowcastle.net/',
+  // 8.12.2026: snowcastle.net on pysäköity verkkotunnus (sivulla vain "snowcastle Lähteet ja
+  // tiedot"). Lumilinnaa ylläpitää The Icebreaking Company, sama yhtiö kuin Sampo-risteilyä.
+  'tor-snowcastle': 'https://www.icebreaking.com/snowcastle-of-kemi/',
   // 🔴 lev-snowvillage ja yll-lainio-snow ovat SAMA kohde: Lapland Hotels SnowVillage
   // Lainiossa, 30 min Leviltä ja Ylläkseltä. Kortteja on kaksi, koska kumpikin kylä
   // markkinoi sitä omanaan. Molemmat osoittavat kohteen omalle sivulle.

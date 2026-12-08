@@ -17,6 +17,9 @@
  * kortti "Lapland Safaris", tuote Arctic GM Experiences Oy). Kenttää ei näytetä kortilla.
  * Tapa: GYG-tuotesivu suoraan ilman partner_id:tä selaimessa ("Aktiviteetin tarjoaja:"),
  * sitten saman retken sivu järjestäjän omalla sivustolla.
+ * 8.12.2026: kaikkien 79 kortin `operator` korjattu samalla tavalla, lähteet ja lukupäivät
+ * src/data/jarjestajat.json. Portti scripts/assert-jarjestajat.mjs vaatii, että tämän tiedoston
+ * `jarjestaja` = kortin `operator` (54/79 korttia oli väärin ennen korjausta).
  *
  * 🔴 Hinta näkyy vain HINTA_TUORE_PV päivää lukupäivästä (sama sääntö kuin GetYourGuide-
  * hinnoissa, lv_permanent_rules §40). Sen jälkeen rivi ohjaa järjestäjän sivulle. Tarkistus
