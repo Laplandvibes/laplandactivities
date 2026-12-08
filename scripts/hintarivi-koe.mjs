@@ -11,7 +11,7 @@ const kansio = mkdtempSync(path.join(tmpdir(), 'hintarivi-koe-'));
 const ulos = path.join(kansio, 'koe.mjs');
 const bin = path.join(juuri, 'node_modules', 'rolldown', 'bin', 'cli.mjs');
 try {
-  const p = spawnSync(process.execPath, [bin, 'scripts/hintarivi-koe.ts', '--platform', 'node', '--format', 'esm', '-o', ulos, '--silent'], { cwd: juuri, stdio: 'inherit' });
+  const p = spawnSync(process.execPath, [bin, 'scripts/hintarivi-koe.ts', '--platform', 'node', '--format', 'esm', '-o', ulos], { cwd: juuri, stdio: 'inherit' });
   if (p.status !== 0) process.exitCode = p.status ?? 1;
   else process.exitCode = spawnSync(process.execPath, [ulos], { cwd: juuri, stdio: 'inherit' }).status ?? 1;
 } finally {
