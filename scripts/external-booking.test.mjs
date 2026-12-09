@@ -153,3 +153,88 @@ test('the page texts: twelve languages, every key filled, the placeholders kept,
     assert.match(copy.commission, /LaplandVibes/, `${lang}.commission`);
   }
 });
+
+// FareHarbor (9.12.2026): the second system. The portal hands the calendar of one item with LaplandVibes as the affiliate
+// (`asn`); the page shows it in a frame of FareHarbor's own (a test on 9.12.2026: the calendar, the times, the prices and the
+// booking form work in a plain frame on another site), with the page's language and the entry as the booking's reference.
+const { fareharborFrameUrl, fareharborReady } = lib;
+const FH_ASN = 'laplandvibes';
+const FH_WIDGET = `https://fareharbor.com/embeds/book/kilpissafarit/items/747469/calendar/?asn=${FH_ASN}`;
+const fh = (external) => parseBooking(answer({ product: { external: { system: 'fareharbor', name: 'FareHarbor', channel: FH_ASN, widget: FH_WIDGET, ...external } } }), 'fi');
+
+test('FareHarbor: the portal answer is read, and only the calendar of one item with the same affiliate is embedded', () => {
+  const b = fh({});
+  assert.equal(b.system, 'fareharbor');
+  assert.equal(b.systemName, 'FareHarbor');
+  assert.equal(b.channel, FH_ASN);
+  assert.equal(b.widget, FH_WIDGET);
+  assert.equal(fh({ widget: `${FH_WIDGET}&flow=1676434&sheet=98765` }).widget, `${FH_WIDGET}&flow=1676434&sheet=98765`);
+  assert.equal(fh({ name: undefined }).systemName, 'FareHarbor');
+  // Bókun's answer is read as before.
+  assert.equal(parseBooking(answer(), 'fi').system, 'bokun');
+  for (const widget of [
+    FH_WIDGET.replace(FH_ASN, 'toinenkumppani'),
+    FH_WIDGET.replace('?asn=laplandvibes', ''),
+    FH_WIDGET.replace('?asn=laplandvibes', '?ref=oma'),
+    `${FH_WIDGET}&sheet=98765&flow=1676434`,
+    `${FH_WIDGET}&redirect=https://evil.test`,
+    `${FH_WIDGET}#x`,
+    FH_WIDGET.replace('/items/747469/calendar/', '/'),
+    FH_WIDGET.replace('/calendar/', '/'),
+    FH_WIDGET.replace('https://fareharbor.com', 'https://fareharbor.com.evil.test'),
+    FH_WIDGET.replace('https:', 'http:'),
+    WIDGET,
+  ]) assert.equal(fh({ widget }), null, widget);
+  assert.equal(fh({ channel: 'x' }), null);
+  assert.equal(fh({ channel: CHANNEL }), null);
+  assert.equal(fh({ system: 'rezdy' }), null);
+  // A Bókun channel with a FareHarbor address, and the other way round, are nothing.
+  assert.equal(parseBooking(answer({ product: { external: { system: 'bokun', name: 'Bókun', channel: CHANNEL, widget: FH_WIDGET } } }), 'fi'), null);
+});
+
+test('FareHarbor: the frame address carries the affiliate, the reference of the entry and the page language', () => {
+  const entry = entryOf('?src=hub&site=laplandvibes.com&sid=dest_kilpisjarvi_varaa');
+  assert.equal(
+    fareharborFrameUrl(FH_WIDGET, 'fi', entry),
+    `${FH_WIDGET}&ref=LaplandVibes&asn-ref=hub.laplandvibes.com.dest_kilpisjarvi_varaa&language=fi`,
+  );
+  assert.equal(fareharborFrameUrl(`${FH_WIDGET}&flow=1676434`, 'en', entryOf('')), `${FH_WIDGET}&flow=1676434&ref=LaplandVibes&asn-ref=link&language=en`);
+  assert.match(fareharborFrameUrl(FH_WIDGET, 'pt-BR', entry), /&language=pt-br$/);
+  assert.match(fareharborFrameUrl(FH_WIDGET, 'zh-CN', entry), /&language=zh-hans$/);
+  // A language FareHarbor does not have: no language in the address, FareHarbor chooses by the browser.
+  assert.equal(fareharborFrameUrl(FH_WIDGET, 'xx', entryOf('?src=app')), `${FH_WIDGET}&ref=LaplandVibes&asn-ref=app`);
+  // The reference stays short and plain whatever the entry says.
+  const long = fareharborFrameUrl(FH_WIDGET, 'xx', { src: 'own', site: 'a'.repeat(80), sid: 'b'.repeat(60) });
+  assert.match(long, /&asn-ref=[a-z0-9._-]{1,60}$/);
+  // The affiliate comes first and once: nothing the page adds can replace it.
+  for (const l of ['fi', 'en', 'de', 'pt-BR', 'zh-CN']) assert.equal(fareharborFrameUrl(FH_WIDGET, l, entry).match(/[?&]asn=/g).length, 1, l);
+});
+
+test('FareHarbor: the frame says when it is ready, and only its own origin is heard', () => {
+  assert.equal(fareharborReady('https://fareharbor.com', '{ "type": "fareharbor.ready" }'), true);
+  assert.equal(fareharborReady('https://fareharbor.com', { type: 'fareharbor.ready', embedId: '' }), true);
+  assert.equal(fareharborReady('https://fareharbor.com', '{"type":"fareharbor.storeLanguage","language":"fi"}'), false);
+  assert.equal(fareharborReady('https://evil.test', '{ "type": "fareharbor.ready" }'), false);
+  assert.equal(fareharborReady('https://fareharbor.com.evil.test', { type: 'fareharbor.ready' }), false);
+  assert.equal(fareharborReady('https://fareharbor.com', 'not json'), false);
+  assert.equal(fareharborReady('https://fareharbor.com', null), false);
+});
+
+test('FareHarbor: the page policy lets its frame on the booking page only, and no script of its', () => {
+  const headers = readFileSync(`${root}public/_headers`, 'utf8').replace(/\r/g, '');
+  const lines = headers.split('\n');
+  for (const path of ['/varaa/*', '/:lang/varaa/*']) {
+    const i = lines.indexOf(path);
+    const b = [];
+    for (let j = i + 1; j < lines.length && /^\s/.test(lines[j]); j++) b.push(lines[j].trim());
+    const csp = b.find((l) => l.startsWith('Content-Security-Policy:'));
+    const part = (name) => csp.split(';').map((s) => s.trim()).find((s) => s.startsWith(`${name} `)) ?? '';
+    assert.match(part('frame-src'), / https:\/\/fareharbor\.com( |$)/, `${path}: frame-src`);
+    assert.doesNotMatch(part('script-src'), /fareharbor/, `${path}: no FareHarbor script`);
+    assert.doesNotMatch(part('connect-src'), /fareharbor/, `${path}: the page itself asks FareHarbor nothing`);
+    assert.deepEqual([...new Set(csp.match(/https:\/\/[a-z0-9.*-]*fareharbor[a-z0-9.-]*/g))], ['https://fareharbor.com'], path);
+    assert.ok(b.some((l) => l.startsWith('Permissions-Policy:') && /payment=\(self "https:\/\/widgets\.bokun\.io" "https:\/\/fareharbor\.com"\)/.test(l)), `${path}: payment`);
+  }
+  const outside = headers.replace(/# >>> LV-ULKOINEN-VARAUS[\s\S]*?# <<< LV-ULKOINEN-VARAUS/, '');
+  assert.doesNotMatch(outside, /fareharbor/i);
+});

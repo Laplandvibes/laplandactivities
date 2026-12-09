@@ -1,7 +1,7 @@
 /**
  * [LV-ULKOINEN-VARAUS] The booking page of an activity booked in the company's own booking system (7.12.2026).
  *
- * A company that sells in its own booking system (Bókun first) makes LaplandVibes a sales channel there and gives its embed
+ * A company that sells in its own booking system (Bókun first, FareHarbor 9.12.2026) makes LaplandVibes a sales channel there and gives its embed
  * code to the entrepreneur portal (yrittaja.laplandvibes.com). This site's page `/varaa/<id>` (and `/<lang>/varaa/<id>`)
  * embeds that booking engine, so the traveller books and pays here, on a LaplandVibes site, and is never sent to the
  * company's own pages (the owner 7.12.2026: "en halua että ohjataan heidän sivuilleen"). The app's and the hub's "Varaa"
@@ -50,6 +50,14 @@ export function entryOf(search: string): BookingEntry {
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 
+/**
+ * FareHarbor's calendar of one item with LaplandVibes as the affiliate (`asn`), exactly as the portal builds it
+ * (functions/_shared/externalBooking.ts fareharborUrl): the company's shortname, the item, the affiliate and, when the
+ * company chose them for the affiliate, its booking flow and price sheet, in that order.
+ */
+const FAREHARBOR_WIDGET =
+  /^https:\/\/fareharbor\.com\/embeds\/book\/[a-z0-9](?:[a-z0-9-]{0,62}[a-z0-9])?\/items\/[0-9]{1,12}\/calendar\/\?asn=([a-z0-9][a-z0-9_-]{2,62}[a-z0-9])(?:&flow=[0-9]{1,12})?(?:&sheet=[0-9]{1,12})?$/;
+
 export interface ExternalBooking {
   id: string;
   title: string;
@@ -59,8 +67,11 @@ export interface ExternalBooking {
   /** The cover picture, only from the portal's own /media path. */
   image: string | null;
   company: { name: string; businessId: string | null };
-  /** The system's name for the texts ("Bókun"), LaplandVibes' sales channel and the activity's widget address. */
-  system: "bokun";
+  /**
+   * The system, its name for the texts ("Bókun", "FareHarbor"), LaplandVibes' sales channel in it (Bókun: the channel's UUID,
+   * FareHarbor: the affiliate's shortname) and the activity's widget address.
+   */
+  system: "bokun" | "fareharbor";
   systemName: string;
   channel: string;
   widget: string;
@@ -78,10 +89,20 @@ export function parseBooking(raw: unknown, siteLang: string, portal: string = PO
   const p = r?.product;
   if (!p || p.booking !== "external" || typeof p.id !== "string") return null;
   const x = p.external as { system?: unknown; name?: unknown; channel?: unknown; widget?: unknown } | null | undefined;
-  if (!x || x.system !== "bokun" || typeof x.channel !== "string" || !UUID.test(x.channel)) return null;
+  if (!x || typeof x.channel !== "string") return null;
   const widget = typeof x.widget === "string" ? x.widget : "";
-  const expected = new RegExp(`^https://widgets\\.bokun\\.io/online-sales/${x.channel}/experience-calendar/[0-9]{1,12}$`);
-  if (!expected.test(widget)) return null;
+  let system: ExternalBooking["system"];
+  if (x.system === "bokun") {
+    if (!UUID.test(x.channel)) return null;
+    const expected = new RegExp(`^https://widgets\\.bokun\\.io/online-sales/${x.channel}/experience-calendar/[0-9]{1,12}$`);
+    if (!expected.test(widget)) return null;
+    system = "bokun";
+  } else if (x.system === "fareharbor") {
+    // The calendar of one item with the affiliate the portal stored, and nothing else in the address.
+    const m = FAREHARBOR_WIDGET.exec(widget);
+    if (!m || m[1] !== x.channel) return null;
+    system = "fareharbor";
+  } else return null;
   const company = text(r?.company?.name, 120);
   if (!company) return null;
   const businessId = text(r?.company?.businessId, 20);
@@ -102,8 +123,8 @@ export function parseBooking(raw: unknown, siteLang: string, portal: string = PO
     meetingPlace: field("meetingPlace", "meeting_place", 200),
     image: cover,
     company: { name: company, businessId },
-    system: "bokun",
-    systemName: text(x.name, 40) ?? "Bókun",
+    system,
+    systemName: text(x.name, 40) ?? (system === "bokun" ? "Bókun" : "FareHarbor"),
     channel: x.channel,
     widget,
   };
@@ -112,6 +133,40 @@ export function parseBooking(raw: unknown, siteLang: string, portal: string = PO
 /** Bókun's loader for the channel: the one script the page loads from Bókun, built here, never taken from the answer. */
 export const bokunLoaderUrl = (channel: string): string =>
   `https://widgets.bokun.io/assets/javascripts/apps/build/BokunWidgetsLoader.js?bookingChannelUUID=${encodeURIComponent(channel)}`;
+
+/**
+ * FareHarbor's language codes for the site's languages. Tried in a browser 9.12.2026: the frame tells the page the language
+ * it uses (postMessage `fareharbor.storeLanguage`); it kept each of these and fell back to the company's own for an unknown code.
+ */
+const FAREHARBOR_LANG: Record<string, string> = {
+  en: "en", fi: "fi", de: "de", ja: "ja", es: "es", "pt-BR": "pt-br", "zh-CN": "zh-hans", ko: "ko", fr: "fr", it: "it", nl: "nl", sv: "sv",
+};
+
+/**
+ * The address of FareHarbor's frame on this page: the portal's widget address (the affiliate first, so nothing added here
+ * can replace it), the booking's online reference (`ref`, how the company's Dashboard names the source), the entry as the
+ * affiliate booking's reference (`asn-ref`: FareHarbor's report shows it for each booking, so LaplandVibes sees which of its
+ * pages a booking came from) and the page's language. No script of FareHarbor's runs on this page.
+ */
+export function fareharborFrameUrl(widget: string, siteLang: string, entry: BookingEntry): string {
+  const ref = [entry.src, entry.site, entry.sid].filter(Boolean).join(".").replace(/[^a-z0-9._-]/gi, "").slice(0, 60) || "link";
+  const language = FAREHARBOR_LANG[siteLang];
+  return `${widget}&ref=LaplandVibes&asn-ref=${ref}${language ? `&language=${language}` : ""}`;
+}
+
+/** FareHarbor's frame says it is ready (postMessage `{"type":"fareharbor.ready"}`, as text or as an object): the calendar opened. */
+export function fareharborReady(origin: string, data: unknown): boolean {
+  if (origin !== "https://fareharbor.com") return false;
+  let m: unknown = data;
+  if (typeof data === "string") {
+    try {
+      m = JSON.parse(data);
+    } catch {
+      return false;
+    }
+  }
+  return typeof m === "object" && m !== null && (m as { type?: unknown }).type === "fareharbor.ready";
+}
 
 /** The portal's count of openings (functions/api/public/external/[id].ts): a POST without a body or headers of its own. */
 export function openingUrl(id: string, entry: BookingEntry, siteLang: string, portal: string = PORTAL_ORIGIN): string {
