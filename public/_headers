@@ -43,3 +43,26 @@ https://laplandactivities.pages.dev/*
   X-XSS-Protection: 1; mode=block
   Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
 # <<< LV-SECURITY
+
+# >>> LV-ULKOINEN-VARAUS (7.12.2026)
+# The booking page of an activity booked in the company's own booking system (src/pages/ExternalBookingPage.tsx,
+# src/lib/externalBooking.ts). It embeds the company's Bókun booking engine on LaplandVibes' sales channel, so its policy
+# lets Bókun's loader (widgets.bokun.io) and the script it adds (static.bokun.io) run, and Bókun's frames (calendar,
+# cart, checkout) open; everything else is what the site's own pages load (Umami, the consent-gated Google Analytics and
+# GetYourGuide scripts, the footer's Turnstile and contact function, the newsletter function) and the portal it reads the
+# activity from (yrittaja.laplandvibes.com). The rest of the site sends no CSP; this page is the one that runs another
+# company's script. payment: Bókun's checkout frame may offer a wallet (Apple Pay, Google Pay).
+# FareHarbor (9.12.2026) is a frame of its own only (frame-src, payment): no script of FareHarbor's runs on the page.
+# Not indexed: the page is reached from the app's and the hub's "Varaa" buttons. Only Bókun's own hosts are named; the
+# hosts were measured from the rendered page in a browser (the loader, its BokunWidgets script, the frames).
+/varaa/*
+  ! Permissions-Policy
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(self "https://widgets.bokun.io" "https://fareharbor.com"), usb=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://widgets.bokun.io https://static.bokun.io https://cloud.umami.is https://www.googletagmanager.com https://widget.getyourguide.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://yrittaja.laplandvibes.com https://widgets.bokun.io https://cloud.umami.is https://gateway.umami.is https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com https://*.getyourguide.com https://oogioaxmfnqcbvjbcodh.supabase.co; frame-src https://widgets.bokun.io https://fareharbor.com https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'
+  X-Robots-Tag: noindex, nofollow
+/:lang/varaa/*
+  ! Permissions-Policy
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(self "https://widgets.bokun.io" "https://fareharbor.com"), usb=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://widgets.bokun.io https://static.bokun.io https://cloud.umami.is https://www.googletagmanager.com https://widget.getyourguide.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https://yrittaja.laplandvibes.com https://widgets.bokun.io https://cloud.umami.is https://gateway.umami.is https://www.google-analytics.com https://region1.google-analytics.com https://analytics.google.com https://*.getyourguide.com https://oogioaxmfnqcbvjbcodh.supabase.co; frame-src https://widgets.bokun.io https://fareharbor.com https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'
+  X-Robots-Tag: noindex, nofollow
+# <<< LV-ULKOINEN-VARAUS

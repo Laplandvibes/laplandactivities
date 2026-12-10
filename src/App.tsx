@@ -15,6 +15,8 @@ const HowWeComparePage = lazy(() => import('./pages/HowWeComparePage'))
 const FishingPage = lazy(() => import('./pages/FishingPage'))
 const BearKuusamoPage = lazy(() => import('./pages/BearKuusamoPage'))
 const NotFound = lazy(() => import('./pages/NotFound'))
+// [LV-ULKOINEN-VARAUS] The booking page of an activity booked in the company's own system (src/lib/externalBooking.ts).
+const ExternalBookingPage = lazy(() => import('./pages/ExternalBookingPage'))
 const Privacy = lazy(() => import('./pages/legal/Privacy'))
 const Terms = lazy(() => import('./pages/legal/Terms'))
 const CookiePolicy = lazy(() => import('./pages/legal/CookiePolicy'))
@@ -25,6 +27,18 @@ import { isLocaleDataLoaded, loadLocaleData } from './locales/data';
 import { isGuidesLoaded, loadGuides } from './data/guideI18n';
 import LocaleAutoRedirect from './i18n/LocaleAutoRedirect';
 import { AppPromoNudge } from './components/AppPromo';
+import { isBookingPath } from './lib/externalBooking';
+
+function ConsumerNudges() {
+  const { pathname } = useLocation();
+  if (isBookingPath(pathname)) return null;
+  return (
+    <>
+      <NewsletterPopup />
+      <AppPromoNudge />
+    </>
+  );
+}
 
 // key → label haetaan SharedFooterin pillars-sanakirjasta sivun kielellä;
 // name jää EN-fallbackiksi jos avain puuttuu sanakirjasta.
@@ -248,6 +262,30 @@ export default function App() {
           <Route path="/sv/privacy" element={<Privacy />} />
           <Route path="/sv/terms" element={<Terms />} />
           <Route path="/sv/cookie-policy" element={<CookiePolicy />} />
+          <Route path="/varaa/:id" element={<ExternalBookingPage />} />
+          <Route path="/varaa" element={<ExternalBookingPage />} />
+          <Route path="/fi/varaa/:id" element={<ExternalBookingPage />} />
+          <Route path="/fi/varaa" element={<ExternalBookingPage />} />
+          <Route path="/de/varaa/:id" element={<ExternalBookingPage />} />
+          <Route path="/de/varaa" element={<ExternalBookingPage />} />
+          <Route path="/ja/varaa/:id" element={<ExternalBookingPage />} />
+          <Route path="/ja/varaa" element={<ExternalBookingPage />} />
+          <Route path="/es/varaa/:id" element={<ExternalBookingPage />} />
+          <Route path="/es/varaa" element={<ExternalBookingPage />} />
+          <Route path="/br/varaa/:id" element={<ExternalBookingPage />} />
+          <Route path="/br/varaa" element={<ExternalBookingPage />} />
+          <Route path="/cn/varaa/:id" element={<ExternalBookingPage />} />
+          <Route path="/cn/varaa" element={<ExternalBookingPage />} />
+          <Route path="/kr/varaa/:id" element={<ExternalBookingPage />} />
+          <Route path="/kr/varaa" element={<ExternalBookingPage />} />
+          <Route path="/fr/varaa/:id" element={<ExternalBookingPage />} />
+          <Route path="/fr/varaa" element={<ExternalBookingPage />} />
+          <Route path="/it/varaa/:id" element={<ExternalBookingPage />} />
+          <Route path="/it/varaa" element={<ExternalBookingPage />} />
+          <Route path="/nl/varaa/:id" element={<ExternalBookingPage />} />
+          <Route path="/nl/varaa" element={<ExternalBookingPage />} />
+          <Route path="/sv/varaa/:id" element={<ExternalBookingPage />} />
+          <Route path="/sv/varaa" element={<ExternalBookingPage />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
         </Suspense>
@@ -255,8 +293,8 @@ export default function App() {
       <SharedFooter pillarLinks={pillarLinks} />
       </CopyGate>
       <SharedCookieBanner consentKey="laplandactivities_cookie_consent" lang={lang} />
-      <NewsletterPopup />
-      <AppPromoNudge />
+      {/* Not on the booking page: a pop-up over Bókun's calendar or checkout would be in the traveller's way. */}
+      <ConsumerNudges />
     </div>
   );
 }
