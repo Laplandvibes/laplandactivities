@@ -154,18 +154,52 @@ export function fareharborFrameUrl(widget: string, siteLang: string, entry: Book
   return `${widget}&ref=LaplandVibes&asn-ref=${ref}${language ? `&language=${language}` : ""}`;
 }
 
-/** FareHarbor's frame says it is ready (postMessage `{"type":"fareharbor.ready"}`, as text or as an object): the calendar opened. */
-export function fareharborReady(origin: string, data: unknown): boolean {
-  if (origin !== "https://fareharbor.com") return false;
+/**
+ * FareHarbor's own booking page of the same item for a tab of its own, offered when the calendar cannot run inside the frame.
+ * Measured 10.12.2026: with Chrome's setting "block third-party cookies" the calendar's app stops at its first read of
+ * localStorage and the frame stays empty; in a tab of its own FareHarbor is the first party and the same address works.
+ * It is the frame's address (fareharborFrameUrl), so the affiliate, the references and the language are the same and the
+ * booking is credited to LaplandVibes the same way. Null unless the widget is the portal's calendar address of one item
+ * with an affiliate: nothing is linked from an address that was not checked.
+ */
+export function fareharborTabUrl(widget: string, siteLang: string, entry: BookingEntry): string | null {
+  return FAREHARBOR_WIDGET.test(widget) ? fareharborFrameUrl(widget, siteLang, entry) : null;
+}
+
+/** A message of FareHarbor's frame (`{"type":"fareharbor.…"}`, as text or as an object), or null: only its own origin is heard. */
+function fareharborMessage(origin: string, data: unknown): { type: string; embedId?: unknown } | null {
+  if (origin !== "https://fareharbor.com") return null;
   let m: unknown = data;
   if (typeof data === "string") {
     try {
       m = JSON.parse(data);
     } catch {
-      return false;
+      return null;
     }
   }
-  return typeof m === "object" && m !== null && (m as { type?: unknown }).type === "fareharbor.ready";
+  if (typeof m !== "object" || m === null) return null;
+  const type = (m as { type?: unknown }).type;
+  return typeof type === "string" && type.startsWith("fareharbor.") ? (m as { type: string; embedId?: unknown }) : null;
+}
+
+/**
+ * FareHarbor's frame says its document arrived (postMessage `{ "type": "fareharbor.ready" }`). The frame's first script sends
+ * it before the calendar's own app starts, so it comes also when the app then fails (10.12.2026, third-party cookies blocked:
+ * this message and nothing after it, and an empty frame). It does not say that the calendar opened: fareharborCalendarReady does.
+ */
+export function fareharborReady(origin: string, data: unknown): boolean {
+  return fareharborMessage(origin, data)?.type === "fareharbor.ready";
+}
+
+/**
+ * The calendar itself runs: a message that only FareHarbor's started app sends. Measured on this page 10.12.2026: the app
+ * sends `{"type":"fareharbor.ready","embedId":""}` and then `fareharbor.storeLanguage` and `fareharbor.analytics.ready`, each
+ * with an `embedId`, within a second of the frame's first, bare `{ "type": "fareharbor.ready" }`. With third-party cookies
+ * blocked the bare one is the only message. So: any message of the frame other than the bare ready.
+ */
+export function fareharborCalendarReady(origin: string, data: unknown): boolean {
+  const m = fareharborMessage(origin, data);
+  return m !== null && (m.type !== "fareharbor.ready" || typeof m.embedId === "string");
 }
 
 /** The portal's count of openings (functions/api/public/external/[id].ts): a POST without a body or headers of its own. */

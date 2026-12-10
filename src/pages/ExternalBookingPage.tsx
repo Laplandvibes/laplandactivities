@@ -5,7 +5,8 @@ import { CalendarDays, Clock, MapPin } from 'lucide-react';
 import { useHtmlLang, useLang, useLocalePath } from '../i18n/useLang';
 import { VARAA, fill } from '../locales/varaa';
 import {
-  PORTAL_ORIGIN, bokunFunnelStep, bokunLoaderUrl, durationText, entryOf, fareharborFrameUrl, fareharborReady, isBookingPath, openingUrl, parseBooking,
+  PORTAL_ORIGIN, bokunFunnelStep, bokunLoaderUrl, durationText, entryOf, fareharborCalendarReady, fareharborFrameUrl, fareharborTabUrl, isBookingPath,
+  openingUrl, parseBooking,
   type ExternalBooking,
 } from '../lib/externalBooking';
 
@@ -14,8 +15,10 @@ import {
  * breaks the page. `ulkovaraus_view` when a bookable activity is shown, `ulkovaraus_submit` when the traveller opens the
  * booking engine (the same names as the portal's window), then Bókun's own steps as `ulkovaraus_step` (`step`: item, cart,
  * checkout, payment; once each) and a finished booking as `ulkovaraus_success` (src/lib/externalBooking.ts bokunFunnelStep).
- * FareHarbor's frame tells the page only that it is ready: `ulkovaraus_step` with `step: calendar`, once. What happens inside
- * its frame after that is not seen here; the bookings are read from FareHarbor's report.
+ * FareHarbor's frame tells the page only that its calendar runs: `ulkovaraus_step` with `step: calendar`, once. What happens
+ * inside its frame after that is not seen here; the bookings are read from FareHarbor's report. When the calendar does not
+ * start in the frame (a browser that blocks third-party cookies), the page offers it in a tab of its own:
+ * `ulkovaraus_blocked` with `reason: frame`, once, and `ulkovaraus_step` with `step: newtab` when that button is pressed.
  * The commission is still counted from the portal's log of openings and the company's own report, never from these.
  */
 function track(event: string, data?: Record<string, unknown>) {
@@ -50,6 +53,12 @@ const OPEN_TIMEOUT_MS = 20_000;
  * and the page says "loading" meanwhile. A calendar that opens after the wait takes the message away again.
  */
 const FAREHARBOR_OPEN_TIMEOUT_MS = 45_000;
+/**
+ * The shorter wait, from the frame's `load`. The calendar's own app says that it runs within a second of the frame's
+ * document (measured 10.12.2026: 0.3 s after it, before `load`). When it has said nothing this long after `load`, it did
+ * not start: with third-party cookies blocked in the browser the frame loads and stays empty.
+ */
+const FAREHARBOR_AFTER_LOAD_MS = 8_000;
 
 /**
  * [LV-ULKOINEN-VARAUS] /varaa/<id>: the booking page of an activity booked in the company's own booking system (7.12.2026,
@@ -59,7 +68,8 @@ const FAREHARBOR_OPEN_TIMEOUT_MS = 45_000;
  * (its session cookie `bokunSessionId` is set then, cookie policy), and the opening is counted in the portal's log.
  * A company in FareHarbor (9.12.2026): the same page and the same button, but the booking engine is a frame of FareHarbor's
  * own with LaplandVibes as the affiliate (fareharborFrameUrl), added only when the traveller opens the calendar. No script
- * of FareHarbor's runs on this page.
+ * of FareHarbor's runs on this page. When the calendar does not start in the frame, the page says so and offers the same
+ * calendar in a tab of its own (fareharborTabUrl), with the same affiliate and references.
  * Not indexed (noindex): the page is reached from the app's and the hub's "Varaa" buttons.
  */
 export default function ExternalBookingPage() {
@@ -76,14 +86,15 @@ export default function ExternalBookingPage() {
   const load: Load = result.key === readKey ? result.load : { kind: 'loading' };
   const [open, setOpen] = useState(false);
   const [failed, setFailed] = useState(false);
-  // FareHarbor's frame has loaded or said it is ready: the "loading" line goes away and the wait ends.
+  // FareHarbor's calendar said that it runs (fareharborCalendarReady): the "loading" line goes away and the waits end.
+  // The frame's `load` is not that: an empty frame fires it too.
   const [frameReady, setFrameReady] = useState(false);
   const frameReadyRef = useRef(false);
-  const markFrameReady = useCallback(() => {
-    frameReadyRef.current = true;
-    setFrameReady(true);
-    setFailed(false);
-  }, []);
+  // FareHarbor's calendar did not start within the wait: the frame is put aside and the calendar is offered in a tab of its
+  // own. The frame stays on the page, so a calendar that starts late takes the offer away again.
+  const [blocked, setBlocked] = useState(false);
+  const blockedCounted = useRef(false);
+  const afterLoadTimer = useRef<number | null>(null);
   const widgetRef = useRef<HTMLDivElement | null>(null);
   const viewed = useRef(false);
   const entry = entryOf(search);
@@ -152,23 +163,48 @@ export default function ExternalBookingPage() {
     return () => window.clearInterval(timer);
   }, [open, booking]);
 
-  // FareHarbor's frame: the page waits for its "ready" message, counts the opened calendar once and, if the message does
-  // not come in time, says that the calendar did not open.
+  // FareHarbor: a wait ended and the calendar has not said that it runs. Counted once.
+  const showFallback = useCallback(() => {
+    if (frameReadyRef.current) return;
+    setBlocked(true);
+    if (blockedCounted.current) return;
+    blockedCounted.current = true;
+    track('ulkovaraus_blocked', { surface: entry.src, ...(entry.site ? { site: entry.site } : {}), mode: 'external', system: 'fareharbor', reason: 'frame' });
+  }, [entry.src, entry.site]);
+
+  // The frame's document has loaded: the shorter wait starts (once).
+  const onFrameLoad = useCallback(() => {
+    if (frameReadyRef.current || afterLoadTimer.current !== null) return;
+    afterLoadTimer.current = window.setTimeout(showFallback, FAREHARBOR_AFTER_LOAD_MS);
+  }, [showFallback]);
+
+  // FareHarbor's frame: the page waits for the calendar's own message, counts the opened calendar once and, if the message
+  // does not come in time (the whole wait from the press, or the shorter one from the frame's `load`), offers the calendar
+  // in a tab of its own.
   useEffect(() => {
     if (!open || !booking || booking.system !== 'fareharbor') return;
     let counted = false;
     const base = { surface: entry.src, ...(entry.site ? { site: entry.site } : {}), mode: 'external', system: booking.system };
     const onMessage = (e: MessageEvent) => {
-      if (!fareharborReady(e.origin, e.data)) return;
-      markFrameReady();
+      if (!fareharborCalendarReady(e.origin, e.data)) return;
+      frameReadyRef.current = true;
+      setFrameReady(true);
+      setBlocked(false);
       if (counted) return;
       counted = true;
       track('ulkovaraus_step', { ...base, step: 'calendar' });
     };
     window.addEventListener('message', onMessage);
-    const timer = window.setTimeout(() => { if (!frameReadyRef.current) setFailed(true); }, FAREHARBOR_OPEN_TIMEOUT_MS);
-    return () => { window.removeEventListener('message', onMessage); window.clearTimeout(timer); };
-  }, [open, booking, entry.src, entry.site, markFrameReady]);
+    const timer = window.setTimeout(showFallback, FAREHARBOR_OPEN_TIMEOUT_MS);
+    return () => {
+      window.removeEventListener('message', onMessage);
+      window.clearTimeout(timer);
+      if (afterLoadTimer.current !== null) {
+        window.clearTimeout(afterLoadTimer.current);
+        afterLoadTimer.current = null;
+      }
+    };
+  }, [open, booking, entry.src, entry.site, showFallback]);
 
   // Bókun's own steps from its frames, each once per page: where in the booking a traveller stops.
   const stepsSeen = useRef(new Set<string>());
@@ -187,6 +223,11 @@ export default function ExternalBookingPage() {
   }, [open, booking, entry.src, entry.site]);
 
   const cookieHref = to('/cookie-policy');
+  // FareHarbor's calendar in a tab of its own, for the case where it does not start in the frame.
+  const tabUrl = booking && booking.system === 'fareharbor' ? fareharborTabUrl(booking.widget, lang, entry) : null;
+  // The offer's two texts: Korean breaks at spaces and Japanese at phrase boundaries, never inside a word (the same
+  // per-language rule as src/components/GiftsGearLink.tsx).
+  const wrap = lang === 'ko' ? ' [word-break:keep-all]' : lang === 'ja' ? ' [word-break:auto-phrase]' : '';
 
   return (
     <div className="pt-16 pb-20 bg-deep-night min-h-screen">
@@ -273,15 +314,37 @@ export default function ExternalBookingPage() {
                     <div ref={widgetRef} key={booking.widget} className="bokunWidget min-h-[640px] rounded-2xl bg-white" data-src={booking.widget} />
                   ) : (
                     <>
-                    {!frameReady && !failed && <p role="status" className="mb-3 px-2 sm:px-0 text-[#334155] text-base">{t.loading}</p>}
+                    {!frameReady && !blocked && <p role="status" className="mb-3 px-2 sm:px-0 text-[#334155] text-base">{t.loading}</p>}
+                    {blocked && (
+                      <div role="alert" data-external-fallback className="mx-2 sm:mx-0 rounded-2xl border border-[#DCE4EE] bg-white p-4 sm:p-5 text-[#0F172A]">
+                        <p className={`mb-4 text-base leading-relaxed text-pretty${wrap}`}>{t.blockedBody}</p>
+                        <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3">
+                          {tabUrl && (
+                            <a
+                              href={tabUrl}
+                              target="_blank"
+                              rel="sponsored nofollow noopener"
+                              data-external-newtab
+                              onClick={() => track('ulkovaraus_step', { surface: entry.src, ...(entry.site ? { site: entry.site } : {}), mode: 'external', system: booking.system, step: 'newtab' })}
+                              className={`inline-flex min-h-[48px] items-center justify-center rounded-full bg-[#DB2777] hover:bg-[#BE185D] px-6 py-2 text-center text-balance text-base font-semibold text-white transition-colors${wrap}`}
+                            >
+                              {t.openNewTab}
+                            </a>
+                          )}
+                          <button type="button" onClick={() => window.location.reload()} className="inline-flex min-h-[48px] items-center justify-center rounded-full border border-[#94A3B8] px-5 py-2 font-semibold text-[#0F172A]">
+                            {t.reload}
+                          </button>
+                        </div>
+                      </div>
+                    )}
                     <iframe
                       key={booking.widget}
-                      onLoad={markFrameReady}
+                      onLoad={onFrameLoad}
                       src={fareharborFrameUrl(booking.widget, lang, entry)}
                       title={`${t.calendarTitle}: ${booking.title}`}
                       allow="payment"
                       data-external-frame={booking.system}
-                      className="block w-full h-[85vh] min-h-[640px] rounded-2xl bg-white"
+                      className={blocked ? 'hidden' : 'block w-full h-[85vh] min-h-[640px] rounded-2xl bg-white'}
                     />
                     </>
                   )}

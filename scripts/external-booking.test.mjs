@@ -157,7 +157,7 @@ test('the page texts: twelve languages, every key filled, the placeholders kept,
 // FareHarbor (9.12.2026): the second system. The portal hands the calendar of one item with LaplandVibes as the affiliate
 // (`asn`); the page shows it in a frame of FareHarbor's own (a test on 9.12.2026: the calendar, the times, the prices and the
 // booking form work in a plain frame on another site), with the page's language and the entry as the booking's reference.
-const { fareharborFrameUrl, fareharborReady } = lib;
+const { fareharborCalendarReady, fareharborFrameUrl, fareharborReady, fareharborTabUrl } = lib;
 const FH_ASN = 'laplandvibes';
 const FH_WIDGET = `https://fareharbor.com/embeds/book/kilpissafarit/items/747469/calendar/?asn=${FH_ASN}`;
 const fh = (external) => parseBooking(answer({ product: { external: { system: 'fareharbor', name: 'FareHarbor', channel: FH_ASN, widget: FH_WIDGET, ...external } } }), 'fi');
@@ -218,6 +218,121 @@ test('FareHarbor: the frame says when it is ready, and only its own origin is he
   assert.equal(fareharborReady('https://fareharbor.com.evil.test', { type: 'fareharbor.ready' }), false);
   assert.equal(fareharborReady('https://fareharbor.com', 'not json'), false);
   assert.equal(fareharborReady('https://fareharbor.com', null), false);
+});
+
+// 10.12.2026: with third-party cookies blocked in the browser (Chrome's own setting) FareHarbor's app stops at its first read
+// of localStorage and the frame stays empty, yet the frame fires `load` and its first script still posts the bare
+// `{ "type": "fareharbor.ready" }`. Measured on this page in both cases: the started app posts a second ready with an
+// `embedId`, then storeLanguage and analytics.ready; blocked, the bare one is the only message.
+const FH_BARE = '{ "type": "fareharbor.ready" }';
+const FH_APP = [
+  '{"type":"fareharbor.ready","embedId":""}',
+  '{"type":"fareharbor.storeLanguage","embedId":"","shortname":"kilpissafarit","language":"fi"}',
+  '{"type":"fareharbor.analytics.ready","isAnalyticsPolicyDeferred":true,"embedId":""}',
+];
+
+test('FareHarbor: the calendar runs only when its own app says so, never on the bare ready of an empty frame', () => {
+  assert.equal(fareharborReady('https://fareharbor.com', FH_BARE), true);
+  assert.equal(fareharborCalendarReady('https://fareharbor.com', FH_BARE), false);
+  assert.equal(fareharborCalendarReady('https://fareharbor.com', { type: 'fareharbor.ready' }), false);
+  assert.equal(fareharborCalendarReady('https://fareharbor.com', { type: 'fareharbor.ready', embedId: null }), false);
+  for (const m of FH_APP) {
+    assert.equal(fareharborCalendarReady('https://fareharbor.com', m), true, m);
+    assert.equal(fareharborCalendarReady('https://fareharbor.com', JSON.parse(m)), true, m);
+    assert.equal(fareharborCalendarReady('https://evil.test', m), false, m);
+    assert.equal(fareharborCalendarReady('https://fareharbor.com.evil.test', m), false, m);
+  }
+  // Only FareHarbor's own messages: another sender's, a frame sizer's line and broken text are nothing.
+  assert.equal(fareharborCalendarReady('https://fareharbor.com', '{"type":"stripe.ready","embedId":""}'), false);
+  assert.equal(fareharborCalendarReady('https://fareharbor.com', '{"messageType":"GaEvent"}'), false);
+  assert.equal(fareharborCalendarReady('https://fareharbor.com', '[iFrameSizer]x:80:80:size'), false);
+  assert.equal(fareharborCalendarReady('https://fareharbor.com', '{"type":"fareharbor.ready", broken'), false);
+  assert.equal(fareharborCalendarReady('https://fareharbor.com', null), false);
+  assert.equal(fareharborCalendarReady('https://fareharbor.com', 7), false);
+});
+
+test('FareHarbor: the address for a tab of its own is the frame address, built only from a checked widget', () => {
+  const entry = entryOf('?src=hub&site=laplandvibes.com&sid=dest_kilpisjarvi_varaa');
+  const tab = fareharborTabUrl(FH_WIDGET, 'fi', entry);
+  assert.equal(tab, `${FH_WIDGET}&ref=LaplandVibes&asn-ref=hub.laplandvibes.com.dest_kilpisjarvi_varaa&language=fi`);
+  for (const [widget, lang, e] of [
+    [FH_WIDGET, 'fi', entry], [FH_WIDGET, 'en', entryOf('')], [`${FH_WIDGET}&flow=1676434&sheet=98765`, 'pt-BR', entryOf('?src=app')], [FH_WIDGET, 'xx', entryOf('?src=own')],
+  ]) {
+    const url = fareharborTabUrl(widget, lang, e);
+    // The same address as the frame's: the same affiliate, references and language, so the booking is credited the same way.
+    assert.equal(url, fareharborFrameUrl(widget, lang, e));
+    const u = new URL(url);
+    assert.equal(u.origin, 'https://fareharbor.com');
+    assert.match(u.pathname, /^\/embeds\/book\/kilpissafarit\/items\/747469\/calendar\/$/);
+    // The affiliate first and once; nothing the page adds can replace it.
+    assert.equal([...u.searchParams.keys()][0], 'asn');
+    assert.deepEqual(u.searchParams.getAll('asn'), [FH_ASN]);
+    assert.deepEqual(u.searchParams.getAll('ref'), ['LaplandVibes']);
+    assert.equal(u.searchParams.getAll('asn-ref').length, 1);
+    assert.equal(u.hash, '');
+  }
+  // Never from an address that was not checked: the widgets parseBooking refuses give no address at all.
+  for (const widget of [
+    FH_WIDGET.replace('?asn=laplandvibes', ''),
+    FH_WIDGET.replace('?asn=laplandvibes', '?ref=oma'),
+    `${FH_WIDGET}&redirect=https://evil.test`,
+    `${FH_WIDGET}&asn=toinenkumppani`,
+    `${FH_WIDGET}#x`,
+    FH_WIDGET.replace('/items/747469/calendar/', '/'),
+    FH_WIDGET.replace('https://fareharbor.com', 'https://fareharbor.com.evil.test'),
+    FH_WIDGET.replace('https://fareharbor.com', 'https://evil.test/https://fareharbor.com'),
+    FH_WIDGET.replace('https:', 'http:'),
+    `javascript:alert(1)//${FH_WIDGET}`,
+    WIDGET,
+    '',
+  ]) assert.equal(fareharborTabUrl(widget, 'fi', entry), null, widget);
+});
+
+test('FareHarbor: the page offers the tab only after a wait without the calendar message, and counts it', () => {
+  const page = readFileSync(`${root}src/pages/ExternalBookingPage.tsx`, 'utf8').replace(/\r/g, '');
+  // `load` starts the shorter wait and never marks the calendar ready: an empty frame fires `load` too.
+  assert.match(page, /onLoad=\{onFrameLoad\}/);
+  assert.match(page, /afterLoadTimer\.current = window\.setTimeout\(showFallback, FAREHARBOR_AFTER_LOAD_MS\)/);
+  assert.match(page, /window\.setTimeout\(showFallback, FAREHARBOR_OPEN_TIMEOUT_MS\)/);
+  assert.match(page, /if \(!fareharborCalendarReady\(e\.origin, e\.data\)\) return;/);
+  assert.doesNotMatch(page, /fareharborReady\(/);
+  const ms = (name) => Number(new RegExp(`const ${name} = ([0-9_]+);`).exec(page)[1].replace(/_/g, ''));
+  assert.ok(ms('FAREHARBOR_AFTER_LOAD_MS') >= 5_000 && ms('FAREHARBOR_AFTER_LOAD_MS') < ms('FAREHARBOR_OPEN_TIMEOUT_MS'));
+  // The link: a new tab, the checked address only, and the funnel's two events.
+  const link = /<a\s[^>]*data-external-newtab[^>]*>/.exec(page)[0];
+  assert.match(link, /href=\{tabUrl\}/);
+  assert.match(link, /target="_blank"/);
+  assert.match(link, /rel="sponsored nofollow noopener"/);
+  assert.match(page, /const tabUrl = booking && booking\.system === 'fareharbor' \? fareharborTabUrl\(booking\.widget, lang, entry\) : null;/);
+  assert.match(page, /track\('ulkovaraus_blocked', \{ surface: entry\.src, .*system: 'fareharbor', reason: 'frame' \}\)/);
+  assert.match(page, /track\('ulkovaraus_step', \{ surface: entry\.src, .*step: 'newtab' \}\)/);
+});
+
+test('FareHarbor: the two texts of the tab offer, in twelve languages', async () => {
+  const { VARAA } = await import(new URL('../src/locales/varaa.ts', import.meta.url).href);
+  assert.equal(Object.keys(VARAA).length, 12);
+  // A no-break space keeps the last word from standing alone on the last line on a phone (the text at 360 px, the button at 390 px).
+  assert.equal(VARAA.fi.blockedBody, 'Kalenteri ei auennut tälle sivulle. Selaimesi estää todennäköisesti toisen palvelun evästeet, joita varauskalenteri\u00A0tarvitsee.');
+  assert.equal(VARAA.fi.openNewTab, 'Avaa varauskalenteri uudessa\u00A0välilehdessä');
+  assert.equal(VARAA.en.blockedBody, 'The calendar did not open on this page. Your browser probably blocks third-party cookies, which the booking calendar needs.');
+  assert.equal(VARAA.en.openNewTab, 'Open the booking calendar in a new tab');
+  const seen = { body: new Set(), button: new Set() };
+  for (const [lang, copy] of Object.entries(VARAA)) {
+    for (const k of ['blockedBody', 'openNewTab']) {
+      assert.ok(copy[k] && copy[k].trim() === copy[k], `${lang}.${k}`);
+      // No middle-dot chain, no dash used as punctuation, no placeholder.
+      assert.doesNotMatch(copy[k], / · | - | – | — |[—–]|\{/, `${lang}.${k}`);
+    }
+    // The button is not the first button's text again, and the body is not the general "did not open" line.
+    assert.notEqual(copy.openNewTab, copy.open, lang);
+    assert.notEqual(copy.blockedBody, copy.failed, lang);
+    assert.ok(copy.blockedBody.length <= 190 && copy.openNewTab.length <= 60, lang);
+    seen.body.add(copy.blockedBody);
+    seen.button.add(copy.openNewTab);
+  }
+  // Every language has its own text (none left in another language).
+  assert.equal(seen.body.size, 12);
+  assert.equal(seen.button.size, 12);
 });
 
 test('FareHarbor: the page policy lets its frame on the booking page only, and no script of its', () => {
