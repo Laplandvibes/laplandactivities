@@ -16,7 +16,7 @@ export default function CookiePolicy() {
         <meta name="description" content={c.metaDescription} />
         <link rel="canonical" href={`https://laplandactivities.fi${path}`.replace(/\/?$/, '/')} />
       </Helmet>
-      <CookieContent siteId="laplandactivities" siteName="LaplandActivities" lang={lang} bokunBooking />
+      <CookieContent siteId="laplandactivities" siteName="LaplandActivities" lang={lang} bokunBooking fareharborBooking />
     </>
   );
 }
