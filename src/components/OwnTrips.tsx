@@ -17,7 +17,7 @@ export function OwnTripCard({ trip, placement }: { trip: OwnTrip; placement: str
   const t = RETKET[lang];
   const external = trip.booking !== 'external';
   return (
-    <article data-own-trip={trip.id} className="group relative flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/[0.04] transition-colors duration-300 hover:bg-white/[0.07] focus-within:border-white/30">
+    <article data-own-trip={trip.id} className="group relative flex w-full flex-col overflow-hidden md:w-[calc(50%-0.75rem)] lg:w-[calc((100%-3rem)/3)] rounded-2xl border border-white/10 bg-white/[0.04] transition-colors duration-300 hover:bg-white/[0.07] focus-within:border-white/30">
       <div className="relative aspect-[4/3] overflow-hidden bg-[#1E293B]">
         <img src={trip.image} alt="" loading="lazy" decoding="async" width="800" height="600" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transform-none" />
       </div>
@@ -54,11 +54,10 @@ export function OwnTripCard({ trip, placement }: { trip: OwnTrip; placement: str
   );
 }
 
-/** One to three cards sit centred at their own width; from there the site's grid. */
+/** One, two and three cards to a row; a row that is not full sits in the middle, so no card is left alone at the edge. */
 export function OwnTripGrid({ trips, placement }: { trips: readonly OwnTrip[]; placement: string }) {
-  const cols = trips.length === 1 ? 'mx-auto max-w-md' : trips.length === 2 ? 'mx-auto max-w-4xl md:grid-cols-2' : 'md:grid-cols-2 lg:grid-cols-3';
   return (
-    <div className={`grid grid-cols-1 items-stretch gap-6 ${cols}`}>
+    <div className="flex flex-wrap items-stretch justify-center gap-6">
       {trips.map((trip) => <OwnTripCard key={trip.id} trip={trip} placement={placement} />)}
     </div>
   );
