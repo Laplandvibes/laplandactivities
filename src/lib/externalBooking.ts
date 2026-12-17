@@ -64,10 +64,24 @@ export interface ExternalBooking {
   summary: string | null;
   durationMinutes: number | null;
   meetingPlace: string | null;
-  /** The cover picture, only from the portal's own /media path. */
-  image: string | null;
-  /** The company's price list as it wrote it (label and whole cents); empty when it has given none. */
-  prices: { label: string; cents: number }[];
+  /** The company's pictures in its order, the cover first; only from the portal's own /media path. */
+  images: string[];
+  /** What is done on the tour, in paragraphs, and what the price includes, one thing to an item. Empty when not given. */
+  description: string[];
+  included: string[];
+  /** The kind and the place of the tour, the guiding languages and the lowest age, as the portal gives them. */
+  category: string | null;
+  dest: string | null;
+  languages: string[];
+  minAge: number | null;
+  /** The language of the texts above (the reader's, else English, else the company's own). */
+  textLang: string;
+  /** The company's price list as it wrote it (label and whole cents); `each` is one traveller's share when the row is a sum for several. */
+  prices: PriceRow[];
+  /** The lowest price on the page's card, see fromPrice. */
+  from: FromPrice | null;
+  /** Hours before the start up to which cancelling is free, only when the company's own rule begins by saying so. */
+  freeCancelHours: number | null;
   /** The company's own words about payment and cancellation, shown before the calendar is opened. */
   paymentNote: string | null;
   cancellation: string | null;
@@ -86,13 +100,100 @@ export interface ExternalBooking {
 
 const text = (v: unknown, max: number): string | null => (typeof v === "string" && v.trim() !== "" ? v.trim().slice(0, max) : null);
 
+export interface PriceRow {
+  label: string;
+  cents: number;
+  /** One traveller's share of a row that is a sum for several ("Tuplakelkka kahdelle yhteensä", 360 € → 180 €). */
+  each: number | null;
+}
+/** `per`: the price is one traveller's, the whole group's, or not known which (then it is shown as it is, without "per person"). */
+export interface FromPrice {
+  cents: number;
+  per: "person" | "group" | null;
+}
+
+const COUNT_WORDS: Record<string, number> = {
+  yhdelle: 1, kahdelle: 2, kolmelle: 3, "neljälle": 4, viidelle: 5, kuudelle: 6,
+  one: 1, two: 2, three: 3, four: 4, five: 5, six: 6,
+};
+const COUNT_FI = /(?:^|[^\p{L}])(yhdelle|kahdelle|kolmelle|neljälle|viidelle|kuudelle)(?![\p{L}])/iu;
+const COUNT_EN = /(?:^|[^\p{L}])(one|two|three|four|five|six)\s+(?:riders?|people|persons?|adults?|guests?|travell?ers?)(?![\p{L}])/iu;
+const COUNT_NUM = /(?:^|[^\p{L}\d])(\d{1,2})\s*(?:henkilölle|hengelle|hlölle|people|persons|adults|riders|guests)(?![\p{L}])/iu;
+const SUM_WORD = /(?:^|[^\p{L}])(?:yhteensä|yht\.|in total|total|altogether)(?![\p{L}])/iu;
+const EACH_WORD = /(?:\/\s*(?:hlö|henkilö|person|pers)|per\s+(?:person|hlö|henkilö)|(?:^|[^\p{L}])each(?![\p{L}]))/iu;
+const GROUP_WORD = /(?:^|[^\p{L}])(?:ryhm\p{L}*|perhe\p{L}*|group|family|private|yksityis\p{L}*)(?![\p{L}])/iu;
+
+/**
+ * How many travellers a price row pays for, read from the company's own label: 1, a number, or null when the label does not
+ * say it surely. A sum is divided only when the label has both the number and a word that says it is the sum ("kahdelle
+ * yhteensä", "two riders, total"); "kahdelle" alone may be either, so that price is shown as it is.
+ */
+export function travellersOf(label: string): number | null {
+  if (EACH_WORD.test(label)) return 1;
+  const word = COUNT_FI.exec(label) ?? COUNT_EN.exec(label);
+  const num = COUNT_NUM.exec(label);
+  const count = word ? COUNT_WORDS[word[1].toLowerCase()] : num ? Number(num[1]) : null;
+  const sum = SUM_WORD.test(label);
+  if (count === 1) return 1;
+  if (count !== null && count > 1) return sum ? count : null;
+  return sum || GROUP_WORD.test(label) ? null : 1;
+}
+
+/** A child's or a young person's price row, by its words or an age range that stays under 18 (the app's rule, lib/showcase.ts). */
+const YOUNG_WORD =
+  /(?:^|[^\p{L}])(?:laps\p{L}*|lasten|lasta|nuor\p{L}*|juniori\p{L}*|vauva\p{L}*|taaper\p{L}*|child\p{L}*|kids?|infants?|toddlers?|baby|babies|youths?|teen\p{L}*|juniors?)(?![\p{L}])/iu;
+const YOUNG_AGE = /\d{1,2}\s*\p{Pd}\s*(\d{1,2})\s*(?:-?\s*v(?:uot\p{L}*)?\.?|years?|yrs?)(?![\p{L}])/iu;
+const isYoung = (label: string): boolean => {
+  const age = YOUNG_AGE.exec(label);
+  return YOUNG_WORD.test(label) || (!!age && Number(age[1]) < 18);
+};
+
+/** The lowest price an adult pays. `rows` carry the company's own labels, never the translated ones. */
+export function fromPrice(rows: readonly { label: string; cents: number }[], pricing: unknown): FromPrice | null {
+  const adults = rows.filter((r) => !isYoung(r.label));
+  const use = (adults.length > 0 ? adults : rows).filter((r) => r.cents > 0);
+  if (use.length === 0) return null;
+  const least = (list: number[]) => Math.min(...list);
+  if (pricing === "group") return { cents: least(use.map((r) => r.cents)), per: "group" };
+  const shares = use.flatMap((r) => {
+    const n = travellersOf(r.label);
+    return n === null ? [] : [Math.ceil(r.cents / n)];
+  });
+  return shares.length > 0 ? { cents: least(shares), per: "person" } : { cents: least(use.map((r) => r.cents)), per: null };
+}
+
 /** The price rows that are whole: a label and a sum in cents. */
-const pricesOf = (v: unknown): { label: string; cents: number }[] =>
+export const pricesOf = (v: unknown): { label: string; cents: number }[] =>
   (Array.isArray(v) ? v : []).flatMap((x) => {
     const r = x as { label?: unknown; cents?: unknown } | null;
     const label = text(r?.label, 60);
     return label && typeof r?.cents === "number" && Number.isInteger(r.cents) && r.cents >= 0 ? [{ label, cents: r.cents }] : [];
   }).slice(0, 8);
+
+/** "Opastus, varustus (haalari, kintaat) ja kuvat." → its items: a comma inside brackets does not cut, nor does the end stop stay. */
+export function includedItems(value: string | null): string[] {
+  if (!value) return [];
+  const out: string[] = [];
+  let depth = 0;
+  let item = "";
+  for (const ch of value.replace(/\s+/g, " ").replace(/[.。]\s*$/, "")) {
+    if (ch === "(" || ch === "（") depth += 1;
+    if (ch === ")" || ch === "）") depth = Math.max(0, depth - 1);
+    if (depth === 0 && (ch === "," || ch === "、" || ch === "，" || ch === ";")) {
+      out.push(item);
+      item = "";
+    } else item += ch;
+  }
+  out.push(item);
+  return out.map((x) => x.trim()).filter(Boolean).map((x) => x.charAt(0).toLocaleUpperCase() + x.slice(1));
+}
+
+/** The free-cancellation hours, only when the company's own rule begins with exactly that promise. */
+export function freeCancelHoursOf(value: string | null): number | null {
+  const m = value && /^(?:Maksuton peruutus(?: (?:vähintään|viimeistään))? (\d{1,3}) tuntia ennen|Free cancellation (?:up to |at least )?(\d{1,3}) hours before)(?![\p{L}])/iu.exec(value);
+  const n = m ? Number(m[1] ?? m[2]) : 0;
+  return n > 0 ? n : null;
+}
 
 /** "205 €", "€205", in the reader's language; cents only when there are some. */
 export const euroText = (cents: number, locale: string): string =>
@@ -125,12 +226,13 @@ export function parseBooking(raw: unknown, siteLang: string, portal: string = PO
   const company = text(r?.company?.name, 120);
   if (!company) return null;
   const businessId = text(r?.company?.businessId, 20);
-  // The company's checked translation in the reader's language, else the company's own text.
+  // The company's checked translation in the reader's language, else the English one, else the company's own text.
   const own = PORTAL_LANG[siteLang] ?? "en";
-  const tr = own !== p.lang ? r?.texts?.[own] : undefined;
+  const trLang = own === p.lang ? null : r?.texts?.[own] ? own : p.lang !== "en" && r?.texts?.en ? "en" : null;
+  const tr = trLang ? r?.texts?.[trLang] : undefined;
   const field = (key: string, trKey: string, max: number): string | null => text(tr?.[trKey], max) ?? text(p[key], max);
   const images = Array.isArray(p.images) ? p.images : [];
-  const cover = images.find((u): u is string => typeof u === "string" && u.startsWith(`${portal}/media/`)) ?? null;
+  const pictures = images.filter((u): u is string => typeof u === "string" && u.startsWith(`${portal}/media/`)).slice(0, 8);
   const minutes = typeof p.durationMinutes === "number" && Number.isInteger(p.durationMinutes) && p.durationMinutes > 0 ? p.durationMinutes : null;
   // The price rows' names in the reader's language, one to a line in the rows' order; only when every row has its name.
   const rows = pricesOf(p.prices);
@@ -138,17 +240,31 @@ export function parseBooking(raw: unknown, siteLang: string, portal: string = PO
   const named = rows.length > 0 && labels.length === rows.length;
   const title = field("title", "title", 200);
   if (!title) return null;
+  const cancellation = field("cancellation", "cancellation", 600);
+  const shareOf = (row: { label: string; cents: number }): number | null => {
+    const n = travellersOf(row.label);
+    return n !== null && n > 1 ? Math.ceil(row.cents / n) : null;
+  };
   return {
     id: p.id,
     title,
     summary: field("summary", "summary", 600),
     durationMinutes: minutes,
     meetingPlace: field("meetingPlace", "meeting_place", 200),
-    image: cover,
-    prices: named ? rows.map((r, i) => ({ ...r, label: labels[i] })) : rows,
+    images: pictures,
+    description: (field("description", "description", 8000) ?? "").split(/\n{1,}/).map((x) => x.trim()).filter(Boolean),
+    included: includedItems(field("included", "included", 1200)),
+    category: text(p.category, 40),
+    dest: text(p.dest, 60),
+    languages: (Array.isArray(p.languages) ? p.languages : []).filter((l): l is string => typeof l === "string" && /^[a-z]{2}$/.test(l)).slice(0, 12),
+    minAge: typeof p.minAge === "number" && Number.isInteger(p.minAge) && p.minAge > 0 && p.minAge < 100 ? p.minAge : null,
+    textLang: text(tr?.title, 200) ? (trLang as string) : p.lang === "en" ? "en" : "fi",
+    prices: rows.map((r, i) => ({ label: named ? labels[i] : r.label, cents: r.cents, each: p.pricing === "group" ? null : shareOf(r) })),
+    from: fromPrice(rows, p.pricing),
+    freeCancelHours: freeCancelHoursOf(text(p.cancellation, 600)) ?? freeCancelHoursOf(cancellation),
     paymentNote: field("paymentNote", "payment_note", 300),
-    cancellation: field("cancellation", "cancellation", 600),
-    priceLang: named ? own : p.lang === "fi" ? "fi" : "en",
+    cancellation,
+    priceLang: named ? (trLang as string) : p.lang === "fi" ? "fi" : "en",
     company: { name: company, businessId },
     system,
     systemName: text(x.name, 40) ?? (system === "bokun" ? "Bókun" : "FareHarbor"),
@@ -238,12 +354,13 @@ export function openingUrl(id: string, entry: BookingEntry, siteLang: string, po
   return `${portal}/api/public/external/${encodeURIComponent(id)}?${q.toString()}`;
 }
 
-/** "2 h 30 min" in the reader's language. */
+/** "4 tuntia", "2,5 tuntia", "1 tunti 20 minuuttia" in the reader's language: whole words, half an hour as a decimal. */
 export function durationText(minutes: number, locale: string): string {
-  const unit = (value: number, u: "hour" | "minute") => new Intl.NumberFormat(locale, { style: "unit", unit: u, unitDisplay: "short" }).format(value);
+  const unit = (value: number, u: "hour" | "minute") => new Intl.NumberFormat(locale, { style: "unit", unit: u, unitDisplay: "long" }).format(value);
   const h = Math.floor(minutes / 60);
   const m = minutes % 60;
   if (h === 0) return unit(m, "minute");
+  if (m === 30) return unit(h + 0.5, "hour");
   return m === 0 ? unit(h, "hour") : `${unit(h, "hour")} ${unit(m, "minute")}`;
 }
 

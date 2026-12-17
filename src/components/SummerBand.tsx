@@ -130,7 +130,7 @@ export default function SummerBand() {
                 partner="activities"
                 sid={sid}
                 destination={gygPaths[i] ?? 'lappi-suomi-l2652'}
-                className="group bg-[#F3F6FA] hover:bg-white border border-white/60 hover:border-vibe-pink/50 rounded-2xl p-4 sm:p-5 transition-all flex flex-col shadow-[0_24px_48px_-28px_rgba(0,0,0,0.6)]"
+                className="group bg-white border border-[#9DB4D2] hover:border-[#002F6C] rounded-2xl p-4 sm:p-5 transition-all flex flex-col shadow-[0_24px_48px_-34px_rgba(15,23,42,0.45)]"
               >
                 <Icon className="w-5 h-5 text-vibe-pink mb-3" />
                 <p className="font-body font-bold text-deep-night text-[15px] leading-snug mb-1 hyphens-auto [overflow-wrap:anywhere] group-hover:text-vibe-pink transition-colors">{h.title}</p>

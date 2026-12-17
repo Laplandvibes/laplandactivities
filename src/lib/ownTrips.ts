@@ -8,7 +8,7 @@
  *
  * Plain functions with one relative import, so `node --test scripts/own-trips.test.mjs` reads this file as it is.
  */
-import { PORTAL_LANG, PORTAL_ORIGIN } from "./externalBooking.ts";
+import { PORTAL_LANG, PORTAL_ORIGIN, fromPrice, pricesOf } from "./externalBooking.ts";
 
 export const TRIPS_URL = `${PORTAL_ORIGIN}/api/public/activities`;
 
@@ -41,9 +41,10 @@ export interface OwnTrip {
   durationMinutes: number | null;
   seasonFrom: number | null;
   seasonTo: number | null;
-  /** The lowest price an adult pays, in cents; null when the company has given none. */
+  /** The lowest price an adult pays, in cents; null when the company has given none. The booking page's own rule (fromPrice). */
   fromCents: number | null;
-  perGroup: boolean;
+  /** Whose price it is; null when the company's label does not say it surely. */
+  per: "person" | "group" | null;
   image: string;
   company: string;
   booking: "instant" | "confirm" | "request" | "external";
@@ -51,26 +52,6 @@ export interface OwnTrip {
 
 const str = (v: unknown, max: number): string | null => (typeof v === "string" && v.trim() !== "" ? v.trim().slice(0, max) : null);
 const int = (v: unknown, lo: number, hi: number): number | null => (typeof v === "number" && Number.isInteger(v) && v >= lo && v <= hi ? v : null);
-
-/** A child's or a young person's price row, by its words or an age range that stays under 18 (the app's rule, lib/showcase.ts). */
-const YOUNG_WORD =
-  /(?:^|[^\p{L}])(?:laps\p{L}*|lasten|lasta|nuor\p{L}*|juniori\p{L}*|vauva\p{L}*|taaper\p{L}*|child\p{L}*|kids?|infants?|toddlers?|baby|babies|youths?|teen\p{L}*|juniors?)(?![\p{L}])/iu;
-const YOUNG_AGE = /\d{1,2}\s*\p{Pd}\s*(\d{1,2})\s*(?:-?\s*v(?:uot\p{L}*)?\.?|years?|yrs?)(?![\p{L}])/iu;
-const isYoung = (label: string): boolean => {
-  const age = YOUNG_AGE.exec(label);
-  return YOUNG_WORD.test(label) || (!!age && Number(age[1]) < 18);
-};
-
-function lowestAdult(raw: unknown): number | null {
-  const rows = (Array.isArray(raw) ? raw : []).flatMap((p) => {
-    const label = str((p as { label?: unknown } | null)?.label, 60);
-    const cents = int((p as { cents?: unknown } | null)?.cents, 1, 10_000_000);
-    return label && cents !== null ? [{ label, cents }] : [];
-  });
-  const adult = rows.filter((r) => !isYoung(r.label));
-  const use = adult.length > 0 ? adult : rows;
-  return use.length > 0 ? Math.min(...use.map((r) => r.cents)) : null;
-}
 
 /** The bookable trips of the portal's answer in the reader's language; the company and its business ID are always named by the booking page. */
 export function parseTrips(body: unknown, siteLang: string, portal: string = PORTAL_ORIGIN): OwnTrip[] {
@@ -92,18 +73,22 @@ export function parseTrips(body: unknown, siteLang: string, portal: string = POR
       (u): u is string => typeof u === "string" && u.startsWith(`${portal}/media/products/`) && /^[\w:/.-]+$/.test(u) && !u.includes(".."),
     );
     if (!id || !title || !dest || !category || !booking || !company || !str(c?.businessId, 20) || !image) continue;
-    const tr = own === r.lang ? undefined : (r.texts as Record<string, Record<string, unknown>> | null | undefined)?.[own];
+    // The reader's language, else English, else the company's own words (the booking page's rule).
+    const texts = r.texts as Record<string, Record<string, unknown>> | null | undefined;
+    const trLang = own === r.lang ? null : texts?.[own] ? own : r.lang !== "en" && texts?.en ? "en" : null;
+    const tr = trLang ? texts?.[trLang] : undefined;
     const trTitle = str(tr?.title, 200);
+    const from = fromPrice(pricesOf(r.prices), r.pricing);
     out.push({
       id, category, dest,
       title: trTitle ?? title,
       summary: trTitle ? str(tr?.summary, 600) : str(r.summary, 300),
-      textLang: trTitle ? own : r.lang === "en" ? "en" : "fi",
+      textLang: trTitle ? (trLang as string) : r.lang === "en" ? "en" : "fi",
       durationMinutes: int(r.durationMinutes, 1, 10080),
       seasonFrom: int(r.seasonFrom, 1, 12),
       seasonTo: int(r.seasonTo, 1, 12),
-      fromCents: lowestAdult(r.prices),
-      perGroup: r.pricing === "group",
+      fromCents: from?.cents ?? null,
+      per: from?.per ?? null,
       image, company, booking,
     });
   }

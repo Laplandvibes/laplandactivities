@@ -41,7 +41,7 @@ const bearUrl = (sid: string, lang: string) =>
 const IMG = {
   hero: '/images/activities/bear-kuusamo/bear-hero.webp',
   tree: '/images/activities/bear-kuusamo/bear-tree.webp',
-  logo: '/images/partners/bear-kuusamo-logo-white.png',
+  logo: '/images/partners/bearkuusamo.png',
 };
 
 // Bear Kuusamo brand green — used ONLY as a restrained accent (label dot/border,
@@ -143,12 +143,6 @@ export default function BearKuusamoPage() {
             height="1068"
             fetchPriority="high"
           />
-          {/* Soft foot only, so the photo melts into the page surface below —
-              the bears themselves stay unscrimmed. */}
-          <div
-            className="absolute inset-x-0 bottom-0 h-16"
-            style={{ background: 'linear-gradient(to top, rgba(15,23,42,0.85), rgba(15,23,42,0))' }}
-          />
         </div>
         {/* Hero copy sits in the SAME 3xl column as the article body below, with the
             same px-4/sm:px-6 gutters. Before this it was max-w-7xl, so at 1440px the
@@ -159,7 +153,7 @@ export default function BearKuusamoPage() {
           {/* Commercial-partnership disclosure — small, visible, near the top. Bear
               brand green used only as a restrained dot + border accent. */}
           <span
-            className="inline-flex items-center gap-2 rounded-full border bg-deep-night/55 px-3 py-1 text-[11px] font-semibold tracking-wide uppercase text-snow/90 mb-4"
+            className="inline-flex items-center gap-2 rounded-full border bg-white/5 px-3 py-1 text-[11px] font-semibold tracking-wide uppercase text-snow/90 mb-4"
             style={{ borderColor: 'rgba(0,126,46,0.55)' }}
           >
             <span className="inline-block w-2 h-2 rounded-full" style={{ backgroundColor: BEAR_GREEN }} aria-hidden="true" />
@@ -170,7 +164,7 @@ export default function BearKuusamoPage() {
             {c.hero.title}
           </h1>
           {/* Jakonappi otsikon alle omalle rivilleen (Vesa 24.10.2026: jakaminen on osa sitä mitä kumppani ostaa). */}
-          <ShareButton lang={lang} title={c.hero.title} excerpt={c.metaDescription} tone="dark" className="mt-6" />
+          <ShareButton lang={lang} title={c.hero.title} excerpt={c.metaDescription} tone="light" className="mt-6" />
         </div>
       </section>
 
@@ -279,7 +273,7 @@ export default function BearKuusamoPage() {
             </a>
 
             {/* Jutun loppu: jakorivi ennen kumppanin logoa ja kuvakrediittiä. */}
-            <ShareBar lang={lang} title={c.hero.title} tone="dark" headingClassName="font-heading text-2xl tracking-wide" />
+            <ShareBar lang={lang} title={c.hero.title} tone="light" headingClassName="font-heading text-2xl tracking-wide" />
           </div>
         </section>
 

@@ -154,10 +154,9 @@ export default function DestinationPage() {
             loading="eager" decoding="async" width="1920" height="1080" fetchPriority="high"
           />
           <div aria-hidden="true" className={`hidden lg:block absolute inset-0 ${textRight ? 'bg-gradient-to-l' : 'bg-gradient-to-r'} from-[#0F172A]/85 via-[#0F172A]/70 via-55% to-transparent`} />
-          <div aria-hidden="true" className="hidden lg:block absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#0F172A] to-transparent" />
           <PhotoCredit src={heroImg} />
         </div>
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-6 pb-8 lg:py-16 w-full">
+        <div className="lg:lv-night relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-6 pb-8 lg:py-16 w-full">
           {/* 17.10.2026 (Vesa: "eikö tablet ja mobiilissa pitäisi olla keskitetty nämä tekstit?"): alle 1024 px
               koko sivu yhdellä keskiakselilla, lg+ sarakkeen vasen reuna. Listat ja kuvake-rivit jäävät vasemmalle. */}
           <div className={`max-w-2xl mx-auto ${textRight ? 'lg:ml-auto lg:mr-0' : 'lg:mx-0'} text-center lg:text-left`}>
@@ -168,7 +167,7 @@ export default function DestinationPage() {
                 <ArrowLeft className="w-4 h-4 text-vibe-pink" /> {c.allDestinationsNav}
               </Link>
             </div>
-            <span className="inline-flex items-center gap-2 rounded-full bg-deep-night/70 border border-white/15 px-3 py-1 text-[11px] font-semibold tracking-[0.18em] uppercase text-snow/90 mb-3">
+            <span className="inline-flex items-center gap-2 rounded-full bg-white/5 lg:bg-deep-night/70 border border-white/15 px-3 py-1 text-[11px] font-semibold tracking-[0.18em] uppercase text-snow/90 mb-3">
               <MapPin className="w-3.5 h-3.5 text-vibe-pink" /> {destination.access.split('(')[0].trim()}
             </span>
             <h1 className="font-heading text-5xl sm:text-6xl md:text-8xl lv-head tracking-wide leading-[0.95] lg:drop-shadow-[0_2px_12px_rgba(0,0,0,0.6)]">
@@ -240,7 +239,7 @@ export default function DestinationPage() {
           {/* 18.10.2026 (Vesa: "tekemistä rovaniemellä ei ole optimoitu, edelleen näyttää tämä osio sekamelskalta"):
               kahden sarakkeen ruudukossa osa siruista oli yhdellä ja osa kahdella rivillä. Puhelimella nyt yksi
               samankorkuinen vieritettävä rivi, tabletilla keskitetyt rivit, tietokoneella vasemmalle. */}
-          <div className="relative -mx-4 sm:mx-0 mb-10 after:pointer-events-none after:absolute after:inset-y-0 after:right-0 after:w-10 after:bg-gradient-to-l after:from-deep-night after:to-transparent sm:after:hidden">
+          <div className="relative -mx-4 sm:mx-0 mb-10 after:pointer-events-none after:absolute after:inset-y-0 after:right-0 after:w-10 after:bg-gradient-to-l after:from-[#E4EDF8] after:to-transparent sm:after:hidden">
           <div className="flex gap-2 overflow-x-auto snap-x px-4 pb-1 sm:px-0 sm:pb-0 sm:overflow-visible sm:flex-wrap sm:justify-center lg:justify-start [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
             {categoryGroups.map((g) => (
               <Link

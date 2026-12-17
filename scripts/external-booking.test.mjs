@@ -35,22 +35,56 @@ test('the portal answer is read: the reader language, the seller, the channel an
   assert.equal(fi.widget, WIDGET);
   assert.equal(fi.systemName, 'Bókun');
   // Only a picture on the portal's own media path.
-  assert.equal(fi.image, `${PORTAL_ORIGIN}/media/products/${ID}-0a1b2c3d.webp`);
+  assert.deepEqual(fi.images, [`${PORTAL_ORIGIN}/media/products/${ID}-0a1b2c3d.webp`]);
   const en = parseBooking(answer(), 'en');
   assert.equal(en.title, 'Husky safari 10 km');
   assert.equal(en.meetingPlace, 'Levi kennel');
-  // No translation: the company's own text.
-  assert.equal(parseBooking(answer(), 'de').title, 'Huskysafari 10 km');
+  // No translation into the reader's language: the English one, and without it the company's own text. The page names the language.
+  const de = parseBooking(answer(), 'de');
+  assert.deepEqual([de.title, de.textLang], ['Husky safari 10 km', 'en']);
+  const own = parseBooking({ ...answer(), texts: {} }, 'de');
+  assert.deepEqual([own.title, own.textLang], ['Huskysafari 10 km', 'fi']);
 });
 
 test('the price rows are named in the reader language only when every row has its name', () => {
   const prices = [{ label: 'Aikuinen', cents: 14900 }, { label: 'Lapsi', cents: 8900 }];
   const read = (price_labels, lang = 'en') => parseBooking(answer({ product: { lang: 'fi', prices }, texts: { en: { title: 'Husky safari', price_labels } } }), lang);
-  assert.deepEqual(read('Adult\nChild').prices, [{ label: 'Adult', cents: 14900 }, { label: 'Child', cents: 8900 }]);
+  const plain = (b) => b.prices.map(({ label, cents }) => ({ label, cents }));
+  assert.deepEqual(plain(read('Adult\nChild')), [{ label: 'Adult', cents: 14900 }, { label: 'Child', cents: 8900 }]);
   assert.equal(read('Adult\nChild').priceLang, 'en');
-  assert.deepEqual(read('Adult').prices, prices);
+  assert.deepEqual(plain(read('Adult')), prices);
   assert.equal(read('Adult').priceLang, 'fi');
-  assert.deepEqual(read('Adult\nChild', 'fi').prices, prices);
+  assert.deepEqual(plain(read('Adult\nChild', 'fi')), prices);
+});
+
+test('the price on the card: one traveller pays his share of a sum only when the company\'s own label surely says it', () => {
+  const { fromPrice, travellersOf } = lib;
+  const from = (rows, pricing = 'person') => fromPrice(rows.map(([label, cents]) => ({ label, cents })), pricing);
+  // Kilpissafarit's real rows: a double snowmobile 360 € for two is 180 € each.
+  assert.deepEqual(from([['Sinkkukelkka yhdelle (18+)', 25000], ['Tuplakelkka kahdelle yhteensä (18+)', 36000]]), { cents: 18000, per: 'person' });
+  assert.deepEqual(from([['Sinkkukelkka yhdelle (18+)', 19500], ['Tuplakelkka kahdelle yhteensä (18+)', 29000], ['Rekikuljetus (8+)', 12500]]), { cents: 12500, per: 'person' });
+  assert.equal(travellersOf('Two riders sharing a snowmobile, total (18+)'), 2);
+  // Not said surely: shown as it is and never as a price per person.
+  assert.equal(travellersOf('Tuplakelkka kahdelle'), null);
+  assert.deepEqual(from([['Tuplakelkka kahdelle', 36000]]), { cents: 36000, per: null });
+  assert.deepEqual(from([['Yksityisretki', 60000]]), { cents: 60000, per: null });
+  assert.equal(travellersOf('Kelkka kahdelle, 180 € / hlö'), 1);
+  assert.deepEqual(from([['Ryhmä', 60000]], 'group'), { cents: 60000, per: 'group' });
+  // A child's price is not "from" while an adult has one; no price, no line.
+  assert.deepEqual(from([['Aikuinen', 12900], ['Lapsi 4–11 v', 6900]]), { cents: 12900, per: 'person' });
+  assert.equal(from([]), null);
+  const rows = parseBooking(answer({ product: { prices: [{ label: 'Tuplakelkka kahdelle yhteensä (18+)', cents: 36000 }, { label: 'Aikuinen', cents: 20000 }] } }), 'fi');
+  assert.deepEqual(rows.prices.map((r) => r.each), [18000, null]);
+});
+
+test('what the price includes and the free cancellation are read from the company\'s own words, never guessed', () => {
+  const { includedItems, freeCancelHoursOf } = lib;
+  assert.deepEqual(includedItems('Opastus, lämmin varustus (haalari, kintaat ja kypärä), kuvat, vakuutus ja arvonlisävero.'), ['Opastus', 'Lämmin varustus (haalari, kintaat ja kypärä)', 'Kuvat', 'Vakuutus ja arvonlisävero']);
+  assert.deepEqual(includedItems(null), []);
+  assert.equal(freeCancelHoursOf('Maksuton peruutus vähintään 36 tuntia ennen retken alkua, jolloin koko maksu palautetaan.'), 36);
+  assert.equal(freeCancelHoursOf('Free cancellation up to 36 hours before the tour starts, with a full refund.'), 36);
+  assert.equal(freeCancelHoursOf('Peruutus 36 tuntia ennen: 50 % hinnasta.'), null);
+  assert.equal(freeCancelHoursOf(null), null);
 });
 
 test('nothing is embedded unless the widget is the calendar of one item on the same channel, on Bókun own address', () => {
@@ -101,9 +135,9 @@ test('the booking path in every language, and nothing else', () => {
 });
 
 test('the duration in the reader language', () => {
-  assert.equal(durationText(150, 'en-US'), '2 hr 30 min');
-  assert.equal(durationText(120, 'en-US'), '2 hr');
-  assert.equal(durationText(45, 'fi-FI'), '45 min');
+  assert.equal(durationText(150, 'fi-FI').replace('\u00a0', ' '), '2,5 tuntia');
+  assert.equal(durationText(80, 'en-US'), '1 hour 20 minutes');
+  assert.equal(durationText(45, 'en-US'), '45 minutes');
 });
 
 test('the booking page opened from the app keeps the language the app chose, whatever the browser speaks', () => {

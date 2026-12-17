@@ -142,7 +142,7 @@ const CARD = 'rounded-2xl border border-white/10 bg-white/[0.04]';
 const H2 = 'font-heading text-3xl sm:text-4xl text-snow tracking-wide';
 // Kerros tumman sivun päällä: vaalea paperiarkki (sama #F3F6FA kuin valitse-tapasi-laatat ja
 // appin .sheet). Pinkki pieni teksti paperilla on #BE185D (6,1:1), ei #EC4899 (3,3:1).
-const PAPER = 'rounded-3xl bg-[#F3F6FA] text-deep-night shadow-[0_32px_64px_-32px_rgba(0,0,0,0.75)]';
+const PAPER = 'rounded-3xl bg-white border border-[#9DB4D2] text-deep-night shadow-[0_26px_50px_-34px_rgba(15,23,42,0.45)]';
 const EYEBROW_PAPER = 'text-[#BE185D] text-xs font-semibold tracking-[0.25em] uppercase';
 // Valitse tapasi -yläotsake on lg+:ssa heron valokuvan päällä: siellä täysi valkoinen (himmeä yläotsikko
 // kantaa vain tasaisella pohjalla), alle lg:n sivun tummalla pohjalla himmeämpi kuten muut yläotsikot.
@@ -260,7 +260,7 @@ export default function FishingPage() {
             <PhotoCredit src={heroImg} />
           </div>
         </div>
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-7 pb-32 sm:pb-36 lg:pt-16 lg:pb-40 w-full">
+        <div className="lg:lv-night relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-7 pb-32 sm:pb-36 lg:pt-16 lg:pb-40 w-full">
           {/* 17.10.2026 (Vesa: tabletilla ja puhelimella tekstit keskelle): alle 1024 px otsikot, ingressit,
               laatikot ja linkkirivit keskelle; kuvake tekstin vieressä -rivit, lajilaatat ja taulukot vasemmalle. */}
           <div className="max-w-2xl mx-auto lg:mx-0 text-center lg:text-left">
@@ -303,14 +303,14 @@ export default function FishingPage() {
           pohjan, valokuvakaistojen ja vaaleiden paperiarkkien välillä. */}
       <section className="relative z-10 -mt-24 sm:-mt-28 px-4 sm:px-6 pb-4">
         <div className="max-w-7xl mx-auto">
-          <p className={`${EYEBROW_ON_PHOTO} mb-3 text-center lg:text-left`}>{c.chooser.kicker}</p>
+          <p className={`lg:lv-night ${EYEBROW_ON_PHOTO} mb-3 text-center lg:text-left`}>{c.chooser.kicker}</p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             {([
               { href: '#ice', Icon: Snowflake, img: CHOOSER_IMG.ice, title: c.chooser.ice, sub: c.chooser.iceSub },
               { href: '#rivers', Icon: Fish, img: CHOOSER_IMG.rivers, title: c.chooser.rivers, sub: c.chooser.riversSub },
               { href: '#norway', Icon: Anchor, img: CHOOSER_IMG.norway, title: c.chooser.norway, sub: c.chooser.norwaySub },
             ] as const).map((t) => (
-              <a key={t.href} href={t.href} className="group rounded-2xl overflow-hidden bg-[#F3F6FA] border border-white/60 shadow-[0_24px_48px_-20px_rgba(0,0,0,0.8)] hover:border-vibe-pink/50 transition-colors flex flex-col">
+              <a key={t.href} href={t.href} className="group rounded-2xl overflow-hidden bg-white border border-[#9DB4D2] shadow-[0_24px_48px_-26px_rgba(15,23,42,0.5)] hover:border-vibe-pink/50 transition-colors flex flex-col">
                 <div className="relative h-28 sm:h-40 overflow-hidden">
                   <img src={t.img} {...respImg(t.img, 'card')} alt="" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900" className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" style={{ objectPosition: focalFor(t.img) }} />
                   <PhotoCredit src={t.img} links={false} />

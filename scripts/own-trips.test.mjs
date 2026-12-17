@@ -25,9 +25,14 @@ test('a trip is read in the reader language, with the price an adult pays', () =
   assert.equal(read()[0].fromCents, 20500);
   const en = read({}, 'en')[0];
   assert.deepEqual([en.title, en.summary, en.textLang], ['Border of Three Countries', 'A trip to the border.', 'en']);
-  // no translation into the reader's language: the company's own words, and the page can say in which language they are
+  // no translation into the reader's language: the English one, else the company's own words, and the page says in which language they are
   const de = read({}, 'de')[0];
-  assert.deepEqual([de.title, de.summary, de.textLang], ['Kolmen valtakunnan rajapyykki', 'Retki rajalle.', 'fi']);
+  assert.deepEqual([de.title, de.summary, de.textLang], ['Border of Three Countries', 'A trip to the border.', 'en']);
+  const own = read({ texts: {} }, 'de')[0];
+  assert.deepEqual([own.title, own.summary, own.textLang], ['Kolmen valtakunnan rajapyykki', 'Retki rajalle.', 'fi']);
+  // the same rule as on the booking page: a sum for two is halved, and only when the label surely says it
+  const two = read({ prices: [{ label: 'Tuplakelkka kahdelle yhteensä (18+)', cents: 30000 }, { label: 'Sinkkukelkka yhdelle (18+)', cents: 20500 }] })[0];
+  assert.deepEqual([two.fromCents, two.per], [15000, 'person']);
 });
 
 test('only a whole, bookable trip with a seller and a picture of the portal is listed', () => {

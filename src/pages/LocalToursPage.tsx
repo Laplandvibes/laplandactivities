@@ -1,62 +1,167 @@
+import { Fragment } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link, useSearchParams } from 'react-router-dom';
-import { OwnTripGrid } from '../components/OwnTrips';
-import { useLang, useLocalePath } from '../i18n/useLang';
+import { ChevronDown } from 'lucide-react';
+import { OwnTripCard } from '../components/OwnTrips';
+import { LIST_AD } from '../data/listAd';
+import { useHtmlLang, useLang, useLocalePath } from '../i18n/useLang';
+import { inPlace } from '../lib/finnishPlace';
+import { TRIP_CATEGORIES, tripInSeason, type TripCategory } from '../lib/ownTrips';
+import { respImg } from '../lib/respImg';
 import { useOwnTrips } from '../lib/useOwnTrips';
 import { RETKET } from '../locales/retket';
+import { adLocaleEnabled, adSlotsCopy, mediaSiteUrl } from '../shared/adSlotsCopy';
+import '../styles/varaus.css';
+
+/** The phone's advertising place comes after this many cards (the owner 17.12.2026). */
+const AD_AFTER = 3;
 
 /**
- * [LV-OMAT-RETKET] Every trip local companies sell through LaplandVibes, with a choice of place: the one list on this site that also
- * has the places without a page of their own (Kilpisjärvi, Muonio…). The list is read in the visitor's browser, so the page is
- * `noindex` and outside the sitemap (scripts/routes.json); the place is in the address, so it can be linked to.
+ * [LV-OMAT-RETKET] Every trip local companies sell through LaplandVibes, with a choice of place, month and kind: the one list on this
+ * site that also has the places without a page of their own (Kilpisjärvi, Muonio…). The list is read in the visitor's browser, so the
+ * page is `noindex` and outside the sitemap (scripts/routes.json); every choice is in the address, so it can be linked to.
+ * The kinds are the same ones in the same order whatever the place, each with the number of trips behind it.
  */
 export default function LocalToursPage() {
   const lang = useLang();
+  const locale = useHtmlLang();
   const to = useLocalePath();
   const t = RETKET[lang];
   const { trips, loaded, failed } = useOwnTrips(lang);
   const [params, setParams] = useSearchParams();
+
   const places = [...new Set(trips.map((x) => x.dest))].sort((a, b) => a.localeCompare(b, lang));
-  const asked = params.get('place');
-  const place = asked && places.includes(asked) ? asked : null;
-  const shown = place ? trips.filter((x) => x.dest === place) : trips;
-  const chip = (on: boolean) =>
-    `inline-flex min-h-[44px] items-center rounded-full border px-5 text-sm font-semibold transition-colors ${on ? 'border-white bg-white text-[#0F172A]' : 'border-white/30 text-snow hover:bg-white/10'}`;
+  const kinds = TRIP_CATEGORIES.filter((c) => trips.some((x) => x.category === c));
+  const askedPlace = params.get('place');
+  const place = askedPlace && places.includes(askedPlace) ? askedPlace : null;
+  const askedMonth = Number(params.get('month'));
+  const month = Number.isInteger(askedMonth) && askedMonth >= 1 && askedMonth <= 12 ? askedMonth : null;
+  const askedKind = params.get('kind') as TripCategory | null;
+  const kind = askedKind && kinds.includes(askedKind) ? askedKind : null;
+
+  const here = trips.filter((x) => (!place || x.dest === place) && (!month || tripInSeason(x, month)));
+  const shown = kind ? here.filter((x) => x.category === kind) : here;
+  const choose = (key: 'place' | 'month' | 'kind', value: string) => {
+    const next = new URLSearchParams(params);
+    if (value) next.set(key, value); else next.delete(key);
+    setParams(next, { replace: true, preventScrollReset: true });
+  };
+
+  const now = new Date().getMonth();
+  const monthName = new Intl.DateTimeFormat(locale, { month: 'long' });
+  const months = Array.from({ length: 12 }, (_, i) => ((now + i) % 12) + 1).map((m) => {
+    const name = monthName.format(new Date(2026, m - 1, 15));
+    return { m, name: name.charAt(0).toLocaleUpperCase(locale) + name.slice(1) };
+  });
+  const title = place ? t.titleIn.replace('{place}', lang === 'fi' ? inPlace(place) : place) : t.title;
+  const count = (new Intl.PluralRules(locale).select(shown.length) === 'one' ? t.countOne : t.countOther).replace('{n}', String(shown.length));
+
   return (
-    <>
+    <div className="vr-sivu vr-lista min-h-screen">
       <Helmet>
-        <title>{`${t.title} | LaplandActivities`}</title>
+        <title>{`${title} | LaplandActivities`}</title>
         <meta name="robots" content="noindex, follow" />
       </Helmet>
-      <div className="min-h-screen bg-deep-night px-4 pb-16 pt-28 sm:px-6">
-        <div className="mx-auto max-w-7xl">
-          <div className="mx-auto mb-8 max-w-3xl text-center">
-            <h1 className="font-heading text-4xl sm:text-6xl lv-head tracking-wide text-balance">{t.title}</h1>
-            <p className="mt-3 text-base leading-relaxed text-snow/85 text-pretty sm:text-lg">{t.lead}</p>
+      <div className="vr-ruudukko">
+        <aside>
+          <div className="vr-valinnat" data-own-places>
+            <div className="vr-palkki">
+              <div className="vr-kentta">
+                <label htmlFor="lv-missa">{t.where}</label>
+                <select id="lv-missa" value={place ?? ''} onChange={(e) => choose('place', e.target.value)}>
+                  <option value="">{t.allPlaces}</option>
+                  {places.map((p) => <option key={p} value={p}>{p}</option>)}
+                </select>
+                <ChevronDown aria-hidden="true" />
+              </div>
+              <div className="vr-kentta">
+                <label htmlFor="lv-milloin">{t.when}</label>
+                <select id="lv-milloin" value={month ?? ''} onChange={(e) => choose('month', e.target.value)}>
+                  <option value="">{t.anytime}</option>
+                  {months.map(({ m, name }) => <option key={m} value={m}>{name}</option>)}
+                </select>
+                <ChevronDown aria-hidden="true" />
+              </div>
+              {kinds.length > 1 && (
+                <div className="vr-kentta vr-mitakentta">
+                  <label htmlFor="lv-mita-kentta">{t.what}</label>
+                  <select id="lv-mita-kentta" value={kind ?? ''} onChange={(e) => choose('kind', e.target.value)}>
+                    <option value="">{`${t.allKinds} (${here.length})`}</option>
+                    {kinds.map((c) => <option key={c} value={c}>{`${t.cat[c]} (${here.filter((x) => x.category === c).length})`}</option>)}
+                  </select>
+                  <ChevronDown aria-hidden="true" />
+                </div>
+              )}
+            </div>
+            {kinds.length > 1 && (
+              <div className="vr-mita" role="group" aria-labelledby="lv-mita">
+                <p id="lv-mita">{t.what}</p>
+                <div className="vr-lajit">
+                  <button type="button" aria-pressed={kind === null} onClick={() => choose('kind', '')}>{t.allKinds}<span>{here.length}</span></button>
+                  {kinds.map((c) => (
+                    <button key={c} type="button" aria-pressed={c === kind} onClick={() => choose('kind', c)}>{t.cat[c]}<span>{here.filter((x) => x.category === c).length}</span></button>
+                  ))}
+                </div>
+              </div>
+            )}
           </div>
-          {places.length > 1 && (
-            <div className="mb-8 flex flex-wrap justify-center gap-2" data-own-places>
-              <button type="button" aria-pressed={place === null} onClick={() => setParams({}, { replace: true })} className={chip(place === null)}>{t.allPlaces}</button>
-              {places.map((p) => (
-                <button key={p} type="button" aria-pressed={p === place} onClick={() => setParams({ place: p }, { replace: true })} className={chip(p === place)}>{p}</button>
-              ))}
-            </div>
-          )}
+          <ListAd className="vr-sivussa" />
+        </aside>
+
+        <div>
+          <div className="vr-listaotsikko">
+            <h1>{title}</h1>
+            {shown.length > 0 && <p aria-live="polite">{count}</p>}
+          </div>
           {shown.length > 0 ? (
-            <OwnTripGrid trips={shown} placement="local_tours" />
+            <>
+              <div className="vr-kortit">
+                {shown.map((trip, i) => (
+                  <Fragment key={trip.id}>
+                    <OwnTripCard trip={trip} placement="local_tours" showPlace={!place} />
+                    {i === Math.min(AD_AFTER, shown.length) - 1 && <ListAd className="vr-valissa" />}
+                  </Fragment>
+                ))}
+              </div>
+              <p className="vr-pieni">{t.lead}</p>
+            </>
           ) : loaded ? (
-            <div className="mx-auto max-w-xl rounded-2xl border border-white/15 bg-white/[0.05] p-8 text-center" data-own-empty>
-              <h2 className="font-body text-xl font-bold text-snow">{failed ? t.failed : t.emptyTitle}</h2>
-              {!failed && <p className="mt-2 text-base leading-relaxed text-snow/85 text-pretty">{t.emptyBody}</p>}
-              <Link to={to('/destinations')} className="mt-5 inline-flex min-h-[44px] items-center justify-center rounded-full bg-[#DB2777] px-6 text-sm font-semibold text-white transition-colors hover:bg-[#BE185D]">{t.emptyLink}</Link>
-            </div>
+            <section className="vr-osa max-w-xl" data-own-empty>
+              <h2>{failed ? t.failed : trips.length > 0 ? t.noneTitle : t.emptyTitle}</h2>
+              {!failed && trips.length === 0 && <p>{t.emptyBody}</p>}
+              {trips.length > 0
+                ? <button type="button" onClick={() => setParams({}, { replace: true, preventScrollReset: true })} className="vr-nappi">{t.showAll}</button>
+                : <Link to={to('/destinations')} className="vr-nappi">{t.emptyLink}</Link>}
+            </section>
           ) : (
-            <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3" aria-hidden="true">
-              {[0, 1, 2].map((i) => <div key={i} className="aspect-[4/5] animate-pulse rounded-2xl bg-white/[0.05] motion-reduce:animate-none" />)}
+            <div className="vr-kortit" aria-hidden="true">
+              {[0, 1, 2, 3, 4, 5].map((i) => <div key={i} className="aspect-[5/6] animate-pulse rounded-[20px] border-[1.5px] border-[#9DB4D2] bg-[#FFFFFF] motion-reduce:animate-none" />)}
             </div>
           )}
         </div>
       </div>
-    </>
+    </div>
+  );
+}
+
+/** The list's one advertising place: a sold one says "Mainos", an unsold one invites a company to it (data/listAd.ts). */
+function ListAd({ className }: { className: string }) {
+  const lang = useLang();
+  const t = RETKET[lang];
+  const ad = LIST_AD;
+  if (!ad && !adLocaleEnabled(lang)) return null;
+  const image = ad?.image ?? '/images/heroes/saariselka-fell.webp';
+  return (
+    <section className={`vr-mainos ${className}`} data-list-ad={ad ? 'sold' : 'open'}>
+      <img src={image} {...(ad ? {} : respImg(image, 'card'))} alt="" width={592} height={344} loading="lazy" decoding="async" />
+      <small>{ad ? t.adSold : adSlotsCopy(lang).slotOpen}</small>
+      <div>
+        <h2>{ad ? ad.title : t.adTitle}</h2>
+        <p>{ad ? ad.body : t.adBody}</p>
+        {ad
+          ? <a href={ad.href} target="_blank" rel="sponsored noopener">{ad.cta}</a>
+          : <a href={mediaSiteUrl('laplandactivities', lang)}>{adSlotsCopy(lang).bookCta.replace(/\s*→\s*$/, '')}</a>}
+      </div>
+    </section>
   );
 }

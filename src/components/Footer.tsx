@@ -21,7 +21,10 @@ export default function FooterWithNetworkJobs(props: ComponentProps<typeof Share
   return (
     <>
       <JobNetworkBanner siteId="laplandactivities" />
-      <SharedFooter {...props} />
+      {/* relative: the footer's own 48 px fade is drawn over the band before it, not over the light page (Newsletter.tsx reaches under it). */}
+      <div className="relative">
+        <SharedFooter {...props} />
+      </div>
     </>
   );
 }

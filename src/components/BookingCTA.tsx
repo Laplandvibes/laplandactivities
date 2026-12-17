@@ -301,7 +301,7 @@ export default function BookingCTA({
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 lg:gap-5">
           {/* MAJOITUS — kolme mökkiä + vertailu */}
-          <div className="flex flex-col rounded-2xl bg-deep-night/70 border border-arctic-cyan/40 p-5 sm:p-6 backdrop-blur-sm">
+          <div className="flex flex-col rounded-2xl bg-white/5 border border-arctic-cyan/40 p-5 sm:p-6 backdrop-blur-sm">
             <div className="w-11 h-11 rounded-xl bg-arctic-cyan/15 border border-arctic-cyan/30 flex items-center justify-center mb-3">
               <Hotel className="w-5 h-5 text-arctic-cyan" />
             </div>
@@ -321,7 +321,7 @@ export default function BookingCTA({
                         partner="lomarengas"
                         sid={`bookcta_cabin_${cab.id}_${tag}`}
                         destination={cabinPage(cab.slug, lang)}
-                        className="group flex min-w-[62%] snap-start flex-col overflow-hidden rounded-xl border border-white/12 bg-[#1E293B] no-underline transition-colors hover:border-white/35 sm:min-w-0"
+                        className="group flex min-w-[62%] snap-start flex-col overflow-hidden rounded-xl border border-white/12 bg-white/5 no-underline transition-colors hover:border-white/35 sm:min-w-0"
                       >
                         <div className="aspect-[4/3] w-full overflow-hidden bg-deep-night">
                           <img
@@ -372,7 +372,7 @@ export default function BookingCTA({
           </div>
 
           {/* AUTO — autotyypit ja noutokentät, jokainen oma mitattava klikki */}
-          <div className="flex flex-col rounded-2xl bg-deep-night/70 border border-aurora-green/40 p-5 sm:p-6 backdrop-blur-sm">
+          <div className="flex flex-col rounded-2xl bg-white/5 border border-aurora-green/40 p-5 sm:p-6 backdrop-blur-sm">
             <div className="w-11 h-11 rounded-xl bg-aurora-green/15 border border-aurora-green/30 flex items-center justify-center mb-3">
               <Car className="w-5 h-5 text-aurora-green" />
             </div>
@@ -388,7 +388,7 @@ export default function BookingCTA({
                       partner="discovercars"
                       sid={`bookcta_cars_${k}_${tag}`}
                       destination={pickupIata}
-                      className="group flex items-center gap-3 rounded-xl border border-white/12 bg-[#1E293B] px-3.5 py-3 no-underline transition-colors hover:border-white/35"
+                      className="group flex items-center gap-3 rounded-xl border border-white/12 bg-white/5 px-3.5 py-3 no-underline transition-colors hover:border-white/35"
                     >
                       <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-white/10 text-aurora-green">
                         <Icon className="h-5 w-5" aria-hidden="true" />

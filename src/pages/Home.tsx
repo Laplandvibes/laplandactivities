@@ -255,7 +255,7 @@ export default function Home() {
             snapshot={scandinavianoutdoorPicks}
             lang={lang}
             sid="home_activities_gear"
-            variant="dark"
+            variant="light"
             onCtaClick={(specKey, sid, url) => trackEvent('affiliate_click', { event_category: 'monetisation', event_label: specKey, affiliate_type: `ad_unit:${sid}`, outbound_url: url })}
           />
         </div>
@@ -309,7 +309,7 @@ export default function Home() {
               const Icon = SEASON_ICONS[i] ?? Sun;
               const accent = SEASON_ACCENTS[i] ?? 'vibe-pink';
               return (
-                <div key={s.name} className="bg-[#F3F6FA] border border-white/60 rounded-2xl p-6 shadow-[0_24px_48px_-28px_rgba(0,0,0,0.6)]">
+                <div key={s.name} className="bg-white border border-[#9DB4D2] rounded-2xl p-6 shadow-[0_24px_48px_-34px_rgba(15,23,42,0.45)]">
                   <div className="flex items-center gap-2 mb-3">
                     <Icon className={`w-5 h-5 text-${accent}`} />
                     <h3 className="font-heading text-2xl text-deep-night tracking-wide">{s.name}</h3>
@@ -347,7 +347,7 @@ export default function Home() {
                 <img src={imageForDestination(dest.slug)} {...respImg(imageForDestination(dest.slug), 'half')} alt={dest.name} className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" style={{ objectPosition: focalFor(imageForDestination(dest.slug)) }} loading="lazy"  decoding="async" width="800" height="600"/>
                 <div className="absolute inset-0 bg-gradient-to-t from-deep-night/95 via-deep-night/55 via-30% to-transparent to-60%" />
                 <PhotoCredit src={imageForDestination(dest.slug)} links={false} />
-                <div className="absolute bottom-0 left-0 right-0 p-6 sm:p-8">
+                <div className="lv-night absolute bottom-0 left-0 right-0 p-6 sm:p-8">
                   <h3 className="font-heading text-3xl text-snow tracking-wide group-hover:text-vibe-pink transition-colors">{dest.name}</h3>
                   <p className="text-arctic-cyan-light text-xs font-medium mt-0.5">{dest.tagline}</p>
                   <div className="flex items-center justify-between gap-2 mt-3 text-snow/80 text-xs">
@@ -378,7 +378,7 @@ export default function Home() {
                   <PhotoCredit src={imageForDestination(dest.slug)} links={false} />
                 </div>
                 {/* lg+: pb-5 (20 px), koska kuvakuitti ulottuu laatan alareunasta 17 px:iin. */}
-                <div className="flex-1 p-3 lg:absolute lg:bottom-0 lg:left-0 lg:right-0 lg:pb-5">
+                <div className="lg:lv-night flex-1 p-3 lg:absolute lg:bottom-0 lg:left-0 lg:right-0 lg:pb-5">
                   <h3 className="font-heading text-lg text-snow tracking-wide leading-tight group-hover:text-vibe-pink transition-colors">{dest.name}</h3>
                   <p className="text-snow/80 text-xs leading-snug mt-0.5 line-clamp-2 lg:line-clamp-1 lg:text-snow/75 lg:text-[10px]">{dest.tagline}</p>
                 </div>
@@ -390,7 +390,7 @@ export default function Home() {
       </section>
 
       {/* Kumppanikortit (Bear Kuusamo) sisällön jälkeen, ei ennen sitä. */}
-      <HomeAdSlots config={AD_SLOTS} locale={lang} className="bg-deep-night border-t border-white/5" />
+      <HomeAdSlots config={AD_SLOTS} locale={lang} surface="light" className="bg-deep-night border-t border-white/5" />
 
       {/* Sovellusmainos. 18.10.2026 (Vesa: "appi mainos tällä sivulla on oltava hieman ylempänä"): siirretty
           FAQ:n edestä kohdeosion ja kumppanikorttien perään, majoituksen, varauskorttien ja verkoston
@@ -486,7 +486,7 @@ export default function Home() {
 
       {/* Yksi myyntikyltti koko sivulla (verkostosääntö 4.9.2026), ja se on
           sivun lopussa, ei heron alla (Vesa 19.9.2026). */}
-      <MainPartnerBanner config={AD_SLOTS} locale={lang} houseAdTone="subtle" className="bg-deep-night border-t border-white/5" />
+      <MainPartnerBanner config={AD_SLOTS} locale={lang} surface="light" houseAdTone="subtle" className="bg-deep-night border-t border-white/5" />
 
       <Newsletter />
 

@@ -183,7 +183,7 @@ export default function Newsletter() {
   const isDone = status === 'success' || status === 'already';
 
   return (
-    <section className="relative overflow-hidden py-16 sm:py-20 px-4 sm:px-6" ref={sectionRef}
+    <section className="lv-night relative overflow-hidden -mb-12 pt-16 sm:pt-20 pb-28 sm:pb-32 px-4 sm:px-6" ref={sectionRef}
       style={{ background: 'linear-gradient(135deg, #002F6C 0%, #001B40 100%)', borderTop: '1px solid rgba(255,255,255,0.10)', borderBottom: '1px solid rgba(255,255,255,0.16)' }}>
       <div className="absolute inset-0 opacity-15 pointer-events-none">
         <div className="absolute -left-12 top-12 w-72 h-72 rounded-full bg-white/30 blur-3xl" />

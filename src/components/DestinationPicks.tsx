@@ -87,7 +87,7 @@ export default function DestinationPicks({ slug, place }: { slug: string; place:
                 target="_blank"
                 rel="sponsored nofollow noopener"
                 onClick={() => trackAffiliateClick('activities', `dest_picks:${p.sid}`, gygHref(p, lang))}
-                className="group shrink-0 w-[78%] snap-start sm:w-auto flex flex-col rounded-2xl bg-[#F3F6FA] border border-white/60 shadow-[0_24px_48px_-28px_rgba(0,0,0,0.6)] hover:border-vibe-pink/50 transition-colors p-5 no-underline"
+                className="group shrink-0 w-[78%] snap-start sm:w-auto flex flex-col rounded-2xl bg-white border border-[#9DB4D2] shadow-[0_24px_48px_-34px_rgba(15,23,42,0.45)] hover:border-vibe-pink/50 transition-colors p-5 no-underline"
               >
                 <span className="inline-flex self-start w-11 h-11 rounded-xl bg-vibe-pink/12 items-center justify-center mb-4">
                   <Icon className="w-5 h-5 text-vibe-pink" aria-hidden="true" />

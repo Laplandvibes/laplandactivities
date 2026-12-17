@@ -181,13 +181,12 @@ export default function CategoryPage() {
             joku liukuva valkoinen". Ohut vaalea pyyhkäisy alareunassa erottaa heron
             sisällöstä ilman että kuva vaalenee. pointer-events-none, ettei se
             varasta klikkiä kuvakrediitiltä. */}
-        <div className="absolute inset-x-0 bottom-0 h-24 sm:h-28 bg-gradient-to-t from-white/12 via-white/5 to-transparent pointer-events-none" aria-hidden="true" />
         {/* 🔴 Mixkit Free License EI vaadi nimeamista, joten videolla ei ole omaa
             merkintaa. Merkinta koskee alla olevaa valokuvaa, joka on se mita
             vahemman liiketta pyytaneet nakevat. */}
         <PhotoCredit src={heroImg} />
         </div>
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-6 pb-8 lg:py-16 w-full">
+        <div className="lg:lv-night relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-6 pb-8 lg:py-16 w-full">
           {/* 17.10.2026: alle 1024 px tekstit keskelle yhdelle akselille (Vesa: tabletti ja puhelin), lg+ vasemmalle. */}
           <div className="max-w-2xl mx-auto lg:mx-0 text-center lg:text-left">
             {/* 18.10.2026 (Vesa: "tekstit ja cta painikkeet ihan levällään"): puhelimella ja tabletilla paluulinkki
@@ -197,7 +196,7 @@ export default function CategoryPage() {
                 <ArrowLeft className="w-4 h-4 text-vibe-pink" /> {c.allCategoriesNav}
               </Link>
             </div>
-            <div className="inline-flex w-14 h-14 rounded-2xl bg-deep-night/70 border border-vibe-pink/40 items-center justify-center mb-4">
+            <div className="inline-flex w-14 h-14 rounded-2xl bg-white/5 lg:bg-deep-night/70 border border-vibe-pink/40 items-center justify-center mb-4">
               <category.icon className="w-7 h-7 text-vibe-pink" />
             </div>
             <h1 className="font-heading text-5xl sm:text-6xl md:text-8xl lv-head tracking-wide leading-[0.95] lg:drop-shadow-[0_2px_12px_rgba(0,0,0,0.6)]">{category.name}</h1>
@@ -431,7 +430,7 @@ export default function CategoryPage() {
           {/* 18.10.2026 (Vesa: "tekemistä rovaniemellä ei ole optimoitu, edelleen näyttää tämä osio sekamelskalta"):
               kahden sarakkeen ruudukossa osa siruista oli yhdellä ja osa kahdella rivillä. Puhelimella nyt yksi
               samankorkuinen vieritettävä rivi, tabletilla keskitetyt rivit, tietokoneella vasemmalle. */}
-          <div className="relative -mx-4 sm:mx-0 after:pointer-events-none after:absolute after:inset-y-0 after:right-0 after:w-10 after:bg-gradient-to-l after:from-deep-night after:to-transparent sm:after:hidden">
+          <div className="relative -mx-4 sm:mx-0 after:pointer-events-none after:absolute after:inset-y-0 after:right-0 after:w-10 after:bg-gradient-to-l after:from-[#E4EDF8] after:to-transparent sm:after:hidden">
           <div className="flex gap-2 overflow-x-auto snap-x px-4 pb-1 sm:px-0 sm:pb-0 sm:overflow-visible sm:flex-wrap sm:justify-center lg:justify-start [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
             {categories.filter((cat) => cat.slug !== slug).map((rawCat) => {
               const cat = localizeCategory(rawCat, lang);

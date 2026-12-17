@@ -1,50 +1,48 @@
-import { ArrowRight, Clock, MapPin } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useHtmlLang, useLang, useLocalePath } from '../i18n/useLang';
 import { trackEvent } from '../lib/analytics';
 import { durationText, euroText } from '../lib/externalBooking';
 import { tripHref, type OwnTrip } from '../lib/ownTrips';
 import { RETKET } from '../locales/retket';
+import { VARAA } from '../locales/varaa';
 
 /**
  * [LV-OMAT-RETKET] The trips local companies sell through LaplandVibes (lib/ownTrips.ts), as cards. They are not affiliate links:
  * the company is the seller and is named on the card, and the button opens the booking page of this site.
  */
-export function OwnTripCard({ trip, placement }: { trip: OwnTrip; placement: string }) {
+export function OwnTripCard({ trip, placement, showPlace = true }: { trip: OwnTrip; placement: string; showPlace?: boolean }) {
   const lang = useLang();
   const locale = useHtmlLang();
   const to = useLocalePath();
   const t = RETKET[lang];
   const external = trip.booking !== 'external';
+  const price = trip.fromCents === null ? null : {
+    line: trip.per === 'person' ? t.perPerson : trip.per === 'group' ? t.perGroup : VARAA[lang].fromOnly,
+    value: euroText(trip.fromCents, locale),
+  };
+  const facts = [showPlace ? trip.dest : null, trip.durationMinutes === null ? null : durationText(trip.durationMinutes, locale)].filter(Boolean).join(', ');
   return (
-    <article data-own-trip={trip.id} className="group relative flex w-full flex-col overflow-hidden md:w-[calc(50%-0.75rem)] lg:w-[calc((100%-3rem)/3)] rounded-2xl border border-white/10 bg-white/[0.04] transition-colors duration-300 hover:bg-white/[0.07] focus-within:border-white/30">
-      <div className="relative aspect-[4/3] overflow-hidden bg-[#1E293B]">
-        <img src={trip.image} alt="" loading="lazy" decoding="async" width="800" height="600" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 motion-reduce:transform-none" />
+    <article data-own-trip={trip.id} className="lv-vaalea group relative flex h-full w-full flex-col overflow-hidden rounded-[20px] border-[1.5px] border-[#9DB4D2] bg-[#FFFFFF] text-left text-[#0F172A] transition-[border-color,box-shadow] duration-300 hover:border-[#002F6C] hover:shadow-[0_22px_40px_-26px_rgba(0,47,108,0.6)]">
+      <div className="aspect-[3/2] overflow-hidden bg-[#DCE4EE]">
+        <img src={trip.image} alt="" loading="lazy" decoding="async" width="800" height="533" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04] motion-reduce:transform-none" />
       </div>
-      <div className="flex flex-1 flex-col p-5 text-left">
-        <p className="mb-1 text-[12px] font-semibold uppercase tracking-wide text-arctic-cyan">{t.cat[trip.category]}</p>
-        <h3 lang={trip.textLang} className="mb-2 font-body text-[18px] font-bold leading-snug tracking-tight text-snow text-balance">{trip.title}</h3>
-        <p className="mb-3 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-snow/80">
-          <span className="inline-flex items-center gap-1.5"><MapPin className="h-4 w-4 shrink-0 text-arctic-cyan" aria-hidden="true" />{trip.dest}</span>
-          {trip.durationMinutes !== null && (
-            <span className="inline-flex items-center gap-1.5"><Clock className="h-4 w-4 shrink-0 text-arctic-cyan" aria-hidden="true" />{durationText(trip.durationMinutes, locale)}</span>
-          )}
-        </p>
-        {trip.summary && <p lang={trip.textLang} className="mb-4 line-clamp-3 text-sm leading-relaxed text-snow/80">{trip.summary}</p>}
-        <div className="flex-1" aria-hidden="true" />
-        <p className="text-sm text-snow/75" data-own-trip-company>{trip.company}</p>
-        <div className="mt-3 flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-4">
-          {trip.fromCents !== null && (
-            <p className="text-sm font-semibold text-snow" data-own-trip-price>
-              {(trip.perGroup ? t.perGroup : t.perPerson).replace('{price}', euroText(trip.fromCents, locale))}
+      <div className="flex flex-1 flex-col px-[17px] pb-[17px] pt-[15px]">
+        <h3 lang={trip.textLang} className="font-body text-[21px] font-[750] leading-[1.14] tracking-[-0.028em] text-[#0F172A] text-balance">{trip.title}</h3>
+        {facts && <p className="mt-1.5 text-[15.5px] font-medium leading-snug text-[#334155]">{facts}</p>}
+        <p className="mb-3.5 text-[15.5px] leading-snug text-[#334155]" data-own-trip-company>{trip.company}</p>
+        <div className="mt-auto flex items-center justify-between gap-3">
+          {price ? (
+            <p className="min-w-0 text-[14.5px] leading-snug text-[#334155]" data-own-trip-price>
+              {price.line.split('{price}')[0]}<b className="whitespace-nowrap text-[21px] font-[750] leading-none tracking-[-0.03em] text-[#0F172A]">{price.value}</b>{price.line.split('{price}')[1]}
             </p>
-          )}
+          ) : <span />}
           <a
             href={tripHref(trip, lang, to, placement)}
             {...(external ? { target: '_blank', rel: 'noopener' } : {})}
             aria-label={t.bookAria.replace('{title}', trip.title)}
             onClick={() => trackEvent('own_trip_open', { placement, category: trip.category, mode: trip.booking })}
-            className="ml-auto inline-flex min-h-[44px] items-center justify-center rounded-full bg-[#DB2777] px-6 text-sm font-semibold text-white transition-colors hover:bg-[#BE185D]"
+            className="inline-flex min-h-[46px] shrink-0 items-center justify-center rounded-[11px] bg-[#DB2777] px-[18px] text-[16px] font-bold text-white transition-colors after:absolute after:inset-0 after:content-[''] hover:bg-[#BE185D] active:translate-y-px"
           >
             {t.book}
           </a>
@@ -54,10 +52,10 @@ export function OwnTripCard({ trip, placement }: { trip: OwnTrip; placement: str
   );
 }
 
-/** One, two and three cards to a row; a row that is not full sits in the middle, so no card is left alone at the edge. */
+/** One, two and three cards to a row, from the left as on the trips page. */
 export function OwnTripGrid({ trips, placement }: { trips: readonly OwnTrip[]; placement: string }) {
   return (
-    <div className="flex flex-wrap items-stretch justify-center gap-6">
+    <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
       {trips.map((trip) => <OwnTripCard key={trip.id} trip={trip} placement={placement} />)}
     </div>
   );

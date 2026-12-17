@@ -66,7 +66,7 @@ const pillarLinks = [
 function MainOrDiv({ children }: { children?: ReactNode }) {
   const { pathname } = useLocation();
   const Tag = /(^|\/)terms\/?$/.test(pathname) ? 'div' : 'main';
-  return <Tag className="bg-deep-night">{children}</Tag>;
+  return <Tag className="lv-light bg-deep-night">{children}</Tag>;
 }
 
 function RouteTracker() {
@@ -102,14 +102,14 @@ function CopyGate({ children }: { children: ReactNode }) {
     }
     return () => { alive = false; };
   }, [lang, ready]);
-  if (!ready) return <div className="min-h-screen bg-deep-night" />;
+  if (!ready) return <div className="min-h-screen bg-[#E4EDF8]" />;
   return <>{children}</>;
 }
 
 export default function App() {
   const lang = useLang();
   return (
-    <div className="min-h-screen bg-deep-night text-snow overflow-x-clip">
+    <div className="min-h-screen bg-[#E4EDF8] text-snow overflow-x-clip">
       <ScrollToTop />
       <RouteTracker />
       <LocaleAutoRedirect />

@@ -34,10 +34,9 @@ export default function Hero() {
       >
         <HeroSlider />
         <div aria-hidden="true" className="hidden lg:block absolute inset-0 bg-gradient-to-r from-[#0F172A]/85 via-[#0F172A]/70 via-55% to-transparent pointer-events-none" />
-        <div aria-hidden="true" className="hidden lg:block absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#0F172A] to-transparent pointer-events-none" />
       </div>
 
-      <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 pt-6 pb-8 sm:pb-10 lg:py-16">
+      <div className="lg:lv-night relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 pt-6 pb-8 sm:pb-10 lg:py-16">
         <div className="max-w-2xl xl:max-w-3xl mx-auto lg:mx-0 text-center lg:text-left">
         {/* lg+:ssa yläotsake on valokuvan päällä ⇒ täysvalkoinen (snow/80 jäi saksan pitkän rivin loppupäässä
             liukuvärin heikkoon kohtaan: 1440 px 15 % pikseleistä alle 4,5:1, korttiteksti laaja 13.11.2026). */}

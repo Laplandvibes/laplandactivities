@@ -234,11 +234,11 @@ export default function GygPicks() {
   if (!rows.length) return null;
 
   return (
-    <section className="py-16 sm:py-20 px-4 sm:px-6 bg-[#0F172A]">
+    <section className="py-16 sm:py-20 px-4 sm:px-6 bg-deep-night">
       <div className="max-w-7xl mx-auto">
         <div className="mb-10 sm:mb-12 text-center lg:text-left">
           <p className="font-bold tracking-[0.18em] uppercase text-sm mb-3 text-arctic-cyan">{t(L.kicker)}</p>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-3 text-[#F9FAFB]">
+          <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-normal tracking-wide mb-3 text-snow">
             {t(L.headingProduct)}
           </h2>
           <p className="max-w-2xl mx-auto lg:mx-0 text-white/70 max-lg:text-left">{t(L.ledeProduct)}</p>
@@ -301,7 +301,7 @@ export default function GygPicks() {
                   live, the x-height came out smaller than the 11px legal line below
                   it. Sized to match the site's other Bebas card titles and the fake
                   bold dropped. */}
-              <h3 className="mt-0.5 sm:mt-2 sm:flex-1 text-lg sm:text-xl tracking-wide leading-tight text-[#F9FAFB]">{p.title}</h3>
+              <h3 className="mt-0.5 sm:mt-2 sm:flex-1 text-lg sm:text-xl tracking-wide leading-tight text-snow">{p.title}</h3>
 
               {/* Only when a real length exists — one source row carried a sales
                   badge in this field, and a badge is not a duration. */}
@@ -322,7 +322,7 @@ export default function GygPicks() {
               {p.price && (
                 <p className="mt-1 sm:mt-3 flex items-baseline gap-1.5">
                   <span className="text-[11px] uppercase tracking-wider text-white/60">{t(L.priceFrom)}</span>
-                  <span className="text-lg font-bold text-[#F9FAFB]">{p.price}</span>
+                  <span className="text-lg font-bold text-snow">{p.price}</span>
                 </p>
               )}
 
