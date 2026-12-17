@@ -17,6 +17,7 @@ const BearKuusamoPage = lazy(() => import('./pages/BearKuusamoPage'))
 const NotFound = lazy(() => import('./pages/NotFound'))
 // [LV-ULKOINEN-VARAUS] The booking page of an activity booked in the company's own system (src/lib/externalBooking.ts).
 const ExternalBookingPage = lazy(() => import('./pages/ExternalBookingPage'))
+const LocalToursPage = lazy(() => import('./pages/LocalToursPage'))
 const Privacy = lazy(() => import('./pages/legal/Privacy'))
 const Terms = lazy(() => import('./pages/legal/Terms'))
 const CookiePolicy = lazy(() => import('./pages/legal/CookiePolicy'))
@@ -262,6 +263,18 @@ export default function App() {
           <Route path="/sv/privacy" element={<Privacy />} />
           <Route path="/sv/terms" element={<Terms />} />
           <Route path="/sv/cookie-policy" element={<CookiePolicy />} />
+          <Route path="/local-tours" element={<LocalToursPage />} />
+          <Route path="/fi/local-tours" element={<LocalToursPage />} />
+          <Route path="/de/local-tours" element={<LocalToursPage />} />
+          <Route path="/ja/local-tours" element={<LocalToursPage />} />
+          <Route path="/es/local-tours" element={<LocalToursPage />} />
+          <Route path="/br/local-tours" element={<LocalToursPage />} />
+          <Route path="/cn/local-tours" element={<LocalToursPage />} />
+          <Route path="/kr/local-tours" element={<LocalToursPage />} />
+          <Route path="/fr/local-tours" element={<LocalToursPage />} />
+          <Route path="/it/local-tours" element={<LocalToursPage />} />
+          <Route path="/nl/local-tours" element={<LocalToursPage />} />
+          <Route path="/sv/local-tours" element={<LocalToursPage />} />
           <Route path="/varaa/:id" element={<ExternalBookingPage />} />
           <Route path="/varaa" element={<ExternalBookingPage />} />
           <Route path="/fi/varaa/:id" element={<ExternalBookingPage />} />

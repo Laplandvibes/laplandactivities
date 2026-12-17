@@ -361,6 +361,26 @@
     ]
   },
   {
+    "path": "/local-tours",
+    "fallbackTitle": "Tours by local companies",
+    "fallbackTitleByLang": {
+      "fi": "Paikallisten yritysten retket",
+      "de": "Touren lokaler Anbieter",
+      "ja": "地元企業のツアー",
+      "es": "Excursiones de empresas locales",
+      "pt-BR": "Passeios de empresas locais",
+      "zh-CN": "本地企业的行程",
+      "ko": "현지 업체의 투어",
+      "fr": "Excursions d’entreprises locales",
+      "it": "Escursioni di aziende locali",
+      "nl": "Excursies van lokale bedrijven",
+      "sv": "Turer från lokala företag",
+      "en": "Tours by local companies"
+    },
+    "robots": "noindex, follow",
+    "noSitemap": true
+  },
+  {
     "path": "/varaa",
     "fallbackTitle": "Booking",
     "fallbackTitleByLang": {

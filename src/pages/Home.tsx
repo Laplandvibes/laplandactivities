@@ -26,6 +26,8 @@ import { localizeCategory, localizeDestination } from '../locales/data';
 import { trackEvent } from '../lib/analytics';
 import GygPicks from '../components/GygPicks';
 import { AppPromoHero } from '../components/AppPromo';
+import OwnTrips from '../components/OwnTrips';
+import { useOwnTrips } from '../lib/useOwnTrips';
 
 // Sibling LaplandVibes ecosystem sites linked from the home page, index-aligned
 // to COPY[lang].relatedSites.links. These are OUR OWN sites — plain in-content
@@ -82,6 +84,7 @@ export default function Home() {
   const c = COPY[lang].home;
   const rs = COPY[lang].relatedSites;
   const faq = COPY[lang].faq;
+  const own = useOwnTrips(lang).trips;
   const featured = getFeaturedActivities();
   const featuredImgs = assignActivityImages(featured);  // list-aware: alternates multi-image themes, no adjacent repeats
   const totalActivities = activities.length;
@@ -224,6 +227,13 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* [LV-OMAT-RETKET] Paikallisten yritysten omat retket kategorioiden jälkeen; mitään ei piirry, kun niitä ei ole. */}
+      {own.length > 0 && (
+        <div className="bg-deep-night px-4 pb-16 sm:px-6">
+          <OwnTrips trips={own} total={own.length} placement="home" max={3} className="mx-auto max-w-7xl" />
+        </div>
+      )}
 
       {/* Varattavat GYG-tuotteet — korkealla sivulla mutta myytyjen mainospaikkojen ALAPUOLELLA.
           Vain YKSI varaustuoteosio etusivulla (Vesa 2026-08-03: kaksi samanlaista

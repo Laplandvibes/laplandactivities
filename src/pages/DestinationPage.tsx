@@ -21,6 +21,9 @@ import { COPY } from '../locales/copy';
 import { localizeDestination, localizeCategory } from '../locales/data';
 import { destinationGuide } from '../data/guideI18n';
 import { SEASON_WORD, SEASON_SECTIONS, SEASON_ICON, currentSeason, inSeason as isInSeason, counterpartSeason } from '../i18n/seasonWords';
+import OwnTrips from '../components/OwnTrips';
+import { useOwnTrips } from '../lib/useOwnTrips';
+import { tripsOfDestination } from '../lib/ownTrips';
 
 export default function DestinationPage() {
   const { slug } = useParams<{ slug: string }>();
@@ -33,6 +36,7 @@ export default function DestinationPage() {
   const destination = rawDestination ? localizeDestination(rawDestination, lang) : undefined;
   const acts = getActivitiesByDestination(slug || '');
   const guide = destinationGuide(slug || '', lang);
+  const own = useOwnTrips(lang).trips;
 
   if (!destination) {
     return (
@@ -222,6 +226,8 @@ export default function DestinationPage() {
       {/* ALL ACTIVITIES — split by season (in-season first, then the other season) */}
       <section className="pt-8 pb-12 sm:pt-12 sm:pb-16 lg:pt-16 px-4 sm:px-6 bg-deep-night">
         <div className="max-w-7xl mx-auto">
+          {/* [LV-OMAT-RETKET] Paikallisen yrityksen oma retki ennen muita; mitään ei piirry, kun niitä ei ole. */}
+          <OwnTrips trips={tripsOfDestination(own, slug || '')} total={own.length} placement={`dest_${slug}`} max={3} className="mb-14" />
           <div className="mb-8 text-center lg:text-left">
             <span className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase">{c.allActivitiesKicker}</span>
             {/* Ei lukumäärää otsikkoon: featured-kortti renderöityy ylempänä

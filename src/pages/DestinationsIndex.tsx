@@ -13,6 +13,8 @@ import { useLang, useLocalePath } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
 import { localizeDestination } from '../locales/data';
 import { indexGuide } from '../data/guideI18n';
+import OwnTrips from '../components/OwnTrips';
+import { useOwnTrips } from '../lib/useOwnTrips';
 
 export default function DestinationsIndex() {
   const lang = useLang();
@@ -23,6 +25,7 @@ export default function DestinationsIndex() {
   const rest = localized.slice(2);
   const path = to('/destinations');
   const guide = indexGuide('destList', lang);
+  const own = useOwnTrips(lang).trips;
 
   return (
     <>
@@ -52,6 +55,9 @@ export default function DestinationsIndex() {
               <p className="text-snow/80 text-sm sm:text-base leading-relaxed">{guide.note}</p>
             </section>
           )}
+
+          {/* [LV-OMAT-RETKET] Myös paikkakunnat, joilla ei ole omaa sivua (Kilpisjärvi); mitään ei piirry, kun retkiä ei ole. */}
+          <OwnTrips trips={own} total={own.length} placement="dest_index" max={3} className="mb-14" />
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
             {featured.map((dest) => {

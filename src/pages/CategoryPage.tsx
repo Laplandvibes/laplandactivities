@@ -25,6 +25,9 @@ import { categoryGuide } from '../data/guideI18n';
 import { CATEGORY_VIDEO } from '../data/heroVideo';
 import { SEASON_WORD, SEASON_SECTIONS, SEASON_ICON, currentSeason, inSeason as isInSeason, counterpartSeason } from '../i18n/seasonWords';
 import GiftsGearLink, { type GearLabel } from '../components/GiftsGearLink';
+import OwnTrips from '../components/OwnTrips';
+import { useOwnTrips } from '../lib/useOwnTrips';
+import { tripsOfCategory } from '../lib/ownTrips';
 
 // Categories that are inherently single-season — no split, no season chrome.
 const SINGLE_SEASON = new Set(['northern-lights', 'winter-sports', 'summer']);
@@ -51,6 +54,7 @@ export default function CategoryPage() {
   const category = rawCategory ? localizeCategory(rawCategory, lang) : undefined;
   const acts = getActivitiesByCategory(slug || '');
   const guide = categoryGuide(slug || '', lang);
+  const own = useOwnTrips(lang).trips;
 
   if (!category) {
     return (
@@ -225,6 +229,8 @@ export default function CategoryPage() {
 
       <section className="pt-8 pb-12 sm:pt-12 sm:pb-16 lg:pt-16 px-4 sm:px-6 bg-deep-night lg:border-t lg:border-white/5">
         <div className="max-w-7xl mx-auto">
+          {/* [LV-OMAT-RETKET] Paikallisten yritysten omat retket tästä lajista ennen muita; mitään ei piirry, kun niitä ei ole. */}
+          <OwnTrips trips={tripsOfCategory(own, slug || '')} total={own.length} placement={`cat_${slug}`} max={3} className="mb-14" />
           {acts.length === 0 ? (
             <p className="text-snow/80">{c.comingSoon}</p>
           ) : !splittable ? (

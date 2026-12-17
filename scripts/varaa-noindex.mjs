@@ -4,7 +4,8 @@
  * page for search engines: every /varaa/<id> is answered with it (public/_redirects) and the page reads the activity
  * from the portal. The shared prerenderer writes the site's index robots tag, a canonical and the hreflang cluster for
  * every route; here the shell gets `noindex, nofollow` and loses the canonical and the hreflang links, so the HTML says
- * the same as the X-Robots-Tag header of public/_headers. It runs after the prerender and fails if it finds no shell.
+ * the same as the X-Robots-Tag header of public/_headers. The list of local companies' trips (/local-tours/, 17.12.2026) is read in
+ * the visitor's browser too, so its empty shell is treated the same way. It runs after the prerender and fails if it finds no shell.
  */
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
@@ -13,9 +14,11 @@ const DIST = join(process.cwd(), 'dist');
 const PREFIXES = ['', 'fi', 'de', 'ja', 'es', 'br', 'cn', 'kr', 'fr', 'it', 'nl', 'sv'];
 const ROBOTS = /<meta\s+name=["']robots["'][^>]*>/gi;
 
+const PAGES = ['varaa', 'local-tours'];
+
 let done = 0;
-for (const p of PREFIXES) {
-  const file = join(DIST, p, 'varaa', 'index.html');
+for (const page of PAGES) for (const p of PREFIXES) {
+  const file = join(DIST, p, page, 'index.html');
   if (!existsSync(file)) continue;
   let html = readFileSync(file, 'utf8');
   html = html.replace(ROBOTS, '');
@@ -35,8 +38,9 @@ for (const p of PREFIXES) {
   }
   done += 1;
 }
-if (done !== PREFIXES.length) {
-  console.error(`[varaa-noindex] found ${done}/${PREFIXES.length} booking page shells in dist/`);
+const all = PREFIXES.length * PAGES.length;
+if (done !== all) {
+  console.error(`[varaa-noindex] found ${done}/${all} shells in dist/`);
   process.exit(1);
 }
-console.log(`[varaa-noindex] ${done} booking page shells: noindex, nofollow; no canonical, no hreflang`);
+console.log(`[varaa-noindex] ${done} shells (${PAGES.join(', ')}): noindex, nofollow; no canonical, no hreflang`);
