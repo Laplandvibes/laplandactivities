@@ -1,11 +1,11 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link, useLocation, useParams } from 'react-router-dom';
-import { CalendarDays, Clock, MapPin } from 'lucide-react';
+import { CalendarDays, Clock, MapPin, X } from 'lucide-react';
 import { useHtmlLang, useLang, useLocalePath } from '../i18n/useLang';
 import { VARAA, fill } from '../locales/varaa';
 import {
-  PORTAL_ORIGIN, bokunFunnelStep, bokunLoaderUrl, durationText, entryOf, fareharborCalendarReady, fareharborFrameUrl, fareharborTabUrl, isBookingPath,
+  PORTAL_ORIGIN, bokunFunnelStep, bokunLoaderUrl, durationText, euroText, entryOf, fareharborCalendarReady, fareharborFrameUrl, fareharborTabUrl, isBookingPath,
   openingUrl, parseBooking,
   type ExternalBooking,
 } from '../lib/externalBooking';
@@ -89,6 +89,10 @@ export default function ExternalBookingPage() {
   // FareHarbor's calendar said that it runs (fareharborCalendarReady): the "loading" line goes away and the waits end.
   // The frame's `load` is not that: an empty frame fires it too.
   const [frameReady, setFrameReady] = useState(false);
+  const [wide, setWide] = useState(true);
+  const [full, setFull] = useState(false);
+  const openRef = useRef<HTMLButtonElement | null>(null);
+  const closeRef = useRef<HTMLButtonElement | null>(null);
   const frameReadyRef = useRef(false);
   // FareHarbor's calendar did not start within the wait: the frame is put aside and the calendar is offered in a tab of its
   // own. The frame stays on the page, so a calendar that starts late takes the offer away again.
@@ -134,7 +138,32 @@ export default function ExternalBookingPage() {
       void fetch(openingUrl(booking.id, entry, lang), { method: 'POST', keepalive: true, credentials: 'omit' }).catch(() => {});
     } catch { /* ignore */ }
     setOpen(true);
+    setFull(true);
   }, [booking, entry, lang]);
+
+  // FareHarbor's calendar over the whole screen on a phone (below 640 px); Bókun's own window opens there by itself.
+  const fareharbor = booking?.system === 'fareharbor';
+  const sheet = open && full && !wide && fareharbor;
+  const closeSheet = useCallback(() => {
+    setFull(false);
+    window.setTimeout(() => openRef.current?.focus(), 0);
+  }, []);
+  useEffect(() => {
+    const q = window.matchMedia('(min-width: 640px)');
+    const read = () => setWide(q.matches);
+    read();
+    q.addEventListener('change', read);
+    return () => q.removeEventListener('change', read);
+  }, []);
+  useEffect(() => {
+    if (!sheet) return;
+    const before = document.documentElement.style.overflow;
+    document.documentElement.style.overflow = 'hidden';
+    closeRef.current?.focus();
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') closeSheet(); };
+    window.addEventListener('keydown', onKey);
+    return () => { document.documentElement.style.overflow = before; window.removeEventListener('keydown', onKey); };
+  }, [sheet, closeSheet]);
 
   // Bókun's loader after the widget's element is on the page: the loader reads the elements that are there when it runs.
   useEffect(() => {
@@ -302,19 +331,64 @@ export default function ExternalBookingPage() {
                 {t.calendarTitle}
               </h2>
               <p className="text-[#334155] text-base leading-relaxed mb-5 text-pretty">{t.calendarLead}</p>
-              {!open && (
-                <button type="button" onClick={openCalendar} data-external-open
+              {/* Prices, payment and cancellation before the button, the same with every booking system (the owner 15.12.2026). */}
+              {(booking.prices.length > 0 || booking.cancellation) && (
+                <dl data-external-terms className="mb-5 divide-y divide-[#DCE4EE] rounded-2xl border border-[#DCE4EE] bg-white px-4 sm:px-5 text-base text-[#0F172A]">
+                  {booking.prices.length > 0 && (
+                    <div className="py-4">
+                      <dt className="mb-1 font-bold">{t.pricesTitle}</dt>
+                      <dd>
+                        <ul>
+                          {booking.prices.map((r) => (
+                            <li key={r.label} className="flex items-baseline justify-between gap-4 py-1">
+                              <span lang={booking.priceLang} className="min-w-0 text-[#334155] text-pretty">{r.label}</span>
+                              <b className="shrink-0 tabular-nums">{euroText(r.cents, htmlLang)}</b>
+                            </li>
+                          ))}
+                        </ul>
+                      </dd>
+                    </div>
+                  )}
+                  <div className="py-4">
+                    <dt className="mb-1 font-bold">{t.payTitle}</dt>
+                    <dd className="leading-relaxed text-[#334155] text-pretty">{booking.paymentNote ?? fill(t.payBody, { system: booking.systemName })}</dd>
+                  </div>
+                  {booking.cancellation && (
+                    <div className="py-4">
+                      <dt className="mb-1 font-bold">{t.cancelTitle}</dt>
+                      <dd lang={booking.priceLang} className="whitespace-pre-line leading-relaxed text-[#334155] text-pretty">{booking.cancellation}</dd>
+                    </div>
+                  )}
+                </dl>
+              )}
+              {(!open || (fareharbor && !wide)) && (
+                <button ref={openRef} type="button" onClick={openCalendar} data-external-open
                   className="inline-flex min-h-[48px] w-full sm:w-auto items-center justify-center rounded-full bg-[#DB2777] hover:bg-[#BE185D] px-7 text-base font-semibold text-white transition-colors">
                   {t.open}
                 </button>
               )}
               {open && (
-                <div className="-mx-2 sm:mx-0">
+                /* A phone gives FareHarbor's calendar its whole screen: on the sheet it had 334 of a 390 px screen and
+                   scrolled inside a box that scrolled with the page. Closing hides it, so a started booking is still there. */
+                <div
+                  {...(sheet ? { role: 'dialog', 'aria-modal': true, 'aria-label': `${t.calendarTitle}: ${booking.title}` } : {})}
+                  data-external-sheet={sheet ? 'full' : 'page'}
+                  hidden={fareharbor && !wide && !full}
+                  className={sheet ? 'fixed inset-0 z-[100] flex flex-col bg-white pt-[env(safe-area-inset-top)] pb-[env(safe-area-inset-bottom)]' : '-mx-2 sm:mx-0'}
+                >
+                  {sheet && (
+                    <div className="flex shrink-0 items-center justify-between gap-3 border-b border-[#DCE4EE] bg-white py-1.5 pl-4 pr-2">
+                      <p className="min-w-0 truncate text-base font-bold text-[#0F172A]">{booking.title}</p>
+                      <button ref={closeRef} type="button" onClick={closeSheet} aria-label={t.close} data-external-close className="grid h-11 w-11 shrink-0 place-items-center rounded-full text-[#0F172A] active:bg-[#EDF3FB]">
+                        <X className="h-6 w-6" aria-hidden="true" />
+                      </button>
+                    </div>
+                  )}
                   {booking.system === 'bokun' ? (
                     <div ref={widgetRef} key={booking.widget} className="bokunWidget min-h-[640px] rounded-2xl bg-white" data-src={booking.widget} />
                   ) : (
                     <>
-                    {!frameReady && !blocked && <p role="status" className="mb-3 px-2 sm:px-0 text-[#334155] text-base">{t.loading}</p>}
+                    {!frameReady && !blocked && <p role="status" className={`text-[#334155] text-base ${sheet ? 'px-4 py-3' : 'mb-3 px-2 sm:px-0'}`}>{t.loading}</p>}
                     {blocked && (
                       <div role="alert" data-external-fallback className="mx-2 sm:mx-0 rounded-2xl border border-[#DCE4EE] bg-white p-4 sm:p-5 text-[#0F172A]">
                         <p className={`mb-4 text-base leading-relaxed text-pretty${wrap}`}>{t.blockedBody}</p>
@@ -344,7 +418,7 @@ export default function ExternalBookingPage() {
                       title={`${t.calendarTitle}: ${booking.title}`}
                       allow="payment"
                       data-external-frame={booking.system}
-                      className={blocked ? 'hidden' : 'block w-full h-[85vh] min-h-[640px] rounded-2xl bg-white'}
+                      className={blocked ? 'hidden' : sheet ? 'block w-full min-h-0 flex-1 bg-white' : 'block w-full h-[85vh] min-h-[640px] rounded-2xl bg-white'}
                     />
                     </>
                   )}

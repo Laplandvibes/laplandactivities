@@ -66,6 +66,13 @@ export interface ExternalBooking {
   meetingPlace: string | null;
   /** The cover picture, only from the portal's own /media path. */
   image: string | null;
+  /** The company's price list as it wrote it (label and whole cents); empty when it has given none. */
+  prices: { label: string; cents: number }[];
+  /** The company's own words about payment and cancellation, shown before the calendar is opened. */
+  paymentNote: string | null;
+  cancellation: string | null;
+  /** The language of the price labels (the company's own). */
+  priceLang: string;
   company: { name: string; businessId: string | null };
   /**
    * The system, its name for the texts ("Bókun", "FareHarbor"), LaplandVibes' sales channel in it (Bókun: the channel's UUID,
@@ -78,6 +85,18 @@ export interface ExternalBooking {
 }
 
 const text = (v: unknown, max: number): string | null => (typeof v === "string" && v.trim() !== "" ? v.trim().slice(0, max) : null);
+
+/** The price rows that are whole: a label and a sum in cents. */
+const pricesOf = (v: unknown): { label: string; cents: number }[] =>
+  (Array.isArray(v) ? v : []).flatMap((x) => {
+    const r = x as { label?: unknown; cents?: unknown } | null;
+    const label = text(r?.label, 60);
+    return label && typeof r?.cents === "number" && Number.isInteger(r.cents) && r.cents >= 0 ? [{ label, cents: r.cents }] : [];
+  }).slice(0, 8);
+
+/** "205 €", "€205", in the reader's language; cents only when there are some. */
+export const euroText = (cents: number, locale: string): string =>
+  new Intl.NumberFormat(locale, { style: "currency", currency: "EUR", minimumFractionDigits: cents % 100 ? 2 : 0 }).format(cents / 100);
 
 /**
  * The portal's answer (GET <portal>/api/public/booking/<id>) as this page uses it, or null when it is not an activity booked
@@ -122,6 +141,10 @@ export function parseBooking(raw: unknown, siteLang: string, portal: string = PO
     durationMinutes: minutes,
     meetingPlace: field("meetingPlace", "meeting_place", 200),
     image: cover,
+    prices: pricesOf(p.prices),
+    paymentNote: field("paymentNote", "payment_note", 300),
+    cancellation: field("cancellation", "cancellation", 600),
+    priceLang: p.lang === "fi" ? "fi" : "en",
     company: { name: company, businessId },
     system,
     systemName: text(x.name, 40) ?? (system === "bokun" ? "Bókun" : "FareHarbor"),
