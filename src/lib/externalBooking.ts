@@ -132,6 +132,10 @@ export function parseBooking(raw: unknown, siteLang: string, portal: string = PO
   const images = Array.isArray(p.images) ? p.images : [];
   const cover = images.find((u): u is string => typeof u === "string" && u.startsWith(`${portal}/media/`)) ?? null;
   const minutes = typeof p.durationMinutes === "number" && Number.isInteger(p.durationMinutes) && p.durationMinutes > 0 ? p.durationMinutes : null;
+  // The price rows' names in the reader's language, one to a line in the rows' order; only when every row has its name.
+  const rows = pricesOf(p.prices);
+  const labels = (text(tr?.price_labels, 1000) ?? "").split("\n").map((l) => l.trim()).filter(Boolean);
+  const named = rows.length > 0 && labels.length === rows.length;
   const title = field("title", "title", 200);
   if (!title) return null;
   return {
@@ -141,10 +145,10 @@ export function parseBooking(raw: unknown, siteLang: string, portal: string = PO
     durationMinutes: minutes,
     meetingPlace: field("meetingPlace", "meeting_place", 200),
     image: cover,
-    prices: pricesOf(p.prices),
+    prices: named ? rows.map((r, i) => ({ ...r, label: labels[i] })) : rows,
     paymentNote: field("paymentNote", "payment_note", 300),
     cancellation: field("cancellation", "cancellation", 600),
-    priceLang: p.lang === "fi" ? "fi" : "en",
+    priceLang: named ? own : p.lang === "fi" ? "fi" : "en",
     company: { name: company, businessId },
     system,
     systemName: text(x.name, 40) ?? (system === "bokun" ? "Bókun" : "FareHarbor"),

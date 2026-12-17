@@ -43,6 +43,16 @@ test('the portal answer is read: the reader language, the seller, the channel an
   assert.equal(parseBooking(answer(), 'de').title, 'Huskysafari 10 km');
 });
 
+test('the price rows are named in the reader language only when every row has its name', () => {
+  const prices = [{ label: 'Aikuinen', cents: 14900 }, { label: 'Lapsi', cents: 8900 }];
+  const read = (price_labels, lang = 'en') => parseBooking(answer({ product: { lang: 'fi', prices }, texts: { en: { title: 'Husky safari', price_labels } } }), lang);
+  assert.deepEqual(read('Adult\nChild').prices, [{ label: 'Adult', cents: 14900 }, { label: 'Child', cents: 8900 }]);
+  assert.equal(read('Adult\nChild').priceLang, 'en');
+  assert.deepEqual(read('Adult').prices, prices);
+  assert.equal(read('Adult').priceLang, 'fi');
+  assert.deepEqual(read('Adult\nChild', 'fi').prices, prices);
+});
+
 test('nothing is embedded unless the widget is the calendar of one item on the same channel, on Bókun own address', () => {
   const ext = (external) => parseBooking(answer({ product: { external } }), 'fi');
   assert.equal(ext({ system: 'bokun', name: 'Bókun', channel: CHANNEL, widget: WIDGET.replace(CHANNEL, '0e0e0e0e-0000-4000-8000-00000000b0c0') }), null);
