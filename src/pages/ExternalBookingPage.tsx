@@ -374,7 +374,7 @@ export default function ExternalBookingPage() {
                   {...(sheet ? { role: 'dialog', 'aria-modal': true, 'aria-label': `${t.calendarTitle}: ${booking.title}` } : {})}
                   data-external-sheet={sheet ? 'full' : 'page'}
                   hidden={fareharbor && !wide && !full}
-                  className={sheet ? 'fixed inset-0 z-[100] flex flex-col bg-white pt-[env(safe-area-inset-top)] pb-[env(safe-area-inset-bottom)]' : '-mx-2 sm:mx-0'}
+                  className={sheet ? 'fixed inset-0 z-[10000] flex flex-col bg-white pt-[env(safe-area-inset-top)] pb-[env(safe-area-inset-bottom)]' : '-mx-2 sm:mx-0'}
                 >
                   {sheet && (
                     <div className="flex shrink-0 items-center justify-between gap-3 border-b border-[#DCE4EE] bg-white py-1.5 pl-4 pr-2">
