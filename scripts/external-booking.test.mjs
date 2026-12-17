@@ -106,6 +106,19 @@ test('the duration in the reader language', () => {
   assert.equal(durationText(45, 'fi-FI'), '45 min');
 });
 
+test('the booking page opened from the app keeps the language the app chose, whatever the browser speaks', () => {
+  const html = readFileSync(`${root}index.html`, 'utf8');
+  const code = /LV-SYNC-LOCALE-REDIRECT[^>]*-->\s*<script>([\s\S]*?)<\/script>/.exec(html)[1];
+  const goes = (pathname, search) => {
+    let to = null;
+    new Function('location', 'navigator', 'localStorage', code)({ pathname, search, hash: '', replace: (u) => { to = u; } }, { languages: ['fi-FI'] }, { getItem: () => null });
+    return to;
+  };
+  assert.equal(goes(`/varaa/${ID}`, '?src=app&site=app.laplandvibes.com'), null);
+  assert.equal(goes(`/varaa/${ID}`, ''), `/fi/varaa/${ID}`);
+  assert.equal(goes('/destinations/levi', '?src=app'), '/fi/destinations/levi?src=app');
+});
+
 test('the page policy: Bókun runs only on the booking page, and only Bókun own hosts are named', () => {
   const headers = readFileSync(`${root}public/_headers`, 'utf8').replace(/\r/g, '');
   const block = (path) => {
