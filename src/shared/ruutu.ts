@@ -104,7 +104,7 @@ export function alareunaVarattu(oma: Element | null): boolean {
 }
 
 /** Vain näkyvään tekstiin: luku ja sen yksikkö samalle riville ("18 vuotta") ja & tai + seuraavan sanan mukaan. */
-export const sido = (s: string): string => s.replace(/(\d) (?=\p{L})/gu, '$1\u00A0').replace(/ ([&+]) /g, ' $1\u00A0');
+export const sido = (s: string): string => s.replace(/(\d) (?=[\p{L}%°€])/gu, '$1\u00A0').replace(/ ([&+]) /g, ' $1\u00A0');
 
 /** Mediaehto Reactissa. Sivut piirtyvät vain selaimessa, joten ensimmäinenkin arvo on oikea. */
 export function useMedia(ehto: string): boolean {

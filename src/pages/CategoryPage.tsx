@@ -9,7 +9,6 @@ import { ArrowLeft, Sparkles, Snowflake, Sun } from 'lucide-react';
 import { getCategoryBySlug, categories } from '../data/categories';
 import { getActivitiesByCategory } from '../data/activities';
 import ActivityCard from '../components/ActivityCard';
-import GetYourGuideWidget from '../components/GetYourGuideWidget';
 import AffiliateCTA from '../components/AffiliateCTA';
 import AdUnit from '../shared/ads/AdUnit';
 import { AppPromoAurora } from '../components/AppPromo';
@@ -277,20 +276,6 @@ export default function CategoryPage() {
         </div>
       </section>
 
-      {/* VARAA SUORAAN — heti ruudukon perään, jotta sivulla on YKSI varauskokonaisuus
-          (Vesa 19.9.2026: "ei kait samalla sivulla useampaa eri kohtaa eri varauksille tarvitse
-          olla tai sitten ne pitää kategorisoida"): ruudukko = kaikki aktiviteetit (haku),
-          tämä = varatuimmat tuotteet hintoineen. Yleinen BookingCTA-nauha poistettu sivun lopusta. */}
-      <GetYourGuideWidget
-        locationId="2652"
-        cmpTag={`laplandactivities-cat-${slug}`}
-        title={`${c.gygTitlePrefix} ${category.name}`}
-        eyebrow={c.gygEyebrow}
-        /* Adblock-fallbackin CTA avaa tämän kategorian listan, ei geneeristä
-           Lapin listaa (auditti 2026-08-03; polku eikä hakusana 8.10.2026). */
-        fallbackPath={gygPath}
-      />
-
       {/* WHAT THIS COVERS + HOW TO CHOOSE — the category page's own editorial.
           Written per language in src/data/guides.<lang>.ts; the prerenderer
           harvests the same record via routes.json, so crawler and reader get the
@@ -429,14 +414,14 @@ export default function CategoryPage() {
               kahden sarakkeen ruudukossa osa siruista oli yhdellä ja osa kahdella rivillä. Puhelimella nyt yksi
               samankorkuinen vieritettävä rivi, tabletilla keskitetyt rivit, tietokoneella vasemmalle. */}
           <div className="relative -mx-4 sm:mx-0 after:pointer-events-none after:absolute after:inset-y-0 after:right-0 after:w-10 after:bg-gradient-to-l after:from-[#E4EDF8] after:to-transparent sm:after:hidden">
-          <div className="flex gap-2 overflow-x-auto snap-x px-4 pb-1 sm:px-0 sm:pb-0 sm:overflow-visible sm:flex-wrap sm:justify-center lg:justify-start [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+          <div className="flex gap-2 overflow-x-auto snap-x px-4 pb-1 sm:px-0 sm:pb-0 sm:overflow-visible sm:flex-wrap sm:justify-center lg:grid lg:grid-cols-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
             {categories.filter((cat) => cat.slug !== slug).map((rawCat) => {
               const cat = localizeCategory(rawCat, lang);
               return (
                 <Link
                   key={cat.slug}
                   to={to(`/categories/${cat.slug}`)}
-                  className="inline-flex shrink-0 snap-start items-center gap-2 whitespace-nowrap px-3.5 sm:px-4 py-2 rounded-full bg-white/5 border border-white/15 text-[13px] sm:text-sm text-snow/75 font-medium hover:border-vibe-pink/50 hover:text-snow transition-colors"
+                  className="inline-flex shrink-0 snap-start items-center justify-center gap-2 whitespace-nowrap px-3.5 sm:px-4 py-2 rounded-full bg-white/5 border border-white/15 text-[13px] sm:text-sm text-snow/75 font-medium hover:border-vibe-pink/50 hover:text-snow transition-colors"
                 >
                   <cat.icon className="w-4 h-4 text-vibe-pink shrink-0" />
                   <span>{cat.name}</span>

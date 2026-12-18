@@ -434,7 +434,7 @@ export default function Home() {
                         className="font-semibold text-vibe-pink underline decoration-vibe-pink/40 underline-offset-4 hover:decoration-vibe-pink transition-colors"
                       >
                         {link.anchor}
-                      </a>{' '}
+                      </a>{/^[\p{P}]/u.test(link.post) ? '' : ' '}
                       {link.post}
                     </span>
                   </p>

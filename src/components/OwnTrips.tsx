@@ -93,7 +93,7 @@ export default function OwnTrips({ trips, total, placement, max = 6, className =
       <OwnTripGrid trips={trips.slice(0, max)} placement={placement} />
       {total > Math.min(trips.length, max) && (
         <p className="mt-6 text-center">
-          <Link to={to('/local-tours')} className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border border-white/30 px-6 text-sm font-semibold text-snow transition-colors hover:bg-white/10">
+          <Link to={to('/local-tours')} className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border border-white/30 bg-white/10 px-6 text-sm font-semibold text-snow transition-colors">
             {t.all.replace('{n}', String(total))} <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </Link>
         </p>

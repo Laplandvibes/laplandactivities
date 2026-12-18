@@ -434,9 +434,12 @@
     --lv-reuna:  #12305A;
     --lv-teksti: #0F172A;
     --lv-otsikko: #0F172A;
-    --lv-kortti:       #FFFFFF;
+    --lv-ots-varjo: var(--lvy-ots-varjo);
+    --lv-kortti:       var(--lvy-kortti, #FFFFFF);
     --lv-kortti-reuna: #9DB4D2;
-    --lv-kortti-varjo: 0 18px 40px -26px rgba(15, 23, 42, 0.30), 0 2px 6px -3px rgba(15, 23, 42, 0.08);
+    --lv-kortti-varjo: var(--lvy-kortti-varjo);
+    --lv-valkonappi: var(--lvy-valko);
+    --lv-valkonappi-varjo: var(--lvy-valko-varjo);
     /* Linkki, kuvake ja korostus ovat Suomen sinistä (pinkki on logossa ja varausnapissa). */
     --lv-ink-pink:  #002F6C;
     --lv-ink-cyan:  #002F6C;
@@ -470,6 +473,9 @@
     --lv-kortti-reuna: initial;
     --lv-kortti-varjo: initial;
     --lv-otsikko: initial;
+    --lv-ots-varjo: initial;
+    --lv-valkonappi: initial;
+    --lv-valkonappi-varjo: initial;
     --lv-teksti: #F9FAFB;
     --lv-ink-pink: #BAE6FD;
     --lv-ink-cyan: #BAE6FD;
@@ -500,6 +506,9 @@
       --lv-kortti-reuna: initial;
       --lv-kortti-varjo: initial;
       --lv-otsikko: initial;
+      --lv-ots-varjo: initial;
+      --lv-valkonappi: initial;
+      --lv-valkonappi-varjo: initial;
       --lv-teksti: #F9FAFB;
       --lv-ink-pink: #BAE6FD;
       --lv-ink-cyan: #BAE6FD;
@@ -518,6 +527,7 @@
     --lv-ink-hover: #001F47;
     --lv-line:      #64748B;
     --lv-fill-lasi: #002F6C;
+    --lv-ots-varjo: var(--lvy-ots-varjo);
   }
   /* Sivun pohja ja kortti eivät ole tummia esineitä: ne perivät ympäristönsä värit. */
   .lv-light :where(.bg-deep-night, .lv-surface, .lv-surface-pink) {
@@ -562,7 +572,9 @@
   .lv-light :where([style*="text-shadow"], [class*=" drop-shadow-["]) {
     --lv-muste: initial;
     --lv-muste-v: initial;
+    --lv-leipa: initial;
     --lv-otsikko: initial;
+    --lv-ots-varjo: initial;
     --lv-ink-pink: #BAE6FD;
     --lv-ink-cyan: #BAE6FD;
   }
@@ -626,6 +638,22 @@
 .lv-light .aurora-bg { background: #D6E3F3; animation: none; }
 .lv-light .shimmer { display: none; }
 .lv-light .lv-aurora-veil::before { display: none; }
+/* Hento varjo otsikoissa, korteissa ja napeissa (Vesa 18.12.2026). Arvot ovat yhteisessä tiedostossa shared/perhe.css.
+   Valokuvan ja tumman pinnan päällä muuttuja on tyhjä, jolloin otsikon varjo on tumma. */
+.lv-light :where(h1, h2, h3):not(:where(.rk *, .lvy *)) { text-shadow: var(--lv-ots-varjo, 0 2px 3px rgb(8 15 26 / 0.6), 0 8px 26px rgb(8 15 26 / 0.6)); }
+.lv-light .vr-korttiotsake { --lv-ots-varjo: 0 2px 7px rgb(0 15 45 / 0.5); }
+.lv-light :where([class*="rounded-2xl"], [class*="rounded-3xl"]):where([class~="bg-white/5"], [class~="bg-white/[0.03]"], [class~="bg-white/[0.04]"], [class~="bg-white/[0.05]"], [class~="bg-white/[0.06]"]):not(:where(.lv-surface *, .lv-night *, .lv-yo *)) { box-shadow: var(--lv-kortti-varjo); }
+.lv-light :where(a, button, span):where([class~="bg-[#DB2777]"]):where([class*="px-"], .vr-nappi), .lv-light :where(.vr-nappi) {
+  background-image: var(--lvy-pinkki); box-shadow: var(--lvy-pinkki-varjo); text-shadow: var(--lvy-pinkki-teksti);
+}
+.lv-light :where(a, button):where([class~="bg-[#DB2777]"]):where([class*="px-"]):hover, .lv-light :where(.vr-nappi:hover), .lv-light .group:hover :where(span[class~="bg-[#DB2777]"][class*="px-"]) { background-image: var(--lvy-pinkki-paalla); }
+.lv-light :where(a, button):where([class~="bg-[#002F6C]"], [class~="bg-finland-blue"]):where([class*="px-"]) {
+  background-image: var(--lvy-sini); background-origin: border-box; box-shadow: var(--lvy-sini-varjo); text-shadow: var(--lvy-sini-teksti);
+}
+.lv-light :where(a, button):where([class~="rounded-full"]):where([class~="bg-white/10"], [class~="bg-white/5"], [class~="bg-white"]):where([class*="px-"]) {
+  background-image: var(--lv-valkonappi, none); box-shadow: var(--lv-valkonappi-varjo, none);
+}
+.lv-light :where(button, a):where([class~="bg-white"][class*="border-[#9DB4D2]"]) { background-image: var(--lvy-kortti); box-shadow: var(--lvy-valko-varjo); }
 /* LV-VAALEA:loppu */
 
 /* Tailwind v4 needs explicit instructions to scan files outside /src */

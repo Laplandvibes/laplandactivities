@@ -17,11 +17,12 @@ import { luottamusTieto } from '../data/luottamus';
 import Retkikortti from '../shared/retkikortti/Retkikortti';
 import { KORTIN_PAIKKA } from '../data/kortinPaikka';
 import { kortinTeksti } from '../lib/virkkeet';
+import { sido } from '../shared/ruutu';
 
 /** Kuvaus kokonaisina virkkeinä. Pitkän tekstin loput aukeavat kortista, ja koko teksti on aina sivulla. */
 function Kuvaus({ teksti, lisaa, nimi }: { teksti: string; lisaa: string; nimi: string }) {
   const [auki, setAuki] = useState(false);
-  const { alku, loput } = kortinTeksti(teksti);
+  const { alku, loput } = kortinTeksti(sido(teksti));
   if (!loput) return alku;
   return (
     <>

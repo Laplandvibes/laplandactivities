@@ -2,6 +2,24 @@
    Yksi väripaletti, yksi nappi, yksi kortti. Kanoninen lv-opsin shared/perhe.css, sivustoilla vendoroitu kopio.
    Fontti on aina sivuston oma leipäfontti (inherit): kun sivusto vaihtaa --font-body-arvonsa, nämä osat vaihtuvat mukana,
    eikä samalla sivulla ole koskaan kahta fonttia. Sanamerkit ovat Bebas Neueta. Luokat lvy-etuliitteellä. */
+/* Syvyys (Vesa 18.12.2026, malli korjaukset-20261218/malli/sovellus versio 2): hento varjo korteissa, napeissa ja otsikoissa.
+   Pinkki liuku on tekstin kohdalla enintään #DB2777, joten valkoinen teksti pysyy rajan 4,5:1 yläpuolella myös kaksirivisenä. */
+:root {
+  --lvy-pinkki: linear-gradient(#EA3888, #DB2777 20%, #C41C67);
+  --lvy-pinkki-paalla: linear-gradient(#D02471, #BE185D 24%, #A3124F);
+  --lvy-pinkki-varjo: inset 0 1px 0 rgb(255 255 255 / .42), 0 2px 3px rgb(120 12 60 / .25), 0 14px 20px -10px rgb(190 24 93 / .75);
+  --lvy-pinkki-teksti: 0 1px 2px rgb(110 10 55 / .55);
+  --lvy-sini: linear-gradient(#0D4A9C, #002F6C 48%, #00265A);
+  --lvy-sini-paalla: linear-gradient(#1257B5, #00408F 48%, #003272);
+  --lvy-sini-varjo: inset 0 1px 0 rgb(255 255 255 / .3), 0 2px 3px rgb(0 30 72 / .22), 0 14px 20px -11px rgb(0 47 108 / .85);
+  --lvy-sini-teksti: 0 1px 2px rgb(0 15 45 / .6);
+  --lvy-valko: linear-gradient(#fff, #EDF3FB);
+  --lvy-valko-paalla: linear-gradient(#F4F8FD, #DFEAF7);
+  --lvy-valko-varjo: inset 0 1px 0 #fff, 0 10px 16px -11px rgb(0 47 108 / .5);
+  --lvy-kortti: linear-gradient(#fff, #FAFCFF);
+  --lvy-kortti-varjo: inset 0 1px 0 #fff, 0 2px 4px rgb(0 47 108 / .07), 0 22px 34px -22px rgb(0 47 108 / .5);
+  --lvy-ots-varjo: 0 1px 0 #fff, 0 5px 12px rgb(0 47 108 / .2);
+}
 .lvy {
   --muste: #0F172A;
   --sivu: #334155;
@@ -10,7 +28,7 @@
   --reuna: #9DB4D2;
   --viiva: #D5E2F0;
   --pohja: #F1F6FC;
-  --varjo: 0 1px 2px rgb(15 23 42 / .06), 0 18px 38px -24px rgb(0 47 108 / .45);
+  --varjo: var(--lvy-kortti-varjo);
   --varjo-iso: 0 2px 6px rgb(15 23 42 / .10), 0 22px 48px -18px rgb(0 47 108 / .55);
   font-size: 16px;
   font-weight: 450;
@@ -27,23 +45,23 @@
 .lvy ul { list-style: none; }
 .lvy :is(button, input) { font: inherit; letter-spacing: inherit; }
 .lvy :is(a, button, input):focus-visible { outline: 3px solid var(--pinkki); outline-offset: 2px; }
-.lvy-ots { font-family: inherit; font-weight: 740; line-height: 1.12; letter-spacing: -.025em; text-transform: none; text-wrap: balance; text-shadow: none; hyphens: manual; color: var(--muste); }
+.lvy-ots { font-family: inherit; font-weight: 740; line-height: 1.12; letter-spacing: -.025em; text-transform: none; text-wrap: balance; text-shadow: var(--lvy-ots-varjo); hyphens: manual; color: var(--muste); }
 .lvy:lang(ja) .lvy-ots, .lvy:lang(zh) .lvy-ots, .lvy:lang(ko) .lvy-ots { letter-spacing: 0; line-height: 1.28; }
 .lvy-merkki { font-family: 'Bebas Neue', 'Arial Narrow', sans-serif; font-size: 22px; font-weight: 400; line-height: 1; letter-spacing: .025em; white-space: nowrap; }
 .lvy-merkki b { font-weight: 400; color: #EC4899; }
 .lvy-piilo { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 /* Nappi: pinkki on teko (lataa, tilaa), sininen vahvistaa, valkoinen on toissijainen. */
-.lvy-nappi { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 50px; padding: 12px 26px; border: 1.5px solid transparent; border-radius: 999px; background: var(--pinkki); color: #fff; font-size: 16px; font-weight: 700; line-height: 1.2; text-align: center; text-decoration: none; white-space: nowrap; cursor: pointer; transition: background-color .16s ease, transform .16s ease; }
+.lvy-nappi { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 50px; padding: 12px 26px; border: 1.5px solid transparent; border-radius: 999px; background: var(--lvy-pinkki) border-box; box-shadow: var(--lvy-pinkki-varjo); color: #fff; text-shadow: var(--lvy-pinkki-teksti); font-size: 16px; font-weight: 700; line-height: 1.2; text-align: center; text-decoration: none; white-space: nowrap; cursor: pointer; transition: transform .16s ease; }
 .lvy .lvy-nappi { font-weight: 700; }
-.lvy-nappi:hover { background: #BE185D; color: #fff; }
+.lvy-nappi:hover { background: var(--lvy-pinkki-paalla) border-box; color: #fff; }
 .lvy-nappi:active { transform: scale(.98); }
 .lvy-nappi:disabled { opacity: .7; cursor: not-allowed; }
 .lvy-nappi svg { width: 18px; height: 18px; flex: none; }
-.lvy-nappi--sini { background: var(--sini); }
-.lvy-nappi--sini:hover { background: #00408F; }
-.lvy-nappi--toinen { background: #fff; border-color: var(--sini); color: var(--sini); }
-.lvy-nappi--toinen:hover { background: #E4EDF8; color: var(--sini); }
+.lvy-nappi--sini { background: var(--lvy-sini) border-box; box-shadow: var(--lvy-sini-varjo); text-shadow: var(--lvy-sini-teksti); }
+.lvy-nappi--sini:hover { background: var(--lvy-sini-paalla) border-box; }
+.lvy-nappi--toinen { background: var(--lvy-valko) border-box; border-color: var(--sini); box-shadow: var(--lvy-valko-varjo); color: var(--sini); text-shadow: none; }
+.lvy-nappi--toinen:hover { background: var(--lvy-valko-paalla) border-box; color: var(--sini); }
 .lvy-linkki { display: inline-flex; align-items: center; gap: 5px; min-height: 44px; font-weight: 600; color: var(--sini); text-decoration: underline; text-decoration-color: var(--reuna); text-underline-offset: 4px; }
 .lvy-linkki:hover { color: var(--sini); text-decoration-color: currentColor; }
 .lvy-linkki svg { width: 16px; height: 16px; flex: none; }
@@ -53,7 +71,7 @@
 
 /* ── Sovellusmainos: yksi matala rivi. Raja on kortin leveys, ei ikkunan (kortti istuu eri levyisissä konteissa). ── */
 .lvy-app { width: 100%; margin: 32px 0; container-type: inline-size; }
-.lvy-app-kortti { display: grid; grid-template-columns: 104px minmax(0, 1fr); column-gap: 16px; align-items: start; padding: 16px 16px 8px; border: 1px solid var(--reuna); border-radius: 24px; background: #fff; box-shadow: var(--varjo); }
+.lvy-app-kortti { display: grid; grid-template-columns: 104px minmax(0, 1fr); column-gap: 16px; align-items: start; padding: 16px 16px 8px; border: 1px solid var(--reuna); border-radius: 24px; background: var(--lvy-kortti); box-shadow: var(--varjo); }
 .lvy-app-kuva { grid-row: 1 / span 2; display: block; padding: 3px; border-radius: 16px; background: var(--muste); box-shadow: 0 10px 20px -10px rgb(15 23 42 / .55); }
 .lvy-app-kuva img { display: block; width: 100%; max-width: none; height: auto; margin: 0; aspect-ratio: 480 / 1039; border-radius: 13px; }
 .lvy-app-nimi { display: flex; align-items: baseline; gap: 12px; }
@@ -145,7 +163,7 @@
 
 /* ── Uutiskirje ── */
 .lvy-kirje { padding: 28px 16px; background: linear-gradient(180deg, #F1F6FC, #E4EDF8); }
-.lvy-kirje-kortti { display: grid; gap: 18px; max-width: 1152px; margin-inline: auto; padding: 22px 18px; border: 1px solid var(--reuna); border-radius: 24px; background: #fff; box-shadow: var(--varjo); }
+.lvy-kirje-kortti { display: grid; gap: 18px; max-width: 1152px; margin-inline: auto; padding: 22px 18px; border: 1px solid var(--reuna); border-radius: 24px; background: var(--lvy-kortti); box-shadow: var(--varjo); }
 .lvy-kirje-ots { font-size: 27px; }
 .lvy-kirje-ots + p { margin-top: 10px; text-wrap: pretty; }
 .lvy-tekija { display: flex; align-items: center; gap: 12px; margin-top: 14px; }
@@ -219,7 +237,7 @@
 .lvy-ala-some a:hover { transform: translateY(-2px); }
 .lvy-ala-some svg { width: 18px; height: 18px; }
 .lvy-ala-some .lvy-koko svg { width: 100%; height: 100%; }
-.lvy-ala-appi { min-height: 44px; padding: 9px 18px; background: transparent; border-color: rgb(255 255 255 / .7); font-size: 15px; justify-self: start; }
+.lvy-ala-appi { min-height: 44px; padding: 9px 18px; background: transparent; border-color: rgb(255 255 255 / .7); box-shadow: none; text-shadow: none; font-size: 15px; justify-self: start; }
 .lvy-ala-appi:hover { background: #fff; color: var(--sini); }
 .lvy-ala-ryhmat { margin-top: 18px !important; border-bottom: 1px solid rgb(255 255 255 / .28); }
 .lvy-ala-ryhmat > li { border-top: 1px solid rgb(255 255 255 / .28); }
