@@ -18,6 +18,8 @@ interface Slide {
   fallback: string;
   /** Kuvan kohdistus isolla näytöllä, jossa kuva alkaa tekstin vierestä ja sen vasen reuna häivytetään. */
   iso: string;
+  /** Suurennus oikeasta reunasta, jotta kuvan vasemman reunan puolikas aihe jää pois (huskyvaljakon vasen koira). */
+  suurennus?: number;
 }
 
 const S = {
@@ -31,7 +33,7 @@ const S = {
   // Vaellus = Ninara CC BY 2.0, huskyt = Pexels 60050 (paikaton, alt ei väitä paikkaa). Kesä alkaa yhä
   // aktiviteetilla (Vesa 19.9.). Pexels 2531014 hylättiin: sama kuva on laplandchristmasin herona.
   hike:      { src: '/images/heroes/slider-09-hike-saana.webp', alt: 'Hiker descending the Saana fell trail at Kilpisjärvi, Enontekiö, in June', fallback: HERO.snowyForest, iso: '70% 50%' },
-  huskyTeam: { src: '/images/heroes/slider-10-husky-team.webp', alt: 'Four sled huskies in harness running along a snowy forest trail', fallback: HERO.huskyAurora, iso: '100% 45%' },
+  huskyTeam: { src: '/images/heroes/slider-10-husky-team.webp', alt: 'Four sled huskies in harness running along a snowy forest trail', fallback: HERO.huskyAurora, iso: '100% 40%', suurennus: 1.16 },
 };
 
 // Kuvien altit sivun kielellä (gate:a11y-nimet 24.10.2026); englanti on avain ja oletus.
@@ -106,8 +108,8 @@ export default function HeroSlider() {
         loading="eager"
         decoding="async"
         fetchPriority="high"
-        style={{ '--kohta': focalFor(s.src), '--kohta-iso': s.iso } as CSSProperties}
-        className="absolute inset-0 h-full w-full object-cover [object-position:var(--kohta)] lg:[object-position:var(--kohta-iso)]"
+        style={{ '--kohta': focalFor(s.src), '--kohta-iso': s.iso, '--suurennus': s.suurennus ?? 1 } as CSSProperties}
+        className="absolute inset-0 h-full w-full object-cover [object-position:var(--kohta)] lg:origin-right lg:[object-position:var(--kohta-iso)] lg:[transform:scale(var(--suurennus))]"
       />
       <PhotoCredit src={s.src} />
     </>

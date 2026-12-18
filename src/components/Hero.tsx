@@ -36,9 +36,9 @@ export default function Hero({ omiaRetkia = false }: {
         data-lv-tp-tausta="hero"
       >
         {/* Isolla näytöllä teksti on vaalealla pohjalla ja kuva alkaa sen vierestä. Häive on vain kuvan reunassa, joten koirat ovat kirkkaina. */}
-        <div className="absolute inset-0 lg:left-[calc(50%-8rem)]">
+        <div className="absolute inset-0 overflow-hidden lg:left-[calc(50%-7rem)]">
           <HeroSlider />
-          <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 left-0 hidden w-[22%] bg-[linear-gradient(90deg,#F1F6FC_0,rgb(241_246_252/0.72)_30%,rgb(241_246_252/0)_100%)] lg:block" />
+          <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 left-0 hidden w-[14%] bg-[linear-gradient(90deg,#F1F6FC_0,rgb(241_246_252/0.7)_32%,rgb(241_246_252/0)_100%)] lg:block" />
         </div>
       </div>
 
