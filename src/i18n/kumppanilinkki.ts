@@ -6,5 +6,5 @@ import type { Lang } from './useLang';
  */
 export const KUMPPANILINKKI: Record<Lang, string> = {
   en: 'Affiliate link', fi: 'Kumppanilinkki', de: 'Affiliate-Link', ja: 'アフィリエイトリンク', es: 'Enlace de afiliación', 'pt-BR': 'Link de afiliado',
-  'zh-CN': '联盟链接', ko: '제휴 링크', fr: 'Lien affilié', it: 'Link di affiliazione', nl: 'Affiliate-link', sv: 'Affiliatelänk',
+  'zh-CN': '联盟链接', ko: '제휴 링크', fr: 'Lien d’affiliation', it: 'Link di affiliazione', nl: 'Affiliatelink', sv: 'Affiliatelänk',
 };
