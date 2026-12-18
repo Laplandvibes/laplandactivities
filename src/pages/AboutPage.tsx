@@ -66,7 +66,7 @@ export default function AboutPage() {
               height={480}
               loading="eager"
               decoding="async"
-              className="w-40 h-40 rounded-2xl object-cover border border-white/10 shadow-lg shadow-black/30"
+              className="mx-auto w-40 h-40 sm:mx-0 rounded-2xl object-cover border border-white/10 shadow-lg shadow-black/30"
             />
             <div>
               <h2 className="font-heading text-3xl text-snow tracking-wide mb-3 max-lg:text-center">{c.whoH2}</h2>
@@ -78,7 +78,7 @@ export default function AboutPage() {
             <h2 className="font-heading text-3xl text-snow tracking-wide mb-4 max-lg:text-center">{c.howH2}</h2>
             <ul className="space-y-3">
               {c.howItems.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-snow/80 leading-relaxed">
+                <li key={item} className="flex items-start gap-3 text-[#0F172A] leading-relaxed">
                   <span className="mt-[0.6em] h-2 w-2 shrink-0 rounded-full bg-[#DB2777]" aria-hidden="true" />
                   <span>{item}</span>
                 </li>
@@ -104,7 +104,7 @@ export default function AboutPage() {
             <h2 className="font-heading text-3xl text-snow tracking-wide mb-4 max-lg:text-center">{c.notH2}</h2>
             <ul className="space-y-3">
               {c.notItems.map((item) => (
-                <li key={item} className="flex items-start gap-3 text-snow/80 leading-relaxed">
+                <li key={item} className="flex items-start gap-3 text-[#0F172A] leading-relaxed">
                   <span className="mt-[0.6em] h-2 w-2 shrink-0 rounded-full bg-[#DB2777]" aria-hidden="true" />
                   <span>{item}</span>
                 </li>

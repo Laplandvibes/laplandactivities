@@ -133,14 +133,18 @@ export function PhotoCreditList() {
   const lang = useLang();
   const entries = Object.entries(PHOTO_CREDITS_COMMONS());
   return (
-    <section className="mt-12">
-      <h2 className="font-heading text-2xl text-snow tracking-wide mb-3 max-lg:text-center">{LIST_TITLE[lang] ?? LIST_TITLE.en}</h2>
-      <p className="text-snow/65 text-sm leading-relaxed mb-4">{LIST_LEAD[lang] ?? LIST_LEAD.en}</p>
-      <ul className="columns-1 sm:columns-2 gap-6 text-[12px] leading-relaxed text-snow/60">
+    // Suljettuna: lähes sata riviä teki puhelimella viisi ruutua luetteloa sivun loppuun. Kaikki rivit ovat sivun koodissa.
+    <details className="mt-12 rounded-2xl border border-[#9DB4D2] bg-white px-4 sm:px-6">
+      <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-3 [&::-webkit-details-marker]:hidden">
+        <h2 className="font-heading text-xl text-[#0F172A]">{LIST_TITLE[lang] ?? LIST_TITLE.en} ({entries.length})</h2>
+        <ChevronDown className="h-5 w-5 shrink-0 text-[#002F6C] transition-transform [details[open]_&]:rotate-180" aria-hidden="true" />
+      </summary>
+      <p className="mb-4 text-base leading-relaxed text-[#0F172A]">{LIST_LEAD[lang] ?? LIST_LEAD.en}</p>
+      <ul className="columns-1 gap-6 pb-5 text-[14px] leading-relaxed text-[#334155] sm:columns-2">
         {entries.map(([src, c]) => (
           <li key={src} className="break-inside-avoid mb-1">
             <Erotinrivi as="span" osat={[
-              <a href={c.pageUrl} target="_blank" rel="noopener" className="text-arctic-cyan hover:underline"><FileTitle title={c.title} /></a>,
+              <a href={c.pageUrl} target="_blank" rel="noopener" className="text-[#002F6C] hover:underline"><FileTitle title={c.title} /></a>,
               croppedLabel(c.title, lang),
               c.author,
               <a href={c.licenseUrl} target="_blank" rel="license noopener" className="whitespace-nowrap hover:underline">{licenseLabel(c.license, lang)}</a>,
@@ -148,7 +152,7 @@ export function PhotoCreditList() {
           </li>
         ))}
       </ul>
-    </section>
+    </details>
   );
 }
 

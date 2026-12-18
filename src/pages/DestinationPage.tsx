@@ -3,7 +3,7 @@ import { TAYSI_RUUDUKKO, taysiRivi } from '../lib/taysiRivi';
 import { useParams, Link } from 'react-router-dom';
 import { respImg } from '../lib/respImg';
 import { Helmet } from 'react-helmet-async';
-import { MapPin, Plane, Mountain, Compass, ArrowLeft, ArrowRight, ListChecks, Hotel, Car, ChevronDown } from 'lucide-react';
+import { MapPin, Plane, Mountain, Compass, ArrowLeft, ArrowRight, ListChecks, ChevronDown } from 'lucide-react';
 import { getDestinationBySlug, destinations } from '../data/destinations';
 import { getActivitiesByDestination } from '../data/activities';
 import { categories } from '../data/categories';
@@ -13,6 +13,7 @@ import { gygSlugForDestination, hotelsQueryForDestination, carsIataForDestinatio
 import { imageForDestination, assignActivityImages, focalFor } from '../data/images';
 import SplitHero from '../components/SplitHero';
 import PhotoCredit from '../components/PhotoCredit';
+import { LAATTA } from '../components/Kuvalaatta';
 import DestinationPicks from '../components/DestinationPicks';
 import PartnerSlot from '../shared/PartnerSlot';
 import { DESTINATION_PARTNERS } from '../data/adSlots';
@@ -164,7 +165,6 @@ export default function DestinationPage() {
             destination={hotelsQ}
             className="inline-flex items-center justify-center gap-2 border-[1.5px] border-[#9DB4D2] bg-white text-[#0F172A] hover:border-[#002F6C] px-6 py-3 rounded-full text-sm font-semibold transition-all"
           >
-            <Hotel className="w-4 h-4" />
             {c.stayIn} {destIn}
           </AffiliateCTA>
         </div>
@@ -282,28 +282,22 @@ export default function DestinationPage() {
           autokortit tätä osiota, mutta yleisellä tekstillä ("Majoitu lähellä") tämän kohteen nimen sijaan. */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 bg-deep-night border-t border-white/5">
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-4">
-          <AffiliateCTA
-            partner="hotels"
-            sid={`crossell_${slug}_hotels`}
-            destination={hotelsQ}
-            className="group rounded-2xl lv-surface hover:border-arctic-cyan/50 p-6 sm:p-8 transition-all"
-          >
-            <Hotel className="w-6 h-6 text-arctic-cyan mb-3" />
-            <p className="font-heading text-2xl sm:text-3xl lv-head tracking-wide">{c.sleepInPrefix} {destIn}</p>
-            <p className="text-snow/70 text-sm leading-relaxed mt-2 mb-4">{c.sleepInBlurb}</p>
-            <span className="inline-flex items-center gap-1 text-arctic-cyan text-sm font-semibold group-hover:translate-x-1 transition-transform">{c.compareHotels} <ArrowRight className="w-4 h-4" /></span>
-          </AffiliateCTA>
-          <AffiliateCTA
-            partner="discovercars"
-            sid={`crossell_${slug}_cars`}
-            destination={carsIata}
-            className="group rounded-2xl lv-surface hover:border-aurora-green/50 p-6 sm:p-8 transition-all"
-          >
-            <Car className="w-6 h-6 text-aurora-green mb-3" />
-            <p className="font-heading text-2xl sm:text-3xl lv-head tracking-wide">{c.driveYourself}</p>
-            <p className="text-snow/70 text-sm leading-relaxed mt-2 mb-4">{c.driveYourselfBlurb}</p>
-            <span className="inline-flex items-center gap-1 text-aurora-green text-sm font-semibold group-hover:translate-x-1 transition-transform">{c.findBestPrice} <ArrowRight className="w-4 h-4" /></span>
-          </AffiliateCTA>
+          {([
+            { partner: 'hotels', sid: `crossell_${slug}_hotels`, dest: hotelsQ, kuva: '/images/hotels/winter-cabin.webp', nimi: `${c.sleepInPrefix} ${destIn}`, teksti: c.sleepInBlurb, nappi: c.compareHotels },
+            { partner: 'discovercars', sid: `crossell_${slug}_cars`, dest: carsIata, kuva: '/images/cars/winter-suv.webp', nimi: c.driveYourself, teksti: c.driveYourselfBlurb, nappi: c.findBestPrice },
+          ] as const).map((k) => (
+            <AffiliateCTA key={k.partner} partner={k.partner} sid={k.sid} destination={k.dest} className={`${LAATTA} flex-col lg:flex-row`}>
+              <div className="aspect-[16/9] shrink-0 overflow-hidden bg-[#DCE4EE] lg:aspect-auto lg:w-[42%]">
+                <img src={k.kuva} {...respImg(k.kuva, 'card')} alt="" width={600} height={400} loading="lazy" decoding="async" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
+              </div>
+              <PhotoCredit src={k.kuva} />
+              <div className="flex flex-1 flex-col p-4 sm:p-6">
+                <p className="font-heading text-2xl leading-tight">{k.nimi}</p>
+                <p className="mb-4 mt-2 text-base leading-relaxed text-pretty">{k.teksti}</p>
+                <span className="lvy-nappi mt-auto w-full">{k.nappi}</span>
+              </div>
+            </AffiliateCTA>
+          ))}
         </div>
       </section>
 
