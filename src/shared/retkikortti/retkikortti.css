@@ -35,6 +35,10 @@ a.rk-laji:hover { text-decoration: underline; text-underline-offset: 3px; }
 @container rk-levy (max-width: 295px) { .rk-tiedot { gap: 5px; } .rk-tiedot svg { display: none; } .rk-tiedot > div { padding-inline: 7px 3px; } .rk-tiedot b { font-size: 15px; } }
 @container rk-levy (max-width: 229px) { .rk:lang(nl) .rk-tiedot { grid-template-columns: minmax(0, 1fr); } }
 @container rk-levy (max-width: 209px) { .rk .rk-tiedot { grid-template-columns: minmax(0, 1fr); } }
+/* Vapaat tekstit (Lämpimät varusteet): yhtä leveät, mutta pitkä sana saa tilaa toiselta eikä mene ruudun yli. */
+.rk-tiedot--vapaa { display: flex; flex-wrap: wrap; gap: 6px; }
+.rk-tiedot--vapaa > div { flex: 1 1 0; min-width: min-content; gap: 6px; padding-inline: 8px 6px; }
+.rk-tiedot--vapaa b { font-size: 14.5px; }
 .rk-lisa { margin-top: 12px; font-size: 14px; line-height: 1.4; color: #334155; }
 .rk-hinta { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 70px; padding: 12px 12px 12px 16px; background: #002F6C; color: #fff; }
 .rk-hinta p { min-width: 0; font-size: 14px; font-weight: 500; line-height: 1.2; color: #DCE9F9; }

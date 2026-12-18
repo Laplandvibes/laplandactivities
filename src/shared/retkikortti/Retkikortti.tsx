@@ -53,7 +53,7 @@ export default function Retkikortti({ kuva, kuvanPaalla, laji, nimi, nimenKieli,
           {teksti && <p className="rk-teksti">{teksti}</p>}
         </div>
         {tiedot.length > 0 && (
-          <div className="rk-tiedot">
+          <div className={tiedot.some((t) => t.nimi) ? 'rk-tiedot' : 'rk-tiedot rk-tiedot--vapaa'}>
             {tiedot.slice(0, 2).map((t) => (
               <div key={t.arvo}>
                 {t.ikoni ? <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{IKONIT[t.ikoni]}</svg> : <i aria-hidden="true" />}
