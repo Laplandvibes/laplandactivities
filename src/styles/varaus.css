@@ -45,7 +45,7 @@
 .vr-hinnat { display: grid; gap: 8px; }
 .vr-hinta { display: flex; align-items: center; justify-content: space-between; gap: 12px; background: #FFFFFF; border: 1.5px solid #9DB4D2; border-radius: 14px; padding: 5px 14px; min-height: 48px; line-height: 1.22; color: #0F172A; font-weight: 600; font-size: 16px; }
 .vr-hinta small { display: block; font-size: 13px; font-weight: 600; color: #475569; }
-.vr-hinta b { font-size: 18px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.vr-hinta b { font-size: 18px; white-space: nowrap; }
 .vr-nappi {
   display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 56px; margin-top: 12px; padding: 8px 20px;
   border-radius: 999px; background: #DB2777; color: #FFFFFF; font-family: var(--font-body); font-weight: 700; font-size: 18.5px; line-height: 1.2; cursor: pointer; transition: background-color 0.15s;
@@ -187,7 +187,7 @@
 .vr-mita > p { font-size: 16px; font-weight: 650; line-height: 1.2; color: #0F172A; margin-bottom: 7px; }
 .vr-lajit { display: grid; gap: 2px; margin: 0 -8px; }
 .vr-lajit button { display: flex; align-items: center; justify-content: space-between; gap: 9px; width: 100%; min-height: 44px; padding: 0 10px; border-radius: 10px; color: #0F172A; font-weight: 600; font-size: 16.5px; text-align: left; cursor: pointer; }
-.vr-lajit button span { font-weight: 600; color: #475569; font-variant-numeric: tabular-nums; }
+.vr-lajit button span { font-weight: 600; color: #475569; }
 .vr-lajit button:hover { background: #EDF3FB; }
 .vr-lajit button[aria-pressed="true"] { background: #002F6C; color: #FFFFFF; }
 .vr-lajit button[aria-pressed="true"] span { color: #DCE8F7; }

@@ -102,11 +102,11 @@ export default function ActivityCard({ activity: rawActivity, image }: { activit
         {luottamusTieto(rawActivity.id) ? (
           <TrustFacts activityId={rawActivity.id} />
         ) : activity.highlights.length > 0 && (
-          <div className="flex flex-nowrap gap-1.5 mb-4 min-w-0">
+          <div className="flex flex-wrap gap-1.5 mb-4 min-w-0">
             {activity.highlights.slice(0, 2).map((h) => (
               <span
                 key={h}
-                className="min-w-0 truncate text-[11px] bg-white/5 border border-white/10 px-2 py-0.5 rounded-md text-snow/65"
+                className="text-[13px] leading-snug bg-white/5 border border-white/10 px-2 py-0.5 rounded-md text-snow/80"
               >
                 {h}
               </span>
