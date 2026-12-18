@@ -2,7 +2,7 @@ import { useCallback, useEffect, useLayoutEffect, useRef, useState, type CSSProp
 import { createPortal } from 'react-dom';
 import { Helmet } from 'react-helmet-async';
 import { Link, useLocation, useParams } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, Check, Clock, MapPin, MessageCircle, UserRound, X } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Clock, MapPin, MessageCircle, UserRound, X } from 'lucide-react';
 import { useHtmlLang, useLang, useLocalePath } from '../i18n/useLang';
 import { VARAA, fill } from '../locales/varaa';
 import {
@@ -177,7 +177,7 @@ function IncludedFrame({ title, items, lang }: { title: string; items: readonly 
     <section className="vr-osa">
       <h2>{title}</h2>
       <ul className="vr-sisaltyy" lang={lang}>
-        {items.map((x) => <li key={x}><Check aria-hidden="true" />{x}</li>)}
+        {items.map((x) => <li key={x}>{x}</li>)}
       </ul>
     </section>
   );
@@ -530,8 +530,8 @@ export default function ExternalBookingPage() {
                       {t.pickDay}<ArrowRight className="h-[22px] w-[22px] shrink-0" aria-hidden="true" />
                     </button>
                     <ul className="vr-ehdot">
-                      {booking.freeCancelHours && <li><Check aria-hidden="true" /><span>{fill(t.freeCancel, { n: String(booking.freeCancelHours) })}</span></li>}
-                      <li><Check aria-hidden="true" /><span lang={note ? booking.textLang : undefined}>{note ?? fill(t.payTo, { company: booking.company.name })}</span></li>
+                      {booking.freeCancelHours && <li><span>{fill(t.freeCancel, { n: String(booking.freeCancelHours) })}</span></li>}
+                      <li><span lang={note ? booking.textLang : undefined}>{note ?? fill(t.payTo, { company: booking.company.name })}</span></li>
                     </ul>
                     {booking.prices.length > rowsOver && (
                       <div className="vr-muut">

@@ -1,6 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
-import { CheckCircle2, XCircle, Mail, ArrowRight } from 'lucide-react';
+import { Mail, ArrowRight } from 'lucide-react';
 import PageBreadcrumb from '../components/PageBreadcrumb';
 import { PhotoCreditList } from '../components/PhotoCredit';
 import { useLang, useLocalePath } from '../i18n/useLang';
@@ -77,7 +77,7 @@ export default function AboutPage() {
             <ul className="space-y-3">
               {c.howItems.map((item) => (
                 <li key={item} className="flex items-start gap-3 text-snow/80 leading-relaxed">
-                  <CheckCircle2 className="w-5 h-5 text-aurora-green shrink-0 mt-0.5" aria-hidden="true" />
+                  <span className="mt-[0.6em] h-2 w-2 shrink-0 rounded-full bg-[#DB2777]" aria-hidden="true" />
                   <span>{item}</span>
                 </li>
               ))}
@@ -102,7 +102,7 @@ export default function AboutPage() {
             <ul className="space-y-3">
               {c.notItems.map((item) => (
                 <li key={item} className="flex items-start gap-3 text-snow/80 leading-relaxed">
-                  <XCircle className="w-5 h-5 text-snow/40 shrink-0 mt-0.5" aria-hidden="true" />
+                  <span className="mt-[0.6em] h-2 w-2 shrink-0 rounded-full bg-[#DB2777]" aria-hidden="true" />
                   <span>{item}</span>
                 </li>
               ))}
