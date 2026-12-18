@@ -105,6 +105,8 @@ export interface PriceRow {
   cents: number;
   /** One traveller's share of a row that is a sum for several ("Tuplakelkka kahdelle yhteensä", 360 € → 180 €). */
   each: number | null;
+  /** One price for adults and children alike (samePriceForAll). */
+  forAll: boolean;
 }
 /** `per`: the price is one traveller's, the whole group's, or not known which (then it is shown as it is, without "per person"). */
 export interface FromPrice {
@@ -147,6 +149,15 @@ const isYoung = (label: string): boolean => {
   const age = YOUNG_AGE.exec(label);
   return YOUNG_WORD.test(label) || (!!age && Number(age[1]) < 18);
 };
+
+/**
+ * True when one price covers adults and children: the row is for one traveller, its age limit is under 18 ("8+") and the company
+ * has no separate price row for children. Checked against the company's live calendar 18.12.2026.
+ */
+export function samePriceForAll(label: string, rows: readonly { label: string }[]): boolean {
+  const limit = /(\d{1,2})\s*\+/.exec(label);
+  return !!limit && Number(limit[1]) < 18 && travellersOf(label) === 1 && !rows.some((r) => isYoung(r.label));
+}
 
 /** The lowest price an adult pays. `rows` carry the company's own labels, never the translated ones. */
 export function fromPrice(rows: readonly { label: string; cents: number }[], pricing: unknown): FromPrice | null {
@@ -259,7 +270,7 @@ export function parseBooking(raw: unknown, siteLang: string, portal: string = PO
     languages: (Array.isArray(p.languages) ? p.languages : []).filter((l): l is string => typeof l === "string" && /^[a-z]{2}$/.test(l)).slice(0, 12),
     minAge: typeof p.minAge === "number" && Number.isInteger(p.minAge) && p.minAge > 0 && p.minAge < 100 ? p.minAge : null,
     textLang: text(tr?.title, 200) ? (trLang as string) : p.lang === "en" ? "en" : "fi",
-    prices: rows.map((r, i) => ({ label: named ? labels[i] : r.label, cents: r.cents, each: p.pricing === "group" ? null : shareOf(r) })),
+    prices: rows.map((r, i) => ({ label: named ? labels[i] : r.label, cents: r.cents, each: p.pricing === "group" ? null : shareOf(r), forAll: p.pricing !== "group" && samePriceForAll(r.label, rows) })),
     from: fromPrice(rows, p.pricing),
     freeCancelHours: freeCancelHoursOf(text(p.cancellation, 600)) ?? freeCancelHoursOf(cancellation),
     paymentNote: field("paymentNote", "payment_note", 300),

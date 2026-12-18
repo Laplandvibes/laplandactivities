@@ -149,7 +149,7 @@ function PriceLine({ line, price }: { line: string; price: string }) {
   return <>{before}<b>{price}</b>{after}</>;
 }
 
-function PriceList({ rows, locale, each, lang }: { rows: readonly PriceRow[]; locale: string; each: string; lang: string }) {
+function PriceList({ rows, locale, each, forAll, lang }: { rows: readonly PriceRow[]; locale: string; each: string; forAll: string; lang: string }) {
   return (
     <ul className="vr-hinnat">
       {rows.map((r) => (
@@ -157,6 +157,7 @@ function PriceList({ rows, locale, each, lang }: { rows: readonly PriceRow[]; lo
           <span>
             <span lang={lang}>{r.label}</span>
             {r.each !== null && <small>{fill(each, { price: euroText(r.each, locale) })}</small>}
+            {r.forAll && <small>{forAll}</small>}
           </span>
           <b>{euroText(r.cents, locale)}</b>
         </li>
@@ -523,7 +524,7 @@ export default function ExternalBookingPage() {
                   </div>
                   <div className="vr-korttisisus">
                     {booking.prices.length > 0 && (
-                      <div data-external-terms><PriceList rows={booking.prices.slice(0, rowsOver)} locale={htmlLang} each={t.each} lang={booking.priceLang} /></div>
+                      <div data-external-terms><PriceList rows={booking.prices.slice(0, rowsOver)} locale={htmlLang} each={t.each} forAll={t.sameForAll} lang={booking.priceLang} /></div>
                     )}
                     <button ref={openRef} type="button" onClick={openCalendar} data-external-open="card" className="vr-nappi">
                       {t.pickDay}<ArrowRight className="h-[22px] w-[22px] shrink-0" aria-hidden="true" />
@@ -535,7 +536,7 @@ export default function ExternalBookingPage() {
                     {booking.prices.length > rowsOver && (
                       <div className="vr-muut">
                         <h3>{t.morePrices}</h3>
-                        <PriceList rows={booking.prices.slice(rowsOver)} locale={htmlLang} each={t.each} lang={booking.priceLang} />
+                        <PriceList rows={booking.prices.slice(rowsOver)} locale={htmlLang} each={t.each} forAll={t.sameForAll} lang={booking.priceLang} />
                       </div>
                     )}
                   </div>

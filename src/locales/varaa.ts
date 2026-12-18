@@ -40,6 +40,8 @@ export interface VaraaCopy {
   pickDay: string;
   fromOnly: string;
   each: string;
+  /** Under a price that covers both: the company has no separate price for children. */
+  sameForAll: string;
   freeCancel: string;
   payTo: string;
   /** The boxes of facts, each a name and a value. */
@@ -88,6 +90,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     pickDay: "Choose a date",
     fromOnly: "from {price}",
     each: "{price} per person",
+    sameForAll: "Same price for adults and children",
     freeCancel: "Free cancellation up to {n} hours before the start",
     payTo: "You pay when you book, sold by {company}",
     factDuration: "Duration",
@@ -132,6 +135,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     pickDay: "Valitse päivä",
     fromOnly: "alkaen {price}",
     each: "{price} / henkilö",
+    sameForAll: "Sama hinta aikuisille ja lapsille",
     freeCancel: "Peruutus maksutta {n} tuntia ennen lähtöä",
     payTo: "Maksat varatessa, myyjä on {company}",
     factDuration: "Kesto",
@@ -176,6 +180,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     pickDay: "Datum wählen",
     fromOnly: "ab {price}",
     each: "{price} pro Person",
+    sameForAll: "Gleicher Preis für Erwachsene und Kinder",
     freeCancel: "Kostenlose Stornierung bis {n} Stunden vor Beginn",
     payTo: "Sie zahlen bei der Buchung, Verkäufer ist {company}",
     factDuration: "Dauer",
@@ -220,6 +225,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     pickDay: "日付を選ぶ",
     fromOnly: "{price}から",
     each: "1名あたり{price}",
+    sameForAll: "大人も子どもも同額",
     freeCancel: "開始の{n}時間前までキャンセル無料",
     payTo: "お支払いは予約時、販売は{company}",
     factDuration: "所要時間",
@@ -264,6 +270,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     pickDay: "Elegir fecha",
     fromOnly: "desde {price}",
     each: "{price} por persona",
+    sameForAll: "Mismo precio para adultos y niños",
     freeCancel: "Cancelación gratuita hasta {n} horas antes del inicio",
     payTo: "Pagas al reservar, vende {company}",
     factDuration: "Duración",
@@ -308,6 +315,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     pickDay: "Escolher a data",
     fromOnly: "a partir de {price}",
     each: "{price} por pessoa",
+    sameForAll: "Mesmo preço para adultos e crianças",
     freeCancel: "Cancelamento grátis até {n} horas antes do início",
     payTo: "Você paga ao reservar, venda de {company}",
     factDuration: "Duração",
@@ -352,6 +360,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     pickDay: "选择日期",
     fromOnly: "{price} 起",
     each: "每人 {price}",
+    sameForAll: "成人与儿童同价",
     freeCancel: "开始前{n}小时可免费取消",
     payTo: "预订时付款，由{company}销售",
     factDuration: "时长",
@@ -396,6 +405,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     pickDay: "날짜 선택",
     fromOnly: "{price}부터",
     each: "1인 {price}",
+    sameForAll: "성인과 어린이 요금 동일",
     freeCancel: "시작 {n}시간 전까지 무료 취소",
     payTo: "예약할 때 결제, 판매자는 {company}",
     factDuration: "소요 시간",
@@ -440,6 +450,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     pickDay: "Choisir une date",
     fromOnly: "à partir de {price}",
     each: "{price} par personne",
+    sameForAll: "Même prix pour adultes et enfants",
     freeCancel: "Annulation gratuite jusqu’à {n} heures avant le départ",
     payTo: "Vous payez à la réservation, vendu par {company}",
     factDuration: "Durée",
@@ -484,6 +495,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     pickDay: "Scegli la data",
     fromOnly: "da {price}",
     each: "{price} a persona",
+    sameForAll: "Stesso prezzo per adulti e bambini",
     freeCancel: "Cancellazione gratuita fino a {n} ore prima dell’inizio",
     payTo: "Paghi quando prenoti, vende {company}",
     factDuration: "Durata",
@@ -528,6 +540,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     pickDay: "Kies een datum",
     fromOnly: "vanaf {price}",
     each: "{price} per persoon",
+    sameForAll: "Zelfde prijs voor volwassenen en kinderen",
     freeCancel: "Gratis annuleren tot {n} uur voor aanvang",
     payTo: "U betaalt bij het boeken, verkoper is {company}",
     factDuration: "Duur",
@@ -572,6 +585,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     pickDay: "Välj datum",
     fromOnly: "från {price}",
     each: "{price} per person",
+    sameForAll: "Samma pris för vuxna och barn",
     freeCancel: "Fri avbokning fram till {n} timmar före start",
     payTo: "Du betalar när du bokar, säljare är {company}",
     factDuration: "Längd",

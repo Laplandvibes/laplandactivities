@@ -410,3 +410,12 @@ test('FareHarbor: the page policy lets its frame on the booking page only, and n
   const outside = headers.replace(/# >>> LV-ULKOINEN-VARAUS[\s\S]*?# <<< LV-ULKOINEN-VARAUS/, '');
   assert.doesNotMatch(outside, /fareharbor/i);
 });
+
+test('sama hinta aikuisille ja lapsille sanotaan vain, kun rivi on yhdelle, ikäraja on alle 18 eikä lapsilla ole omaa hintaa', () => {
+  const { samePriceForAll } = lib;
+  const sled = [{ label: 'Sinkkukelkka yhdelle (18+)' }, { label: 'Tuplakelkka kahdelle yhteensä (18+)' }, { label: 'Rekikuljetus (8+)' }];
+  assert.deepEqual(sled.map((r) => samePriceForAll(r.label, sled)), [false, false, true]);
+  const kids = [{ label: 'Osallistuja (8+)' }, { label: 'Lapsi 4–12 v' }];
+  assert.equal(samePriceForAll(kids[0].label, kids), false);
+  assert.equal(samePriceForAll('Osallistuja', [{ label: 'Osallistuja' }]), false);
+});
