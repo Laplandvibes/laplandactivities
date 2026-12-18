@@ -1495,7 +1495,7 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
 
       {/* ═══ BAND A: BLUE, Network badge, Logo + socials, full site network ═══ */}
       <div style={{ background: BLUE }}>
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+        <div className="mx-auto px-4 sm:px-6 py-8 sm:py-10" style={{ maxWidth: 1328 }}>
 
           {/* Finnish Lapland Network badge */}
           <div className="flex items-center gap-3 mb-6 sm:mb-7">
@@ -1643,7 +1643,7 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
 
       {/* ═══ BAND B: WHITE, Pillar pills, About, contact CTAs, copyright + legal ═══ */}
       <div style={{ background: WHITE }}>
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+        <div className="mx-auto px-4 sm:px-6 py-10" style={{ maxWidth: 1328 }}>
 
           {/* Travel Guide pillar pills */}
           <div className="mb-8">

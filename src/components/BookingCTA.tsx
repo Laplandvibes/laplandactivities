@@ -5,6 +5,9 @@ import Kuvalaatta, { LAATTA } from './Kuvalaatta';
 import { useLang, type Lang } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
 import { sido } from '../shared/ruutu';
+import { KUMPPANILINKKI } from '../i18n/kumppanilinkki';
+
+const PIENI = 'mt-2 text-center text-[14px] leading-snug text-[#475569]';
 
 /**
  * BookingCTA — "Tours picked? Next, a bed and a car".
@@ -333,6 +336,7 @@ export default function BookingCTA({
             <AffiliateCTA partner="hotels" sid={`bookcta_hotels_${tag}`} destination={hotelsQuery} className="lvy-nappi mt-auto w-full">
               {c.compareHotels}
             </AffiliateCTA>
+            <p className={PIENI}>{KUMPPANILINKKI[lang]}</p>
           </Paneeli>
 
           <Paneeli otsikko={c.rentCar} teksti={c.rentCarDesc}>
@@ -364,10 +368,10 @@ export default function BookingCTA({
             <AffiliateCTA partner="discovercars" sid={`bookcta_cars_${tag}`} destination={pickupIata} className="lvy-nappi mt-auto w-full">
               {c.findBestPrice}
             </AffiliateCTA>
+            <p className={PIENI}>{KUMPPANILINKKI[lang]}</p>
           </Paneeli>
         </div>
 
-        <p className="mx-auto mt-5 max-w-2xl text-left text-[14px] leading-relaxed text-snow/90 lg:text-center">{c.disclaimer}</p>
       </div>
     </section>
   );
@@ -376,7 +380,7 @@ export default function BookingCTA({
 /** Majoitus ja auto ovat samanlaiset: otsikko, kolme kuvakorttia ja yksi pinkki nappi alareunassa. */
 function Paneeli({ otsikko, teksti, children }: { otsikko: string; teksti: string; children: ReactNode }) {
   return (
-    <div className="flex flex-col rounded-[26px] border-[1.5px] border-[#9DB4D2] bg-white p-3.5 pb-4 text-[#0F172A] shadow-[0_2px_6px_rgb(0_47_108/0.08),0_34px_60px_-34px_rgb(0_47_108/0.55)] sm:p-6 [&>a:last-child]:mt-auto">
+    <div className="flex flex-col rounded-[26px] border-[1.5px] border-[#9DB4D2] bg-white p-3.5 pb-4 text-[#0F172A] shadow-[0_2px_6px_rgb(0_47_108/0.08),0_34px_60px_-34px_rgb(0_47_108/0.55)] sm:p-6">
       <h3 className="px-1 font-heading text-2xl leading-tight sm:px-0 sm:text-[28px]">{otsikko}</h3>
       <p className="mb-4 mt-1.5 text-base leading-relaxed text-pretty max-sm:hidden">{teksti}</p>
       <div className="h-3 sm:hidden" />

@@ -42,7 +42,7 @@ export default function Hero({ omiaRetkia = false }: {
         </div>
       </div>
 
-      <div className="relative z-10 mx-auto w-full max-w-7xl px-4 pb-8 pt-6 sm:px-6 sm:pb-10 lg:py-16">
+      <div className="relative z-10 mx-auto w-full max-w-[83rem] px-4 pb-8 pt-6 sm:px-6 sm:pb-10 lg:py-16">
         <div className="mx-auto max-w-2xl text-center lg:mx-0 lg:max-w-[23.5rem] lg:text-left xl:max-w-[31rem]">
         <Erotinrivi pino className="mb-4 font-body text-[14px] font-semibold text-[#002F6C] lg:mb-5" osat={erotinOsat(c.eyebrow)} />
 

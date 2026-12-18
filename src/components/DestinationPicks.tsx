@@ -4,6 +4,7 @@ import type { GygPick, GygLocale } from '../shared/gyg/picks';
 import { picksForDestination, PICKS_CHECKED } from '../data/destinationPicks';
 import { useLang, useHtmlLang } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
+import { KUMPPANILINKKI } from '../i18n/kumppanilinkki';
 import { trackAffiliateClick } from '../lib/analytics';
 
 /**
@@ -95,14 +96,11 @@ export default function DestinationPicks({ slug, place }: { slug: string; place:
                 <span className="mt-auto pt-4 inline-flex self-start items-center gap-1.5 text-vibe-pink text-sm font-semibold">
                   {c.cta} <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
                 </span>
+                <span className="mt-1 text-[14px] text-[#475569]">{KUMPPANILINKKI[lang]}</span>
               </a>
             );
           })}
         </div>
-
-        <p className="text-snow/45 text-xs mt-4">
-          {c.disclosure}
-        </p>
       </div>
     </section>
   );
