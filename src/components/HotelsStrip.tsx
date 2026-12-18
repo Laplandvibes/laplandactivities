@@ -1,14 +1,10 @@
-import { Hotel, ArrowRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { Erotinrivi } from '../shared/Erotin';
 
-/** Oma valokuvamme: jarven rannan hirsimokki, Kemijarvi 7/2026 (© LaPeso Oy).
- *  Kuvakuitti: src/data/photoCredits.ts. Kayttosaanto: ks. Lomarengas-kortti alla. */
-const LOMARENGAS_PHOTO = '/images/hotels/log-cabin-lakeside.webp';
-import { respImg } from '../lib/respImg';
+/** Oikeita mökkejä Rovaniemeltä (Pexels, data/photoCredits.ts). Ennen kuvassa oli asuntoauto eikä yhtään mökkiä (Sivustovahti 18.12.2026). */
+const LOMARENGAS_PHOTO = '/images/hotels/winter-cabins-forest.webp';
 import AffiliateCTA from './AffiliateCTA';
-import SmartImage from './SmartImage';
-import PhotoCredit from './PhotoCredit';
-import { HERO, MKT } from '../data/images';
+import Kuvalaatta, { LAATTA } from './Kuvalaatta';
 import { useLang } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
 
@@ -34,7 +30,7 @@ import { COPY } from '../locales/copy';
  */
 const META: {
   /** Kumppanin (Sembo) oma kuva siitä hotellista, johon kortti vie — tyhjä = tekstikortti ilman valokuvaa. */
-  src: string; fallback: string; sid: string; query: string; accent: string;
+  src: string; sid: string; query: string;
   trip?: [string, string]; sembo?: [string, string];
   partner?: 'lomarengas'; destFi?: string; label?: string;
   /** Hotellin nimi, joka näytetään kumppanin nimen perässä (Sembo · Levi Hotel Spa). */
@@ -43,17 +39,17 @@ const META: {
   // 19.9.2026: jokainen Sembo-kortti vie NIMETTYYN hotelliin ja näyttää sen oman kuvan (Vesan
   // kuvalupa 10.9., sama kuin hoteldeals/wellness; kuitit public/images/sembo/KUITIT.json).
   // Id-parit hoteldealsin propertyBooking.ts:stä (mitattu livenä 11.9.).
-  { src: '/images/sembo/levinIglut.webp', fallback: MKT.igluCouple, sid: 'hotels_strip_glass_igloo', query: 'Golden Crown Levin Iglut, Levi, Finland', accent: 'vibe-pink',
+  { src: '/images/sembo/levinIglut-1.webp', sid: 'hotels_strip_glass_igloo', query: 'Golden Crown Levin Iglut, Levi, Finland',
     trip: ['38182', '9528161'], sembo: ['2512109', '360006'], hotel: 'Golden Crown Levin Iglut' },
   // 19.11.2026: /en/cottages/lapland ja /mokit/lappi olivat 404 (Lomarenkaan polut uusittu);
   // nykyiset Lappi-haut mitattu 200 + canonical.
-  { src: '', fallback: '', sid: 'hotels_strip_log_cabin', query: 'https://www.lomarengas.fi/en/cottage-search/lappi', accent: 'aurora-green',
+  { src: '', sid: 'hotels_strip_log_cabin', query: 'https://www.lomarengas.fi/en/cottage-search/lappi',
     partner: 'lomarengas', destFi: 'https://www.lomarengas.fi/mokkihaku/lappi', label: 'Lomarengas' },
-  { src: '/images/sembo/leviHotelSpa.webp', fallback: HERO.snowyForest, sid: 'hotels_strip_fell_resort', query: 'Levi Hotel Spa, Levi, Finland', accent: 'arctic-cyan',
+  { src: '/images/sembo/leviHotelSpa.webp', sid: 'hotels_strip_fell_resort', query: 'Levi Hotel Spa, Levi, Finland',
     trip: ['38182', '2164910'], sembo: ['24638', '360006'], hotel: 'Levi Hotel Spa' },
-  { src: '/images/sembo/arcticTreeHouse.webp', fallback: HERO.huskyAurora, sid: 'hotels_strip_boutique', query: 'Arctic TreeHouse Hotel, Rovaniemi, Finland', accent: 'vibe-pink',
+  { src: '/images/sembo/arcticTreeHouse.webp', sid: 'hotels_strip_boutique', query: 'Arctic TreeHouse Hotel, Rovaniemi, Finland',
     trip: ['1794', '10035619'], sembo: ['922953', '360732'], hotel: 'Arctic TreeHouse Hotel' },
-  { src: '/images/sembo/kakslauttanen.webp', fallback: MKT.igluCouple, sid: 'hotels_strip_smoke_sauna', query: 'Kakslauttanen Arctic Resort, Saariselkä, Finland', accent: 'aurora-green',
+  { src: '/images/sembo/kakslauttanen.webp', sid: 'hotels_strip_smoke_sauna', query: 'Kakslauttanen Arctic Resort, Saariselkä, Finland',
     trip: ['56309', '8669535'], sembo: ['1679682', '360014'], hotel: 'Kakslauttanen Arctic Resort' },
 ];
 
@@ -65,127 +61,51 @@ export default function HotelsStrip() {
   const partnerLabel = ['fi', 'sv', 'de', 'en'].includes(lang) ? 'Sembo' : 'Trip.com';
 
   return (
-    <section className="py-16 sm:py-24 px-4 sm:px-6 bg-deep-night border-t border-white/5">
-      <div className="max-w-7xl mx-auto">
-        <div className="flex flex-col items-center text-center gap-4 mb-10 lg:flex-row lg:items-end lg:justify-between lg:text-left">
+    <section className="border-t border-white/5 bg-deep-night px-4 py-16 sm:px-6 sm:py-20">
+      <div className="mx-auto max-w-7xl">
+        <div className="mb-8 flex flex-col items-center gap-4 text-center lg:flex-row lg:items-end lg:justify-between lg:text-left">
           <div>
             <p className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase">{c.kicker}</p>
-            <h2 className="font-heading text-4xl sm:text-5xl text-snow tracking-wide mt-1 leading-tight">
-              {c.h2}
-            </h2>
-            <p className="text-snow/65 mt-3 max-w-xl mx-auto lg:mx-0 text-sm sm:text-base max-lg:text-left">
-              {c.lead}
-            </p>
+            <h2 className="mt-1 font-heading text-4xl leading-tight text-snow sm:text-5xl">{c.h2}</h2>
+            <p className="mt-3 max-w-xl text-left text-base text-snow/90 max-lg:mx-auto">{c.lead}</p>
           </div>
-          <AffiliateCTA
-            partner="hotels"
-            sid="hotels_strip_browse_all"
-            destination="Lapland, Finland"
-            className="self-center lg:self-auto inline-flex items-center gap-2 whitespace-nowrap bg-[#DB2777] hover:bg-[#BE185D] text-white px-6 py-3 rounded-full text-sm font-semibold transition-all shadow-lg shadow-vibe-pink/25"
-          >
-            <Hotel className="w-4 h-4" />
+          <AffiliateCTA partner="hotels" sid="hotels_strip_browse_all" destination="Lapland, Finland" className="lvy-nappi">
             {c.compareCta}
           </AffiliateCTA>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:max-lg:[&>*:last-child:nth-child(odd)]:col-span-2 sm:max-lg:[&>*:last-child:nth-child(odd)]:aspect-[2/1]">
+        {/* Vaaleat kuvakortit (18.12.2026): ennen teksti oli kuvan päällä tumman harson alla, ja sivulla oli viisi pinkkiä nappia lisää.
+            Kuva on siitä hotellista, johon kortti vie, ja hotellin nimi lukee kortissa. Kaupunkihotelli-kortti on pois, koska sen kohde
+            (Arctic TreeHouse) on metsässä eikä keskustassa. */}
+        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {c.lodging.map((l, idx) => {
             const m = META[idx] ?? META[0];
+            if (m.sid === 'hotels_strip_boutique') return null;
             const propParams = {
               ...(m.trip ? { trip_city: m.trip[0], trip_hotel: m.trip[1] } : {}),
               ...(m.sembo ? { sembo_hotel: m.sembo[0], sembo_poly: m.sembo[1] } : {}),
             };
             return (
-              <AffiliateCTA
-                key={m.sid}
-                partner={m.partner ?? 'hotels'}
-                sid={m.sid}
-                destination={m.partner === 'lomarengas' && lang === 'fi' ? m.destFi : m.query}
-                query={Object.keys(propParams).length ? propParams : undefined}
-                className={`group relative rounded-2xl overflow-hidden border border-white/10 hover:border-vibe-pink/40 hover:shadow-2xl hover:shadow-vibe-pink/10 transition-all aspect-[4/3] ${idx === 0 ? 'lg:col-span-2 lg:row-span-2 lg:aspect-auto lg:min-h-[480px]' : idx === 4 && c.lodging.length === 5 ? 'lg:col-span-2 lg:aspect-auto' : ''}`}
-              >
-                {m.src ? (
-                  <SmartImage
-                    src={m.src}
-                    {...respImg(m.src, 'card')}
-                    fallback={m.fallback}
-                    alt={m.hotel ? `${m.hotel} — ${l.name}` : l.name}
-                    loading="lazy"
-                    className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                ) : (
-                  /* LOMARENGAS — oma valokuvamme taustalle, kumppanin logo oikeaan ylakulmaan.
-                     Vesa 20.9.2026: *"miksi tuosta lomarenkaan mainoksesta et saa hienoa, logo oikea
-                     ylakulma ja kuva taustalle?"*
-
-                     🔴 Miksi tassa EI ole kumppanin omaa kuvaa: Lomarengas ei ole toimittanut
-                     kuvatiedostoja, ja se on pyydettava heilta. Siihen asti kuva on MEIDAN OMA
-                     valokuvamme (Kemijarvi 7/2026, © LaPeso Oy) ja se on merkitty kuvakuittiin
-                     nakyvasti — kortti ei siis vaita kuvan olevan Lomarenkaan mokki.
-                     Sen verran §24 sallii ja vaatii: kortti ei lupaa yhta nimettya kohdetta vaan
-                     mokkiluokan, ja kuva on oma aito Lapin kuva, ei yleinen stock muualta.
-                     🔴 Ala vaihda tahan generoitua kuvaa eika toisen yrityksen mokkia. */
-                  <div className="absolute inset-0" aria-hidden="true">
-                    <img
-                      src={LOMARENGAS_PHOTO}
-                      {...respImg(LOMARENGAS_PHOTO, 'card')}
-                      alt=""
-                      loading="lazy"
-                      decoding="async"
-                      className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                    />
-                    {/* Logo oikeaan ylakulmaan valkoiselle laatalle: Lomarenkaan sanamerkki on
-                        sininen eika erotu tummalta pohjalta (logopolariteettisaanto). */}
-                    <span className="absolute top-4 right-4 sm:top-5 sm:right-5 inline-flex rounded-xl bg-white px-3.5 py-2.5 shadow-[0_18px_40px_-20px_rgba(0,0,0,0.85)]">
-                      <img src="/images/partners/lomarengas.png" alt="" width={472} height={150} loading="lazy" decoding="async" className="h-6 sm:h-7 w-auto" />
+              <li key={m.sid}>
+                <AffiliateCTA
+                  partner={m.partner ?? 'hotels'}
+                  sid={m.sid}
+                  destination={m.partner === 'lomarengas' && lang === 'fi' ? m.destFi : m.query}
+                  query={Object.keys(propParams).length ? propParams : undefined}
+                  className={`${LAATTA} flex-col`}
+                >
+                  <Kuvalaatta kuva={m.src || LOMARENGAS_PHOTO} alt={m.hotel ?? ''} nimi={l.name}>
+                    <p className="mt-0.5 text-[15px] font-semibold leading-snug text-[#002F6C]" translate="no">{m.hotel ?? m.label}</p>
+                    <p className="mt-1.5 text-base leading-snug text-pretty">{l.blurb}</p>
+                    <span className="mt-auto inline-flex items-center gap-1.5 pt-3 text-base font-semibold text-[#BE185D] group-hover:underline">
+                      <Erotinrivi as="span" osat={[c.comparePrices, m.label ? null : partnerLabel]} /> <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
                     </span>
-                  </div>
-                )}
-                {/* Vesa 19.9.: "tekstit ei erotu". Kirkas kuva (revontulet, valaistu hotelli) söi
-                    vanhan scrimin — pohja tummennettu ja musteet saavat varjon. */}
-                {/* SCRIM KAHDESSA OSASSA — tama on kolmas versio, ja kaksi edellista olivat
-                    kumpikin yhta liikaa johonkin suuntaan:
-                      19.9. "tekstit ei erotu"  → tummensin KOKO kortin 45 %:iin asti
-                      20.9. "onko overlayta liikaa" → kevensin KOKO kortin
-                      20.9. "teksti ei oikein erotu" → kevennys osui myos tekstiin
-                    Teksti istuu kortin ALAREUNASSA. Siksi tummennus kuuluu sinne eika muualle:
-                    kuva saa jaada kirkkaaksi ylaosassa, ja muste saa taakseen sen mita se
-                    tarvitsee. Yksi tasainen peite ei voi palvella molempia. */}
-                {/* (a) hyvin kevyt koko kortille: ottaa karjen pois eika peita mitaan */}
-                <div className="absolute inset-0 bg-deep-night/12" />
-                {/* (b) tekstilohkon oma tausta (lv-scrim-text): kulkee tekstin korkeuden mukana,
-                    joten kapealla kortilla, jossa teksti vie yli puolet kortista, ylärivitkin
-                    ovat tummalla. Kortin korkeuteen sidottu kaista ei tee sitä. */}
-                {m.src && <PhotoCredit src={m.src} />}
-                <div className="absolute bottom-0 left-0 right-0 p-5 sm:p-6 pt-14 sm:pt-14 lv-scrim-text">
-                  {/* YLARIVI = KOHTEEN NIMI, ei varauskanavan nimi.
-                      🔴 Tassa luki aiemmin "TRIP.COM · Golden Crown Levin Iglut", ja samassa
-                      kortissa kuvakuitti sanoi "Sembo". Vesa 20.9.: *"miksi täällä lukee
-                      tripo.com ja kuvat kuitenkin sembo?"* Molemmat olivat totta, mutta yhdessa
-                      ne vain sekoittavat: varauskanava vaihtuu kielen mukaan (fi → Sembo,
-                      muut → Trip.com), kun taas kuvatiedosto on Sembon kaikilla kielilla.
-                      Kortin ylarivin tehtava on kertoa MIKA KOHDE kuvassa on. Varauskanava
-                      sanotaan CTA-rivilla, jossa se on lupaus siita mihin klikkaus vie.
-                      🔴 Valkoisena, ei korostusvarilla: 10 px korostusvari valokuvan paalla on
-                      verkoston mitattu heikoin tekstityyppi (skiresorts 14.9.). */}
-                  {m.src && m.hotel && (
-                    <p className="text-snow/90 text-[11px] font-semibold tracking-[0.18em] uppercase mb-1.5 drop-shadow-[0_2px_8px_rgba(0,0,0,0.95)]">{m.hotel}</p>
-                  )}
-                  <h3 className={`font-heading text-snow tracking-wide leading-tight group-hover:text-vibe-pink transition-colors drop-shadow-[0_2px_12px_rgba(0,0,0,0.95)] ${idx === 0 ? 'text-3xl sm:text-4xl' : 'text-2xl'}`}>
-                    {l.name}
-                  </h3>
-                  <p className="text-snow/85 text-sm leading-relaxed mt-2 mb-4 max-w-md drop-shadow-[0_2px_10px_rgba(0,0,0,0.95)]">{l.blurb}</p>
-                  {/* Varauskanava tassa, ei ylarivilla: nain lukija tietaa ENNEN klikkausta
-                      mihin han menee, eika se sekoitu kuvakuittiin. Kumppanin nimi on
-                      erisnimi, joten se ei tarvitse kaannosta 12 kielelle. */}
-                  <span className="inline-flex items-center gap-1.5 rounded-full bg-[#DB2777] group-hover:bg-[#BE185D] text-white text-sm font-semibold px-4 py-2 shadow-lg shadow-black/30 transition-colors">
-                    <Erotinrivi as="span" osat={[c.comparePrices, m.label ? null : partnerLabel]} /> <ArrowRight className="w-4 h-4 shrink-0" />
-                  </span>
-                </div>
-              </AffiliateCTA>
+                  </Kuvalaatta>
+                </AffiliateCTA>
+              </li>
             );
           })}
-        </div>
+        </ul>
       </div>
     </section>
   );

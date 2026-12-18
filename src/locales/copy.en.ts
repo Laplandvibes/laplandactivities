@@ -306,7 +306,7 @@ const en: SectionCopy = {
       "I check each tour's season, duration and what's included on the provider's or GetYourGuide's page before I add it here.",
     ],
     earnH2: "How I make money",
-    earnBody: "When you book through my link on GetYourGuide, Sembo, Trip.com or DiscoverCars, I earn a commission. You pay the same price as on the partner's own site. Companies can also buy advertising space, and ads are labelled. Commission doesn't decide the order of the tours.",
+    earnBody: "When you book through my link on GetYourGuide, Sembo, Lomarengas, Trip.com or DiscoverCars, I earn a commission. You pay the same price as on the partner's own site. Companies can also buy advertising space, and ads are labelled. Commission doesn't decide the order of the tours.",
     earnLocal: "When you book a local company's tour through my site, the company pays me a commission.",
     notH2: "What I don't do",
     notItems: [

@@ -567,7 +567,7 @@ const fi: SectionCopy = {
       "Tarkistan jokaisen retken kauden, keston ja sisällön järjestäjän tai GetYourGuiden sivulta, ennen kuin lisään sen tänne.",
     ],
     earnH2: "Mistä saan rahaa",
-    earnBody: "Kun varaat linkkini kautta GetYourGuidesta, Sembosta, Trip.comista tai DiscoverCarsista, saan palkkion. Hinta on sinulle sama kuin kumppanin omalla sivulla. Yritys voi myös ostaa mainospaikan, ja mainokset on merkitty. Palkkio ei määrää retkien järjestystä.",
+    earnBody: "Kun varaat linkkini kautta GetYourGuidesta, Sembosta, Lomarenkaalta, Trip.comista tai DiscoverCarsista, saan palkkion. Hinta on sinulle sama kuin kumppanin omalla sivulla. Yritys voi myös ostaa mainospaikan, ja mainokset on merkitty. Palkkio ei määrää retkien järjestystä.",
     earnLocal: "Kun varaat paikallisen yrityksen retken sivustoni kautta, yritys maksaa minulle palkkion.",
     notH2: "Mitä en tee",
     notItems: [

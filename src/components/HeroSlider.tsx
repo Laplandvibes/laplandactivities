@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react';
 import { respImg } from '../lib/respImg';
 import SmartImage from './SmartImage';
 import { HERO, focalFor } from '../data/images';
@@ -15,20 +16,22 @@ interface Slide {
   src: string;
   alt: string;
   fallback: string;
+  /** Kuvan kohdistus isolla näytöllä, jossa kuva alkaa tekstin vierestä ja sen vasen reuna häivytetään. */
+  iso: string;
 }
 
 const S = {
   // 23.9.2026: syksyn ensimmainen ruutu oli heinakuun vihrea Rukan gondoli, jonka alt-teksti
   // sanoi "summer forest" — syyskuussa. Ruska on Hetta-Pallas-reitilta (Commons, CC BY-SA 4.0).
-  ruska:     { src: '/images/heroes/slider-08-ruska-hetta-pallas.webp', alt: 'Autumn ruska colours on the Hetta–Pallas hiking trail, Enontekiö', fallback: HERO.snowyForest },
-  ruka:      { src: '/images/heroes/slider-03-summer-hike.webp', alt: 'Ruka gondola lift above the summer forest and lakes, Kuusamo', fallback: HERO.snowyForest },
+  ruska:     { src: '/images/heroes/slider-08-ruska-hetta-pallas.webp', alt: 'Autumn ruska colours on the Hetta–Pallas hiking trail, Enontekiö', fallback: HERO.snowyForest, iso: '60% 50%' },
+  ruka:      { src: '/images/heroes/slider-03-summer-hike.webp', alt: 'Ruka gondola lift above the summer forest and lakes, Kuusamo', fallback: HERO.snowyForest, iso: '60% 45%' },
   // 26.9.2026: kesän ja talven ENSIMMÄINEN ruutu on sivuston jakokortin lähde (harvest_heroes.mjs
   // ottaa etusivun ensimmäisen kuvan heinä- ja tammikuun kellolla). Kortti on muunnelma, joten sen
   // lähde ei saa olla CC BY-SA (lv_permanent_rules §34.2): kajakki ja Saijan huskyt ovat BY-SA.
   // Vaellus = Ninara CC BY 2.0, huskyt = Pexels 60050 (paikaton, alt ei väitä paikkaa). Kesä alkaa yhä
   // aktiviteetilla (Vesa 19.9.). Pexels 2531014 hylättiin: sama kuva on laplandchristmasin herona.
-  hike:      { src: '/images/heroes/slider-09-hike-saana.webp', alt: 'Hiker descending the Saana fell trail at Kilpisjärvi, Enontekiö, in June', fallback: HERO.snowyForest },
-  huskyTeam: { src: '/images/heroes/slider-10-husky-team.webp', alt: 'Four sled huskies in harness running along a snowy forest trail', fallback: HERO.huskyAurora },
+  hike:      { src: '/images/heroes/slider-09-hike-saana.webp', alt: 'Hiker descending the Saana fell trail at Kilpisjärvi, Enontekiö, in June', fallback: HERO.snowyForest, iso: '70% 50%' },
+  huskyTeam: { src: '/images/heroes/slider-10-husky-team.webp', alt: 'Four sled huskies in harness running along a snowy forest trail', fallback: HERO.huskyAurora, iso: '100% 45%' },
 };
 
 // Kuvien altit sivun kielellä (gate:a11y-nimet 24.10.2026); englanti on avain ja oletus.
@@ -103,8 +106,8 @@ export default function HeroSlider() {
         loading="eager"
         decoding="async"
         fetchPriority="high"
-        style={{ objectPosition: focalFor(s.src) }}
-        className="absolute inset-0 h-full w-full object-cover"
+        style={{ '--kohta': focalFor(s.src), '--kohta-iso': s.iso } as CSSProperties}
+        className="absolute inset-0 h-full w-full object-cover [object-position:var(--kohta)] lg:[object-position:var(--kohta-iso)]"
       />
       <PhotoCredit src={s.src} />
     </>

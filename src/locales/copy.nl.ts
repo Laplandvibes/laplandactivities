@@ -485,7 +485,7 @@ const nl: SectionCopy = {
       "Ik controleer van elke tour het seizoen, de duur en de inhoud op de pagina van de organisator of van GetYourGuide voordat ik die hier plaats.",
     ],
     earnH2: "Waar ik aan verdien",
-    earnBody: "Als u via mijn link boekt bij GetYourGuide, Sembo, Trip.com of DiscoverCars, krijg ik commissie. U betaalt dezelfde prijs als op de eigen site van de partner. Een bedrijf kan ook advertentieruimte kopen, en advertenties zijn als zodanig gemarkeerd. De commissie bepaalt niet de volgorde van de tours.",
+    earnBody: "Als u via mijn link boekt bij GetYourGuide, Sembo, Lomarengas, Trip.com of DiscoverCars, krijg ik commissie. U betaalt dezelfde prijs als op de eigen site van de partner. Een bedrijf kan ook advertentieruimte kopen, en advertenties zijn als zodanig gemarkeerd. De commissie bepaalt niet de volgorde van de tours.",
     earnLocal: "Als u via mijn site de tour van een lokaal bedrijf boekt, betaalt dat bedrijf mij commissie.",
     notH2: "Wat ik niet doe",
     notItems: [

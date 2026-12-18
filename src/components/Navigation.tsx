@@ -27,9 +27,20 @@ const HOME_LABEL: Record<string, string> = {
   ja: 'LaplandActivities ホーム', ko: 'LaplandActivities 홈', 'zh-CN': 'LaplandActivities 首页',
 };
 
+/**
+ * Valkoinen yläpalkki. Vesa hyväksyi mallin 18.12.2026 ("kyllä"): valkoinen pohja, sininen viiva alla, tummansininen teksti, nykyinen
+ * sivu lihavoituna ja pinkki viiva sen alla. Malli korjaukset-20261218/alasivut/ylapalkki-ja-alaosa-ehdotus.jpg, sama kuin hubissa.
+ * Nykyinen sivu tunnistetaan myös, kun osoite päättyy kauttaviivaan (SAANNOT.md kohta 60).
+ */
+const LINKKI = 'relative inline-flex min-h-11 items-center gap-1 whitespace-nowrap text-sm transition-colors xl:text-[15px]';
+const NYT = `${LINKKI} font-extrabold text-[#002F6C] before:absolute before:inset-x-0 before:bottom-1 before:h-[3px] before:rounded-full before:bg-[#DB2777]`;
+const MUU = `${LINKKI} font-semibold text-[#1E3557] hover:text-[#002F6C]`;
+const VALIKKO = 'absolute left-0 top-full mt-3 max-h-[calc(100vh-6rem)] w-72 overflow-y-auto rounded-2xl border border-[#B9CCE4] bg-white p-2 shadow-[0_30px_70px_-24px_rgb(0_47_108/0.5)]';
+const RIVI = 'block rounded-lg px-3 py-2 text-[15px] font-semibold text-[#0F172A] hover:bg-[#E4EDF8]';
+const KAIKKI = 'block rounded-lg px-3 py-2 text-[15px] font-bold text-[#BE185D] hover:bg-[#FDF2F8]';
+
 export default function Navigation() {
   const [open, setOpen] = useState(false);
-  const [scrolled, setScrolled] = useState(false);
   const [drop, setDrop] = useState<null | 'destinations' | 'categories'>(null);
   const dropRef = useRef<HTMLDivElement | null>(null);
   const { pathname } = useLocation();
@@ -41,13 +52,6 @@ export default function Navigation() {
   const ariaToggleMenu = pick(lang,
     'Toggle menu', 'Avaa/sulje valikko', 'Menü umschalten', 'メニューを開閉する', 'Alternar menú',
     'Alternar menu', '切换菜单', '메뉴 열기/닫기', 'Basculer le menu', 'Apri/chiudi menu', 'Menu wisselen', 'Öppna/stäng menyn');
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 24);
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
-  }, []);
 
   useEffect(() => { setOpen(false); setDrop(null); }, [pathname]);
 
@@ -66,30 +70,19 @@ export default function Navigation() {
     };
   }, [drop]);
 
-
-
-
-  const LangDropdown = () => (
-    <div className="relative">
-      <LanguageSwitcher tone={'dark'} />
-    </div>
-  );
+  const nyt = { home: samePath(pathname, to('/')), destinations: pathname.includes('/destinations'), categories: pathname.includes('/categories'), fishing: samePath(pathname, to('/fishing')), about: samePath(pathname, to('/about')) };
+  const linkki = (k: keyof typeof nyt) => ({ className: nyt[k] ? NYT : MUU, 'aria-current': nyt[k] ? ('page' as const) : undefined });
+  const puhelin = (k: keyof typeof nyt) => `flex min-h-12 items-center border-b border-[#D5E0EE] text-base ${nyt[k] ? 'font-extrabold text-[#002F6C]' : 'font-semibold text-[#0F172A]'}`;
 
   return (
     // 🔴 20.9.2026: juurielementti <nav> → <header>. Verkoston uusi navi-portti etsii
     // sivun ylätunnisteen <header>-maamerkistä (hubin merkintätapa) eikä löytänyt sitä
     // täältä: 36 löydöstä, 12 kieltä × 3 leveyttä, kaikki "<header> puuttuu".
     // <header> on oikea maamerkki sivun ylätunnisteelle; linkkirivi sen sisällä on <nav>.
-    <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all border-b ${
-        scrolled
-          ? 'bg-deep-night/95 backdrop-blur-md border-white/10 shadow-lg'
-          : 'bg-deep-night/95 backdrop-blur-md border-white/10'
-      }`}
-    >
+    <header className="fixed inset-x-0 top-0 z-50 bg-white text-[#0F172A] shadow-[0_14px_30px_-22px_rgb(0_47_108/0.55)] after:absolute after:inset-x-0 after:-bottom-[3px] after:h-[3px] after:bg-[#002F6C]">
       <div className="lv-navrivi max-w-screen-2xl mx-auto px-4 sm:px-6 xl:px-8 h-16 flex items-center justify-between">
         <div className="lv-navvasen flex items-center gap-3 sm:gap-5 shrink-0">
-          <EcosystemMenu lang={lang} currentDomain="laplandactivities.fi" />
+          <EcosystemMenu lang={lang} currentDomain="laplandactivities.fi" variant="valko" />
           <div className="lv-wm-paikka">
             <Link to={to('/')} className="flex items-center min-h-11" aria-label={HOME_LABEL[lang] ?? HOME_LABEL.en}>
               {/* 🔴 lg:text-2xl: 1024 px:ssä koko rivi (sanamerkki + 5 linkkiä + kielivalitsin +
@@ -100,7 +93,7 @@ export default function Navigation() {
                     leveys = entisen tekstin leveys, osat perivät entiset värinsä (currentColor). Teksti ruudunlukijalle ja hakukoneelle. */}
                 <svg viewBox={LV_SANAMERKKI_PIENI.viewBox} aria-hidden="true" focusable="false" style={{ width: `${LV_SANAMERKKI_PIENI.leveysEm}em`, height: 'auto', display: 'inline-block', verticalAlign: 'middle', overflow: 'visible' }}>
                   <path className="text-vibe-pink" fill="currentColor" fillRule="evenodd" d={LV_SANAMERKKI_PIENI.d[0]} />
-                  <path className="text-snow" fill="currentColor" fillRule="evenodd" d={LV_SANAMERKKI_PIENI.d[1]} />
+                  <path className="text-[#0F172A]" fill="currentColor" fillRule="evenodd" d={LV_SANAMERKKI_PIENI.d[1]} />
                   <path className="text-vibe-pink" fill="currentColor" fillRule="evenodd" d={LV_SANAMERKKI_PIENI.d[2]} />
                 </svg>
                 <span className="sr-only">#LAPLANDACTIVITIES</span>
@@ -122,7 +115,7 @@ export default function Navigation() {
         <nav aria-label="Main" className="hidden lg:flex items-center gap-2.5 xl:gap-6 ml-4 xl:ml-10" ref={dropRef}>
           <Link
             to={to('/')}
-            className={`inline-flex items-center min-h-11 text-sm font-medium transition-colors ${samePath(pathname, to('/')) ? 'text-snow' : 'text-snow/65 hover:text-snow'}`}
+            {...linkki('home')}
           >
             {c.home}
           </Link>
@@ -134,24 +127,24 @@ export default function Navigation() {
               onClick={() => setDrop(drop === 'destinations' ? null : 'destinations')}
               aria-expanded={drop === 'destinations'}
               aria-haspopup="true"
-              className={`text-sm font-medium transition-colors inline-flex items-center gap-1 ${pathname.includes('/destinations') ? 'text-snow' : 'text-snow/65 hover:text-snow'}`}
+              {...linkki('destinations')}
             >
               {c.destinations} <ChevronDown className={`w-3.5 h-3.5 transition-transform ${drop === 'destinations' ? 'rotate-180' : ''}`} />
             </button>
             {drop === 'destinations' && (
-              <div className="absolute top-full left-0 mt-3 w-64 rounded-2xl border border-white/15 bg-deep-night/95 backdrop-blur-md shadow-2xl shadow-black/50 p-2">
-                <Link to={to('/destinations')} className="block px-3 py-2 rounded-lg text-vibe-pink text-sm font-semibold hover:bg-white/5">{c.allDestinations}</Link>
-                <div className="my-1 border-t border-white/10" />
+              <div className={VALIKKO}>
+                <Link to={to('/destinations')} className={KAIKKI}>{c.allDestinations}</Link>
+                <div className="my-1 border-t border-[#D5E0EE]" />
                 {destinations.map((raw) => {
                   const d = localizeDestination(raw, lang);
                   return (
                   <Link
                     key={d.slug}
                     to={to(`/destinations/${d.slug}`)}
-                    className="block px-3 py-2 rounded-lg hover:bg-white/5 text-sm"
+                    className={RIVI}
                   >
-                    <span className="block font-semibold text-snow">{d.name}</span>
-                    <span className="text-snow/55 text-[11px] leading-snug block">{d.tagline}</span>
+                    {d.name}
+                    <span className="block text-[13px] font-normal leading-snug text-[#334155]">{d.tagline}</span>
                   </Link>
                   );
                 })}
@@ -166,23 +159,22 @@ export default function Navigation() {
               onClick={() => setDrop(drop === 'categories' ? null : 'categories')}
               aria-expanded={drop === 'categories'}
               aria-haspopup="true"
-              className={`text-sm font-medium transition-colors inline-flex items-center gap-1 ${pathname.includes('/categories') ? 'text-snow' : 'text-snow/65 hover:text-snow'}`}
+              {...linkki('categories')}
             >
               {c.categories} <ChevronDown className={`w-3.5 h-3.5 transition-transform ${drop === 'categories' ? 'rotate-180' : ''}`} />
             </button>
             {drop === 'categories' && (
-              <div className="absolute top-full left-0 mt-3 w-64 rounded-2xl border border-white/15 bg-deep-night/95 backdrop-blur-md shadow-2xl shadow-black/50 p-2">
-                <Link to={to('/categories')} className="block px-3 py-2 rounded-lg text-vibe-pink text-sm font-semibold hover:bg-white/5">{c.allCategories}</Link>
-                <div className="my-1 border-t border-white/10" />
+              <div className={VALIKKO}>
+                <Link to={to('/categories')} className={KAIKKI}>{c.allCategories}</Link>
+                <div className="my-1 border-t border-[#D5E0EE]" />
                 {categories.map((raw) => {
                   const cat = localizeCategory(raw, lang);
                   return (
                   <Link
                     key={cat.slug}
                     to={to(`/categories/${cat.slug}`)}
-                    className="flex items-center gap-2 px-3 py-2 rounded-lg text-snow/80 hover:text-snow hover:bg-white/5 text-sm"
+                    className={RIVI}
                   >
-                    <cat.icon className="w-4 h-4 text-vibe-pink" />
                     {cat.name}
                   </Link>
                   );
@@ -193,27 +185,25 @@ export default function Navigation() {
 
           <Link
             to={to('/fishing')}
-            className={`inline-flex items-center min-h-11 text-sm font-medium transition-colors ${samePath(pathname, to('/fishing')) ? 'text-snow' : 'text-snow/65 hover:text-snow'}`}
+            {...linkki('fishing')}
           >
             {c.fishing}
           </Link>
 
           <Link
             to={to('/about')}
-            className={`inline-flex items-center min-h-11 text-sm font-medium transition-colors ${samePath(pathname, to('/about')) ? 'text-snow' : 'text-snow/65 hover:text-snow'}`}
+            {...linkki('about')}
           >
             {c.about}
           </Link>
 
-          <div className="border-l border-snow/15 pl-3">
-            <LangDropdown />
-          </div>
+          <LanguageSwitcher tone="light" />
 
           <AffiliateCTA
             partner="activities"
             sid="nav_browse"
             destination="lappi-suomi-l2652"
-            className="whitespace-nowrap bg-[#DB2777] hover:bg-[#BE185D] text-white px-4 xl:px-5 py-2 rounded-full text-sm font-semibold transition-all shadow-lg shadow-vibe-pink/20"
+            className="whitespace-nowrap rounded-full border-[1.5px] border-[#002F6C] bg-white px-4 py-2 text-sm font-bold text-[#002F6C] transition-colors hover:bg-[#E4EDF8] xl:px-5"
           >
             <span className="xl:hidden">{c.bookCtaShort}</span>
             <span className="hidden xl:inline">{c.bookCta}</span>
@@ -221,12 +211,10 @@ export default function Navigation() {
         </nav>
 
         <div className="lg:hidden flex items-center gap-2">
-          <div className="relative inline-flex items-center">
-            <LanguageSwitcher tone={'dark'} />
-          </div>
+          <LanguageSwitcher tone="light" />
           <button
             onClick={() => setOpen(!open)}
-            className="text-snow/80 hover:text-snow inline-flex items-center justify-center min-h-11 min-w-11"
+            className="inline-flex min-h-11 min-w-11 items-center justify-center text-[#002F6C]"
             aria-label={ariaToggleMenu}
           >
             {open ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -236,19 +224,19 @@ export default function Navigation() {
 
       {/* Mobile menu */}
       {open && (
-        <div className="lg:hidden bg-deep-night border-t border-white/10 px-4 pb-5 max-h-[80vh] overflow-y-auto">
-          <Link to={to('/')} className={`block py-3 text-sm font-medium border-b border-white/5 ${samePath(pathname, to('/')) ? 'text-snow' : 'text-snow/70'}`}>{c.home}</Link>
+        <div className="relative z-10 max-h-[calc(100dvh-4.2rem)] overflow-y-auto border-t border-[#D5E0EE] bg-white px-4 pb-6 pt-1 shadow-[0_34px_40px_-24px_rgb(0_47_108/0.5)] lg:hidden">
+          <Link to={to('/')} className={puhelin('home')}>{c.home}</Link>
 
-          <details className="py-2 border-b border-white/5">
-            <summary className="text-sm font-medium text-snow/70 cursor-pointer flex items-center justify-between py-1">
-              {c.destinations} <ChevronDown className="w-4 h-4" />
+          <details className="border-b border-[#D5E0EE] [&[open]_summary_svg]:rotate-180">
+            <summary className={`flex min-h-12 cursor-pointer list-none items-center justify-between text-base [&::-webkit-details-marker]:hidden ${nyt.destinations ? 'font-extrabold text-[#002F6C]' : 'font-semibold text-[#0F172A]'}`}>
+              {c.destinations} <ChevronDown className="h-5 w-5 text-[#002F6C] transition-transform" aria-hidden="true" />
             </summary>
-            <div className="pl-3 pt-2 pb-1">
-              <Link to={to('/destinations')} className="block py-2 text-vibe-pink text-sm font-semibold">{c.allDestinations}</Link>
+            <div className="pb-3 pl-3">
+              <Link to={to('/destinations')} className="flex min-h-11 items-center text-[15px] font-bold text-[#BE185D]">{c.allDestinations}</Link>
               {destinations.map((raw) => {
                 const d = localizeDestination(raw, lang);
                 return (
-                <Link key={d.slug} to={to(`/destinations/${d.slug}`)} className="block py-1.5 text-snow/65 text-sm">
+                <Link key={d.slug} to={to(`/destinations/${d.slug}`)} className="flex min-h-11 items-center text-[15px] text-[#0F172A]">
                   {d.name}
                 </Link>
                 );
@@ -256,17 +244,16 @@ export default function Navigation() {
             </div>
           </details>
 
-          <details className="py-2 border-b border-white/5">
-            <summary className="text-sm font-medium text-snow/70 cursor-pointer flex items-center justify-between py-1">
-              {c.categories} <ChevronDown className="w-4 h-4" />
+          <details className="border-b border-[#D5E0EE] [&[open]_summary_svg]:rotate-180">
+            <summary className={`flex min-h-12 cursor-pointer list-none items-center justify-between text-base [&::-webkit-details-marker]:hidden ${nyt.categories ? 'font-extrabold text-[#002F6C]' : 'font-semibold text-[#0F172A]'}`}>
+              {c.categories} <ChevronDown className="h-5 w-5 text-[#002F6C] transition-transform" aria-hidden="true" />
             </summary>
-            <div className="pl-3 pt-2 pb-1">
-              <Link to={to('/categories')} className="block py-2 text-vibe-pink text-sm font-semibold">{c.allCategories}</Link>
+            <div className="pb-3 pl-3">
+              <Link to={to('/categories')} className="flex min-h-11 items-center text-[15px] font-bold text-[#BE185D]">{c.allCategories}</Link>
               {categories.map((raw) => {
                 const cat = localizeCategory(raw, lang);
                 return (
-                <Link key={cat.slug} to={to(`/categories/${cat.slug}`)} className="flex items-center gap-2 py-1.5 text-snow/65 text-sm">
-                  <cat.icon className="w-4 h-4 text-vibe-pink" />
+                <Link key={cat.slug} to={to(`/categories/${cat.slug}`)} className="flex min-h-11 items-center text-[15px] text-[#0F172A]">
                   {cat.name}
                 </Link>
                 );
@@ -274,15 +261,15 @@ export default function Navigation() {
             </div>
           </details>
 
-          <Link to={to('/fishing')} className={`block py-3 text-sm font-medium border-b border-white/5 ${samePath(pathname, to('/fishing')) ? 'text-snow' : 'text-snow/70'}`}>{c.fishing}</Link>
+          <Link to={to('/fishing')} className={puhelin('fishing')}>{c.fishing}</Link>
 
-          <Link to={to('/about')} className={`block py-3 text-sm font-medium border-b border-white/5 ${samePath(pathname, to('/about')) ? 'text-snow' : 'text-snow/70'}`}>{c.about}</Link>
+          <Link to={to('/about')} className={puhelin('about')}>{c.about}</Link>
 
           <AffiliateCTA
             partner="activities"
             sid="mobile_nav_browse"
             destination="lappi-suomi-l2652"
-            className="block mt-2 text-center bg-[#DB2777] hover:bg-[#BE185D] text-white px-5 py-3 rounded-full text-sm font-semibold"
+            className="mt-4 block rounded-full bg-[#DB2777] px-5 py-3 text-center text-base font-bold text-white hover:bg-[#BE185D]"
           >
             {c.bookCta}
           </AffiliateCTA>

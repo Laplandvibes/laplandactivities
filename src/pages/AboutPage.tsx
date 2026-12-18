@@ -54,7 +54,7 @@ export default function AboutPage() {
         <PageBreadcrumb />
         <div className="max-w-3xl mx-auto px-4 sm:px-6 pt-8">
           <p className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase mb-3 max-lg:text-center">{c.eyebrow}</p>
-          <h1 className="font-heading text-5xl sm:text-6xl text-snow tracking-wide mb-5 max-lg:text-center text-balance">{c.h1}</h1>
+          <h1 className="font-heading text-[33px] leading-tight sm:text-6xl text-snow tracking-wide mb-5 max-lg:text-center text-balance">{c.h1}</h1>
           <p className="text-snow/80 text-lg leading-relaxed mb-10">{c.lead}</p>
 
           {/* Kuka: aito valokuva perustajasta, ei kuvituskuvaa. */}

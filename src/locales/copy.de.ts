@@ -546,7 +546,7 @@ const de: SectionCopy = {
       "Saison, Dauer und Inhalt jeder Tour prüfe ich auf der Seite des Veranstalters oder von GetYourGuide, bevor ich sie hier aufnehme.",
     ],
     earnH2: "Womit ich Geld verdiene",
-    earnBody: "Wenn Sie über meinen Link bei GetYourGuide, Sembo, Trip.com oder DiscoverCars buchen, erhalte ich eine Provision. Sie zahlen denselben Preis wie auf der Website des Partners. Unternehmen können auch Werbeplätze kaufen, und Anzeigen sind gekennzeichnet. Die Provision entscheidet nicht über die Reihenfolge der Touren.",
+    earnBody: "Wenn Sie über meinen Link bei GetYourGuide, Sembo, Lomarengas, Trip.com oder DiscoverCars buchen, erhalte ich eine Provision. Sie zahlen denselben Preis wie auf der Website des Partners. Unternehmen können auch Werbeplätze kaufen, und Anzeigen sind gekennzeichnet. Die Provision entscheidet nicht über die Reihenfolge der Touren.",
     earnLocal: "Wenn Sie die Tour eines lokalen Unternehmens über meine Website buchen, zahlt mir das Unternehmen eine Provision.",
     notH2: "Was ich nicht mache",
     notItems: [

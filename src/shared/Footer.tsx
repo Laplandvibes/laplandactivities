@@ -1,11 +1,10 @@
 import { useState, useEffect, useRef, useCallback } from 'react';
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
-import { ChevronDown, ChevronRight, X } from 'lucide-react';
-import { Erotinrivi } from './Erotin';
+import { AlertCircle, Briefcase, Newspaper, X } from 'lucide-react';
+import { Erotinrivi, erotinOsat } from './Erotin';
 import { ADVERTISE_HERE, fireAdvertiseHereClick, mediaSiteUrl, normalizeAdLocale, siteSlugFromHost } from './adSlotsCopy';
-import { sido, useMedia } from './ruutu';
-import './perhe.css';
+import { sido } from './ruutu';
 
 /**
  * [LV-FUNNEL 2026-08-21] Lomakesuppilon eventit Umamiin (contact_view/-start/
@@ -348,40 +347,40 @@ const DEFAULT_DICT: Required<FooterDict> & {
   legal: Required<NonNullable<FooterDict['legal']>>;
   siteLabels: Required<NonNullable<FooterDict['siteLabels']>>;
 } = {
-  networkBadge: 'Finnish Lapland Network',
-  tagline: 'The definitive digital home for Finnish Lapland travel.',
+  networkBadge: "Finnish Lapland Network",
+  tagline: "The definitive digital home for Finnish Lapland travel.",
   getApp: 'Get the app',
   groups: {
-    stay: 'Stay',
-    eatDrink: 'Eat & Drink',
-    do: 'Do',
-    explore: 'Explore',
-    essentials: 'Essentials',
+    stay: "Stay",
+    eatDrink: "Eat & Drink",
+    do: "Do",
+    explore: "Explore",
+    essentials: "Essentials",
   },
   travelGuideKicker: 'Lapland Travel Guide',
   pillars: { northernLights: 'Northern Lights', huskySafaris: 'Husky Safaris', skiResorts: 'Ski Resorts', whereToStay: 'Where to Stay', thingsToDo: 'Things to Do', natureParks: 'Nature & Parks', destinations: 'Destinations', categories: 'Categories', snowmobileTours: 'Snowmobile Tours', hotels: 'Hotels', activities: 'Activities', flights: 'Flights', cars: 'Cars', packages: 'Packages', summer: 'Summer', findJobs: 'Find Jobs', seasonalWork: 'Seasonal Work', employers: 'Employers', movingToFinland: 'Moving to Finland', workingConditions: 'Working Conditions', livingInLapland: 'Living in Lapland' },
   about: {
-    eyebrow: 'About LaplandVibes',
-    body: 'The definitive guide to Finnish Lapland, from the revontulet to the midnight sun. Curated experiences, insider tips, and cited sources for planning your Arctic trip.',
-    badge: 'Independently maintained · sources cited',
+    eyebrow: "About LaplandVibes",
+    body: "The definitive guide to Finnish Lapland, from the revontulet to the midnight sun. Curated experiences, insider tips, and the practical basics for your Arctic trip.",
+    badge: "Independently maintained · sources cited",
   },
   spottedError: {
-    title: 'Spotted an Error?',
+    title: "Spotted an Error?",
     body: "See something that needs fixing? Tell us and we'll correct it immediately.",
-    cta: 'Report an Error →',
+    cta: "Report an Error →",
   },
   partner: {
-    title: 'Partner With Us',
-    body: 'Advertise or collaborate across more than 25 Lapland sites.',
-    cta: 'Get in Touch →',
+    title: "Partner With Us",
+    body: "Advertise or collaborate across 25+ Lapland sites.",
+    cta: "Get in Touch →",
   },
   press: {
-    title: 'Press & Media',
-    body: 'Editorial partnerships and press kits.',
-    cta: 'Press Enquiries →',
+    title: "Press & Media",
+    body: "Editorial partnerships and press kits.",
+    cta: "Press Enquiries →",
   },
   affiliate:
-    'This site contains affiliate links. If you book through these links, LaplandVibes may receive a commission at no extra cost to you.',
+    "This site contains affiliate links. If you book through these links, LaplandVibes may receive a commission at no extra cost to you.",
   copyright: '© {{year}} #LaplandVibes, part of the #LaplandVibes Network',
   websiteBy: 'Website by Yrityspaketit.fi',
   legal: {
@@ -391,28 +390,28 @@ const DEFAULT_DICT: Required<FooterDict> & {
     contact: 'Contact',
   },
   siteLabels: {
-    hotelDeals: 'Hand-picked hotel deals',
-    staysCabins: 'Stays & Cabins',
-    whereToStay: 'Glass igloos, cabins, lodges',
-    familyFriendly: 'Family resorts + Santa visits',
-    localFood: 'Sámi cuisine + foraging',
-    fineDining: 'Fine Dining',
-    barsPubs: 'Bars & Pubs',
-    activities: 'Hand-picked Arctic activities',
-    huskySafaris: 'Husky safaris, operators compared',
-    skiResorts: 'Ski resorts compared',
-    snowmobileTours: 'Snowmobile safaris & rentals',
-    spaWellness: 'Saunas, spas, aurora wellness',
-    nightlife: 'Nightlife',
-    natureParks: 'Nature & Parks',
-    travelGuide: 'Travel Guide',
-    christmas: 'Christmas in Lapland: Santa Claus Village, Aurora',
-    giftsSouvenirs: 'Gifts & Souvenirs',
-    travelBlog: 'Travel Blog',
-    dealsOffers: 'Deals & Offers',
-    transport: 'Transport',
-    carRental: 'Car Rental',
-    workInLapland: 'Work in Lapland',
+    hotelDeals: "Hotel Deals",
+    staysCabins: "Stays & Cabins",
+    whereToStay: "Where to Stay",
+    familyFriendly: "Family Friendly",
+    localFood: "Local Food",
+    fineDining: "Fine Dining",
+    barsPubs: "Bars & Pubs",
+    activities: "Activities",
+    huskySafaris: "Husky Safaris",
+    skiResorts: "Ski Resorts",
+    snowmobileTours: "Snowmobile Tours",
+    spaWellness: "Spa & Wellness",
+    nightlife: "Nightlife",
+    natureParks: "Nature & Parks",
+    travelGuide: "Travel Guide",
+    christmas: "Christmas in Lapland",
+    giftsSouvenirs: "Gifts & Souvenirs",
+    travelBlog: "Travel Blog",
+    dealsOffers: "Deals & Offers",
+    transport: "Transport",
+    carRental: "Car Rental",
+    workInLapland: "Work in Lapland",
     luxuryVillas: 'Private villas & luxury lodges',
     tours: 'Guided tours & day trips',
     weddings: 'Arctic weddings & elopements',
@@ -434,18 +433,18 @@ type SiteLabelsKey =
   | 'carRental' | 'workInLapland';
 
 const BUILT_IN_SITE_LABELS: Record<string, Record<SiteLabelsKey, string>> = {
-  en: { hotelDeals:'Hand-picked hotel deals',staysCabins:'Stays & Cabins',whereToStay:'Glass igloos, cabins, lodges',familyFriendly:'Family resorts + Santa visits',localFood:'Sámi cuisine + foraging',fineDining:'Fine Dining',barsPubs:'Bars & Pubs',activities:'Hand-picked Arctic activities',huskySafaris:'Husky safaris, operators compared',skiResorts:'Ski resorts compared',snowmobileTours:'Snowmobile safaris & rentals',spaWellness:'Saunas, spas, aurora wellness',nightlife:'Nightlife',natureParks:'Nature & Parks',travelGuide:'Travel Guide',christmas:'Christmas in Lapland: Santa Claus Village, Aurora',giftsSouvenirs:'Gifts & Souvenirs',travelBlog:'Travel Blog',dealsOffers:'Deals & Offers',transport:'Transport',carRental:'Car Rental',workInLapland:'Work in Lapland' },
-  fi: { hotelDeals:'Käsin valitut hotellitarjoukset',staysCabins:'Majoitus & mökit',whereToStay:'Lasi-iglut, mökit, erämaahotellit',familyFriendly:'Perhelomakohteet + Joulupukin tapaaminen',localFood:'Saamelaisruoka & marjastus',fineDining:'Fine dining',barsPubs:'Baarit & pubit',activities:'Käsin valitut arktiset elämykset',huskySafaris:'Huskysafarit, järjestäjät vertailussa',skiResorts:'Hiihtokeskukset vertailussa',snowmobileTours:'Moottorikelkkasafarit & vuokraus',spaWellness:'Saunat, kylpylät, hyvinvointi revontulten alla',nightlife:'Yöelämä',natureParks:'Luonto & puistot',travelGuide:'Matkaopas',christmas:'Joulu Lapissa: Joulupukin pajakylä, revontulet',giftsSouvenirs:'Lahjat & matkamuistot',travelBlog:'Matkablogi',dealsOffers:'Tarjoukset',transport:'Liikenne',carRental:'Autovuokraus',workInLapland:'Työ Lapissa' },
-  de: { hotelDeals:'Handverlesene Hotelangebote',staysCabins:'Unterkünfte & Hütten',whereToStay:'Glasiglus, Hütten, Lodges',familyFriendly:'Familienresorts + Weihnachtsmann-Besuche',localFood:'Samische Küche & Beerenpflücken',fineDining:'Fine Dining',barsPubs:'Bars & Pubs',activities:'Handverlesene arktische Aktivitäten',huskySafaris:'Husky-Safaris, Anbieter im Vergleich',skiResorts:'Skigebiete im Vergleich',snowmobileTours:'Schneemobil-Safaris & Vermietung',spaWellness:'Saunen, Spas, Polarlicht-Wellness',nightlife:'Nachtleben',natureParks:'Natur & Parks',travelGuide:'Reiseführer',christmas:'Weihnachten in Lappland: Weihnachtsmanndorf, Polarlicht',giftsSouvenirs:'Geschenke & Souvenirs',travelBlog:'Reiseblog',dealsOffers:'Angebote',transport:'Transport',carRental:'Mietwagen',workInLapland:'Arbeiten in Lappland' },
-  ja: { hotelDeals:'厳選ホテル特価',staysCabins:'宿泊・コテージ',whereToStay:'グラスイグルー、コテージ、ロッジ',familyFriendly:'ファミリーリゾート＋サンタクロースとの出会い',localFood:'サーミ料理＋ベリー摘み',fineDining:'ファインダイニング',barsPubs:'バー・パブ',activities:'厳選北極圏アクティビティ',huskySafaris:'ハスキーサファリ、事業者比較',skiResorts:'スキーリゾート比較',snowmobileTours:'スノーモービルサファリ・レンタル',spaWellness:'サウナ、スパ、オーロラ・ウェルネス',nightlife:'ナイトライフ',natureParks:'自然と公園',travelGuide:'旅行ガイド',christmas:'ラップランドのクリスマス：サンタクロース村、オーロラ',giftsSouvenirs:'ギフト・お土産',travelBlog:'旅行ブログ',dealsOffers:'お得な情報',transport:'交通',carRental:'レンタカー',workInLapland:'ラップランドで働く' },
-  es: { hotelDeals:'Ofertas de hotel seleccionadas',staysCabins:'Alojamiento y cabañas',whereToStay:'Iglús de cristal, cabañas, lodges',familyFriendly:'Resorts familiares + visitas a Papá Noel',localFood:'Cocina sami + recolección',fineDining:'Alta cocina',barsPubs:'Bares y pubs',activities:'Actividades árticas seleccionadas',huskySafaris:'Safaris de huskies: comparativa de operadores',skiResorts:'Estaciones de esquí comparadas',snowmobileTours:'Safaris en moto de nieve y alquiler',spaWellness:'Saunas, spas y bienestar bajo las auroras',nightlife:'Vida nocturna',natureParks:'Naturaleza y parques',travelGuide:'Guía de viaje',christmas:'Navidad en Laponia: Pueblo de Papá Noel, auroras',giftsSouvenirs:'Regalos y recuerdos',travelBlog:'Blog de viajes',dealsOffers:'Ofertas',transport:'Transporte',carRental:'Alquiler de autos',workInLapland:'Trabajar en Laponia' },
-  'pt-BR': { hotelDeals:'Ofertas de hotel selecionadas',staysCabins:'Hospedagens e cabanas',whereToStay:'Iglus de vidro, cabanas, lodges',familyFriendly:'Resorts familiares + visitas ao Papai Noel',localFood:'Culinária sámi + coleta silvestre',fineDining:'Alta gastronomia',barsPubs:'Bares e pubs',activities:'Atividades árticas selecionadas',huskySafaris:'Safáris de huskies, operadores comparados',skiResorts:'Comparativo de estações de esqui',snowmobileTours:'Safáris de moto de neve e aluguel',spaWellness:'Saunas, spas e bem-estar sob a aurora',nightlife:'Vida noturna',natureParks:'Natureza e parques',travelGuide:'Guia de viagem',christmas:'Natal na Lapônia: Vila do Papai Noel, auroras',giftsSouvenirs:'Presentes e lembranças',travelBlog:'Blog de viagem',dealsOffers:'Ofertas',transport:'Transporte',carRental:'Aluguel de carros',workInLapland:'Trabalhar na Lapônia' },
-  'zh-CN': { hotelDeals:'精选酒店特惠',staysCabins:'住宿与小木屋',whereToStay:'玻璃冰屋、小木屋、荒野旅舍',familyFriendly:'家庭度假村与圣诞老人探访',localFood:'萨米料理与野外采集食材',fineDining:'高级餐饮',barsPubs:'酒吧',activities:'精选北极活动',huskySafaris:'哈士奇雪橇之旅，运营商对比',skiResorts:'滑雪度假村对比',snowmobileTours:'雪地摩托之旅与租赁',spaWellness:'桑拿、水疗、极光养生',nightlife:'夜生活',natureParks:'自然与公园',travelGuide:'旅行指南',christmas:'拉普兰圣诞：圣诞老人村、极光',giftsSouvenirs:'礼品与纪念品',travelBlog:'旅行博客',dealsOffers:'优惠',transport:'交通',carRental:'租车',workInLapland:'在拉普兰工作' },
-  ko: { hotelDeals:'엄선한 호텔 특가',staysCabins:'숙소 & 통나무집',whereToStay:'글래스 이글루, 통나무집, 로지',familyFriendly:'가족 리조트 + 산타클로스 만남',localFood:'사미 요리 + 채집',fineDining:'파인다이닝',barsPubs:'바 & 펍',activities:'엄선한 북극 액티비티',huskySafaris:'허스키 사파리, 업체 비교',skiResorts:'스키 리조트 비교',snowmobileTours:'스노우모빌 사파리 & 렌털',spaWellness:'사우나, 스파, 오로라 웰니스',nightlife:'나이트라이프',natureParks:'자연 & 공원',travelGuide:'여행 가이드',christmas:'라플란드 크리스마스, 산타클로스 마을, 오로라',giftsSouvenirs:'선물 & 기념품',travelBlog:'여행 블로그',dealsOffers:'특가 정보',transport:'교통',carRental:'렌터카',workInLapland:'라플란드에서 일하기' },
-  fr: { hotelDeals:'Offres hôtelières sélectionnées',staysCabins:'Hébergements & chalets',whereToStay:'Igloos de verre, chalets, lodges',familyFriendly:'Resorts pour familles + visites au Père Noël',localFood:'Cuisine sami + cueillette',fineDining:'Gastronomie',barsPubs:'Bars & Pubs',activities:'Activités arctiques sélectionnées',huskySafaris:'Safaris en traîneau à chiens, opérateurs comparés',skiResorts:'Comparatif des stations de ski',snowmobileTours:'Safaris en motoneige & location',spaWellness:'Saunas, spas et bien-être sous les aurores',nightlife:'Vie nocturne',natureParks:'Nature & parcs',travelGuide:'Guide de voyage',christmas:'Noël en Laponie : Village du Père Noël, aurores',giftsSouvenirs:'Cadeaux & souvenirs',travelBlog:'Blog voyage',dealsOffers:'Offres',transport:'Transport',carRental:'Location de voiture',workInLapland:'Travailler en Laponie' },
-  it: { hotelDeals:'Offerte hotel selezionate',staysCabins:'Alloggi e baite',whereToStay:'Igloo di vetro, baite, lodge',familyFriendly:'Resort per famiglie + visite a Babbo Natale',localFood:'Cucina sami + raccolta selvatica',fineDining:'Alta cucina',barsPubs:'Bar e pub',activities:'Attività artiche selezionate',huskySafaris:'Safari con gli husky, operatori a confronto',skiResorts:'Stazioni sciistiche a confronto',snowmobileTours:'Safari in motoslitta e noleggio',spaWellness:'Saune, spa e benessere sotto l’aurora',nightlife:'Vita notturna',natureParks:'Natura e parchi',travelGuide:'Guida di viaggio',christmas:'Natale in Lapponia: Villaggio di Babbo Natale, aurore',giftsSouvenirs:'Regali e souvenir',travelBlog:'Blog di viaggio',dealsOffers:'Offerte',transport:'Trasporti',carRental:'Noleggio auto',workInLapland:'Lavorare in Lapponia' },
-  nl: { hotelDeals:'Zorgvuldig gekozen hotelaanbiedingen',staysCabins:'Verblijven & vakantiehuisjes',whereToStay:'Glazen iglo\'s, blokhutten, lodges',familyFriendly:'Gezinsresorts + bezoek aan de Kerstman',localFood:'Sámi-keuken + wildplukken',fineDining:'Fine dining',barsPubs:'Bars & Pubs',activities:'Zorgvuldig gekozen arctische activiteiten',huskySafaris:"Husky-safari's, aanbieders vergeleken",skiResorts:'Skigebieden vergeleken',snowmobileTours:'Sneeuwscootersafari\'s & verhuur',spaWellness:'Sauna\'s, spa\'s, noorderlichtwellness',nightlife:'Nachtleven',natureParks:'Natuur & parken',travelGuide:'Reisgids',christmas:'Kerstmis in Lapland: Kerstmandorp, noorderlicht',giftsSouvenirs:'Cadeaus & souvenirs',travelBlog:'Reisblog',dealsOffers:'Aanbiedingen',transport:'Vervoer',carRental:'Autoverhuur',workInLapland:'Werken in Lapland' },
-  sv: { hotelDeals:'Handplockade hotellerbjudanden',staysCabins:'Boende & stugor',whereToStay:'Glasigloor, stugor, vildmarkshotell',familyFriendly:'Familjeresorter + besök hos Jultomten',localFood:'Samisk mat & bärplockning',fineDining:'Fine dining',barsPubs:'Barer & pubar',activities:'Handplockade arktiska aktiviteter',huskySafaris:'Hundspannssafarier, arrangörer jämförda',skiResorts:'Skidorter jämförda',snowmobileTours:'Snöskotersafarier & uthyrning',spaWellness:'Bastur, spa och norrskensavkoppling',nightlife:'Nattliv',natureParks:'Natur & parker',travelGuide:'Reseguide',christmas:'Jul i Lappland: Jultomtens by, norrsken',giftsSouvenirs:'Presenter & souvenirer',travelBlog:'Reseblogg',dealsOffers:'Erbjudanden',transport:'Transport',carRental:'Biluthyrning',workInLapland:'Jobba i Lappland' },
+  en: { hotelDeals: "Hotel Deals", staysCabins: "Stays & Cabins", whereToStay: "Where to Stay", familyFriendly: "Family Friendly", localFood: "Local Food", fineDining: "Fine Dining", barsPubs: "Bars & Pubs", activities: "Activities", huskySafaris: "Husky Safaris", skiResorts: "Ski Resorts", snowmobileTours: "Snowmobile Tours", spaWellness: "Spa & Wellness", nightlife: "Nightlife", natureParks: "Nature & Parks", travelGuide: "Travel Guide", christmas: "Christmas in Lapland", giftsSouvenirs: "Gifts & Souvenirs", travelBlog: "Travel Blog", dealsOffers: "Deals & Offers", transport: "Transport", carRental: "Car Rental", workInLapland: "Work in Lapland" },
+  fi: { hotelDeals: "Hotellitarjoukset", staysCabins: "Majoitukset ja mökit", whereToStay: "Missä yöpyä", familyFriendly: "Perheille", localFood: "Paikallinen ruoka", fineDining: "Hienot ravintolat", barsPubs: "Baarit ja pubit", activities: "Aktiviteetit", huskySafaris: "Huskysafarit", skiResorts: "Hiihtokeskukset", snowmobileTours: "Moottorikelkkasafarit", spaWellness: "Spa ja hyvinvointi", nightlife: "Yöelämä", natureParks: "Luonto ja kansallispuistot", travelGuide: "Matkaopas", christmas: "Joulu Lapissa", giftsSouvenirs: "Lahjat ja matkamuistot", travelBlog: "Matkablogi", dealsOffers: "Tarjoukset", transport: "Liikenne", carRental: "Autovuokraus", workInLapland: "Töihin Lappiin" },
+  de: { hotelDeals: "Hotelangebote", staysCabins: "Unterkünfte & Hütten", whereToStay: "Wo übernachten", familyFriendly: "Familienfreundlich", localFood: "Lokale Küche", fineDining: "Gehobene Küche", barsPubs: "Bars & Pubs", activities: "Aktivitäten", huskySafaris: "Huskysafaris", skiResorts: "Skigebiete", snowmobileTours: "Schneemobil-Touren", spaWellness: "Spa & Wellness", nightlife: "Nachtleben", natureParks: "Natur & Parks", travelGuide: "Reiseführer", christmas: "Weihnachten in Lappland", giftsSouvenirs: "Geschenke & Souvenirs", travelBlog: "Reiseblog", dealsOffers: "Angebote", transport: "Transport", carRental: "Mietwagen", workInLapland: "Arbeiten in Lappland" },
+  ja: { hotelDeals: "ホテルのお得な情報", staysCabins: "宿泊施設とコテージ", whereToStay: "宿泊場所", familyFriendly: "家族向け", localFood: "地元の料理", fineDining: "ファインダイニング", barsPubs: "バーとパブ", activities: "アクティビティ", huskySafaris: "ハスキーサファリ", skiResorts: "スキーリゾート", snowmobileTours: "スノーモービルツアー", spaWellness: "スパとウェルネス", nightlife: "ナイトライフ", natureParks: "自然と国立公園", travelGuide: "旅行ガイド", christmas: "ラップランドのクリスマス", giftsSouvenirs: "ギフトとお土産", travelBlog: "旅行ブログ", dealsOffers: "お得な情報", transport: "交通", carRental: "レンタカー", workInLapland: "ラップランドで働く" },
+  es: { hotelDeals: "Ofertas de hoteles", staysCabins: "Alojamientos y cabañas", whereToStay: "Dónde alojarse", familyFriendly: "En familia", localFood: "Cocina local", fineDining: "Alta cocina", barsPubs: "Bares y pubs", activities: "Actividades", huskySafaris: "Safaris en husky", skiResorts: "Estaciones de esquí", snowmobileTours: "Tours en motonieve", spaWellness: "Spa y bienestar", nightlife: "Vida nocturna", natureParks: "Naturaleza y parques", travelGuide: "Guía de viaje", christmas: "Navidad en Laponia", giftsSouvenirs: "Regalos y recuerdos", travelBlog: "Blog de viajes", dealsOffers: "Ofertas", transport: "Transporte", carRental: "Alquiler de coches", workInLapland: "Trabajar en Laponia" },
+  'pt-BR': { hotelDeals: "Ofertas de hotéis", staysCabins: "Hospedagens e cabanas", whereToStay: "Onde ficar", familyFriendly: "Para famílias", localFood: "Cozinha local", fineDining: "Alta gastronomia", barsPubs: "Bares e pubs", activities: "Atividades", huskySafaris: "Safáris com huskies", skiResorts: "Estações de esqui", snowmobileTours: "Passeios de moto de neve", spaWellness: "Spa e bem-estar", nightlife: "Vida noturna", natureParks: "Natureza e parques", travelGuide: "Guia de viagem", christmas: "Natal na Lapônia", giftsSouvenirs: "Presentes e lembranças", travelBlog: "Blog de viagem", dealsOffers: "Ofertas", transport: "Transporte", carRental: "Aluguel de carros", workInLapland: "Trabalhar na Lapônia" },
+  'zh-CN': { hotelDeals: "酒店优惠", staysCabins: "住宿与小屋", whereToStay: "住宿选择", familyFriendly: "亲子游", localFood: "当地美食", fineDining: "精致餐饮", barsPubs: "酒吧", activities: "活动", huskySafaris: "哈士奇雪橇之旅", skiResorts: "滑雪胜地", snowmobileTours: "雪地摩托之旅", spaWellness: "水疗与养生", nightlife: "夜生活", natureParks: "自然与国家公园", travelGuide: "旅行指南", christmas: "拉普兰圣诞", giftsSouvenirs: "礼物与纪念品", travelBlog: "旅行博客", dealsOffers: "优惠", transport: "交通", carRental: "汽车租赁", workInLapland: "在拉普兰工作" },
+  ko: { hotelDeals: "호텔 특가", staysCabins: "숙소와 캐빈", whereToStay: "숙소 찾기", familyFriendly: "가족 여행", localFood: "현지 음식", fineDining: "파인 다이닝", barsPubs: "바와 펍", activities: "액티비티", huskySafaris: "허스키 사파리", skiResorts: "스키 리조트", snowmobileTours: "스노모빌 투어", spaWellness: "스파와 웰니스", nightlife: "나이트라이프", natureParks: "자연과 국립공원", travelGuide: "여행 가이드", christmas: "라플란드의 크리스마스", giftsSouvenirs: "선물과 기념품", travelBlog: "여행 블로그", dealsOffers: "특가와 프로모션", transport: "교통", carRental: "렌터카", workInLapland: "라플란드에서 일하기" },
+  fr: { hotelDeals: "Offres hôtelières", staysCabins: "Séjours et chalets", whereToStay: "Où loger", familyFriendly: "En famille", localFood: "Cuisine locale", fineDining: "Gastronomie", barsPubs: "Bars et pubs", activities: "Activités", huskySafaris: "Safaris en huskies", skiResorts: "Stations de ski", snowmobileTours: "Sorties en motoneige", spaWellness: "Spa et bien-être", nightlife: "Vie nocturne", natureParks: "Nature et parcs", travelGuide: "Guide de voyage", christmas: "Noël en Laponie", giftsSouvenirs: "Cadeaux et souvenirs", travelBlog: "Blog de voyage", dealsOffers: "Offres et promotions", transport: "Transport", carRental: "Location de voiture", workInLapland: "Travailler en Laponie" },
+  it: { hotelDeals: "Offerte hotel", staysCabins: "Alloggi e chalet", whereToStay: "Dove dormire", familyFriendly: "In famiglia", localFood: "Cucina locale", fineDining: "Alta cucina", barsPubs: "Bar e pub", activities: "Attività", huskySafaris: "Safari con i husky", skiResorts: "Stazioni sciistiche", snowmobileTours: "Tour in motoslitta", spaWellness: "Spa e benessere", nightlife: "Vita notturna", natureParks: "Natura e parchi", travelGuide: "Guida di viaggio", christmas: "Natale in Lapponia", giftsSouvenirs: "Regali e souvenir", travelBlog: "Blog di viaggio", dealsOffers: "Offerte e promozioni", transport: "Trasporti", carRental: "Autonoleggio", workInLapland: "Lavorare in Lapponia" },
+  nl: { hotelDeals: "Hoteldeals", staysCabins: "Verblijven en hutten", whereToStay: "Waar te verblijven", familyFriendly: "Gezinsvriendelijk", localFood: "Lokale keuken", fineDining: "Fine dining", barsPubs: "Bars en pubs", activities: "Activiteiten", huskySafaris: "Husky-safari's", skiResorts: "Skigebieden", snowmobileTours: "Sneeuwscootertochten", spaWellness: "Spa en wellness", nightlife: "Nachtleven", natureParks: "Natuur en parken", travelGuide: "Reisgids", christmas: "Kerstmis in Lapland", giftsSouvenirs: "Cadeaus en souvenirs", travelBlog: "Reisblog", dealsOffers: "Deals en aanbiedingen", transport: "Vervoer", carRental: "Autoverhuur", workInLapland: "Werken in Lapland" },
+  sv: { hotelDeals: "Hotellerbjudanden", staysCabins: "Boende & stugor", whereToStay: "Var du kan bo", familyFriendly: "Familjevänligt", localFood: "Lokal mat", fineDining: "Gourmetmat", barsPubs: "Barer & pubar", activities: "Aktiviteter", huskySafaris: "Huskysafari", skiResorts: "Skidorter", snowmobileTours: "Snöskotersafari", spaWellness: "Spa & wellness", nightlife: "Nattliv", natureParks: "Natur & parker", travelGuide: "Reseguide", christmas: "Jul i Lappland", giftsSouvenirs: "Presenter & souvenirer", travelBlog: "Reseblogg", dealsOffers: "Erbjudanden & rabatter", transport: "Transport", carRental: "Hyrbil", workInLapland: "Jobba i Lappland" },
 };
 
 // ─── 4 ecosystem sites added to the footer grid (kept in a separate map so the
@@ -576,178 +575,178 @@ const BUILT_IN_FULL_DICT: Record<string, Partial<typeof DEFAULT_DICT>> = {
   en: {}, // EN already covered by DEFAULT_DICT
   fi: {
     copyright: '{{year}} #LaplandVibes, osa #LaplandVibes-verkostoa',
-    tagline: 'Suomen Lapin matkaopas, revontulista keskiyön aurinkoon.',
+    tagline: "Suomen Lapin matkailun kattavin opas verkossa.",
     getApp: 'Lataa sovellus',
-    networkBadge: 'Suomen Lapin verkosto',
-    websiteBy: 'Sivuston on tehnyt Yrityspaketit.fi',
-    groups: { stay: 'Majoitu', eatDrink: 'Syö & juo', do: 'Tee', explore: 'Tutustu', essentials: 'Käytännön asiat' },
+    networkBadge: "Suomen Lapin verkosto",
+    websiteBy: 'Sivuston toteutus: Yrityspaketit.fi',
+    groups: { stay: "Majoitus", eatDrink: "Syö ja juo", do: "Tekemistä", explore: "Tutustu", essentials: "Käytännön asiat" },
     travelGuideKicker: 'Lapin matkaopas',
     pillars: { northernLights: 'Revontulet', huskySafaris: 'Huskysafarit', skiResorts: 'Hiihtokeskukset', whereToStay: 'Majoitus', thingsToDo: 'Tekemistä', natureParks: 'Luonto & puistot', destinations: 'Kohteet', categories: 'Kategoriat', snowmobileTours: 'Moottorikelkkasafarit', hotels: 'Hotellit', activities: 'Aktiviteetit', flights: 'Lennot', cars: 'Autot', packages: 'Matkapaketit', summer: 'Kesä', findJobs: 'Etsi töitä', seasonalWork: 'Sesonkityö', employers: 'Työnantajat', movingToFinland: 'Muutto Suomeen', workingConditions: 'Työehdot', livingInLapland: 'Elämä Lapissa' },
-    about: { eyebrow: 'Tietoa LaplandVibes-verkostosta', body: 'Suomen Lapin matkaopas, revontulista keskiyön aurinkoon. Käsin valittuja kohteita, paikallista tietoa ja avoimet lähteet kaiken Arktis-matkasi suunnitteluun.', badge: 'Itsenäisesti ylläpidetty · lähteet näkyvillä' },
-    spottedError: { title: 'Huomasitko virheen?', body: 'Näetkö jotain, joka pitäisi korjata? Kerro meille, korjaamme heti.', cta: 'Ilmoita virheestä →' },
-    partner: { title: 'Tee yhteistyötä kanssamme', body: 'Mainosta tai tee yhteistyötä yli 25 Lappi-sivuston verkostossa.', cta: 'Ota yhteyttä →' },
-    press: { title: 'Lehdistö & media', body: 'Toimitukselliset yhteistyöt ja mediapaketit.', cta: 'Lehdistökyselyt →' },
-    affiliate: 'Tämä sivusto sisältää kumppanilinkkejä. Jos varaat näiden linkkien kautta, LaplandVibes voi saada provision sinulle ilman lisäkustannuksia.',
+    about: { eyebrow: "Tietoa LaplandVibesistä", body: "Suomen Lapin matkaopas, revontulista keskiyön aurinkoon. Käsin valittuja kohteita ja käytännön vinkkejä, lähteet näkyvillä.", badge: "Riippumattomasti ylläpidetty · lähteet näkyvillä" },
+    spottedError: { title: "Huomasitko virheen?", body: "Jos jokin kaipaa korjausta, kerro meille, niin korjaamme sen.", cta: "Ilmoita virheestä →" },
+    partner: { title: "Yhteistyö", body: "Mainostaminen tai yhteistyö yli 25 Lappi-sivuston verkostossa.", cta: "Ota yhteyttä →" },
+    press: { title: "Lehdistö ja media", body: "Toimitukselliset yhteistyöt ja mediapaketit.", cta: "Lehdistö­tiedustelut →" },
+    affiliate: "Tämä sivusto sisältää kumppanuus­linkkejä. Jos varaat niiden kautta, LaplandVibes voi saada komission, eikä sinulle tule lisäkuluja.",
     legal: { privacy: 'Tietosuojaseloste', cookie: 'Evästekäytäntö', terms: 'Käyttöehdot', contact: 'Yhteystiedot' },
   },
   de: {
     copyright: '{{year}} #LaplandVibes, Teil des #LaplandVibes-Netzwerks',
-    tagline: 'Der Reiseführer für Finnisch-Lappland, von den Polarlichtern bis zur Mitternachtssonne.',
+    tagline: "Das umfassende digitale Zuhause für Reisen in Finnisch-Lappland.",
     getApp: 'App holen',
-    networkBadge: 'Netzwerk Finnisch-Lappland',
+    networkBadge: "Finnisch-Lappland-Netzwerk",
     websiteBy: 'Website von Yrityspaketit.fi',
-    groups: { stay: 'Übernachten', eatDrink: 'Essen & Trinken', do: 'Erleben', explore: 'Entdecken', essentials: 'Praktisches' },
+    groups: { stay: "Unterkunft", eatDrink: "Essen & Trinken", do: "Aktivitäten", explore: "Entdecken", essentials: "Wesentliches" },
     travelGuideKicker: 'Lappland-Reiseführer',
     pillars: { northernLights: 'Nordlichter', huskySafaris: 'Husky-Safaris', skiResorts: 'Skigebiete', whereToStay: 'Unterkünfte', thingsToDo: 'Aktivitäten', natureParks: 'Natur & Parks', destinations: 'Reiseziele', categories: 'Kategorien', snowmobileTours: 'Schneemobiltouren', hotels: 'Hotels', activities: 'Aktivitäten', flights: 'Flüge', cars: 'Mietwagen', packages: 'Pakete', summer: 'Sommer', findJobs: 'Stellen finden', seasonalWork: 'Saisonarbeit', employers: 'Arbeitgeber', movingToFinland: 'Umzug nach Finnland', workingConditions: 'Arbeitsbedingungen', livingInLapland: 'Leben in Lappland' },
-    about: { eyebrow: 'Über LaplandVibes', body: 'Der Reiseführer für Finnisch-Lappland, von den Polarlichtern bis zur Mitternachtssonne. Handverlesene Erlebnisse, lokales Wissen und Quellen für Ihre Arktis-Reise.', badge: 'Unabhängig betrieben · Quellen sichtbar' },
-    spottedError: { title: 'Einen Fehler entdeckt?', body: 'Etwas, das korrigiert werden muss? Schreiben Sie uns, wir korrigieren es sofort.', cta: 'Fehler melden →' },
-    partner: { title: 'Mit uns kooperieren', body: 'Werben oder kooperieren Sie auf mehr als 25 Lappland-Websites.', cta: 'Kontakt aufnehmen →' },
-    press: { title: 'Presse & Medien', body: 'Redaktionelle Kooperationen und Pressekits.', cta: 'Presseanfragen →' },
-    affiliate: 'Diese Website enthält Partner-Links. Wenn Sie über diese Links buchen, kann LaplandVibes eine Provision ohne Mehrkosten für Sie erhalten.',
+    about: { eyebrow: "Über LaplandVibes", body: "Der umfassende Reiseführer zu Finnisch-Lappland, von den Polarlichtern bis zur Mitternachtssonne. Kuratierte Erlebnisse, Insider-Tipps und alles, was Sie für die Planung Ihres arktischen Abenteuers brauchen.", badge: "Unabhängig gepflegt · Quellen zitiert" },
+    spottedError: { title: "Fehler entdeckt?", body: "Sehen Sie etwas, das korrigiert werden muss? Sagen Sie uns Bescheid, wir korrigieren es sofort.", cta: "Fehler melden →" },
+    partner: { title: "Mit uns kooperieren", body: "Werbung oder Zusammenarbeit über 25+ Lappland-Websites hinweg.", cta: "Kontakt aufnehmen →" },
+    press: { title: "Presse & Medien", body: "Redaktionelle Partnerschaften und Pressemappen.", cta: "Presseanfragen →" },
+    affiliate: "Diese Website enthält Partnerlinks. Wenn Sie über diese Links buchen, erhält LaplandVibes möglicherweise eine Provision ohne Mehrkosten für Sie.",
     legal: { privacy: 'Datenschutz', cookie: 'Cookie-Richtlinie', terms: 'Nutzungsbedingungen', contact: 'Kontakt' },
   },
   ja: {
     copyright: '{{year}} #LaplandVibes、#LaplandVibes ネットワークの一員',
-    tagline: 'フィンランド・ラップランドの旅行ガイド。オーロラから白夜まで。',
+    tagline: "フィンランド・ラップランド旅行の決定版デジタルガイド。",
     getApp: 'アプリを入手',
-    networkBadge: 'フィンランド・ラップランド・ネットワーク',
+    networkBadge: "フィンランド・ラップランド・ネットワーク",
     websiteBy: 'サイト制作：Yrityspaketit.fi',
-    groups: { stay: '泊まる', eatDrink: '食べる・飲む', do: '体験する', explore: '見る', essentials: '知っておくこと' },
+    groups: { stay: "宿泊", eatDrink: "食事 & ドリンク", do: "遊ぶ", explore: "探検", essentials: "基本情報" },
     travelGuideKicker: 'ラップランド旅行ガイド',
     pillars: { northernLights: 'オーロラ', huskySafaris: 'ハスキーサファリ', skiResorts: 'スキー場', whereToStay: '宿泊', thingsToDo: 'アクティビティ', natureParks: '自然と公園', destinations: '目的地', categories: 'カテゴリー', snowmobileTours: 'スノーモービルツアー', hotels: 'ホテル', activities: 'アクティビティ', flights: 'フライト', cars: 'レンタカー', packages: 'パッケージ', summer: '夏', findJobs: '求人を探す', seasonalWork: '季節雇用', employers: '雇用主向け', movingToFinland: 'フィンランドへの移住', workingConditions: '労働条件', livingInLapland: 'ラップランドでの暮らし' },
-    about: { eyebrow: 'LaplandVibesについて', body: 'オーロラから白夜まで、フィンランド・ラップランドの決定版ガイド。厳選した体験と現地の知恵、出典を明記した情報で、北極圏の旅の計画を支えます。', badge: '独立運営 · 出典明記' },
-    spottedError: { title: '間違いを見つけましたか？', body: '修正が必要な箇所がありましたら教えてください。すぐに修正します。', cta: '報告する →' },
-    partner: { title: '提携のご相談', body: '25以上のラップランドサイトで広告・コラボレーション。', cta: 'お問い合わせ →' },
-    press: { title: 'プレス・メディア', body: '編集パートナーシップとプレスキット。', cta: 'プレスお問い合わせ →' },
-    affiliate: 'このサイトにはアフィリエイトリンクが含まれます。これらのリンクを通じて予約された場合、LaplandVibesに追加費用なしで手数料が支払われることがあります。',
+    about: { eyebrow: "LaplandVibes について", body: "フィンランド・ラップランドの決定版ガイド、オーロラから白夜まで。厳選した体験、現地のヒント、北極圏の旅を計画するために必要な情報のすべて。", badge: "独立運営 · 出典明記" },
+    spottedError: { title: "誤りを見つけたら", body: "修正が必要な点を見つけられましたか？お知らせください。すぐに対応いたします。", cta: "誤りを報告する →" },
+    partner: { title: "パートナー募集", body: "25以上のラップランド関連サイトでの広告・コラボレーション。", cta: "お問い合わせ →" },
+    press: { title: "プレス & メディア", body: "編集パートナーシップとプレスキット。", cta: "プレスのお問い合わせ →" },
+    affiliate: "このサイトにはアフィリエイトリンクが含まれます。リンク経由でご予約いただいた場合、お客様の費用に影響なく LaplandVibes に紹介料が支払われることがあります。",
     legal: { privacy: 'プライバシーポリシー', cookie: 'クッキーポリシー', terms: '利用規約', contact: 'お問い合わせ' },
   },
   es: {
     copyright: '{{year}} #LaplandVibes, parte de la red #LaplandVibes',
-    tagline: 'La guía de viajes de la Laponia finlandesa, desde las auroras hasta el sol de medianoche.',
+    tagline: "La guía digital definitiva para viajar por la Laponia finlandesa.",
     getApp: 'Descargar la app',
-    networkBadge: 'Red de la Laponia finlandesa',
+    networkBadge: "Red de Laponia finlandesa",
     websiteBy: 'Sitio web creado por Yrityspaketit.fi',
-    groups: { stay: 'Dónde dormir', eatDrink: 'Comer y beber', do: 'Hacer', explore: 'Explorar', essentials: 'Esenciales' },
+    groups: { stay: "Alojarse", eatDrink: "Comer y beber", do: "Hacer", explore: "Explorar", essentials: "Imprescindibles" },
     travelGuideKicker: 'Guía de viaje de Laponia',
     pillars: { northernLights: 'Auroras boreales', huskySafaris: 'Safaris con huskies', skiResorts: 'Estaciones de esquí', whereToStay: 'Alojamiento', thingsToDo: 'Qué hacer', natureParks: 'Naturaleza y parques', destinations: 'Destinos', categories: 'Categorías', snowmobileTours: 'Tours en moto de nieve', hotels: 'Hoteles', activities: 'Actividades', flights: 'Vuelos', cars: 'Coches', packages: 'Paquetes', summer: 'Verano', findJobs: 'Buscar empleo', seasonalWork: 'Trabajo estacional', employers: 'Empleadores', movingToFinland: 'Mudarse a Finlandia', workingConditions: 'Condiciones laborales', livingInLapland: 'Vivir en Laponia' },
-    about: { eyebrow: 'Sobre LaplandVibes', body: 'La guía definitiva de la Laponia finlandesa, desde las auroras hasta el sol de medianoche. Experiencias seleccionadas, consejos locales y fuentes citadas para planear su aventura ártica.', badge: 'Mantenido de forma independiente · fuentes citadas' },
-    spottedError: { title: '¿Ha visto un error?', body: '¿Algo que arreglar? Díganoslo y lo corregiremos enseguida.', cta: 'Reportar un error →' },
-    partner: { title: 'Colabore con nosotros', body: 'Publicidad o colaboración en más de 25 sitios sobre Laponia.', cta: 'Contactar →' },
-    press: { title: 'Prensa y medios', body: 'Colaboraciones editoriales y kits de prensa.', cta: 'Consultas de prensa →' },
-    affiliate: 'Este sitio contiene enlaces de afiliación. Si reserva a través de estos enlaces, LaplandVibes puede recibir una comisión sin costo adicional para usted.',
+    about: { eyebrow: "Sobre LaplandVibes", body: "La guía definitiva de la Laponia finlandesa, desde la aurora boreal hasta el sol de medianoche. Experiencias seleccionadas, consejos locales y todo lo que necesita para planificar su viaje al Ártico.", badge: "Independiente · con fuentes citadas" },
+    spottedError: { title: "¿Ha detectado un error?", body: "¿Algo que necesite corrección? Avísenos y lo solucionaremos rápidamente.", cta: "Reportar un error →" },
+    partner: { title: "Buscamos colaboradores", body: "Publicidad y colaboraciones en 25+ sitios de Laponia.", cta: "Contactar →" },
+    press: { title: "Prensa y medios", body: "Colaboraciones editoriales y kits de prensa.", cta: "Contacto de prensa →" },
+    affiliate: "Este sitio contiene enlaces de afiliados. Si reserva a través de uno de ellos, LaplandVibes puede recibir una comisión sin coste adicional para usted.",
     legal: { privacy: 'Política de privacidad', cookie: 'Política de cookies', terms: 'Términos de servicio', contact: 'Contacto' },
   },
   'pt-BR': {
     copyright: '{{year}} #LaplandVibes, parte da rede #LaplandVibes',
-    tagline: 'O guia da Lapônia finlandesa, das auroras boreais ao sol da meia-noite.',
+    tagline: "O guia digital definitivo para viajar pela Lapônia finlandesa.",
     getApp: 'Baixar o app',
-    networkBadge: 'Rede da Lapônia finlandesa',
+    networkBadge: "Rede da Lapônia Finlandesa",
     websiteBy: 'Site criado por Yrityspaketit.fi',
-    groups: { stay: 'Onde dormir', eatDrink: 'Comer e beber', do: 'Fazer', explore: 'Explorar', essentials: 'Essenciais' },
+    groups: { stay: "Onde ficar", eatDrink: "Comer e beber", do: "O que fazer", explore: "Explorar", essentials: "Essenciais" },
     travelGuideKicker: 'Guia de viagem da Lapônia',
     pillars: { northernLights: 'Auroras boreais', huskySafaris: 'Safáris de husky', skiResorts: 'Estações de esqui', whereToStay: 'Onde ficar', thingsToDo: 'O que fazer', natureParks: 'Natureza e parques', destinations: 'Destinos', categories: 'Categorias', snowmobileTours: 'Passeios de moto de neve', hotels: 'Hotéis', activities: 'Atividades', flights: 'Voos', cars: 'Carros', packages: 'Pacotes', summer: 'Verão', findJobs: 'Buscar vagas', seasonalWork: 'Trabalho sazonal', employers: 'Empregadores', movingToFinland: 'Mudar-se para a Finlândia', workingConditions: 'Condições de trabalho', livingInLapland: 'Viver na Lapônia' },
-    about: { eyebrow: 'Sobre o LaplandVibes', body: 'O guia definitivo da Lapônia finlandesa, das auroras boreais ao sol da meia-noite. Experiências selecionadas, dicas locais e fontes citadas para planejar sua viagem ao Ártico.', badge: 'Mantido de forma independente · fontes à vista' },
-    spottedError: { title: 'Encontrou um erro?', body: 'Viu algo que precisa de correção? Avise: corrigimos imediatamente.', cta: 'Relatar um erro →' },
-    partner: { title: 'Faça parceria conosco', body: 'Anuncie ou colabore em mais de 25 sites da Lapônia.', cta: 'Entre em contato →' },
-    press: { title: 'Imprensa e mídia', body: 'Parcerias editoriais e kits de imprensa.', cta: 'Consultas de imprensa →' },
-    affiliate: 'Este site contém links de afiliados. Se você fizer uma reserva por meio destes links, o LaplandVibes pode receber comissão sem custo adicional para você.',
+    about: { eyebrow: "Sobre o LaplandVibes", body: "O guia definitivo da Lapônia finlandesa, da aurora boreal ao sol da meia-noite. Experiências selecionadas, dicas locais e o básico para planejar a sua viagem ao Ártico.", badge: "Independente · com fontes citadas" },
+    spottedError: { title: "Encontrou um erro?", body: "Algo que precise de correção? Avise-nos e corrigimos rapidinho.", cta: "Reportar um erro →" },
+    partner: { title: "Procuramos parceiros", body: "Anúncios e colaborações em 25+ sites sobre a Lapônia.", cta: "Entrar em contato →" },
+    press: { title: "Imprensa & mídia", body: "Parcerias editoriais e kits de imprensa.", cta: "Contato de imprensa →" },
+    affiliate: "Este site contém links de afiliados. Se você reservar por um deles, o LaplandVibes pode receber uma comissão sem custo adicional para você.",
     legal: { privacy: 'Política de privacidade', cookie: 'Política de cookies', terms: 'Termos de serviço', contact: 'Contato' },
   },
   'zh-CN': {
     copyright: '{{year}} #LaplandVibes，#LaplandVibes 网络成员',
-    tagline: '芬兰拉普兰旅游指南，从北极光到午夜阳光。',
+    tagline: "前往芬兰拉普兰旅行的终极数字指南。",
     getApp: '获取应用',
-    networkBadge: '芬兰拉普兰站点网络',
+    networkBadge: "芬兰拉普兰网络",
     websiteBy: '网站制作：Yrityspaketit.fi',
-    groups: { stay: '住', eatDrink: '吃喝', do: '玩', explore: '探索', essentials: '实用信息' },
+    groups: { stay: "住宿", eatDrink: "美食与饮品", do: "游玩", explore: "探索", essentials: "实用信息" },
     travelGuideKicker: '拉普兰旅游指南',
     pillars: { northernLights: '北极光', huskySafaris: '哈士奇雪橇', skiResorts: '滑雪场', whereToStay: '住宿', thingsToDo: '玩乐', natureParks: '自然与公园', destinations: '目的地', categories: '分类', snowmobileTours: '雪地摩托之旅', hotels: '酒店', activities: '活动', flights: '航班', cars: '租车', packages: '套餐', summer: '夏季', findJobs: '查找工作', seasonalWork: '季节性工作', employers: '雇主', movingToFinland: '移居芬兰', workingConditions: '工作条件', livingInLapland: '拉普兰生活' },
-    about: { eyebrow: '关于 LaplandVibes', body: '从北极光到午夜阳光，芬兰拉普兰的权威指南。精选体验、本地建议与注明来源的信息，助您规划北极之旅。', badge: '独立运营 · 来源公开' },
-    spottedError: { title: '发现错误了吗？', body: '有需要修正的地方吗？告诉我们，我们会立即更正。', cta: '报告错误 →' },
-    partner: { title: '与我们合作', body: '在超过 25 个拉普兰网站上投放广告或开展合作。', cta: '联系我们 →' },
-    press: { title: '媒体与新闻', body: '编辑合作与媒体资源包。', cta: '媒体咨询 →' },
-    affiliate: '本网站包含联盟链接。如果您通过这些链接预订，LaplandVibes 可获得佣金，您无需支付额外费用。',
+    about: { eyebrow: "关于 LaplandVibes", body: "芬兰拉普兰的终极指南，从极光到午夜阳光。精选体验、本地建议，以及规划北极之旅所需的一切。", badge: "独立运营 · 注明来源" },
+    spottedError: { title: "发现错误？", body: "需要修正的内容？告诉我们，我们会尽快处理。", cta: "报告错误 →" },
+    partner: { title: "寻找合作伙伴", body: "在 25+ 拉普兰主题网站上投放广告与合作。", cta: "联系我们 →" },
+    press: { title: "媒体与出版", body: "编辑合作与媒体资料包。", cta: "媒体联系 →" },
+    affiliate: "本网站包含联盟链接。如果您通过其中一个链接进行预订，LaplandVibes 可能会获得佣金，而您无需支付任何额外费用。",
     legal: { privacy: '隐私政策', cookie: 'Cookie 政策', terms: '使用条款', contact: '联系方式' },
   },
   ko: {
     copyright: '{{year}} #LaplandVibes, #LaplandVibes 네트워크의 일부',
-    tagline: '핀란드 라플란드 여행 가이드, 오로라부터 백야까지.',
+    tagline: "라플란드 여행을 위한 결정판 디지털 가이드.",
     getApp: '앱 받기',
-    networkBadge: '핀란드 라플란드 네트워크',
+    networkBadge: "라플란드 네트워크",
     websiteBy: '웹사이트 제작: Yrityspaketit.fi',
-    groups: { stay: '숙박', eatDrink: '음식과 음료', do: '체험', explore: '둘러보기', essentials: '필수 정보' },
+    groups: { stay: "숙박", eatDrink: "식음료", do: "체험", explore: "탐험", essentials: "필수 정보" },
     travelGuideKicker: '라플란드 여행 가이드',
     pillars: { northernLights: '오로라', huskySafaris: '허스키 사파리', skiResorts: '스키장', whereToStay: '숙소', thingsToDo: '즐길 거리', natureParks: '자연과 공원', destinations: '목적지', categories: '카테고리', snowmobileTours: '스노우모빌 투어', hotels: '호텔', activities: '액티비티', flights: '항공', cars: '렌터카', packages: '패키지', summer: '여름', findJobs: '일자리 찾기', seasonalWork: '계절 노동', employers: '고용주', movingToFinland: '핀란드 이주', workingConditions: '근로 조건', livingInLapland: '라플란드 생활' },
-    about: { eyebrow: 'LaplandVibes 소개', body: '오로라부터 백야까지, 핀란드 라플란드의 결정판 가이드. 엄선한 경험과 현지의 조언, 출처를 밝힌 정보로 북극 여행 계획을 돕습니다.', badge: '독립 운영 · 출처 명시' },
-    spottedError: { title: '오류를 발견하셨나요?', body: '수정이 필요한 부분이 있나요? 알려주시면 즉시 수정하겠습니다.', cta: '오류 신고 →' },
-    partner: { title: '저희와 협력하세요', body: '25개 이상의 라플란드 사이트에서 광고 또는 협업.', cta: '문의하기 →' },
-    press: { title: '언론·미디어', body: '편집 제휴 및 보도 자료.', cta: '언론 문의 →' },
-    affiliate: '이 사이트에는 제휴 링크가 포함되어 있습니다. 이러한 링크를 통해 예약하시면 귀하에게 추가 비용이 발생하지 않으며, LaplandVibes가 수수료를 받습니다.',
+    about: { eyebrow: "LaplandVibes 소개", body: "오로라부터 백야까지, 라플란드의 결정판 가이드. 엄선된 경험, 현지 팁, 그리고 북극권 여행 계획에 필요한 모든 정보.", badge: "독립 매체 · 출처 명시" },
+    spottedError: { title: "오류를 발견하셨나요?", body: "수정이 필요한 내용이 있나요? 알려주시면 신속히 처리해 드립니다.", cta: "오류 신고하기 →" },
+    partner: { title: "파트너를 찾고 있습니다", body: "라플란드 25개 이상의 사이트에서 광고 및 파트너십을 운영합니다.", cta: "문의하기 →" },
+    press: { title: "언론 및 미디어", body: "에디토리얼 협업 및 프레스 키트 제공.", cta: "언론 문의 →" },
+    affiliate: "이 사이트는 제휴 링크를 포함하고 있습니다. 해당 링크를 통해 예약하시면 귀하께 추가 비용 없이 LaplandVibes가 수수료를 받을 수 있습니다.",
     legal: { privacy: '개인정보 처리방침', cookie: '쿠키 정책', terms: '이용 약관', contact: '연락처' },
   },
   fr: {
     copyright: '{{year}} #LaplandVibes, partie du réseau #LaplandVibes',
-    tagline: 'Le guide de voyage de la Laponie finlandaise, des aurores boréales au soleil de minuit.',
+    tagline: "Le guide numérique de référence pour voyager en Laponie finlandaise.",
     getApp: "Obtenir l'app",
-    networkBadge: 'Réseau Laponie finlandaise',
+    networkBadge: "Réseau de la Laponie finlandaise",
     websiteBy: 'Site réalisé par Yrityspaketit.fi',
-    groups: { stay: 'Où dormir', eatDrink: 'Manger & boire', do: 'À faire', explore: 'Explorer', essentials: 'L\'essentiel' },
+    groups: { stay: "Se loger", eatDrink: "Manger et boire", do: "Faire", explore: "Explorer", essentials: "Essentiels" },
     travelGuideKicker: 'Guide de voyage Laponie',
     pillars: { northernLights: 'Aurores boréales', huskySafaris: 'Safaris en traîneau à chiens', skiResorts: 'Stations de ski', whereToStay: 'Hébergement', thingsToDo: 'Activités', natureParks: 'Nature et parcs', destinations: 'Destinations', categories: 'Catégories', snowmobileTours: 'Excursions en motoneige', hotels: 'Hôtels', activities: 'Activités', flights: 'Vols', cars: 'Location de voitures', packages: 'Forfaits', summer: 'Été', findJobs: 'Trouver un emploi', seasonalWork: 'Travail saisonnier', employers: 'Employeurs', movingToFinland: 'S\'installer en Finlande', workingConditions: 'Conditions de travail', livingInLapland: 'Vivre en Laponie' },
-    about: { eyebrow: 'À propos de LaplandVibes', body: 'Le guide de référence pour la Laponie finlandaise, des aurores boréales au soleil de minuit. Expériences sélectionnées, conseils locaux et tout pour préparer votre voyage en Arctique.', badge: 'Géré indépendamment · sources citées' },
-    spottedError: { title: 'Repéré une erreur ?', body: 'Quelque chose à corriger ? Dites-le-nous : nous corrigeons immédiatement.', cta: 'Signaler une erreur →' },
-    partner: { title: 'Devenir partenaire', body: 'Publicité ou collaboration sur plus de 25 sites consacrés à la Laponie.', cta: 'Nous contacter →' },
-    press: { title: 'Presse & médias', body: 'Partenariats éditoriaux et kits de presse.', cta: 'Demandes presse →' },
-    affiliate: 'Ce site contient des liens d\'affiliation. Si vous réservez via ces liens, LaplandVibes peut recevoir une commission sans coût supplémentaire pour vous.',
+    about: { eyebrow: "À propos de LaplandVibes", body: "Le guide de référence sur la Laponie finlandaise, des aurores boréales au soleil de minuit. Expériences sélectionnées, conseils locaux et tout ce qu'il vous faut pour planifier votre voyage en Arctique.", badge: "Indépendant · sources citées" },
+    spottedError: { title: "Vous avez repéré une erreur ?", body: "Quelque chose à corriger ? Faites-le-nous savoir et nous y remédierons rapidement.", cta: "Signaler une erreur →" },
+    partner: { title: "Nous cherchons des partenaires", body: "Publicité et partenariats sur 25+ sites en Laponie.", cta: "Nous contacter →" },
+    press: { title: "Presse et médias", body: "Partenariats éditoriaux et kits presse.", cta: "Contact presse →" },
+    affiliate: "Ce site contient des liens d'affiliation. Si vous réservez via l'un d'eux, LaplandVibes peut percevoir une commission sans frais supplémentaires pour vous.",
     legal: { privacy: 'Politique de confidentialité', cookie: 'Politique des cookies', terms: 'Conditions d\'utilisation', contact: 'Contact' },
   },
   it: {
     copyright: '{{year}} #LaplandVibes, parte della rete #LaplandVibes',
-    tagline: 'La guida di viaggio della Lapponia finlandese, dalle aurore al sole di mezzanotte.',
+    tagline: "La guida digitale di riferimento per viaggiare nella Lapponia finlandese.",
     getApp: "Scarica l'app",
-    networkBadge: 'Rete della Lapponia finlandese',
+    networkBadge: "Rete della Lapponia finlandese",
     websiteBy: 'Sito realizzato da Yrityspaketit.fi',
-    groups: { stay: 'Dove dormire', eatDrink: 'Mangiare e bere', do: 'Da fare', explore: 'Esplorare', essentials: 'Informazioni utili' },
+    groups: { stay: "Dormire", eatDrink: "Mangiare e bere", do: "Fare", explore: "Esplorare", essentials: "Essenziali" },
     travelGuideKicker: 'Guida di viaggio Lapponia',
     pillars: { northernLights: 'Aurora boreale', huskySafaris: 'Safari con husky', skiResorts: 'Stazioni sciistiche', whereToStay: 'Alloggi', thingsToDo: 'Cose da fare', natureParks: 'Natura e parchi', destinations: 'Destinazioni', categories: 'Categorie', snowmobileTours: 'Tour in motoslitta', hotels: 'Hotel', activities: 'Attività', flights: 'Voli', cars: 'Autonoleggio', packages: 'Pacchetti', summer: 'Estate', findJobs: 'Cerca lavoro', seasonalWork: 'Lavoro stagionale', employers: 'Datori di lavoro', movingToFinland: 'Trasferirsi in Finlandia', workingConditions: 'Condizioni di lavoro', livingInLapland: 'Vivere in Lapponia' },
-    about: { eyebrow: 'Su LaplandVibes', body: 'La guida definitiva alla Lapponia finlandese, dalle aurore boreali al sole di mezzanotte. Esperienze selezionate, consigli locali e fonti citate per pianificare il Suo viaggio nell\'Artico.', badge: 'Gestita in modo indipendente · fonti citate' },
-    spottedError: { title: 'Notato un errore?', body: 'C\'è qualcosa da correggere? Ce lo dica: correggeremo subito.', cta: 'Segnala un errore →' },
-    partner: { title: 'Collabora con noi', body: 'Pubblicità o collaborazione su oltre 25 siti dedicati alla Lapponia.', cta: 'Mettersi in contatto →' },
-    press: { title: 'Stampa e media', body: 'Collaborazioni editoriali e kit stampa.', cta: 'Richieste stampa →' },
-    affiliate: 'Questo sito contiene link di affiliazione. Se Lei prenota tramite questi link, LaplandVibes può ricevere una commissione senza alcun costo aggiuntivo per Lei.',
+    about: { eyebrow: "Su LaplandVibes", body: "La guida definitiva della Lapponia finlandese, dall'aurora boreale al sole di mezzanotte. Esperienze selezionate, consigli locali e tutto ciò che Le serve per pianificare il Suo viaggio nell'Artico.", badge: "Indipendente · con fonti citate" },
+    spottedError: { title: "Ha notato un errore?", body: "Qualcosa da correggere? Ce lo segnali e provvederemo rapidamente.", cta: "Segnalare un errore →" },
+    partner: { title: "Cerchiamo partner", body: "Pubblicità e collaborazioni su 25+ siti della Lapponia.", cta: "Contattarci →" },
+    press: { title: "Stampa e media", body: "Collaborazioni editoriali e kit stampa.", cta: "Contatto stampa →" },
+    affiliate: "Questo sito contiene link di affiliazione. Se prenota tramite uno di essi, LaplandVibes può ricevere una commissione senza alcun costo aggiuntivo per Lei.",
     legal: { privacy: 'Informativa sulla privacy', cookie: 'Informativa sui cookie', terms: 'Termini di servizio', contact: 'Contatti' },
   },
   nl: {
     copyright: '{{year}} #LaplandVibes, onderdeel van het #LaplandVibes-netwerk',
-    tagline: 'De reisgids voor Fins Lapland, van het noorderlicht tot de middernachtzon.',
+    tagline: "De toonaangevende digitale gids om door Fins Lapland te reizen.",
     getApp: 'Download de app',
-    networkBadge: 'Netwerk Fins Lapland',
+    networkBadge: "Netwerk voor Fins Lapland",
     websiteBy: 'Website door Yrityspaketit.fi',
-    groups: { stay: 'Verblijf', eatDrink: 'Eten & drinken', do: 'Beleven', explore: 'Ontdekken', essentials: 'Praktisch' },
+    groups: { stay: "Overnachten", eatDrink: "Eten en drinken", do: "Doen", explore: "Verkennen", essentials: "Essentieel" },
     travelGuideKicker: 'Lapland-reisgids',
     pillars: { northernLights: 'Noorderlicht', huskySafaris: "Huskysafari's", skiResorts: 'Skigebieden', whereToStay: 'Overnachten', thingsToDo: 'Activiteiten', natureParks: 'Natuur en parken', destinations: 'Bestemmingen', categories: 'Categorieën', snowmobileTours: 'Sneeuwscootertochten', hotels: 'Hotels', activities: 'Activiteiten', flights: 'Vluchten', cars: 'Autoverhuur', packages: 'Pakketten', summer: 'Zomer', findJobs: 'Vacatures', seasonalWork: 'Seizoenswerk', employers: 'Werkgevers', movingToFinland: 'Verhuizen naar Finland', workingConditions: 'Arbeidsvoorwaarden', livingInLapland: 'Wonen in Lapland' },
-    about: { eyebrow: 'Over LaplandVibes', body: 'De definitieve gids voor Fins Lapland, van het noorderlicht tot de middernachtzon. Geselecteerde ervaringen, lokale tips en duidelijke bronnen om uw arctische reis te plannen.', badge: 'Onafhankelijk beheerd · bronnen zichtbaar' },
-    spottedError: { title: 'Een fout gezien?', body: 'Iets dat aangepast moet worden? Laat het ons weten en we corrigeren het meteen.', cta: 'Fout melden →' },
-    partner: { title: 'Word partner', body: 'Adverteer of werk samen op meer dan 25 Lapland-sites.', cta: 'Neem contact op →' },
-    press: { title: 'Pers & media', body: 'Redactionele partnerschappen en perskits.', cta: 'Pers-aanvragen →' },
-    affiliate: 'Deze site bevat affiliate-links. Als u via deze links boekt, kan LaplandVibes een commissie ontvangen zonder extra kosten voor u.',
+    about: { eyebrow: "Over LaplandVibes", body: "De definitieve gids voor Fins Lapland, van het noorderlicht tot de middernachtzon. Geselecteerde ervaringen, lokale tips en alles wat u nodig heeft om uw arctische reis te plannen.", badge: "Onafhankelijk · met bronvermelding" },
+    spottedError: { title: "Een fout gevonden?", body: "Iets dat verbeterd moet worden? Laat het ons weten en wij lossen het snel op.", cta: "Een fout melden →" },
+    partner: { title: "Wij zoeken partners", body: "Adverteren en samenwerkingen op 25+ sites in Lapland.", cta: "Neem contact op →" },
+    press: { title: "Pers en media", body: "Redactionele samenwerkingen en perskits.", cta: "Perscontact →" },
+    affiliate: "Deze site bevat affiliate-links. Als u via een van deze links boekt, kan LaplandVibes een commissie ontvangen zonder extra kosten voor u.",
     legal: { privacy: 'Privacybeleid', cookie: 'Cookiebeleid', terms: 'Gebruiksvoorwaarden', contact: 'Contact' },
   },
   sv: {
     copyright: '{{year}} #LaplandVibes, en del av #LaplandVibes-nätverket',
-    tagline: 'Reseguiden till finska Lappland, från norrsken till midnattssol.',
+    tagline: "Det definitiva digitala hemmet för resor i finska Lappland.",
     getApp: 'Hämta appen',
-    networkBadge: 'Nätverket för finska Lappland',
+    networkBadge: "Nätverket för finska Lappland",
     websiteBy: 'Webbplats av Yrityspaketit.fi',
-    groups: { stay: 'Bo', eatDrink: 'Ät & drick', do: 'Gör', explore: 'Upptäck', essentials: 'Praktiskt' },
+    groups: { stay: "Boende", eatDrink: "Mat & dryck", do: "Göra", explore: "Utforska", essentials: "Praktiskt" },
     travelGuideKicker: 'Lapplands reseguide',
     pillars: { northernLights: 'Norrsken', huskySafaris: 'Huskysafarier', skiResorts: 'Skidorter', whereToStay: 'Boende', thingsToDo: 'Att göra', natureParks: 'Natur och parker', destinations: 'Resmål', categories: 'Kategorier', snowmobileTours: 'Snöskotersafarier', hotels: 'Hotell', activities: 'Aktiviteter', flights: 'Flyg', cars: 'Bilar', packages: 'Paket', summer: 'Sommar', findJobs: 'Hitta jobb', seasonalWork: 'Säsongsarbete', employers: 'Arbetsgivare', movingToFinland: 'Flytta till Finland', workingConditions: 'Arbetsvillkor', livingInLapland: 'Bo i Lappland' },
-    about: { eyebrow: 'Om LaplandVibes', body: 'Reseguiden till finska Lappland, från norrsken till midnattssol. Handplockade upplevelser, lokal kunskap och tydliga källor för att planera din arktiska resa.', badge: 'Oberoende drivet · källor redovisade' },
-    spottedError: { title: 'Hittade du ett fel?', body: 'Ser du något som behöver rättas till? Berätta för oss, så korrigerar vi det direkt.', cta: 'Rapportera ett fel →' },
-    partner: { title: 'Bli partner med oss', body: 'Annonsera eller samarbeta på över 25 sajter om Lappland.', cta: 'Kontakta oss →' },
-    press: { title: 'Press & media', body: 'Redaktionella samarbeten och pressmaterial.', cta: 'Presskontakt →' },
-    affiliate: 'Denna webbplats innehåller affiliate-länkar. Om du bokar via dessa länkar kan LaplandVibes få en provision utan extra kostnad för dig.',
+    about: { eyebrow: "Om LaplandVibes", body: "Den definitiva guiden till finska Lappland, från revontulet till midnattssolen. Utvalda upplevelser, insidertips och det praktiska du behöver för din arktiska resa.", badge: "Oberoende driven · källor anges" },
+    spottedError: { title: "Hittat ett fel?", body: "Ser du något som behöver rättas till? Berätta för oss, så fixar vi det direkt.", cta: "Rapportera ett fel →" },
+    partner: { title: "Bli partner med oss", body: "Annonsera eller samarbeta på 25+ Lapplandssajter.", cta: "Kontakta oss →" },
+    press: { title: "Press & media", body: "Redaktionella samarbeten och pressmaterial.", cta: "Pressfrågor →" },
+    affiliate: "Den här sajten innehåller affiliatelänkar. Om du bokar via dessa länkar kan LaplandVibes få en provision, utan extra kostnad för dig.",
     legal: { privacy: 'Integritetspolicy', cookie: 'Cookiepolicy', terms: 'Användarvillkor', contact: 'Kontakt' },
   },
 };
@@ -1134,8 +1133,8 @@ function ContactModal({ kind, title, c, lang, onClose }: { kind: ContactKind; ti
     }
   }
 
-  const inputStyle: React.CSSProperties = { width: '100%', padding: '10px 14px', borderRadius: 12, border: '1.5px solid #64748B', fontSize: 16, color: '#0F172A', background: '#fff' };
-  const labelStyle: React.CSSProperties = { fontSize: 15, fontWeight: 700, marginBottom: 4, display: 'block' };
+  const inputStyle: React.CSSProperties = { width: '100%', padding: '10px 12px', borderRadius: 8, border: '1.5px solid rgba(0,47,108,0.25)', fontSize: 14, color: '#1f2937', background: '#fff', outline: 'none' };
+  const labelStyle: React.CSSProperties = { fontSize: 12, fontWeight: 600, color: BLUE, marginBottom: 4, display: 'block' };
 
   return (
     <div
@@ -1144,6 +1143,7 @@ function ContactModal({ kind, title, c, lang, onClose }: { kind: ContactKind; ti
       style={{ position: 'fixed', inset: 0, zIndex: 9999, background: 'rgba(15,23,42,0.7)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 16, backdropFilter: 'blur(2px)' }}
     >
       <div style={{ background: WHITE, borderRadius: 16, width: '100%', maxWidth: 460, maxHeight: '90vh', overflowY: 'auto', boxShadow: '0 20px 60px rgba(0,0,0,0.35)', position: 'relative' }}>
+        <div style={{ height: 4, width: '100%', background: 'linear-gradient(90deg, #EC4899, #f472b6)' }} />
         <button
           onClick={onClose} aria-label={c.close}
           /* 44x44 hit area (WCAG 2.5.5). top/right pulled 12→6 so the 20px glyph
@@ -1155,13 +1155,13 @@ function ContactModal({ kind, title, c, lang, onClose }: { kind: ContactKind; ti
         <div style={{ padding: '24px 24px 28px' }}>
           {status === 'success' ? (
             <div style={{ textAlign: 'center', padding: '16px 0' }}>
-              <p className="lvy-ots" style={{ fontSize: 24, marginBottom: 10 }}>{c.successTitle}</p>
-              <p style={{ marginBottom: 22 }}>{c.successBody}</p>
+              <p className="font-heading" style={{ fontSize: 24, color: BLUE, marginBottom: 10, letterSpacing: '0.02em' }}>{c.successTitle}</p>
+              <p style={{ fontSize: 15, color: '#374151', lineHeight: 1.6, marginBottom: 22 }}>{c.successBody}</p>
               <button onClick={onClose} style={{ background: PINK_FILL, color: '#fff', border: 'none', borderRadius: 999, padding: '11px 26px', fontSize: 14, fontWeight: 600, cursor: 'pointer' }}>{c.close}</button>
             </div>
           ) : (
             <form onSubmit={submit} noValidate>
-              <p className="lvy-ots" style={{ fontSize: 24, marginBottom: 18, paddingRight: 24 }}>{title}</p>
+              <p className="font-heading" style={{ fontSize: 22, color: BLUE, marginBottom: 18, letterSpacing: '0.02em', paddingRight: 24 }}>{title}</p>
               <div style={{ marginBottom: 12 }}>
                 <label style={labelStyle} htmlFor="cf-name">{c.name}</label>
                 <input id="cf-name" type="text" value={name} onFocus={trackStart} onChange={(e) => setName(e.target.value)} style={inputStyle} autoComplete="name" required />
@@ -1257,18 +1257,13 @@ const SOVELLUSKUVAN_OTSIKKO = {
   es: 'Fotos de la imagen de la aplicación', pt: 'Fotos na imagem do aplicativo', nl: 'Foto’s in de app-afbeelding', ja: 'アプリ画像内の写真', ko: '앱 이미지 속 사진', zh: '应用图片中的照片',
 };
 
-/** Sivuston omien linkkien otsikko. Sama sanasto kuin ADVERTISE_HERE. */
-const TALLA_SIVUSTOLLA = {
-  en: 'On this site', fi: 'Tällä sivustolla', sv: 'På den här webbplatsen', de: 'Auf dieser Website', fr: 'Sur ce site', it: 'Su questo sito',
-  es: 'En este sitio web', pt: 'Neste site', nl: 'Op deze website', ja: 'このサイトの内容', ko: '이 사이트 둘러보기', zh: '本站内容',
-};
-
 export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPillarClick, editorialNote, extraLegalLinks = [], legalPaths, dict, websiteByHref = 'https://yrityspaketit.fi' }: SharedFooterProps) {
   const d = mergeDict(dict);
   const siteGroups = buildSiteGroups(d);
   const [contactKind, setContactKind] = useState<ContactKind | null>(null);
   const lang = detectLangFromURL();
   const contactCopy = CONTACT_FORM_COPY[lang] ?? CONTACT_FORM_COPY.en;
+  const siteSlug = typeof window === 'undefined' ? 'laplandvibes' : siteSlugFromHost(window.location.hostname);
   // Same locale detection the labels use, keeps legal links inside /fi /de /ja
   // /es /br /cn /kr /fr /it /nl instead of dropping the visitor back to EN.
   const localePrefix = LOCALE_PATH_PREFIX[lang] ?? '';
@@ -1493,95 +1488,440 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
     };
   }, []);
 
-  const tabletti = useMedia('(min-width: 768px)');
-  const [auki, setAuki] = useState<string | null>(null);
-  const siteSlug = typeof window === 'undefined' ? 'laplandvibes' : siteSlugFromHost(window.location.hostname);
-  // Hubissa linkit ovat matkaopas, muilla sivuston omat sivut (laplandworkissa "Etsi töitä", laplandgiftsissä "Kategoriat").
-  const omatOtsikko = siteSlug === 'laplandvibes' || pillarLinks === defaultPillarLinks ? d.travelGuideKicker : TALLA_SIVUSTOLLA[normalizeAdLocale(lang)];
-  const cta = (t: string) => t.replace(/\s*[→›»➔]\s*$/, '');
-  /** Puhelimella otsikko on nappi, joka avaa luettelon; tabletista ylöspäin kaikki on auki. Linkit ovat aina sivulla. */
-  const otsikko = (avain: string, teksti: string) => (
-    <h3>
-      {tabletti ? teksti : (
-        <button type="button" className="lvy-avaa" aria-expanded={auki === avain} aria-controls={`lvy-ala-${avain}`} onClick={() => setAuki(auki === avain ? null : avain)}>
-          {teksti}
-          <ChevronDown aria-hidden="true" />
-        </button>
-      )}
-    </h3>
-  );
-  const kiinni = (avain: string) => !tabletti && auki !== avain;
-
   // data-fv: footer build version. Bump when a footer fix must bypass a stale
   // Cloudflare edge-cached chunk that rebuilt to the same hashed name.
   return (
-    <footer data-fv="20261218" className="lvy">
+    <footer data-fv="20261218b">
 
-      {/* Suomen sininen kaista: merkki, somenapit, sovellus ja verkoston sivustot ryhmittäin */}
-      <div className="lvy-ala-sini">
-        <div className="lvy-ala-sisus">
-          <div className="lvy-ala-alku">
-            <div>
-              <img src="/lv-footer-logo.webp" alt="#LaplandVibes" width={1392} height={182} loading="lazy" decoding="async" />
-              <p>{d.tagline}</p>
+      {/* ═══ BAND A: BLUE, Network badge, Logo + socials, full site network ═══ */}
+      <div style={{ background: BLUE }}>
+        <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-12 py-8 sm:py-10">
+
+          {/* Finnish Lapland Network badge */}
+          <div className="flex items-center gap-3 mb-6 sm:mb-7">
+            <div className="flex-1 h-px" style={{ background: 'rgba(248,250,252,0.25)' }} />
+            <div
+              /* text-[12px] not text-xs: text-xs also sets line-height, which
+                 measurably changed this badge on DESKTOP (28px -> 26.3px tall).
+                 An arbitrary size sets font-size only, so sm:text-xs still owns
+                 desktop exactly as before. Same reason for every sm: pair below. */
+              className="flex items-center gap-2 px-3 py-1.5 rounded-full text-[14px] font-medium"
+              style={{ background: 'rgba(248,250,252,0.08)', border: '1px solid rgba(248,250,252,0.3)', color: WHITE }}
+            >
+              <div
+                className="relative flex-shrink-0 overflow-hidden"
+                style={{ width: 20, height: 13, borderRadius: 2, background: WHITE, border: '1px solid rgba(0,47,108,0.5)' }}
+              >
+                <div className="absolute left-0 right-0" style={{ top: 4, height: 4, background: BLUE }} />
+                <div className="absolute top-0 bottom-0" style={{ left: 5, width: 4, background: BLUE }} />
+              </div>
+              {d.networkBadge}
             </div>
-            <div className="lvy-ala-some">
-              {socials.map((so) => (
-                <a key={so.label} href={so.href} target="_blank" rel="noopener noreferrer" aria-label={so.label} className={so.label.startsWith('Pinterest') ? 'lvy-koko' : undefined} style={{ background: so.bg, color: so.fg }}>
-                  {so.icon}
+            <div className="flex-1 h-px" style={{ background: 'rgba(248,250,252,0.25)' }} />
+          </div>
+
+          {/* Logo + somenapit SAMALLA rivillä, iskulause ja sovellusnappi niiden alla (Vesa 16.11.2026: "miksi
+              footerin logo ja sosiaalisen median linkit ei ole samalla rivillä"). Ennen napit keskitettiin koko
+              vasemman lohkon (logo + iskulause + nappi) korkeuteen, joten ne osuivat iskulauseen kohdalle.
+              Ruudukko: tabletista ylöspäin rivi 1 = logo | napit, rivi 2 = iskulause, rivi 3 = sovellusnappi.
+              Puhelimella järjestys on DOM-järjestys: logo, iskulause, sovellusnappi, napit. */}
+          <div className="grid grid-cols-1 md:grid-cols-[1fr_auto] md:items-center gap-x-8 mb-7 sm:mb-8">
+              {/* Koko 16.11.2026 (Vesa: "miten footerin logo on noin iso että hajottaa muut osiot").
+                  15.11. vaihdettu virallinen tekstilogo (1392 × 182) on tiukemmin rajattu ja paksumpi kuin
+                  edeltäjänsä, joten vanhalla korkeudella (56 px) se oli 428 px leveä: 51 % tabletin
+                  näytöstä, ja kuusi somenappia rivittyi kahdelle riville sen vieressä. Korkeus 28/32/36 px
+                  = leveys 214/245/275 px. width/height varaavat tilan ennen kuvan latautumista. */}
+              <img
+                src="/lv-footer-logo.webp"
+                alt="#LaplandVibes"
+                width={1392}
+                height={182}
+                className="h-7 sm:h-8 md:h-9 w-auto max-w-full justify-self-start md:col-start-1 md:row-start-1"
+                loading="lazy"
+                decoding="async"
+              />
+              <p
+                className="text-[15px] font-normal mt-2 md:col-span-2 md:row-start-2"
+                style={{ color: 'rgba(248,250,252,0.75)' }}
+              >
+                {d.tagline}
+              </p>
+              {/* App CTA — the network's only owned channel into the mobile app.
+                  Pink pill, phone glyph, deep-links to app.laplandvibes.com. */}
+              <a
+                href="https://app.laplandvibes.com"
+                target="_blank"
+                rel="noopener"
+                data-umami-event="app_cta"
+                data-umami-event-surface="footer"
+                className="inline-flex items-center gap-1.5 mt-3 px-3.5 py-2 rounded-full text-[15px] font-semibold transition-colors duration-200 min-h-[44px] lg:min-h-0 justify-self-start md:col-start-1 md:row-start-3"
+                // #FFFFFF, ei #F9FAFB: lumenvalkoinen jaa 4,40:1 -- juuri alle rajan.
+                style={{ background: PINK_FILL, color: '#FFFFFF' }}
+                onMouseEnter={e => { (e.currentTarget as HTMLElement).style.background = PINK_FILL_HOVER; }}
+                onMouseLeave={e => { (e.currentTarget as HTMLElement).style.background = PINK_FILL; }}
+              >
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12" y2="18"/></svg>
+                {d.getApp}
+              </a>
+
+            {/* gap-2 puhelimella: kuusi 44 px:n nappia + 10 px välit = 314 px ei mahtunut 360 px:n
+                puhelimen 312 px:iin ja X putosi yksin toiselle riville. md+ ei rivity koskaan. */}
+            <div className="flex items-center gap-2 sm:gap-3 flex-wrap md:flex-nowrap mt-6 md:mt-0 md:col-start-2 md:row-start-1 md:justify-self-end">
+              {socials.map((s) => (
+                <a
+                  key={s.label}
+                  href={s.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={s.label}
+                  className="w-11 h-11 lg:w-10 lg:h-10 flex items-center justify-center overflow-hidden rounded-full transition-transform duration-200 hover:scale-110 focus-visible:scale-110 motion-reduce:transition-none motion-reduce:hover:scale-100"
+                  style={{ background: s.bg, border: '1px solid rgba(248,250,252,0.4)', color: s.fg }}
+                >
+                  {s.icon}
                 </a>
               ))}
             </div>
-            <a href="https://app.laplandvibes.com" target="_blank" rel="noopener" data-umami-event="app_cta" data-umami-event-surface="footer" className="lvy-nappi lvy-ala-appi">
-              {d.getApp}
-            </a>
           </div>
 
-          <ul className="lvy-ala-ryhmat" aria-label={d.networkBadge}>
-            {siteGroups.map((group, i) => (
-              <li key={group.title}>
-                {otsikko(`r${i}`, group.title)}
-                <ul id={`lvy-ala-r${i}`} hidden={kiinni(`r${i}`)}>
+          {/* Site network grid, 5 columns from tablet (md) up. 16.10.2026: below lg it was 3 columns, so the fifth
+              group fell to a second row next to an empty slot and the footer was 2 409 px tall on a tablet
+              (1 554 px at 1024 px). At 768 px five columns with a 20 px gap leave ~128 px each: long names wrap
+              to two lines, nothing overflows (measured de, the longest). */}
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-x-6 gap-y-7 sm:gap-x-10 md:gap-x-5 lg:gap-x-10 sm:gap-y-8">
+            {siteGroups.map((group) => (
+              <div key={group.title}>
+                <h3
+                  className="font-body text-[13px] font-bold mb-4 pb-2.5 uppercase tracking-[0.12em] border-b"
+                  style={{ color: WHITE, borderColor: 'rgba(248,250,252,0.25)' }}
+                >
+                  {group.title}
+                </h3>
+                <ul className="space-y-0 lg:space-y-3.5">
                   {group.links.map((link) => (
-                    <li key={link.url}>
-                      {/* 🔴 EI noreferreria (Vesa 2026-08-10). Nämä ovat verkoston OMIA sivustoja. noreferrer riisuu
-                          Referer-otsakkeen, jolloin sivustojen keskinäinen liikenne näkyy GA4:ssä "direct"inä eikä
-                          "referral"ina. noopener säilyy. */}
-                      <a href={localeHref(link.url, localePrefix)} target="_blank" rel="noopener">{sido(link.name)}</a>
+                    <li key={link.name}>
+                      {/* 🔴 EI noreferreria (Vesa 2026-08-10). Nama ovat verkoston OMIA
+                          sivustoja. noreferrer riisuu Referer-otsakkeen, jolloin 29
+                          sivuston keskinainen liikenne nakyy jokaisen GA4:ssa "direct"ina
+                          eika "referral"ina — emme nae oman verkostomme sisaista
+                          virtausta lainkaan. noopener sailyy (turvahyoty); noreferrer ei
+                          anna mitaan lisaa omille domaineille. */}
+                      <a
+                        href={localeHref(link.url, localePrefix)}
+                        target="_blank"
+                        rel="noopener"
+                        /* min-w matters as much as min-h here: the link is
+                           inline-flex, so its hit box is exactly as wide as the
+                           label — and short locale labels ("Offres", "Erbjudanden")
+                           came out 37px wide. lg: restores the plain inline box.
+
+                           🔴🔴 lg:, EI sm: (mitattu 14.9.2026). Jokainen taman tiedoston
+                           kosketuskohde oli 44 px puhelimessa ja kutistui `sm:`-kohdassa
+                           — mutta sm: on 640 px, eli TABLETTI on yha sormikayttoinen.
+                           768 px:lla nama rivit olivat 18 px, some-ikonit 40 px,
+                           pillerit 38 px ja "Lataa sovellus" 36 px. Hiiri alkaa vasta
+                           lg:sta (1024 px), joten kosketuskoon saa purkaa vasta siina.
+                           Verkoston saanto: mittaa 360/390/412/768/1280, kosketus <1024. */
+                        /* 16.11.2026: items-start + py-3, ei items-center. Keskitettynä yksirivinen linkki alkoi 13 px ja
+                           kaksirivinen 4 px laatikkonsa yläreunasta: palstojen ensimmäiset rivit olivat tabletilla ja
+                           puhelimella 9 px eri tasolla ja rivivälit vaihtelivat (mitattu 820 ja 375 px). Nyt teksti alkaa
+                           aina 12 px laatikon yläreunasta ja tekstien väli on sama; kosketuskorkeus yhä vähintään 44 px. */
+                        className="text-[15px] font-medium leading-snug transition-colors duration-200 inline-flex items-start py-3 min-h-[44px] min-w-[44px] lg:inline lg:py-0 lg:min-h-0 lg:min-w-0"
+                        style={{ color: 'rgba(248,250,252,0.92)' }}
+                        onMouseEnter={e => ((e.currentTarget as HTMLElement).style.color = '#EC4899')}
+                        onMouseLeave={e => ((e.currentTarget as HTMLElement).style.color = 'rgba(248,250,252,0.92)')}
+                      >
+                        {sido(link.name)}
+                      </a>
                     </li>
                   ))}
                 </ul>
-              </li>
+              </div>
             ))}
-          </ul>
+          </div>
         </div>
       </div>
 
-      {/* Vaalea kaista: sivuston omat sivut, yhteydenotot, verkosto ja lakitiedot */}
-      <div className="lvy-ala-valo">
-        <div className="lvy-ala-sisus">
-          <div className="lvy-ala-palstat">
-            <nav aria-label={omatOtsikko}>
-              <h3>{omatOtsikko}</h3>
-              <ul className="lvy-ala-oma">
-                {pillarLinks.map((link) => {
-                  // Lokalisoitu nimi dictistä; hubin propilla tulevat linkit (ei keytä) kantavat oman valmiiksi lokalisoidun nimensä.
-                  const label = sido(link.key ? (d.pillars[link.key] ?? link.name) : link.name);
-                  const to = localeHref(link.href, localePrefix);
-                  return (
-                    <li key={link.href}>
-                      {/^https?:\/\//.test(link.href)
-                        ? <a href={to} target="_blank" rel="noopener" onClick={() => onPillarClick?.(link.name)}>{label}</a>
-                        : <Link to={to} onClick={() => onPillarClick?.(link.name)}>{label}</Link>}
-                    </li>
-                  );
-                })}
-              </ul>
-            </nav>
+      {/* ═══ BAND B: WHITE, Pillar pills, About, contact CTAs, copyright + legal ═══ */}
+      <div style={{ background: WHITE }}>
+        <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-12 py-10">
 
-            <ul className="lvy-ala-rivit">
-              {/* Yrittäjän reitti mainospaikkoihin: tämän sivuston paikat ja hinnat. Korvaa sivulla olleen vapaan paikan laatan. */}
-              <li>
+          {/* Travel Guide pillar pills */}
+          <div className="mb-8">
+            <p
+              className="text-[13px] font-semibold uppercase tracking-[0.14em] mb-4 sm:mb-5"
+              style={{ color: BLUE }}
+            >
+              {d.travelGuideKicker}
+            </p>
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:flex lg:flex-wrap gap-2 sm:gap-2.5">
+              {pillarLinks.map((link) => {
+                const isExternal = /^https?:\/\//.test(link.href);
+                // Lokalisoitu label dictista; hubin propilla tulevat linkit (ei keytä)
+                // kantavat oman valmiiksi lokalisoidun nimensä.
+                const label = link.key ? (d.pillars[link.key] ?? link.name) : link.name;
+                // Alle lg:n pillerit ovat 2/3-sarakkeinen ruudukko, joten pitkä nimi rivittyy
+                // pillerin sisään. nowrap valutti sen naapuripillerin päälle: mitattu 23.9.2026
+                // 163 kertaa 28 sivustolla (12 kieltä, 320–1023 px). Korea katkeaa vain
+                // välilyönnistä (keep-all), ei kesken sanan. lg: palauttaa yhden rivin.
+                const pillClassName = "text-[13px] sm:text-sm font-semibold px-3 sm:px-4 py-2.5 sm:py-2 rounded-full transition-all duration-200 hover:scale-105 whitespace-normal text-center [text-wrap:balance] [&:lang(ko)]:break-keep lg:whitespace-nowrap inline-flex items-center justify-center min-h-[44px] min-w-[44px] lg:min-h-0 lg:min-w-0 shadow-sm";
+                // 13px white text = normal text, so the 4.5:1 bar applies and
+                // brand pink #EC4899 (3.53:1) fails — same measurement as the
+                // 2026-08-02 batch, which missed this one row. Rest on
+                // PINK_FILL, hover darkens one more step.
+                const pillStyle = { background: PINK_FILL, border: `1.5px solid ${PINK_FILL}`, color: '#FFFFFF' };
+                const onEnter = (e: React.MouseEvent<HTMLElement>) => {
+                  (e.currentTarget as HTMLElement).style.background = PINK_FILL_HOVER;
+                  (e.currentTarget as HTMLElement).style.borderColor = PINK_FILL_HOVER;
+                };
+                const onLeave = (e: React.MouseEvent<HTMLElement>) => {
+                  (e.currentTarget as HTMLElement).style.background = PINK_FILL;
+                  (e.currentTarget as HTMLElement).style.borderColor = PINK_FILL;
+                };
+                if (isExternal) {
+                  return (
+                    <a
+                      key={link.href}
+                      href={localeHref(link.href, localePrefix)}
+                      target="_blank"
+                      rel="noopener"
+                      onClick={() => onPillarClick?.(link.name)}
+                      className={pillClassName}
+                      style={pillStyle}
+                      onMouseEnter={onEnter}
+                      onMouseLeave={onLeave}
+                    >
+                      {label}
+                    </a>
+                  );
+                }
+                return (
+                  <Link
+                    key={link.href}
+                    to={localeHref(link.href, localePrefix)}
+                    onClick={() => onPillarClick?.(link.name)}
+                    className={pillClassName}
+                    style={pillStyle}
+                    onMouseEnter={onEnter}
+                    onMouseLeave={onLeave}
+                  >
+                    {label}
+                  </Link>
+                );
+              })}
+            </div>
+          </div>
+
+          {/* About the network */}
+          <div className="mb-8 max-w-[65ch]">
+            <p
+              className="text-[13px] font-semibold uppercase tracking-[0.14em] mb-5 pb-3 border-b"
+              style={{ color: BLUE, borderColor: 'rgba(0,47,108,0.2)' }}
+            >
+              {d.about.eyebrow}
+            </p>
+            <p className="text-base font-normal leading-relaxed mb-5" style={{ color: '#0F172A' }}>
+              {d.about.body}
+            </p>
+            <div
+              className="inline-flex items-center gap-2 text-[14px] font-medium px-3 py-1.5 rounded-full"
+              style={{ background: 'rgba(16,185,129,0.10)', border: '1px solid rgba(16,185,129,0.25)', color: '#047857' }}
+            >
+              <span className="w-1.5 h-1.5 rounded-full shrink-0" style={{ background: '#10b981' }} />
+              {/* Ei välipistettä (Vesa 17.12.2026): osat erottaa väli tai rivinvaihto. */}
+              <span className="flex min-w-0 flex-wrap gap-x-3">
+                {erotinOsat(d.about.badge).map((osa) => <span key={osa}>{osa} </span>)}
+              </span>
+            </div>
+          </div>
+
+          {/* 🔴 Kortit KOKO KONTIN levyisenä 3-sarakerivinä lg+:ssa (2026-08-30,
+              korvaa 13.8. pinoamispäätöksen). 13.8. kielsi `sm:grid-cols-3`:n
+              koska kortit asuivat silloin 5-sarakkeisen ruudukon
+              `lg:col-span-3`-palstassa (618 px @ 1440 px) ja leipäteksti kutistui
+              151 px:iin. Pinoaminen korjasi luettavuuden mutta kasvatti
+              alatunnisteen 1874 px:iin 1080p:llä ja jätti about-palstan viereen
+              ~400 px tyhjää (Vesa 30.8.: "venyttää aivan turhaan"). Nyt rivi vie
+              koko max-w-6xl-kontin (928 px @ lg, 1056 px @ ≥1280): kortin
+              leipäteksti ~250–300 px ≈ 45–55 merkkiä rivillä — luettava. Mitattu
+              30.8.: footer 1874 → ~1460 px. Älä siirrä tätä riviä takaisin
+              kapeampaan palstaan äläkä pinoa lg+:ssa. `@container` on painikkeen
+              leveyttä varten: Tailwind v3:lla (laplandvisit) `@md` ei käänny →
+              nappi jää `w-full` — turvallinen fallback; `lg:grid-cols-3` kääntyy
+              myös v3:lla. */}
+          {/* 16.10.2026: three across from md (768 px), not lg. Stacked full-width on a tablet each card was
+              ~200 px tall with three lines of text in a 720 px box (Vesa flagged the tablet footer 16.10.2026).
+              At 768 px a card is ~229 px wide, ~28 characters a line: readable. */}
+          <div className="@container grid grid-cols-1 md:grid-cols-3 gap-4 mb-9">
+
+              {/* Spotted an Error */}
+              <div
+                className="rounded-xl flex flex-col transition-all duration-200 overflow-hidden"
+                style={{ background: WHITE, border: `2px solid ${BLUE}` }}
+                onMouseEnter={e => ((e.currentTarget as HTMLElement).style.borderColor = '#EC4899')}
+                onMouseLeave={e => ((e.currentTarget as HTMLElement).style.borderColor = BLUE)}
+              >
+                <div className="h-1 w-full" style={{ background: 'linear-gradient(90deg, #EC4899, #f472b6)' }} />
+                <div className="p-5 flex flex-col flex-1">
+                  <AlertCircle className="w-5 h-5 mb-3 shrink-0" style={{ color: '#EC4899' }} />
+                  <p className="font-body text-[19px] font-bold leading-tight mb-2" style={{ color: BLUE }}>{d.spottedError.title}</p>
+                  <p className="text-base font-normal leading-snug mb-5 flex-1" style={{ color: '#0F172A' }}>
+                    {d.spottedError.body}
+                  </p>
+                  <button
+                    type="button"
+                    onClick={() => setContactKind('error')}
+                    className="inline-flex items-center justify-center w-full @md:w-auto @md:self-start px-3 @md:px-6 py-2.5 rounded-full text-[15px] font-semibold transition-all duration-200 min-h-[44px] shadow-sm cursor-pointer whitespace-nowrap"
+                    style={{ background: PINK_FILL, border: `2px solid ${PINK_FILL}`, color: '#FFFFFF' }}
+                    onMouseEnter={e => { (e.currentTarget as HTMLElement).style.background = PINK_FILL_HOVER; (e.currentTarget as HTMLElement).style.borderColor = PINK_FILL_HOVER; }}
+                    onMouseLeave={e => { (e.currentTarget as HTMLElement).style.background = PINK_FILL; (e.currentTarget as HTMLElement).style.borderColor = PINK_FILL; }}
+                  >
+                    {d.spottedError.cta.replace(/\s*[→›»➔]\s*$/, '')}
+                  </button>
+                </div>
+              </div>
+
+              {/* Partner With Us */}
+              <div
+                className="rounded-xl flex flex-col transition-all duration-200 overflow-hidden"
+                style={{ background: WHITE, border: `2px solid ${BLUE}` }}
+                onMouseEnter={e => ((e.currentTarget as HTMLElement).style.borderColor = '#EC4899')}
+                onMouseLeave={e => ((e.currentTarget as HTMLElement).style.borderColor = BLUE)}
+              >
+                <div className="h-1 w-full" style={{ background: 'linear-gradient(90deg, #EC4899, #f472b6)' }} />
+                <div className="p-5 flex flex-col flex-1">
+                  <Briefcase className="w-5 h-5 mb-3 shrink-0" style={{ color: '#EC4899' }} />
+                  <p className="font-body text-[19px] font-bold leading-tight mb-2" style={{ color: BLUE }}>{d.partner.title}</p>
+                  <p className="text-base font-normal leading-snug mb-5 flex-1" style={{ color: '#0F172A' }}>
+                    {d.partner.body}
+                  </p>
+                  <button
+                    type="button"
+                    onClick={() => setContactKind('partner')}
+                    className="inline-flex items-center justify-center w-full @md:w-auto @md:self-start px-3 @md:px-6 py-2.5 rounded-full text-[15px] font-semibold transition-all duration-200 min-h-[44px] shadow-sm cursor-pointer whitespace-nowrap"
+                    style={{ background: PINK_FILL, border: `2px solid ${PINK_FILL}`, color: '#FFFFFF' }}
+                    onMouseEnter={e => { (e.currentTarget as HTMLElement).style.background = PINK_FILL_HOVER; (e.currentTarget as HTMLElement).style.borderColor = PINK_FILL_HOVER; }}
+                    onMouseLeave={e => { (e.currentTarget as HTMLElement).style.background = PINK_FILL; (e.currentTarget as HTMLElement).style.borderColor = PINK_FILL; }}
+                  >
+                    {d.partner.cta.replace(/\s*[→›»➔]\s*$/, '')}
+                  </button>
+                </div>
+              </div>
+
+              {/* Press & Media */}
+              <div
+                className="rounded-xl flex flex-col transition-all duration-200 overflow-hidden"
+                style={{ background: WHITE, border: `2px solid ${BLUE}` }}
+                onMouseEnter={e => ((e.currentTarget as HTMLElement).style.borderColor = '#EC4899')}
+                onMouseLeave={e => ((e.currentTarget as HTMLElement).style.borderColor = BLUE)}
+              >
+                <div className="h-1 w-full" style={{ background: 'linear-gradient(90deg, #EC4899, #f472b6)' }} />
+                <div className="p-5 flex flex-col flex-1">
+                  <Newspaper className="w-5 h-5 mb-3 shrink-0" style={{ color: '#EC4899' }} />
+                  <p className="font-body text-[19px] font-bold leading-tight mb-2" style={{ color: BLUE }}>{d.press.title}</p>
+                  <p className="text-base font-normal leading-snug mb-5 flex-1" style={{ color: '#0F172A' }}>
+                    {d.press.body}
+                  </p>
+                  {/* 🔴 Lehdistökortti vie lehdistösivulle, ei yhteydenottolomakkeeseen
+                      (2026-08-11). Toimittaja haluaa ensin tietää keitä olemme; lomake on
+                      väärä ensimmäinen askel ja mediapaketti oli sen takana näkymättömissä.
+                      URL on ABSOLUUTTINEN, koska /press on vain hubissa ja tämä alatunniste
+                      on byte-identtinen verkoston jokaisella sivustolla.
+                      🔴 Kauttaviiva (24.9.) ja kielietuliite (25.9.): hubin `/xx/press/`
+                      on olemassa kaikilla 11 kielellä — mitattu 11/11 ennen lokalisointia. */}
+                  <a
+                    href={localeHref('https://laplandvibes.com/press/', localePrefix)}
+                    className="inline-flex items-center justify-center w-full @md:w-auto @md:self-start px-3 @md:px-6 py-2.5 rounded-full text-[15px] font-semibold transition-all duration-200 min-h-[44px] shadow-sm cursor-pointer whitespace-nowrap no-underline"
+                    style={{ background: PINK_FILL, border: `2px solid ${PINK_FILL}`, color: '#FFFFFF' }}
+                    onMouseEnter={e => { (e.currentTarget as HTMLElement).style.background = PINK_FILL_HOVER; (e.currentTarget as HTMLElement).style.borderColor = PINK_FILL_HOVER; }}
+                    onMouseLeave={e => { (e.currentTarget as HTMLElement).style.background = PINK_FILL; (e.currentTarget as HTMLElement).style.borderColor = PINK_FILL; }}
+                  >
+                    {d.press.cta.replace(/\s*[→›»➔]\s*$/, '')}
+                  </a>
+                </div>
+              </div>
+
+          </div>
+
+          {/* Bottom strip, affiliate disclosure + copyright + legal links */}
+          <div
+            className="pt-6 sm:pt-8 border-t flex flex-col gap-3"
+            style={{ borderColor: 'rgba(0,47,108,0.18)' }}
+          >
+            {/* 🔴 Vesa 5.9.2026 (gifts, mobiili): "footerin tekstit alhaalla on
+                ihan miten sattuu." editorialNote oli yksi keskitetty kappale,
+                jossa neljä eri asiaa oli ketjutettu " · "-erottimilla — 390 px
+                leveydellä kahdeksan riviä keskitettyä pientä tekstiä. Nyt
+                jokainen " · "-osa on oma rivinsä ja koko alaosa on tasattu
+                vasemmalle kuten muu footer. Sivuston oma teksti ei muutu. */}
+            {editorialNote && (
+              <ul className="max-w-3xl space-y-1 text-[14px] leading-relaxed text-left font-medium" style={{ color: BLUE }}>
+                {editorialNote.split(/\s+·\s+/).map((line) => (
+                  <li key={line}>{line}</li>
+                ))}
+              </ul>
+            )}
+            {/* 🔴 Kumppanuusmerkintä on lakisääteinen, ja tämä on koko verkoston
+                ainoa paikka jossa se näkyy joka sivulla — footer on kopioitu
+                sellaisenaan jokaiselle sivustolle, joten yksi väri ratkaisee
+                kaikki. Alpha 0,65 antoi 4,47:1 (mitattu 17.8.), ja 11–12 px
+                teksti vaatii 4,5:1 — se jäi rikki hiuksenhienosti joka
+                sivustolla yhtä aikaa. 0,75 = 5,98:1 ja pysyy yhä selvästi
+                vaimeampana kuin yläpuolinen editorialNote. */}
+            <p className="max-w-3xl text-[14px] leading-relaxed text-left" style={{ color: 'rgba(0,47,108,0.75)' }}>
+              <span aria-hidden="true">ⓘ </span>
+              {d.affiliate}
+            </p>
+            <p className="max-w-3xl text-[14px] leading-relaxed text-left" style={{ color: 'rgba(0,47,108,0.8)' }}>
+              {SOVELLUSKUVAN_OTSIKKO[normalizeAdLocale(lang)]}{' '}
+              {SOVELLUSKUVAN_TEKIJAT.map((t) => <a key={t.href} href={t.href} target="_blank" rel="noopener nofollow" className="mr-3 inline-block underline underline-offset-2">{t.nimi}</a>)}
+            </p>
+            {/* Ilmoitus omalla rivillään, linkit Erotinrivinä: kirjoitettu " · " jäi rivin alkuun tai loppuun
+                (gate:valipiste, 12 löydöstä / 30 näkymää laplandvisit.comissa). Piste piirtyy vain linkkien ollessa samalla rivillä. */}
+            {policyNotice && (
+              <div className="max-w-3xl text-[14px] leading-relaxed text-left font-medium" style={{ color: BLUE }}>
+                <p>{policyNotice}</p>
+                <Erotinrivi
+                  osat={[
+                    <Link to={localeHref(`${localePrefix}${legalPaths?.privacy ?? '/privacy'}/`, localePrefix)} className="underline underline-offset-2" style={{ color: BLUE }}>{d.legal.privacy}</Link>,
+                    <Link to={localeHref(`${localePrefix}${legalPaths?.cookie ?? '/cookie-policy'}/`, localePrefix)} className="underline underline-offset-2" style={{ color: BLUE }}>{d.legal.cookie}</Link>,
+                  ]}
+                />
+              </div>
+            )}
+
+            {/* Bottom strip: ALL legal links on one full-width centred row so
+                nothing orphans onto its own line, with © + credit centred below.
+                The earlier two-column (©-left / links-right) layout still
+                dropped the 6th link to a lonely second line on wide screens
+                (Vesa 2026-07-03); full width + centre fits all six cleanly and
+                wraps evenly if it ever needs to. */}
+            <div className="flex flex-col items-start gap-3 text-[15px] font-normal sm:items-center">
+              <div className="grid w-full grid-cols-2 gap-x-4 gap-y-0 sm:flex sm:w-auto sm:flex-wrap sm:justify-center sm:items-center sm:gap-x-5 sm:gap-y-1">
+                {[
+                  { to: `${localePrefix}${legalPaths?.privacy ?? '/privacy'}/`, label: d.legal.privacy },
+                  { to: `${localePrefix}${legalPaths?.cookie ?? '/cookie-policy'}/`, label: d.legal.cookie },
+                  { to: `${localePrefix}${legalPaths?.terms ?? '/terms'}/`, label: d.legal.terms },
+                  // 🔴 extraLegalLinks tulee sivustolta raakana polkuna (luxuryvillas /contact,
+                  // work /jobs/post). Sekin kuuluu lukijan kieleen; localeHref on idempotentti,
+                  // joten yllä jo etuliitetyt kolme riviä palautuvat tavulleen ennallaan.
+                  ...extraLegalLinks,
+                ].map(({ to, label }) => (
+                  <Link
+                    key={to}
+                    to={localeHref(to, localePrefix)}
+                    /* min-w as well as min-h: these are inline-flex, so a short
+                       locale label ("Tietoa") gave a 42px-wide hit box even
+                       though the height was already 44. Same trap as the
+                       ecosystem links above. */
+                    className="transition-colors duration-200 inline-flex items-center min-h-[44px] min-w-[44px] lg:min-w-0 justify-start sm:justify-center px-1"
+                    style={{ color: BLUE }}
+                    onMouseEnter={e => ((e.currentTarget as HTMLElement).style.color = '#EC4899')}
+                    onMouseLeave={e => ((e.currentTarget as HTMLElement).style.color = BLUE)}
+                  >
+                    {label}
+                  </Link>
+                ))}
+                {/* Yrittäjän reitti tämän sivuston mainospaikkoihin ja hintoihin. Vapaata paikkaa ei näytetä sivulla (SAANNOT.md kohta 19). */}
                 <a
                   href={mediaSiteUrl(siteSlug, lang)}
                   target="_blank"
@@ -1589,98 +1929,56 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
                   data-umami-event="advertise_here"
                   data-umami-event-surface="footer"
                   onClick={() => fireAdvertiseHereClick(siteSlug, 'footer')}
+                  className="transition-colors duration-200 inline-flex items-center min-h-[44px] min-w-[44px] lg:min-w-0 justify-start sm:justify-center px-1"
+                  style={{ color: BLUE }}
                 >
-                  <span><b>{ADVERTISE_HERE[normalizeAdLocale(lang)]}</b></span>
-                  <ChevronRight aria-hidden="true" />
+                  {ADVERTISE_HERE[normalizeAdLocale(lang)]}
                 </a>
-              </li>
-              <li>
-                <button type="button" onClick={() => setContactKind('partner')} aria-label={`${d.partner.title}, ${cta(d.partner.cta)}`}>
-                  <span><b>{d.partner.title}</b><span>{d.partner.body}</span></span>
-                  <ChevronRight aria-hidden="true" />
-                </button>
-              </li>
-              {/* 🔴 Lehdistörivi vie lehdistösivulle, ei yhteydenottolomakkeeseen (2026-08-11): toimittaja haluaa ensin tietää
-                  keitä olemme. URL on absoluuttinen, koska /press on vain hubissa. Kauttaviiva ja kielietuliite: hubin
-                  `/xx/press/` on olemassa kaikilla 11 kielellä. */}
-              <li>
-                <a href={localeHref('https://laplandvibes.com/press/', localePrefix)}>
-                  <span><b>{d.press.title}</b><span>{d.press.body}</span></span>
-                  <ChevronRight aria-hidden="true" />
-                </a>
-              </li>
-              <li>
-                <button type="button" onClick={() => setContactKind('error')} aria-label={`${d.spottedError.title} ${cta(d.spottedError.cta)}`}>
-                  <span><b>{d.spottedError.title}</b><span>{d.spottedError.body}</span></span>
-                  <ChevronRight aria-hidden="true" />
-                </button>
-              </li>
-            </ul>
-
-            <div className="lvy-ala-tieto">
-              {otsikko('tieto', d.about.eyebrow)}
-              <div id="lvy-ala-tieto" hidden={kiinni('tieto')}>
-                <p>{d.about.body}</p>
-                <ul>
-                  {d.about.badge.split(/\s*·\s*/).map((osa) => (
-                    <li key={osa}><span>{osa}</span></li>
-                  ))}
-                </ul>
-                <p className="lvy-ala-kuvat">
-                  <b>{SOVELLUSKUVAN_OTSIKKO[normalizeAdLocale(lang)]}</b>
-                  {SOVELLUSKUVAN_TEKIJAT.map((t) => <a key={t.href} href={t.href} target="_blank" rel="noopener nofollow">{t.nimi}</a>)}
+                {/* Yhteydenottonappi jätetään pois, jos sivusto tarjoaa jo saman
+                    nimisen linkin `extraLegalLinks`issä. Luxuryvillas lisää oman
+                    /contact-sivunsa ("Yhteystiedot") ja rivillä luki sen jälkeen
+                    sama sana kahdesti (auditti 4.8.) — eri kohteet, sama nimi.
+                    Sivu on lomakemodaalin superjoukko, joten se voittaa. */}
+                {!extraLegalLinks.some(
+                  (l) => l.label.trim().toLowerCase() === d.legal.contact.trim().toLowerCase(),
+                ) && (
+                  <button
+                    type="button"
+                    onClick={() => setContactKind('general')}
+                    className="transition-colors duration-200 inline-flex items-center min-h-[44px] min-w-[44px] lg:min-w-0 justify-start sm:justify-center px-1 bg-transparent border-0 cursor-pointer text-[15px] font-normal"
+                    style={{ color: BLUE }}
+                    onMouseEnter={e => ((e.currentTarget as HTMLElement).style.color = '#EC4899')}
+                    onMouseLeave={e => ((e.currentTarget as HTMLElement).style.color = BLUE)}
+                  >
+                    {d.legal.contact}
+                  </button>
+                )}
+              </div>
+              <div className="flex flex-col sm:flex-row items-center gap-0.5 sm:gap-3">
+                <p style={{ color: BLUE }}>
+                  {/* Some dicts ship the symbol in the string (spoke copy.ts, footerDict.ts),
+                      others don't (hub i18n JSON, hoteldeals, visit). Strip it, then emit one. */}
+                  &copy; {d.copyright.replace('{{year}}', String(new Date().getFullYear())).replace(/^\s*©\s*/, '')}
                 </p>
+                {/* Sama peruste kuin ekosysteemiruudukossa: yrityspaketit.fi on Vesan
+                    oma toinen yritys, ja noreferrer estaa sita nakemasta etta liikenne
+                    tulee LV-verkostosta. `sponsored` sailyy — se on maksettu/vastavuoroinen
+                    krediitti, ei toimituksellinen linkki. */}
+                <a
+                  href={websiteByHref}
+                  target="_blank"
+                  rel="noopener sponsored"
+                  className="transition-colors duration-200 inline-flex items-center min-h-[44px] min-w-[44px] lg:min-w-0 justify-center"
+                  style={{ color: BLUE }}
+                  onMouseEnter={e => ((e.currentTarget as HTMLElement).style.color = '#EC4899')}
+                  onMouseLeave={e => ((e.currentTarget as HTMLElement).style.color = BLUE)}
+                >
+                  {d.websiteBy}
+                </a>
               </div>
             </div>
           </div>
 
-          <div className="lvy-ala-loppu">
-            {editorialNote && (
-              <ul>
-                {/* Sulkeissa oleva tunnus kokonaan samalle riville: "(Y-tunnus 3309136-7)" ei katkea tavuviivasta. */}
-                {editorialNote.split(/\s+·\s+/).map((line) => <li key={line}>{line.split(/(\([^()]{1,32}\))/).map((osa, i) => (i % 2 ? <span key={osa} className="lvy-ehja">{osa}</span> : osa))}</li>)}
-              </ul>
-            )}
-            {/* 🔴 Kumppanuusmerkintä on lakisääteinen, ja tämä on verkoston ainoa paikka, jossa se näkyy joka sivulla. */}
-            <p>{d.affiliate}</p>
-            {policyNotice && (
-              <div>
-                <p>{policyNotice}</p>
-                <Erotinrivi
-                  osat={[
-                    <Link to={localeHref(`${localePrefix}${legalPaths?.privacy ?? '/privacy'}/`, localePrefix)}>{d.legal.privacy}</Link>,
-                    <Link to={localeHref(`${localePrefix}${legalPaths?.cookie ?? '/cookie-policy'}/`, localePrefix)}>{d.legal.cookie}</Link>,
-                  ]}
-                />
-              </div>
-            )}
-            <ul className="lvy-ala-laki">
-              {[
-                { to: `${localePrefix}${legalPaths?.privacy ?? '/privacy'}/`, label: d.legal.privacy },
-                { to: `${localePrefix}${legalPaths?.cookie ?? '/cookie-policy'}/`, label: d.legal.cookie },
-                { to: `${localePrefix}${legalPaths?.terms ?? '/terms'}/`, label: d.legal.terms },
-                // 🔴 extraLegalLinks tulee sivustolta raakana polkuna (luxuryvillas /contact, work /jobs/post). Sekin kuuluu
-                // lukijan kieleen; localeHref on idempotentti, joten yllä jo etuliitetyt rivit palautuvat ennallaan.
-                ...extraLegalLinks,
-              ].map(({ to, label }) => (
-                <li key={to}><Link to={localeHref(to, localePrefix)}>{label}</Link></li>
-              ))}
-              {/* Yhteydenottonappi jätetään pois, jos sivusto tarjoaa jo samannimisen linkin `extraLegalLinks`issä
-                  (luxuryvillas /contact): sama sana oli rivillä kahdesti. */}
-              {!extraLegalLinks.some((l) => l.label.trim().toLowerCase() === d.legal.contact.trim().toLowerCase()) && (
-                <li><button type="button" onClick={() => setContactKind('general')}>{d.legal.contact}</button></li>
-              )}
-            </ul>
-            <div>
-              <span>
-                {/* Some dicts ship the symbol in the string (spoke copy.ts, footerDict.ts),
-                    others don't (hub i18n JSON, hoteldeals, visit). Strip it, then emit one. */}
-                &copy; {d.copyright.replace('{{year}}', String(new Date().getFullYear())).replace(/^\s*©\s*/, '')}
-              </span>
-              {/* yrityspaketit.fi on Vesan oma toinen yritys: ei noreferreria. `sponsored` säilyy, koska linkki on krediitti. */}
-              <a href={websiteByHref} target="_blank" rel="noopener sponsored">{d.websiteBy}</a>
-            </div>
-          </div>
         </div>
       </div>
 

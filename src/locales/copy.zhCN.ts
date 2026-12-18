@@ -546,7 +546,7 @@ const zhCN: SectionCopy = {
       "每个行程在收录之前，我都会在运营方或GetYourGuide的页面上核对季节、时长和内容。",
     ],
     earnH2: "我的收入来源",
-    earnBody: "您通过我的链接在GetYourGuide、Sembo、Trip.com或DiscoverCars预订，我会获得佣金。您支付的价格与合作方官网相同。公司也可以购买广告位，广告均有标注。佣金不决定行程的排列顺序。",
+    earnBody: "您通过我的链接在GetYourGuide、Sembo、Lomarengas、Trip.com或DiscoverCars预订，我会获得佣金。您支付的价格与合作方官网相同。公司也可以购买广告位，广告均有标注。佣金不决定行程的排列顺序。",
     earnLocal: "您通过本站预订当地公司的行程时，由该公司向我支付佣金。",
     notH2: "我不做什么",
     notItems: [

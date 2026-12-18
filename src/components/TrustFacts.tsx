@@ -1,6 +1,6 @@
 import { useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { ChevronDown, ListChecks, ArrowRight } from 'lucide-react';
+import { ChevronDown, ArrowRight } from 'lucide-react';
 import { useLang, useLocalePath } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
 import { withReferral } from '../lib/referral';
@@ -82,7 +82,6 @@ export default function TrustFacts({ activityId, avoinna = false, menetelmaLinkk
     >
       <summary className="lv-tap flex items-center justify-between gap-3 min-h-11 px-3 py-2 cursor-pointer list-none [&::-webkit-details-marker]:hidden rounded-xl">
         <span className="inline-flex items-center gap-2 text-sm font-semibold text-snow text-balance">
-          <ListChecks className="w-4 h-4 shrink-0 text-vibe-pink" aria-hidden="true" />
           {t.toggle}
         </span>
         <ChevronDown className="w-4 h-4 shrink-0 text-snow/70 transition-transform duration-200 group-open/faktat:rotate-180" aria-hidden="true" />

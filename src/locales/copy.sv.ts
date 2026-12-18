@@ -306,7 +306,7 @@ const sv: SectionCopy = {
       "Jag kontrollerar varje turs säsong, längd och innehåll på arrangörens eller GetYourGuides sida innan jag lägger in den här.",
     ],
     earnH2: "Så tjänar jag pengar",
-    earnBody: "När du bokar via min länk hos GetYourGuide, Sembo, Trip.com eller DiscoverCars får jag provision. Priset är detsamma för dig som på partnerns egen sida. Företag kan också köpa annonsplats, och annonserna är märkta. Provisionen avgör inte i vilken ordning turerna visas.",
+    earnBody: "När du bokar via min länk hos GetYourGuide, Sembo, Lomarengas, Trip.com eller DiscoverCars får jag provision. Priset är detsamma för dig som på partnerns egen sida. Företag kan också köpa annonsplats, och annonserna är märkta. Provisionen avgör inte i vilken ordning turerna visas.",
     earnLocal: "När du bokar ett lokalt företags tur via min sajt betalar företaget provision till mig.",
     notH2: "Det här gör jag inte",
     notItems: [

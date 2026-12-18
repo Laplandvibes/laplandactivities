@@ -488,7 +488,7 @@ const ko: SectionCopy = {
       "투어를 여기에 올리기 전에 시즌, 소요 시간, 구성을 운영사나 GetYourGuide 페이지에서 제가 하나하나 확인합니다.",
     ],
     earnH2: "제가 수익을 얻는 방식",
-    earnBody: "제 링크를 통해 GetYourGuide, Sembo, Trip.com 또는 DiscoverCars에서 예약하시면 저는 수수료를 받습니다. 가격은 해당 파트너 사이트에서 예약할 때와 같습니다. 업체는 광고 자리를 구매할 수도 있으며, 광고에는 광고임을 표시합니다. 수수료가 투어의 노출 순서를 정하지는 않습니다.",
+    earnBody: "제 링크를 통해 GetYourGuide, Sembo, Lomarengas, Trip.com 또는 DiscoverCars에서 예약하시면 저는 수수료를 받습니다. 가격은 해당 파트너 사이트에서 예약할 때와 같습니다. 업체는 광고 자리를 구매할 수도 있으며, 광고에는 광고임을 표시합니다. 수수료가 투어의 노출 순서를 정하지는 않습니다.",
     earnLocal: "제 사이트를 통해 현지 업체의 투어를 예약하시면 그 업체가 저에게 수수료를 지급합니다.",
     notH2: "제가 하지 않는 일",
     notItems: [

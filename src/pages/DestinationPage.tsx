@@ -3,7 +3,7 @@ import { TAYSI_RUUDUKKO, taysiRivi } from '../lib/taysiRivi';
 import { useParams, Link } from 'react-router-dom';
 import { respImg } from '../lib/respImg';
 import { Helmet } from 'react-helmet-async';
-import { MapPin, Plane, Mountain, Compass, ArrowLeft, ArrowRight, ListChecks, ChevronDown } from 'lucide-react';
+import { MapPin, ArrowLeft, ArrowRight, ChevronDown } from 'lucide-react';
 import { getDestinationBySlug, destinations } from '../data/destinations';
 import { getActivitiesByDestination } from '../data/activities';
 import { categories } from '../data/categories';
@@ -213,12 +213,15 @@ export default function DestinationPage() {
           {/* In-season block */}
           {inSeason.length > 0 && (
             <div className="mb-12">
-              <div className="flex flex-col items-center text-center gap-2 mb-5 lg:flex-row lg:text-left lg:gap-2.5">
-                <div>
-                  <p className="text-vibe-pink text-[11px] font-semibold tracking-[0.22em] uppercase">{sec.inSeasonKicker}</p>
-                  <h3 className="font-body text-xl font-bold text-snow leading-tight">{sec.inSeasonNow(seasonNowWord)}</h3>
+              {/* Kausiotsikko vain, kun muun kauden retket ovat omana ryhmänään. Muuten "parasta nyt: talvi" seisoi golfin yläpuolella. */}
+              {splittable && (
+                <div className="flex flex-col items-center text-center gap-2 mb-5 lg:flex-row lg:text-left lg:gap-2.5">
+                  <div>
+                    <p className="text-vibe-pink text-[11px] font-semibold tracking-[0.22em] uppercase">{sec.inSeasonKicker}</p>
+                    <h3 className="font-body text-xl font-bold text-snow leading-tight">{sec.inSeasonNow(seasonNowWord)}</h3>
+                  </div>
                 </div>
-              </div>
+              )}
               {/* grid-flow-row-dense: myyty kortti vie oman rivinsä, ja seuraavat aktiviteetit täyttävät ylärivin tyhjät
                   paikat isommilla näytöillä. Puhelimella kortti on ensimmäisen aktiviteetin jälkeen eikä ruudukon alla
                   (Vesa 20.10.: oma mainos näkyvään kohtaan, 1–2,5 näyttöä). */}
@@ -323,28 +326,24 @@ export default function DestinationPage() {
             <h2 className="font-heading text-3xl sm:text-4xl lv-head tracking-wide mt-1 mb-5">{sec.goodToKnowH2}</h2>
             <ul className="space-y-4">
               <li className="flex items-start gap-3">
-                <Plane className="w-5 h-5 text-vibe-pink shrink-0 mt-0.5" />
                 <div>
                   <p className="text-snow/55 text-[11px] uppercase tracking-[0.15em] font-semibold">{sec.accessLabel}</p>
                   <p className="text-snow/90 text-sm leading-snug">{destination.access}</p>
                 </div>
               </li>
               <li className="flex items-start gap-3">
-                <Mountain className="w-5 h-5 text-arctic-cyan shrink-0 mt-0.5" />
                 <div>
                   <p className="text-snow/55 text-[11px] uppercase tracking-[0.15em] font-semibold">{sec.elevationLabel}</p>
                   <p className="text-snow/90 text-sm leading-snug">{destination.elevation}</p>
                 </div>
               </li>
               <li className="flex items-start gap-3">
-                <Compass className="w-5 h-5 text-aurora-green shrink-0 mt-0.5" />
                 <div>
                   <p className="text-snow/55 text-[11px] uppercase tracking-[0.15em] font-semibold">{sec.bestForLabel}</p>
                   <p className="text-snow/90 text-sm leading-snug">{destination.bestFor}</p>
                 </div>
               </li>
               <li className="flex items-start gap-3">
-                <ListChecks className="w-5 h-5 text-vibe-pink shrink-0 mt-0.5" />
                 <div>
                   <p className="text-snow/55 text-[11px] uppercase tracking-[0.15em] font-semibold">{c.activitiesShort}</p>
                   <p className="text-snow/90 text-sm leading-snug">{acts.length}</p>

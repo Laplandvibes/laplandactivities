@@ -546,7 +546,7 @@ const es: SectionCopy = {
       "Compruebo la temporada, la duración y el contenido de cada excursión en la página del organizador o de GetYourGuide antes de añadirla aquí.",
     ],
     earnH2: "Cómo gano dinero",
-    earnBody: "Cuando reserva a través de mi enlace en GetYourGuide, Sembo, Trip.com o DiscoverCars, recibo una comisión. Usted paga el mismo precio que en la página del propio socio. Las empresas también pueden comprar un espacio publicitario, y los anuncios están identificados. La comisión no decide el orden de las excursiones.",
+    earnBody: "Cuando reserva a través de mi enlace en GetYourGuide, Sembo, Lomarengas, Trip.com o DiscoverCars, recibo una comisión. Usted paga el mismo precio que en la página del propio socio. Las empresas también pueden comprar un espacio publicitario, y los anuncios están identificados. La comisión no decide el orden de las excursiones.",
     earnLocal: "Cuando reserva a través de mi sitio la excursión de una empresa local, la empresa me paga una comisión.",
     notH2: "Lo que no hago",
     notItems: [

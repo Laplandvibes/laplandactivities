@@ -1,5 +1,5 @@
-/* PERHE: verkoston yhteisten osien ulkoasu (kutsu ruudun alareunassa, uutiskirje, alatunniste).
-   Evästeikkuna ja appimainos kantavat omat tyylinsä omissa tiedostoissaan.
+/* PERHE: verkoston yhteisten osien ulkoasu (kutsu ruudun alareunassa ja uutiskirje).
+   Evästeikkuna, appimainos ja alatunniste kantavat omat tyylinsä omissa tiedostoissaan.
    Yksi väripaletti, yksi nappi, yksi kortti. Kanoninen lv-opsin shared/perhe.css, sivustoilla vendoroitu kopio.
    Fontti on aina sivuston oma leipäfontti (inherit): kun sivusto vaihtaa --font-body-arvonsa, nämä osat vaihtuvat mukana,
    eikä samalla sivulla ole koskaan kahta fonttia. Sanamerkit ovat Bebas Neueta. Luokat lvy-etuliitteellä. */
@@ -148,96 +148,6 @@
   .lvy-ikkuna-kortti > p { margin: 8px 0 10px; font-size: 15px; line-height: 1.4; }
   .lvy-ikkuna .lvy-lomake { gap: 8px; }
 }
-
-/* ── Alatunniste: Suomen sininen ja vaalea kaista. Puhelimella sivustoluettelo on suljettuina riveinä. ── */
-.lvy-ala-sini { background: #002F6C; color: #fff; }
-.lvy-ala-valo { background: var(--pohja); }
-.lvy-ala-sisus { max-width: 1200px; margin-inline: auto; padding: 24px 20px; }
-.lvy-ala-sini :is(a, button):focus-visible { outline-color: #fff; }
-.lvy-ala-alku { display: grid; gap: 14px; }
-.lvy-ala-alku > div > img { display: block; width: auto; max-width: 100%; height: 28px; margin: 0; }
-.lvy-ala-alku p { margin-top: 8px; font-size: 15px; line-height: 1.45; color: #E4EDF8; text-wrap: balance; }
-.lvy-ala-some { display: flex; gap: 8px; }
-.lvy-ala-some a { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; overflow: hidden; border: 1px solid rgb(255 255 255 / .4); border-radius: 999px; transition: transform .16s ease; }
-.lvy-ala-some a:hover { transform: translateY(-2px); }
-.lvy-ala-some svg { width: 18px; height: 18px; }
-.lvy-ala-some .lvy-koko svg { width: 100%; height: 100%; }
-.lvy-ala-appi { min-height: 44px; padding: 9px 18px; background: transparent; border-color: rgb(255 255 255 / .7); box-shadow: none; text-shadow: none; font-size: 15px; justify-self: start; }
-.lvy-ala-appi:hover { background: #fff; color: var(--sini); }
-.lvy-ala-ryhmat { margin-top: 18px !important; border-bottom: 1px solid rgb(255 255 255 / .28); }
-.lvy-ala-ryhmat > li { border-top: 1px solid rgb(255 255 255 / .28); }
-.lvy-ala-ryhmat h3 { font-family: inherit; font-size: 16px; font-weight: 700; line-height: 1.3; letter-spacing: normal; text-transform: none; color: #fff; }
-.lvy-avaa { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; min-height: 46px; padding: 0; border: 0; background: transparent; color: inherit; text-align: left; cursor: pointer; }
-.lvy .lvy-avaa { font-weight: 700; }
-.lvy-avaa svg { width: 20px; height: 20px; flex: none; transition: transform .2s ease; }
-.lvy-avaa[aria-expanded="true"] svg { transform: rotate(180deg); }
-.lvy-ala-ryhmat ul { display: grid; grid-template-columns: 1fr 1fr; column-gap: 18px; padding-bottom: 10px; }
-.lvy-ala-ryhmat ul[hidden] { display: none; }
-.lvy-ala-ryhmat li a { display: block; min-height: 44px; padding: 12px 0; font-size: 15px; line-height: 1.3; color: #fff; text-decoration: none; overflow-wrap: break-word; hyphens: auto; hyphenate-limit-chars: 16 6 6; }
-.lvy-ala-ryhmat li a:hover { text-decoration: underline; text-underline-offset: 4px; }
-.lvy-ala-palstat { display: grid; gap: 20px; }
-.lvy-ala-valo h3 { font-family: inherit; font-size: 17px; font-weight: 700; line-height: 1.3; letter-spacing: -.01em; text-transform: none; color: var(--muste); }
-.lvy-ala-oma { display: grid; grid-template-columns: 1fr 1fr; column-gap: 18px; margin-top: 4px !important; }
-.lvy-ala-valo :is(.lvy-ala-oma, .lvy-ala-laki) :is(a, button) { display: inline-block; min-height: 44px; min-width: 44px; padding: 11px 0; border: 0; background: transparent; font-size: 16px; font-weight: 600; line-height: 1.3; color: var(--sini); text-align: left; text-decoration: none; cursor: pointer; }
-.lvy-ala-valo :is(.lvy-ala-oma, .lvy-ala-laki) :is(a, button):hover { text-decoration: underline; text-underline-offset: 4px; }
-.lvy-ala-rivit { border-bottom: 1px solid var(--reuna); }
-.lvy-ala-rivit > li { border-top: 1px solid var(--reuna); }
-.lvy-ala-rivit > li > :is(a, button) { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; min-height: 46px; padding: 8px 0; border: 0; background: transparent; color: var(--muste); text-align: left; text-decoration: none; cursor: pointer; }
-.lvy .lvy-ala-rivit > li > :is(a, button) { font-weight: 450; }
-.lvy-ala-rivit b { display: block; font-weight: 700; line-height: 1.3; }
-.lvy-ala-rivit > li > :is(a, button):hover b { text-decoration: underline; text-underline-offset: 4px; }
-.lvy-ala-rivit > li > :is(a, button) svg { width: 18px; height: 18px; flex: none; color: var(--sini); }
-.lvy-ala-rivit span span { display: none; }
-@media (max-width: 767.98px) { .lvy-ala-tieto { margin-top: -20px; border-bottom: 1px solid var(--reuna); } .lvy-ala-tieto h3 { font-size: 16px; } }
-.lvy-ala-tieto p { line-height: 1.55; text-wrap: pretty; }
-.lvy-ala-tieto ul { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 10px; font-size: 15px; color: var(--sivu); }
-.lvy-ala-tieto li { display: inline-flex; align-items: center; gap: 9px; }
-/* Luettelon merkki on pieni täysi pallo, ei väkänen. */
-.lvy-ala-tieto li::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--pinkki); }
-.lvy-ala-tieto li span { display: inline-block; }
-.lvy-ala-tieto li span::first-letter, .lvy-ala-loppu li::first-letter { text-transform: uppercase; }
-.lvy-ala-tieto > div[hidden] { display: none; }
-.lvy-ala-tieto > div { padding-bottom: 14px; }
-.lvy-ala-loppu { display: grid; gap: 10px; margin-top: 18px; font-size: 14px; line-height: 1.45; color: var(--sivu); }
-.lvy-ala-loppu > :is(p, ul) { max-width: 78ch; text-wrap: pretty; }
-.lvy-ala-loppu > ul:not(.lvy-ala-laki) { display: grid; gap: 4px; }
-.lvy-ala-loppu a:not(.lvy-ala-laki *) { color: var(--sini); text-decoration: underline; text-underline-offset: 3px; }
-.lvy-ala-laki { display: grid; grid-template-columns: 1fr 1fr; column-gap: 18px; }
-.lvy-ala-laki > li { display: flex; }
-.lvy-ala-laki + div { display: flex; flex-wrap: wrap; align-items: center; gap: 0 20px; }
-.lvy-ala-laki + div span { text-wrap: balance; }
-.lvy-ala-laki + div a { display: inline-flex; align-items: center; min-height: 44px; }
-@media (min-width: 768px) {
-  .lvy-ala-sisus { padding: 36px 32px; }
-  .lvy-ala-alku { grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 24px; }
-  .lvy-ala-alku > div > img { height: 34px; }
-  /* Palsta on vähintään pisimmän sanansa levyinen, jottei nimi katkea keskeltä. */
-  .lvy-ala-ryhmat { display: grid; grid-template-columns: repeat(5, minmax(min-content, 1fr)); column-gap: 20px; margin-top: 28px !important; border: 0; }
-  .lvy-ala-ryhmat > li { border-top: 1px solid rgb(255 255 255 / .28); padding-top: 14px; }
-  .lvy-ala-ryhmat ul { display: block; margin-top: 4px; padding: 0; }
-  .lvy-ala-palstat { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px 48px; }
-  .lvy-ala-rivit { grid-column: 2; grid-row: 1 / span 2; align-self: start; }
-  .lvy-ala-rivit span span { display: block; margin-top: 2px; font-size: 15px; line-height: 1.4; color: var(--sivu); }
-  .lvy-ala-rivit > li > :is(a, button) { padding: 12px 0; }
-  .lvy-ala-tieto > div { margin-top: 8px; padding: 0; }
-  .lvy-ala-laki { display: flex; flex-wrap: wrap; gap: 0 26px; }
-}
-@media (min-width: 768px) and (max-width: 1023.98px) {
-  .lvy-ala-ryhmat { column-gap: 16px; }
-  .lvy-ala-ryhmat h3 { font-size: 15px; }
-  .lvy-ala-ryhmat li a { font-size: 14px; }
-}
-@media (min-width: 1024px) and (pointer: fine) {
-  .lvy-ala-ryhmat li a { min-height: 0; padding: 7px 0; }
-  .lvy-ala-valo :is(.lvy-ala-oma, .lvy-ala-laki) :is(a, button) { min-height: 0; padding: 7px 0; }
-  .lvy-ala-some a { width: 40px; height: 40px; }
-}
 @media (prefers-reduced-motion: reduce) {
   .lvy, .lvy * { animation: none !important; transition: none !important; }
 }
-.lvy-ehja { white-space: nowrap; }
-@media (min-width: 1024px) { .lvy-ala-ryhmat li a { hyphens: manual; } }
-.lvy .lvy-ala-kuvat { display: flex; flex-wrap: wrap; gap: 2px 14px; margin-top: 12px; font-size: 14px; line-height: 1.5; color: var(--sivu); }
-.lvy-ala-kuvat b { flex: 1 0 100%; font-weight: 600; }
-.lvy-ala-kuvat a { color: var(--sivu); text-decoration: underline; text-decoration-color: var(--reuna); text-underline-offset: 3px; }
-@media (pointer: coarse) { .lvy-ala-kuvat a { padding: 8px 0; } }

@@ -2,7 +2,7 @@ import { Fragment, useState, useEffect, useLayoutEffect, useRef, useMemo, useCal
 import type { CSSProperties, KeyboardEvent as ReactKeyboardEvent, ReactNode } from 'react';
 import { createPortal } from 'react-dom';
 import APP_STATS from './appStats';
-import { LayoutGrid, ChevronDown, ArrowUpRight, MapPin, Search, X, BedDouble, Compass, UtensilsCrossed, Car, Sparkles, ShoppingBag, BookOpen, Download } from 'lucide-react';
+import { LayoutGrid, ChevronDown, ArrowUpRight, MapPin, Search, X, BedDouble, Compass, UtensilsCrossed, Car, CalendarDays, ShoppingBag, BookOpen, Download } from 'lucide-react';
 
 /**
  * EcosystemMenu — the network jump-menu that sits to the LEFT of the logo on
@@ -305,7 +305,7 @@ const MENU_ORDER: Cat[] = ['stay', 'activity', 'season', 'guide', 'food', 'trans
 
 type IconCmp = typeof LayoutGrid;
 /** One icon per group so the seven cards differ by shape as well as by colour. */
-const CAT_ICON: Record<Cat, IconCmp> = { hub: LayoutGrid, stay: BedDouble, activity: Compass, food: UtensilsCrossed, transport: Car, season: Sparkles, shopping: ShoppingBag, guide: BookOpen };
+const CAT_ICON: Record<Cat, IconCmp> = { hub: LayoutGrid, stay: BedDouble, activity: Compass, food: UtensilsCrossed, transport: Car, season: CalendarDays, shopping: ShoppingBag, guide: BookOpen };
 
 const MOBILE_QUERY = '(max-width: 767px)';
 // Discovery hint timing. The bubble hangs under a fixed header, so it floats
@@ -465,6 +465,42 @@ const CSS = `
 .lv-eco-dom{font-size:12.5px}
 .lv-eco-app{margin-top:4px;min-height:58px}
 }
+/* Valkoinen yläpalkki (Vesa 18.12.2026): sininen nappi ja vaalea paneeli. */
+.lv-eco-btn--sini{background:#002F6C;border-color:#002F6C;color:#fff}
+.lv-eco-btn--sini .lv-eco-lbl{text-shadow:none}
+.lv-eco-btn--sini:hover,.lv-eco-btn--sini[aria-expanded="true"]{background:#0D4A9C;border-color:#0D4A9C}
+.lv-eco-btn--sini:focus-visible{outline-color:#DB2777}
+.lv-eco-wrap--valko .lv-eco-hint-pill,.lv-eco-wrap--valko .lv-eco-hint-arrow{background:#002F6C}
+.lv-eco-panel--valko{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none;border-color:#B9CCE4;color:#0F172A;box-shadow:0 30px 70px -24px rgb(0 47 108 / .5);font-family:'Schibsted Grotesk',${BODY_FONT}}
+.lv-eco-panel--valko .lv-eco-brand{color:#0F172A;background:#F1F6FC;border-color:#B9CCE4}
+.lv-eco-panel--valko .lv-eco-brand:hover,.lv-eco-panel--valko .lv-eco-brand.is-current{background:#E4EDF8;border-color:#002F6C}
+.lv-eco-panel--valko .lv-eco-brand:hover .lv-eco-mark{color:#0F172A}
+.lv-eco-panel--valko .lv-eco-sub{color:#334155;font-size:13px}
+.lv-eco-panel--valko .lv-eco-search{background:#fff;border-color:#9DB4D2;color:#334155}
+.lv-eco-panel--valko .lv-eco-search:focus-within{border-color:#002F6C;box-shadow:0 0 0 3px rgb(0 47 108 / .16);color:#002F6C}
+.lv-eco-panel--valko .lv-eco-search input{color:#0F172A;font-size:16px}
+.lv-eco-panel--valko .lv-eco-search input::placeholder{color:#475569}
+.lv-eco-panel--valko .lv-eco-rule{background:#D5E0EE}
+.lv-eco-panel--valko .lv-eco-group{background:#F6F9FD;border-color:#C9D8EA;box-shadow:none}
+.lv-eco-panel--valko .lv-eco-group--app{background:none}
+.lv-eco-panel--valko .lv-eco-group--app .lv-eco-app{background:linear-gradient(150deg,#002F6C,#0A2A5C 55%,#0F172A);border-color:#002F6C}
+.lv-eco-panel--valko .lv-eco-h{color:#0F172A;border-color:#C9D8EA;font-family:inherit;font-size:17px;font-weight:750;letter-spacing:-.015em}
+.lv-eco-panel--valko .lv-eco-h svg{color:#002F6C}
+.lv-eco-panel--valko .lv-eco-row,.lv-eco-panel--valko .lv-eco-row:hover,.lv-eco-panel--valko .lv-eco-name{color:#0F172A}
+.lv-eco-panel--valko .lv-eco-name{font-size:15px}
+.lv-eco-panel--valko .lv-eco-dom{color:#475569;font-size:13px}
+.lv-eco-panel--valko .lv-eco-row:hover{background:#E4EDF8}
+.lv-eco-panel--valko .lv-eco-row:focus-visible{background:#E4EDF8;box-shadow:inset 0 0 0 2px #002F6C}
+.lv-eco-panel--valko .lv-eco-arrow{color:#7C93B2}
+.lv-eco-panel--valko .lv-eco-brand .lv-eco-arrow,.lv-eco-panel--valko .lv-eco-row:hover .lv-eco-arrow,.lv-eco-panel--valko .lv-eco-brand:hover .lv-eco-arrow{color:#002F6C}
+.lv-eco-panel--valko .lv-eco-row.is-current{background:#E4EDF8;box-shadow:inset 0 0 0 1.5px #002F6C}
+.lv-eco-panel--valko .lv-eco-here{background:#002F6C;color:#fff}
+.lv-eco-panel--valko .lv-eco-h .lv-eco-here svg{color:#fff}
+.lv-eco-panel--valko .lv-eco-empty{color:#475569}
+@media(max-width:767px){
+.lv-eco-panel--valko .lv-eco-top{background:#fff;border-color:#D5E0EE}
+.lv-eco-panel--valko .lv-eco-close{background:#F1F6FC;border-color:#B9CCE4;color:#002F6C}
+}
 `;
 
 interface Props {
@@ -472,8 +508,9 @@ interface Props {
   currentDomain?: string;
   /** Active locale (e.g. 'fi', 'en', 'de'). Passed by the site Nav. */
   lang?: string;
-  /** Header tone. 'light' = for sites with a white/light header (stayinlapland, christmas…). */
-  variant?: 'dark' | 'light' | 'blue';
+  /** Header tone. 'light' = for sites with a white/light header (stayinlapland, christmas…). 'valko' = the white bar with the blue line
+   *  (Vesa 18.12.2026): a solid blue button and a light panel. */
+  variant?: 'dark' | 'light' | 'blue' | 'valko';
 }
 
 export default function EcosystemMenu({ currentDomain = HUB, lang, variant = 'dark' }: Props) {
@@ -722,7 +759,7 @@ export default function EcosystemMenu({ currentDomain = HUB, lang, variant = 'da
   const panel = open && typeof document !== 'undefined' ? createPortal(
     <div
       ref={panelRef}
-      className="lv-eco-panel"
+      className={`lv-eco-panel${variant === 'valko' ? ' lv-eco-panel--valko' : ''}`}
       role="dialog"
       aria-modal={mobile}
       aria-label={heading}
@@ -825,7 +862,7 @@ export default function EcosystemMenu({ currentDomain = HUB, lang, variant = 'da
   ) : null;
 
   return (
-    <div className="lv-eco-wrap">
+    <div className={`lv-eco-wrap${variant === 'valko' ? ' lv-eco-wrap--valko' : ''}`}>
       <style>{CSS}</style>
 
       <button
@@ -836,7 +873,7 @@ export default function EcosystemMenu({ currentDomain = HUB, lang, variant = 'da
         aria-expanded={open}
         aria-label={heading}
         data-umami-event="eco_open"
-        className={`lv-eco-btn${variant === 'light' ? ' lv-eco-btn--light' : ''}${variant === 'blue' ? ' lv-eco-btn--blue' : ''}${hint ? ' lv-eco-ring' : ''}`}
+        className={`lv-eco-btn${variant === 'light' ? ' lv-eco-btn--light' : ''}${variant === 'blue' ? ' lv-eco-btn--blue' : ''}${variant === 'valko' ? ' lv-eco-btn--sini' : ''}${hint ? ' lv-eco-ring' : ''}`}
       >
         <LayoutGrid className="lv-eco-grid" size={16} strokeWidth={2.3} aria-hidden="true" />
         <span className="lv-eco-lbl">{label}</span>
