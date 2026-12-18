@@ -7,6 +7,7 @@ import {
   Backpack, CalendarDays, HelpCircle, ExternalLink, ScrollText, Anchor,
   Ticket, Ruler, Gift, ListChecks,
 } from 'lucide-react';
+import SplitHero from '../components/SplitHero';
 import PageBreadcrumb from '../components/PageBreadcrumb';
 import AffiliateCTA from '../components/AffiliateCTA';
 import { useLang, useLocalePath } from '../i18n/useLang';
@@ -148,7 +149,6 @@ const EYEBROW_PAPER = 'text-[#BE185D] text-xs font-semibold tracking-[0.25em] up
 // kantaa vain tasaisella pohjalla), alle lg:n sivun tummalla pohjalla himmeämpi kuten muut yläotsikot.
 // Oma vakio eikä EYEBROW + toinen väriluokka: kaksi väriluokkaa samassa elementissä ratkeaa CSS-tiedoston
 // järjestyksellä, ei luokkien järjestyksellä.
-const EYEBROW_ON_PHOTO = 'text-snow/80 lg:text-snow text-xs font-semibold tracking-[0.25em] uppercase';
 const H2_PAPER = 'font-heading text-3xl sm:text-4xl text-deep-night tracking-wide';
 
 /** Otsikon ja rungon välinen kaksoispiste lukijan kielellä: fr sitova väli, ja/zh täysleveä ilman väliä. */
@@ -235,75 +235,46 @@ export default function FishingPage() {
           osiossa"): sumennettu laikku pois, verkoston heromalli kuten kohde- ja kategoriasivuilla.
           Alle 1024 px kuva on puhdas kaista ja teksti sen alla; lg+:ssa teksti kuvan päällä
           vasemmalla vaakaliukuman varassa. Valitse tapasi -laatat nousevat yhä heron alareunaan. */}
-      <section className="relative bg-deep-night pt-16 lg:min-h-[60vh] lg:flex lg:items-center overflow-hidden">
-        <div
-          className="relative h-[42svh] min-h-[240px] sm:h-[380px] md:h-[440px] lg:absolute lg:inset-0 lg:h-auto lg:min-h-0 overflow-hidden"
-          data-lv-tp-tausta="hero"
-        >
-          <img
-            src={heroImg}
-            {...respImg(heroImg, 'band')}
-            alt=""
-            aria-hidden="true"
-            className="absolute inset-0 w-full h-full object-cover"
-            style={{ objectPosition: focalFor(heroImg) }}
-            loading="eager"
-            decoding="async"
-            width="1920"
-            height="1080"
-            fetchPriority="high"
-          />
-          <div aria-hidden="true" className="hidden lg:block absolute inset-0 bg-gradient-to-r from-[#0F172A]/85 via-[#0F172A]/70 via-55% to-transparent" />
-          {/* CC BY 2.5 -kuva: tekijä + lisenssi näkyviin. lg+:ssa laatat nousevat heron alareunan
-              päälle, joten kuitti on niiden yläpuolella. */}
-          <div className="absolute inset-x-0 bottom-0 lg:bottom-28 h-6">
-            <PhotoCredit src={heroImg} />
-          </div>
-        </div>
-        <div className="lg:lv-night relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-7 pb-32 sm:pb-36 lg:pt-16 lg:pb-40 w-full">
-          {/* 17.10.2026 (Vesa: tabletilla ja puhelimella tekstit keskelle): alle 1024 px otsikot, ingressit,
-              laatikot ja linkkirivit keskelle; kuvake tekstin vieressä -rivit, lajilaatat ja taulukot vasemmalle. */}
-          <div className="max-w-2xl mx-auto lg:mx-0 text-center lg:text-left">
-            {/* Murupolku otsikon yläpuolelle: laatat nousevat heron alareunan päälle, joten heron
-                alla se jäisi laattojen perään (puhelimessa keskelle sivua). */}
+      <SplitHero
+        image={heroImg}
+        alt=""
+        title={c.hero.title}
+        above={
+          <>
             <PageBreadcrumb variant="inline" />
-            <Erotinrivi pino className="text-snow/80 lg:text-snow text-xs font-semibold tracking-[0.25em] uppercase mb-3" osat={erotinOsat(c.hero.eyebrow)} />
-            <h1 className="font-heading text-4xl sm:text-6xl md:text-7xl text-snow tracking-wide leading-[0.98] lg:drop-shadow-[0_2px_12px_rgba(0,0,0,0.6)]">
-              {c.hero.title}
-            </h1>
-            <p className="text-snow max-w-2xl text-base sm:text-lg leading-relaxed mt-4 mb-6 text-left text-pretty">
-              {c.hero.sub}
-            </p>
-            <div className="flex flex-col sm:flex-row sm:justify-center lg:justify-start gap-3">
-              <AffiliateCTA
-                partner="activities"
-                sid="fishing_hero_cta"
-                destination="rovaniemi-l2653/great-ice-fishing-experience-in-lapland-t539112"
-                className="inline-flex items-center justify-center gap-2 bg-[#DB2777] hover:bg-[#BE185D] text-white px-6 py-3 rounded-full text-sm font-semibold transition-all shadow-lg shadow-vibe-pink/30"
-              >
-                <Fish className="w-4 h-4" />
-                {c.hero.ctaBook}
-              </AffiliateCTA>
-              <a
-                href="#licences"
-                className="inline-flex items-center justify-center gap-2 border border-snow/40 hover:border-snow text-snow px-6 py-3 rounded-full text-sm font-semibold transition-all"
-              >
-                <ScrollText className="w-4 h-4" />
-                {c.hero.ctaRules}
-              </a>
-            </div>
-            <p className="text-snow/90 text-base leading-relaxed mt-5 max-w-2xl mx-auto lg:mx-0 text-left">{c.hero.trustLine}</p>
-          </div>
+            <Erotinrivi pino className="mb-3 text-xs font-semibold text-snow/80" osat={erotinOsat(c.hero.eyebrow)} />
+          </>
+        }
+      >
+        <p className="mt-4 max-w-[38em] text-base leading-relaxed text-snow text-pretty sm:text-lg">{c.hero.sub}</p>
+        <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+          <AffiliateCTA
+            partner="activities"
+            sid="fishing_hero_cta"
+            destination="rovaniemi-l2653/great-ice-fishing-experience-in-lapland-t539112"
+            className="inline-flex items-center justify-center gap-2 bg-[#DB2777] hover:bg-[#BE185D] text-white px-6 py-3 rounded-full text-sm font-semibold transition-all shadow-lg shadow-vibe-pink/30"
+          >
+            <Fish className="w-4 h-4" />
+            {c.hero.ctaBook}
+          </AffiliateCTA>
+          <a
+            href="#licences"
+            className="inline-flex items-center justify-center gap-2 border-[1.5px] border-[#9DB4D2] bg-white text-[#0F172A] hover:border-[#002F6C] px-6 py-3 rounded-full text-sm font-semibold transition-all"
+          >
+            <ScrollText className="w-4 h-4" />
+            {c.hero.ctaRules}
+          </a>
         </div>
-      </section>
+        <p className="mt-5 max-w-[38em] text-base leading-relaxed text-snow/90">{c.hero.trustLine}</p>
+      </SplitHero>
 
       {/* 2.0 — VALITSE TAPASI: kolme paperilaattaa heti heron alla (Vesa 19.9.2026: sivun alku
           oli tekstimuuri). 17.10.2026 (Vesa: "kaikki on jotenkin tummaa taustaa vasten, ei mitään
           kerrostumisia"): laatat nousevat heron alareunan päälle, ja sivu vuorottelee tumman
           pohjan, valokuvakaistojen ja vaaleiden paperiarkkien välillä. */}
-      <section className="relative z-10 -mt-24 sm:-mt-28 px-4 sm:px-6 pb-4">
+      <section className="bg-deep-night px-4 sm:px-6 pt-4 pb-10">
         <div className="max-w-7xl mx-auto">
-          <p className={`lg:lv-night ${EYEBROW_ON_PHOTO} mb-3 text-center lg:text-left`}>{c.chooser.kicker}</p>
+          <p className={`${EYEBROW} mb-3 text-center lg:text-left`}>{c.chooser.kicker}</p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             {([
               { href: '#ice', Icon: Snowflake, img: CHOOSER_IMG.ice, title: c.chooser.ice, sub: c.chooser.iceSub },

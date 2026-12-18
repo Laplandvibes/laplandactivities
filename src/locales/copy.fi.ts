@@ -484,6 +484,8 @@ const fi: SectionCopy = {
       ruka: 'Rukalla ja Kuusamossa',
       posio: 'Posiolla',
       tornio: 'Torniossa',
+      'pyha-luosto': 'Pyhä-Luostolla',
+      kemijarvi: 'Kemijärvellä',
     },
     moreSoon: 'Lisää aktiviteetteja tulossa kohteeseen',
     sleepInPrefix: 'Yövy',

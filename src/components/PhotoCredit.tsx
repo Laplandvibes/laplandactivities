@@ -43,10 +43,24 @@ const OWN_LABEL: Record<string, string> = {
 // yläkulmaan ja saa rivittyä koko kuvan levyiseksi. Typistetty (truncate) kuitti katkaisi
 // lisenssin nimen, ja kun kortin tummennus poistettiin, katkaistu teksti jäi kirkkaan
 // kuvan päälle (korttiteksti-portti: levi-north-slope, 41 % alle 4,5:1). Lisenssin on näyttävä.
-export default function PhotoCredit({ src, links = true, className = '', at = 'bottom', wrap = false, full = false }: { src?: string; links?: boolean; className?: string; at?: 'top' | 'bottom'; wrap?: boolean; full?: boolean }) {
+export default function PhotoCredit({ src, links = true, className = '', at = 'bottom', wrap = false, full = false, below = false }: { src?: string; links?: boolean; className?: string; at?: 'top' | 'bottom'; wrap?: boolean; full?: boolean; below?: boolean }) {
   const lang = useLang();
   const c = creditFor(src);
   if (!c) return null;
+  // below: kuvan alla omalla rivillään (SplitHero, malli 18.12.2026). Ei mitään kuvan päällä, ei välipistettä.
+  if (below) {
+    const comma = lang === 'ja' ? '、' : lang === 'zh-CN' ? '，' : ', ';
+    const word = (OWN_LABEL[lang] ?? OWN_LABEL.en).split(/\s*[:：]/)[0];
+    const cls = 'mt-2 text-right text-[13px] leading-snug text-[#334155] [overflow-wrap:anywhere]';
+    if (c.kind === 'own') return <div className={cls}>{word} LaplandVibes{c.date ? ` ${c.date.slice(0, 4)}` : ''}</div>;
+    const licence = licenseLabel(c.license, lang);
+    return (
+      <div className={cls}>
+        {word} {c.pageUrl ? <a href={c.pageUrl} target="_blank" rel="noopener" className="lv-tap hover:underline">{c.author}</a> : c.author}{comma}
+        {c.licenseUrl ? <a href={c.licenseUrl} target="_blank" rel="license noopener" className="lv-tap whitespace-nowrap hover:underline">{licence}</a> : licence}
+      </div>
+    );
+  }
   // Vesa 19.9.2026: "hieman liikaa saa huomiota kuvan ottaja ja ne pitäisi aina olla oikea alalaita"
   // ⇒ 9 px ja aina oikea alakulma; täysi tekijä + linkit Tietoja-sivun luettelossa.
   // Huomaamattomuus tehdään koolla ja sijainnilla, ei kontrastilla: kuitti on CC BY / BY-SA

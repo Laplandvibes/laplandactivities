@@ -8,7 +8,7 @@
 // esimerkiksi kumppanin hero on 1600 px. Väärä leveysluku srcset-rivillä saisi
 // selaimen valitsemaan liian pienen tiedoston ja kuva näyttäisi sumealta.
 //
-// Kuvia joilla kopiot: 138
+// Kuvia joilla kopiot: 140
 export const RESPONSIVE_WIDTHS: Record<string, { full: number; small: number[] }> = {
   "/images/activities/adventure/ice-climbing.webp": { full: 1600, small: [768, 1280] },
   "/images/activities/adventure/kevo-river-frost.webp": { full: 1920, small: [768, 1280] },
@@ -96,6 +96,7 @@ export const RESPONSIVE_WIDTHS: Record<string, { full: number; small: number[] }
   "/images/activities/winter/pyha-summer-lift.webp": { full: 1600, small: [768, 1280] },
   "/images/activities/winter/reindeer-farm-inari.webp": { full: 1600, small: [768, 1280] },
   "/images/activities/winter/reindeer-sleds-inari.webp": { full: 1600, small: [768, 1280] },
+  "/images/activities/winter/reindeer-snowfall.webp": { full: 1600, small: [768, 1280] },
   "/images/activities/winter/skier-powder-carve.webp": { full: 1920, small: [768, 1280] },
   "/images/activities/winter/sled-dogs-lapland.webp": { full: 1600, small: [768, 1280] },
   "/images/activities/winter/snowmobile-kuntivaara.webp": { full: 1600, small: [768, 1280] },
@@ -118,6 +119,7 @@ export const RESPONSIVE_WIDTHS: Record<string, { full: number; small: number[] }
   "/images/heroes/posio-winter-tykky.webp": { full: 1920, small: [768, 1280] },
   "/images/heroes/pyha-luosto-fells.webp": { full: 1920, small: [768, 1280] },
   "/images/heroes/reindeer-autumn-saariselka.webp": { full: 1600, small: [768, 1280] },
+  "/images/heroes/reindeer-calf-winter.webp": { full: 1600, small: [768, 1280] },
   "/images/heroes/reindeer-herd-sunset.webp": { full: 1600, small: [768, 1280] },
   "/images/heroes/reindeer-winter.webp": { full: 1600, small: [768, 1280] },
   "/images/heroes/rovaniemi-santa-village-summer.webp": { full: 2560, small: [768, 1280, 1920] },

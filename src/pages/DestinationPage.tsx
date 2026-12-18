@@ -9,7 +9,8 @@ import { categories } from '../data/categories';
 import ActivityCard from '../components/ActivityCard';
 import AffiliateCTA from '../components/AffiliateCTA';
 import { gygSlugForDestination, hotelsQueryForDestination, carsIataForDestination } from '../data/affiliate';
-import { imageForDestination, assignActivityImages, focalFor, heroFrameClass, heroTextRight } from '../data/images';
+import { imageForDestination, assignActivityImages, focalFor } from '../data/images';
+import SplitHero from '../components/SplitHero';
 import PhotoCredit from '../components/PhotoCredit';
 import DestinationPicks from '../components/DestinationPicks';
 import PartnerSlot from '../shared/PartnerSlot';
@@ -58,8 +59,6 @@ export default function DestinationPage() {
   const destIn = c.destLocative?.[slug || ''] ?? destination.name;
   const tips = c.tipsByDestination[slug || ''] || [];
   const heroImg = imageForDestination(slug || '');
-  // 18.10.2026: pääkohde kuvan vasemmalla (Rovaniemen pajakylän torni) ⇒ tietokoneella teksti ja tummennus oikealle.
-  const textRight = heroTextRight(heroImg);
   // Trailing-slash, locale-prefixed page URL (matches prerendered static HTML + sitemap).
   const pageUrl = `https://laplandactivities.fi${to(`/destinations/${slug}`)}`.replace(/\/?$/, '/');
   // Same function as scripts/generate-prerender-meta.mjs, so the served HTML says the same.
@@ -133,85 +132,44 @@ export default function DestinationPage() {
         })}</script>
       </Helmet>
 
-      {/* HERO — verkoston heromalli (skiresorts, transport, wellness; muisti
-          feedback_hero_kuva_puhtaana_otsikko_alle). 17.10.2026 Vesa: "enkä pidä noiden h1 tekstien
-          taustoista ollenkaan minkään alasivun hero osiossa". Tekstin takana oli sumennettu tumma
-          laikku, ja puhelimessa teksti peitti kuvan alaosan, joten Rovaniemeltä näkyi vain tornin
-          huippu. Nyt alle 1024 px kuva on oma puhdas kaistansa ja teksti sen alla sivun pohjalla;
-          lg+:ssa teksti on kuvan päällä vasemmalla, ja lukukelpoisuus tulee vaakaliukumasta, joka
-          jättää kuvan oikean puolen kirkkaaksi. */}
-      <section className="relative bg-deep-night pt-16 lg:min-h-[64vh] lg:flex lg:items-center overflow-hidden">
-        <div
-          className="relative h-[42svh] min-h-[240px] sm:h-[380px] md:h-[440px] lg:absolute lg:inset-0 lg:h-auto lg:min-h-0 overflow-hidden"
-          data-lv-tp-tausta="hero"
-        >
-          <img
-            src={heroImg}
-            {...respImg(heroImg, 'band')}
-            alt={destination.name}
-            className={`absolute inset-0 w-full h-full object-cover ${heroFrameClass(heroImg)}`}
-            style={{ objectPosition: focalFor(heroImg) }}
-            loading="eager" decoding="async" width="1920" height="1080" fetchPriority="high"
-          />
-          <div aria-hidden="true" className={`hidden lg:block absolute inset-0 ${textRight ? 'bg-gradient-to-l' : 'bg-gradient-to-r'} from-[#0F172A]/85 via-[#0F172A]/70 via-55% to-transparent`} />
-          <PhotoCredit src={heroImg} />
-        </div>
-        <div className="lg:lv-night relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-6 pb-8 lg:py-16 w-full">
-          {/* 17.10.2026 (Vesa: "eikö tablet ja mobiilissa pitäisi olla keskitetty nämä tekstit?"): alle 1024 px
-              koko sivu yhdellä keskiakselilla, lg+ sarakkeen vasen reuna. Listat ja kuvake-rivit jäävät vasemmalle. */}
-          <div className={`max-w-2xl mx-auto ${textRight ? 'lg:ml-auto lg:mr-0' : 'lg:mx-0'} text-center lg:text-left`}>
-            {/* 18.10.2026 (Vesa: "tekstit ja cta painikkeet ihan levällään"): puhelimella ja tabletilla paluulinkki
-                tekstipalstan alkuun, ei yksinään heron ja osion väliin; lg+:ssa se on heron alla omassa kaistassaan. */}
-            <div className="lg:hidden mb-3">
-              <Link to={to('/destinations')} className="lv-tap inline-flex items-center gap-1 text-snow/70 text-sm hover:text-snow transition-colors">
-                <ArrowLeft className="w-4 h-4 text-vibe-pink" /> {c.allDestinationsNav}
-              </Link>
-            </div>
-            <span className="inline-flex items-center gap-2 rounded-full bg-white/5 lg:bg-deep-night/70 border border-white/15 px-3 py-1 text-[11px] font-semibold tracking-[0.18em] uppercase text-snow/90 mb-3">
-              <MapPin className="w-3.5 h-3.5 text-vibe-pink" /> {destination.access.split('(')[0].trim()}
-            </span>
-            <h1 className="font-heading text-5xl sm:text-6xl md:text-8xl lv-head tracking-wide leading-[0.95] lg:drop-shadow-[0_2px_12px_rgba(0,0,0,0.6)]">
-              {destination.name}
-            </h1>
-            <p className="text-snow text-lg sm:text-2xl font-semibold mt-1 mb-3">{destination.tagline}</p>
-            <p className="text-snow/90 max-w-2xl text-sm sm:text-base leading-relaxed text-left text-pretty">{destination.description}</p>
-
-            <div className="flex flex-col sm:flex-row sm:flex-wrap sm:justify-center lg:justify-start gap-3 mt-6 max-w-sm mx-auto sm:max-w-none lg:mx-0">
-              <AffiliateCTA
-                partner="activities"
-                sid={`hero_${slug}_browse`}
-                destination={gygSlug}
-                className="inline-flex items-center justify-center gap-2 bg-[#DB2777] hover:bg-[#BE185D] text-white px-6 py-3 rounded-full text-sm font-semibold transition-all shadow-lg shadow-vibe-pink/30"
-              >
-                <Sparkles className="w-4 h-4" />
-                {c.bookActivitiesIn.replace('{dest}', destination.name)}
-              </AffiliateCTA>
-              <AffiliateCTA
-                partner="hotels"
-                sid={`hero_${slug}_hotels`}
-                destination={hotelsQ}
-                className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-snow border border-white/25 px-6 py-3 rounded-full text-sm font-semibold transition-all"
-              >
-                <Hotel className="w-4 h-4" />
-                {c.stayIn} {destIn}
-              </AffiliateCTA>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Breadcrumb — below the hero, not on the photo (Vesa 2026-07-07).
-          1.10.2026 (Vesa: "siirtymä hero osiosta seuraavaan osioon on jotenkin outo"): heron tummennus
-          päättyi 0,94:ään, joten kuvan alareuna jäi näkyviin kovana saumana, ja tämän kaistan border-b +
-          seuraavan osion border-t piirsivät kaksi viivaa päällekkäin. Nyt tummennus = tausta reunassa,
-          eikä viivoja: kuva liukuu murupolkuun ja aktiviteettiosioon. */}
-      <div className="hidden lg:block bg-deep-night">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-3">
-          <Link to={to('/destinations')} className="lv-tap inline-flex items-center gap-1 text-snow/70 text-sm hover:text-snow transition-colors">
-            <ArrowLeft className="w-4 h-4 text-vibe-pink" /> {c.allDestinationsNav}
+      {/* 18.12.2026: jaettu yläosa kuten kategoriasivuilla, ks. SplitHero. Ennen teksti ja tummennus peittivät
+          tietokoneella kuvan vasemman puolen, joten paikkaa ei tunnistanut kuvasta. */}
+      <SplitHero
+        image={heroImg}
+        alt={destination.name}
+        title={destination.name}
+        above={
+          <Link to={to('/destinations')} className="lv-tap mb-3 inline-flex items-center gap-1 text-sm text-snow/70 transition-colors hover:text-snow">
+            <ArrowLeft className="h-4 w-4 text-vibe-pink" /> {c.allDestinationsNav}
           </Link>
+        }
+      >
+        <p className="mt-2 text-lg font-semibold text-snow text-balance sm:text-2xl">{destination.tagline}</p>
+        <p className="mt-3 max-w-[38em] text-base leading-relaxed text-snow/90 text-pretty">{destination.description}</p>
+        <p className="mt-3 flex items-center gap-2 text-base text-snow/90">
+          <MapPin className="h-4 w-4 shrink-0 text-vibe-pink" aria-hidden="true" /> {destination.access.split('(')[0].trim()}
+        </p>
+        <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+          <AffiliateCTA
+            partner="activities"
+            sid={`hero_${slug}_browse`}
+            destination={gygSlug}
+            className="inline-flex items-center justify-center gap-2 bg-[#DB2777] hover:bg-[#BE185D] text-white px-6 py-3 rounded-full text-sm font-semibold transition-all shadow-lg shadow-vibe-pink/30"
+          >
+            <Sparkles className="w-4 h-4" />
+            {c.bookActivitiesIn.replace('{dest}', destination.name)}
+          </AffiliateCTA>
+          <AffiliateCTA
+            partner="hotels"
+            sid={`hero_${slug}_hotels`}
+            destination={hotelsQ}
+            className="inline-flex items-center justify-center gap-2 border-[1.5px] border-[#9DB4D2] bg-white text-[#0F172A] hover:border-[#002F6C] px-6 py-3 rounded-full text-sm font-semibold transition-all"
+          >
+            <Hotel className="w-4 h-4" />
+            {c.stayIn} {destIn}
+          </AffiliateCTA>
         </div>
-      </div>
+      </SplitHero>
 
       {/* Heron ja murupolun alle heti se mitä lukija tuli hakemaan: aktiviteetit
           (Vesa 19.9.2026 kategoriasivusta: "pitäisi alkaa tällä gridillä, heti action";
@@ -223,7 +181,7 @@ export default function DestinationPage() {
           indeksisivuilla (Lappi-taso l2652, jossa Kuusamo-tuotteet eivät listaudu). */}
 
       {/* ALL ACTIVITIES — split by season (in-season first, then the other season) */}
-      <section className="pt-8 pb-12 sm:pt-12 sm:pb-16 lg:pt-16 px-4 sm:px-6 bg-deep-night">
+      <section className="pt-8 pb-12 sm:pt-12 sm:pb-16 px-4 sm:px-6 bg-deep-night">
         <div className="max-w-7xl mx-auto">
           {/* [LV-OMAT-RETKET] Paikallisen yrityksen oma retki ennen muita; mitään ei piirry, kun niitä ei ole. */}
           <OwnTrips trips={tripsOfDestination(own, slug || '')} total={own.length} placement={`dest_${slug}`} max={3} className="mb-14" />

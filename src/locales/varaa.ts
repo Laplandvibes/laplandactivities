@@ -14,6 +14,8 @@ export interface VaraaCopy {
   sellerBody: string;
   notSeller: string;
   calendarTitle: string;
+  /** One line above FareHarbor's calendar, whose free days are green tiles in a narrow panel (18.12.2026). */
+  greenDays: string;
   /** Closes the calendar that fills a phone's screen. */
   close: string;
   /** The company's prices and terms, read before the calendar is opened. */
@@ -68,6 +70,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     sellerBody: "You book and pay directly with this company. The booking calendar, the cart and the payment come from the company's own {system} booking system and open on this page.",
     notSeller: "LaplandVibes presents the activity but does not sell or organise it. The booking and cancellation terms are the company's.",
     calendarTitle: 'Booking calendar',
+    greenDays: 'Green days are available',
     close: 'Close the calendar',
     payTitle: 'Payment',
     payBody: 'You pay when you book, at the company’s {system} checkout. The calendar shows the final price before you pay.',
@@ -113,6 +116,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     sellerBody: 'Varaat suoraan tältä yritykseltä ja maksat sille. Varauskalenteri, ostoskori ja maksu tulevat yrityksen omasta {system}-varausjärjestelmästä, ja ne avautuvat tällä sivulla.',
     notSeller: 'LaplandVibes esittelee aktiviteetin, mutta ei myy eikä järjestä sitä. Varaus- ja peruutusehdot ovat yrityksen.',
     calendarTitle: 'Varauskalenteri',
+    greenDays: 'Vihreät päivät ovat vapaita',
     close: 'Sulje kalenteri',
     payTitle: 'Maksu',
     payBody: 'Maksat varatessasi yrityksen {system}-kassassa. Kalenteri näyttää lopullisen hinnan ennen maksua.',
@@ -158,6 +162,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     sellerBody: 'Sie buchen und bezahlen direkt bei diesem Unternehmen. Buchungskalender, Warenkorb und Zahlung stammen aus dem eigenen Buchungssystem des Unternehmens ({system}) und öffnen sich auf dieser Seite.',
     notSeller: 'LaplandVibes stellt die Aktivität vor, verkauft oder veranstaltet sie aber nicht. Es gelten die Buchungs- und Stornobedingungen des Unternehmens.',
     calendarTitle: 'Buchungskalender',
+    greenDays: 'Grüne Tage sind frei',
     close: 'Kalender schließen',
     payTitle: 'Zahlung',
     payBody: 'Sie bezahlen bei der Buchung an der {system}-Kasse des Unternehmens. Den Endpreis sehen Sie im Kalender vor der Zahlung.',
@@ -203,6 +208,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     sellerBody: 'この事業者に直接予約し、支払います。予約カレンダー、カート、支払いは事業者自身の予約システム（{system}）のもので、このページ上で開きます。',
     notSeller: 'LaplandVibesはこのアクティビティを紹介していますが、販売・催行はしていません。予約条件とキャンセル規定は事業者のものです。',
     calendarTitle: '予約カレンダー',
+    greenDays: '緑の日は予約できます',
     close: 'カレンダーを閉じる',
     payTitle: 'お支払い',
     payBody: 'ご予約時に、事業者の{system}の決済画面でお支払いいただきます。最終料金はお支払い前にカレンダーに表示されます。',
@@ -248,6 +254,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     sellerBody: 'Usted reserva y paga directamente con esta empresa. El calendario de reservas, la cesta y el pago son del propio sistema de reservas de la empresa ({system}) y se abren en esta página.',
     notSeller: 'LaplandVibes presenta la actividad, pero no la vende ni la organiza. Las condiciones de reserva y cancelación son las de la empresa.',
     calendarTitle: 'Calendario de reservas',
+    greenDays: 'Los días en verde están libres',
     close: 'Cerrar el calendario',
     payTitle: 'Pago',
     payBody: 'Usted paga al reservar, en la caja de {system} de la empresa. El calendario muestra el precio final antes del pago.',
@@ -293,6 +300,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     sellerBody: 'Você reserva e paga diretamente a esta empresa. O calendário de reservas, o carrinho e o pagamento são do próprio sistema de reservas da empresa ({system}) e abrem nesta página.',
     notSeller: 'O LaplandVibes apresenta a atividade, mas não a vende nem a organiza. As condições de reserva e cancelamento são as da empresa.',
     calendarTitle: 'Calendário de reservas',
+    greenDays: 'Os dias em verde estão livres',
     close: 'Fechar o calendário',
     payTitle: 'Pagamento',
     payBody: 'Você paga ao reservar, no caixa {system} da empresa. O calendário mostra o preço final antes do pagamento.',
@@ -338,6 +346,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     sellerBody: '您直接向这家商家预订并付款。预订日历、购物车和付款均来自商家自己的预订系统（{system}），并在本页面中打开。',
     notSeller: 'LaplandVibes 介绍这项活动，但不销售也不组织该活动。预订和取消条款以商家的为准。',
     calendarTitle: '预订日历',
+    greenDays: '绿色日期可以预订',
     close: '关闭日历',
     payTitle: '付款',
     payBody: '预订时在商家的 {system} 结账页面付款。付款前，日历会显示最终价格。',
@@ -383,6 +392,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     sellerBody: '이 업체에 직접 예약하고 결제합니다. 예약 캘린더, 장바구니와 결제는 업체 자체 예약 시스템({system})에서 제공되며 이 페이지에서 열립니다.',
     notSeller: 'LaplandVibes는 이 액티비티를 소개할 뿐, 판매하거나 운영하지 않습니다. 예약 및 취소 조건은 업체의 조건을 따릅니다.',
     calendarTitle: '예약 캘린더',
+    greenDays: '초록색 날짜는 예약할 수 있습니다',
     close: '캘린더 닫기',
     payTitle: '결제',
     payBody: '예약할 때 업체의 {system} 결제 화면에서 결제합니다. 최종 요금은 결제 전에 캘린더에 표시됩니다.',
@@ -428,6 +438,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     sellerBody: 'Vous réservez et payez directement auprès de cette entreprise. Le calendrier de réservation, le panier et le paiement proviennent du système de réservation de l’entreprise ({system}) et s’ouvrent sur cette page.',
     notSeller: 'LaplandVibes présente l’activité, mais ne la vend pas et ne l’organise pas. Les conditions de réservation et d’annulation sont celles de l’entreprise.',
     calendarTitle: 'Calendrier de réservation',
+    greenDays: 'Les jours en vert sont disponibles',
     close: 'Fermer le calendrier',
     payTitle: 'Paiement',
     payBody: 'Vous payez lors de la réservation, à la caisse {system} de l’entreprise. Le calendrier affiche le prix final avant le paiement.',
@@ -473,6 +484,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     sellerBody: 'La prenotazione e il pagamento avvengono direttamente con questa azienda. Il calendario delle prenotazioni, il carrello e il pagamento provengono dal sistema di prenotazione dell’azienda ({system}) e si aprono su questa pagina.',
     notSeller: 'LaplandVibes presenta l’attività, ma non la vende né la organizza. Le condizioni di prenotazione e di cancellazione sono quelle dell’azienda.',
     calendarTitle: 'Calendario delle prenotazioni',
+    greenDays: 'I giorni in verde sono liberi',
     close: 'Chiudi il calendario',
     payTitle: 'Pagamento',
     payBody: 'Il pagamento avviene al momento della prenotazione, alla cassa {system} dell’azienda. Il calendario mostra il prezzo finale prima del pagamento.',
@@ -518,6 +530,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     sellerBody: 'U boekt en betaalt rechtstreeks bij dit bedrijf. De boekingskalender, het winkelmandje en de betaling komen uit het eigen boekingssysteem van het bedrijf ({system}) en openen op deze pagina.',
     notSeller: 'LaplandVibes stelt de activiteit voor, maar verkoopt of organiseert haar niet. De boekings- en annuleringsvoorwaarden zijn die van het bedrijf.',
     calendarTitle: 'Boekingskalender',
+    greenDays: 'Groene dagen zijn vrij',
     close: 'Kalender sluiten',
     payTitle: 'Betaling',
     payBody: 'U betaalt bij het boeken, bij de {system}-kassa van het bedrijf. De kalender toont de eindprijs vóór de betaling.',
@@ -563,6 +576,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     sellerBody: 'Du bokar och betalar direkt hos det här företaget. Bokningskalendern, varukorgen och betalningen kommer från företagets eget bokningssystem ({system}) och öppnas på den här sidan.',
     notSeller: 'LaplandVibes presenterar aktiviteten men säljer eller arrangerar den inte. Boknings- och avbokningsvillkoren är företagets.',
     calendarTitle: 'Bokningskalender',
+    greenDays: 'Gröna dagar är lediga',
     close: 'Stäng kalendern',
     payTitle: 'Betalning',
     payBody: 'Du betalar när du bokar, i företagets {system}-kassa. Kalendern visar slutpriset innan du betalar.',

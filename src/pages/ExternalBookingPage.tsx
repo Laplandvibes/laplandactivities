@@ -582,11 +582,12 @@ export default function ExternalBookingPage() {
           {open && createPortal(
             <div className="vr-ikkuna" hidden={!full} role="dialog" aria-modal="true" aria-label={`${t.calendarTitle}: ${booking.title}`} data-external-sheet={sheet ? 'open' : 'closed'}
               onClick={(e) => { if (e.target === e.currentTarget) closeSheet(); }}>
-              <div className="vr-paneeli">
+              <div className={`vr-paneeli${booking.system === 'bokun' ? '' : ' vr-kapea'}`}>
                 <div className="vr-paneeliotsake">
                   <p>{booking.title}</p>
                   <button ref={closeRef} type="button" onClick={closeSheet} aria-label={t.close} data-external-close><X className="h-6 w-6" aria-hidden="true" /></button>
                 </div>
+                {booking.system !== 'bokun' && !blocked && <p className="vr-vihreat" data-external-green><span aria-hidden="true" />{t.greenDays}</p>}
                 <div className="vr-paneelisisus">
                   {booking.system === 'bokun' ? (
                     <div ref={widgetRef} key={booking.widget} className="bokunWidget min-h-[640px] bg-white p-2 sm:p-4" data-src={booking.widget} />

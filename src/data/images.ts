@@ -211,9 +211,11 @@ const KEYWORD_IMAGE: Array<{ match: RegExp; img?: string; imgs?: string[] }> = [
   { match: /snowmobile|kelkka|skidoo/i,
         imgs: [local('activities/winter/snowmobile-river.webp'), local('activities/winter/snowmobile-ruka-lake.webp'), local('activities/winter/snowmobile-kuntivaara.webp'), local('activities/winter/snowmobile-ruka-forest.webp'), local('activities/winter/snowmobile-saariselka.webp'), local('heroes/slider-02-snowmobile-fells.webp')] },
   { match: /husky|huskies|sled dogs?|kennel/i,
-        imgs: [local('activities/winter/husky-kennel.webp'), local('activities/winter/sled-dogs-lapland.webp'), local('activities/winter/husky-ride-ruka.webp'), local('activities/winter/husky-dogs-ruka.webp'), local('activities/winter/husky-ready-ruka.webp'), local('heroes/husky-sled-day.webp')] },
+        // 18.12.2026 (Vesa: eläimen pitää näyttää rauhalliselta ja söötiltä): koira verkkoaidan takana (husky-dogs-ruka) vaihtui iloiseen valjakkoon.
+        imgs: [local('activities/winter/husky-kennel.webp'), local('heroes/slider-10-husky-team.webp'), local('activities/winter/sled-dogs-lapland.webp'), local('activities/winter/husky-ride-ruka.webp'), local('activities/winter/husky-ready-ruka.webp'), local('heroes/husky-sled-day.webp')] },
   { match: /reindeer|\bs[áa]mi\b|lavvu/i,
-        imgs: [local('heroes/reindeer-winter.webp'), local('heroes/reindeer-herd-sunset.webp'), local('activities/winter/reindeer-farm-inari.webp'), local('activities/winter/reindeer-sleds-inari.webp'), local('activities/summer/reindeer-kilpisjarvi.webp'), local('activities/summer/reindeer-saytsjarvi.webp')] },
+        // 18.12.2026 (Vesa poron lähikuvasta: "toi eläin näyttää kauhistuneelta, ei söötiltä"): reindeer-winter pois koko sivustolta.
+        imgs: [local('activities/winter/reindeer-snowfall.webp'), local('heroes/reindeer-herd-sunset.webp'), local('activities/winter/reindeer-farm-inari.webp'), local('activities/winter/reindeer-sleds-inari.webp'), local('activities/summer/reindeer-kilpisjarvi.webp'), local('activities/summer/reindeer-saytsjarvi.webp')] },
   { match: /ice ?kart|go.?kart|karting/i,                               img: local('heroes/inari-winter-lake.webp') },
   { match: /snowshoe/i,                                                 img: local('activities/winter/snowshoe-forest.webp') },
   { match: /fat ?bike/i,                                                img: local('activities/winter/fatbike-snow.webp') },
@@ -348,8 +350,9 @@ const CATEGORY_HERO: Record<string, string> = {
   // 17.10.2026: syksyllä (syys–loka) oma kuva, huurteinen koski tie 4:n varrella Inarin ja Kevon välillä 13.10.2026.
   // Ennen lokakuussa näkyi kesän Kitkajoki pystykuvana vaakakortissa.
   adventure:        seasonal(local('activities/adventure/korouoma-frozen.webp'), local('activities/adventure/kitkajoki-rapids.webp'), local('activities/adventure/kevo-river-frost.webp')),
+  // 18.12.2026: talvikuva nuori poro (Vesa hylkäsi lähikuvan), syyskuva kaksi poroa, joiden päät näkyvät (ennen puunrunko edessä).
   // 4.10.2026 (Vesa: talvella ei kesäkuvaa): syyskuva syys–lokakuulle, ettei kesän poro näy lokakuussa.
-  animals:          seasonal(local('heroes/reindeer-winter.webp'), local('heroes/reindeer-herd-sunset.webp'), local('heroes/reindeer-autumn-saariselka.webp')),
+  animals:          seasonal(local('heroes/reindeer-calf-winter.webp'), local('heroes/reindeer-herd-sunset.webp'), local('activities/summer/reindeer-saytsjarvi.webp')),
   // 17.10.2026: oli aurora-lake, joka on myös etusivun sliderissa, joten etusivulla sama kuva näkyi kahdesti.
   'northern-lights': local('activities/northern-lights/aurora-inari-juutuanvuono.webp'),
   // 🔴 Oli tyhja sumuinen rinne ilman yhtaan laskijaa (Vesa 21.9.2026: "tassa voisi
@@ -373,7 +376,7 @@ const CATEGORY_HERO: Record<string, string> = {
   // Distinct from the /fishing GUIDE hero (salmon-fishing.webp): the category grid
   // gets its own seasonal scene — river fishing in summer, ice fishing at dusk in winter.
   // 4.10.2026: syksyllä avovesikalastus myöhäissyksyn joella (vene, uisteluvavat, ensilumi rannalla), ei jäätä eikä kesää.
-  fishing:          seasonal(local('activities/fishing/fishing-ice.webp'), local('activities/fishing/fishing-river.webp'), local('activities/fishing/fishing-autumn-keminmaa.webp')),
+  fishing:          seasonal(local('activities/fishing/ice-fishing-drill.webp'), local('activities/fishing/fishing-river.webp'), local('activities/fishing/fishing-autumn-keminmaa.webp')),
 };
 
 export function imageForCategory(slug: string): string {
@@ -414,7 +417,7 @@ const DEST_HERO: Record<string, string> = {
   'pyha-luosto': seasonal(local('heroes/pyha-winter-slopes.webp'), local('heroes/pyha-luosto-fells.webp')),
   // 17.10.2026 (Vesa: "hero kuva on aivan pixelöitynyt"): syksyllä oma kuva Perävaaralta 9.10.2026 klo 16.26,
   // järvi, saaret ja kaupunki kirkkoineen taivaanrannassa; 2560 px suoraan 4000 px:n masterista, ei rajausta.
-  kemijarvi:  seasonal(local('heroes/kemijarvi-lake-town.webp'), local('heroes/kemijarvi-lake-town.webp'), local('heroes/kemijarvi-autumn.webp')),
+  kemijarvi:  seasonal(local('activities/northern-lights/aurora-kemijarvi-cabin.webp'), local('heroes/kemijarvi-lake-town.webp'), local('heroes/kemijarvi-autumn.webp')),
 };
 
 export function imageForDestination(slug: string): string {
@@ -520,7 +523,7 @@ const FOCAL: Record<string, string> = {
   '/images/activities/culture/snow-village-2.webp': '60% 58%',
   '/images/activities/culture/amethyst-2.webp': 'center 62%',
   '/images/activities/culture/ice-hotel.webp': 'center 55%',
-  '/images/activities/fishing/ice-fishing-drill.webp': 'center 85%',
+  '/images/activities/fishing/ice-fishing-drill.webp': 'center 10%',
   '/images/activities/winter/suomu-slopes.webp': 'center 55%',
   '/images/activities/culture/haparanda-border.webp': '30% 40%',
   '/images/heroes/kemijarvi-autumn.webp': 'center 78%',
@@ -529,13 +532,14 @@ const FOCAL: Record<string, string> = {
   '/images/heroes/pyha-winter-slopes.webp': 'center 50%',
   '/images/heroes/ruka-winter-slopes.webp': 'center 50%',
   '/images/heroes/yllas-winter-road.webp': 'center 50%',
-  '/images/heroes/reindeer-winter.webp': 'center 50%',
+  '/images/heroes/reindeer-calf-winter.webp': '34% 22%',
+  '/images/activities/winter/reindeer-snowfall.webp': '35% 50%',
   '/images/activities/northern-lights/aurora-lake.webp': 'center 47%',
   '/images/activities/northern-lights/aurora-inari-juutuanvuono.webp': 'center 40%',
   '/images/activities/northern-lights/aurora-inari-bands.webp': 'center 45%',
   '/images/activities/northern-lights/aurora-levi-bands.webp': 'center 45%',
   '/images/activities/northern-lights/aurora-kemijarvi-arc.webp': 'center 40%',
-  '/images/activities/northern-lights/aurora-kemijarvi-cabin.webp': 'center 48%',
+  '/images/activities/northern-lights/aurora-kemijarvi-cabin.webp': 'center 78%',
   '/images/og/og-default.webp': 'center 45%',
   // Reindeer stands left of centre a little below the middle → keep it in frame.
   '/images/heroes/reindeer-herd-sunset.webp': 'center 60%',
@@ -559,34 +563,6 @@ const FOCAL: Record<string, string> = {
   '/images/heroes/pyha-luosto-fells.webp': 'center 40%',
   '/images/heroes/kemijarvi-lake-town.webp': 'center 35%',
 };
-
-// 26.9.2026: nayttotason lisarajaus kohdesivun herolle, kun rajaamattoman CC BY-SA -kuvan
-// reunassa on vieraan yrityksen kyltti. Jatkankynttilan panoraamassa (3,17:1) K-Citymarketin
-// pylvas on 12,8 % ja Lapland Safarisin kyltti 6,3 % vasemmasta reunasta. Hero on
-// tyopoydalla ~3:1 (1920x648 mitattu), joten object-cover nayttaa koko leveyden eika mikaan
-// object-position piilota niita. CSS-skaalaus 1,2 oikeasta reunasta jattaa vasemman 17 %
-// kehyksen ulkopuolelle kaikilla leveyksilla. Tiedosto on yha koko valokuva: tama on
-// nayton rajaus kuten object-fit, ei muokattu teos. Puhelimessa (alle md) ei tarvita: kapea
-// kehys nayttaa 80 %:n ankkurilla vain sillan tornin ympariston.
-// 18.10.2026: kuvat, joiden pääkohde on vasemmalla. Tietokoneella (lg+) teksti ja tummennus ovat silloin oikealla,
-// ettei liukuväri peitä kohdetta (muisti feedback_hero_kuva_puhtaana_otsikko_alle: tekstin puoli kuvan mukaan).
-const HERO_TEXT_RIGHT = new Set<string>([
-  '/images/heroes/rovaniemi-santa-village-summer.webp',
-]);
-
-/** Onko herokuvan pääkohde vasemmalla, jolloin teksti sijoitetaan tietokoneella oikealle. */
-export function heroTextRight(src: string): boolean {
-  return HERO_TEXT_RIGHT.has(src);
-}
-
-const HERO_FRAME: Record<string, string> = {
-  '/images/heroes/rovaniemi-winter-village.webp': 'md:origin-right md:scale-[1.2]',
-};
-
-/** Lisaluokat kohdesivun hero-kuvalle (tyhja useimmille). */
-export function heroFrameClass(src: string): string {
-  return HERO_FRAME[src] ?? '';
-}
 
 /** Safe object-position for a hero image so heads/helmets are never cropped. */
 export function focalFor(src: string): string {

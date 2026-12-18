@@ -33,9 +33,12 @@ export type ImgKind =
    * 1,6 × ikkuna. Rivillä '100vw' selain valitsi 390 px:n puhelimeen (DPR 3) 1280-kopion
    * ja venytti sen 1 900 pikseliin. Tabletista ylöspäin kaista on leveä ja 100vw pitää.
    */
-  | 'band';
+  | 'band'
+  /** Jaetun yläosan kuva (SplitHero, 18.12.2026): oma kehys, joka täyttyy korkeuden mukaan (520 px, 16:9 ⇒ noin 925 px). */
+  | 'split';
 
 const SIZES: Record<ImgKind, string> = {
+  split: '(max-width: 639px) 115vw, (max-width: 1023px) 100vw, 925px',
   band: '(max-width: 639px) 160vw, 100vw',
   hero: '100vw',
   card: '(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw',

@@ -1,6 +1,7 @@
 import ProductRail from '../shared/ads/ProductRail'
 import { respImg } from '../lib/respImg';
 import { topicRailFor } from '../data/topicRails'
+import { useEffect, useRef, useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { ArrowLeft, Sparkles, Snowflake, Sun } from 'lucide-react';
@@ -14,8 +15,11 @@ import { AppPromoAurora } from '../components/AppPromo';
 import bearKuusamoAd from '../shared/ads/advertisers/bearkuusamo';
 import { trackAffiliateClick, trackPartnerClick } from '../lib/analytics';
 import { gygPathForCategory } from '../data/affiliate';
-import { imageForCategory, assignActivityImages, focalFor } from '../data/images';
-import PhotoCredit from '../components/PhotoCredit';
+import { imageForCategory, assignActivityImages } from '../data/images';
+import SplitHero from '../components/SplitHero';
+import { ChoiceBar, ChoiceList } from '../components/CategoryChoice';
+import { CATEGORY_CHOICES } from '../data/categoryChoices';
+import { CHOICES, TOUR_CATEGORIES, countWord } from '../locales/categoryChoices';
 import { useLang, useLocalePath } from '../i18n/useLang';
 import { categoryTitle } from '../lib/pageTitles';
 import { categoryMetaDescription } from '../lib/pageMeta';
@@ -55,6 +59,17 @@ export default function CategoryPage() {
   const acts = getActivitiesByCategory(slug || '');
   const guide = categoryGuide(slug || '', lang);
   const own = useOwnTrips(lang).trips;
+  // The reader's choice in the hero ("Minkä eläimen haluat tavata?"), kept with its page: another category starts without one.
+  const [picked, setPicked] = useState<{ slug: string; key: string } | null>(null);
+  const pick = picked?.slug === slug ? picked?.key ?? null : null;
+  const list = useRef<HTMLElement>(null);
+  const goToList = useRef(false);
+  useEffect(() => {
+    if (!goToList.current || !list.current) return;
+    goToList.current = false;
+    list.current.scrollIntoView({ block: 'start', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+    list.current.querySelector<HTMLElement>('[data-valittu]')?.focus({ preventScroll: true });
+  }, [picked]);
 
   if (!category) {
     return (
@@ -104,6 +119,23 @@ export default function CategoryPage() {
     const i = ordered.findIndex((a) => a.id === id);
     return i >= 0 ? orderedImgs[i] : undefined;
   };
+  // The choice of this page: counts come from the cards and from the local companies' own trips, never from a written number.
+  const ownHere = tripsOfCategory(own, slug || '');
+  const choiceCopy = CHOICES[lang];
+  const choices = (CATEGORY_CHOICES[slug || ''] ?? []).map((choice) => {
+    const n = acts.filter((a) => choice.ids.includes(a.id)).length + ownHere.filter((t) => choice.trips?.includes(t.category)).length;
+    const [label, sub] = choiceCopy.c[slug || ''][choice.key];
+    return { choice, key: choice.key, label, sub, n, count: countWord(TOUR_CATEGORIES.has(slug || '') ? choiceCopy.tours : choiceCopy.options, n, lang) };
+  }).filter((x) => x.n > 0);
+  const chosen = choices.find((x) => x.key === pick);
+  const sorted = new Set(choices.flatMap((x) => x.choice.trips ?? []));
+  const ownShown = chosen ? ownHere.filter((t) => chosen.choice.trips?.includes(t.category)) : ownHere;
+  // A company's trip whose kind no choice names (an aurora trip says only "aurora") stays on the page, under the chosen cards.
+  const ownBelow = chosen ? ownHere.filter((t) => !sorted.has(t.category)) : [];
+  const choose = (key: string | null, go: boolean) => {
+    goToList.current = go;
+    setPicked(key && slug ? { slug, key } : null);
+  };
   // Revontulikategoriassa appin revontuliyksikkö listan sisään (nappi avaa appin revontulinäkymän, tämän yön
   // todennäköisyys tunneittain). 🔴 Vesa 20.10.2026: "aivan liian alhaalla" — listan ja oppaan perässä se oli 7,3
   // näytöllistä alhaalla puhelimella. Kaksi kohtaa, joista kullakin leveydellä näkyy yksi, jotta yksikkö osuu rivin
@@ -146,92 +178,53 @@ export default function CategoryPage() {
         })}</script>
       </Helmet>
 
-      {/* HERO — same family as DestinationPage: icon badge above a full-size H1,
-          not a small heading beside a floating icon box (Vesa 2026-07-07). */}
-      {/* 17.10.2026 (Vesa: "enkä pidä noiden h1 tekstien taustoista ollenkaan minkään alasivun hero
-          osiossa"): sumennettu laikku tekstin takana pois, tilalle verkoston heromalli kuten
-          kohdesivuilla. Alle 1024 px kuva + video ovat oma puhdas kaistansa ja teksti sen alla;
-          lg+:ssa teksti kuvan päällä vasemmalla vaakaliukuman varassa. */}
-      <section className="relative bg-deep-night pt-16 lg:min-h-[58vh] lg:flex lg:items-center overflow-hidden">
-        <div
-          className="relative h-[42svh] min-h-[240px] sm:h-[380px] md:h-[440px] lg:absolute lg:inset-0 lg:h-auto lg:min-h-0 overflow-hidden"
-          data-lv-tp-tausta="hero"
-        >
-        <img src={heroImg} {...respImg(heroImg, 'band')} alt={category.name} className="absolute inset-0 w-full h-full object-cover" style={{ objectPosition: focalFor(heroImg) }} loading="eager" decoding="async" width="1920" height="1080" fetchPriority="high"/>
-        {/* 🔴🔴 VALOKUVA JÄÄ ALLE, VIDEO TULEE PÄÄLLE. Kaksi syytä:
-            1) Jos hero olisi pelkkä <video>, kontrastiportti ei enää löytäisi heroa
-               lainkaan ja lakkaisi mittaamasta tämän sivun tekstiä — se näkyisi
-               vihreänä vaikka mitään ei mitattaisi.
-            2) `motion-reduce:hidden` piilottaa videon niiltä, jotka ovat pyytäneet
-               vähemmän liikettä; silloin alla oleva valokuva on se mitä he näkevät.
-            Video on mykkä ja silmukassa, eikä sillä ole ääniraitaa lähteessäkään. */}
-        {video && (
-          <video
-            className="absolute inset-0 w-full h-full object-cover motion-reduce:hidden"
-            autoPlay muted loop playsInline preload="metadata"
-            poster={heroImg}
-            aria-hidden="true"
-          >
-            <source src={video.webm} type="video/webm" />
-            <source src={video.mp4} type="video/mp4" />
-          </video>
-        )}
-        <div aria-hidden="true" className="hidden lg:block absolute inset-0 bg-gradient-to-r from-[#0F172A]/85 via-[#0F172A]/70 via-55% to-transparent" />
-        {/* Vesa 21.9.2026: "joku liukuma hero-osion alareunaan olisi siisti lisä,
-            joku liukuva valkoinen". Ohut vaalea pyyhkäisy alareunassa erottaa heron
-            sisällöstä ilman että kuva vaalenee. pointer-events-none, ettei se
-            varasta klikkiä kuvakrediitiltä. */}
-        {/* 🔴 Mixkit Free License EI vaadi nimeamista, joten videolla ei ole omaa
-            merkintaa. Merkinta koskee alla olevaa valokuvaa, joka on se mita
-            vahemman liiketta pyytaneet nakevat. */}
-        <PhotoCredit src={heroImg} />
-        </div>
-        <div className="lg:lv-night relative z-10 max-w-7xl mx-auto px-4 sm:px-6 pt-6 pb-8 lg:py-16 w-full">
-          {/* 17.10.2026: alle 1024 px tekstit keskelle yhdelle akselille (Vesa: tabletti ja puhelin), lg+ vasemmalle. */}
-          <div className="max-w-2xl mx-auto lg:mx-0 text-center lg:text-left">
-            {/* 18.10.2026 (Vesa: "tekstit ja cta painikkeet ihan levällään"): puhelimella ja tabletilla paluulinkki
-                tekstipalstan alkuun, ei yksinään heron ja osion väliin; lg+:ssa se on heron alla omassa kaistassaan. */}
-            <div className="lg:hidden mb-3">
-              <Link to={to('/categories')} className="lv-tap inline-flex items-center gap-1 text-snow/70 text-sm hover:text-snow transition-colors">
-                <ArrowLeft className="w-4 h-4 text-vibe-pink" /> {c.allCategoriesNav}
-              </Link>
-            </div>
-            <div className="inline-flex w-14 h-14 rounded-2xl bg-white/5 lg:bg-deep-night/70 border border-vibe-pink/40 items-center justify-center mb-4">
-              <category.icon className="w-7 h-7 text-vibe-pink" />
-            </div>
-            <h1 className="font-heading text-5xl sm:text-6xl md:text-8xl lv-head tracking-wide leading-[0.95] lg:drop-shadow-[0_2px_12px_rgba(0,0,0,0.6)]">{category.name}</h1>
-            <p className="text-snow max-w-2xl text-base sm:text-lg leading-relaxed mt-3 mb-6 text-left text-pretty">{category.description}</p>
-
-            {/* Selausnappi: avaa kategorian listan GYG:ssä, ei tuotetta ⇒ "Selaa retkiä", ei "Varaa"
-                (8.10.2026). Oma sid, koska nappityyppi vaihtui varauksesta selaukseen. */}
-            <AffiliateCTA
-              partner="activities"
-              sid={`hero_cat_${slug}_browse`}
-              destination={gygPath}
-              className="flex w-full max-w-sm mx-auto sm:inline-flex sm:w-auto lg:mx-0 items-center justify-center gap-2 bg-[#DB2777] hover:bg-[#BE185D] text-white px-6 py-3 rounded-full text-sm font-semibold transition-all shadow-lg shadow-vibe-pink/30"
-            >
-              <Sparkles className="w-4 h-4" />
-              {COPY[lang].bookingCta.browseTours}
-            </AffiliateCTA>
-          </div>
-        </div>
-      </section>
-
-      {/* Breadcrumb — below the hero, not on the photo (Vesa 2026-07-07) */}
-      <div className="hidden lg:block border-b border-white/5 bg-deep-night">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-3 text-center lg:text-left">
-          <Link to={to('/categories')} className="lv-tap inline-flex items-center gap-1 text-snow/70 text-sm hover:text-snow transition-colors">
-            <ArrowLeft className="w-4 h-4 text-vibe-pink" /> {c.allCategoriesNav}
+      {/* 18.12.2026 (Vesa: tietokoneella näkyi pelkkää poron turkkia): jaettu yläosa ja sivun oma valinta, ks. SplitHero. */}
+      <SplitHero
+        image={heroImg}
+        alt={category.name}
+        video={video}
+        title={category.name}
+        above={
+          <Link to={to('/categories')} className="lv-tap mb-3 inline-flex items-center gap-1 text-sm text-snow/70 transition-colors hover:text-snow">
+            <ArrowLeft className="h-4 w-4 text-vibe-pink" /> {c.allCategoriesNav}
           </Link>
-        </div>
-      </div>
+        }
+      >
+        <p className="mt-3 max-w-[34em] text-base leading-relaxed text-snow text-pretty sm:text-lg sm:leading-normal">{category.description}</p>
+        {choices.length > 0 && <ChoiceList question={choiceCopy.q[slug || '']} items={choices} onPick={(key) => choose(key, true)} />}
+        {/* Selausnappi: avaa kategorian listan GYG:ssä, ei tuotetta ⇒ "Selaa retkiä", ei "Varaa"
+            (8.10.2026). Oma sid, koska nappityyppi vaihtui varauksesta selaukseen. */}
+        <AffiliateCTA
+          partner="activities"
+          sid={`hero_cat_${slug}_browse`}
+          destination={gygPath}
+          className="mt-5 flex w-full items-center justify-center gap-2 rounded-full bg-[#DB2777] px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-vibe-pink/30 transition-all hover:bg-[#BE185D] sm:inline-flex sm:w-auto"
+        >
+          <Sparkles className="w-4 h-4" />
+          {COPY[lang].bookingCta.browseTours}
+        </AffiliateCTA>
+      </SplitHero>
 
-      <section className="pt-8 pb-12 sm:pt-12 sm:pb-16 lg:pt-16 px-4 sm:px-6 bg-deep-night lg:border-t lg:border-white/5">
+      <section ref={list} className="scroll-mt-16 pt-8 pb-12 sm:pt-12 sm:pb-16 px-4 sm:px-6 bg-deep-night lg:border-t lg:border-white/5">
         <div className="max-w-7xl mx-auto">
+          {chosen && (
+            <ChoiceBar
+              question={choiceCopy.q[slug || '']} items={choices} all={choiceCopy.all} total={acts.length + ownHere.length}
+              picked={chosen.key} onPick={(key) => choose(key, false)}
+            />
+          )}
           {/* [LV-OMAT-RETKET] Paikallisten yritysten omat retket tästä lajista ennen muita; mitään ei piirry, kun niitä ei ole. */}
-          <OwnTrips trips={tripsOfCategory(own, slug || '')} total={own.length} placement={`cat_${slug}`} max={3} className="mb-14" />
+          <OwnTrips trips={ownShown} total={own.length} placement={`cat_${slug}`} max={chosen ? ownShown.length : 3} className="mb-14" />
           {acts.length === 0 ? (
             <p className="text-snow/80">{c.comingSoon}</p>
+          ) : chosen ? (
+            <>
+              <h2 data-valittu tabIndex={-1} className="font-heading text-3xl sm:text-4xl lv-head tracking-wide mb-8 text-center lg:text-left text-balance outline-none">{chosen.label}</h2>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+                {ordered.filter((a) => chosen.choice.ids.includes(a.id)).map((a) => <ActivityCard key={a.id} activity={a} image={imgFor(a.id)} />)}
+              </div>
+              <OwnTrips trips={ownBelow} total={own.length} placement={`cat_${slug}_muut`} max={3} className="mt-14" />
+            </>
           ) : !splittable ? (
             <>
               <h2 className="font-heading text-3xl sm:text-4xl lv-head tracking-wide mb-8 text-center lg:text-left text-balance">{c.activitiesCount(acts.length, category.name)}</h2>
