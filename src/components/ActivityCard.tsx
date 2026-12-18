@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { ExternalLink, ArrowRight } from 'lucide-react';
 import { respImg } from '../lib/respImg';
 import { Link } from 'react-router-dom';
@@ -14,14 +15,33 @@ import { getDestinationBySlug } from '../data/destinations';
 import TrustFacts from './TrustFacts';
 import { luottamusTieto } from '../data/luottamus';
 import Retkikortti from '../shared/retkikortti/Retkikortti';
+import { KORTIN_PAIKKA } from '../data/kortinPaikka';
+import { kortinTeksti } from '../lib/virkkeet';
+
+/** Kuvaus kokonaisina virkkeinä. Pitkän tekstin loput aukeavat kortista, ja koko teksti on aina sivulla. */
+function Kuvaus({ teksti, lisaa, nimi }: { teksti: string; lisaa: string; nimi: string }) {
+  const [auki, setAuki] = useState(false);
+  const { alku, loput } = kortinTeksti(teksti);
+  if (!loput) return alku;
+  return (
+    <>
+      {alku} <span hidden={!auki}>{loput}</span>
+      {!auki && <button type="button" className="rk-lisaa" aria-label={`${lisaa}, ${nimi}`} onClick={() => setAuki(true)}>{lisaa}</button>}
+    </>
+  );
+}
 
 export default function ActivityCard({ activity: rawActivity, image }: { activity: Activity; image?: string }) {
   const lang = useLang();
   const to = useLocalePath();
   const c = COPY[lang].activityCard;
   const activity = localizeActivity(rawActivity, lang);
-  const rawDest = getDestinationBySlug(rawActivity.destinationSlug);
-  const destName = rawDest ? localizeDestination(rawDest, lang).name : rawActivity.destination;
+  // Paikka on se, jossa retki on. Kortti voi olla toisen paikkakunnan listalla (Ranuan eläinpuistoon lähdetään Rovaniemeltä).
+  const paikka = KORTIN_PAIKKA[rawActivity.id];
+  const paikanSivu = paikka ? paikka.slug : rawActivity.destinationSlug;
+  const rawDest = paikanSivu ? getDestinationBySlug(paikanSivu) : undefined;
+  const paikanNimi = paikka && 'nimi' in paikka ? (paikka.nimi[lang] ?? paikka.nimi.en)
+    : rawDest ? localizeDestination(rawDest, lang).name : rawActivity.destination;
   // 🔴 Tyhja merkkijono on eksplisiittinen "ei omaa valokuvaa": ruudukko antaa sen
   // silloin kun kortille osuva kuva on jo sivun hero, eika sama valokuva saa nakya
   // sivulla kahdesti. `undefined` EI kelpaa siihen, koska se palaisi samaan
@@ -110,8 +130,8 @@ export default function ActivityCard({ activity: rawActivity, image }: { activit
       kuvanPaalla={omaKuva && <PhotoCredit src={img} />}
       laji={<Link to={to(`/categories/${activity.categorySlug}`)} className="rk-laji">{activity.category}</Link>}
       nimi={activity.title}
-      kuka={<Link to={to(`/destinations/${activity.destinationSlug}`)}>{destName}</Link>}
-      teksti={activity.description}
+      kuka={paikanSivu ? <Link to={to(`/destinations/${paikanSivu}`)}>{paikanNimi}</Link> : paikanNimi}
+      teksti={<Kuvaus teksti={activity.description} lisaa={COPY[lang].fishing.readMore} nimi={activity.title} />}
       // [LV-LUOTTAMUS] 5.12.2026: tarkistetulla kortilla ruutujen tilalla on faktapaneeli (järjestäjän omalta sivulta luetut
       // luvut, lähde ja lukupäivä). Ruudut ovat toimituksen tekstiä ilman lähdettä, joten niitä ei näytetä tarkistettujen kanssa.
       tiedot={luottamusTieto(rawActivity.id) ? [] : activity.highlights.slice(0, 2).map((h) => ({ arvo: h }))}

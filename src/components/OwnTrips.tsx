@@ -12,7 +12,11 @@ import Retkikortti, { type RetkiTieto } from '../shared/retkikortti/Retkikortti'
  * [LV-OMAT-RETKET] The trips local companies sell through LaplandVibes (lib/ownTrips.ts), as cards. They are not affiliate links:
  * the company is the seller and is named on the card, and the button opens the booking page of this site.
  */
-export function OwnTripCard({ trip, placement, showPlace = true }: { trip: OwnTrip; placement: string; showPlace?: boolean }) {
+export function OwnTripCard({ trip, placement, showPlace = true, wide }: {
+  trip: OwnTrip; placement: string; showPlace?: boolean;
+  /** The card has a row of its own at these widths: the picture on the left and the facts on the right. */
+  wide?: { md: boolean; lg: boolean };
+}) {
   const lang = useLang();
   const locale = useHtmlLang();
   const to = useLocalePath();
@@ -38,6 +42,7 @@ export function OwnTripCard({ trip, placement, showPlace = true }: { trip: OwnTr
       nimi={trip.title}
       nimenKieli={trip.textLang}
       kuka={<>{showPlace && `${trip.dest}, `}<span data-own-trip-company>{company}</span></>}
+      levea={wide && { ...wide, teksti: trip.summary }}
       tiedot={facts}
       hinta={trip.fromCents === null ? null : { ennen: priceBefore.trim(), arvo: euroText(trip.fromCents, locale), jalkeen: priceAfter.trim() }}
       nappi={
@@ -55,11 +60,23 @@ export function OwnTripCard({ trip, placement, showPlace = true }: { trip: OwnTr
   );
 }
 
-/** One, two and three cards to a row, from the left as on the trips page. */
+/**
+ * Two cards to a row from 768 px and three from 1024 px, and the last row is always full: two cards take a half each, and a card
+ * alone is a wide one (Hero 18.12.2026: one trip on the animals page left two empty places beside it).
+ */
 export function OwnTripGrid({ trips, placement }: { trips: readonly OwnTrip[]; placement: string }) {
+  const n = trips.length;
   return (
-    <div className="grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
-      {trips.map((trip) => <OwnTripCard key={trip.id} trip={trip} placement={placement} />)}
+    <div className="grid grid-cols-1 gap-5 md:grid-cols-6">
+      {trips.map((trip, i) => {
+        const wide = { md: n % 2 === 1 && i === n - 1, lg: n % 3 === 1 && i === n - 1 };
+        const half = n % 3 === 2 && i >= n - 2;
+        return (
+          <div key={trip.id} className={`${wide.md ? 'md:col-span-6' : 'md:col-span-3'} ${wide.lg ? 'lg:col-span-6' : half ? 'lg:col-span-3' : 'lg:col-span-2'}`}>
+            <OwnTripCard trip={trip} placement={placement} wide={wide.md || wide.lg ? wide : undefined} />
+          </div>
+        );
+      })}
     </div>
   );
 }

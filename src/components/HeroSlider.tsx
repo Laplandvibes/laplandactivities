@@ -242,7 +242,8 @@ export default function HeroSlider() {
         </div>
       ))}
 
-      <PhotoCredit src={slides[idx].src} />
+      {/* Jokaisen ruudun tekijä sivun lopun luetteloon, ei vain sen, joka on juuri näkyvissä. */}
+      {slides.map((s) => <PhotoCredit key={s.src} src={s.src} />)}
 
       {/* indicator dots */}
       {/* Alle lg:n kaistassa vasempaan alakulmaan (oikealla on kuvateksti), lg+:ssa keskelle heron alaosaan. */}

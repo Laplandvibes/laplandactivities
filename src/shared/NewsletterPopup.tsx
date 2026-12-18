@@ -1,6 +1,10 @@
 import { useEffect, useRef, useState } from 'react';
 import { useLocation } from 'react-router-dom';
-import { Send, AlertCircle, Loader2, X } from 'lucide-react';
+import { AlertCircle, Loader2, X } from 'lucide-react';
+import AlaKutsu from './AlaKutsu';
+import { founderText } from './FounderByline';
+import { ensiruutuOhi, sido } from './ruutu';
+import './perhe.css';
 
 // Uutiskirjeen kieliohje sivun kielestä (ei <html lang>:sta, joka on esirenderöinnissä aina 'en').
 // Kirjeitä lähtee vain suomeksi ja englanniksi, joten fi/en-sivulla ohje toistaisi itsestäänselvää
@@ -59,25 +63,18 @@ const withSlash = (href: string) => href.replace(/^([^?#]*[^/?#])(?=[?#]|$)/, '$
  * in the same Supabase + Resend pipeline. The `source` tag differentiates the
  * referring site in GA4 / mailing-list analytics.
  *
- * Founder edition: Vesa's photo spirals in above the wordmark (one-time CSS
- * animation, fade-only under prefers-reduced-motion) and the default copy is a
- * personal founder note instead of an anonymous brand pitch. The success view
- * shows the Suomi-helmet trip photo + TikTok/Instagram/Facebook links. The
- * old default copy promised "aurora alerts" — no alert system exists, so that
- * promise is gone on every locale (same debt as the 2026-08-02 welcome-email
- * truth audit).
+ * Ei peittävää ponnahdusta (Vesa 18.12.2026, verkosto-kuntoon/JONO.md). Aika tai vieritys tuo vain pienen kutsun ruudun
+ * alareunaan (AlaKutsu), ja sekin vasta ensimmäisen ruudun jälkeen. Lomake aukeaa, kun lukija painaa kutsua. Ennen
+ * ikkuna aukesi itse koko sivun päälle.
+ * `presentation="window"` pitää itsestään aukeavan ikkunan sivustolla, jonka tilauksista valtaosa tulee siitä (laplandwork),
+ * kunnes kutsun tulos on mitattu muualla. Ikkunakaan ei aukea ensimmäisellä ruudulla.
+ *   nl_view = kutsu tai ikkuna näkyi · nl_open = lukija avasi lomakkeen kutsusta · mode: invite | window · muut vaiheet
+ *   ennallaan, surface: popup, sama source.
  *
- * Per-site dress (Vesa 2026-09-23: "tekstit ja värimaailma sivustokohtaisiksi"
- * → "kyllä, vie kaikille"). `theme` sets the card, top strip, photo ring,
- * focus ring, checkbox and CTA from the site's OWN palette, measured from its
- * live homepage. `copy` gives the founder note per language in the site's own
- * topic. The `#LAPLAND` wordmark stays network pink everywhere: it is the
- * network mark, not site chrome. A site that passes neither looks exactly as
- * before.
+ * Founder note: `copy` gives the note per language in the site's own topic. The `#LAPLAND` wordmark stays network pink.
  *
  * Both images must exist in each consuming site's public/ dir
- * (`/vesa-founder.webp`, `/vesa-lapland.webp`). If the avatar 404s the popup
- * degrades gracefully to the pre-founder layout (no broken-image icon).
+ * (`/vesa-founder.webp`, `/vesa-lapland.webp`). A missing image is simply not shown.
  */
 
 const REMIND_AFTER_MS = 30 * 24 * 60 * 60 * 1000; // 30 days (oli 7)
@@ -131,16 +128,6 @@ function barePath(path: string): string {
 }
 // ─── POPUP-KIELI LOPPU ─────────────────────────────────────────────────────────────────────────
 
-/**
- * Network wordmark font. The `#LAPLAND<brand>` lockup is ALWAYS Bebas Neue, on
- * every site, including the variant-font sites where `font-heading` resolves to
- * a serif (Cormorant Garamond on weddings/luxuryvillas, Playfair on
- * carrental/gifts/store/stayinlapland). Kept in sync with the same constant in
- * `EcosystemMenu.tsx`. Degrades to the host site's own heading font if Bebas
- * Neue is not loaded there.
- */
-const WORDMARK_FONT = "'Bebas Neue', var(--font-heading, 'Arial Narrow'), sans-serif";
-
 /** Official network profiles — single source of truth for the success view. */
 const SOCIAL_LINKS = {
   tiktok: 'https://www.tiktok.com/@laplandvibes',
@@ -148,7 +135,7 @@ const SOCIAL_LINKS = {
   facebook: 'https://www.facebook.com/laplandvibes',
 };
 
-type Status = 'hidden' | 'visible' | 'loading' | 'success' | 'already' | 'error';
+type Status = 'hidden' | 'kutsu' | 'visible' | 'loading' | 'success' | 'already' | 'error';
 
 interface StoredState {
   subscribed?: number;
@@ -190,9 +177,8 @@ export interface NewsletterPopupDict {
 type SupportedLang = 'en' | 'fi' | 'de' | 'ja' | 'es' | 'pt-BR' | 'zh-CN' | 'ko' | 'fr' | 'it' | 'nl' | 'sv';
 
 /**
- * Per-site colour dress. Every value is a hex colour taken from the site's own
- * homepage (measured 2026-09-23), never invented. Omitted keys fall back to the
- * network pink, so a site that passes nothing renders exactly as before.
+ * Sivuston oma väri (23.9.2026). Ei vaikuta enää: yhteiset osat ovat samat joka sivustolla (Vesa 18.12.2026). Sivustot antavat
+ * tämän yhä, joten tyyppi säilyy.
  */
 export interface NewsletterPopupTheme {
   /** Card background. Network default: deep-night #0F172A. */
@@ -211,21 +197,6 @@ export interface NewsletterPopupTheme {
  * English, so a partial map cannot put English on /fi.
  */
 export type NewsletterPopupCopy = Partial<Record<SupportedLang, { headline?: string; description: string; /** Button label; default the network's own. */ submit?: string }>>;
-
-const DEFAULT_THEME: Required<NewsletterPopupTheme> = {
-  surface: '#0F172A',
-  accent: '#BAE6FD',
-  cta: '#DB2777',
-  onCta: '#FFFFFF',
-};
-
-/** `#RRGGBB` + alpha → `rgba()`; any other value is returned as-is. */
-function withAlpha(hex: string, alpha: number): string {
-  const m = /^#([0-9a-f]{6})$/i.exec(hex);
-  if (!m) return hex;
-  const n = parseInt(m[1], 16);
-  return `rgba(${n >> 16},${(n >> 8) & 255},${n & 255},${alpha})`;
-}
 
 interface NewsletterPopupProps {
   /**
@@ -246,8 +217,12 @@ interface NewsletterPopupProps {
   description?: string;
   /** Optional translation dictionary, see NewsletterPopupDict. */
   dict?: NewsletterPopupDict;
-  /** Per-site colour dress, see NewsletterPopupTheme. */
+  /** Ei vaikuta enää, ks. NewsletterPopupTheme. */
   theme?: NewsletterPopupTheme;
+  /** "invite" (oletus): pieni kutsu alareunassa. "window": lomake aukeaa itsestään, mutta vasta ensimmäisen ruudun jälkeen. */
+  presentation?: 'invite' | 'window';
+  /** Kutsun otsikko sivun kielellä, esimerkiksi sivuston uutiskirjeen oma otsikko. Oletus on verkoston "Lappi postiisi". */
+  inviteTitle?: string;
   /**
    * Per-site founder note per language, see NewsletterPopupCopy. Used when
    * `headline`/`description` are not passed; those two still win if given.
@@ -436,6 +411,20 @@ const LOCALE_HEADLINES: Record<SupportedLang, { headline: string; description: s
     headline: 'Hej! Vesa här 👋',
     description: 'Grundare av LaplandVibes. Norrsken, höstfärger, julsäsongen och midnattssolen. Jag reser runt i Lappland och berättar var du ska börja, vad du ska boka och när, och vilka platser som verkligen överraskar.',
   },
+};
+
+/** Kutsun otsikko: samat sanat kuin sivun lopun uutiskirjeessä (shared/NewsletterInline). */
+const INVITE_TITLES: Record<SupportedLang, string> = {
+  en: 'Lapland in your inbox', fi: 'Lappi postiisi', de: 'Lappland in Ihrem Postfach', ja: 'ラップランドをあなたの受信箱へ',
+  es: 'Laponia en su correo', 'pt-BR': 'A Lapônia no seu e-mail', 'zh-CN': '拉普兰，直达你的邮箱', ko: '라플란드를 메일함으로',
+  fr: 'La Laponie dans votre boîte mail', it: 'La Lapponia nella Sua casella', nl: 'Lapland in je inbox', sv: 'Lappland i din inkorg',
+};
+
+/** Kutsun nappi sanoo suoraan, mistä on kyse. */
+const INVITE_BUTTONS: Record<SupportedLang, string> = {
+  en: 'Get the newsletter', fi: 'Tilaa uutiskirje', de: 'Newsletter abonnieren', ja: 'ニュースレターを購読する',
+  es: 'Suscribirse al boletín', 'pt-BR': 'Assinar a newsletter', 'zh-CN': '订阅邮件', ko: '뉴스레터 구독하기',
+  fr: 'S’abonner à la newsletter', it: 'Iscrizione alla newsletter', nl: 'Nieuwsbrief ontvangen', sv: 'Prenumerera på nyhetsbrevet',
 };
 
 const LOCALE_DICTS: Record<SupportedLang, Required<NewsletterPopupDict>> = {
@@ -694,97 +683,6 @@ function FacebookIcon({ size = 18 }: { size?: number }) {
 }
 
 /**
- * One-time spiral entrance for the founder avatar. The translate offset shrinks
- * to zero while the rotation unwinds, so the photo swirls inward and settles —
- * runs once per popup open, never loops (a permanently spinning face is a
- * credibility killer). Under prefers-reduced-motion it becomes a plain fade.
- */
-const FOUNDER_STYLES = `
-@keyframes lv-founder-spiral {
-  0%   { transform: rotate(-660deg) scale(0.05) translate(0, -150px); opacity: 0; }
-  55%  { opacity: 1; }
-  86%  { transform: rotate(6deg) scale(1.06) translate(0, 0); }
-  100% { transform: rotate(0deg) scale(1) translate(0, 0); opacity: 1; }
-}
-@keyframes lv-founder-fade {
-  from { opacity: 0; }
-  to   { opacity: 1; }
-}
-.lv-founder-avatar {
-  animation: lv-founder-spiral 1.15s cubic-bezier(0.22, 1, 0.36, 1) both;
-  will-change: transform, opacity;
-}
-@media (prefers-reduced-motion: reduce) {
-  .lv-founder-avatar { animation: lv-founder-fade 0.4s ease-out both; }
-}
-.lv-nl-email:focus {
-  outline: none;
-  border-color: var(--lv-nl-focus-border);
-  box-shadow: 0 0 0 2px var(--lv-nl-focus-ring);
-}
-@media (max-height: 600px) and (min-width: 560px) {
-  .lv-nl-overlay.lv-nl-overlay { padding: 12px 16px; align-items: center; }
-  .lv-nl-card.lv-nl-card { max-width: 44rem; }
-  .lv-nl-body.lv-nl-body { padding: 20px 24px 16px; }
-  .lv-nl-body--media.lv-nl-body--media { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); column-gap: 24px; align-items: center; text-align: left; }
-  .lv-nl-media.lv-nl-media { text-align: center; }
-  .lv-nl-card .lv-founder-avatar { width: 104px !important; height: 104px !important; margin-bottom: 10px; }
-  .lv-nl-wm.lv-nl-wm { font-size: 1.25rem; margin-bottom: 0; }
-  .lv-nl-thanks.lv-nl-thanks { height: 156px !important; margin-bottom: 0; }
-  .lv-nl-title.lv-nl-title { font-size: 1.5rem; line-height: 1.15; margin-bottom: 6px; padding-right: 36px; }
-  .lv-nl-desc.lv-nl-desc { font-size: 0.875rem; line-height: 1.45; margin-bottom: 10px; text-align: left; }
-  .lv-nl-form.lv-nl-form { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 10px; }
-  .lv-nl-form > label:not(.lv-nl-consent) { grid-column: 1; grid-row: 1; }
-  .lv-nl-form .lv-nl-submit { grid-column: 2; grid-row: 1; width: auto; padding-left: 20px; padding-right: 20px; }
-  .lv-nl-form .lv-nl-consent { grid-column: 1 / -1; grid-row: 2; }
-  .lv-nl-later.lv-nl-later { margin-top: 6px; text-align: left; }
-  .lv-nl-body--form .lv-nl-later { display: none; }
-  .lv-nl-trust.lv-nl-trust { margin-top: 4px; text-align: left; }
-  .lv-nl-body--media .lv-nl-social { justify-content: flex-start !important; }
-}
-@media not all and (max-height: 600px) and (min-width: 560px) {
-  .lv-nl-body--form.lv-nl-body--form { display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 16px; text-align: left; }
-  .lv-nl-body--form .lv-nl-media, .lv-nl-body--form .lv-nl-main { display: contents; }
-  .lv-nl-body--form > *, .lv-nl-body--form .lv-nl-main > * { grid-column: 1 / -1; }
-  .lv-nl-body--form .lv-founder-avatar { grid-column: 1; grid-row: 1; align-self: center; width: 64px !important; height: 64px !important; margin: 0; box-shadow: 0 0 0 2px var(--lv-nl-accent, #BAE6FD) !important; }
-  .lv-nl-body--form .lv-nl-wm.lv-nl-wm { grid-column: 2; grid-row: 1; align-self: center; font-size: 1.125rem; margin: 0; padding-right: 36px; text-align: left; }
-  .lv-nl-body--form .lv-nl-title.lv-nl-title { grid-column: 1 / -1; grid-row: 2; align-self: start; font-size: 1.875rem; line-height: 1.1; margin: 16px 0 0; padding-right: 0; text-align: left; }
-  .lv-nl-body--form .lv-nl-title.lv-nl-title:lang(ja) { font-size: 1.625rem; }
-  .lv-nl-body--form .lv-nl-desc.lv-nl-desc { margin: 18px 0 20px; font-size: 1rem; line-height: 1.55; text-align: left; }
-  .lv-nl-body--form .lv-nl-consent span { font-size: 0.8125rem; line-height: 1.45; }
-  .lv-nl-body--form .lv-nl-consent input { width: 20px; height: 20px; margin-top: 0; }
-  .lv-nl-body--form .lv-nl-email, .lv-nl-body--form .lv-nl-submit { min-height: 48px; }
-  .lv-nl-body--form .lv-nl-error { justify-content: flex-start; }
-  .lv-nl-body--form .lv-nl-later { display: none; }
-  .lv-nl-body--form .lv-nl-trust.lv-nl-trust { margin-top: 14px; font-size: 0.75rem; line-height: 1.5; text-align: left; }
-}
-@keyframes lv-nl-sheet-in {
-  from { transform: translateY(100%); }
-  to   { transform: translateY(0); }
-}
-@media (max-width: 559px) {
-  .lv-nl-overlay.lv-nl-overlay { padding: 0; align-items: flex-end; overflow: hidden; }
-  .lv-nl-overlay .lv-nl-backdrop { background: rgba(15, 23, 42, 0.62); }
-  .lv-nl-card.lv-nl-card { max-width: none; margin: 0; border-radius: 20px 20px 0 0; border-bottom: 0; max-height: calc(100vh - 16px); overflow-y: auto; overscroll-behavior: contain; animation: lv-nl-sheet-in 0.36s cubic-bezier(0.22, 1, 0.36, 1) both; }
-  @supports (height: 100dvh) { .lv-nl-card.lv-nl-card { max-height: calc(100dvh - 16px); } }
-  .lv-nl-card .lv-nl-strip { border-radius: 0; }
-  .lv-nl-card .lv-nl-close { top: 6px; right: 6px; }
-  .lv-nl-body.lv-nl-body { padding: 20px 20px calc(16px + env(safe-area-inset-bottom)); }
-  .lv-nl-body--form.lv-nl-body--form { grid-template-columns: 56px minmax(0, 1fr); column-gap: 14px; }
-  .lv-nl-body--form .lv-founder-avatar { width: 56px !important; height: 56px !important; }
-  .lv-nl-body--form .lv-nl-wm.lv-nl-wm { font-size: 1.0625rem; }
-  .lv-nl-body--form .lv-nl-title.lv-nl-title { font-size: 1.625rem; }
-  .lv-nl-body--form .lv-nl-title.lv-nl-title:lang(ja) { font-size: 1.375rem; }
-  .lv-nl-body--form .lv-nl-title.lv-nl-title:lang(ko) { font-size: 1.375rem; }
-  .lv-nl-body--form .lv-nl-desc.lv-nl-desc { margin: 14px 0 16px; font-size: 0.9375rem; line-height: 1.5; }
-  .lv-nl-body--form .lv-nl-trust.lv-nl-trust { margin-top: 12px; }
-}
-@media (max-width: 559px) and (prefers-reduced-motion: reduce) {
-  .lv-nl-card.lv-nl-card { animation: lv-founder-fade 0.2s ease-out both; }
-}
-`;
-
-/**
  * [LV-FUNNEL 2026-08-21] Lomakesuppilon eventit Umamiin (nl_view/nl_start/
  * nl_blocked/nl_submit/nl_success/nl_error/nl_dismiss + data.surface).
  * Paikallinen apuri per komponentti — EI jaettua importtia, koska vendoroitu
@@ -810,7 +708,8 @@ export default function NewsletterPopup({
   description,
   dict,
   lang,
-  theme,
+  inviteTitle,
+  presentation = 'invite',
   copy,
   onSubscribed,
   delaySeconds = 90,
@@ -827,25 +726,9 @@ export default function NewsletterPopup({
   const safeLang: SupportedLang = (lang && LOCALE_HEADLINES[lang]) ? lang : 'en';
   const localized = LOCALE_HEADLINES[safeLang];
   const siteCopy = copy?.[safeLang];
-  const resolvedHeadline = headline ?? siteCopy?.headline ?? localized.headline;
+  // Ei emojeja (SAANNOT.md kohta 11): tervehdyksen käsi jää pois, sanat pysyvät.
+  const resolvedHeadline = (headline ?? siteCopy?.headline ?? localized.headline).replace(/\s*👋/u, '');
   const resolvedDescription = description ?? siteCopy?.description ?? localized.description;
-  // Per-site dress (2026-09-23). Without `theme` the card is the network's calm default (16.11.2026):
-  // neutral strip, ice ring and focus, pink only in the wordmark and the subscribe button. No coloured glows
-  // in any theme: the photo ring and the button cast a dark shadow.
-  const T = { ...DEFAULT_THEME, ...(theme ?? {}) };
-  const stripBg = theme
-    ? `linear-gradient(90deg, ${T.accent} 0%, ${T.cta} 100%)`
-    : 'linear-gradient(90deg, rgba(255,255,255,0.55) 0%, rgba(255,255,255,0.14) 100%)';
-  const socialHoverBg = theme ? T.cta : '#F9FAFB';
-  const socialHoverFg = theme ? T.onCta : '#0F172A';
-  const ctaShadow = 'rgba(2,6,23,0.45)';
-  const cardStyle = {
-    background: T.surface,
-    border: `1px solid ${withAlpha(T.accent, 0.4)}`,
-    '--lv-nl-focus-border': withAlpha(T.accent, 0.6),
-    '--lv-nl-focus-ring': withAlpha(T.accent, 0.25),
-    '--lv-nl-accent': T.accent,
-  } as React.CSSProperties;
   const D = { ...LOCALE_DICTS[safeLang], ...(dict ?? {}) };
   const storageKey = `${siteId}_newsletter_popup`;
   // Per-session "already shown" guard (sessionStorage). Once the popup has
@@ -869,12 +752,10 @@ export default function NewsletterPopup({
   const [website, setWebsite] = useState(''); // honeypot, humans leave blank
   const [consented, setConsented] = useState(false); // [LV-CONSENT-V2] pakollinen
   const [errorMsg, setErrorMsg] = useState('');
-  const [avatarBroken, setAvatarBroken] = useState(false);
-  const [thanksBroken, setThanksBroken] = useState(false);
   const location = useLocation();
   // [LV-FUNNEL] view/start kerran per mount; blocked kerran per submit-yritys
   // (natiivi invalid laukeaa per kenttä — ensimmäinen kertoo pysäyttäjän).
-  const funnelData = { surface: 'popup', lang: resolvedLang };
+  const funnelData = { surface: 'popup', mode: presentation, lang: resolvedLang };
   const viewTracked = useRef(false);
   const startTracked = useRef(false);
   const blockedTracked = useRef(false);
@@ -911,6 +792,7 @@ export default function NewsletterPopup({
 
     let fired = false;
     let pending = false;
+    let odottaaRuutua = false;
     const cookieObserver = new MutationObserver(() => {
       if (pending && !document.querySelector('[data-lv-cookie-prompt]')) trigger();
     });
@@ -919,36 +801,38 @@ export default function NewsletterPopup({
       if (fired) return;
       // A newsletter prompt must not cover an unanswered cookie choice.
       if (document.querySelector('[data-lv-cookie-prompt]')) { pending = true; return; }
+      // Ikkuna odottaa, että lukija on vierittänyt ensimmäisen ruudun ohi. Kutsu katsoo saman itse (AlaKutsu).
+      if (presentation === 'window' && !ensiruutuOhi()) { odottaaRuutua = true; return; }
       fired = true;
       try { sessionStorage.setItem(sessionShownKey, '1'); } catch { /* private mode */ }
-      setStatus('visible');
-      trackView();
+      if (presentation === 'window') { setStatus('visible'); trackView(); } else setStatus('kutsu');
     };
 
     const timer =
       delaySeconds > 0 ? window.setTimeout(trigger, delaySeconds * 1000) : 0;
 
     const onScroll = () => {
+      if (odottaaRuutua) { trigger(); return; }
       if (scrollPercent <= 0) return;
       const total = document.documentElement.scrollHeight - window.innerHeight;
       if (total <= 0) return;
       const pct = (window.scrollY / total) * 100;
       if (pct >= scrollPercent) trigger();
     };
-    if (scrollPercent > 0) {
-      window.addEventListener('scroll', onScroll, { passive: true });
-    }
+    const kuuntelee = scrollPercent > 0 || (presentation === 'window' && delaySeconds > 0);
+    if (kuuntelee) window.addEventListener('scroll', onScroll, { passive: true });
 
     return () => {
       cookieObserver.disconnect();
       if (timer) window.clearTimeout(timer);
-      if (scrollPercent > 0) window.removeEventListener('scroll', onScroll);
+      if (kuuntelee) window.removeEventListener('scroll', onScroll);
     };
-  }, [location.pathname, privacyHref, storageKey, sessionShownKey, defaultOpen, delaySeconds, scrollPercent]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [location.pathname, privacyHref, storageKey, sessionShownKey, defaultOpen, delaySeconds, scrollPercent, presentation]);
 
   // Esc to dismiss when visible
   useEffect(() => {
-    if (status === 'hidden') return;
+    if (status === 'hidden' || status === 'kutsu') return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') dismiss();
     };
@@ -959,7 +843,7 @@ export default function NewsletterPopup({
 
   // Lock body scroll while open
   useEffect(() => {
-    if (status === 'hidden') return;
+    if (status === 'hidden' || status === 'kutsu') return;
     const prev = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
     return () => {
@@ -1038,222 +922,91 @@ export default function NewsletterPopup({
 
   if (status === 'hidden') return null;
 
-  const isSuccess = status === 'success' || status === 'already';
-  // LV-NL-VAAKA (8.10.2026, Vesa: "kun uutiskirje popup tuli puhelin sivuttain, se oli aivan liian iso ja ei saanut
-  // mitään selvää"). Pinottu kortti on ~680 px korkea; vaakapuhelimessa näkyvää korkeutta on 320–380 px, joten
-  // kerralla näkyi 42–51 % kortista eikä lähetysnappi näkynyt (mitattu livestä 5 laitteella). FOUNDER_STYLESin
-  // @media (max-height: 600px) and (min-width: 560px) vie kuvan ja sanamerkin vasempaan palstaan ja tekstin +
-  // lomakkeen oikeaan. Kaksinkertainen luokka voittaa Tailwindin apuluokat myös v3-sivustoilla; !important vain
-  // inline-tyylin (kuvan koko) ohitukseen. 🔴 Ei kommenttia CSS-merkkijonoon: se päätyy julkiseen bundleen
-  // (gate:kommentit). Vasen palsta on olemassa, kun siinä on jotain näytettävää (sanamerkki on lomakkeessa aina).
-  // LV-NL-ARKKI (17.10.2026, Vesa laplandstaysissa puhelimella: "eikö tuo uutiskirje ole mobiilissa turhan iso?"
-  // ja "balanssissa vaan vasemmalla, muutenkin onko tuo huippufirman tekemän näköinen?"). Mitattu livestä ennen:
-  // kortti 81–126 % puhelimen näkyvästä korkeudesta (iPhone SE:llä lähetysnappi ruudun alla), tietokoneella 95 %
-  // 720 px ruudusta; esittely ja suostumus vasemmalla kun kuva, otsikko ja napit keskellä; pienet tekstit 11 px.
-  // Lomaketilassa (lv-nl-body--form) kuva on otsikon vieressä ja kaikki teksti samassa vasemmassa reunassa, ja
-  // puhelimen pystyasennossa (< 560 px) kortti on alhaalta nouseva arkki. "Ehkä myöhemmin" on piilossa: ruksi,
-  // tausta ja Esc kutsuvat samaa dismiss()-funktiota, joten nl_dismiss ei muutu. Vaakapuhelimen LV-NL-VAAKA
-  // jää voimaan: siellä lomakeruudukko on rajattu pois mediaehdolla. Jakelu: scripts/rollout_popup_arkki.mjs.
-  const hasMedia = isSuccess ? !thanksBroken : true;
+  if (status === 'kutsu') {
+    return (
+      <AlaKutsu
+        kuva={founderImage}
+        otsikko={inviteTitle ?? INVITE_TITLES[safeLang]}
+        teksti={founderText(safeLang).role}
+        sulje={D.closeAria}
+        onSulje={dismiss}
+        onNakyy={trackView}
+        sama="#newsletter"
+      >
+        <button type="button" className="lvy-nappi" onClick={() => { track('nl_open', funnelData); setStatus('visible'); }}>
+          {INVITE_BUTTONS[safeLang]}
+        </button>
+      </AlaKutsu>
+    );
+  }
 
-  const socialButtonStyle: React.CSSProperties = {
-    display: 'inline-flex',
-    alignItems: 'center',
-    justifyContent: 'center',
-    width: '44px',
-    height: '44px',
-    borderRadius: '9999px',
-    background: 'rgba(255,255,255,0.10)',
-    color: '#F9FAFB',
-    transition: 'background-color 0.2s ease, color 0.2s ease',
-  };
+  const isSuccess = status === 'success' || status === 'already';
+  const notice = NL_LANG_NOTICE[nlLang(safeLang)];
 
   return (
-    // overflow-y-auto + items-start on mobile: a card taller than the phone
-    // viewport (long FI/DE copy + short mobile viewport) must stay scrollable so
-    // the close button is always reachable. Without this the centred card pushed
-    // the ✕ off-screen and — body scroll being locked — trapped mobile users
-    // under a dark overlay (Vesa 2026-07-10). Desktop stays centred.
-    <div className="lv-nl-overlay fixed inset-0 z-[9990] flex items-start sm:items-center justify-center px-4 py-8 overflow-y-auto overscroll-contain">
-      <style>{FOUNDER_STYLES}</style>
-      {/* Backdrop */}
-      <button
-        type="button"
-        aria-label={D.closeAria}
-        onClick={dismiss}
-        className="lv-nl-backdrop fixed inset-0 bg-deep-night/85 backdrop-blur-sm cursor-default"
-      />
+    <div className="lvy lvy-ikkuna">
+      <button type="button" aria-label={D.closeAria} onClick={dismiss} className="lvy-ikkuna-tausta" tabIndex={-1} />
+      <div role="dialog" aria-modal="true" aria-labelledby="lv-newsletter-popup-title" className="lv-nl-card lvy-ikkuna-kortti">
+        <button type="button" onClick={dismiss} aria-label={D.closeAria} className="lvy-ruksi"><X aria-hidden="true" /></button>
 
-      {/* Card */}
-      <div
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby="lv-newsletter-popup-title"
-        className="lv-nl-card relative my-auto max-w-md w-full rounded-2xl shadow-2xl"
-        style={cardStyle}
-      >
-        {/* Accent strip: the site's own colours, a neutral hairline by default */}
-        <div
-          className="lv-nl-strip h-1 w-full rounded-t-2xl"
-          style={{ background: stripBg }}
-          aria-hidden="true"
-        />
-
-        <button
-          type="button"
-          onClick={dismiss}
-          aria-label={D.closeAria}
-          className="lv-nl-close absolute top-3 right-3 w-11 h-11 flex items-center justify-center rounded-full text-snow/60 hover:text-snow hover:bg-white/10 transition-colors cursor-pointer"
-        >
-          <X className="w-4 h-4" />
-        </button>
-
-        <div className={`lv-nl-body${hasMedia ? ' lv-nl-body--media' : ''}${isSuccess ? '' : ' lv-nl-body--form'} p-6 sm:p-8 text-center`}>
-          {isSuccess ? (
-            <>
-              {/* Trip photo — the Suomi-helmet shot. Playful counterpart to the
-                  trust-face avatar: email captured first, personality after. */}
-              {!thanksBroken && (
-                <div className="lv-nl-media">
-                  <img
-                    src={thanksImage}
-                    alt={D.founderAlt}
-                    onError={() => setThanksBroken(true)}
-                    className="lv-nl-thanks w-full rounded-xl mb-4 object-cover"
-                    style={{ height: '132px', objectPosition: 'center 32%' }}
-                  />
-                </div>
-              )}
-              <div className="lv-nl-main">
-              <h2
-                id="lv-newsletter-popup-title"
-                className="lv-nl-title font-heading text-2xl sm:text-3xl text-snow tracking-wide leading-tight mb-2"
-              >
-                {status === 'success' ? D.successHeadline : D.alreadyHeadline}
-              </h2>
-              <p className="lv-nl-desc text-snow/75 text-sm sm:text-base leading-relaxed mb-5">
-                {status === 'success' ? D.successBody : D.alreadyBody}
-              </p>
-
-              <p className="text-snow/85 text-sm font-medium mb-3">{D.socialLead}</p>
-              <div className="lv-nl-social" style={{ display: 'flex', gap: '12px', justifyContent: 'center', marginBottom: '20px' }}>
-                <a
-                  href={SOCIAL_LINKS.tiktok}
-                  target="_blank"
-                  rel="noopener"
-                  aria-label="TikTok: @laplandvibes"
-                  style={socialButtonStyle}
-                  onMouseEnter={(e) => { e.currentTarget.style.background = socialHoverBg; e.currentTarget.style.color = socialHoverFg; }}
-                  onMouseLeave={(e) => { e.currentTarget.style.background = 'rgba(255,255,255,0.10)'; e.currentTarget.style.color = '#F9FAFB'; }}
-                >
-                  <TikTokIcon />
-                </a>
-                <a
-                  href={SOCIAL_LINKS.instagram}
-                  target="_blank"
-                  rel="noopener"
-                  aria-label="Instagram: @laplandvibesofficial"
-                  style={socialButtonStyle}
-                  onMouseEnter={(e) => { e.currentTarget.style.background = socialHoverBg; e.currentTarget.style.color = socialHoverFg; }}
-                  onMouseLeave={(e) => { e.currentTarget.style.background = 'rgba(255,255,255,0.10)'; e.currentTarget.style.color = '#F9FAFB'; }}
-                >
-                  <InstagramIcon />
-                </a>
-                <a
-                  href={SOCIAL_LINKS.facebook}
-                  target="_blank"
-                  rel="noopener"
-                  aria-label="Facebook: LaplandVibes"
-                  style={socialButtonStyle}
-                  onMouseEnter={(e) => { e.currentTarget.style.background = socialHoverBg; e.currentTarget.style.color = socialHoverFg; }}
-                  onMouseLeave={(e) => { e.currentTarget.style.background = 'rgba(255,255,255,0.10)'; e.currentTarget.style.color = '#F9FAFB'; }}
-                >
-                  <FacebookIcon />
-                </a>
+        {isSuccess ? (
+          <>
+            <div className="lvy-ikkuna-alku">
+              <img src={thanksImage} alt={D.founderAlt} className="lvy-ikkuna-kuva" onError={(e) => { e.currentTarget.style.display = 'none'; }} />
+              <div>
+                <h2 id="lv-newsletter-popup-title" className="lvy-ots lvy-ikkuna-ots">{status === 'success' ? D.successHeadline : D.alreadyHeadline}</h2>
+                <p>{status === 'success' ? D.successBody : D.alreadyBody}</p>
               </div>
-
-              <button
-                type="button"
-                onClick={dismiss}
-                className="w-full px-6 py-3 rounded-full bg-white/10 hover:bg-white/20 text-snow font-medium text-sm transition-colors cursor-pointer"
-              >
-                {D.closeLabel}
-              </button>
+            </div>
+            <b>{D.socialLead}</b>
+            <div className="lvy-some">
+              <a href={SOCIAL_LINKS.tiktok} target="_blank" rel="noopener" aria-label="TikTok: @laplandvibes"><TikTokIcon /></a>
+              <a href={SOCIAL_LINKS.instagram} target="_blank" rel="noopener" aria-label="Instagram: @laplandvibesofficial"><InstagramIcon /></a>
+              <a href={SOCIAL_LINKS.facebook} target="_blank" rel="noopener" aria-label="Facebook: LaplandVibes"><FacebookIcon /></a>
+            </div>
+            <button type="button" onClick={dismiss} className="lvy-nappi lvy-nappi--toinen">{D.closeLabel}</button>
+          </>
+        ) : (
+          <>
+            <div className="lvy-ikkuna-alku">
+              <img src={founderImage} alt={D.founderAlt} width={60} height={60} onError={(e) => { e.currentTarget.style.display = 'none'; }} />
+              <div>
+                {/* Sanamerkki on aina Bebas Neue, ei sivuston otsikkofontti. */}
+                <span translate="no" className="lvy-merkki notranslate"><b>#</b>LAPLAND<b>{brandWord}</b></span>
+                <h2 id="lv-newsletter-popup-title" className="lvy-ots lvy-ikkuna-ots">{resolvedHeadline}</h2>
               </div>
-            </>
-          ) : (
-            <>
-              <div className="lv-nl-media">
-              {/* Founder avatar — spirals in once, then holds still. */}
-              {!avatarBroken && (
-                <div
-                  className="lv-founder-avatar mx-auto mb-4"
-                  style={{
-                    width: '128px',
-                    height: '128px',
-                    borderRadius: '9999px',
-                    overflow: 'hidden',
-                    boxShadow: `0 0 0 3px ${T.accent}, 0 14px 34px rgba(2,6,23,0.55)`,
-                  }}
-                >
-                  <img
-                    src={founderImage}
-                    alt={D.founderAlt}
-                    onError={() => setAvatarBroken(true)}
-                    style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }}
-                  />
-                </div>
-              )}
+            </div>
+            <p>{resolvedDescription}</p>
 
-              {/* Brand mark, adapts to current site. The wordmark is ALWAYS Bebas
-                  Neue, never the host site's heading font: see WORDMARK_FONT. */}
-              <p translate="no" className="lv-nl-wm notranslate font-heading tracking-wide text-xl sm:text-2xl mb-3 leading-none" style={{ fontFamily: WORDMARK_FONT }}>
-                <span className="text-vibe-pink">#</span>
-                <span className="text-snow">LAPLAND</span>
-                <span className="text-vibe-pink">{brandWord}</span>
-              </p>
-              </div>
-
-              <div className="lv-nl-main">
-              <h2
-                id="lv-newsletter-popup-title"
-                className="lv-nl-title font-heading text-2xl sm:text-3xl text-snow tracking-wide leading-tight mb-3"
-              >
-                {resolvedHeadline}
-              </h2>
-              <p className="lv-nl-desc text-snow/75 text-sm sm:text-base leading-relaxed mb-5 text-left sm:text-center">
-                {resolvedDescription}
-              </p>
-
-              {/* 4.11.2026 (Vesa laplandworkissa: kenttä "leijuu" eikä "anna esimerkkiä taustalle"): Codexin 28.10.
-                  kontrastipaikan tumma laatikko pois. Kortin pohja on joka teemassa tumma (mitattu 31 sivustoa:
-                  #001233 … #1F1612), joten valkoinen otsikko riittää ilman laatikkoa. Kenttään esimerkkiosoite. */}
-              <form onSubmit={handleSubmit}
-                // [LV-FUNNEL] required-kentät estävät submitin natiivisti ennen
-                // handleSubmitia — invalid-capture kertoo MIKÄ kenttä pysäytti.
-                onInvalidCapture={(e) => {
-                  if (blockedTracked.current) return;
-                  blockedTracked.current = true;
-                  window.setTimeout(() => { blockedTracked.current = false; }, 400);
-                  const t = e.target as HTMLInputElement;
-                  track('nl_blocked', { ...funnelData, reason: t.type === 'checkbox' ? 'consent' : 'email' });
-                }}
-                className="lv-nl-form flex flex-col gap-3"
-              >
-                {/* Honeypot: off-screen, not focusable, hidden from a11y tree. Bots fill it; humans never see it. */}
+            <form onSubmit={handleSubmit}
+              // [LV-FUNNEL] required-kentät estävät submitin natiivisti ennen
+              // handleSubmitia — invalid-capture kertoo MIKÄ kenttä pysäytti.
+              onInvalidCapture={(e) => {
+                if (blockedTracked.current) return;
+                blockedTracked.current = true;
+                window.setTimeout(() => { blockedTracked.current = false; }, 400);
+                const t = e.target as HTMLInputElement;
+                track('nl_blocked', { ...funnelData, reason: t.type === 'checkbox' ? 'consent' : 'email' });
+              }}
+              className="lvy-lomake"
+            >
+              {/* Honeypot: off-screen, not focusable, hidden from a11y tree. Bots fill it; humans never see it. */}
+              <input
+                type="text"
+                name="website"
+                value={website}
+                onChange={(e) => setWebsite(e.target.value)}
+                tabIndex={-1}
+                autoComplete="off"
+                aria-hidden="true"
+                style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', opacity: 0 }}
+              />
+              <div>
+                <label htmlFor="lv-nl-popup-email">{NL_EMAIL_LABEL[nlLang(safeLang)] ?? NL_EMAIL_LABEL.en}</label>
+                {notice && <p id="lv-nl-popup-email-lang">{notice}</p>}
                 <input
-                  type="text"
-                  name="website"
-                  value={website}
-                  onChange={(e) => setWebsite(e.target.value)}
-                  tabIndex={-1}
-                  autoComplete="off"
-                  aria-hidden="true"
-                  style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', opacity: 0 }}
-                />
-                <div style={{display:'flex',flexDirection:'column',gap:8,flex:'1 1 0%',minWidth:0,textAlign:'left',fontSize:14,color:'#F9FAFB'}}><label htmlFor="lv-nl-popup-email">{NL_EMAIL_LABEL[nlLang(safeLang)] ?? NL_EMAIL_LABEL.en}</label>{NL_LANG_NOTICE[nlLang(safeLang)] && <span id="lv-nl-popup-email-lang" style={{fontSize:13,lineHeight:1.5}}>{NL_LANG_NOTICE[nlLang(safeLang)]}</span>}<input
                   id="lv-nl-popup-email"
-                  aria-describedby={NL_LANG_NOTICE[nlLang(safeLang)] ? 'lv-nl-popup-email-lang' : undefined}
+                  aria-describedby={notice ? 'lv-nl-popup-email-lang' : undefined}
                   type="email"
                   value={email}
                   onFocus={trackStart}
@@ -1262,81 +1015,26 @@ export default function NewsletterPopup({
                   disabled={status === 'loading'}
                   autoComplete="email"
                   placeholder={NL_EMAIL_EXAMPLE[nlLang(safeLang)] ?? NL_EMAIL_EXAMPLE.en}
-                  // 2026-05-12: switched from Tailwind `bg-white/8 text-snow` to
-                  // explicit inline style, not every LV site (e.g. laplandvisit)
-                  // defines the `snow` colour token in tailwind.config, which
-                  // made the input render as pure white-on-white and invisible.
-                  style={{ background: '#FFFFFF', color: '#1F2937', WebkitTextFillColor: '#1F2937', border: '1px solid #64748B' }}
-                  className="lv-nl-email w-full px-5 py-3 rounded-full border border-white/15 disabled:opacity-50 placeholder:text-slate-500"
-                /></div>
-                {/* [LV-CONSENT-V2 2026-08-14] Pakollinen suostumus + ikävahvistus.
-                    Esivalitsematon: GDPR:n mukaan esivalittu ruutu ei ole suostumus. */}
-                <label style={{color:"#F9FAFB"}} className="lv-nl-consent flex items-start gap-2.5 text-left cursor-pointer">
-                  <input
-                    type="checkbox"
-                    checked={consented}
-                    onChange={(e) => setConsented(e.target.checked)}
-                    required
-                    disabled={status === 'loading'}
-                    className="mt-0.5 w-4 h-4 shrink-0 cursor-pointer"
-                    style={{ accentColor: T.accent }}
-                  />
-                  <span style={{color:"#F9FAFB"}} className="text-white/70 text-xs leading-relaxed">
-                    {D.consent}{' '}
-                    <a style={{color:"#BAE6FD",textDecoration:"underline"}} 
-                      href={withSlash(localizedPrivacyHref(privacyHref, location.pathname))}
-                      target="_blank"
-                      rel="noopener"
-                      onClick={(e) => e.stopPropagation()}
-                      className="underline hover:text-white"
-                    >
-                      {D.privacy}
-                    </a>
-                  </span>
-                </label>
-                <button
-                  type="submit"
-                  disabled={status === 'loading'}
-                  className="lv-nl-submit w-full px-6 py-3 rounded-full font-semibold text-sm transition-all flex items-center justify-center gap-2 disabled:opacity-70 disabled:cursor-not-allowed cursor-pointer"
-                  style={{
-                    backgroundColor: T.cta,
-                    color: T.onCta,
-                    boxShadow: `0 10px 15px -3px ${ctaShadow}, 0 4px 6px -4px ${ctaShadow}`,
-                  }}
-                >
-                  {status === 'loading' ? (
-                    <>
-                      <Loader2 className="w-4 h-4 animate-spin" /> {D.loading}
-                    </>
-                  ) : (
-                    <>
-                      <Send className="w-4 h-4" /> {siteCopy?.submit ?? D.submit}
-                    </>
-                  )}
-                </button>
-              </form>
-
-              {status === 'error' && (
-                <p className="lv-nl-error mt-3 text-xs flex items-center justify-center gap-1.5 text-rose-400">
-                  <AlertCircle className="w-3.5 h-3.5" /> {errorMsg}
-                </p>
-              )}
-
-              <button
-                type="button"
-                onClick={dismiss}
-                className="lv-nl-later mt-4 w-full text-center text-snow/60 hover:text-snow/75 text-xs transition-colors cursor-pointer"
-              >
-                {D.later}
-              </button>
-
-              <p className="lv-nl-trust mt-4 text-xs text-snow/60 text-center leading-relaxed">
-                {D.trust}
-              </p>
+                />
               </div>
-            </>
-          )}
-        </div>
+              {/* [LV-CONSENT-V2 2026-08-14] Pakollinen suostumus + ikävahvistus.
+                  Esivalitsematon: GDPR:n mukaan esivalittu ruutu ei ole suostumus. */}
+              <label className="lvy-suostumus">
+                <input type="checkbox" checked={consented} onChange={(e) => setConsented(e.target.checked)} required disabled={status === 'loading'} />
+                <span>
+                  {sido(D.consent)}{' '}
+                  <a href={withSlash(localizedPrivacyHref(privacyHref, location.pathname))} target="_blank" rel="noopener" onClick={(e) => e.stopPropagation()}>{D.privacy}</a>
+                </span>
+              </label>
+              {status === 'error' && <p className="lvy-virhe" role="alert"><AlertCircle aria-hidden="true" />{errorMsg}</p>}
+              <button type="submit" disabled={status === 'loading'} className="lvy-nappi">
+                {status === 'loading' && <Loader2 aria-hidden="true" className="animate-spin" />}
+                {status === 'loading' ? D.loading : (siteCopy?.submit ?? D.submit)}
+              </button>
+              <p className="lvy-lupaus">{D.trust}</p>
+            </form>
+          </>
+        )}
       </div>
     </div>
   );

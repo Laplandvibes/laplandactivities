@@ -284,7 +284,7 @@ export default function FishingPage() {
               <a key={t.href} href={t.href} className="group rounded-2xl overflow-hidden bg-white border border-[#9DB4D2] shadow-[0_24px_48px_-26px_rgba(15,23,42,0.5)] hover:border-vibe-pink/50 transition-colors flex flex-col">
                 <div className="relative h-28 sm:h-40 overflow-hidden">
                   <img src={t.img} {...respImg(t.img, 'card')} alt="" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900" className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" style={{ objectPosition: focalFor(t.img) }} />
-                  <PhotoCredit src={t.img} links={false} />
+                  <PhotoCredit src={t.img} />
                 </div>
                 <div className="p-5 flex flex-row items-start gap-3">
                   <span className="inline-flex shrink-0 w-10 h-10 rounded-xl bg-vibe-pink/12 items-center justify-center"><t.Icon className="w-5 h-5 text-vibe-pink" aria-hidden="true" /></span>
@@ -357,7 +357,7 @@ export default function FishingPage() {
                       <span className={`absolute left-4 top-3 inline-flex items-center rounded-full border px-3 py-1 text-[11px] font-semibold tracking-wide uppercase backdrop-blur-sm ${badgeColor}`}>
                         {card.badge}
                       </span>
-                      <PhotoCredit src={img} links={false} />
+                      <PhotoCredit src={img} />
                     </div>
                     <div className="p-6 flex flex-col flex-1">
                       <h3 className="font-heading text-2xl text-snow tracking-wide mb-2">{card.name}</h3>
@@ -438,7 +438,7 @@ export default function FishingPage() {
             <div className="lv-surface rounded-2xl overflow-hidden flex flex-col">
               <div className="relative h-52 overflow-hidden">
                 <img src={LAKE_IMG} {...respImg(LAKE_IMG, 'half')} alt="" aria-hidden="true" loading="lazy" decoding="async" width="1920" height="1440" className="absolute inset-0 w-full h-full object-cover" style={{ objectPosition: focalFor(LAKE_IMG) }} />
-                <PhotoCredit src={LAKE_IMG} links={false} />
+                <PhotoCredit src={LAKE_IMG} />
               </div>
               <div className="p-6 sm:p-8">
                 <h2 className={H2}>{c.lakes.title}</h2>

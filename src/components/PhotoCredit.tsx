@@ -1,22 +1,13 @@
+import { useEffect, useSyncExternalStore } from 'react';
+import { ChevronDown } from 'lucide-react';
 import { creditFor, PHOTO_CREDITS } from '../data/photoCredits';
 import { useLang } from '../i18n/useLang';
 import { Erotinrivi } from '../shared/Erotin';
 
 /**
- * Kuvamerkintä valokuvan päälle: tekijä + lisenssi (+ linkit, kun kuva ei ole linkin sisällä).
- * CC BY / CC BY-SA -lisenssit vaativat tekijän, lisenssin JA lisenssilinkin (CC BY-SA 4.0 §3(a)(1)(C)).
- * Linkin sisällä olevassa kortissa (Home-ruudukko, kohdelaatat) renderöidään pelkkä teksti ja
- * täydet linkit ovat Tietoja-sivun kuvaluettelossa (<PhotoCreditList />). Sama malli kuin
- * stayinlapland 18.9.2026. Lisenssin nimi on `whitespace-nowrap`, ettei "CC BY-SA 4.0" katkea
- * 375 px:ssä.
- *
- * Kontrasti mitoitetaan kirkkaimman mahdollisen kuvan mukaan, koska kuitti osuu mihin tahansa
- * kuvaan. Pohja `bg-black/55` ja täysvalkoinen teksti ovat pari: puhtaan valkoisen (#FFF) kuvan
- * päällä pohja piirtyy harmaana #737373, ja valkoinen teksti on sitä vasten 4,74:1 (raja 9 px:n
- * tekstille 4,5:1). Tummempi kuva vain parantaa lukua. Läpikuultava muste ei riitä samassa
- * kohdassa: `text-white/70` 3,23:1, `text-white/95` 4,46:1 (laskettu WCAG 2.x -kaavalla).
- * Mitattu selaimessa 24.9.2026 (25 sivua, 375 + 1440 px): jokainen kuitti yli 4,5:1:n; heikoin,
- * /fishing-sivun kuningasrapukortti, huonoin 10 % 6,6:1 (1280 px) ja 6,9:1 (375 px).
+ * Kuvan tekijä ja lisenssi (+ linkit). CC BY / CC BY-SA -lisenssit vaativat tekijän, lisenssin JA lisenssilinkin
+ * (CC BY-SA 4.0 §3(a)(1)(C)). Merkintä ei ole kuvan päällä: se on kuvan alla (below) tai sivun lopun luettelossa.
+ * Koko sivuston kuvat ovat Tietoja-sivulla (<PhotoCreditList />).
  */
 // "Public domain" on kuvaus, ei lisenssin nimi, joten se sanotaan lukijan kielellä (gate:a11y-nimet 24.10.2026).
 // CC-nimet ("CC BY 2.0", "CC0") ovat nimiä ja pysyvät sellaisinaan. Sama sanasto kuin hubin photoCredits.ts.
@@ -33,68 +24,79 @@ const CROPPED: Record<string, string> = {
   it: 'ritagliata', nl: 'bijgesneden', ja: 'トリミング', ko: '일부 자름', 'zh-CN': '已裁剪', 'pt-BR': 'recortada',
 };
 
-const OWN_LABEL: Record<string, string> = {
-  en: 'Photo: LaplandVibes', fi: 'Kuva: LaplandVibes', de: 'Foto: LaplandVibes', sv: 'Foto: LaplandVibes',
-  ja: '写真：LaplandVibes', es: 'Foto: LaplandVibes', 'pt-BR': 'Foto: LaplandVibes', 'zh-CN': '摄影：LaplandVibes',
-  ko: '사진: LaplandVibes', fr: 'Photo : LaplandVibes', it: 'Foto: LaplandVibes', nl: 'Foto: LaplandVibes',
+/** "Kuva" kuvan alla olevaan merkintään. */
+const PHOTO_WORD: Record<string, string> = {
+  en: 'Photo', fi: 'Kuva', de: 'Foto', sv: 'Foto', ja: '写真', es: 'Foto', 'pt-BR': 'Foto', 'zh-CN': '摄影', ko: '사진', fr: 'Photo', it: 'Foto', nl: 'Foto',
 };
 
-// at/wrap (17.10.2026): kortissa, jonka alakulmassa on oma lappu (paikka, tila), kuitti nousee
-// yläkulmaan ja saa rivittyä koko kuvan levyiseksi. Typistetty (truncate) kuitti katkaisi
-// lisenssin nimen, ja kun kortin tummennus poistettiin, katkaistu teksti jäi kirkkaan
-// kuvan päälle (korttiteksti-portti: levi-north-slope, 41 % alle 4,5:1). Lisenssin on näyttävä.
-export default function PhotoCredit({ src, links = true, className = '', at = 'bottom', wrap = false, full = false, below = false }: { src?: string; links?: boolean; className?: string; at?: 'top' | 'bottom'; wrap?: boolean; full?: boolean; below?: boolean }) {
+/**
+ * Sivulla näkyvien kuvien tekijät. Hero 18.12.2026 (SAANNOT.md kohta 15): tekijätiedot eivät ole kuvan päällä vaan sivun lopussa
+ * yhdessä luettelossa (<PagePhotoCredits />). Jokainen <PhotoCredit src /> ilmoittaa kuvansa tähän, joten luettelo on aina sama kuin
+ * sivun kuvat. Oma kuva ei tarvitse merkintää.
+ */
+const sivunKuvat = new Map<string, number>();
+const kuuntelijat = new Set<() => void>();
+let luettelo: readonly string[] = [];
+let ajastettu = false;
+function ilmoita() {
+  if (ajastettu) return;
+  ajastettu = true;
+  queueMicrotask(() => { ajastettu = false; luettelo = [...sivunKuvat.keys()]; kuuntelijat.forEach((f) => f()); });
+}
+const tilaa = (f: () => void) => { kuuntelijat.add(f); return () => { kuuntelijat.delete(f); }; };
+
+/** below: merkintä on kuvan alla omalla rivillään (jaettu yläosa, hyväksytty malli 18.12.2026). Silloin sitä ei toisteta luettelossa. */
+export default function PhotoCredit({ src, below = false }: { src?: string; below?: boolean }) {
   const lang = useLang();
   const c = creditFor(src);
-  if (!c) return null;
-  // below: kuvan alla omalla rivillään (SplitHero, malli 18.12.2026). Ei mitään kuvan päällä, ei välipistettä.
-  if (below) {
-    const comma = lang === 'ja' ? '、' : lang === 'zh-CN' ? '，' : ', ';
-    const word = (OWN_LABEL[lang] ?? OWN_LABEL.en).split(/\s*[:：]/)[0];
-    const cls = 'mt-2 text-right text-[13px] leading-snug text-[#334155] [overflow-wrap:anywhere]';
-    if (c.kind === 'own') return <div className={cls}>{word} LaplandVibes{c.date ? ` ${c.date.slice(0, 4)}` : ''}</div>;
-    const licence = licenseLabel(c.license, lang);
-    return (
-      <div className={cls}>
-        {word} {c.pageUrl ? <a href={c.pageUrl} target="_blank" rel="noopener" className="lv-tap hover:underline">{c.author}</a> : c.author}{comma}
-        {c.licenseUrl ? <a href={c.licenseUrl} target="_blank" rel="license noopener" className="lv-tap whitespace-nowrap hover:underline">{licence}</a> : licence}
-      </div>
-    );
-  }
-  // Vesa 19.9.2026: "hieman liikaa saa huomiota kuvan ottaja ja ne pitäisi aina olla oikea alalaita"
-  // ⇒ 9 px ja aina oikea alakulma; täysi tekijä + linkit Tietoja-sivun luettelossa.
-  // Huomaamattomuus tehdään koolla ja sijainnilla, ei kontrastilla: kuitti on CC BY / BY-SA
-  // -lisenssin vaatima nimeäminen, joten sen on oltava luettava. Pohjaa ei kevennetä eikä
-  // mustetta tehdä läpikuultavaksi (`bg-black/35` + valkoinen = 2,43:1 valkoisen kuvan päällä;
-  // muut luvut yllä).
-  // 18.10.2026 (Vesa: "kuvatekstit päin vittua"): yhden rivin tilassa tekijän nimi lyhenee (…) mutta lisenssi
-  // näkyy aina; ennen koko rivi katkesi lopusta, jolloin lisenssi jäi pois (korttitekstiportti), ja korjaus
-  // siirsi merkinnän kahdelle riville kuvan yläreunaan.
-  const pos = `pointer-events-auto absolute ${at === 'top' ? 'top-1' : 'bottom-1'} right-1 z-10 rounded bg-black/55 px-1 py-px text-[9px] leading-tight text-white ${className}`;
-  // full: kuvan päällä ei ole muuta (pienet kohdelaatat), joten merkintä saa koko leveyden.
-  const base = wrap ? `${pos} max-w-[calc(100%-0.5rem)]` : `${pos} flex ${full ? 'max-w-[calc(100%-0.5rem)]' : 'max-w-[62%]'} whitespace-nowrap`;
-  const one = wrap ? '' : 'truncate min-w-0';
-  if (c.kind === 'partner') {
-    // Kumppanin (esim. Sembo) oma hotellikuva: lähde näkyviin, ei lisenssilinkkiä (kuvalupa 10.9.2026).
-    return <span className={base}><span className={one}>{OWN_LABEL[lang]?.split(':')[0] ?? 'Photo'}: {c.author}</span><span className="shrink-0">&nbsp;· {c.license}</span></span>;
-  }
-  if (c.kind === 'own') {
-    return <span className={base}><span className={one}>{OWN_LABEL[lang] ?? OWN_LABEL.en}{c.date ? ` ${c.date.slice(0, 4)}` : ''}</span></span>;
-  }
-  const lic = licenseLabel(c.license, lang);
-  if (!links) {
-    return <span className={base}><span className={one}>© {c.author}</span><span className="shrink-0 whitespace-nowrap">&nbsp;· {lic}</span></span>;
-  }
+  const avain = !below && c && c.kind !== 'own' ? src!.split('?')[0] : null;
+  useEffect(() => {
+    if (!avain) return;
+    sivunKuvat.set(avain, (sivunKuvat.get(avain) ?? 0) + 1);
+    ilmoita();
+    return () => {
+      const n = (sivunKuvat.get(avain) ?? 1) - 1;
+      if (n > 0) sivunKuvat.set(avain, n); else sivunKuvat.delete(avain);
+      ilmoita();
+    };
+  }, [avain]);
+  if (!below || !c || c.kind === 'own') return null;
+  const comma = lang === 'ja' ? '、' : lang === 'zh-CN' ? '，' : ', ';
+  const licence = licenseLabel(c.license, lang);
   return (
-    <span className={base}>
-      <a href={c.pageUrl} target="_blank" rel="noopener" className={`lv-tap hover:underline ${one}`}>© {c.author}</a>
-      <span className="shrink-0 whitespace-nowrap">&nbsp;·&nbsp;</span>
-      {c.licenseUrl ? (
-        <a href={c.licenseUrl} target="_blank" rel="license noopener" className="lv-tap shrink-0 whitespace-nowrap hover:underline">{lic}</a>
-      ) : (
-        <span className="shrink-0 whitespace-nowrap">{lic}</span>
-      )}
-    </span>
+    <div className="mt-2 text-right text-[13px] leading-snug text-[#334155] [overflow-wrap:anywhere]">
+      {PHOTO_WORD[lang] ?? PHOTO_WORD.en} {c.pageUrl ? <a href={c.pageUrl} target="_blank" rel="noopener" className="lv-tap hover:underline">{c.author}</a> : c.author}{comma}
+      {c.licenseUrl ? <a href={c.licenseUrl} target="_blank" rel="license noopener" className="lv-tap whitespace-nowrap hover:underline">{licence}</a> : licence}
+    </div>
+  );
+}
+
+/** Sivun kuvien tekijät yhtenä avattavana luettelona alatunnisteen yläpuolella. Ilman ilmoitettuja kuvia mitään ei piirry. */
+export function PagePhotoCredits() {
+  const lang = useLang();
+  const kuvat = useSyncExternalStore(tilaa, () => luettelo, () => luettelo);
+  if (kuvat.length === 0) return null;
+  return (
+    <details data-photo-credits className="bg-[#F1F6FC] px-4 sm:px-6 text-[#0F172A]">
+      <summary className="mx-auto flex min-h-12 max-w-7xl cursor-pointer list-none items-center gap-2 text-[15px] font-semibold text-[#002F6C] [&::-webkit-details-marker]:hidden">
+        {LIST_TITLE[lang] ?? LIST_TITLE.en} ({kuvat.length}) <ChevronDown className="h-4 w-4 transition-transform [details[open]_&]:rotate-180" aria-hidden="true" />
+      </summary>
+      <ul className="mx-auto max-w-7xl gap-8 pb-6 text-[14px] leading-relaxed text-[#334155] sm:columns-2 lg:columns-3">
+        {kuvat.map((src) => {
+          const c = creditFor(src)!;
+          const licence = licenseLabel(c.license, lang);
+          const nimi = c.title?.replace(/ · cropped$/, '').replace(/\.(jpe?g|png|webp)$/i, '');
+          return (
+            <li key={src} className="mb-1.5 break-inside-avoid [overflow-wrap:anywhere]">
+              {c.pageUrl ? <a href={c.pageUrl} target="_blank" rel="noopener" className="text-[#002F6C] underline decoration-[#9DB4D2] underline-offset-4"><span translate="no">{nimi || c.author}</span></a> : nimi || c.place}
+              {', '}{c.author}{', '}
+              {c.licenseUrl ? <a href={c.licenseUrl} target="_blank" rel="license noopener" className="whitespace-nowrap text-[#002F6C] underline decoration-[#9DB4D2] underline-offset-4">{licence}</a> : licence}
+              {croppedLabel(c.title, lang) && `, ${croppedLabel(c.title, lang)}`}
+            </li>
+          );
+        })}
+      </ul>
+    </details>
   );
 }
 

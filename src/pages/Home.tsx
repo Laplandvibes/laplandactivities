@@ -17,7 +17,7 @@ import { AD_SLOTS } from '../data/adSlots';
 import { categories } from '../data/categories';
 import { destinations } from '../data/destinations';
 import { activities, getFeaturedActivities, getActivitiesByCategory, getActivitiesByDestination } from '../data/activities';
-import { imageForActivity, imageForCategory, imageForDestination, assignActivityImages, focalFor } from '../data/images';
+import { imageForActivity, imageForCategory, imageForDestination, assignActivityImages, SLIDERIN_KUVAT, focalFor } from '../data/images';
 import PhotoCredit from '../components/PhotoCredit';
 import { hotelsQueryForDestination } from '../data/affiliate';
 import { useLang, useLocalePath, type Lang } from '../i18n/useLang';
@@ -86,7 +86,7 @@ export default function Home() {
   const faq = COPY[lang].faq;
   const own = useOwnTrips(lang).trips;
   const featured = getFeaturedActivities();
-  const featuredImgs = assignActivityImages(featured);  // list-aware: alternates multi-image themes, no adjacent repeats
+  const featuredImgs = assignActivityImages(featured, SLIDERIN_KUVAT);  // list-aware: alternates multi-image themes, no adjacent repeats
   const totalActivities = activities.length;
   const totalDestinations = destinations.length;
 
@@ -206,7 +206,7 @@ export default function Home() {
                   {/* 17.10.2026 (Vesa: "ihan kuin olisi jotain päällä"): koko kortin liukuväri pois ja
                       tekstipohja matalammaksi. Ennen pienessä kortissa tekstipohja peitti 75 %
                       korkeudesta ja sen alaosa oli 92–100 % tumma, joten kuvasta näkyi yläreuna. */}
-                  <PhotoCredit src={imageForCategory(cat.slug)} links={false} />
+                  <PhotoCredit src={imageForCategory(cat.slug)} />
                   {/* 15.11.2026: .lv-scrim-kortti (index.css) pitää 75 %:n tason kahdelle riville rivittyvän
                       otsikon yläriville asti; häivytys vain yläpehmusteessa (pt-10 / sm:pt-12). */}
                   <div className="absolute inset-x-0 bottom-0 p-4 sm:p-6 pt-10 sm:pt-12 lv-scrim-kortti">
@@ -346,7 +346,7 @@ export default function Home() {
               >
                 <img src={imageForDestination(dest.slug)} {...respImg(imageForDestination(dest.slug), 'half')} alt={dest.name} className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" style={{ objectPosition: focalFor(imageForDestination(dest.slug)) }} loading="lazy"  decoding="async" width="800" height="600"/>
                 <div className="absolute inset-0 bg-gradient-to-t from-deep-night/95 via-deep-night/55 via-30% to-transparent to-60%" />
-                <PhotoCredit src={imageForDestination(dest.slug)} links={false} />
+                <PhotoCredit src={imageForDestination(dest.slug)} />
                 <div className="lv-night absolute bottom-0 left-0 right-0 p-6 sm:p-8">
                   <h3 className="font-heading text-3xl text-snow tracking-wide group-hover:text-vibe-pink transition-colors">{dest.name}</h3>
                   <p className="text-arctic-cyan-light text-xs font-medium mt-0.5">{dest.tagline}</p>
@@ -375,7 +375,7 @@ export default function Home() {
                 <div className="relative h-28 sm:h-32 overflow-hidden lg:absolute lg:inset-0 lg:h-auto">
                   <img src={imageForDestination(dest.slug)} {...respImg(imageForDestination(dest.slug), 'card')} alt={dest.name} className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" style={{ objectPosition: focalFor(imageForDestination(dest.slug)) }} loading="lazy"  decoding="async" width="800" height="600"/>
                   <div className="hidden lg:block absolute inset-0 bg-gradient-to-t from-deep-night/95 via-deep-night/55 via-30% to-transparent to-60%" />
-                  <PhotoCredit src={imageForDestination(dest.slug)} links={false} />
+                  <PhotoCredit src={imageForDestination(dest.slug)} />
                 </div>
                 {/* lg+: pb-5 (20 px), koska kuvakuitti ulottuu laatan alareunasta 17 px:iin. */}
                 <div className="lg:lv-night flex-1 p-3 lg:absolute lg:bottom-0 lg:left-0 lg:right-0 lg:pb-5">

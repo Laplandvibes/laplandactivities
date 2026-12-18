@@ -165,7 +165,8 @@ const KEYWORD_IMAGE: Array<{ match: RegExp; img?: string; imgs?: string[] }> = [
   { match: /amethyst|lampivaara|\bmine\b/i,
         imgs: [local('activities/culture/amethyst.webp'), local('activities/culture/amethyst-2.webp')] },
   { match: /s[íi]ida/i,                                                 img: local('activities/culture/sami-heritage.webp') },
-  { match: /samiland/i,                                                 img: local('activities/culture/sami-duodji.webp') },
+  // 18.12.2026 (Hero): lähikuva kapalosta ei kertonut, mitä retkellä tehdään. Kortti lupaa poron tapaamisen, joten kuvassa on poro.
+  { match: /samiland/i,                                                 img: local('activities/winter/reindeer-farm-inari.webp') },
   { match: /arktikum/i,                                                 img: local('activities/culture/arctic-city.webp') },
   { match: /pentik/i,                                                   img: local('activities/culture/ceramics.webp') },
   { match: /\bmuseum\b|museo/i,                                         img: local('activities/culture/arctic-city.webp') },
@@ -211,8 +212,10 @@ const KEYWORD_IMAGE: Array<{ match: RegExp; img?: string; imgs?: string[] }> = [
   { match: /snowmobile|kelkka|skidoo/i,
         imgs: [local('activities/winter/snowmobile-river.webp'), local('activities/winter/snowmobile-ruka-lake.webp'), local('activities/winter/snowmobile-kuntivaara.webp'), local('activities/winter/snowmobile-ruka-forest.webp'), local('activities/winter/snowmobile-saariselka.webp'), local('heroes/slider-02-snowmobile-fells.webp')] },
   { match: /husky|huskies|sled dogs?|kennel/i,
-        // 18.12.2026 (Vesa: eläimen pitää näyttää rauhalliselta ja söötiltä): koira verkkoaidan takana (husky-dogs-ruka) vaihtui iloiseen valjakkoon.
-        imgs: [local('activities/winter/husky-kennel.webp'), local('heroes/slider-10-husky-team.webp'), local('activities/winter/sled-dogs-lapland.webp'), local('activities/winter/husky-ride-ruka.webp'), local('activities/winter/husky-ready-ruka.webp'), local('heroes/husky-sled-day.webp')] },
+        // 18.12.2026 (Vesa: eläimen pitää näyttää rauhalliselta ja söötiltä; Hero: kortti myy valjakkoajoa, joten kuvassa on valjakko):
+        // koirat verkkoaidan takana (husky-dogs-ruka, husky-kennel) pois. slider-10 viimeisenä, koska se on eläinsivun valinnassa.
+        // Omia talvikuvia huskyista ei ole (kuvainventaariot 7/2026 ja 10/2026).
+        imgs: [local('heroes/slider-01-husky-aurora.webp'), local('activities/winter/husky-ride-ruka.webp'), local('activities/winter/husky-ready-ruka.webp'), local('activities/winter/sled-dogs-lapland.webp'), local('heroes/husky-sled-day.webp'), local('heroes/slider-10-husky-team.webp')] },
   { match: /reindeer|\bs[áa]mi\b|lavvu/i,
         // 18.12.2026 (Vesa poron lähikuvasta: "toi eläin näyttää kauhistuneelta, ei söötiltä"): reindeer-winter pois koko sivustolta.
         imgs: [local('activities/winter/reindeer-snowfall.webp'), local('heroes/reindeer-herd-sunset.webp'), local('activities/winter/reindeer-farm-inari.webp'), local('activities/winter/reindeer-sleds-inari.webp'), local('activities/summer/reindeer-kilpisjarvi.webp'), local('activities/summer/reindeer-saytsjarvi.webp')] },
@@ -297,10 +300,13 @@ export function imageForActivity(act: ActivityImageInput | string): string {
   return imageForCategory(act.categorySlug || 'adventure');
 }
 
+/** Etusivun hero-sliderin kuvat, jotka ovat myös korttien pooleissa: etusivun kortti ei toista niitä. */
+export const SLIDERIN_KUVAT = ['slider-01-husky-aurora', 'slider-02-snowmobile-fells', 'slider-10-husky-team'].map((n) => local(`heroes/${n}.webp`));
+
 // List-aware assignment for GRIDS: round-robins each theme's image pool across the
 // cards in list order, so multi-image themes (reindeer, husky) strictly alternate and
 // never repeat on adjacent cards. Single-call sites keep using imageForActivity.
-export function assignActivityImages(acts: ActivityImageInput[], heroImg?: string): string[] {
+export function assignActivityImages(acts: ActivityImageInput[], heroImg?: string | readonly string[]): string[] {
   // 🔴🔴 EI KOSKAAN TYHJAA KORTTIA (Vesa 21.9.2026: "joku kuva pakko olla") eikä samaa kuvaa
   // kahdesti samalla sivulla, kun toinen osuva kuva on olemassa (17.10.2026). Jarjestys:
   //   1. kayttamaton kuva ensimmaisen osuneen saannon poolista
@@ -310,7 +316,7 @@ export function assignActivityImages(acts: ActivityImageInput[], heroImg?: strin
   //   4. jos mikaan saanto ei osu, kategorian oma kuva
   // Sivun hero varataan yha ensin, joten hero ei paady kortiksi ellei muuta ole.
   const kaytto = new Map<string, number>();
-  if (heroImg) kaytto.set(heroImg, 1);
+  for (const varattu of typeof heroImg === 'string' ? [heroImg] : heroImg ?? []) kaytto.set(varattu, 1);
   const counters: Record<number, number> = {};
   return acts.map((act) => {
     const ms = matchAll(act);

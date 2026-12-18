@@ -445,7 +445,7 @@ export default function DestinationPage() {
               >
                 <div className="relative h-28 sm:h-36 overflow-hidden lg:absolute lg:inset-0 lg:h-auto">
                   <img src={imageForDestination(d.slug)} {...respImg(imageForDestination(d.slug), 'card')} alt={d.name} className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" style={{ objectPosition: focalFor(imageForDestination(d.slug)) }} loading="lazy" decoding="async" width="800" height="600"/>
-                  <PhotoCredit src={imageForDestination(d.slug)} links={false} full />
+                  <PhotoCredit src={imageForDestination(d.slug)} />
                 </div>
                 {/* lg+: pb-5 (20 px), koska kuvakuitti ulottuu laatan alareunasta 17 px:iin.
                     15.11.2026: lg+:n tummennus on tekstilohkon oma (.lv-scrim-text-lg + lg:pt-14), ei kuvan

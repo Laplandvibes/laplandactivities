@@ -6,6 +6,7 @@ import { COPY } from '../locales/copy';
 import { withReferral } from '../lib/referral';
 import { lukupaivaKielella, luottamusTieto } from '../data/luottamus';
 import { hintaRivi } from '../data/hintaRivi';
+import { virkkeiksi } from '../lib/virkkeet';
 
 /**
  * [LV-FUNNEL] Paikallinen Umami-apuri (ei jaettua importtia). Ei saa koskaan rikkoa korttia.
@@ -31,15 +32,7 @@ function sido(teksti: string): string {
  * (mitattu 5.12.2026: 7 kohtaa fi/es/fr). Lyhyt arvo pysyy yhtenä kappaleena.
  */
 function virkkeet(arvo: string): string[] {
-  if (arvo.length < 110) return [arvo];
-  // Ei takaperin katsovaa lauseketta: vanhat Safarit (< 16.4) kaatavat koko paketin jäsennysvirheeseen.
-  // Virke vaihtuu, kun pistettä edeltää muu kuin numero (ei "€336.92", "4.1.2027", "4. Januar") ja seuraa iso kirjain.
-  return arvo
-    .replace(/([^\d\s]\.)\s+(?=\p{Lu})/gu, '$1\u0000')
-    .replace(/(。)(?=[^\s)）])/g, '$1\u0000')
-    .split('\u0000')
-    .map((v) => v.trim())
-    .filter(Boolean);
+  return arvo.length < 110 ? [arvo] : virkkeiksi(arvo);
 }
 
 /**

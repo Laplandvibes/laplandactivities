@@ -46,7 +46,7 @@ export default function CategoriesIndex() {
             className="group relative block rounded-2xl overflow-hidden h-72 sm:h-96 mb-6 border border-white/10 hover:border-vibe-pink/30 hover:shadow-2xl hover:shadow-vibe-pink/10 transition-all"
           >
             <img src={imageForCategory(hero.slug)} {...respImg(imageForCategory(hero.slug), 'hero')} alt={hero.name} className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" style={{ objectPosition: focalFor(imageForCategory(hero.slug)) }} loading="eager" decoding="async" width="1920" height="1080" fetchPriority="high"/>
-            <PhotoCredit src={imageForCategory(hero.slug)} links={false} />
+            <PhotoCredit src={imageForCategory(hero.slug)} />
             {/* 17.10.2026 (Vesa: sumennetut tekstitaustat "kauheat"): sumennettu laikku pois, sama
                 alareunan tekstisoikko (lv-scrim-text) kuin muissa tämän sivun korteissa. */}
             <div className="absolute bottom-0 left-0 right-0 p-8 sm:p-12 pt-16 sm:pt-16 lv-scrim-text">
@@ -73,7 +73,7 @@ export default function CategoriesIndex() {
                   className="group relative rounded-2xl overflow-hidden h-72 sm:h-80 border border-white/10 hover:border-vibe-pink/30 hover:shadow-2xl hover:shadow-vibe-pink/10 transition-all"
                 >
                   <img src={imageForCategory(cat.slug)} {...respImg(imageForCategory(cat.slug), 'card')} alt={cat.name} className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" style={{ objectPosition: focalFor(imageForCategory(cat.slug)) }} loading="lazy"  decoding="async" width="800" height="600"/>
-                  <PhotoCredit src={imageForCategory(cat.slug)} links={false} />
+                  <PhotoCredit src={imageForCategory(cat.slug)} />
                   {/* Tummennus on tekstilohkon oma (lv-scrim-text), ei koko kortin: kuva näkyy tekstin yläpuolella. */}
                   <div className="absolute bottom-0 left-0 right-0 p-6 pt-14 lv-scrim-text">
                     <h2 className="font-heading text-3xl text-snow tracking-wide group-hover:text-vibe-pink transition-colors">{cat.name}</h2>

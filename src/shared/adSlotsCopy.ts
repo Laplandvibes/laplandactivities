@@ -43,19 +43,9 @@ export function normalizeAdLocale(locale?: string): AdLocale {
 }
 
 /**
- * VAPAAT mainospaikat (LV Median "Haluatko mainoksesi tähän?" -myyntitila) näytetään VAIN suomeksi,
- * englanniksi ja ruotsiksi. 🔴 MYYTY paikka näkyy kaikilla 12 kielellä (Vesa 2026-07-30 ja 2026-10-23:
- * kumppani ostaa näkyvyyden koko verkostolle), joten komponentissa ehto on aina
- * `if (!partner && !adLocaleEnabled(locale)) return null`, ei pelkkä `!adLocaleEnabled(locale)`.
- * Ennen 24.11.2026 pääbanneri, nauha, listanosto, alasivun banneri ja lomakeskusosion paikat
- * piilottivat myös myydyn mainoksen yhdeksältä kieleltä.
- *
- * Vesa 2026-07-13: mainostilaa ostavat paikalliset ja kansainväliset yritykset
- * asioivat suomeksi/englanniksi/ruotsiksi (ruotsi = ekosysteemin 12. kieli) —
- * tyhjät "Haluatko mainoksesi tähän?" -house-adit muilla kielillä ovat kohdeyleisölle
- * turhia ja roskaavat kansainvälistä sisältöä. Yksi totuuslähde: koskee SponsorStrip / HomeAdSlots /
- * MainPartnerBanner / PremiumSpotGrid / SubpageAd (LV Median oma inventaari).
- * EI koske affiliate-AdUniteja (aidot käännetyt matkailutarjoukset kaikille kielille).
+ * Mainosmyynnin kielet: suomi, englanti ja ruotsi (Vesa 2026-07-13, mainostilaa ostavat yritykset asioivat näillä).
+ * Jaetut mainososat eivät enää piirrä vapaata paikkaa millään kielellä (Vesa 18.12.2026), ja myyty paikka näkyy kaikilla 12.
+ * Tätä käyttävät vielä hubin ja muutaman sivuston omat osat.
  */
 const AD_ENABLED_LOCALES: ReadonlySet<AdLocale> = new Set(['en', 'fi', 'sv']);
 
@@ -386,7 +376,33 @@ export function mediaSiteUrl(siteSlug: string, locale?: string): string {
   return `https://laplandvibes.com${fi ? '/fi' : ''}/media/site/${siteSlug}`;
 }
 
-/** GA4-event tyhjän paikan CTA-klikille. gtag puuttuu → ei kaadu. */
+/**
+ * Yrittäjän reitti mainospaikkoihin: linkki jokaisen sivuston alatunnisteessa, kaikilla 12 kielellä.
+ * Korvaa sivulla olleen "Haluatko mainoksesi tähän?" -laatan (Vesa 18.12.2026).
+ */
+export const ADVERTISE_HERE: Record<AdLocale, string> = {
+  en: 'Advertise on this site',
+  fi: 'Mainosta tällä sivustolla',
+  sv: 'Annonsera på den här webbplatsen',
+  de: 'Auf dieser Website werben',
+  fr: 'Faire de la publicité sur ce site',
+  it: 'Fare pubblicità su questo sito',
+  es: 'Anunciarse en este sitio web',
+  pt: 'Anuncie neste site',
+  nl: 'Adverteren op deze website',
+  ja: 'このサイトに広告を掲載する',
+  ko: '이 사이트에 광고하기',
+  zh: '在本网站投放广告',
+};
+
+/** Verkkotunnus → LV Median sivuslug (lv_sites.slug): laplandwork.com → laplandwork, lapland.blog → laplandblog. */
+export function siteSlugFromHost(hostname: string): string {
+  const osat = hostname.replace(/^www\./, '').split('.');
+  if (hostname.endsWith('.pages.dev')) return osat[osat.length - 3]; // esikatselu: <haara>.<projekti>.pages.dev
+  return osat[0] === 'lapland' && osat[1] === 'blog' ? 'laplandblog' : osat[0];
+}
+
+/** GA4-event mainosmyynnin linkille. gtag puuttuu → ei kaadu. */
 export function fireAdvertiseHereClick(siteSlug: string, slotId: string): void {
   try {
     const w = window as unknown as { gtag?: (...args: unknown[]) => void };

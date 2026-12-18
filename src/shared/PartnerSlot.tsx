@@ -12,9 +12,7 @@
  *   (toimii dark-sivustoilla; light-sivustot ohittavat className:lla).
  *
  * DOM-tunniste: jokainen renderöity slot saa data-partner-slot-attribuutin.
- *   Tyhjä paikka ILMAN placeholder-propsia ei tuota DOM:ia lainkaan;
- *   placeholder-propsilla tyhjä paikka renderöi house-adin
- *   (data-partner-slot="house-ad") joka linkittää LV Media -portaaliin.
+ *   Tyhjä paikka ei tuota DOM:ia lainkaan.
  *
  * Affiliate-huomio: maksetun mainospaikan linkki käyttää AINA
  *   rel="sponsored nofollow noopener" — samaa LV-speciä kuin shared/ads/AdUnit.
@@ -24,7 +22,7 @@
  *   klikkilokiin, ja suoralle linkille se on tarpeeton.
  */
 
-import { adSlotsCopy, mediaSiteUrl, fireAdvertiseHereClick, normalizeAdLocale } from './adSlotsCopy';
+import { adSlotsCopy, normalizeAdLocale } from './adSlotsCopy';
 
 export type Partner = {
   name: string;
@@ -130,10 +128,7 @@ export type Partner = {
 };
 
 /**
- * House-ad-konfiguraatio tyhjälle paikalle. Kun partner === null JA tämä on
- * annettu, slotti renderöi "Haluatko mainoksesi tähän?" -house-adin joka
- * linkittää LV Media -portaaliin. Ilman tätä tyhjä paikka ei renderöidy
- * lainkaan (vanha käytös säilyy).
+ * Paikan tunniste. Vapaata paikkaa ei enää piirretä, mutta sivustot antavat nämä tiedot yhä, joten tyyppi säilyy.
  */
 export type SlotPlaceholder = {
   /** LV Median sivuslug (lv_sites.slug), esim. 'laplandstays' */
@@ -151,20 +146,13 @@ export type PartnerSlotProps = {
   variant: 'card' | 'banner' | 'listing';
   locale?: string;
   className?: string;
-  /** Tyhjän paikan house-ad — ks. SlotPlaceholder */
+  /** Ei vaikuta enää, ks. SlotPlaceholder. */
   placeholder?: SlotPlaceholder;
-  /**
-   * House-adin äänenvoimakkuus per sivusto (Vesa 2026-08-16, huskysafaris:
-   * "mainospaikat vie liikaa huomiota tällä sivulla"). 'loud' = nykyinen
-   * lumipinta + hehku (oletus, verkoston standardi); 'subtle' = tumma lasi,
-   * ei hehkua, outline-CTA — paikka näkyy muttei kilpaile sisällön kanssa.
-   * Koskee VAIN house-adia; myyty kumppanikortti renderöityy aina samoin.
-   */
+  /** Ei vaikuta enää: vapaata paikkaa ei piirretä. */
   houseAdTone?: 'loud' | 'subtle';
   /** 'wide' = kuva vasemmalla, teksti oikealla md:stä ylöspäin. Käytetään kun
    *  sivulla on vain yksi myyty kortti ja se istuu tuoterivien rinnalla. */
   layout?: 'stack' | 'wide';
-  /** Vaaleat sivustot (christmas/stays/hoteldeals/nature): 'light' säätää house-adin värit */
   surface?: 'dark' | 'light';
 };
 
@@ -192,153 +180,10 @@ function pickLocalized(
   return en ?? base;
 }
 
-export default function PartnerSlot({ partner, variant, locale, className, placeholder, surface = 'dark', houseAdTone = 'loud', layout = 'stack' }: PartnerSlotProps) {
-  // Tyhjä paikka: house-ad jos placeholder annettu, muuten ei DOM:ia lainkaan
-  if (partner === null) {
-    if (!placeholder) return null;
-    // 🔴 ONE house-ad per page (Vesa 2026-09-04: "poistaa hieman niitä vapaita
-    // mainospaikka juttuja"). Measured live the same day: laplanddining.com/fi/
-    // restaurants carried SEVEN "Haluatko mainoksesi tähän?" banners on one
-    // page, laplandstays.com/fi three — the main-partner banner plus a
-    // section-level "Esittelykumppani" placeholder under every content block.
-    // A page that asks seven times reads as unsold, and an unsold-looking page
-    // does not sell the eighth slot either. Only the main-partner banner
-    // (slotId 'main_partner_1', mounted once per page by MainPartnerBanner)
-    // still renders a placeholder; every other EMPTY slot renders nothing.
-    // Sold slots are untouched: a partner that paid for a section banner still
-    // gets it — this branch only runs when `partner === null`.
-    if (placeholder.slotId !== 'main_partner_1') return null;
-    const t = adSlotsCopy(locale);
-    const light = surface === 'light';
-    const sub =
-      placeholder.level === 'premium' ? t.premiumOpen
-      : placeholder.level === 'card' ? t.cardSub
-      : t.sponsorSub;
-    const topLabel = placeholder.label || t.slotOpen;
-
-    // 🔴 HOUSE-AD KÄÄNTYY PINNAN MUKAAN (Vesa 2026-08-02: "haluatko mainoksesi
-    // tähän -osio on vaalea vaaleaa vasten").
-    //
-    // Paikka oli aiemmin AINA vaalea (`bg-[#F9FAFB]`) riippumatta pinnasta.
-    // Tummilla sivustoilla se toimii, mutta vaaleilla (gifts, nature, stays,
-    // christmas, hoteldeals) kortti oli lähes sama väri kuin sivu:
-    // mitattuna #F9FAFB vs laplandgiftsin #FBF9F5 = 1.01:1, eli ero on
-    // olematon. Ainoa erottava tekijä oli katkoviivareunus.
-    //
-    // Vaaleilla pinnoilla kortti on nyt tumma: #0F172A vs #FBF9F5 = 16.98:1.
-    // Väri on verkoston oma deep-night, joten myyntipaikka näyttää
-    // tarkoitukselliselta eikä tyhjältä alueelta. Kokeilin myös pinkkejä
-    // täyttöjä, mutta ne jäivät 1.31–1.72:1 eli eivät ratkaisseet ongelmaa.
-    //
-    // Tummilla pinnoilla mikään ei muutu.
-    const subtle = houseAdTone === 'subtle';
-    // Rauhallinen värilinja 16.11.2026: tyhjä mainospaikka on neutraali (harmaa katkoviiva, tumma varjo,
-    // tumma tai vaalea nappi). Pinkki kuuluu sivun varausnappiin, eikä tyhjä paikka saa kilpailla sen kanssa.
-    const houseFill = subtle
-      ? 'bg-white/[0.04] border-white/20 hover:border-white/45'
-      : light
-      ? 'bg-[#0F172A] border-white/35 hover:border-white/60'
-      : 'bg-[#F9FAFB] border-[#64748B]/55 hover:border-[#0F172A]/60';
-    const houseTitle = subtle ? 'text-[#F9FAFB]/90' : light ? 'text-[#F9FAFB]' : 'text-[#0F172A]';
-    const houseLabel = subtle ? 'text-[#F9FAFB]/60' : light ? 'text-[#F9FAFB]/70' : 'text-[#0F172A]/70';
-    const houseSub = subtle ? 'text-[#F9FAFB]/65' : light ? 'text-[#F9FAFB]/75' : 'text-[#0F172A]/65';
-    const houseBorderW = subtle ? 'border border-dashed' : 'border-2 border-dashed';
-    const houseGlow = subtle
-      ? undefined
-      : { boxShadow: light ? '0 8px 24px rgba(15,23,42,0.14)' : '0 12px 40px rgba(2,6,23,0.45)' };
-    const houseCta = subtle
-      ? 'border border-white/35 text-[#F9FAFB] bg-transparent group-hover:bg-white/10 group-hover:text-white'
-      : light
-      ? 'bg-[#F9FAFB] text-[#0F172A] shadow-sm group-hover:bg-white'
-      : 'bg-[#0F172A] text-white shadow-sm group-hover:bg-[#1E293B]';
-
-    // BANNER-variantin house-ad: kompakti vaakarivi (heron alle, ei työnnä sisältöä)
-    if (variant === 'banner') {
-      return (
-        <a
-          data-partner-slot="house-ad-banner"
-          href={mediaSiteUrl(placeholder.siteSlug, locale)}
-          onClick={() => fireAdvertiseHereClick(placeholder.siteSlug, placeholder.slotId)}
-          className={[
-            'group relative flex flex-wrap items-center justify-between gap-x-6 gap-y-3 w-full',
-            // Vaalea lumipinta myyntipaikalle (Vesa 2026-07-24): erottuu sekä
-            // tummilta että vaaleilta sivustoilta, dashed-pinkki = "vapaa paikka".
-            'rounded-2xl px-5 py-4 sm:px-7 sm:py-5 transition-all duration-300',
-            houseBorderW,
-            houseFill,
-            className,
-          ]
-            .filter(Boolean)
-            .join(' ')}
-          // Pinkki hehku inline-tyylinä, EI arbitrary `shadow-[...]`-luokkana:
-          // Tailwind v4:n source-skannaus ei emitoi shared/-kansiossa esiintyviä
-          // arbitrary-luokkia kaikissa repoissa (todettu 2026-07-26: nightlife
-          // 0 kpl `shadow-[`-selektoria, wellness 7), joten hehku katosi
-          // hiljaa osalta sivustoja. Arvot ovat samat kuin luokkaversiossa.
-          style={houseGlow}
-          aria-label={`${topLabel}: ${t.wantYourAd}`}
-        >
-          {/* Leima AINA otsikon YLLÄ, ei koskaan vieressä eikä katkaistuna.
-              Vanha sm:flex-row pani katkaistun leiman ("MISSÄ YÖPYÄ S…")
-              rivittyvän otsikon RINNALLE, jolloin kapeassa kontekstissa
-              (esim. staysin kohdepaneelin puolikas palsta) leima, otsikko ja
-              pilleri asettuivat kolmeen eri linjaan — "ei yhtään visuaalisesti
-              nätti" (Vesa 2026-08-09). Pino on robusti joka leveydellä; leveällä
-              bannerilla teksti vasemmalla + pilleri oikealla kuten ennenkin,
-              ~20 px korkeampana. */}
-          <span className="min-w-0 flex-1 basis-60">
-            <span className="flex items-center gap-2 mb-1">
-              <span aria-hidden="true" className="shrink-0 inline-block w-2 h-2 rounded-full bg-[#94A3B8]" />
-              <span className={`text-xs font-semibold leading-snug ${houseLabel}`}>
-                {topLabel}
-              </span>
-            </span>
-            <span className={`block font-heading text-xl sm:text-2xl tracking-wide leading-tight ${houseTitle}`}>
-              {t.wantYourAd}
-            </span>
-          </span>
-          <span className={`shrink-0 inline-flex items-center rounded-full px-4 py-2 text-sm font-semibold group-hover:translate-x-0.5 transition-all duration-200 ${houseCta}`}>
-            {t.bookCta}
-          </span>
-        </a>
-      );
-    }
-
-    return (
-      <a
-        data-partner-slot="house-ad"
-        href={mediaSiteUrl(placeholder.siteSlug, locale)}
-        onClick={() => fireAdvertiseHereClick(placeholder.siteSlug, placeholder.slotId)}
-        className={[
-          'group relative flex h-full flex-col items-center justify-center text-center gap-2.5',
-          // Vaalea lumipinta myyntipaikalle (Vesa 2026-07-24): ks. banner-variantti.
-          'rounded-2xl px-6 py-8 sm:py-10 transition-all duration-300',
-          houseBorderW,
-          houseFill,
-          className,
-        ]
-          .filter(Boolean)
-          .join(' ')}
-        // Ks. banner-variantti: inline-hehku, koska arbitrary shadow ei emitoidu.
-        style={houseGlow}
-        aria-label={t.wantYourAd}
-      >
-        <span className={`inline-flex items-center gap-1.5 text-xs font-semibold leading-snug ${houseLabel}`}>
-          <span aria-hidden="true" className="inline-block w-2 h-2 rounded-full bg-[#94A3B8]" />
-          {topLabel}
-        </span>
-        <p className={`font-heading text-2xl sm:text-3xl tracking-wide leading-tight ${houseTitle}`}>
-          {t.wantYourAd}
-        </p>
-        <p className={`text-sm leading-snug max-w-xs ${houseSub}`}>
-          {sub}
-        </p>
-        <span className={`mt-1.5 inline-flex items-center rounded-full px-4 py-2 text-sm font-semibold group-hover:translate-x-0.5 transition-all duration-200 ${houseCta}`}>
-          {t.bookCta}
-        </span>
-      </a>
-    );
-  }
+export default function PartnerSlot({ partner, variant, locale, className, surface = 'dark', layout = 'stack' }: PartnerSlotProps) {
+  // Tyhjä paikka ei näy matkailijalle (Vesa 18.12.2026, verkosto-kuntoon/JONO.md). Vapaat paikat myydään yrittäjän omilla
+  // sivuilla, joille vie alatunnisteen linkki "Mainosta tällä sivustolla".
+  if (partner === null) return null;
 
   const badge = getBadgeLabel(partner, locale);
 

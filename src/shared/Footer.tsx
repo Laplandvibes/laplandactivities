@@ -1,8 +1,11 @@
 import { useState, useEffect, useRef, useCallback } from 'react';
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
-import { AlertCircle, Briefcase, Newspaper, X } from 'lucide-react';
-import { Erotinrivi, erotinOsat } from './Erotin';
+import { ChevronDown, ChevronRight, X } from 'lucide-react';
+import { Erotinrivi } from './Erotin';
+import { ADVERTISE_HERE, fireAdvertiseHereClick, mediaSiteUrl, normalizeAdLocale, siteSlugFromHost } from './adSlotsCopy';
+import { sido, useMedia } from './ruutu';
+import './perhe.css';
 
 /**
  * [LV-FUNNEL 2026-08-21] Lomakesuppilon eventit Umamiin (contact_view/-start/
@@ -369,7 +372,7 @@ const DEFAULT_DICT: Required<FooterDict> & {
   },
   partner: {
     title: 'Partner With Us',
-    body: 'Advertise or collaborate across 25+ Lapland sites.',
+    body: 'Advertise or collaborate across more than 25 Lapland sites.',
     cta: 'Get in Touch →',
   },
   press: {
@@ -576,7 +579,7 @@ const BUILT_IN_FULL_DICT: Record<string, Partial<typeof DEFAULT_DICT>> = {
     tagline: 'Suomen Lapin matkaopas, revontulista keskiyön aurinkoon.',
     getApp: 'Lataa sovellus',
     networkBadge: 'Suomen Lapin verkosto',
-    websiteBy: 'Sivuston toteutus: Yrityspaketit.fi',
+    websiteBy: 'Sivuston on tehnyt Yrityspaketit.fi',
     groups: { stay: 'Majoitu', eatDrink: 'Syö & juo', do: 'Tee', explore: 'Tutustu', essentials: 'Käytännön asiat' },
     travelGuideKicker: 'Lapin matkaopas',
     pillars: { northernLights: 'Revontulet', huskySafaris: 'Huskysafarit', skiResorts: 'Hiihtokeskukset', whereToStay: 'Majoitus', thingsToDo: 'Tekemistä', natureParks: 'Luonto & puistot', destinations: 'Kohteet', categories: 'Kategoriat', snowmobileTours: 'Moottorikelkkasafarit', hotels: 'Hotellit', activities: 'Aktiviteetit', flights: 'Lennot', cars: 'Autot', packages: 'Matkapaketit', summer: 'Kesä', findJobs: 'Etsi töitä', seasonalWork: 'Sesonkityö', employers: 'Työnantajat', movingToFinland: 'Muutto Suomeen', workingConditions: 'Työehdot', livingInLapland: 'Elämä Lapissa' },
@@ -598,7 +601,7 @@ const BUILT_IN_FULL_DICT: Record<string, Partial<typeof DEFAULT_DICT>> = {
     pillars: { northernLights: 'Nordlichter', huskySafaris: 'Husky-Safaris', skiResorts: 'Skigebiete', whereToStay: 'Unterkünfte', thingsToDo: 'Aktivitäten', natureParks: 'Natur & Parks', destinations: 'Reiseziele', categories: 'Kategorien', snowmobileTours: 'Schneemobiltouren', hotels: 'Hotels', activities: 'Aktivitäten', flights: 'Flüge', cars: 'Mietwagen', packages: 'Pakete', summer: 'Sommer', findJobs: 'Stellen finden', seasonalWork: 'Saisonarbeit', employers: 'Arbeitgeber', movingToFinland: 'Umzug nach Finnland', workingConditions: 'Arbeitsbedingungen', livingInLapland: 'Leben in Lappland' },
     about: { eyebrow: 'Über LaplandVibes', body: 'Der Reiseführer für Finnisch-Lappland, von den Polarlichtern bis zur Mitternachtssonne. Handverlesene Erlebnisse, lokales Wissen und Quellen für Ihre Arktis-Reise.', badge: 'Unabhängig betrieben · Quellen sichtbar' },
     spottedError: { title: 'Einen Fehler entdeckt?', body: 'Etwas, das korrigiert werden muss? Schreiben Sie uns, wir korrigieren es sofort.', cta: 'Fehler melden →' },
-    partner: { title: 'Mit uns kooperieren', body: 'Werben oder kooperieren über 25+ Lappland-Sites.', cta: 'Kontakt aufnehmen →' },
+    partner: { title: 'Mit uns kooperieren', body: 'Werben oder kooperieren Sie auf mehr als 25 Lappland-Websites.', cta: 'Kontakt aufnehmen →' },
     press: { title: 'Presse & Medien', body: 'Redaktionelle Kooperationen und Pressekits.', cta: 'Presseanfragen →' },
     affiliate: 'Diese Website enthält Partner-Links. Wenn Sie über diese Links buchen, kann LaplandVibes eine Provision ohne Mehrkosten für Sie erhalten.',
     legal: { privacy: 'Datenschutz', cookie: 'Cookie-Richtlinie', terms: 'Nutzungsbedingungen', contact: 'Kontakt' },
@@ -662,7 +665,7 @@ const BUILT_IN_FULL_DICT: Record<string, Partial<typeof DEFAULT_DICT>> = {
     pillars: { northernLights: '北极光', huskySafaris: '哈士奇雪橇', skiResorts: '滑雪场', whereToStay: '住宿', thingsToDo: '玩乐', natureParks: '自然与公园', destinations: '目的地', categories: '分类', snowmobileTours: '雪地摩托之旅', hotels: '酒店', activities: '活动', flights: '航班', cars: '租车', packages: '套餐', summer: '夏季', findJobs: '查找工作', seasonalWork: '季节性工作', employers: '雇主', movingToFinland: '移居芬兰', workingConditions: '工作条件', livingInLapland: '拉普兰生活' },
     about: { eyebrow: '关于 LaplandVibes', body: '从北极光到午夜阳光，芬兰拉普兰的权威指南。精选体验、本地建议与注明来源的信息，助您规划北极之旅。', badge: '独立运营 · 来源公开' },
     spottedError: { title: '发现错误了吗？', body: '有需要修正的地方吗？告诉我们，我们会立即更正。', cta: '报告错误 →' },
-    partner: { title: '与我们合作', body: '在 25+ 个拉普兰网站上投放广告或开展合作。', cta: '联系我们 →' },
+    partner: { title: '与我们合作', body: '在超过 25 个拉普兰网站上投放广告或开展合作。', cta: '联系我们 →' },
     press: { title: '媒体与新闻', body: '编辑合作与媒体资源包。', cta: '媒体咨询 →' },
     affiliate: '本网站包含联盟链接。如果您通过这些链接预订，LaplandVibes 可获得佣金，您无需支付额外费用。',
     legal: { privacy: '隐私政策', cookie: 'Cookie 政策', terms: '使用条款', contact: '联系方式' },
@@ -694,7 +697,7 @@ const BUILT_IN_FULL_DICT: Record<string, Partial<typeof DEFAULT_DICT>> = {
     pillars: { northernLights: 'Aurores boréales', huskySafaris: 'Safaris en traîneau à chiens', skiResorts: 'Stations de ski', whereToStay: 'Hébergement', thingsToDo: 'Activités', natureParks: 'Nature et parcs', destinations: 'Destinations', categories: 'Catégories', snowmobileTours: 'Excursions en motoneige', hotels: 'Hôtels', activities: 'Activités', flights: 'Vols', cars: 'Location de voitures', packages: 'Forfaits', summer: 'Été', findJobs: 'Trouver un emploi', seasonalWork: 'Travail saisonnier', employers: 'Employeurs', movingToFinland: 'S\'installer en Finlande', workingConditions: 'Conditions de travail', livingInLapland: 'Vivre en Laponie' },
     about: { eyebrow: 'À propos de LaplandVibes', body: 'Le guide de référence pour la Laponie finlandaise, des aurores boréales au soleil de minuit. Expériences sélectionnées, conseils locaux et tout pour préparer votre voyage en Arctique.', badge: 'Géré indépendamment · sources citées' },
     spottedError: { title: 'Repéré une erreur ?', body: 'Quelque chose à corriger ? Dites-le-nous : nous corrigeons immédiatement.', cta: 'Signaler une erreur →' },
-    partner: { title: 'Devenir partenaire', body: 'Publicité ou collaboration sur 25+ sites Laponie.', cta: 'Nous contacter →' },
+    partner: { title: 'Devenir partenaire', body: 'Publicité ou collaboration sur plus de 25 sites consacrés à la Laponie.', cta: 'Nous contacter →' },
     press: { title: 'Presse & médias', body: 'Partenariats éditoriaux et kits de presse.', cta: 'Demandes presse →' },
     affiliate: 'Ce site contient des liens d\'affiliation. Si vous réservez via ces liens, LaplandVibes peut recevoir une commission sans coût supplémentaire pour vous.',
     legal: { privacy: 'Politique de confidentialité', cookie: 'Politique des cookies', terms: 'Conditions d\'utilisation', contact: 'Contact' },
@@ -742,7 +745,7 @@ const BUILT_IN_FULL_DICT: Record<string, Partial<typeof DEFAULT_DICT>> = {
     pillars: { northernLights: 'Norrsken', huskySafaris: 'Huskysafarier', skiResorts: 'Skidorter', whereToStay: 'Boende', thingsToDo: 'Att göra', natureParks: 'Natur och parker', destinations: 'Resmål', categories: 'Kategorier', snowmobileTours: 'Snöskotersafarier', hotels: 'Hotell', activities: 'Aktiviteter', flights: 'Flyg', cars: 'Bilar', packages: 'Paket', summer: 'Sommar', findJobs: 'Hitta jobb', seasonalWork: 'Säsongsarbete', employers: 'Arbetsgivare', movingToFinland: 'Flytta till Finland', workingConditions: 'Arbetsvillkor', livingInLapland: 'Bo i Lappland' },
     about: { eyebrow: 'Om LaplandVibes', body: 'Reseguiden till finska Lappland, från norrsken till midnattssol. Handplockade upplevelser, lokal kunskap och tydliga källor för att planera din arktiska resa.', badge: 'Oberoende drivet · källor redovisade' },
     spottedError: { title: 'Hittade du ett fel?', body: 'Ser du något som behöver rättas till? Berätta för oss, så korrigerar vi det direkt.', cta: 'Rapportera ett fel →' },
-    partner: { title: 'Bli partner med oss', body: 'Annonsera eller samarbeta över 25+ Lappland-sajter.', cta: 'Kontakta oss →' },
+    partner: { title: 'Bli partner med oss', body: 'Annonsera eller samarbeta på över 25 sajter om Lappland.', cta: 'Kontakta oss →' },
     press: { title: 'Press & media', body: 'Redaktionella samarbeten och pressmaterial.', cta: 'Presskontakt →' },
     affiliate: 'Denna webbplats innehåller affiliate-länkar. Om du bokar via dessa länkar kan LaplandVibes få en provision utan extra kostnad för dig.',
     legal: { privacy: 'Integritetspolicy', cookie: 'Cookiepolicy', terms: 'Användarvillkor', contact: 'Kontakt' },
@@ -1131,8 +1134,8 @@ function ContactModal({ kind, title, c, lang, onClose }: { kind: ContactKind; ti
     }
   }
 
-  const inputStyle: React.CSSProperties = { width: '100%', padding: '10px 12px', borderRadius: 8, border: '1.5px solid rgba(0,47,108,0.25)', fontSize: 14, color: '#1f2937', background: '#fff', outline: 'none' };
-  const labelStyle: React.CSSProperties = { fontSize: 12, fontWeight: 600, color: BLUE, marginBottom: 4, display: 'block' };
+  const inputStyle: React.CSSProperties = { width: '100%', padding: '10px 14px', borderRadius: 12, border: '1.5px solid #64748B', fontSize: 16, color: '#0F172A', background: '#fff' };
+  const labelStyle: React.CSSProperties = { fontSize: 15, fontWeight: 700, marginBottom: 4, display: 'block' };
 
   return (
     <div
@@ -1141,7 +1144,6 @@ function ContactModal({ kind, title, c, lang, onClose }: { kind: ContactKind; ti
       style={{ position: 'fixed', inset: 0, zIndex: 9999, background: 'rgba(15,23,42,0.7)', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: 16, backdropFilter: 'blur(2px)' }}
     >
       <div style={{ background: WHITE, borderRadius: 16, width: '100%', maxWidth: 460, maxHeight: '90vh', overflowY: 'auto', boxShadow: '0 20px 60px rgba(0,0,0,0.35)', position: 'relative' }}>
-        <div style={{ height: 4, width: '100%', background: 'linear-gradient(90deg, #EC4899, #f472b6)' }} />
         <button
           onClick={onClose} aria-label={c.close}
           /* 44x44 hit area (WCAG 2.5.5). top/right pulled 12→6 so the 20px glyph
@@ -1153,13 +1155,13 @@ function ContactModal({ kind, title, c, lang, onClose }: { kind: ContactKind; ti
         <div style={{ padding: '24px 24px 28px' }}>
           {status === 'success' ? (
             <div style={{ textAlign: 'center', padding: '16px 0' }}>
-              <p className="font-heading" style={{ fontSize: 24, color: BLUE, marginBottom: 10, letterSpacing: '0.02em' }}>{c.successTitle}</p>
-              <p style={{ fontSize: 15, color: '#374151', lineHeight: 1.6, marginBottom: 22 }}>{c.successBody}</p>
+              <p className="lvy-ots" style={{ fontSize: 24, marginBottom: 10 }}>{c.successTitle}</p>
+              <p style={{ marginBottom: 22 }}>{c.successBody}</p>
               <button onClick={onClose} style={{ background: PINK_FILL, color: '#fff', border: 'none', borderRadius: 999, padding: '11px 26px', fontSize: 14, fontWeight: 600, cursor: 'pointer' }}>{c.close}</button>
             </div>
           ) : (
             <form onSubmit={submit} noValidate>
-              <p className="font-heading" style={{ fontSize: 22, color: BLUE, marginBottom: 18, letterSpacing: '0.02em', paddingRight: 24 }}>{title}</p>
+              <p className="lvy-ots" style={{ fontSize: 24, marginBottom: 18, paddingRight: 24 }}>{title}</p>
               <div style={{ marginBottom: 12 }}>
                 <label style={labelStyle} htmlFor="cf-name">{c.name}</label>
                 <input id="cf-name" type="text" value={name} onFocus={trackStart} onChange={(e) => setName(e.target.value)} style={inputStyle} autoComplete="name" required />
@@ -1237,6 +1239,29 @@ function policyNoticeText(lang: string): string | null {
   } catch { /* Intl puuttuu: ISO-päivä */ }
   return tmpl.replace('{{date}}', date);
 }
+
+/**
+ * Sovelluksen etusivun kuvakaappaus (appPromo/shots/now-*) on sovellusmainoksessa ja verkostovalikossa joka sivulla. Siinä näkyy
+ * viisi valokuvaa, joiden lisenssi vaatii tekijän nimen. Nimet ovat tässä luettelossa, eivät kuvan päällä (SAANNOT.md kohta 15).
+ * Lähde: sovelluksen "Kuvien tekijät" -luettelo 18.12.2026. Päivitä, kun now-kuvat kaapataan uudelleen (scripts/app_promo_shots.mjs).
+ */
+const SOVELLUSKUVAN_TEKIJAT: { nimi: string; href: string }[] = [
+  { nimi: 'Moskenes (CC BY-SA 4.0)', href: 'https://commons.wikimedia.org/wiki/File:Santa_Claus_Village_11.jpg' },
+  { nimi: 'Thomas Hubauer (CC BY 2.0)', href: 'https://www.flickr.com/photos/drth80/11480214216/' },
+  { nimi: 'Rovaniemen taidemuseo / Arto Liiti (CC BY-SA 3.0)', href: 'https://commons.wikimedia.org/wiki/File:Korundin_sali_1.jpg' },
+  { nimi: 'Timo Newton-Syms (CC BY-SA 2.0)', href: 'https://commons.wikimedia.org/wiki/File:Night_Ski_(31267990703).jpg' },
+  { nimi: 'Stefan Rimaila (CC BY 3.0)', href: 'https://commons.wikimedia.org/wiki/File:Polar_Night_(94208663).jpeg' },
+];
+const SOVELLUSKUVAN_OTSIKKO = {
+  en: 'Photos in the app screenshot', fi: 'Sovelluskuvan valokuvat', sv: 'Fotona i appbilden', de: 'Fotos im App-Screenshot', fr: 'Photos de la capture d’écran de l’application', it: 'Foto nella schermata dell’app',
+  es: 'Fotos de la imagen de la aplicación', pt: 'Fotos na imagem do aplicativo', nl: 'Foto’s in de app-afbeelding', ja: 'アプリ画像内の写真', ko: '앱 이미지 속 사진', zh: '应用图片中的照片',
+};
+
+/** Sivuston omien linkkien otsikko. Sama sanasto kuin ADVERTISE_HERE. */
+const TALLA_SIVUSTOLLA = {
+  en: 'On this site', fi: 'Tällä sivustolla', sv: 'På den här webbplatsen', de: 'Auf dieser Website', fr: 'Sur ce site', it: 'Su questo sito',
+  es: 'En este sitio web', pt: 'Neste site', nl: 'Op deze website', ja: 'このサイトの内容', ko: '이 사이트 둘러보기', zh: '本站内容',
+};
 
 export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPillarClick, editorialNote, extraLegalLinks = [], legalPaths, dict, websiteByHref = 'https://yrityspaketit.fi' }: SharedFooterProps) {
   const d = mergeDict(dict);
@@ -1468,484 +1493,194 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
     };
   }, []);
 
+  const tabletti = useMedia('(min-width: 768px)');
+  const [auki, setAuki] = useState<string | null>(null);
+  const siteSlug = typeof window === 'undefined' ? 'laplandvibes' : siteSlugFromHost(window.location.hostname);
+  // Hubissa linkit ovat matkaopas, muilla sivuston omat sivut (laplandworkissa "Etsi töitä", laplandgiftsissä "Kategoriat").
+  const omatOtsikko = siteSlug === 'laplandvibes' || pillarLinks === defaultPillarLinks ? d.travelGuideKicker : TALLA_SIVUSTOLLA[normalizeAdLocale(lang)];
+  const cta = (t: string) => t.replace(/\s*[→›»➔]\s*$/, '');
+  /** Puhelimella otsikko on nappi, joka avaa luettelon; tabletista ylöspäin kaikki on auki. Linkit ovat aina sivulla. */
+  const otsikko = (avain: string, teksti: string) => (
+    <h3>
+      {tabletti ? teksti : (
+        <button type="button" className="lvy-avaa" aria-expanded={auki === avain} aria-controls={`lvy-ala-${avain}`} onClick={() => setAuki(auki === avain ? null : avain)}>
+          {teksti}
+          <ChevronDown aria-hidden="true" />
+        </button>
+      )}
+    </h3>
+  );
+  const kiinni = (avain: string) => !tabletti && auki !== avain;
+
   // data-fv: footer build version. Bump when a footer fix must bypass a stale
   // Cloudflare edge-cached chunk that rebuilt to the same hashed name.
   return (
-    <footer data-fv="20260830">
+    <footer data-fv="20261218" className="lvy">
 
-      {/* Soft transition from page content above into the blue band below */}
-      <div
-        aria-hidden="true"
-        style={{ height: '48px', background: `linear-gradient(to bottom, transparent, ${BLUE})` }}
-      />
-
-      {/* ═══ BAND A: BLUE, Network badge, Logo + socials, full site network ═══ */}
-      <div style={{ background: BLUE }}>
-        <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-12 py-8 sm:py-10">
-
-          {/* Finnish Lapland Network badge */}
-          <div className="flex items-center gap-3 mb-6 sm:mb-7">
-            <div className="flex-1 h-px" style={{ background: 'rgba(248,250,252,0.25)' }} />
-            <div
-              /* text-[12px] not text-xs: text-xs also sets line-height, which
-                 measurably changed this badge on DESKTOP (28px -> 26.3px tall).
-                 An arbitrary size sets font-size only, so sm:text-xs still owns
-                 desktop exactly as before. Same reason for every sm: pair below. */
-              className="flex items-center gap-2 px-3 py-1.5 rounded-full text-[12px] sm:text-xs font-normal tracking-wide"
-              style={{ background: 'rgba(248,250,252,0.08)', border: '1px solid rgba(248,250,252,0.3)', color: WHITE }}
-            >
-              <div
-                className="relative flex-shrink-0 overflow-hidden"
-                style={{ width: 20, height: 13, borderRadius: 2, background: WHITE, border: '1px solid rgba(0,47,108,0.5)' }}
-              >
-                <div className="absolute left-0 right-0" style={{ top: 4, height: 4, background: BLUE }} />
-                <div className="absolute top-0 bottom-0" style={{ left: 5, width: 4, background: BLUE }} />
-              </div>
-              {d.networkBadge}
+      {/* Suomen sininen kaista: merkki, somenapit, sovellus ja verkoston sivustot ryhmittäin */}
+      <div className="lvy-ala-sini">
+        <div className="lvy-ala-sisus">
+          <div className="lvy-ala-alku">
+            <div>
+              <img src="/lv-footer-logo.webp" alt="#LaplandVibes" width={1392} height={182} loading="lazy" decoding="async" />
+              <p>{d.tagline}</p>
             </div>
-            <div className="flex-1 h-px" style={{ background: 'rgba(248,250,252,0.25)' }} />
-          </div>
-
-          {/* Logo + somenapit SAMALLA rivillä, iskulause ja sovellusnappi niiden alla (Vesa 16.11.2026: "miksi
-              footerin logo ja sosiaalisen median linkit ei ole samalla rivillä"). Ennen napit keskitettiin koko
-              vasemman lohkon (logo + iskulause + nappi) korkeuteen, joten ne osuivat iskulauseen kohdalle.
-              Ruudukko: tabletista ylöspäin rivi 1 = logo | napit, rivi 2 = iskulause, rivi 3 = sovellusnappi.
-              Puhelimella järjestys on DOM-järjestys: logo, iskulause, sovellusnappi, napit. */}
-          <div className="grid grid-cols-1 md:grid-cols-[1fr_auto] md:items-center gap-x-8 mb-7 sm:mb-8">
-              {/* Koko 16.11.2026 (Vesa: "miten footerin logo on noin iso että hajottaa muut osiot").
-                  15.11. vaihdettu virallinen tekstilogo (1392 × 182) on tiukemmin rajattu ja paksumpi kuin
-                  edeltäjänsä, joten vanhalla korkeudella (56 px) se oli 428 px leveä: 51 % tabletin
-                  näytöstä, ja kuusi somenappia rivittyi kahdelle riville sen vieressä. Korkeus 28/32/36 px
-                  = leveys 214/245/275 px. width/height varaavat tilan ennen kuvan latautumista. */}
-              <img
-                src="/lv-footer-logo.webp"
-                alt="#LaplandVibes"
-                width={1392}
-                height={182}
-                className="h-7 sm:h-8 md:h-9 w-auto max-w-full justify-self-start md:col-start-1 md:row-start-1"
-                loading="lazy"
-                decoding="async"
-              />
-              <p
-                className="text-[13px] sm:text-sm font-normal mt-2 tracking-wide md:col-span-2 md:row-start-2"
-                style={{ color: 'rgba(248,250,252,0.75)' }}
-              >
-                {d.tagline}
-              </p>
-              {/* App CTA — the network's only owned channel into the mobile app.
-                  Pink pill, phone glyph, deep-links to app.laplandvibes.com. */}
-              <a
-                href="https://app.laplandvibes.com"
-                target="_blank"
-                rel="noopener"
-                data-umami-event="app_cta"
-                data-umami-event-surface="footer"
-                className="inline-flex items-center gap-1.5 mt-3 px-3.5 py-2 rounded-full text-[13px] font-semibold transition-colors duration-200 min-h-[44px] lg:min-h-0 justify-self-start md:col-start-1 md:row-start-3"
-                // #FFFFFF, ei #F9FAFB: lumenvalkoinen jaa 4,40:1 -- juuri alle rajan.
-                style={{ background: PINK_FILL, color: '#FFFFFF' }}
-                onMouseEnter={e => { (e.currentTarget as HTMLElement).style.background = PINK_FILL_HOVER; }}
-                onMouseLeave={e => { (e.currentTarget as HTMLElement).style.background = PINK_FILL; }}
-              >
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12" y2="18"/></svg>
-                {d.getApp}
-              </a>
-
-            {/* gap-2 puhelimella: kuusi 44 px:n nappia + 10 px välit = 314 px ei mahtunut 360 px:n
-                puhelimen 312 px:iin ja X putosi yksin toiselle riville. md+ ei rivity koskaan. */}
-            <div className="flex items-center gap-2 sm:gap-3 flex-wrap md:flex-nowrap mt-6 md:mt-0 md:col-start-2 md:row-start-1 md:justify-self-end">
-              {socials.map((s) => (
-                <a
-                  key={s.label}
-                  href={s.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={s.label}
-                  className="w-11 h-11 lg:w-10 lg:h-10 flex items-center justify-center overflow-hidden rounded-full transition-transform duration-200 hover:scale-110 focus-visible:scale-110 motion-reduce:transition-none motion-reduce:hover:scale-100"
-                  style={{ background: s.bg, border: '1px solid rgba(248,250,252,0.4)', color: s.fg }}
-                >
-                  {s.icon}
+            <div className="lvy-ala-some">
+              {socials.map((so) => (
+                <a key={so.label} href={so.href} target="_blank" rel="noopener noreferrer" aria-label={so.label} className={so.label.startsWith('Pinterest') ? 'lvy-koko' : undefined} style={{ background: so.bg, color: so.fg }}>
+                  {so.icon}
                 </a>
               ))}
             </div>
+            <a href="https://app.laplandvibes.com" target="_blank" rel="noopener" data-umami-event="app_cta" data-umami-event-surface="footer" className="lvy-nappi lvy-ala-appi">
+              {d.getApp}
+            </a>
           </div>
 
-          {/* Site network grid, 5 columns from tablet (md) up. 16.10.2026: below lg it was 3 columns, so the fifth
-              group fell to a second row next to an empty slot and the footer was 2 409 px tall on a tablet
-              (1 554 px at 1024 px). At 768 px five columns with a 20 px gap leave ~128 px each: long names wrap
-              to two lines, nothing overflows (measured de, the longest). */}
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-x-6 gap-y-7 sm:gap-x-10 md:gap-x-5 lg:gap-x-10 sm:gap-y-8">
-            {siteGroups.map((group) => (
-              <div key={group.title}>
-                <h3
-                  className="text-[12px] sm:text-[10px] font-semibold mb-4 sm:mb-5 pb-2.5 sm:pb-3 uppercase tracking-[0.12em] sm:tracking-[0.2em] border-b"
-                  style={{ color: WHITE, borderColor: 'rgba(248,250,252,0.25)' }}
-                >
-                  {group.title}
-                </h3>
-                <ul className="space-y-0 lg:space-y-3.5">
+          <ul className="lvy-ala-ryhmat" aria-label={d.networkBadge}>
+            {siteGroups.map((group, i) => (
+              <li key={group.title}>
+                {otsikko(`r${i}`, group.title)}
+                <ul id={`lvy-ala-r${i}`} hidden={kiinni(`r${i}`)}>
                   {group.links.map((link) => (
-                    <li key={link.name}>
-                      {/* 🔴 EI noreferreria (Vesa 2026-08-10). Nama ovat verkoston OMIA
-                          sivustoja. noreferrer riisuu Referer-otsakkeen, jolloin 29
-                          sivuston keskinainen liikenne nakyy jokaisen GA4:ssa "direct"ina
-                          eika "referral"ina — emme nae oman verkostomme sisaista
-                          virtausta lainkaan. noopener sailyy (turvahyoty); noreferrer ei
-                          anna mitaan lisaa omille domaineille. */}
-                      <a
-                        href={localeHref(link.url, localePrefix)}
-                        target="_blank"
-                        rel="noopener"
-                        /* min-w matters as much as min-h here: the link is
-                           inline-flex, so its hit box is exactly as wide as the
-                           label — and short locale labels ("Offres", "Erbjudanden")
-                           came out 37px wide. lg: restores the plain inline box.
-
-                           🔴🔴 lg:, EI sm: (mitattu 14.9.2026). Jokainen taman tiedoston
-                           kosketuskohde oli 44 px puhelimessa ja kutistui `sm:`-kohdassa
-                           — mutta sm: on 640 px, eli TABLETTI on yha sormikayttoinen.
-                           768 px:lla nama rivit olivat 18 px, some-ikonit 40 px,
-                           pillerit 38 px ja "Lataa sovellus" 36 px. Hiiri alkaa vasta
-                           lg:sta (1024 px), joten kosketuskoon saa purkaa vasta siina.
-                           Verkoston saanto: mittaa 360/390/412/768/1280, kosketus <1024. */
-                        /* 16.11.2026: items-start + py-3, ei items-center. Keskitettynä yksirivinen linkki alkoi 13 px ja
-                           kaksirivinen 4 px laatikkonsa yläreunasta: palstojen ensimmäiset rivit olivat tabletilla ja
-                           puhelimella 9 px eri tasolla ja rivivälit vaihtelivat (mitattu 820 ja 375 px). Nyt teksti alkaa
-                           aina 12 px laatikon yläreunasta ja tekstien väli on sama; kosketuskorkeus yhä vähintään 44 px. */
-                        className="text-[13px] sm:text-sm font-normal leading-snug transition-colors duration-200 inline-flex items-start py-3 min-h-[44px] min-w-[44px] lg:inline lg:py-0 lg:min-h-0 lg:min-w-0"
-                        style={{ color: 'rgba(248,250,252,0.85)' }}
-                        onMouseEnter={e => ((e.currentTarget as HTMLElement).style.color = '#EC4899')}
-                        onMouseLeave={e => ((e.currentTarget as HTMLElement).style.color = 'rgba(248,250,252,0.85)')}
-                      >
-                        {link.name}
-                      </a>
+                    <li key={link.url}>
+                      {/* 🔴 EI noreferreria (Vesa 2026-08-10). Nämä ovat verkoston OMIA sivustoja. noreferrer riisuu
+                          Referer-otsakkeen, jolloin sivustojen keskinäinen liikenne näkyy GA4:ssä "direct"inä eikä
+                          "referral"ina. noopener säilyy. */}
+                      <a href={localeHref(link.url, localePrefix)} target="_blank" rel="noopener">{sido(link.name)}</a>
                     </li>
                   ))}
                 </ul>
-              </div>
+              </li>
             ))}
-          </div>
+          </ul>
         </div>
       </div>
 
-      {/* ═══ BAND B: WHITE, Pillar pills, About, contact CTAs, copyright + legal ═══ */}
-      <div style={{ background: WHITE }}>
-        <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-12 py-10">
-
-          {/* Travel Guide pillar pills */}
-          <div className="mb-8">
-            <p
-              className="text-[12px] sm:text-[10px] font-normal uppercase tracking-[0.15em] sm:tracking-[0.25em] mb-4 sm:mb-5"
-              style={{ color: BLUE }}
-            >
-              {d.travelGuideKicker}
-            </p>
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:flex lg:flex-wrap gap-2 sm:gap-2.5">
-              {pillarLinks.map((link) => {
-                const isExternal = /^https?:\/\//.test(link.href);
-                // Lokalisoitu label dictista; hubin propilla tulevat linkit (ei keytä)
-                // kantavat oman valmiiksi lokalisoidun nimensä.
-                const label = link.key ? (d.pillars[link.key] ?? link.name) : link.name;
-                // Alle lg:n pillerit ovat 2/3-sarakkeinen ruudukko, joten pitkä nimi rivittyy
-                // pillerin sisään. nowrap valutti sen naapuripillerin päälle: mitattu 23.9.2026
-                // 163 kertaa 28 sivustolla (12 kieltä, 320–1023 px). Korea katkeaa vain
-                // välilyönnistä (keep-all), ei kesken sanan. lg: palauttaa yhden rivin.
-                const pillClassName = "text-[13px] sm:text-sm font-semibold px-3 sm:px-4 py-2.5 sm:py-2 rounded-full transition-all duration-200 hover:scale-105 whitespace-normal text-center [text-wrap:balance] [&:lang(ko)]:break-keep lg:whitespace-nowrap inline-flex items-center justify-center min-h-[44px] min-w-[44px] lg:min-h-0 lg:min-w-0 shadow-sm";
-                // 13px white text = normal text, so the 4.5:1 bar applies and
-                // brand pink #EC4899 (3.53:1) fails — same measurement as the
-                // 2026-08-02 batch, which missed this one row. Rest on
-                // PINK_FILL, hover darkens one more step.
-                const pillStyle = { background: PINK_FILL, border: `1.5px solid ${PINK_FILL}`, color: '#FFFFFF' };
-                const onEnter = (e: React.MouseEvent<HTMLElement>) => {
-                  (e.currentTarget as HTMLElement).style.background = PINK_FILL_HOVER;
-                  (e.currentTarget as HTMLElement).style.borderColor = PINK_FILL_HOVER;
-                };
-                const onLeave = (e: React.MouseEvent<HTMLElement>) => {
-                  (e.currentTarget as HTMLElement).style.background = PINK_FILL;
-                  (e.currentTarget as HTMLElement).style.borderColor = PINK_FILL;
-                };
-                if (isExternal) {
+      {/* Vaalea kaista: sivuston omat sivut, yhteydenotot, verkosto ja lakitiedot */}
+      <div className="lvy-ala-valo">
+        <div className="lvy-ala-sisus">
+          <div className="lvy-ala-palstat">
+            <nav aria-label={omatOtsikko}>
+              <h3>{omatOtsikko}</h3>
+              <ul className="lvy-ala-oma">
+                {pillarLinks.map((link) => {
+                  // Lokalisoitu nimi dictistä; hubin propilla tulevat linkit (ei keytä) kantavat oman valmiiksi lokalisoidun nimensä.
+                  const label = sido(link.key ? (d.pillars[link.key] ?? link.name) : link.name);
+                  const to = localeHref(link.href, localePrefix);
                   return (
-                    <a
-                      key={link.href}
-                      href={localeHref(link.href, localePrefix)}
-                      target="_blank"
-                      rel="noopener"
-                      onClick={() => onPillarClick?.(link.name)}
-                      className={pillClassName}
-                      style={pillStyle}
-                      onMouseEnter={onEnter}
-                      onMouseLeave={onLeave}
-                    >
-                      {label}
-                    </a>
+                    <li key={link.href}>
+                      {/^https?:\/\//.test(link.href)
+                        ? <a href={to} target="_blank" rel="noopener" onClick={() => onPillarClick?.(link.name)}>{label}</a>
+                        : <Link to={to} onClick={() => onPillarClick?.(link.name)}>{label}</Link>}
+                    </li>
                   );
-                }
-                return (
-                  <Link
-                    key={link.href}
-                    to={localeHref(link.href, localePrefix)}
-                    onClick={() => onPillarClick?.(link.name)}
-                    className={pillClassName}
-                    style={pillStyle}
-                    onMouseEnter={onEnter}
-                    onMouseLeave={onLeave}
-                  >
-                    {label}
-                  </Link>
-                );
-              })}
+                })}
+              </ul>
+            </nav>
+
+            <ul className="lvy-ala-rivit">
+              {/* Yrittäjän reitti mainospaikkoihin: tämän sivuston paikat ja hinnat. Korvaa sivulla olleen vapaan paikan laatan. */}
+              <li>
+                <a
+                  href={mediaSiteUrl(siteSlug, lang)}
+                  target="_blank"
+                  rel="noopener"
+                  data-umami-event="advertise_here"
+                  data-umami-event-surface="footer"
+                  onClick={() => fireAdvertiseHereClick(siteSlug, 'footer')}
+                >
+                  <span><b>{ADVERTISE_HERE[normalizeAdLocale(lang)]}</b></span>
+                  <ChevronRight aria-hidden="true" />
+                </a>
+              </li>
+              <li>
+                <button type="button" onClick={() => setContactKind('partner')} aria-label={`${d.partner.title}, ${cta(d.partner.cta)}`}>
+                  <span><b>{d.partner.title}</b><span>{d.partner.body}</span></span>
+                  <ChevronRight aria-hidden="true" />
+                </button>
+              </li>
+              {/* 🔴 Lehdistörivi vie lehdistösivulle, ei yhteydenottolomakkeeseen (2026-08-11): toimittaja haluaa ensin tietää
+                  keitä olemme. URL on absoluuttinen, koska /press on vain hubissa. Kauttaviiva ja kielietuliite: hubin
+                  `/xx/press/` on olemassa kaikilla 11 kielellä. */}
+              <li>
+                <a href={localeHref('https://laplandvibes.com/press/', localePrefix)}>
+                  <span><b>{d.press.title}</b><span>{d.press.body}</span></span>
+                  <ChevronRight aria-hidden="true" />
+                </a>
+              </li>
+              <li>
+                <button type="button" onClick={() => setContactKind('error')} aria-label={`${d.spottedError.title} ${cta(d.spottedError.cta)}`}>
+                  <span><b>{d.spottedError.title}</b><span>{d.spottedError.body}</span></span>
+                  <ChevronRight aria-hidden="true" />
+                </button>
+              </li>
+            </ul>
+
+            <div className="lvy-ala-tieto">
+              {otsikko('tieto', d.about.eyebrow)}
+              <div id="lvy-ala-tieto" hidden={kiinni('tieto')}>
+                <p>{d.about.body}</p>
+                <ul>
+                  {d.about.badge.split(/\s*·\s*/).map((osa) => (
+                    <li key={osa}><span>{osa}</span></li>
+                  ))}
+                </ul>
+                <p className="lvy-ala-kuvat">
+                  <b>{SOVELLUSKUVAN_OTSIKKO[normalizeAdLocale(lang)]}</b>
+                  {SOVELLUSKUVAN_TEKIJAT.map((t) => <a key={t.href} href={t.href} target="_blank" rel="noopener nofollow">{t.nimi}</a>)}
+                </p>
+              </div>
             </div>
           </div>
 
-          {/* About the network */}
-          <div className="mb-8 max-w-[65ch]">
-            <p
-              className="text-[12px] sm:text-[10px] font-normal uppercase tracking-[0.15em] sm:tracking-[0.25em] mb-5 pb-3 border-b"
-              style={{ color: BLUE, borderColor: 'rgba(0,47,108,0.2)' }}
-            >
-              {d.about.eyebrow}
-            </p>
-            <p className="text-sm font-normal leading-relaxed mb-5" style={{ color: '#374151' }}>
-              {d.about.body}
-            </p>
-            <div
-              className="inline-flex items-center gap-2 text-xs font-normal px-3 py-1.5 rounded-full"
-              style={{ background: 'rgba(16,185,129,0.10)', border: '1px solid rgba(16,185,129,0.25)', color: '#047857' }}
-            >
-              <span className="w-1.5 h-1.5 rounded-full shrink-0" style={{ background: '#10b981' }} />
-              <Erotinrivi as="span" className="min-w-0" osat={erotinOsat(d.about.badge)} />
-            </div>
-          </div>
-
-          {/* 🔴 Kortit KOKO KONTIN levyisenä 3-sarakerivinä lg+:ssa (2026-08-30,
-              korvaa 13.8. pinoamispäätöksen). 13.8. kielsi `sm:grid-cols-3`:n
-              koska kortit asuivat silloin 5-sarakkeisen ruudukon
-              `lg:col-span-3`-palstassa (618 px @ 1440 px) ja leipäteksti kutistui
-              151 px:iin. Pinoaminen korjasi luettavuuden mutta kasvatti
-              alatunnisteen 1874 px:iin 1080p:llä ja jätti about-palstan viereen
-              ~400 px tyhjää (Vesa 30.8.: "venyttää aivan turhaan"). Nyt rivi vie
-              koko max-w-6xl-kontin (928 px @ lg, 1056 px @ ≥1280): kortin
-              leipäteksti ~250–300 px ≈ 45–55 merkkiä rivillä — luettava. Mitattu
-              30.8.: footer 1874 → ~1460 px. Älä siirrä tätä riviä takaisin
-              kapeampaan palstaan äläkä pinoa lg+:ssa. `@container` on painikkeen
-              leveyttä varten: Tailwind v3:lla (laplandvisit) `@md` ei käänny →
-              nappi jää `w-full` — turvallinen fallback; `lg:grid-cols-3` kääntyy
-              myös v3:lla. */}
-          {/* 16.10.2026: three across from md (768 px), not lg. Stacked full-width on a tablet each card was
-              ~200 px tall with three lines of text in a 720 px box (Vesa flagged the tablet footer 16.10.2026).
-              At 768 px a card is ~229 px wide, ~28 characters a line: readable. */}
-          <div className="@container grid grid-cols-1 md:grid-cols-3 gap-4 mb-9">
-
-              {/* Spotted an Error */}
-              <div
-                className="rounded-xl flex flex-col transition-all duration-200 overflow-hidden"
-                style={{ background: WHITE, border: `2px solid ${BLUE}` }}
-                onMouseEnter={e => ((e.currentTarget as HTMLElement).style.borderColor = '#EC4899')}
-                onMouseLeave={e => ((e.currentTarget as HTMLElement).style.borderColor = BLUE)}
-              >
-                <div className="h-1 w-full" style={{ background: 'linear-gradient(90deg, #EC4899, #f472b6)' }} />
-                <div className="p-5 flex flex-col flex-1">
-                  <AlertCircle className="w-5 h-5 mb-3 shrink-0" style={{ color: '#EC4899' }} />
-                  <p className="font-heading text-lg mb-2 tracking-wide" style={{ color: BLUE }}>{d.spottedError.title}</p>
-                  <p className="text-sm font-normal leading-relaxed mb-5 flex-1" style={{ color: '#374151' }}>
-                    {d.spottedError.body}
-                  </p>
-                  <button
-                    type="button"
-                    onClick={() => setContactKind('error')}
-                    className="inline-flex items-center justify-center w-full @md:w-auto @md:self-start px-3 @md:px-6 py-2.5 rounded-full text-xs font-semibold transition-all duration-200 min-h-[44px] shadow-sm cursor-pointer whitespace-nowrap"
-                    style={{ background: PINK_FILL, border: `2px solid ${PINK_FILL}`, color: '#FFFFFF' }}
-                    onMouseEnter={e => { (e.currentTarget as HTMLElement).style.background = PINK_FILL_HOVER; (e.currentTarget as HTMLElement).style.borderColor = PINK_FILL_HOVER; }}
-                    onMouseLeave={e => { (e.currentTarget as HTMLElement).style.background = PINK_FILL; (e.currentTarget as HTMLElement).style.borderColor = PINK_FILL; }}
-                  >
-                    {d.spottedError.cta.replace(/\s*[→›»➔]\s*$/, '')}
-                  </button>
-                </div>
-              </div>
-
-              {/* Partner With Us */}
-              <div
-                className="rounded-xl flex flex-col transition-all duration-200 overflow-hidden"
-                style={{ background: WHITE, border: `2px solid ${BLUE}` }}
-                onMouseEnter={e => ((e.currentTarget as HTMLElement).style.borderColor = '#EC4899')}
-                onMouseLeave={e => ((e.currentTarget as HTMLElement).style.borderColor = BLUE)}
-              >
-                <div className="h-1 w-full" style={{ background: 'linear-gradient(90deg, #EC4899, #f472b6)' }} />
-                <div className="p-5 flex flex-col flex-1">
-                  <Briefcase className="w-5 h-5 mb-3 shrink-0" style={{ color: '#EC4899' }} />
-                  <p className="font-heading text-lg mb-2 tracking-wide" style={{ color: BLUE }}>{d.partner.title}</p>
-                  <p className="text-sm font-normal leading-relaxed mb-5 flex-1" style={{ color: '#374151' }}>
-                    {d.partner.body}
-                  </p>
-                  <button
-                    type="button"
-                    onClick={() => setContactKind('partner')}
-                    className="inline-flex items-center justify-center w-full @md:w-auto @md:self-start px-3 @md:px-6 py-2.5 rounded-full text-xs font-semibold transition-all duration-200 min-h-[44px] shadow-sm cursor-pointer whitespace-nowrap"
-                    style={{ background: PINK_FILL, border: `2px solid ${PINK_FILL}`, color: '#FFFFFF' }}
-                    onMouseEnter={e => { (e.currentTarget as HTMLElement).style.background = PINK_FILL_HOVER; (e.currentTarget as HTMLElement).style.borderColor = PINK_FILL_HOVER; }}
-                    onMouseLeave={e => { (e.currentTarget as HTMLElement).style.background = PINK_FILL; (e.currentTarget as HTMLElement).style.borderColor = PINK_FILL; }}
-                  >
-                    {d.partner.cta.replace(/\s*[→›»➔]\s*$/, '')}
-                  </button>
-                </div>
-              </div>
-
-              {/* Press & Media */}
-              <div
-                className="rounded-xl flex flex-col transition-all duration-200 overflow-hidden"
-                style={{ background: WHITE, border: `2px solid ${BLUE}` }}
-                onMouseEnter={e => ((e.currentTarget as HTMLElement).style.borderColor = '#EC4899')}
-                onMouseLeave={e => ((e.currentTarget as HTMLElement).style.borderColor = BLUE)}
-              >
-                <div className="h-1 w-full" style={{ background: 'linear-gradient(90deg, #EC4899, #f472b6)' }} />
-                <div className="p-5 flex flex-col flex-1">
-                  <Newspaper className="w-5 h-5 mb-3 shrink-0" style={{ color: '#EC4899' }} />
-                  <p className="font-heading text-lg mb-2 tracking-wide" style={{ color: BLUE }}>{d.press.title}</p>
-                  <p className="text-sm font-normal leading-relaxed mb-5 flex-1" style={{ color: '#374151' }}>
-                    {d.press.body}
-                  </p>
-                  {/* 🔴 Lehdistökortti vie lehdistösivulle, ei yhteydenottolomakkeeseen
-                      (2026-08-11). Toimittaja haluaa ensin tietää keitä olemme; lomake on
-                      väärä ensimmäinen askel ja mediapaketti oli sen takana näkymättömissä.
-                      URL on ABSOLUUTTINEN, koska /press on vain hubissa ja tämä alatunniste
-                      on byte-identtinen verkoston jokaisella sivustolla.
-                      🔴 Kauttaviiva (24.9.) ja kielietuliite (25.9.): hubin `/xx/press/`
-                      on olemassa kaikilla 11 kielellä — mitattu 11/11 ennen lokalisointia. */}
-                  <a
-                    href={localeHref('https://laplandvibes.com/press/', localePrefix)}
-                    className="inline-flex items-center justify-center w-full @md:w-auto @md:self-start px-3 @md:px-6 py-2.5 rounded-full text-xs font-semibold transition-all duration-200 min-h-[44px] shadow-sm cursor-pointer whitespace-nowrap no-underline"
-                    style={{ background: PINK_FILL, border: `2px solid ${PINK_FILL}`, color: '#FFFFFF' }}
-                    onMouseEnter={e => { (e.currentTarget as HTMLElement).style.background = PINK_FILL_HOVER; (e.currentTarget as HTMLElement).style.borderColor = PINK_FILL_HOVER; }}
-                    onMouseLeave={e => { (e.currentTarget as HTMLElement).style.background = PINK_FILL; (e.currentTarget as HTMLElement).style.borderColor = PINK_FILL; }}
-                  >
-                    {d.press.cta.replace(/\s*[→›»➔]\s*$/, '')}
-                  </a>
-                </div>
-              </div>
-
-          </div>
-
-          {/* Bottom strip, affiliate disclosure + copyright + legal links */}
-          <div
-            className="pt-6 sm:pt-8 border-t flex flex-col gap-3"
-            style={{ borderColor: 'rgba(0,47,108,0.18)' }}
-          >
-            {/* 🔴 Vesa 5.9.2026 (gifts, mobiili): "footerin tekstit alhaalla on
-                ihan miten sattuu." editorialNote oli yksi keskitetty kappale,
-                jossa neljä eri asiaa oli ketjutettu " · "-erottimilla — 390 px
-                leveydellä kahdeksan riviä keskitettyä pientä tekstiä. Nyt
-                jokainen " · "-osa on oma rivinsä ja koko alaosa on tasattu
-                vasemmalle kuten muu footer. Sivuston oma teksti ei muutu. */}
+          <div className="lvy-ala-loppu">
             {editorialNote && (
-              <ul className="max-w-3xl space-y-1 text-[12px] sm:text-[11px] leading-relaxed text-left font-medium" style={{ color: BLUE }}>
-                {editorialNote.split(/\s+·\s+/).map((line) => (
-                  <li key={line}>{line}</li>
-                ))}
+              <ul>
+                {/* Sulkeissa oleva tunnus kokonaan samalle riville: "(Y-tunnus 3309136-7)" ei katkea tavuviivasta. */}
+                {editorialNote.split(/\s+·\s+/).map((line) => <li key={line}>{line.split(/(\([^()]{1,32}\))/).map((osa, i) => (i % 2 ? <span key={osa} className="lvy-ehja">{osa}</span> : osa))}</li>)}
               </ul>
             )}
-            {/* 🔴 Kumppanuusmerkintä on lakisääteinen, ja tämä on koko verkoston
-                ainoa paikka jossa se näkyy joka sivulla — footer on kopioitu
-                sellaisenaan jokaiselle sivustolle, joten yksi väri ratkaisee
-                kaikki. Alpha 0,65 antoi 4,47:1 (mitattu 17.8.), ja 11–12 px
-                teksti vaatii 4,5:1 — se jäi rikki hiuksenhienosti joka
-                sivustolla yhtä aikaa. 0,75 = 5,98:1 ja pysyy yhä selvästi
-                vaimeampana kuin yläpuolinen editorialNote. */}
-            <p className="max-w-3xl text-[12px] sm:text-[11px] leading-relaxed text-left" style={{ color: 'rgba(0,47,108,0.75)' }}>
-              <span aria-hidden="true">ⓘ </span>
-              {d.affiliate}
-            </p>
-            {/* Ilmoitus omalla rivillään, linkit Erotinrivinä: kirjoitettu " · " jäi rivin alkuun tai loppuun
-                (gate:valipiste, 12 löydöstä / 30 näkymää laplandvisit.comissa). Piste piirtyy vain linkkien ollessa samalla rivillä. */}
+            {/* 🔴 Kumppanuusmerkintä on lakisääteinen, ja tämä on verkoston ainoa paikka, jossa se näkyy joka sivulla. */}
+            <p>{d.affiliate}</p>
             {policyNotice && (
-              <div className="max-w-3xl text-[12px] sm:text-[11px] leading-relaxed text-left font-medium" style={{ color: BLUE }}>
+              <div>
                 <p>{policyNotice}</p>
                 <Erotinrivi
                   osat={[
-                    <Link to={localeHref(`${localePrefix}${legalPaths?.privacy ?? '/privacy'}/`, localePrefix)} className="underline underline-offset-2" style={{ color: BLUE }}>{d.legal.privacy}</Link>,
-                    <Link to={localeHref(`${localePrefix}${legalPaths?.cookie ?? '/cookie-policy'}/`, localePrefix)} className="underline underline-offset-2" style={{ color: BLUE }}>{d.legal.cookie}</Link>,
+                    <Link to={localeHref(`${localePrefix}${legalPaths?.privacy ?? '/privacy'}/`, localePrefix)}>{d.legal.privacy}</Link>,
+                    <Link to={localeHref(`${localePrefix}${legalPaths?.cookie ?? '/cookie-policy'}/`, localePrefix)}>{d.legal.cookie}</Link>,
                   ]}
                 />
               </div>
             )}
-
-            {/* Bottom strip: ALL legal links on one full-width centred row so
-                nothing orphans onto its own line, with © + credit centred below.
-                The earlier two-column (©-left / links-right) layout still
-                dropped the 6th link to a lonely second line on wide screens
-                (Vesa 2026-07-03); full width + centre fits all six cleanly and
-                wraps evenly if it ever needs to. */}
-            <div className="flex flex-col items-start gap-3 text-xs font-normal sm:items-center">
-              <div className="grid w-full grid-cols-2 gap-x-4 gap-y-0 sm:flex sm:w-auto sm:flex-wrap sm:justify-center sm:items-center sm:gap-x-5 sm:gap-y-1">
-                {[
-                  { to: `${localePrefix}${legalPaths?.privacy ?? '/privacy'}/`, label: d.legal.privacy },
-                  { to: `${localePrefix}${legalPaths?.cookie ?? '/cookie-policy'}/`, label: d.legal.cookie },
-                  { to: `${localePrefix}${legalPaths?.terms ?? '/terms'}/`, label: d.legal.terms },
-                  // 🔴 extraLegalLinks tulee sivustolta raakana polkuna (luxuryvillas /contact,
-                  // work /jobs/post). Sekin kuuluu lukijan kieleen; localeHref on idempotentti,
-                  // joten yllä jo etuliitetyt kolme riviä palautuvat tavulleen ennallaan.
-                  ...extraLegalLinks,
-                ].map(({ to, label }) => (
-                  <Link
-                    key={to}
-                    to={localeHref(to, localePrefix)}
-                    /* min-w as well as min-h: these are inline-flex, so a short
-                       locale label ("Tietoa") gave a 42px-wide hit box even
-                       though the height was already 44. Same trap as the
-                       ecosystem links above. */
-                    className="transition-colors duration-200 inline-flex items-center min-h-[44px] min-w-[44px] lg:min-w-0 justify-start sm:justify-center px-1"
-                    style={{ color: BLUE }}
-                    onMouseEnter={e => ((e.currentTarget as HTMLElement).style.color = '#EC4899')}
-                    onMouseLeave={e => ((e.currentTarget as HTMLElement).style.color = BLUE)}
-                  >
-                    {label}
-                  </Link>
-                ))}
-                {/* Yhteydenottonappi jätetään pois, jos sivusto tarjoaa jo saman
-                    nimisen linkin `extraLegalLinks`issä. Luxuryvillas lisää oman
-                    /contact-sivunsa ("Yhteystiedot") ja rivillä luki sen jälkeen
-                    sama sana kahdesti (auditti 4.8.) — eri kohteet, sama nimi.
-                    Sivu on lomakemodaalin superjoukko, joten se voittaa. */}
-                {!extraLegalLinks.some(
-                  (l) => l.label.trim().toLowerCase() === d.legal.contact.trim().toLowerCase(),
-                ) && (
-                  <button
-                    type="button"
-                    onClick={() => setContactKind('general')}
-                    className="transition-colors duration-200 inline-flex items-center min-h-[44px] min-w-[44px] lg:min-w-0 justify-start sm:justify-center px-1 bg-transparent border-0 cursor-pointer text-xs font-normal"
-                    style={{ color: BLUE }}
-                    onMouseEnter={e => ((e.currentTarget as HTMLElement).style.color = '#EC4899')}
-                    onMouseLeave={e => ((e.currentTarget as HTMLElement).style.color = BLUE)}
-                  >
-                    {d.legal.contact}
-                  </button>
-                )}
-              </div>
-              <div className="flex flex-col sm:flex-row items-center gap-0.5 sm:gap-3">
-                <p style={{ color: BLUE }}>
-                  {/* Some dicts ship the symbol in the string (spoke copy.ts, footerDict.ts),
-                      others don't (hub i18n JSON, hoteldeals, visit). Strip it, then emit one. */}
-                  &copy; {d.copyright.replace('{{year}}', String(new Date().getFullYear())).replace(/^\s*©\s*/, '')}
-                </p>
-                <span aria-hidden="true" className="hidden sm:inline" style={{ color: 'rgba(0,47,108,0.35)' }}>·</span>
-                {/* Sama peruste kuin ekosysteemiruudukossa: yrityspaketit.fi on Vesan
-                    oma toinen yritys, ja noreferrer estaa sita nakemasta etta liikenne
-                    tulee LV-verkostosta. `sponsored` sailyy — se on maksettu/vastavuoroinen
-                    krediitti, ei toimituksellinen linkki. */}
-                <a
-                  href={websiteByHref}
-                  target="_blank"
-                  rel="noopener sponsored"
-                  className="transition-colors duration-200 inline-flex items-center min-h-[44px] min-w-[44px] lg:min-w-0 justify-center"
-                  style={{ color: BLUE }}
-                  onMouseEnter={e => ((e.currentTarget as HTMLElement).style.color = '#EC4899')}
-                  onMouseLeave={e => ((e.currentTarget as HTMLElement).style.color = BLUE)}
-                >
-                  {d.websiteBy}
-                </a>
-              </div>
+            <ul className="lvy-ala-laki">
+              {[
+                { to: `${localePrefix}${legalPaths?.privacy ?? '/privacy'}/`, label: d.legal.privacy },
+                { to: `${localePrefix}${legalPaths?.cookie ?? '/cookie-policy'}/`, label: d.legal.cookie },
+                { to: `${localePrefix}${legalPaths?.terms ?? '/terms'}/`, label: d.legal.terms },
+                // 🔴 extraLegalLinks tulee sivustolta raakana polkuna (luxuryvillas /contact, work /jobs/post). Sekin kuuluu
+                // lukijan kieleen; localeHref on idempotentti, joten yllä jo etuliitetyt rivit palautuvat ennallaan.
+                ...extraLegalLinks,
+              ].map(({ to, label }) => (
+                <li key={to}><Link to={localeHref(to, localePrefix)}>{label}</Link></li>
+              ))}
+              {/* Yhteydenottonappi jätetään pois, jos sivusto tarjoaa jo samannimisen linkin `extraLegalLinks`issä
+                  (luxuryvillas /contact): sama sana oli rivillä kahdesti. */}
+              {!extraLegalLinks.some((l) => l.label.trim().toLowerCase() === d.legal.contact.trim().toLowerCase()) && (
+                <li><button type="button" onClick={() => setContactKind('general')}>{d.legal.contact}</button></li>
+              )}
+            </ul>
+            <div>
+              <span>
+                {/* Some dicts ship the symbol in the string (spoke copy.ts, footerDict.ts),
+                    others don't (hub i18n JSON, hoteldeals, visit). Strip it, then emit one. */}
+                &copy; {d.copyright.replace('{{year}}', String(new Date().getFullYear())).replace(/^\s*©\s*/, '')}
+              </span>
+              {/* yrityspaketit.fi on Vesan oma toinen yritys: ei noreferreria. `sponsored` säilyy, koska linkki on krediitti. */}
+              <a href={websiteByHref} target="_blank" rel="noopener sponsored">{d.websiteBy}</a>
             </div>
           </div>
-
         </div>
       </div>
 

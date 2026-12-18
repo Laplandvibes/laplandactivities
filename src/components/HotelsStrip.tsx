@@ -156,7 +156,7 @@ export default function HotelsStrip() {
                 {/* (b) tekstilohkon oma tausta (lv-scrim-text): kulkee tekstin korkeuden mukana,
                     joten kapealla kortilla, jossa teksti vie yli puolet kortista, ylärivitkin
                     ovat tummalla. Kortin korkeuteen sidottu kaista ei tee sitä. */}
-                {m.src && <PhotoCredit src={m.src} links={false} />}
+                {m.src && <PhotoCredit src={m.src} />}
                 <div className="absolute bottom-0 left-0 right-0 p-5 sm:p-6 pt-14 sm:pt-14 lv-scrim-text">
                   {/* YLARIVI = KOHTEEN NIMI, ei varauskanavan nimi.
                       🔴 Tassa luki aiemmin "TRIP.COM · Golden Crown Levin Iglut", ja samassa

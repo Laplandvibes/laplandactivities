@@ -28,6 +28,7 @@ import { isLocaleDataLoaded, loadLocaleData } from './locales/data';
 import { isGuidesLoaded, loadGuides } from './data/guideI18n';
 import LocaleAutoRedirect from './i18n/LocaleAutoRedirect';
 import { AppPromoNudge } from './components/AppPromo';
+import { PagePhotoCredits } from './components/PhotoCredit';
 import { isBookingPath } from './lib/externalBooking';
 
 function ConsumerNudges() {
@@ -303,6 +304,7 @@ export default function App() {
         </Routes>
         </Suspense>
       </MainOrDiv>
+      <PagePhotoCredits />
       <SharedFooter pillarLinks={pillarLinks} />
       </CopyGate>
       <SharedCookieBanner consentKey="laplandactivities_cookie_consent" lang={lang} />

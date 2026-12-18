@@ -21,7 +21,9 @@ a.rk-laji:hover { text-decoration: underline; text-underline-offset: 3px; }
 .rk:lang(ja) { line-break: strict; }
 .rk-kuka { margin-top: 6px !important; font-size: 15.5px; font-weight: 500; line-height: 1.35; color: #334155; }
 .rk-kuka a { display: inline-flex; align-items: center; min-height: 32px; color: #002F6C; font-weight: 600; text-decoration: underline; text-decoration-color: #9DB4D2; text-underline-offset: 4px; }
-.rk-teksti { margin-top: 6px !important; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+.rk-teksti { margin-top: 6px !important; text-wrap: pretty; }
+.rk-lisaa { display: inline-flex; align-items: center; min-height: 32px; padding: 0; border: 0; background: transparent; color: #002F6C; font: inherit; font-weight: 600; text-decoration: underline; text-decoration-color: #9DB4D2; text-underline-offset: 4px; cursor: pointer; }
+.rk-levateksti { display: none; }
 /* Kaksi tietoa on aina vierekkäin, jotta saman rivin kortit ovat keskenään samanlaisia (Hero 18.12.2026). */
 .rk-tiedot { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 14px; }
 .rk-tiedot > div:only-child { grid-column: 1 / -1; }
@@ -62,4 +64,23 @@ a.rk-laji:hover { text-decoration: underline; text-underline-offset: 3px; }
 /* Kortti ilman hintaa: nappi koko palkin leveydeltä. */
 .rk-hinta--nappi { padding-inline: 16px; }
 .rk-hinta--nappi .rk-nappi { flex: 1; }
+/* Leveä muoto (Hero 18.12.2026): yksinäinen retki täyttää rivin, eikä viereen jää tyhjää. Puhelimella kortti on samanlainen kuin muut. */
+@media (min-width: 768px) and (max-width: 1023.98px) {
+  .rk--levea-md { display: grid; grid-template-columns: minmax(0, 48fr) minmax(0, 52fr); grid-template-rows: 1fr auto; }
+  .rk--levea-md .rk-kuva { grid-row: 1 / -1; aspect-ratio: auto; min-height: 330px; }
+  .rk--levea-md .rk-kuva > img { position: absolute; inset: 0; }
+  .rk--levea-md .rk-levy { padding: 24px 26px 22px; }
+  .rk--levea-md h3 { font-size: 27px; }
+  .rk--levea-md .rk-levateksti { display: block; margin-top: 12px !important; line-height: 1.5; text-wrap: pretty; }
+  .rk--levea-md .rk-hinta { padding: 14px 18px 14px 26px; }
+}
+@media (min-width: 1024px) {
+  .rk--levea-lg { display: grid; grid-template-columns: minmax(0, 48fr) minmax(0, 52fr); grid-template-rows: 1fr auto; }
+  .rk--levea-lg .rk-kuva { grid-row: 1 / -1; aspect-ratio: auto; min-height: 330px; }
+  .rk--levea-lg .rk-kuva > img { position: absolute; inset: 0; }
+  .rk--levea-lg .rk-levy { padding: 24px 26px 22px; }
+  .rk--levea-lg h3 { font-size: 27px; }
+  .rk--levea-lg .rk-levateksti { display: block; margin-top: 12px !important; line-height: 1.5; text-wrap: pretty; }
+  .rk--levea-lg .rk-hinta { padding: 14px 18px 14px 26px; }
+}
 @media (prefers-reduced-motion: reduce) { .rk, .rk * { transition: none !important; } .rk:hover .rk-kuva > img { transform: none; } }

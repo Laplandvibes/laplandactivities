@@ -17,7 +17,7 @@ const IKONIT: Record<NonNullable<RetkiTieto['ikoni']>, ReactNode> = {
   kausi: <><rect x="4" y="5.5" width="16" height="14.5" rx="2.5" /><path d="M4 10.5h16M8.5 3v4M15.5 3v4" /></>,
 };
 
-export default function Retkikortti({ kuva, kuvanPaalla, laji, nimi, nimenKieli, kuka, teksti, tiedot = [], lisa, hinta, nappi, ...juuri }: {
+export default function Retkikortti({ kuva, kuvanPaalla, laji, nimi, nimenKieli, kuka, teksti, levea, tiedot = [], lisa, hinta, nappi, ...juuri }: {
   /** Kuvan määreet sellaisenaan (src, srcSet, sizes, alt). null: ei kuvaa, sävytetty pohja. */
   kuva: ImgHTMLAttributes<HTMLImageElement> | null;
   /** Kuvan päälle: kuvakuitti tai muu oma pieni osa. */
@@ -29,8 +29,10 @@ export default function Retkikortti({ kuva, kuvanPaalla, laji, nimi, nimenKieli,
   nimenKieli?: string;
   /** Paikka ja järjestäjä yhdellä rivillä. */
   kuka?: ReactNode;
-  /** Lyhyt kuvaus, jos kortilla on sellainen. */
+  /** Lyhyt kuvaus, jos kortilla on sellainen. Näkyy kokonaan, joten kutsuja antaa kokonaisia virkkeitä. */
   teksti?: ReactNode;
+  /** Yksinäinen kortti täyttää rivin: kuva vasemmalla, tiedot oikealla. md = 768–1023 px, lg = 1024 px ja yli. Teksti näkyy vain leveässä. */
+  levea?: { md?: boolean; lg?: boolean; teksti?: ReactNode };
   /** Enintään kaksi tietoruutua. */
   tiedot?: readonly RetkiTieto[];
   /** Lisärivi, esimerkiksi myyjätieto ja seuraava lähtö. */
@@ -40,7 +42,7 @@ export default function Retkikortti({ kuva, kuvanPaalla, laji, nimi, nimenKieli,
   nappi: ReactNode;
 } & Omit<HTMLAttributes<HTMLElement>, 'children'>) {
   return (
-    <article {...juuri} className={['rk', juuri.className].filter(Boolean).join(' ')}>
+    <article {...juuri} className={['rk', levea?.md && 'rk--levea-md', levea?.lg && 'rk--levea-lg', juuri.className].filter(Boolean).join(' ')}>
       <div className="rk-kuva">
         {kuva && <img loading="lazy" decoding="async" width={800} height={533} {...kuva} alt={kuva.alt ?? ''} />}
         {typeof laji === 'string' ? <span className="rk-laji">{laji}</span> : laji}
@@ -51,6 +53,7 @@ export default function Retkikortti({ kuva, kuvanPaalla, laji, nimi, nimenKieli,
           <h3 lang={nimenKieli}>{nimi}</h3>
           {kuka && <p className="rk-kuka">{kuka}</p>}
           {teksti && <p className="rk-teksti">{teksti}</p>}
+          {levea?.teksti && <p className="rk-levateksti" lang={nimenKieli}>{levea.teksti}</p>}
         </div>
         {tiedot.length > 0 && (
           <div className="rk-tiedot">
