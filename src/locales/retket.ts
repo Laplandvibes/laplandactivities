@@ -45,7 +45,7 @@ export const RETKET: Record<Lang, RetketCopy> = {
     emptyBody: "Local companies are adding their tours. Until then, choose a destination or a type of activity.",
     emptyLink: "Browse destinations",
     failed: "The list could not be read. Try again in a moment.",
-    allPlaces: "All of Lapland",
+    allPlaces: "Anywhere in Lapland",
     perPerson: "from {price} per person",
     perGroup: "from {price} per group",
     book: "Book",
