@@ -227,7 +227,7 @@ const KEYWORD_IMAGE: Array<{ match: RegExp; img?: string; imgs?: string[] }> = [
   { match: /\bbears?\b|wildlife/i,                                      img: local('activities/wildlife/brown-bear-summer.webp') },
   { match: /smoke sauna|savusauna/i,                                    img: local('activities/wellness/smoke-sauna-siida-inari.webp') },
   { match: /ice floating|\bfloat(ing)?\b/i,                              img: local('activities/wellness/ice-floating.webp') },
-  { match: /sauna/i,                                                    img: local('activities/wellness/sauna-interior.webp') },
+  { match: /sauna/i,                                                    img: local('activities/wellness/sauna-tornio.webp') },
   // Pilkkikortteja on kalastuskategoriassa kuusi ⇒ neljä eri kuvaa (+ kallerna, Pilkkijä, CC BY-SA 3.0).
   { match: /ice[ -]?fish/i,
         imgs: [local('activities/fishing/fishing-ice.webp'), local('activities/fishing/ice-fishing-hole.webp'), local('activities/fishing/fishing-ice-day.webp'), local('activities/fishing/ice-fishing-drill.webp')] },
@@ -374,8 +374,8 @@ const CATEGORY_HERO: Record<string, string> = {
   // LV:n OMA kuva Mustaparran saunasta (Tornio). Oma valokuva sailyy siella missa
   // se toimii, eika kesainen ulkokuva ole ruudulla tammikuussa.
   // 4.10.2026: syksyllä (syys–loka) sama saunan sisäkuva kuin talvella: vuodenajaton, ei kesän rantasaunaa lokakuussa.
-  // 18.12.2026: talvella ja syksyllä oma valoisa sauna Leviltä (20261014_181834), ennen tumma sauna.
-  wellness:         seasonal(local('activities/wellness/sauna-levi.webp'), local('activities/wellness/wilderness-sauna-morgamoja.webp'), local('activities/wellness/sauna-levi.webp')),
+  // 18.12.2026: sama Tornion sauna vaalennettuna alkuperäisestä. Levin sauna (20261014_181834) on sovelluksen Ilta-kortissa, ja yksi kuva on yhdellä sivustolla.
+  wellness:         seasonal(local('activities/wellness/sauna-tornio.webp'), local('activities/wellness/wilderness-sauna-morgamoja.webp'), local('activities/wellness/sauna-tornio.webp')),
   // 18.12.2026: oma kuva Nellimin Sámi Villagesta (20261014_113559), lupa Teija Tammiselta. 🔴 Rajaus on Teijan toive 22.10.:
   // kengät, tuolit ja kaide eivät näy. Ennen kuvassa oli esine, jota matkailija ei tunnistanut.
   culture:          local('activities/culture/sami-village-drum.webp'),
@@ -492,10 +492,9 @@ const FOCAL: Record<string, string> = {
   '/images/activities/winter/skier-powder-carve.webp': 'center 40%',
   // Mokki tayttaa kehyksen; hieman alas, jottei katto leikkaudu matalassa herossa.
   '/images/activities/wellness/wilderness-sauna-morgamoja.webp': 'center 47%',
-  '/images/activities/wellness/sauna-interior.webp': 'center 50%',
   '/images/activities/culture/sami-duodji.webp': 'center 50%',
   '/images/activities/culture/sami-village-drum.webp': '50% 15%',
-  '/images/activities/wellness/sauna-levi.webp': 'center 60%',
+  '/images/activities/wellness/sauna-tornio.webp': 'center 62%',
   '/images/activities/summer/lapland-river.webp': 'center 62%',
   '/images/activities/food/lapland-plate.webp': 'center 50%',
   '/images/activities/fishing/fishing-ice.webp': 'center 50%',
