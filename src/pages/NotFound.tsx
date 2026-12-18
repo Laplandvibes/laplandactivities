@@ -16,6 +16,8 @@ export default function NotFound() {
   return (
     <SharedNotFound
       landmark={false}
+      // Sivusto on vaalea (18.12.): tumma muunnelma piirsi himmeän valkoisen 404-numeron vaalealle pohjalle (1,02:1).
+      variant="light"
       lang={lang}
       siteName="LaplandActivities"
       homeHref={to('/')}

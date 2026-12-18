@@ -711,3 +711,7 @@ h1 > span, h2 > span, h3 > span, h4 > span, button > span, summary > span {
   .lv-navvasen .lv-wm-paikka { display: contents; }
 }
 /* LV-NAV-SANAMERKKI:loppu */
+
+/* Vaalea sivusto (18.12.): jaetun tuoterivin Mainos-merkki on src/shared-kopiossa, jota ei muokata täällä. Sen 50 % musta
+   jäi 3,9:1, joten väri nostetaan vain täällä. */
+.lv-light .text-black\/50[class*="tracking-[0.16em]"] { color: rgb(0 0 0 / 0.62); }
