@@ -40,7 +40,7 @@ const it: SectionCopy = {
           body: 'Il salmone rosa (Oncorhynchus gorbuscha) appartiene al Pacifico settentrionale. Immesso nella Russia nord-occidentale dalla fine degli anni Cinquanta, ora irrompe nel Teno, nel Näätämö e nella Norvegia settentrionale negli anni dispari, e il registro finlandese delle specie invasive (vieraslajit.fi) lo classifica come dannoso. I suoi numeri oscillano moltissimo di anno in anno, perciò ai pescatori si chiede di trattenere e segnalare ogni salmone rosa catturato anziché rilasciarlo.',
         },
         {
-          title: 'Il granchio reale: pregiato e invasivo',
+          title: 'Il granchio reale, pregiato e invasivo',
           body: 'Il granchio reale rosso è stato trasferito nel mare di Barents dal Pacifico e si è diffuso verso ovest lungo la costa del Finnmark. È abbastanza pregiato da sostenere un\'intera industria di safari, e tuttavia abbastanza invasivo da spingere la Norvegia a un sistema a due zone: un\'area di pesca regolata da quote a est e una zona libera di contenimento a ovest per rallentarne la diffusione.',
         },
         {
@@ -109,7 +109,7 @@ const it: SectionCopy = {
       body: 'Il lago Inari, il terzo più grande della Finlandia con circa 1.040 km², è il protagonista: temolo, persico e coregone a portata, più il pregiato salmerino artico (minimo di 45 cm a Inari, e cattura rara). È un\'acqua ampia ed esposta, quindi vada con un locale o una guida. Acque minori come l\'Ounasjärvi e i laghi dell\'area di Levi offrono persico, coregone e temolo con facilità. La pesca sul ghiaccio di base su tutti è gratuita; le uscite guidate si vendono ovunque. Misure minime e permessi secondo eräluvat.fi.',
     },
     tornioBox: {
-      title: 'Salmone del Tornio 2026: prima di lanciare',
+      title: 'Salmone del Tornio 2026, prima di lanciare',
       facts: [
         { value: "8 giu–15 ago", label: "Stagione del salmone 2026, apre alle 19:00" },
         { value: "1", label: "salmone ogni 24 ore" },
@@ -130,7 +130,7 @@ const it: SectionCopy = {
       ctaStay: 'Confronta gli alloggi a Pello',
     },
     iceFishing: {
-      title: 'Pesca sul ghiaccio: la via d\'ingresso facile',
+      title: 'Pesca sul ghiaccio, la via d\'ingresso facile',
       body: 'La pilkki, una corta canna e un\'esca a jig, è la pesca più adatta ai principianti in Lapponia: gratuita, senza permesso, a qualsiasi età, sui laghi ordinari nell\'ambito dei diritti generali di pesca della Finlandia (secondo eräluvat.fi). Le eccezioni sono le rapide dei fiumi da salmone, le zone vietate e certi siti speciali, oltre a tutto ciò che va oltre la singola canna (bilance, reti, palamiti) che richiede la tariffa e un permesso. Acque migliori: il lago Inari, l\'Ounasjärvi e i laghi dell\'area di Levi per persico, coregone e temolo.',
       safetyTitle: 'Sicurezza sul ghiaccio',
       safetyBody: 'Il ghiaccio del lago è inaffidabile vicino a immissari, emissari, rapide e zone di abbassamento dei bacini. Controlli lo spessore, resti lontano dall\'acqua corrente e porti una guida locale sulle grandi acque aperte come Inari. Questo è un consiglio di sicurezza, non una regola, ma i laghi non fanno sconti.',
@@ -159,11 +159,11 @@ const it: SectionCopy = {
       warnThirdParty: 'La acquisti solo nel negozio ufficiale, tenonkalaluvat.fi. Non prenoti il permesso legale tramite siti terzi: un permesso errato o non valido su un fiume di confine significa pescare illegalmente.',
     },
     norway: {
-      title: 'Di là in Norvegia: pesca in mare e granchio reale',
+      title: 'Pesca in mare e granchio reale in Norvegia',
       seaBody: 'La pesca in mare in Norvegia è gratuita per tutti, ma gli stranieri possono usare solo attrezzi tenuti in mano: canna, lenza a mano o jig; reti, nasse e palamiti sono vietati (ed è proprio per questo che non può autocatturare il granchio reale). Vendere il pescato è illegale. Il merluzzo invernale al largo del Finnmark è il richiamo, con anche l\'ippoglosso e il merluzzo carbonaro. La Norvegia pubblica le sue misure minime su lovdata.no (Høstingsforskriften §47): merluzzo 44 cm al largo a nord dei 62°N (55 cm sottocosta), eglefino 40 cm, ippoglosso 84 cm e 7,2 kg, merluzzo carbonaro 45 cm a canna. Una regola dura a parte: rilasci ogni ippoglosso oltre i 2 metri. Resti a 100 m dagli allevamenti ittici, indossi il giubbotto salvagente, e tenga presente che è richiesta una patente nautica per chiunque sia nato nel 1980 o dopo su imbarcazioni più grandi.',
-      exportTitle: 'Portare il pesce a casa: la regola di esportazione',
+      exportTitle: 'Regola di esportazione per portare il pesce a casa',
       exportBody: 'Mangiare sul posto, o una giornata di pesca gratuita, va bene. Per portare pesce oltre il confine è limitato a 15 kg a persona, due volte per anno solare nel 2026, che scendono a 10 kg dal 1º gennaio 2027, e solo se il pescato proviene da un\'impresa di pesca turistica registrata presso la Direzione della Pesca, che deve presentare segnalazioni di cattura giornaliere ed emettere il suo documento di esportazione. Età minima 12 anni; i pesci trofeo non contano ai fini del limite. Portare oltre confine un frigo di merluzzo pescato da uno scoglio qualsiasi non è consentito. Secondo fiskeridir.no e toll.no.',
-      crabTitle: 'Granchio reale: solo con un operatore autorizzato',
+      crabTitle: 'Granchio reale solo con un operatore autorizzato',
       crabBody: 'I turisti non possono catturare il granchio reale da soli: è legale unicamente tramite un operatore autorizzato che detenga una quota turistica assegnata, concentrata intorno a Kirkenes e al Varanger. L\'area regolata da quote della Norvegia si trova a est dei 26°E (grosso modo Capo Nord), dove il carapace minimo è di 13 cm e la quota turistica 2026 è di 10 tonnellate di granchi maschi; a ovest di quella linea c\'è una zona libera di contenimento. Chieda al suo operatore le regole vigenti di misura e sesso. Sono loro a detenere le condizioni del permesso. Secondo fiskeridir.no.',
       cta: 'Prenota un safari al granchio reale',
       ribLabel: 'Safari estivo in gommone RIB',
@@ -191,7 +191,7 @@ const it: SectionCopy = {
       ],
     },
     faq: {
-      title: 'Pesca in Lapponia: FAQ',
+      title: 'Domande frequenti sulla pesca in Lapponia',
       items: [
         {
           q: 'Serve una licenza per la pesca sul ghiaccio?',
@@ -660,7 +660,7 @@ const it: SectionCopy = {
     anchorTour: "tour di osservazione degli orsi in Finlandia",
     hero: {
       eyebrow: "Fauna selvatica · Ai margini della Lapponia",
-      title: "Bear Kuusamo: osservazione degli orsi in Finlandia, ai margini della Lapponia",
+      title: "Bear Kuusamo, osservazione degli orsi in Finlandia ai margini della Lapponia",
     },
     intro: {
       para1: "Nelle foreste di confine a est di Kuusamo, dove la foresta boreale prosegue ininterrotta verso il confine, gli orsi bruni escono dal limitare del bosco nel lungo crepuscolo del nord. Bear Kuusamo guida i viaggiatori in quella quiete da più di vent'anni. È il più antico operatore di osservazione degli orsi della regione di Ruka–Kuusamo e il più settentrionale del Paese.",

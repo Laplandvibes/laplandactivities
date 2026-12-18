@@ -219,9 +219,9 @@ export default function GygPicks() {
   if (!rows.length) return null;
 
   return (
-    <section className="py-16 sm:py-20 px-4 sm:px-6 bg-deep-night">
+    <section className="py-9 sm:py-20 px-4 sm:px-6 bg-deep-night">
       <div className="max-w-7xl mx-auto">
-        <div className="mb-10 sm:mb-12 text-center lg:text-left">
+        <div className="mb-5 sm:mb-12 text-center lg:text-left">
           <p className="font-bold tracking-[0.18em] uppercase text-sm mb-3 text-arctic-cyan">{t(L.kicker)}</p>
           <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-normal tracking-wide mb-3 text-snow">
             {t(L.headingProduct)}
@@ -251,7 +251,7 @@ export default function GygPicks() {
 
         {/* Varapolku: nayttaa vain jos widget ei latautunut. Hinta on talloin
             katalogin hinta paivayksineen, ei tamanpaivainen. */}
-        <div className={blocked ? 'grid gap-5 sm:grid-cols-2 lg:grid-cols-4' : 'hidden'}>
+        <div className={blocked ? 'grid gap-3 sm:gap-5 sm:grid-cols-2 lg:grid-cols-4' : 'hidden'}>
         {rows.map((p) => (
           <a
             key={p.path}

@@ -40,7 +40,7 @@ const fi: SectionCopy = {
           body: 'Kyttyrälohi (Oncorhynchus gorbuscha) kuuluu Tyynenmeren pohjoisosaan. 1950-luvun lopulta luoteis-Venäjälle istutettuna se ryntää nyt Tenoon, Näätämöön ja Pohjois-Norjaan parittomina vuosina, ja Suomen vieraslajirekisteri (vieraslajit.fi) luokittelee sen haitalliseksi. Yksilömäärät heittelevät rajusti vuodesta toiseen, joten kalastajia pyydetään ottamaan talteen ja ilmoittamaan jokainen saatu kyttyrälohi sen sijaan, että päästäisi sen takaisin.',
         },
         {
-          title: 'Kuningasrapu: haluttu ja vieraslaji',
+          title: 'Kuningasrapu on haluttu vieraslaji',
           body: 'Punakuningasrapu siirrettiin Barentsinmereen Tyyneltämereltä ja levisi länteen Finnmarkin rannikkoa pitkin. Se on arvokas, riittävän arvokas ylläpitämään koko safariteollisuutta, mutta samalla niin haitallinen vieraslaji, että Norja soveltaa kahden vyöhykkeen järjestelmää: kiintiösäädelty kalastus idässä ja vapaa torjuntavyöhyke lännessä leviämisen hillitsemiseksi.',
         },
         {
@@ -109,7 +109,7 @@ const fi: SectionCopy = {
       body: 'Inarijärvi, Suomen kolmanneksi suurin, noin 1 040 km², on pääosassa: harjus, ahven ja siika ulottuvilla, ja lisäksi arvostettu nieriä (Inarissa 45 cm alamitta, harvinainen saalis). Se on suuri, avoin vesi, joten mene paikallisen tai oppaan kanssa. Pienemmät vedet kuten Ounasjärvi ja Levin alueen järvet tarjoavat helposti ahventa, siikaa ja harjusta. Peruspilkkiminen niillä kaikilla on ilmaista; opastettuja retkiä myydään laajasti. Alamitat ja luvat eräluvat.fi:n mukaan.',
     },
     tornioBox: {
-      title: 'Tornion lohi 2026: ennen ensimmäistä heittoa',
+      title: 'Tornion lohi 2026, ennen ensimmäistä heittoa',
       facts: [
         { value: "8.6.–15.8.", label: "Lohikausi 2026, alkaa klo 19.00" },
         { value: "1", label: "lohi vuorokaudessa (24 h)" },
@@ -130,7 +130,7 @@ const fi: SectionCopy = {
       ctaStay: 'Vertaile majoitusta Pellossa',
     },
     iceFishing: {
-      title: 'Pilkkiminen: helpoin tapa aloittaa',
+      title: 'Pilkkiminen on helpoin tapa aloittaa',
       body: 'Pilkkiminen, yksi lyhyt vapa ja liikuteltava viehe, on Lapin aloittelijaystävällisintä kalastusta: ilmaista, ilman lupaa, minkä ikäisenä tahansa, tavallisilla järvillä Suomen jokamiehenoikeuksien nojalla (eräluvat.fi:n mukaan). Poikkeuksia ovat lohijokien kosket, kielletyt alueet ja tietyt erityiskohteet, sekä kaikki yhtä vapaa laajempi pyynti (useampi vapa, verkot, pitkäsiima), joka vaatii maksun ja luvan. Parhaat vedet: Inarijärvi, Ounasjärvi ja Levin alueen järvet ahvenelle, siialle ja harjukselle.',
       safetyTitle: 'Jääturvallisuus',
       safetyBody: 'Järven jää on epäluotettavaa lähellä tulo- ja lasku-uomia, koskia ja tekojärvien säännöstelyvyöhykkeitä. Tarkista jään paksuus, pysy pois virtaavasta vedestä ja ota paikallinen opas suurille avoimille vesille kuten Inarille. Tämä on turvallisuusohje, ei säännös, mutta järvet eivät jousta.',
@@ -159,11 +159,11 @@ const fi: SectionCopy = {
       warnThirdParty: 'Osta se vain virallisesta kaupasta, tenonkalaluvat.fi. Älä varaa laillista lupaa kolmannen osapuolen sivustoilta. Väärä tai virheellinen lupa rajajoella tarkoittaa laitonta kalastusta.',
     },
     norway: {
-      title: 'Norjan puolelle: merikalastus ja kuningasrapu',
+      title: 'Merikalastus ja kuningasrapu Norjan puolella',
       seaBody: 'Merikalastus Norjassa on ilmaista kaikille, mutta ulkomaalaiset saavat käyttää vain käsivälineitä: vapaa, käsisiimaa tai pilkkiä; verkot, merrat ja pitkäsiimat ovat kiellettyjä (juuri siksi et voi itse pyytää kuningasrapua). Saaliin myyminen on laitonta. Talven turska Finnmarkin edustalla on vetonaula, myös pallas ja seiti. Norja julkaisee alamittansa lovdata.no:ssa (Høstingsforskriften §47): turska 44 cm ulkomerellä 62°N pohjoispuolella (55 cm lähellä rantaa), kolja 40 cm, pallas 84 cm ja 7,2 kg, seiti 45 cm vavalla ja siimalla. Yksi erillinen ehdoton sääntö: vapauta jokainen yli 2 metrin pallas. Pysy 100 m kalankasvattamoista, käytä pelastusliiviä, ja huomaa, että veneilylupa vaaditaan kaikilta vuonna 1980 tai myöhemmin syntyneiltä suuremmilla aluksilla.',
-      exportTitle: 'Kalan vieminen kotiin: vientisääntö',
+      exportTitle: 'Kalan vientisääntö kotiin vietäessä',
       exportBody: 'Paikan päällä syöminen tai päivän ilmainen kalastus on sallittua. Kalan vieminen rajan yli on rajoitettu 15 kiloon henkilöä kohti, kahdesti kalenterivuodessa 2026, pudoten 10 kiloon 1. tammikuuta 2027 alkaen, ja vain jos saalis tuli Kalastusdirektoraatille rekisteröidyn turistikalastusyrityksen kautta, jonka on tehtävä päivittäiset saalisilmoitukset ja annettava vientiasiakirjasi. Vähimmäisikä 12 vuotta; palkintokalat eivät lasketa rajaan mukaan. Turskalaatikon kuljettaminen sattumanvaraiselta kalliolta ei ole sallittua. fiskeridir.no:n ja toll.no:n mukaan.',
-      crabTitle: 'Kuningasrapu: vain luvanvaraisen toimijan kanssa',
+      crabTitle: 'Kuningasravun pyynti vain luvanvaraisen toimijan kanssa',
       crabBody: 'Turistit eivät saa pyytää kuningasrapua itse. Se on laillista vain luvanvaraisen toimijan kautta, jolla on osoitettu turistikiintiö, keskittyneenä Kirkenesin ja Varangin ympärille. Norjan kiintiösäädelty alue on 26°E itäpuolella (suunnilleen Nordkapp), missä kilven vähimmäisleveys on 13 cm ja vuoden 2026 turistikiintiö on 10 tonnia koirasrapuja; siitä länteen on vapaa torjuntavyöhyke. Kysy toimijaltasi voimassa olevista koko- ja sukupuolisäännöistä. Heillä on lupaehdot. fiskeridir.no:n mukaan.',
       cta: 'Varaa kuningasrapusafari',
       ribLabel: 'Kesän RIB-safari',
@@ -191,7 +191,7 @@ const fi: SectionCopy = {
       ],
     },
     faq: {
-      title: 'Kalastus Lapissa: UKK',
+      title: 'Usein kysyttyä kalastuksesta Lapissa',
       items: [
         {
           q: 'Tarvitsenko luvan pilkkimiseen?',
@@ -397,7 +397,7 @@ const fi: SectionCopy = {
   },
   faq: {
     kicker: 'Hyvä tietää',
-    h2: 'Lapin aktiviteetit: vastauksia',
+    h2: 'Kysymyksiä ja vastauksia Lapin aktiviteeteista',
     lead: 'Kysymykset, joita matkailijat kysyvät useimmin ennen arktisen elämyksen varaamista.',
     items: [
       {
@@ -460,7 +460,7 @@ const fi: SectionCopy = {
     notFoundH1: 'Matkakohdetta ei löydy',
     backDestinations: '← Takaisin matkakohteisiin',
     allDestinationsNav: 'Kaikki matkakohteet',
-    bookActivitiesIn: 'Selaa retkiä: {dest}',
+    bookActivitiesIn: 'Selaa retkiä',
     stayIn: 'Yövy',
     activitiesShort: 'aktiviteettia',
     mustDoKicker: 'Pakko tehdä',
@@ -740,7 +740,7 @@ const fi: SectionCopy = {
     anchorTour: "karhuretkeä Suomessa",
     hero: {
       eyebrow: "Luonto · Lapin rajalla",
-      title: "Bear Kuusamo: karhunkatselua Suomessa, aivan Lapin rajalla",
+      title: "Bear Kuusamo, karhunkatselua Suomessa aivan Lapin rajalla",
     },
     intro: {
       para1: "Kuusamon itäpuolisissa rajametsissä, missä havumetsä jatkuu katkeamattomana kohti rajaa, ruskeakarhut astuvat esiin puurajalta pohjoisen pitkässä hämärässä. Bear Kuusamo on opastanut matkaajia tähän hiljaisuuteen yli kahdenkymmenen vuoden ajan. Se on Ruka–Kuusamon alueen vanhin karhunkatselutoimija ja koko maan pohjoisin.",

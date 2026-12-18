@@ -511,7 +511,7 @@ const en: SectionCopy = {
           body: 'Pink salmon (Oncorhynchus gorbuscha) belong in the North Pacific. Stocked into north-west Russia from the late 1950s, they now surge into the Teno, Näätämö and northern Norway in odd years, and Finland’s invasive-species register (vieraslajit.fi) lists them as harmful. Their numbers swing wildly year to year, so anglers are asked to keep and report every pink salmon they catch rather than release it.',
         },
         {
-          title: 'King crab: prized and invasive',
+          title: 'King crab, prized and invasive',
           body: 'The red king crab was moved into the Barents Sea from the Pacific and spread west along the Finnmark coast. It is valuable enough to support a whole safari industry, yet invasive enough that Norway runs a two-zone system: a quota-regulated fishery in the east and a free suppression zone in the west to slow its spread.',
         },
         {
@@ -580,7 +580,7 @@ const en: SectionCopy = {
       body: 'Lake Inari, Finland’s third-largest at around 1,040 km², is the headline: grayling, perch and whitefish within reach, plus the prized Arctic char (a 45 cm minimum in Inari, and a rare catch). It is big, exposed water, so go with a local or a guide. Smaller waters like Ounasjärvi and the Levi-area lakes give easy perch, whitefish and grayling. Basic ice fishing on all of them is free; guided trips are widely sold. Minimums and permits per eräluvat.fi.',
     },
     tornioBox: {
-      title: 'Tornio salmon 2026: before you cast',
+      title: 'Tornio salmon 2026, before you cast',
       facts: [
         { value: "8 Jun–15 Aug", label: "Salmon season 2026, opens 19:00" },
         { value: "1", label: "salmon per 24 hours" },
@@ -601,7 +601,7 @@ const en: SectionCopy = {
       ctaStay: 'Compare places to stay in Pello',
     },
     iceFishing: {
-      title: 'Ice fishing: the easy way in',
+      title: 'Ice fishing, the easy way in',
       body: 'Pilkki, one short rod and a jigged lure, is the most beginner-friendly fishing in Lapland: free, no permit, any age, on ordinary lakes under Finland’s general fishing rights (per eräluvat.fi). The exceptions are salmon-river rapids, prohibited areas and certain special sites, plus anything beyond a single rod (tip-ups, nets, set-lines) which needs the fee and a permit. Best waters: Lake Inari, Ounasjärvi and the Levi-area lakes for perch, whitefish and grayling.',
       safetyTitle: 'Ice safety',
       safetyBody: 'Lake ice is unreliable near inlets, outlets, rapids and reservoir draw-down zones. Check the thickness, stay off flowing water, and take a local guide on big open waters like Inari. This is safety advice, not a regulation, but the lakes do not grade on a curve.',
@@ -612,7 +612,7 @@ const en: SectionCopy = {
       fee: 'National fisheries management fee (2026): 47 € for the calendar year, 16 € for seven days, or 6 € for one day, per eräluvat.fi. Mandatory for lure, spinning and trolling anglers aged 18–69; free for under-18s and anyone 70 or over (and those who turned 65 by 31 December 2023). Carry the receipt.',
       freeRights: 'Free general rights: float angling, ice fishing (pilkki) and the Baltic herring rig are free for everyone: no fee, no permit. Single-rod lure fishing is a general right too, but the 18–69 group still needs the paid national fee for it. None of this applies in migratory-fish rapids or at prohibited / special sites.',
       waterPermits: 'Water-specific permits: on top of the fee, lure or multi-rod fishing needs a permit for the exact water: Metsähallitus state-water permits via eräluvat.fi, local osakaskunta / fisheries-area permits on shared waters, or the special border-river permits for the Teno and Tornio. Per-permit terms are often stricter than the national floors.',
-      sizesTitle: 'National minimum sizes (floors: local rules can be stricter)',
+      sizesTitle: 'National minimum sizes, which local rules can tighten',
       sizes: [
         'Salmon: 60 cm generally, 50 cm in the Bothnian Bay north of 63°30′N. River closure 1 Sept–30 Nov.',
         'Trout (adipose fin intact): 50 cm north of 67°N, 60 cm between 64° and 67°N. Fully protected in all sea areas since 2019.',
@@ -630,11 +630,11 @@ const en: SectionCopy = {
       warnThirdParty: 'Buy it only from the official shop, tenonkalaluvat.fi. Do not book the legal permit through third-party sites; a wrong or invalid permit on a border river means fishing illegally.',
     },
     norway: {
-      title: 'Across to Norway: sea fishing & king crab',
+      title: 'Sea fishing and king crab across the border in Norway',
       seaBody: 'Sea fishing in Norway is free for everyone, but foreigners may use handheld tackle only: rod, hand-line or jig; nets, pots and longlines are off-limits (which is exactly why you cannot self-catch king crab). Selling your catch is illegal. Winter cod off Finnmark is the draw, with halibut and saithe too. Norway publishes its minimum sizes on lovdata.no (Høstingsforskriften §47): cod 44 cm offshore north of 62°N (55 cm close in), haddock 40 cm, halibut 84 cm and 7.2 kg, saithe 45 cm on rod and line. One separate hard rule: release every halibut over 2 metres. Keep 100 m from fish farms, wear a life jacket, and note that a boating licence is required for anyone born in 1980 or later on bigger craft.',
-      exportTitle: 'Taking fish home: the export rule',
+      exportTitle: 'Export rule for taking fish home',
       exportBody: 'Eat-on-site, or a day’s free fishing, is fine. To carry fish across the border you are limited to 15 kg per person, twice a calendar year in 2026, dropping to 10 kg from 1 January 2027, and only if the catch came through a tourist-fishing business registered with the Directorate of Fisheries, which must file daily catch reports and issue your export document. Minimum age 12; trophy fish do not count toward the limit. Driving a cooler of cod over from a random rock is not allowed. Per fiskeridir.no and toll.no.',
-      crabTitle: 'King crab: only with a licensed operator',
+      crabTitle: 'King crab only with a licensed operator',
       crabBody: 'Tourists may not catch king crab themselves; it is legal only through a licensed operator holding an allocated tourist quota, concentrated around Kirkenes and Varanger. Norway’s quota-regulated area lies east of 26°E (roughly North Cape), where the minimum carapace is 13 cm and the 2026 tourist quota is 10 tonnes of male crabs; west of that line is a free suppression zone. Ask your operator about the current size and sex rules; they hold the permit conditions. Per fiskeridir.no.',
       cta: 'Book a king-crab safari',
       ribLabel: 'Summer RIB safari',
@@ -662,7 +662,7 @@ const en: SectionCopy = {
       ],
     },
     faq: {
-      title: 'Fishing in Lapland: FAQ',
+      title: 'Fishing in Lapland FAQ',
       items: [
         {
           q: 'Do I need a licence to ice fish?',
@@ -722,7 +722,7 @@ const en: SectionCopy = {
     anchorTour: 'bear tour in Finland',
     hero: {
       eyebrow: 'Wildlife · On the edge of Lapland',
-      title: 'Bear Kuusamo: bear watching in Finland, on the edge of Lapland',
+      title: 'Bear Kuusamo, bear watching in Finland on the edge of Lapland',
     },
     intro: {
       para1: 'In the border forests east of Kuusamo, where the boreal forest runs unbroken toward the frontier, brown bears step out of the treeline in the long northern dusk. Bear Kuusamo has guided travellers into that quiet for more than twenty years. It is the oldest bear-watching operation in the Ruka–Kuusamo region, and the northernmost in the country.',

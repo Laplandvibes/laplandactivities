@@ -40,7 +40,7 @@ const fr: SectionCopy = {
           body: 'Le saumon rose (Oncorhynchus gorbuscha) appartient au Pacifique Nord. Introduit dans le nord-ouest de la Russie dès la fin des années 1950, il déferle désormais dans le Teno, le Näätämö et le nord de la Norvège les années impaires, et le registre finlandais des espèces envahissantes (vieraslajit.fi) le classe comme nuisible. Ses effectifs varient énormément d\'une année à l\'autre, aussi demande-t-on aux pêcheurs de garder et de déclarer chaque saumon rose capturé plutôt que de le relâcher.',
         },
         {
-          title: 'Le crabe royal : prisé et envahissant',
+          title: 'Le crabe royal, prisé et envahissant',
           body: 'Le crabe royal rouge a été transféré dans la mer de Barents depuis le Pacifique et s\'est répandu vers l\'ouest le long de la côte du Finnmark. Il est assez précieux pour faire vivre toute une industrie de safaris, et pourtant assez envahissant pour que la Norvège applique un système à deux zones : une pêcherie régulée par quotas à l\'est et une zone libre de réduction à l\'ouest pour freiner sa propagation.',
         },
         {
@@ -109,7 +109,7 @@ const fr: SectionCopy = {
       body: 'Le lac Inari, troisième plus grand de Finlande avec environ 1 040 km², est la vedette : ombre, perche et corégone à portée, plus le précieux omble arctique (minimum de 45 cm à Inari, et prise rare). C\'est une eau vaste et exposée, alors partez avec un local ou un guide. Des eaux plus petites comme l\'Ounasjärvi et les lacs du secteur de Levi offrent perche, corégone et ombre sans difficulté. La pêche blanche de base y est gratuite partout ; les sorties guidées se vendent largement. Tailles minimales et permis selon eräluvat.fi.',
     },
     tornioBox: {
-      title: 'Saumon du Tornio 2026 : avant de lancer',
+      title: 'Saumon du Tornio 2026, avant de lancer',
       facts: [
         { value: "8 juin–15 août", label: "Saison du saumon 2026, ouverture à 19h00" },
         { value: "1", label: "saumon par 24 heures" },
@@ -130,7 +130,7 @@ const fr: SectionCopy = {
       ctaStay: 'Comparer les hébergements à Pello',
     },
     iceFishing: {
-      title: 'La pêche blanche : la porte d\'entrée facile',
+      title: 'La pêche blanche, la porte d\'entrée facile',
       body: 'La pilkki, une courte canne et un leurre dandiné, est la pêche la plus accessible aux débutants en Laponie : gratuite, sans permis, à tout âge, sur les lacs ordinaires au titre des droits généraux de pêche de Finlande (selon eräluvat.fi). Les exceptions sont les rapides des rivières à saumon, les zones interdites et certains sites spéciaux, ainsi que tout ce qui dépasse une seule canne (balances, filets, lignes de fond) qui nécessite la redevance et un permis. Meilleures eaux : le lac Inari, l\'Ounasjärvi et les lacs du secteur de Levi pour la perche, le corégone et l\'ombre.',
       safetyTitle: 'Sécurité sur la glace',
       safetyBody: 'La glace des lacs est peu fiable près des entrées, des sorties, des rapides et des zones de marnage des réservoirs. Vérifiez l\'épaisseur, tenez-vous à l\'écart de l\'eau courante et prenez un guide local sur les grandes eaux ouvertes comme Inari. C\'est un conseil de sécurité, pas une réglementation, mais les lacs ne font pas de cadeau.',
@@ -159,11 +159,11 @@ const fr: SectionCopy = {
       warnThirdParty: 'Achetez-la uniquement à la boutique officielle, tenonkalaluvat.fi. Ne réservez pas le permis légal via des sites tiers. Un permis erroné ou invalide sur une rivière frontalière, c\'est pêcher illégalement.',
     },
     norway: {
-      title: 'Passage en Norvège : pêche en mer et crabe royal',
+      title: 'Pêche en mer et crabe royal en Norvège',
       seaBody: 'La pêche en mer en Norvège est gratuite pour tous, mais les étrangers ne peuvent utiliser que du matériel tenu à la main : canne, ligne à main ou jig ; filets, casiers et palangres sont proscrits (c\'est précisément pourquoi vous ne pouvez pas capturer vous-même le crabe royal). Vendre sa prise est illégal. Le cabillaud d\'hiver au large du Finnmark est l\'attrait, avec le flétan et le lieu noir aussi. La Norvège publie ses tailles minimales sur lovdata.no (Høstingsforskriften §47) : cabillaud 44 cm au large au nord du 62e N (55 cm près de la côte), églefin 40 cm, flétan 84 cm et 7,2 kg, lieu noir 45 cm à la canne. Une règle stricte à part : relâchez tout flétan de plus de 2 mètres. Restez à 100 m des fermes piscicoles, portez un gilet de sauvetage, et notez qu\'un permis bateau est exigé pour toute personne née en 1980 ou après sur les embarcations plus grandes.',
-      exportTitle: 'Rapporter du poisson : la règle d\'exportation',
+      exportTitle: 'Règle d\'exportation pour rapporter du poisson',
       exportBody: 'Manger sur place, ou une journée de pêche gratuite, ne pose pas de problème. Pour passer la frontière avec du poisson, vous êtes limité à 15 kg par personne, deux fois par année civile en 2026, abaissé à 10 kg à partir du 1er janvier 2027, et seulement si la prise provient d\'une entreprise de pêche touristique enregistrée auprès de la Direction des pêches, qui doit déposer des déclarations de capture quotidiennes et délivrer votre document d\'exportation. Âge minimum 12 ans ; les poissons trophées ne comptent pas dans la limite. Traverser avec une glacière de cabillaud pêché depuis un rocher au hasard n\'est pas autorisé. Selon fiskeridir.no et toll.no.',
-      crabTitle: 'Crabe royal : seulement avec un opérateur agréé',
+      crabTitle: 'Crabe royal seulement avec un opérateur agréé',
       crabBody: 'Les touristes ne peuvent pas capturer le crabe royal eux-mêmes. C\'est légal uniquement via un opérateur agréé détenant un quota touristique alloué, concentré autour de Kirkenes et du Varanger. La zone régulée par quotas de la Norvège se situe à l\'est du 26e E (grosso modo le cap Nord), où la carapace minimale est de 13 cm et le quota touristique 2026 de 10 tonnes de crabes mâles ; à l\'ouest de cette ligne s\'étend une zone libre de réduction. Interrogez votre opérateur sur les règles de taille et de sexe en vigueur. Ce sont eux qui détiennent les conditions du permis. Selon fiskeridir.no.',
       cta: 'Réserver un safari au crabe royal',
       ribLabel: 'Safari estival en bateau RIB',
@@ -191,7 +191,7 @@ const fr: SectionCopy = {
       ],
     },
     faq: {
-      title: 'Pêche en Laponie : FAQ',
+      title: 'Questions fréquentes sur la pêche en Laponie',
       items: [
         {
           q: 'Ai-je besoin d\'un permis pour la pêche blanche ?',
@@ -660,7 +660,7 @@ const fr: SectionCopy = {
     anchorTour: "circuit d'observation des ours en Finlande",
     hero: {
       eyebrow: "Faune · Aux portes de la Laponie",
-      title: "Bear Kuusamo : observation des ours en Finlande, aux portes de la Laponie",
+      title: "Bear Kuusamo, observation des ours en Finlande aux portes de la Laponie",
     },
     intro: {
       para1: "Dans les forêts frontalières à l'est de Kuusamo, où la forêt boréale se déroule sans interruption vers la frontière, les ours bruns sortent de la lisière dans le long crépuscule du nord. Bear Kuusamo guide des voyageurs dans ce calme depuis plus de vingt ans. C'est le plus ancien exploitant d'observation des ours de la région de Ruka–Kuusamo, et le plus septentrional du pays.",

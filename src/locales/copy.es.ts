@@ -40,7 +40,7 @@ const es: SectionCopy = {
           body: 'El salmón rosado (Oncorhynchus gorbuscha) es propio del Pacífico Norte. Introducido en el noroeste de Rusia desde finales de los años cincuenta, ahora irrumpe en el Teno, el Näätämö y el norte de Noruega en los años impares, y el registro finlandés de especies invasoras (vieraslajit.fi) lo cataloga como perjudicial. Sus números oscilan enormemente de un año a otro, así que se pide a los pescadores que conserven y notifiquen cada salmón rosado que capturen en lugar de soltarlo.',
         },
         {
-          title: 'El cangrejo real: apreciado e invasor',
+          title: 'El cangrejo real, apreciado e invasor',
           body: 'El cangrejo real rojo fue trasladado al mar de Barents desde el Pacífico y se extendió hacia el oeste por la costa de Finnmark. Es lo bastante valioso como para sostener toda una industria de safaris, y a la vez lo bastante invasor como para que Noruega aplique un sistema de dos zonas: una pesquería regulada por cuotas en el este y una zona libre de contención en el oeste para frenar su expansión.',
         },
         {
@@ -109,7 +109,7 @@ const es: SectionCopy = {
       body: 'El lago Inari, el tercero mayor de Finlandia, con unos 1.040 km², es el protagonista: tímalo, perca y corégono al alcance, además del apreciado salvelino ártico (mínimo de 45 cm en Inari, y captura rara). Es un agua grande y expuesta, así que vaya con un local o un guía. Aguas menores como el Ounasjärvi y los lagos de la zona de Levi dan perca, corégono y tímalo con facilidad. La pesca en hielo básica en todos ellos es gratuita; las salidas guiadas se venden por doquier. Tallas mínimas y permisos según eräluvat.fi.',
     },
     tornioBox: {
-      title: 'Salmón del Tornio 2026: antes de lanzar',
+      title: 'Salmón del Tornio 2026, antes de lanzar',
       facts: [
         { value: "8 jun–15 ago", label: "Temporada de salmón 2026, abre a las 19:00" },
         { value: "1", label: "salmón cada 24 horas" },
@@ -130,7 +130,7 @@ const es: SectionCopy = {
       ctaStay: 'Compare alojamientos en Pello',
     },
     iceFishing: {
-      title: 'Pesca en hielo: la vía fácil de entrada',
+      title: 'Pesca en hielo, la vía fácil de entrada',
       body: 'La pilkki, una caña corta y un señuelo a jig, es la pesca más apta para principiantes de Laponia: gratuita, sin permiso, a cualquier edad, en lagos ordinarios bajo los derechos generales de pesca de Finlandia (según eräluvat.fi). Las excepciones son los rápidos de los ríos de salmón, las zonas prohibidas y ciertos sitios especiales, además de todo lo que vaya más allá de una sola caña (aparejos de balancín, redes, palangres), que requiere la tasa y un permiso. Mejores aguas: el lago Inari, el Ounasjärvi y los lagos de la zona de Levi para perca, corégono y tímalo.',
       safetyTitle: 'Seguridad en el hielo',
       safetyBody: 'El hielo del lago no es fiable cerca de entradas, salidas, rápidos y zonas de descenso de embalses. Compruebe el grosor, manténgase alejado del agua corriente y lleve un guía local en aguas abiertas grandes como Inari. Esto es un consejo de seguridad, no una norma, pero los lagos no perdonan.',
@@ -159,11 +159,11 @@ const es: SectionCopy = {
       warnThirdParty: 'Cómprela solo en la tienda oficial, tenonkalaluvat.fi. No reserve el permiso legal a través de páginas de terceros: un permiso erróneo o no válido en un río fronterizo significa pescar de forma ilegal.',
     },
     norway: {
-      title: 'Al otro lado, en Noruega: pesca de mar y cangrejo real',
+      title: 'Pesca de mar y cangrejo real en Noruega',
       seaBody: 'La pesca de mar en Noruega es gratuita para todos, pero los extranjeros solo pueden usar aparejos de mano: caña, línea de mano o jig; redes, nasas y palangres quedan prohibidos (que es justo por lo que no puede autocapturar cangrejo real). Vender su captura es ilegal. El bacalao de invierno frente a Finnmark es el reclamo, con fletán y carbonero también. Noruega publica sus tallas mínimas en lovdata.no (Høstingsforskriften §47): bacalao 44 cm en mar abierto al norte de 62°N (55 cm cerca de la costa), eglefino 40 cm, fletán 84 cm y 7,2 kg, carbonero 45 cm a caña. Una norma dura aparte: suelte todo fletán de más de 2 metros. Manténgase a 100 m de las piscifactorías, lleve chaleco salvavidas y tenga en cuenta que se exige un permiso de navegación para cualquiera nacido en 1980 o después en embarcaciones mayores.',
-      exportTitle: 'Llevarse el pescado a casa: la norma de exportación',
+      exportTitle: 'Norma de exportación para llevarse pescado a casa',
       exportBody: 'Comer in situ, o un día de pesca gratuita, no hay problema. Para cruzar pescado por la frontera está limitado a 15 kg por persona, dos veces por año natural en 2026, que bajan a 10 kg desde el 1 de enero de 2027, y solo si la captura vino a través de una empresa de pesca turística registrada ante la Dirección de Pesca, que debe presentar partes de capturas diarios y emitir su documento de exportación. Edad mínima 12 años; los peces trofeo no cuentan para el límite. Cruzar una nevera de bacalao desde una roca cualquiera no está permitido. Según fiskeridir.no y toll.no.',
-      crabTitle: 'Cangrejo real: solo con un operador con licencia',
+      crabTitle: 'Cangrejo real solo con un operador con licencia',
       crabBody: 'Los turistas no pueden capturar cangrejo real por su cuenta: es legal únicamente a través de un operador con licencia que tenga una cuota turística asignada, concentrada en torno a Kirkenes y Varanger. La zona regulada por cuotas de Noruega queda al este de 26°E (aproximadamente el Cabo Norte), donde el caparazón mínimo es de 13 cm y la cuota turística de 2026 es de 10 toneladas de cangrejos macho; al oeste de esa línea hay una zona libre de contención. Pregunte a su operador por las normas vigentes de talla y sexo: ellos tienen las condiciones del permiso. Según fiskeridir.no.',
       cta: 'Reserve un safari de cangrejo real',
       ribLabel: 'Safari estival en lancha RIB',
@@ -191,7 +191,7 @@ const es: SectionCopy = {
       ],
     },
     faq: {
-      title: 'Pesca en Laponia: preguntas frecuentes',
+      title: 'Preguntas frecuentes sobre la pesca en Laponia',
       items: [
         {
           q: '¿Necesito licencia para pescar en hielo?',
@@ -455,7 +455,7 @@ const es: SectionCopy = {
     notFoundH1: 'Destino no encontrado',
     backDestinations: '← Volver a destinos',
     allDestinationsNav: 'Todos los destinos',
-    bookActivitiesIn: 'Ver tours: {dest}',
+    bookActivitiesIn: 'Ver tours',
     stayIn: 'Alojarse en',
     activitiesShort: 'actividades',
     mustDoKicker: 'Imprescindible',
@@ -721,7 +721,7 @@ const es: SectionCopy = {
     anchorTour: "tour de observación de osos en Finlandia",
     hero: {
       eyebrow: "Fauna · Al borde de Laponia",
-      title: "Bear Kuusamo: observación de osos en Finlandia, al borde de Laponia",
+      title: "Bear Kuusamo, observación de osos en Finlandia al borde de Laponia",
     },
     intro: {
       para1: "En los bosques fronterizos al este de Kuusamo, donde el bosque boreal se extiende sin cortes hacia la frontera, los osos pardos salen del límite del arbolado en el largo crepúsculo del norte. Bear Kuusamo lleva más de veinte años guiando a viajeros hacia esa quietud. Es la operación de observación de osos más antigua de la región de Ruka–Kuusamo y la más septentrional del país.",

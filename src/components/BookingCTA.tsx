@@ -282,11 +282,11 @@ export default function BookingCTA({
   const date = feedDate(updatedAt, lang);
 
   return (
-    <section className="relative py-16 sm:py-20 px-4 sm:px-6 aurora-bg overflow-hidden border-y border-white/5">
+    <section className="relative py-9 sm:py-20 px-4 sm:px-6 aurora-bg overflow-hidden border-y border-white/5">
       <div className="absolute inset-0 shimmer pointer-events-none" />
 
       <div className="relative z-10 max-w-6xl mx-auto">
-        <div className="text-center mb-10">
+        <div className="text-center mb-5 sm:mb-10">
           <p className="text-vibe-pink text-xs sm:text-sm font-semibold tracking-[0.25em] uppercase mb-3">
             {eb}
           </p>
@@ -302,11 +302,11 @@ export default function BookingCTA({
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 lg:gap-5">
           {/* MAJOITUS — kolme mökkiä + vertailu */}
           <div className="flex flex-col rounded-2xl bg-white/5 border border-arctic-cyan/40 p-5 sm:p-6 backdrop-blur-sm">
-            <div className="w-11 h-11 rounded-xl bg-arctic-cyan/15 border border-arctic-cyan/30 flex items-center justify-center mb-3">
+            <div className="max-sm:hidden w-11 h-11 rounded-xl bg-arctic-cyan/15 border border-arctic-cyan/30 flex items-center justify-center mb-3">
               <Hotel className="w-5 h-5 text-arctic-cyan" />
             </div>
-            <p className="font-heading text-2xl text-snow tracking-wide mb-1">{c.stayNearby}</p>
-            <p className="text-snow/65 text-sm leading-relaxed mb-4">{c.stayNearbyDesc}</p>
+            <p className="font-heading text-2xl text-snow tracking-wide mb-3 sm:mb-1">{c.stayNearby}</p>
+            <p className="max-sm:hidden text-snow/65 text-sm leading-relaxed mb-4">{c.stayNearbyDesc}</p>
 
             {showCabins && (
               <div className="mb-5">
@@ -373,11 +373,11 @@ export default function BookingCTA({
 
           {/* AUTO — autotyypit ja noutokentät, jokainen oma mitattava klikki */}
           <div className="flex flex-col rounded-2xl bg-white/5 border border-aurora-green/40 p-5 sm:p-6 backdrop-blur-sm">
-            <div className="w-11 h-11 rounded-xl bg-aurora-green/15 border border-aurora-green/30 flex items-center justify-center mb-3">
+            <div className="max-sm:hidden w-11 h-11 rounded-xl bg-aurora-green/15 border border-aurora-green/30 flex items-center justify-center mb-3">
               <Car className="w-5 h-5 text-aurora-green" />
             </div>
-            <p className="font-heading text-2xl text-snow tracking-wide mb-1">{c.rentCar}</p>
-            <p className="text-snow/65 text-sm leading-relaxed mb-4">{c.rentCarDesc}</p>
+            <p className="font-heading text-2xl text-snow tracking-wide mb-3 sm:mb-1">{c.rentCar}</p>
+            <p className="max-sm:hidden text-snow/65 text-sm leading-relaxed mb-4">{c.rentCarDesc}</p>
 
             <ul className="mb-4 grid gap-2">
               {(Object.keys(CAR_ICON) as CarKey[]).map((k) => {
@@ -435,7 +435,7 @@ export default function BookingCTA({
           </div>
         </div>
 
-        <p className="text-left lg:text-center text-snow/75 text-[11px] mt-7 max-w-xl mx-auto leading-relaxed">
+        <p className="text-left lg:text-center text-snow/75 text-[11px] mt-4 sm:mt-7 max-w-xl mx-auto leading-relaxed">
           {c.disclaimer}
         </p>
       </div>

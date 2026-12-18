@@ -40,7 +40,7 @@ const ptBR: SectionCopy = {
           body: "O salmão-rosa (Oncorhynchus gorbuscha) pertence ao Pacífico Norte. Introduzido no noroeste da Rússia a partir do fim dos anos 1950, ele agora invade o Teno, o Näätämö e o norte da Noruega em anos ímpares, e o registro finlandês de espécies invasoras (vieraslajit.fi) o classifica como nocivo. Seus números oscilam muito de ano para ano, então pede-se aos pescadores que guardem e relatem cada salmão-rosa capturado em vez de soltá-lo.",
         },
         {
-          title: "Caranguejo-real: cobiçado e invasor",
+          title: "Caranguejo-real, cobiçado e invasor",
           body: "O caranguejo-real-vermelho foi levado do Pacífico para o Mar de Barents e se espalhou para oeste ao longo da costa de Finnmark. É valioso o bastante para sustentar toda uma indústria de safáris, e ao mesmo tempo invasor o bastante para que a Noruega opere um sistema de duas zonas: uma pesca regulada por cota no leste e uma zona de supressão livre no oeste para frear sua expansão.",
         },
         {
@@ -109,7 +109,7 @@ const ptBR: SectionCopy = {
       body: "O Lago Inari, o terceiro maior da Finlândia, com cerca de 1.040 km², é o destaque: tímalo, perca e coregono ao alcance, além do cobiçado salvelino-ártico (mínimo de 45 cm em Inari, e uma captura rara). É água grande e exposta, então vá com um local ou um guia. Águas menores como o Ounasjärvi e os lagos da região de Levi rendem perca, coregono e tímalo com facilidade. A pesca no gelo básica em todos eles é gratuita; passeios com guia são vendidos amplamente. Mínimos e licenças conforme eräluvat.fi.",
     },
     tornioBox: {
-      title: "Salmão do Tornio 2026: antes de lançar",
+      title: "Salmão do Tornio 2026, antes de lançar",
       facts: [
         { value: "8/6–15/8", label: "Temporada do salmão 2026, abre às 19:00" },
         { value: "1", label: "salmão a cada 24 horas" },
@@ -130,7 +130,7 @@ const ptBR: SectionCopy = {
       ctaStay: "Compare lugares para ficar em Pello",
     },
     iceFishing: {
-      title: "Pesca no gelo: o jeito mais fácil de começar",
+      title: "Pesca no gelo, o jeito mais fácil de começar",
       body: "Pilkki, uma vara curta e uma isca de jig, é a pesca mais amigável para iniciantes na Lapônia: gratuita, sem licença, qualquer idade, em lagos comuns sob o direito geral de pesca da Finlândia (conforme eräluvat.fi). As exceções são as corredeiras de rios de salmão, áreas proibidas e certos locais especiais, além de qualquer coisa além de uma única vara (boias de fundo, redes, espinhéis), que exige a taxa e uma licença. Melhores águas: o Lago Inari, o Ounasjärvi e os lagos da região de Levi para perca, coregono e tímalo.",
       safetyTitle: "Segurança no gelo",
       safetyBody: "O gelo dos lagos é traiçoeiro perto de entradas, saídas, corredeiras e zonas de rebaixamento de reservatórios. Confira a espessura, fique longe de água corrente e leve um guia local em águas grandes e abertas como Inari. Isto é conselho de segurança, não regulamento, mas os lagos não pegam leve com ninguém.",
@@ -141,7 +141,7 @@ const ptBR: SectionCopy = {
       fee: "Taxa nacional de gestão pesqueira (2026): 47 € pelo ano civil, 16 € por sete dias ou 6 € por um dia, conforme eräluvat.fi. Obrigatória para pescadores de isca artificial, spinning e corrico de 18 a 69 anos; gratuita para menores de 18 e qualquer pessoa com 70 anos ou mais (e para quem completou 65 anos até 31 de dezembro de 2023). Guarde o comprovante.",
       freeRights: "Direitos gerais gratuitos: a pesca de boia, a pesca no gelo (pilkki) e a linha de arenque do Báltico são gratuitas para todos: sem taxa, sem licença. A pesca de isca artificial com vara única também é um direito geral, mas o grupo de 18–69 ainda precisa da taxa nacional paga para ela. Nada disso vale nas corredeiras de peixe migratório nem em locais proibidos / especiais.",
       waterPermits: "Licenças específicas de água: além da taxa, a pesca de isca artificial ou com várias varas precisa de uma licença para a água exata: licenças de águas estatais da Metsähallitus via eräluvat.fi, licenças locais de osakaskunta / área pesqueira em águas compartilhadas, ou as licenças especiais de rio fronteiriço para o Teno e o Tornio. Os termos por licença costumam ser mais rígidos que os pisos nacionais.",
-      sizesTitle: "Tamanhos mínimos nacionais (pisos: regras locais podem ser mais rígidas)",
+      sizesTitle: "Tamanhos mínimos nacionais, com regras locais às vezes mais rígidas",
       sizes: [
         "Salmão: 60 cm em geral, 50 cm no Golfo de Bótnia ao norte de 63°30′N. Fechamento fluvial 1 set–30 nov.",
         "Truta (adiposa intacta): 50 cm ao norte de 67°N, 60 cm entre 64° e 67°N. Totalmente protegida em todas as áreas marinhas desde 2019.",
@@ -159,11 +159,11 @@ const ptBR: SectionCopy = {
       warnThirdParty: "Compre-a apenas na loja oficial, tenonkalaluvat.fi. Não reserve a licença legal por sites de terceiros: uma licença errada ou inválida em um rio de fronteira significa pescar ilegalmente.",
     },
     norway: {
-      title: "Cruzando para a Noruega: pesca no mar e caranguejo-real",
+      title: "Pesca no mar e caranguejo-real na Noruega",
       seaBody: "A pesca no mar na Noruega é gratuita para todos, mas estrangeiros só podem usar equipamento de mão: vara, linha de mão ou jig; redes, covos e espinhéis são proibidos (é exatamente por isso que você não pode capturar caranguejo-real por conta própria). Vender sua captura é ilegal. O bacalhau de inverno na costa de Finnmark é a atração, com alabote e escamudo também. A Noruega publica seus tamanhos mínimos em lovdata.no (Høstingsforskriften §47): bacalhau 44 cm em mar aberto ao norte de 62°N (55 cm perto da costa), arinca 40 cm, alabote 84 cm e 7,2 kg, escamudo 45 cm com vara e linha. Uma regra dura à parte: solte todo alabote acima de 2 metros. Mantenha 100 m de distância de fazendas de peixe, use colete salva-vidas, e note que uma habilitação náutica é exigida de qualquer pessoa nascida em 1980 ou depois em embarcações maiores.",
-      exportTitle: "Levar o peixe para casa: a regra de exportação",
+      exportTitle: "Regra de exportação para levar peixe para casa",
       exportBody: "Comer no local, ou um dia de pesca gratuita, tudo bem. Para levar peixe através da fronteira você está limitado a 15 kg por pessoa, duas vezes por ano civil em 2026, caindo para 10 kg a partir de 1 de janeiro de 2027, e só se a captura veio de um negócio de pesca turística registrado na Diretoria de Pesca, que deve enviar relatórios diários de captura e emitir seu documento de exportação. Idade mínima 12; peixes-troféu não contam para o limite. Levar de carro uma caixa térmica de bacalhau a partir de uma pedra qualquer não é permitido. Conforme fiskeridir.no e toll.no.",
-      crabTitle: "Caranguejo-real: só com um operador licenciado",
+      crabTitle: "Caranguejo-real só com um operador licenciado",
       crabBody: "Turistas não podem capturar caranguejo-real por conta própria: é legal apenas por meio de um operador licenciado com uma cota turística alocada, concentrada em torno de Kirkenes e Varanger. A área regulada por cota da Noruega fica a leste de 26°E (aproximadamente o Cabo Norte), onde a carapaça mínima é de 13 cm e a cota turística de 2026 é de 10 toneladas de caranguejos machos; a oeste dessa linha há uma zona de supressão livre. Pergunte ao seu operador sobre as regras atuais de tamanho e sexo. São eles que detêm as condições da licença. Conforme fiskeridir.no.",
       cta: "Reserve um safári de caranguejo-real",
       ribLabel: "Safári de verão em bote RIB",
@@ -191,7 +191,7 @@ const ptBR: SectionCopy = {
       ],
     },
     faq: {
-      title: "Pesca na Lapônia: FAQ",
+      title: "Perguntas frequentes sobre pesca na Lapônia",
       items: [
         {
           q: "Preciso de licença para pescar no gelo?",
@@ -455,7 +455,7 @@ const ptBR: SectionCopy = {
     notFoundH1: 'Destino não encontrado',
     backDestinations: '← Voltar aos destinos',
     allDestinationsNav: 'Todos os destinos',
-    bookActivitiesIn: 'Ver tours: {dest}',
+    bookActivitiesIn: 'Ver tours',
     stayIn: 'Hospedar em',
     activitiesShort: 'atividades',
     mustDoKicker: 'Imperdível',
@@ -721,7 +721,7 @@ const ptBR: SectionCopy = {
     anchorTour: "tour de observação de ursos na Finlândia",
     hero: {
       eyebrow: "Vida selvagem · Na borda da Lapônia",
-      title: "Bear Kuusamo: observação de ursos na Finlândia, na borda da Lapônia",
+      title: "Bear Kuusamo, observação de ursos na Finlândia na borda da Lapônia",
     },
     intro: {
       para1: "Nas florestas de fronteira a leste de Kuusamo, onde a floresta boreal segue ininterrupta rumo à fronteira, os ursos-pardos saem da linha das árvores no longo crepúsculo do norte. A Bear Kuusamo guia viajantes para essa quietude há mais de vinte anos. É a operação de observação de ursos mais antiga da região de Ruka–Kuusamo e a mais setentrional do país.",

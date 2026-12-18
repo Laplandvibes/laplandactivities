@@ -65,20 +65,24 @@ export function OwnTripCard({ trip, placement, showPlace = true, wide }: {
  * Two cards to a row from 768 px and three from 1024 px, and the last row is always full: two cards take a half each, and a card
  * alone is a wide one (Hero 18.12.2026: one trip on the animals page left two empty places beside it).
  */
-export function OwnTripGrid({ trips, placement }: { trips: readonly OwnTrip[]; placement: string }) {
+export function OwnTripGrid({ trips, placement, phone = trips.length }: {
+  trips: readonly OwnTrip[]; placement: string;
+  /** How many cards a phone shows. The rest are behind the link to the trips page. */
+  phone?: number;
+}) {
   return (
     <div className={`${TAYSI_RUUDUKKO} gap-5`}>
       {trips.map((trip, i) => {
         const { luokka, levea } = taysiRivi(i, trips.length);
-        return <div key={trip.id} className={luokka}><OwnTripCard trip={trip} placement={placement} wide={levea} /></div>;
+        return <div key={trip.id} className={`${luokka} ${i >= phone ? 'max-md:hidden' : ''}`}><OwnTripCard trip={trip} placement={placement} wide={levea} /></div>;
       })}
     </div>
   );
 }
 
 /** The trips as a section of another page: nothing at all while there are none. At most `max`, the rest behind the link to the trips page. */
-export default function OwnTrips({ trips, total, placement, max = 6, className = '' }: {
-  trips: readonly OwnTrip[]; total: number; placement: string; max?: number; className?: string;
+export default function OwnTrips({ trips, total, placement, max = 6, phone, className = '' }: {
+  trips: readonly OwnTrip[]; total: number; placement: string; max?: number; phone?: number; className?: string;
 }) {
   const lang = useLang();
   const to = useLocalePath();
@@ -90,7 +94,7 @@ export default function OwnTrips({ trips, total, placement, max = 6, className =
         <h2 className="font-heading text-3xl sm:text-4xl lv-head tracking-wide text-balance">{t.title}</h2>
         <p className="mx-auto mt-2 max-w-2xl text-base leading-relaxed text-snow/80 text-pretty">{t.lead}</p>
       </div>
-      <OwnTripGrid trips={trips.slice(0, max)} placement={placement} />
+      <OwnTripGrid trips={trips.slice(0, max)} placement={placement} phone={phone} />
       {total > Math.min(trips.length, max) && (
         <p className="mt-6 text-center">
           <Link to={to('/local-tours')} className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border border-white/30 bg-white/10 px-6 text-sm font-semibold text-snow transition-colors">

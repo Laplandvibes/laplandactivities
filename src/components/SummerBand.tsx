@@ -66,8 +66,8 @@ export default function SummerBand() {
 
   return (
     <section className="lv-aurora-veil bg-deep-night border-y border-white/5">
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 py-14 sm:py-20">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center mb-10">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 py-9 sm:py-20">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center mb-5 sm:mb-10">
           <div className="lg:col-span-7 text-center lg:text-left">
             <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-vibe-pink/15 border border-vibe-pink/35 mb-4">
               <SeasonIcon className="w-3.5 h-3.5 text-vibe-pink" />
@@ -99,7 +99,7 @@ export default function SummerBand() {
             </div>
           </div>
 
-          <div className="lg:col-span-5">
+          <div className="lg:col-span-5 max-sm:hidden">
             <div className="relative rounded-2xl overflow-hidden aspect-[4/5] sm:aspect-[16/10] lg:aspect-[4/5] border border-white/10">
               <SmartImage
                 src={bandImg}

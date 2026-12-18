@@ -3,9 +3,10 @@ import { respImg } from '../lib/respImg';
 import { TAYSI_RUUDUKKO, taysiRivi } from '../lib/taysiRivi';
 import scandinavianoutdoorRail from '../shared/ads/rails/scandinavianoutdoor'
 import scandinavianoutdoorPicks from '../shared/ads/data/scandinavianoutdoorPicks'
+import { useState } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Snowflake, Leaf, Sun, Trees, Sparkles } from 'lucide-react';
+import { ArrowRight, ChevronDown, Snowflake, Leaf, Sun, Trees, Sparkles } from 'lucide-react';
 import Hero from '../components/Hero';
 import ActivityCard from '../components/ActivityCard';
 import BookingCTA from '../components/BookingCTA';
@@ -29,6 +30,7 @@ import GygPicks from '../components/GygPicks';
 import { AppPromoHero } from '../components/AppPromo';
 import OwnTrips from '../components/OwnTrips';
 import { useOwnTrips } from '../lib/useOwnTrips';
+import { RETKET } from '../locales/retket';
 
 // Sibling LaplandVibes ecosystem sites linked from the home page, index-aligned
 // to COPY[lang].relatedSites.links. These are OUR OWN sites — plain in-content
@@ -67,6 +69,10 @@ const HOME_DESC: Record<Lang, string> = {
 
 const SEASON_ICONS = [Snowflake, Trees, Sun, Leaf];
 const SEASON_ACCENTS = ['arctic-cyan', 'aurora-green', 'vibe-pink', 'vibe-pink'];
+/** Kuluva kausi samassa järjestyksessä kuin COPY.home.seasons: talvi 11–3, kevät 4–5, kesä 6–8, syksy 9–10. */
+const kausiNyt = (): number => { const k = new Date().getMonth() + 1; return k >= 11 || k <= 3 ? 0 : k <= 5 ? 1 : k <= 8 ? 2 : 3; };
+/** Puhelimella pitkästä listasta näkyy näin monta, ja nappi avaa loput samaan kohtaan (SAANNOT.md kohta 53). */
+const PUHELIMELLA = 4;
 
 // Per-question links to the pages that back each FAQ answer (Vesa 2026-07-07:
 // FAQ answers must point to our own supporting content). Labels reuse the
@@ -88,6 +94,8 @@ export default function Home() {
   const own = useOwnTrips(lang).trips;
   const featured = getFeaturedActivities();
   const featuredImgs = assignActivityImages(featured, SLIDERIN_KUVAT);  // list-aware: alternates multi-image themes, no adjacent repeats
+  const [kaikkiPoiminnat, setKaikkiPoiminnat] = useState(false);
+  const [kausi, setKausi] = useState(kausiNyt);
   const totalActivities = activities.length;
   const totalDestinations = destinations.length;
 
@@ -159,9 +167,9 @@ export default function Home() {
           Ei mainosta eikä talon omaa puhetta ensimmäiseksi (Vesa 18.9.2026
           etusivusääntö, 19.9. tälle sivustolle: "heti action"). */}
       {/* CATEGORIES bento */}
-      <section id="categories" className="pt-10 pb-16 sm:py-24 px-4 bg-deep-night">
+      <section id="categories" className="pt-8 pb-9 sm:py-24 px-4 bg-deep-night">
         <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-10 sm:mb-14">
+          <div className="text-center mb-6 sm:mb-14">
             <span className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase">{c.categoriesKicker}</span>
             <h2 className="font-heading text-4xl sm:text-6xl text-snow mt-2 tracking-wide">{c.categoriesH2}</h2>
             <p className="text-snow/65 mt-3 max-w-xl mx-auto text-sm sm:text-base max-lg:text-left">
@@ -183,7 +191,8 @@ export default function Home() {
                   to={to(`/categories/${cat.slug}`)}
                   className={`group relative rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-vibe-pink/10 transition-all border border-white/10 hover:border-vibe-pink/30 ${
                     // Pienet kortit 184 → 216 px (sm+): valokuvasta näkyi alle puolet tekstipohjan yläpuolella.
-                    isBig ? 'col-span-2 row-span-2 h-72 sm:h-[28rem]' : isWide ? 'col-span-2 h-44 sm:h-[13.5rem]' : 'h-44 sm:h-[13.5rem]'
+                    // Puhelimella kaikki laatat ovat yhtä matalia kahdessa palstassa (SAANNOT.md 49): nimi ja kuva, lukumäärä tabletista ylöspäin.
+                    isBig ? 'h-28 sm:col-span-2 sm:row-span-2 sm:h-[28rem]' : isWide ? 'col-span-2 h-28 sm:h-[13.5rem]' : 'h-28 sm:h-[13.5rem]'
                   }`}
                 >
                   {/* 17.10.2026 (Vesa: "kuvat näyttää pixelöidyltä"): leveä kortti on puolet ruudukosta,
@@ -210,18 +219,18 @@ export default function Home() {
                   <PhotoCredit src={imageForCategory(cat.slug)} />
                   {/* 15.11.2026: .lv-scrim-kortti (index.css) pitää 75 %:n tason kahdelle riville rivittyvän
                       otsikon yläriville asti; häivytys vain yläpehmusteessa (pt-10 / sm:pt-12). */}
-                  <div className="absolute inset-x-0 bottom-0 p-4 sm:p-6 pt-10 sm:pt-12 lv-scrim-kortti">
+                  <div className="absolute inset-x-0 bottom-0 p-3 sm:p-6 pt-8 sm:pt-12 lv-scrim-kortti">
                     <h3 className={`font-heading text-snow tracking-wide group-hover:text-vibe-pink transition-colors ${
-                      isBig ? 'text-2xl sm:text-4xl' : 'text-lg sm:text-xl'
+                      isBig ? 'text-base leading-tight sm:text-4xl' : 'text-base leading-tight sm:text-xl'
                     }`}>{cat.name}</h3>
-                    <p className="text-snow/80 text-xs mt-1">{count} {c.activitiesLabel}</p>
+                    <p className="max-sm:hidden text-snow/80 text-xs mt-1">{count} {c.activitiesLabel}</p>
                   </div>
                 </Link>
               );
             })}
           </div>
 
-          <div className="text-center mt-10">
+          <div className="text-center mt-5 sm:mt-10">
             <Link to={to('/categories')} className="lv-tap inline-flex items-center gap-2 text-vibe-pink hover:text-pink-300 font-semibold transition-colors">
               {c.viewAllCategories} <ArrowRight className="w-4 h-4" />
             </Link>
@@ -231,8 +240,8 @@ export default function Home() {
 
       {/* [LV-OMAT-RETKET] Paikallisten yritysten omat retket kategorioiden jälkeen; mitään ei piirry, kun niitä ei ole. */}
       {own.length > 0 && (
-        <div className="bg-deep-night px-4 pb-16 sm:px-6">
-          <OwnTrips trips={own} total={own.length} placement="home" max={3} className="mx-auto max-w-7xl" />
+        <div className="bg-deep-night px-4 pb-9 sm:px-6 sm:pb-16">
+          <OwnTrips trips={own} total={own.length} placement="home" max={3} phone={2} className="mx-auto max-w-7xl" />
         </div>
       )}
 
@@ -249,7 +258,7 @@ export default function Home() {
           Eri tuote kuin GYG-retket, joten ne eivat syo toisiaan.
           Different product than the GYG activity CTAs, so no cannibalisation;
           disclosure lives in the shared Footer bottom strip. */}
-      <section className="px-4 pb-16 bg-deep-night">
+      <section className="px-4 pb-9 sm:pb-16 bg-deep-night">
         <div className="max-w-5xl mx-auto">
           <ProductRail
             partner={scandinavianoutdoorRail}
@@ -271,9 +280,9 @@ export default function Home() {
         pickupIata="RVN"
       />
 
-      <section id="experiences" className="py-16 sm:py-24 px-4 bg-deep-night border-t border-white/5">
+      <section id="experiences" className="py-9 sm:py-24 px-4 bg-deep-night border-t border-white/5">
         <div className="max-w-7xl mx-auto">
-          <div className="flex flex-col items-center text-center gap-4 mb-10 lg:flex-row lg:items-end lg:justify-between lg:text-left">
+          <div className="flex flex-col items-center text-center gap-4 mb-10 lg:flex-row lg:items-end lg:justify-between lg:text-left max-sm:mb-5">
             <div>
               <span className="text-arctic-cyan text-xs font-semibold tracking-[0.25em] uppercase">{c.featuredKicker}</span>
               <h2 className="font-heading text-3xl sm:text-5xl text-snow mt-1 tracking-wide">{c.featuredH2}</h2>
@@ -291,29 +300,54 @@ export default function Home() {
           <div className={`${TAYSI_RUUDUKKO} gap-6`}>
             {featured.map((act, i) => {
               const { luokka, levea } = taysiRivi(i, featured.length);
-              return <div key={act.id} className={luokka}><ActivityCard activity={act} image={featuredImgs[i]} levea={levea} /></div>;
+              return <div key={act.id} className={`${luokka} ${!kaikkiPoiminnat && i >= PUHELIMELLA ? 'max-md:hidden' : ''}`}><ActivityCard activity={act} image={featuredImgs[i]} levea={levea} lyhyt /></div>;
             })}
           </div>
+          {!kaikkiPoiminnat && featured.length > PUHELIMELLA && (
+            <p className="mt-5 text-center md:hidden">
+              <button
+                type="button"
+                onClick={() => setKaikkiPoiminnat(true)}
+                className="inline-flex min-h-[48px] w-full items-center justify-center gap-2 rounded-full border border-white/30 bg-white/10 px-6 text-base font-semibold text-snow"
+              >
+                {RETKET[lang].all.replace('{n}', String(featured.length))} <ChevronDown className="h-4 w-4" aria-hidden="true" />
+              </button>
+            </p>
+          )}
         </div>
       </section>
 
       <SummerBand />
 
-      <section id="seasons" className="py-16 sm:py-24 px-4 aurora-bg relative overflow-hidden border-y border-white/5">
+      <section id="seasons" className="py-9 sm:py-24 px-4 aurora-bg relative overflow-hidden border-y border-white/5">
         <div className="absolute inset-0 shimmer pointer-events-none" />
         <div className="relative max-w-7xl mx-auto">
-          <div className="text-center mb-10">
+          <div className="text-center mb-5 sm:mb-10">
             <span className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase">{c.seasonsKicker}</span>
             <h2 className="font-heading text-3xl sm:text-5xl md:text-6xl text-snow mt-2 tracking-wide">{c.seasonsH2}</h2>
             <p className="text-snow/65 mt-3 max-w-xl mx-auto max-lg:text-left">{c.seasonsLead}</p>
           </div>
 
+          {/* Puhelimella yksi kortti, jonka yläpuolelta valitaan kausi. Kaikki neljä tekstiä ovat sivun koodissa. */}
+          <div className="mb-3 grid grid-cols-4 gap-1 rounded-full border border-[#9DB4D2] bg-white p-1 sm:hidden">
+            {c.seasons.map((s, i) => (
+              <button
+                key={s.name}
+                type="button"
+                aria-pressed={i === kausi}
+                onClick={() => setKausi(i)}
+                className={`min-h-[44px] rounded-full px-1 text-[14px] font-semibold ${i === kausi ? 'bg-[#002F6C] text-white' : 'text-[#0F172A]'}`}
+              >
+                {s.name}
+              </button>
+            ))}
+          </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {c.seasons.map((s, i) => {
               const Icon = SEASON_ICONS[i] ?? Sun;
               const accent = SEASON_ACCENTS[i] ?? 'vibe-pink';
               return (
-                <div key={s.name} className="bg-white border border-[#9DB4D2] rounded-2xl p-6 shadow-[0_24px_48px_-34px_rgba(15,23,42,0.45)]">
+                <div key={s.name} className={`bg-white border border-[#9DB4D2] rounded-2xl p-5 sm:p-6 shadow-[0_24px_48px_-34px_rgba(15,23,42,0.45)] ${i === kausi ? '' : 'max-sm:hidden'}`}>
                   <div className="flex items-center gap-2 mb-3">
                     <Icon className={`w-5 h-5 text-${accent}`} />
                     <h3 className="font-heading text-2xl text-deep-night tracking-wide">{s.name}</h3>
@@ -327,9 +361,9 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="destinations" className="py-16 sm:py-24 px-4 bg-deep-night">
+      <section id="destinations" className="py-9 sm:py-24 px-4 bg-deep-night">
         <div className="max-w-7xl mx-auto">
-          <div className="flex flex-col items-center text-center gap-4 mb-10 lg:flex-row lg:items-end lg:justify-between lg:text-left">
+          <div className="flex flex-col items-center text-center gap-4 mb-10 lg:flex-row lg:items-end lg:justify-between lg:text-left max-sm:mb-5 max-sm:gap-2">
             <div>
               <span className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase">{c.destinationsKicker}</span>
               <h2 className="font-heading text-3xl sm:text-5xl text-snow mt-1 tracking-wide">{totalDestinations} {c.destinationsH2}</h2>
@@ -339,7 +373,8 @@ export default function Home() {
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+          {/* Puhelimella kaikki kohteet ovat samanlaisia pieniä laattoja alla, joten kahta isoa ei näytetä siellä. */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4 max-sm:hidden">
             {destinations.slice(0, 2).map((rawDest) => {
               const dest = localizeDestination(rawDest, lang);
               return (
@@ -365,7 +400,7 @@ export default function Home() {
           </div>
 
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
-            {destinations.slice(2).map((rawDest) => {
+            {destinations.map((rawDest, i) => {
               const dest = localizeDestination(rawDest, lang);
               return (
               <Link
@@ -374,17 +409,17 @@ export default function Home() {
                 // 18.10.2026 (Vesa: "ihan päin vittua tekstit kohdennettu"): alle lg kuva ylhäällä puhtaana ja teksti
                 // sen alla vasemmalla. Ennen nimi, katkeava kuvaus ja kuvateksti oli ahdettu 176 px:n laatan alareunaan,
                 // ja pitkä nimi ("Tornio, Haaparanta ja Kemi") nosti tekstin eri korkeudelle kuin naapurissa.
-                className="group relative flex flex-col rounded-xl overflow-hidden bg-white/[0.04] border border-white/10 hover:border-vibe-pink/30 transition-all lg:block lg:h-52 lg:bg-transparent"
+                className={`group relative flex flex-col rounded-xl overflow-hidden bg-white/[0.04] border border-white/10 hover:border-vibe-pink/30 transition-all lg:block lg:h-52 lg:bg-transparent ${i < 2 ? 'sm:hidden' : ''}`}
               >
-                <div className="relative h-28 sm:h-32 overflow-hidden lg:absolute lg:inset-0 lg:h-auto">
+                <div className="relative h-[72px] sm:h-32 overflow-hidden lg:absolute lg:inset-0 lg:h-auto">
                   <img src={imageForDestination(dest.slug)} {...respImg(imageForDestination(dest.slug), 'card')} alt={dest.name} className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" style={{ objectPosition: focalFor(imageForDestination(dest.slug)) }} loading="lazy"  decoding="async" width="800" height="600"/>
                   <div className="hidden lg:block absolute inset-0 bg-gradient-to-t from-deep-night/95 via-deep-night/55 via-30% to-transparent to-60%" />
                   <PhotoCredit src={imageForDestination(dest.slug)} />
                 </div>
                 {/* lg+: pb-5 (20 px), koska kuvakuitti ulottuu laatan alareunasta 17 px:iin. */}
-                <div className="lg:lv-night flex-1 p-3 lg:absolute lg:bottom-0 lg:left-0 lg:right-0 lg:pb-5">
-                  <h3 className="font-heading text-lg text-snow tracking-wide leading-tight group-hover:text-vibe-pink transition-colors">{dest.name}</h3>
-                  <p className="text-snow/80 text-xs leading-snug mt-0.5 line-clamp-2 lg:line-clamp-1 lg:text-[13px]">{dest.tagline}</p>
+                <div className="lg:lv-night flex-1 px-3 py-2.5 sm:p-3 lg:absolute lg:bottom-0 lg:left-0 lg:right-0 lg:pb-5">
+                  <h3 className="font-heading text-base sm:text-lg text-snow tracking-wide leading-tight group-hover:text-vibe-pink transition-colors">{dest.name}</h3>
+                  <p className="max-sm:hidden text-snow/80 text-xs leading-snug mt-0.5 line-clamp-2 lg:line-clamp-1 lg:text-[13px]">{dest.tagline}</p>
                 </div>
               </Link>
               );
@@ -404,25 +439,29 @@ export default function Home() {
         <AppPromoHero />
       </div>
 
-      <HotelsStrip />
+      {/* Majoitus ja auto ovat puhelimella kerran, ylempänä (BookingCTA). Tabletista ylöspäin majoitus näkyy myös kuvina. */}
+      <div className="max-sm:hidden">
+        <HotelsStrip />
+      </div>
 
       {/* RELATED ECOSYSTEM SITES — in-content internal links to topically-relevant
           LaplandVibes spokes. Keyword-rich anchors, rel="noopener" (NOT affiliate). */}
-      <section id="related-sites" className="py-16 sm:py-24 px-4 bg-deep-night border-t border-white/5">
+      <section id="related-sites" className="py-9 sm:py-24 px-4 bg-deep-night border-t border-white/5">
         <div className="max-w-5xl mx-auto">
-          <div className="text-center mb-10 sm:mb-14">
+          <div className="text-center mb-5 sm:mb-14">
             <span className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase">{rs.kicker}</span>
             <h2 className="font-heading text-3xl sm:text-5xl text-snow mt-2 tracking-wide">{rs.h2}</h2>
-            <p className="text-snow/65 mt-3 max-w-2xl mx-auto text-sm sm:text-base max-lg:text-left">{rs.lead}</p>
+            <p className="max-sm:hidden text-snow/65 mt-3 max-w-2xl mx-auto text-sm sm:text-base max-lg:text-left">{rs.lead}</p>
           </div>
 
-          <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-4 md:[&>*:last-child:nth-child(odd)]:col-span-2">
+          {/* Puhelimella yksi luettelo, tabletista ylöspäin omat laatikot. */}
+          <ul className="grid grid-cols-1 md:grid-cols-2 sm:gap-4 md:[&>*:last-child:nth-child(odd)]:col-span-2 max-sm:border max-sm:border-[#9DB4D2] max-sm:bg-white max-sm:shadow-[0_2px_4px_rgb(0_47_108/0.07),0_22px_34px_-22px_rgb(0_47_108/0.5)] max-sm:rounded-2xl max-sm:px-4 max-sm:divide-y max-sm:divide-[#D5E2F0]">
             {rs.links.map((link, i) => {
               const site = RELATED_SITES[i];
               if (!site) return null;
               return (
                 <li key={site.host}>
-                  <p className="group flex items-start gap-3 rounded-2xl border border-white/10 bg-white/[0.03] p-5 sm:p-6 hover:border-vibe-pink/30 hover:bg-white/[0.05] transition-colors">
+                  <p className="group flex items-start gap-3 py-3 sm:rounded-2xl sm:border sm:border-white/10 sm:bg-white/[0.03] sm:p-6 sm:hover:border-vibe-pink/30 sm:hover:bg-white/[0.05] transition-colors">
                     <Sparkles className="w-4 h-4 text-vibe-pink shrink-0 mt-1" aria-hidden="true" />
                     <span className="text-snow/80 text-sm sm:text-base leading-relaxed">
                       {link.pre}{' '}
@@ -446,12 +485,12 @@ export default function Home() {
       </section>
 
       {/* FAQ — visible Q&A that mirrors the FAQPage JSON-LD above */}
-      <section id="faq" className="py-16 sm:py-24 px-4 bg-deep-night border-t border-white/5" aria-labelledby="faq-h2">
+      <section id="faq" className="py-9 sm:py-24 px-4 bg-deep-night border-t border-white/5" aria-labelledby="faq-h2">
         <div className="max-w-3xl mx-auto">
-          <div className="text-center mb-10 sm:mb-14">
+          <div className="text-center mb-5 sm:mb-14">
             <span className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase">{faq.kicker}</span>
             <h2 id="faq-h2" className="font-heading text-3xl sm:text-5xl text-snow mt-2 tracking-wide">{faq.h2}</h2>
-            <p className="text-snow/65 mt-3 max-w-2xl mx-auto text-sm sm:text-base max-lg:text-left">{faq.lead}</p>
+            <p className="max-sm:hidden text-snow/65 mt-3 max-w-2xl mx-auto text-sm sm:text-base max-lg:text-left">{faq.lead}</p>
           </div>
 
           <div className="space-y-3">
@@ -460,8 +499,8 @@ export default function Home() {
                 key={i}
                 className="group rounded-2xl border border-white/10 bg-white/[0.03] open:bg-white/[0.05] transition-colors"
               >
-                <summary className="flex items-center justify-between gap-4 cursor-pointer list-none p-5 sm:p-6">
-                  <span className="font-heading text-xl sm:text-2xl text-snow tracking-wide">{item.q}</span>
+                <summary className="flex items-center justify-between gap-4 cursor-pointer list-none px-4 py-3.5 sm:p-6">
+                  <span className="font-heading text-[17px] leading-snug sm:text-2xl text-snow tracking-wide">{item.q}</span>
                   <ArrowRight className="w-5 h-5 text-vibe-pink shrink-0 transition-transform duration-200 group-open:rotate-90" aria-hidden="true" />
                 </summary>
                 <div className="px-5 sm:px-6 pb-5 sm:pb-6 -mt-1">

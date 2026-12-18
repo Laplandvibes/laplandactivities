@@ -40,7 +40,7 @@ const nl: SectionCopy = {
           body: "De roze zalm (Oncorhynchus gorbuscha) hoort thuis in de noordelijke Stille Oceaan. Vanaf eind jaren 1950 uitgezet in Noordwest-Rusland, dringt hij nu in oneven jaren massaal de Teno, Näätämö en Noord-Noorwegen binnen, en het Finse register van invasieve soorten (vieraslajit.fi) merkt hem aan als schadelijk. Zijn aantallen schommelen van jaar tot jaar sterk, dus hengelaars wordt gevraagd elke gevangen roze zalm te houden en te melden in plaats van terug te zetten.",
         },
         {
-          title: "Koningskrab: gewild en invasief",
+          title: "Koningskrab, gewild en invasief",
           body: "De rode koningskrab werd vanuit de Stille Oceaan naar de Barentszzee overgebracht en verspreidde zich westwaarts langs de kust van Finnmark. Hij is waardevol genoeg om een hele safari-industrie te dragen, en toch invasief genoeg dat Noorwegen een tweezonesysteem hanteert: een quotagereguleerde visserij in het oosten en een vrije bestrijdingszone in het westen om de verspreiding af te remmen.",
         },
         {
@@ -109,7 +109,7 @@ const nl: SectionCopy = {
       body: "Het Inari-meer, met circa 1.040 km² het op twee na grootste van Finland, is de blikvanger: vlagzalm, baars en marene binnen bereik, plus de gewilde riddervis (minimaal 45 cm in Inari, en een zeldzame vangst). Het is groot, open water, dus ga met een local of een gids. Kleinere wateren zoals de Ounasjärvi en de meren rond Levi geven gemakkelijk baars, marene en vlagzalm. Basis-ijsvissen is er overal gratis; begeleide tochten worden ruim aangeboden. Minimummaten en vergunningen volgens eräluvat.fi.",
     },
     tornioBox: {
-      title: "Tornio-zalm 2026: voordat u uitwerpt",
+      title: "Tornio-zalm 2026, voordat u uitwerpt",
       facts: [
         { value: "8 jun–15 aug", label: "Zalmseizoen 2026, opent om 19:00" },
         { value: "1", label: "zalm per 24 uur" },
@@ -130,7 +130,7 @@ const nl: SectionCopy = {
       ctaStay: "Vergelijk verblijfplekken in Pello",
     },
     iceFishing: {
-      title: "IJsvissen: de makkelijkste manier om te beginnen",
+      title: "IJsvissen, de makkelijkste manier om te beginnen",
       body: "Pilkki, één korte hengel met een jig, is het meest beginnervriendelijke vissen in Lapland: gratis, geen vergunning, elke leeftijd, op gewone meren onder het Finse algemene visrecht (volgens eräluvat.fi). De uitzonderingen zijn de stroomversnellingen van zalmrivieren, verboden gebieden en bepaalde bijzondere plekken, plus alles wat verder gaat dan één hengel (tip-ups, netten, zetlijnen), waarvoor de heffing en een vergunning nodig zijn. Beste wateren: het Inari-meer, de Ounasjärvi en de meren rond Levi voor baars, marene en vlagzalm.",
       safetyTitle: "IJsveiligheid",
       safetyBody: "Meerijs is onbetrouwbaar bij in- en uitstromen, stroomversnellingen en zones waar het waterpeil van reservoirs wordt afgelaten. Controleer de dikte, blijf van stromend water af, en neem een lokale gids mee op grote open wateren zoals Inari. Dit is veiligheidsadvies, geen regelgeving, maar de meren geven geen tweede kans.",
@@ -141,7 +141,7 @@ const nl: SectionCopy = {
       fee: "Nationale visbeheerheffing (2026): 47 € voor het kalenderjaar, 16 € voor zeven dagen of 6 € voor één dag, volgens eräluvat.fi. Verplicht voor hengelaars met kunstaas, spinner en sleeplijn van 18 tot 69 jaar; gratis voor wie jonger is dan 18 of 70 jaar of ouder (en voor wie op 31 december 2023 65 was geworden). Bewaar het bewijs.",
       freeRights: "Gratis algemene rechten: vissen met de dobber, ijsvissen (pilkki) en het haringtuig zijn gratis voor iedereen: geen heffing, geen vergunning. Ook vissen met kunstaas aan één hengel is een algemeen recht, maar de groep van 18–69 heeft daarvoor toch de betaalde nationale heffing nodig. Niets hiervan geldt in de stroomversnellingen met trekvis of op verboden / bijzondere plekken.",
       waterPermits: "Watergebonden vergunningen: bovenop de heffing heeft vissen met kunstaas of meerdere hengels een vergunning nodig voor het exacte water: Metsähallitus-vergunningen voor staatswater via eräluvat.fi, lokale osakaskunta- / visserijgebiedvergunningen op gedeelde wateren, of de speciale grensriviervergunningen voor de Teno en de Tornio. De voorwaarden per vergunning zijn vaak strenger dan de nationale ondergrenzen.",
-      sizesTitle: "Nationale minimummaten (ondergrenzen: lokale regels kunnen strenger zijn)",
+      sizesTitle: "Nationale minimummaten, die lokaal strenger kunnen zijn",
       sizes: [
         "Zalm: 60 cm in het algemeen, 50 cm in de Botnische Golf ten noorden van 63°30′N. Riviersluiting 1 sept–30 nov.",
         "Forel (vetvin intact): 50 cm ten noorden van 67°N, 60 cm tussen 64° en 67°N. Volledig beschermd in alle zeegebieden sinds 2019.",
@@ -159,11 +159,11 @@ const nl: SectionCopy = {
       warnThirdParty: "Koop hem alleen bij de officiële shop, tenonkalaluvat.fi. Boek de wettelijke vergunning niet via websites van derden. Een verkeerde of ongeldige vergunning op een grensrivier betekent illegaal vissen.",
     },
     norway: {
-      title: "De grens over naar Noorwegen: zeevissen en koningskrab",
+      title: "Zeevissen en koningskrab in Noorwegen",
       seaBody: "Zeevissen in Noorwegen is gratis voor iedereen, maar buitenlanders mogen alleen handgereedschap gebruiken: hengel, handlijn of jig; netten, korven en beuglijnen zijn verboden (precies daarom kunt u zelf geen koningskrab vangen). Uw vangst verkopen is illegaal. Winterkabeljauw voor de kust van Finnmark is de trekpleister, met ook heilbot en koolvis. Noorwegen publiceert zijn minimummaten op lovdata.no (Høstingsforskriften §47): kabeljauw 44 cm op open zee ten noorden van 62°N (55 cm dicht onder de kust), schelvis 40 cm, heilbot 84 cm en 7,2 kg, koolvis 45 cm met hengel en lijn. Eén aparte harde regel: zet elke heilbot boven 2 meter terug. Houd 100 m afstand van viskwekerijen, draag een reddingsvest, en let erop dat een vaarbewijs verplicht is voor iedereen geboren in 1980 of later op grotere vaartuigen.",
-      exportTitle: "Vis mee naar huis nemen: de exportregel",
+      exportTitle: "Exportregel voor vis die u mee naar huis neemt",
       exportBody: "Ter plaatse eten, of een dag gratis vissen, is prima. Om vis over de grens mee te nemen bent u beperkt tot 15 kg per persoon, twee keer per kalenderjaar in 2026, dalend naar 10 kg vanaf 1 januari 2027, en alleen als de vangst afkomstig is van een toeristische visserij-onderneming die is geregistreerd bij het Directoraat voor Visserij, dat dagelijkse vangstrapporten moet indienen en uw exportdocument moet afgeven. Minimumleeftijd 12; trofeevis telt niet mee voor de limiet. Een koelbox vol kabeljauw van een willekeurige rots de grens over rijden is niet toegestaan. Volgens fiskeridir.no en toll.no.",
-      crabTitle: "Koningskrab: alleen met een vergunde aanbieder",
+      crabTitle: "Koningskrab alleen met een vergunde aanbieder",
       crabBody: "Toeristen mogen zelf geen koningskrab vangen. Het is alleen legaal via een vergunde aanbieder met een toegewezen toeristenquotum, geconcentreerd rond Kirkenes en Varanger. Het quotagereguleerde gebied van Noorwegen ligt ten oosten van 26°O (ruwweg de Noordkaap), waar het minimale rugschild 13 cm is en het toeristenquotum voor 2026 10 ton mannelijke krabben bedraagt; ten westen van die lijn ligt een vrije bestrijdingszone. Vraag uw aanbieder naar de actuele regels voor maat en geslacht. De vergunningsvoorwaarden liggen bij hen. Volgens fiskeridir.no.",
       cta: "Boek een koningskrab-safari",
       ribLabel: "Zomerse RIB-safari",
@@ -191,7 +191,7 @@ const nl: SectionCopy = {
       ],
     },
     faq: {
-      title: "Vissen in Lapland: FAQ",
+      title: "Veelgestelde vragen over vissen in Lapland",
       items: [
         {
           q: "Heb ik een vergunning nodig om te ijsvissen?",
@@ -404,7 +404,7 @@ const nl: SectionCopy = {
   },
   destinationPage: {
     notFoundH1: 'Bestemming niet gevonden', backDestinations: '← Terug naar bestemmingen',
-    allDestinationsNav: 'Alle bestemmingen', bookActivitiesIn: 'Bekijk tours: {dest}',
+    allDestinationsNav: 'Alle bestemmingen', bookActivitiesIn: 'Bekijk tours',
     stayIn: 'Verblijf in', activitiesShort: 'activiteiten',
     mustDoKicker: 'Niet missen', mustDoH2: "Onze keuze ter plaatse",
     localKicker: 'Lokale info', localH2: 'Insider-tips',
@@ -660,7 +660,7 @@ const nl: SectionCopy = {
     anchorTour: "berentour in Finland",
     hero: {
       eyebrow: "Wilde dieren · Aan de rand van Lapland",
-      title: "Bear Kuusamo: ethisch beren kijken in Finland, aan de rand van Lapland",
+      title: "Bear Kuusamo, ethisch beren kijken in Finland aan de rand van Lapland",
     },
     intro: {
       para1: "In de grensbossen ten oosten van Kuusamo, waar het boreale bos ononderbroken naar de grens loopt, stappen bruine beren in de lange noordelijke schemering uit de bosrand. Bear Kuusamo begeleidt reizigers al meer dan twintig jaar naar die stilte. Het is het oudste berenkijkbedrijf in de regio Ruka–Kuusamo en het noordelijkste van het land.",

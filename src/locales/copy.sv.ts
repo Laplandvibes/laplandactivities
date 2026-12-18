@@ -152,7 +152,7 @@ const sv: SectionCopy = {
   },
   faq: {
     kicker: 'Bra att veta',
-    h2: 'Aktiviteter i Lappland: svar på dina frågor',
+    h2: 'Svar på dina frågor om aktiviteter i Lappland',
     lead: 'De vanligaste frågorna resenärer ställer innan de bokar en arktisk upplevelse.',
     items: [
       {
@@ -511,7 +511,7 @@ const sv: SectionCopy = {
           body: 'Puckellax (Oncorhynchus gorbuscha) hör hemma i norra Stilla havet. Utsatt i nordvästra Ryssland från slutet av 1950-talet strömmar den nu in i Teno, Näätämö och norra Norge under udda år, och Finlands register över invasiva arter (vieraslajit.fi) listar den som skadlig. Antalet svänger kraftigt från år till år, så fiskare ombeds behålla och rapportera varje puckellax de fångar i stället för att släppa tillbaka den.',
         },
         {
-          title: 'Kungskrabba: eftertraktad och invasiv',
+          title: 'Kungskrabban är eftertraktad och invasiv',
           body: 'Rödkungskrabban flyttades in i Barents hav från Stilla havet och spreds västerut längs Finnmarkskusten. Den är värdefull nog att bära upp en hel safariindustri, men samtidigt invasiv nog att Norge kör ett tvåzonssystem: kvotreglerat fiske i öst och en fri utrotningszon i väst för att bromsa spridningen.',
         },
         {
@@ -580,7 +580,7 @@ const sv: SectionCopy = {
       body: 'Enare träsk, Finlands tredje största med sina cirka 1 040 km², är höjdpunkten: harr, abborre och sik inom räckhåll, plus den eftertraktade fjällrödingen (minimimått 45 cm i Inari, och en sällsynt fångst). Det är ett stort, exponerat vatten, så gå med en lokal guide. Mindre vatten som Ounasjärvi och sjöarna kring Levi ger lättfångad abborre, sik och harr. Enkelt pilkfiske på alla dessa är gratis; guidade turer säljs brett. Minimimått och tillstånd enligt eräluvat.fi.',
     },
     tornioBox: {
-      title: 'Torneälvens lax 2026: innan du kastar',
+      title: 'Torneälvens lax 2026, innan du kastar',
       facts: [
         { value: "8/6–15/8", label: "Laxsäsong 2026, start kl. 19.00" },
         { value: "1", label: "lax per 24 timmar" },
@@ -601,7 +601,7 @@ const sv: SectionCopy = {
       ctaStay: 'Jämför boenden i Pello',
     },
     iceFishing: {
-      title: 'Pilkfiske: den enkla vägen in',
+      title: 'Pilkfiske är den enkla vägen in',
       body: 'Pilkfiske, ett kort spö och ett pilkbete, är det mest nybörjarvänliga fisket i Lappland: gratis, utan tillstånd, oavsett ålder, på vanliga sjöar under Finlands allemansrätt för fiske (enligt eräluvat.fi). Undantagen är laxälvarnas forsar, förbjudna områden och vissa specialplatser, samt allt utöver ett enda spö (sax, nät, långrevar) som kräver avgiften och ett tillstånd. Bästa vattnen: Enare träsk, Ounasjärvi och sjöarna kring Levi för abborre, sik och harr.',
       safetyTitle: 'Issäkerhet',
       safetyBody: 'Sjöis är opålitlig nära inlopp, utlopp, forsar och zoner där vattenmagasin regleras. Kontrollera tjockleken, håll dig borta från strömmande vatten, och ta med en lokal guide på stora öppna vatten som Inari. Det här är säkerhetsråd, inte en föreskrift, men sjöarna gör inga undantag.',
@@ -612,7 +612,7 @@ const sv: SectionCopy = {
       fee: 'Statlig fiskevårdsavgift (2026): 47 € för kalenderåret, 16 € för sju dygn, eller 6 € för ett dygn, enligt eräluvat.fi. Obligatorisk för drag-, spinn- och trollingfiskare mellan 18 och 69 år; gratis för under 18 år och alla från 70 år (samt de som fyllde 65 år senast 31 december 2023). Ha kvittot med dig.',
       freeRights: 'Fria allemansrättigheter: metspöfiske, pilkfiske och strömmingsrigg är gratis för alla: ingen avgift, inget tillstånd. Dragfiske med ett spö är också en allemansrätt, men gruppen 18–69 år behöver ändå betala den statliga avgiften för det. Inget av detta gäller i vandringsfiskens forsar eller på förbjudna/särskilda platser.',
       waterPermits: 'Vattenspecifika tillstånd: utöver avgiften kräver drag- eller flerspöfiske ett tillstånd för just det vattnet, Metsähallitus tillstånd för statens vatten via eräluvat.fi, lokala tillstånd från osakaskunta / fiskeriområden på gemensamma vatten, eller de särskilda gränsälvstillstånden för Teno och Torneälven. Villkoren per tillstånd är ofta strängare än de statliga miniminivåerna.',
-      sizesTitle: 'Statliga minimimått (golv: lokala regler kan vara strängare)',
+      sizesTitle: 'Statliga minimimått som lokala regler kan skärpa',
       sizes: [
         'Lax: 60 cm generellt, 50 cm i Bottenviken norr om 63°30′N. Älvstängning 1 september–30 november.',
         'Öring (med kvarsittande fettfena): 50 cm norr om 67°N, 60 cm mellan 64° och 67°N. Helt fridlyst i alla havsområden sedan 2019.',
@@ -630,11 +630,11 @@ const sv: SectionCopy = {
       warnThirdParty: 'Köp det bara från den officiella butiken, tenonkalaluvat.fi. Boka inte tillståndet via tredjepartssajter: ett felaktigt eller ogiltigt tillstånd på en gränsälv innebär olagligt fiske.',
     },
     norway: {
-      title: 'Över till Norge: havsfiske och kungskrabba',
+      title: 'Havsfiske och kungskrabba i Norge',
       seaBody: 'Havsfiske i Norge är gratis för alla, men utlänningar får bara använda handhållna redskap: spö, handlina eller pilk; nät, tinor och långrevar är förbjudna (vilket är precis varför du inte kan fånga kungskrabba själv). Att sälja din fångst är olagligt. Vintertorsk utanför Finnmark är lockelsen, med hälleflundra och sej också. Norge publicerar sina minimimått på lovdata.no (Høstingsforskriften §47): torsk 44 cm till havs norr om 62°N (55 cm nära land), kolja 40 cm, hälleflundra 84 cm och 7,2 kg, sej 45 cm på spö och lina. En separat, strikt regel: släpp tillbaka all hälleflundra över 2 meter. Håll 100 meters avstånd från fiskodlingar, bär flytväst, och notera att båtförarbevis krävs för alla födda 1980 eller senare på större båtar.',
-      exportTitle: 'Ta med fisken hem: exportregeln',
+      exportTitle: 'Exportregeln för att ta med fisk hem',
       exportBody: 'Att äta på plats, eller en dags fritt fiske, är helt okej. För att ta med fisk över gränsen är du begränsad till 15 kg per person, två gånger per kalenderår 2026, sjunker till 10 kg från 1 januari 2027, och bara om fångsten kommer från en turistfiskeverksamhet registrerad hos Fiskeridirektoratet, som måste lämna dagliga fångstrapporter och utfärda ditt exportdokument. Lägsta ålder 12 år; troféfiskar räknas inte in i gränsen. Att köra hem en kylbox med torsk från ett slumpmässigt fiskeskär är inte tillåtet. Enligt fiskeridir.no och toll.no.',
-      crabTitle: 'Kungskrabba: bara med en licensierad researrangör',
+      crabTitle: 'Kungskrabba bara med en licensierad researrangör',
       crabBody: 'Turister får inte fånga kungskrabba själva: det är bara lagligt via en licensierad researrangör med en tilldelad turistkvot, koncentrerad kring Kirkenes och Varanger. Norges kvotreglerade område ligger öster om 26°E (ungefär Nordkapp), där minsta skalbredd är 13 cm och turistkvoten för 2026 är 10 ton hankrabbor; väster om den linjen är en fri utrotningszon. Fråga din researrangör om aktuella storleks- och könsregler. De har tillståndsvillkoren. Enligt fiskeridir.no.',
       cta: 'Boka en kungskrabbesafari',
       ribLabel: 'Sommarens RIB-safari',
@@ -662,7 +662,7 @@ const sv: SectionCopy = {
       ],
     },
     faq: {
-      title: 'Fiske i Lappland: vanliga frågor',
+      title: 'Vanliga frågor om fiske i Lappland',
       items: [
         {
           q: 'Behöver jag tillstånd för att pilka?',
@@ -722,7 +722,7 @@ const sv: SectionCopy = {
     anchorTour: "björntur i Finland",
     hero: {
       eyebrow: "Vilda djur · Vid kanten av Lappland",
-      title: "Bear Kuusamo: björnskådning i Finland, vid kanten av Lappland",
+      title: "Bear Kuusamo, björnskådning i Finland vid kanten av Lappland",
     },
     intro: {
       para1: "I gränsskogarna öster om Kuusamo, där den boreala skogen löper obruten mot gränsen, kliver brunbjörnar ut ur trädlinjen i den långa nordliga skymningen. Bear Kuusamo har guidat resenärer in i den stillheten i mer än tjugo år. Det är den äldsta björnskådningsverksamheten i Ruka–Kuusamo-regionen och den nordligaste i landet.",

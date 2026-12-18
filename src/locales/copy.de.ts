@@ -40,7 +40,7 @@ const de: SectionCopy = {
           body: 'Der Buckellachs (Oncorhynchus gorbuscha) gehört in den Nordpazifik. Seit den späten 1950er-Jahren in Nordwestrussland ausgesetzt, drängt er nun in ungeraden Jahren in den Teno, den Näätämö und nach Nordnorwegen, und Finnlands Register invasiver Arten (vieraslajit.fi) führt ihn als schädlich. Seine Zahlen schwanken von Jahr zu Jahr stark, daher werden Angler gebeten, jeden gefangenen Buckellachs zu entnehmen und zu melden, statt ihn zurückzusetzen.',
         },
         {
-          title: 'Königskrabbe: begehrt und invasiv',
+          title: 'Die Königskrabbe ist begehrt und invasiv',
           body: 'Die Rote Königskrabbe wurde aus dem Pazifik in die Barentssee gebracht und breitete sich entlang der Finnmark-Küste nach Westen aus. Sie ist wertvoll genug, um eine ganze Safari-Branche zu tragen, und zugleich invasiv genug, dass Norwegen ein Zwei-Zonen-System betreibt: eine quotenregulierte Fischerei im Osten und eine freie Bekämpfungszone im Westen, um die Ausbreitung zu bremsen.',
         },
         {
@@ -109,7 +109,7 @@ const de: SectionCopy = {
       body: 'Der Inarisee, mit rund 1.040 km² der drittgrößte Finnlands, ist der Star: Äsche, Barsch und Felchen in Reichweite, dazu der begehrte Saibling (Mindestmaß 45 cm im Inari, ein seltener Fang). Es ist großes, offenes Gewässer, gehen Sie also mit einem Einheimischen oder einem Guide. Kleinere Gewässer wie der Ounasjärvi und die Seen im Levi-Gebiet bieten leicht Barsch, Felchen und Äsche. Einfaches Eisangeln ist auf ihnen allen kostenlos; geführte Touren werden vielerorts angeboten. Mindestmaße und Genehmigungen laut eräluvat.fi.',
     },
     tornioBox: {
-      title: 'Tornio-Lachs 2026: vor dem ersten Wurf',
+      title: 'Tornio-Lachs 2026, vor dem ersten Wurf',
       facts: [
         { value: "8.6.–15.8.", label: "Lachssaison 2026, Beginn 19:00 Uhr" },
         { value: "1", label: "Lachs pro 24 Stunden" },
@@ -130,7 +130,7 @@ const de: SectionCopy = {
       ctaStay: 'Unterkünfte in Pello vergleichen',
     },
     iceFishing: {
-      title: 'Eisangeln: der einfache Einstieg',
+      title: 'Eisangeln, der einfache Einstieg',
       body: 'Pilkki, eine kurze Rute und ein gejiggter Köder, ist das anfängerfreundlichste Angeln in Lappland: kostenlos, ohne Genehmigung, in jedem Alter, an gewöhnlichen Seen unter Finnlands allgemeinem Angelrecht (laut eräluvat.fi). Die Ausnahmen sind Lachsfluss-Stromschnellen, gesperrte Gebiete und bestimmte Sonderstellen sowie alles, was über eine einzelne Rute hinausgeht (Eishaken-Automaten, Netze, Setzangeln), was die Abgabe und eine Genehmigung erfordert. Beste Gewässer: der Inarisee, der Ounasjärvi und die Seen im Levi-Gebiet für Barsch, Felchen und Äsche.',
       safetyTitle: 'Eissicherheit',
       safetyBody: 'Seeeis ist in der Nähe von Zu- und Abflüssen, Stromschnellen und Absenkzonen von Stauseen unzuverlässig. Prüfen Sie die Dicke, bleiben Sie von fließendem Wasser fern und nehmen Sie auf großen offenen Gewässern wie dem Inari einen einheimischen Guide mit. Das ist ein Sicherheitshinweis, keine Vorschrift, aber die Seen kennen keine Nachsicht.',
@@ -141,7 +141,7 @@ const de: SectionCopy = {
       fee: 'Staatliche Fischereiabgabe (2026): 47 € für das Kalenderjahr, 16 € für sieben Tage oder 6 € für einen Tag, laut eräluvat.fi. Pflicht für Köder-, Spinn- und Schleppangler von 18–69 Jahren; kostenlos für unter 18-Jährige und alle ab 70 Jahren (sowie für jene, die bis zum 31. Dezember 2023 65 Jahre alt wurden). Führen Sie den Beleg mit.',
       freeRights: 'Kostenlose allgemeine Rechte: Stippangeln, Eisangeln (pilkki) und das Heringsvorfach sind für alle kostenlos: keine Abgabe, keine Genehmigung. Auch das Köderangeln mit einer Rute ist ein allgemeines Recht, aber die Gruppe der 18- bis 69-Jährigen braucht dafür weiterhin die kostenpflichtige staatliche Abgabe. Nichts davon gilt in Wanderfisch-Stromschnellen oder an gesperrten / Sonderstellen.',
       waterPermits: 'Gewässerspezifische Genehmigungen: zusätzlich zur Abgabe braucht das Köder- oder Mehrruten-Angeln eine Genehmigung für genau das Gewässer: Genehmigungen für staatliche Gewässer von Metsähallitus über eräluvat.fi, lokale Genehmigungen der osakaskunta / Fischereigebiete an gemeinschaftlichen Gewässern, oder die besonderen Grenzfluss-Genehmigungen für Teno und Tornio. Die Bedingungen je Genehmigung sind oft strenger als die staatlichen Mindestwerte.',
-      sizesTitle: 'Staatliche Mindestmaße (Untergrenzen: lokale Regeln können strenger sein)',
+      sizesTitle: 'Staatliche Mindestmaße, lokale Regeln können strenger sein',
       sizes: [
         'Lachs: allgemein 60 cm, 50 cm in der Bottnischen Bucht nördlich von 63°30′N. Flusssperre 1. Sept.–30. Nov.',
         'Forelle (Fettflosse intakt): 50 cm nördlich von 67°N, 60 cm zwischen 64° und 67°N. In allen Meeresgebieten seit 2019 vollständig geschützt.',
@@ -159,11 +159,11 @@ const de: SectionCopy = {
       warnThirdParty: 'Kaufen Sie sie nur im offiziellen Shop tenonkalaluvat.fi. Buchen Sie die legale Genehmigung nicht über Drittanbieter-Seiten; eine falsche oder ungültige Genehmigung an einem Grenzfluss bedeutet illegales Angeln.',
     },
     norway: {
-      title: 'Hinüber nach Norwegen: Meeresangeln & Königskrabbe',
+      title: 'Meeresangeln und Königskrabbe in Norwegen',
       seaBody: 'Das Meeresangeln in Norwegen ist für alle kostenlos, aber Ausländer dürfen nur Handgerät verwenden: Rute, Handleine oder Pilker; Netze, Reusen und Langleinen sind tabu (genau deshalb können Sie Königskrabben nicht selbst fangen). Der Verkauf des Fangs ist illegal. Der winterliche Dorsch vor der Finnmark ist die Attraktion, dazu Heilbutt und Seelachs. Norwegen veröffentlicht seine Mindestmaße auf lovdata.no (Høstingsforskriften §47): Dorsch 44 cm auf hoher See nördlich von 62°N (55 cm küstennah), Schellfisch 40 cm, Heilbutt 84 cm und 7,2 kg, Seelachs 45 cm mit Rute und Leine. Eine gesonderte harte Regel: Setzen Sie jeden Heilbutt über 2 Meter zurück. Halten Sie 100 m Abstand zu Fischfarmen, tragen Sie eine Schwimmweste, und beachten Sie, dass für alle ab Jahrgang 1980 auf größeren Booten ein Bootsführerschein erforderlich ist.',
-      exportTitle: 'Fisch nach Hause bringen: die Ausfuhrregel',
+      exportTitle: 'Ausfuhrregel für Fisch auf der Heimreise',
       exportBody: 'Vor Ort essen oder ein Tag kostenloses Angeln ist in Ordnung. Um Fisch über die Grenze zu bringen, sind Sie auf 15 kg pro Person begrenzt, zweimal pro Kalenderjahr im Jahr 2026, sinkend auf 10 kg ab dem 1. Januar 2027, und nur, wenn der Fang über einen bei der Fischereidirektion registrierten Tourismus-Angelbetrieb kam, der tägliche Fangmeldungen einreichen und Ihr Ausfuhrdokument ausstellen muss. Mindestalter 12; Trophäenfische zählen nicht zum Limit. Eine Kühlbox voll Dorsch von einem beliebigen Felsen mitzunehmen ist nicht erlaubt. Laut fiskeridir.no und toll.no.',
-      crabTitle: 'Königskrabbe: nur mit lizenziertem Anbieter',
+      crabTitle: 'Königskrabbe nur mit lizenziertem Anbieter',
       crabBody: 'Touristen dürfen Königskrabben nicht selbst fangen; es ist nur über einen lizenzierten Anbieter mit zugeteilter Tourismusquote legal, konzentriert rund um Kirkenes und Varanger. Norwegens quotenreguliertes Gebiet liegt östlich von 26°E (etwa das Nordkap), wo die Mindestbreite des Rückenschilds 13 cm beträgt und die Tourismusquote 2026 bei 10 Tonnen männlicher Krabben liegt; westlich dieser Linie ist eine freie Bekämpfungszone. Fragen Sie Ihren Anbieter nach den aktuellen Größen- und Geschlechtsregeln; er hält die Genehmigungsbedingungen. Laut fiskeridir.no.',
       cta: 'Königskrabben-Safari buchen',
       ribLabel: 'Sommer-RIB-Safari',
@@ -191,7 +191,7 @@ const de: SectionCopy = {
       ],
     },
     faq: {
-      title: 'Angeln in Lappland: FAQ',
+      title: 'Häufige Fragen zum Angeln in Lappland',
       items: [
         {
           q: 'Brauche ich eine Lizenz zum Eisangeln?',
@@ -392,7 +392,7 @@ const de: SectionCopy = {
   },
   faq: {
     kicker: 'Gut zu wissen',
-    h2: 'Lappland-Aktivitäten: beantwortet',
+    h2: 'Antworten zu Lappland-Aktivitäten',
     lead: 'Die Fragen, die Reisende vor der Buchung eines arktischen Erlebnisses am häufigsten stellen.',
     items: [
       {
@@ -455,7 +455,7 @@ const de: SectionCopy = {
     notFoundH1: 'Reiseziel nicht gefunden',
     backDestinations: '← Zurück zu den Reisezielen',
     allDestinationsNav: 'Alle Reiseziele',
-    bookActivitiesIn: 'Touren ansehen: {dest}',
+    bookActivitiesIn: 'Touren ansehen',
     stayIn: 'Übernachten in',
     activitiesShort: 'Aktivitäten',
     mustDoKicker: 'Pflichtprogramm',
@@ -721,7 +721,7 @@ const de: SectionCopy = {
     anchorTour: "Bärentour in Finnland",
     hero: {
       eyebrow: "Wildtiere · Am Rand Lapplands",
-      title: "Bear Kuusamo: Bärenbeobachtung in Finnland, am Rand Lapplands",
+      title: "Bear Kuusamo, Bärenbeobachtung in Finnland am Rand Lapplands",
     },
     intro: {
       para1: "In den Grenzwäldern östlich von Kuusamo, wo der boreale Wald ununterbrochen zur Grenze hin verläuft, treten Braunbären in der langen nördlichen Dämmerung aus dem Waldrand hervor. Bear Kuusamo führt Reisende seit mehr als zwanzig Jahren in diese Stille. Es ist der älteste Bärenbeobachtungsbetrieb in der Region Ruka–Kuusamo und der nördlichste des Landes.",

@@ -32,7 +32,11 @@ function Kuvaus({ teksti, lisaa, nimi }: { teksti: string; lisaa: string; nimi: 
   );
 }
 
-export default function ActivityCard({ activity: rawActivity, image, levea }: { activity: Activity; image?: string; levea?: { md: boolean; lg: boolean } }) {
+export default function ActivityCard({ activity: rawActivity, image, levea, lyhyt }: {
+  activity: Activity; image?: string; levea?: { md: boolean; lg: boolean };
+  /** Puhelimella ilman kuvausta (pitkä lista etusivulla). */
+  lyhyt?: boolean;
+}) {
   const lang = useLang();
   const to = useLocalePath();
   const c = COPY[lang].activityCard;
@@ -126,7 +130,7 @@ export default function ActivityCard({ activity: rawActivity, image, levea }: { 
 
   return (
     <Retkikortti
-      className="lv-vaalea"
+      className={lyhyt ? 'lv-vaalea rk--lyhyt' : 'lv-vaalea'}
       levea={levea}
       kuva={omaKuva ? { src: img, ...respImg(img, levea ? 'half' : 'card'), alt: activity.title, height: 600 } : null}
       kuvanPaalla={omaKuva && <PhotoCredit src={img} />}
