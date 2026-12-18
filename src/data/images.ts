@@ -347,9 +347,10 @@ const CATEGORY_HERO: Record<string, string> = {
   // Hero lupasi lajin jota sivu ei tarjoa. Nyt kesalla nakyy se yksi kesalaji joka
   // kategoriassa on: Kitkajoen kosket. Pyorakuva jaa kayttoon siella missa
   // pyorailyaktiviteetti oikeasti on (matchEntry: /mountain bike|mtb|cycling/).
+  // 18.12.2026: talvella moottorikelkka lumisessa metsässä (sivun suurin valinta), ennen harmaa jääputous.
   // 17.10.2026: syksyllä (syys–loka) oma kuva, huurteinen koski tie 4:n varrella Inarin ja Kevon välillä 13.10.2026.
   // Ennen lokakuussa näkyi kesän Kitkajoki pystykuvana vaakakortissa.
-  adventure:        seasonal(local('activities/adventure/korouoma-frozen.webp'), local('activities/adventure/kitkajoki-rapids.webp'), local('activities/adventure/kevo-river-frost.webp')),
+  adventure:        seasonal(local('activities/winter/snowmobile-kuntivaara.webp'), local('activities/adventure/kitkajoki-rapids.webp'), local('activities/adventure/kevo-river-frost.webp')),
   // 18.12.2026: talvikuva nuori poro (Vesa hylkäsi lähikuvan), syyskuva kaksi poroa, joiden päät näkyvät (ennen puunrunko edessä).
   // 4.10.2026 (Vesa: talvella ei kesäkuvaa): syyskuva syys–lokakuulle, ettei kesän poro näy lokakuussa.
   animals:          seasonal(local('heroes/reindeer-calf-winter.webp'), local('heroes/reindeer-herd-sunset.webp'), local('activities/summer/reindeer-saytsjarvi.webp')),
@@ -466,7 +467,7 @@ const FOCAL: Record<string, string> = {
   '/images/activities/winter/reindeer-farm-inari.webp': 'center 41%',
   '/images/activities/winter/reindeer-sleds-inari.webp': 'center 41%',
   '/images/activities/winter/sled-dogs-lapland.webp': 'center 41%',
-  '/images/activities/winter/snowmobile-kuntivaara.webp': 'center 41%',
+  '/images/activities/winter/snowmobile-kuntivaara.webp': '52% 60%',
   '/images/activities/winter/snowmobile-river.webp': 'center 41%',
   '/images/activities/winter/snowmobile-saariselka.webp': 'center 43%',
   '/images/activities/winter/snowshoe-forest.webp': 'center 41%',

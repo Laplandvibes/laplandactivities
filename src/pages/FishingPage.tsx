@@ -242,7 +242,7 @@ export default function FishingPage() {
         above={
           <>
             <PageBreadcrumb variant="inline" />
-            <Erotinrivi pino className="mb-3 text-xs font-semibold text-snow/80" osat={erotinOsat(c.hero.eyebrow)} />
+            <Erotinrivi className="mb-3 text-sm font-semibold text-snow/80" osat={erotinOsat(c.hero.eyebrow)} />
           </>
         }
       >
