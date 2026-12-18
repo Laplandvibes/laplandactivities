@@ -39,6 +39,8 @@ export interface OwnTrip {
   /** The language of the two above. */
   textLang: string;
   durationMinutes: number | null;
+  /** The youngest who may come; null when the company has given none. */
+  minAge: number | null;
   seasonFrom: number | null;
   seasonTo: number | null;
   /** The lowest price an adult pays, in cents; null when the company has given none. The booking page's own rule (fromPrice). */
@@ -85,6 +87,7 @@ export function parseTrips(body: unknown, siteLang: string, portal: string = POR
       summary: trTitle ? str(tr?.summary, 600) : str(r.summary, 300),
       textLang: trTitle ? (trLang as string) : r.lang === "en" ? "en" : "fi",
       durationMinutes: int(r.durationMinutes, 1, 10080),
+      minAge: int(r.minAge, 1, 99),
       seasonFrom: int(r.seasonFrom, 1, 12),
       seasonTo: int(r.seasonTo, 1, 12),
       fromCents: from?.cents ?? null,

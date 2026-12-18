@@ -73,6 +73,8 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
   '/images/activities/food/lapland-plate.webp': { kind: 'own', author: 'LaplandVibes', license: '© LaPeso Oy', place: "Kuusamon Portti, Kuusamo", date: '2026-07', title: "20260716_194041.jpg" },
   '/images/hotels/log-cabin-lakeside.webp': { kind: 'own', author: 'LaplandVibes', license: '© LaPeso Oy', place: "Kemijärvi", date: '2026-07', title: "20260718_125658.jpg" },
   '/images/activities/culture/santas-little-village.webp': { kind: 'own', author: 'LaplandVibes', license: '© LaPeso Oy', place: "Santa's Little Village, Uitonniemi, Kemijärvi", date: '2026-07', title: "20260718_125738.jpg" },
+  '/images/activities/wellness/sauna-levi.webp': { kind: 'own', author: 'LaplandVibes', license: '© LaPeso Oy', place: "Levi", date: '2026-10-14' },
+  '/images/activities/culture/sami-village-drum.webp': { kind: 'own', author: 'LaplandVibes', license: '© LaPeso Oy', place: "Sámi Village, Nellim", date: '2026-10-14' },
   '/images/activities/wellness/sauna-interior.webp': { kind: 'own', author: 'LaplandVibes', license: '© LaPeso Oy', place: "Grand Hotel Mustaparta, Tornio", date: '2026-07', title: "20260721_203739.jpg" },
   '/images/heroes/tornio-river-dusk.webp': { kind: 'own', author: 'LaplandVibes', license: '© LaPeso Oy', place: "Tornionjoki, Tornio", date: '2026-07', title: "20260721_220730.jpg" },
   '/images/activities/winter/pyha-summer-lift.webp': { kind: 'own', author: 'LaplandVibes', license: '© LaPeso Oy', place: "Pyhätunturi, Pelkosenniemi", date: '2026-07', title: "20260719_161752.jpg" },

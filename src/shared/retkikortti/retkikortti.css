@@ -1,0 +1,49 @@
+/* RETKIKORTTI: sama kortti sovelluksessa, sivuilla ja viesteissä. Mitat ja värit mallista 18.12.2026 (korjaukset-20261218/malli/kortti.css).
+   Kokonainen kuva, laji kuvan kulmassa, nimi ja järjestäjä, enintään kaksi tietoruutua ja sininen hintapalkki. Fontti on sivuston oma. */
+.rk { position: relative; display: flex; flex-direction: column; width: 100%; height: 100%; overflow: hidden; border: 1.5px solid #9DB4D2; border-radius: 22px; background: #fff; box-shadow: 0 18px 34px -26px rgb(0 47 108 / .65); color: #0F172A; font-size: 16px; font-weight: 450; line-height: 1.4; letter-spacing: normal; text-align: left; transition: border-color .2s ease, box-shadow .2s ease; }
+.rk *, .rk *::before, .rk *::after { box-sizing: border-box; }
+.rk :is(h3, p) { margin: 0; padding: 0; }
+.rk:hover { border-color: #002F6C; box-shadow: 0 24px 40px -24px rgb(0 47 108 / .7); }
+.rk-kuva { position: relative; aspect-ratio: 3 / 2; overflow: hidden; background: #DCE4EE; }
+.rk-kuva > img { display: block; width: 100%; max-width: none; height: 100%; margin: 0; object-fit: cover; transition: transform .5s ease; }
+.rk:hover .rk-kuva > img { transform: scale(1.03); }
+.rk-laji { position: absolute; left: 12px; top: 12px; max-width: calc(100% - 24px); display: inline-flex; align-items: center; min-height: 32px; padding: 4px 12px; border-radius: 16px; background: #fff; color: #002F6C; font-size: 14px; font-weight: 700; line-height: 1.2; text-decoration: none; }
+a.rk-laji { z-index: 2; }
+a.rk-laji::after { content: ""; position: absolute; inset: -6px; }
+a.rk-laji:hover { text-decoration: underline; text-underline-offset: 3px; }
+.rk-levy { flex: 1; display: flex; flex-direction: column; padding: 15px 16px 16px; }
+/* Lyhyen otsikon ylimääräinen tila jaetaan otsikon ylä- ja alapuolelle, joten rivin kortit pysyvät tasapainossa. */
+.rk-nimi { margin: auto 0; }
+.rk h3 { font-family: inherit; font-size: 21px; font-weight: 750; line-height: 1.14; letter-spacing: -.028em; text-transform: none; text-wrap: balance; overflow-wrap: break-word; color: #0F172A; }
+.rk h3:lang(ja), .rk h3:lang(zh), .rk h3:lang(ko) { letter-spacing: 0; line-height: 1.28; }
+.rk:lang(ko) { word-break: keep-all; overflow-wrap: break-word; }
+.rk:lang(ja) { line-break: strict; }
+.rk-kuka { margin-top: 6px !important; font-size: 15.5px; font-weight: 500; line-height: 1.35; color: #334155; }
+.rk-kuka a { display: inline-flex; align-items: center; min-height: 32px; color: #002F6C; font-weight: 600; text-decoration: underline; text-decoration-color: #9DB4D2; text-underline-offset: 4px; }
+.rk-teksti { margin-top: 6px !important; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
+.rk-tiedot { display: grid; grid-template-columns: repeat(auto-fit, minmax(124px, 1fr)); gap: 8px; margin-top: 14px; }
+.rk-tiedot > div { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 8px; align-items: center; min-height: 50px; padding: 7px 8px 7px 9px; border: 1px solid #C5D2E5; border-radius: 13px; background: #EDF3FB; }
+.rk-tiedot svg { width: 20px; height: 20px; color: #DB2777; }
+.rk-tiedot i { width: 8px; height: 8px; border-radius: 50%; background: #DB2777; justify-self: center; }
+.rk-tiedot small { display: block; font-size: 13px; font-weight: 500; line-height: 1.2; color: #334155; }
+.rk-tiedot b { display: block; font-size: 15.5px; font-weight: 700; line-height: 1.2; }
+.rk-lisa { margin-top: 12px; font-size: 14px; line-height: 1.4; color: #334155; }
+.rk-hinta { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 70px; padding: 12px 12px 12px 16px; background: #002F6C; color: #fff; }
+.rk-hinta p { min-width: 0; font-size: 14px; font-weight: 500; line-height: 1.2; color: #DCE9F9; }
+.rk-hinta p b { display: block; margin-top: 1px; font-size: 23px; font-weight: 780; line-height: 1.05; letter-spacing: -.03em; color: #fff; }
+.rk-hinta p b > span { display: inline-block; font-size: 14px; font-weight: 500; letter-spacing: 0; color: #DCE9F9; white-space: nowrap; }
+.rk-nappi { display: inline-flex; flex: none; align-items: center; justify-content: center; gap: 7px; min-height: 46px; padding: 0 20px; border: 0; border-radius: 12px; background: #DB2777; color: #fff; font-family: inherit; font-size: 16.5px; font-weight: 720; line-height: 1.15; text-align: center; text-decoration: none; cursor: pointer; transition: background-color .16s ease; }
+.rk-nappi:hover { background: #BE185D; color: #fff; }
+.rk-nappi--toinen { background: #fff; color: #002F6C; }
+.rk-nappi--toinen:hover { background: #DCE9F9; color: #002F6C; }
+.rk-nappi svg { width: 17px; height: 17px; flex: none; }
+/* rk--koko: koko kortti on napin kosketusalue. Kuvan päällä olevat omat linkit ja lisärivi jäävät sen yläpuolelle. */
+.rk--koko .rk-nappi::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+.rk-lisa { position: relative; z-index: 2; }
+.rk-paalla { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+.rk-paalla > * { pointer-events: auto; }
+.rk :is(a, button):focus-visible { outline: 3px solid #DB2777; outline-offset: 2px; }
+.rk-hinta .rk-nappi:focus-visible { outline-color: #fff; }
+/* Kortti ilman hintaa: nappi koko palkin leveydeltä. */
+.rk-hinta--nappi .rk-nappi { flex: 1; }
+@media (prefers-reduced-motion: reduce) { .rk, .rk * { transition: none !important; } .rk:hover .rk-kuva > img { transform: none; } }

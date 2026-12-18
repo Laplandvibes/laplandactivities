@@ -368,8 +368,11 @@ const CATEGORY_HERO: Record<string, string> = {
   // LV:n OMA kuva Mustaparran saunasta (Tornio). Oma valokuva sailyy siella missa
   // se toimii, eika kesainen ulkokuva ole ruudulla tammikuussa.
   // 4.10.2026: syksyllä (syys–loka) sama saunan sisäkuva kuin talvella: vuodenajaton, ei kesän rantasaunaa lokakuussa.
-  wellness:         seasonal(local('activities/wellness/sauna-interior.webp'), local('activities/wellness/wilderness-sauna-morgamoja.webp'), local('activities/wellness/sauna-interior.webp')),
-  culture:          local('activities/culture/sami-duodji.webp'),
+  // 18.12.2026: talvella ja syksyllä oma valoisa sauna Leviltä (20261014_181834), ennen tumma sauna.
+  wellness:         seasonal(local('activities/wellness/sauna-levi.webp'), local('activities/wellness/wilderness-sauna-morgamoja.webp'), local('activities/wellness/sauna-levi.webp')),
+  // 18.12.2026: oma kuva Nellimin Sámi Villagesta (20261014_113559), lupa Teija Tammiselta. 🔴 Rajaus on Teijan toive 22.10.:
+  // kengät, tuolit ja kaide eivät näy. Ennen kuvassa oli esine, jota matkailija ei tunnistanut.
+  culture:          local('activities/culture/sami-village-drum.webp'),
   // SummerBand kayttaa categories/summer.webp:ia, joten kategoriakortti tarvitsee oman.
   summer:           local('activities/summer/lapland-river.webp'),
   // Oma kuva: savukala-annos Kuusamon Portissa 16.7.2026
@@ -485,6 +488,8 @@ const FOCAL: Record<string, string> = {
   '/images/activities/wellness/wilderness-sauna-morgamoja.webp': 'center 47%',
   '/images/activities/wellness/sauna-interior.webp': 'center 50%',
   '/images/activities/culture/sami-duodji.webp': 'center 50%',
+  '/images/activities/culture/sami-village-drum.webp': '50% 15%',
+  '/images/activities/wellness/sauna-levi.webp': 'center 60%',
   '/images/activities/summer/lapland-river.webp': 'center 62%',
   '/images/activities/food/lapland-plate.webp': 'center 50%',
   '/images/activities/fishing/fishing-ice.webp': 'center 50%',

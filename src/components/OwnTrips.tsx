@@ -6,6 +6,7 @@ import { durationText, euroText } from '../lib/externalBooking';
 import { tripHref, type OwnTrip } from '../lib/ownTrips';
 import { RETKET } from '../locales/retket';
 import { VARAA } from '../locales/varaa';
+import Retkikortti, { type RetkiTieto } from '../shared/retkikortti/Retkikortti';
 
 /**
  * [LV-OMAT-RETKET] The trips local companies sell through LaplandVibes (lib/ownTrips.ts), as cards. They are not affiliate links:
@@ -16,45 +17,41 @@ export function OwnTripCard({ trip, placement, showPlace = true }: { trip: OwnTr
   const locale = useHtmlLang();
   const to = useLocalePath();
   const t = RETKET[lang];
+  const v = VARAA[lang];
   const external = trip.booking !== 'external';
-  const priceLine = trip.per === 'person' ? t.perPerson : trip.per === 'group' ? t.perGroup : VARAA[lang].fromOnly;
+  const priceLine = trip.per === 'person' ? t.perPerson : trip.per === 'group' ? t.perGroup : v.fromOnly;
   const [priceBefore = '', priceAfter = ''] = priceLine.split('{price}');
-  const price = trip.fromCents === null ? null : {
-    before: priceBefore.trim(),
-    after: priceAfter.trim(),
-    value: euroText(trip.fromCents, locale),
-  };
-  const facts = [showPlace ? trip.dest : null, trip.durationMinutes === null ? null : durationText(trip.durationMinutes, locale)].filter(Boolean).join(', ');
+  // Two facts: how long, and how old one must be. Without an age limit the card tells the season; an empty box is never drawn.
+  const month = (m: number) => new Intl.DateTimeFormat(locale, { month: 'short' }).format(new Date(2026, m - 1, 15));
+  const facts: RetkiTieto[] = [];
+  if (trip.durationMinutes !== null) facts.push({ ikoni: 'kello', nimi: v.factDuration, arvo: durationText(trip.durationMinutes, locale) });
+  if (trip.minAge !== null) facts.push({ ikoni: 'ika', nimi: v.factAge, arvo: v.ageYears.replace('{n}', String(trip.minAge)) });
+  else if (trip.seasonFrom !== null && trip.seasonTo !== null) facts.push({ ikoni: 'kausi', nimi: t.when, arvo: `${month(trip.seasonFrom)}–${month(trip.seasonTo)}` });
+  // The legal form is on the booking page with the business ID; the card says the name people know.
+  const company = trip.company.replace(/ (Oy|Ab|Ltd|Tmi|Ky)$/, '');
   return (
-    <article data-own-trip={trip.id} className="lv-vaalea group relative flex h-full w-full flex-col overflow-hidden rounded-[20px] border-[1.5px] border-[#9DB4D2] bg-[#FFFFFF] text-left text-[#0F172A] transition-[border-color,box-shadow] duration-300 hover:border-[#002F6C] hover:shadow-[0_22px_40px_-26px_rgba(0,47,108,0.6)]">
-      <div className="aspect-[3/2] overflow-hidden bg-[#DCE4EE]">
-        <img src={trip.image} alt="" loading="lazy" decoding="async" width="800" height="533" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.04] motion-reduce:transform-none" />
-      </div>
-      <div className="flex flex-1 flex-col px-[17px] pb-[17px] pt-[15px]">
-        <h3 lang={trip.textLang} className="font-body text-[21px] font-[750] leading-[1.14] tracking-[-0.028em] text-[#0F172A] text-balance">{trip.title}</h3>
-        {facts && <p className="mt-1.5 text-[15.5px] font-medium leading-snug text-[#334155]">{facts}</p>}
-        <p className="mb-3.5 text-[15.5px] leading-snug text-[#334155]" data-own-trip-company>{trip.company}</p>
-        <div className="mt-auto flex items-center justify-between gap-3">
-          {price ? (
-            <p className="min-w-0 text-[14.5px] leading-snug text-[#334155]" data-own-trip-price>
-              {/* "alkaen" omalle rivilleen ja yksikkö hinnan perään yhtenä palana, ettei "/" jää rivin loppuun (18.12.). */}
-              {price.before && <><span className="block">{price.before}</span>{' '}</>}
-              <b className="whitespace-nowrap text-[21px] font-[750] leading-none tracking-[-0.03em] text-[#0F172A]">{price.value}</b>
-              {price.after && <>{' '}<span className="whitespace-nowrap">{price.after}</span></>}
-            </p>
-          ) : <span />}
-          <a
-            href={tripHref(trip, lang, to, placement)}
-            {...(external ? { target: '_blank', rel: 'noopener' } : {})}
-            aria-label={t.bookAria.replace('{title}', trip.title)}
-            onClick={() => trackEvent('own_trip_open', { placement, category: trip.category, mode: trip.booking })}
-            className="inline-flex min-h-[46px] shrink-0 items-center justify-center rounded-[11px] bg-[#DB2777] px-[18px] text-[16px] font-bold text-white transition-colors after:absolute after:inset-0 after:content-[''] hover:bg-[#BE185D] active:translate-y-px"
-          >
-            {t.book}
-          </a>
-        </div>
-      </div>
-    </article>
+    <Retkikortti
+      data-own-trip={trip.id}
+      className="rk--koko lv-vaalea"
+      kuva={{ src: trip.image }}
+      laji={t.cat[trip.category]}
+      nimi={trip.title}
+      nimenKieli={trip.textLang}
+      kuka={<>{showPlace && `${trip.dest}, `}<span data-own-trip-company>{company}</span></>}
+      tiedot={facts}
+      hinta={trip.fromCents === null ? null : { ennen: priceBefore.trim(), arvo: euroText(trip.fromCents, locale), jalkeen: priceAfter.trim() }}
+      nappi={
+        <a
+          href={tripHref(trip, lang, to, placement)}
+          {...(external ? { target: '_blank', rel: 'noopener' } : {})}
+          aria-label={t.bookAria.replace('{title}', trip.title)}
+          onClick={() => trackEvent('own_trip_open', { placement, category: trip.category, mode: trip.booking })}
+          className="rk-nappi"
+        >
+          {t.book}
+        </a>
+      }
+    />
   );
 }
 
