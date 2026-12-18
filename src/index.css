@@ -417,7 +417,7 @@
     --lv-muste-pastelli:  #002F6C;
     --lv-muste-vihrea:    #065F46;
     --lv-muste-punainen:  #B91C1C;
-    --lv-muste-keltainen: #92400E;
+    --lv-muste-keltainen: #002F6C; /* ei ruskeaa tekstiä vaalealla (Vesa 17.12.) */
     --lv-muste-violetti:  #5B21B6;
     --lv-pohja:  #E4EDF8;
     --lv-jaa:    #EDF3FB;
@@ -715,3 +715,5 @@ h1 > span, h2 > span, h3 > span, h4 > span, button > span, summary > span {
 /* Vaalea sivusto (18.12.): jaetun tuoterivin Mainos-merkki on src/shared-kopiossa, jota ei muokata täällä. Sen 50 % musta
    jäi 3,9:1, joten väri nostetaan vain täällä. */
 .lv-light .text-black\/50[class*="tracking-[0.16em]"] { color: rgb(0 0 0 / 0.62); }
+/* Varoituspalkki (kalastus): keltainen sävy näkyi vaalealla beigenä, joten sama jäänsininen laatikko kuin muualla. */
+.lv-light .bg-amber-500\/10:not(.lv-night *) { background-color: #F3F7FC; border-color: #9DB4D2; }
