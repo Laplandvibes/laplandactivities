@@ -165,7 +165,7 @@ const de: SectionCopy = {
       exportBody: 'Vor Ort essen oder ein Tag kostenloses Angeln ist in Ordnung. Um Fisch über die Grenze zu bringen, sind Sie auf 15 kg pro Person begrenzt, zweimal pro Kalenderjahr im Jahr 2026, sinkend auf 10 kg ab dem 1. Januar 2027, und nur, wenn der Fang über einen bei der Fischereidirektion registrierten Tourismus-Angelbetrieb kam, der tägliche Fangmeldungen einreichen und Ihr Ausfuhrdokument ausstellen muss. Mindestalter 12; Trophäenfische zählen nicht zum Limit. Eine Kühlbox voll Dorsch von einem beliebigen Felsen mitzunehmen ist nicht erlaubt. Laut fiskeridir.no und toll.no.',
       crabTitle: 'Königskrabbe: nur mit lizenziertem Anbieter',
       crabBody: 'Touristen dürfen Königskrabben nicht selbst fangen; es ist nur über einen lizenzierten Anbieter mit zugeteilter Tourismusquote legal, konzentriert rund um Kirkenes und Varanger. Norwegens quotenreguliertes Gebiet liegt östlich von 26°E (etwa das Nordkap), wo die Mindestbreite des Rückenschilds 13 cm beträgt und die Tourismusquote 2026 bei 10 Tonnen männlicher Krabben liegt; westlich dieser Linie ist eine freie Bekämpfungszone. Fragen Sie Ihren Anbieter nach den aktuellen Größen- und Geschlechtsregeln; er hält die Genehmigungsbedingungen. Laut fiskeridir.no.',
-      cta: 'Königskrabben-Safari in Kirkenes buchen',
+      cta: 'Königskrabben-Safari buchen',
       ribLabel: 'Sommer-RIB-Safari',
       carNote: 'Die Anreise bedeutet, nach Norwegen zu fahren. Siehe den Mietwagen-Hinweis unten, denn die meisten Broker-Mietwagen erfordern vor dem Grenzübertritt eine Vorautorisierung und eine Grenzübertrittsgebühr.',
     },

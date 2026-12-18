@@ -165,7 +165,7 @@ const ptBR: SectionCopy = {
       exportBody: "Comer no local, ou um dia de pesca gratuita, tudo bem. Para levar peixe através da fronteira você está limitado a 15 kg por pessoa, duas vezes por ano civil em 2026, caindo para 10 kg a partir de 1 de janeiro de 2027, e só se a captura veio de um negócio de pesca turística registrado na Diretoria de Pesca, que deve enviar relatórios diários de captura e emitir seu documento de exportação. Idade mínima 12; peixes-troféu não contam para o limite. Levar de carro uma caixa térmica de bacalhau a partir de uma pedra qualquer não é permitido. Conforme fiskeridir.no e toll.no.",
       crabTitle: "Caranguejo-real: só com um operador licenciado",
       crabBody: "Turistas não podem capturar caranguejo-real por conta própria: é legal apenas por meio de um operador licenciado com uma cota turística alocada, concentrada em torno de Kirkenes e Varanger. A área regulada por cota da Noruega fica a leste de 26°E (aproximadamente o Cabo Norte), onde a carapaça mínima é de 13 cm e a cota turística de 2026 é de 10 toneladas de caranguejos machos; a oeste dessa linha há uma zona de supressão livre. Pergunte ao seu operador sobre as regras atuais de tamanho e sexo. São eles que detêm as condições da licença. Conforme fiskeridir.no.",
-      cta: "Reserve um safári de caranguejo-real em Kirkenes",
+      cta: "Reserve um safári de caranguejo-real",
       ribLabel: "Safári de verão em bote RIB",
       carNote: "Chegar lá significa dirigir para dentro da Noruega. Veja a nota sobre aluguel de carro abaixo, porque a maioria dos aluguéis de intermediárias exige pré-autorização e uma taxa de cruzamento de fronteira antes de deixar você atravessar.",
     },

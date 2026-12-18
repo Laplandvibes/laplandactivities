@@ -165,7 +165,7 @@ const nl: SectionCopy = {
       exportBody: "Ter plaatse eten, of een dag gratis vissen, is prima. Om vis over de grens mee te nemen bent u beperkt tot 15 kg per persoon, twee keer per kalenderjaar in 2026, dalend naar 10 kg vanaf 1 januari 2027, en alleen als de vangst afkomstig is van een toeristische visserij-onderneming die is geregistreerd bij het Directoraat voor Visserij, dat dagelijkse vangstrapporten moet indienen en uw exportdocument moet afgeven. Minimumleeftijd 12; trofeevis telt niet mee voor de limiet. Een koelbox vol kabeljauw van een willekeurige rots de grens over rijden is niet toegestaan. Volgens fiskeridir.no en toll.no.",
       crabTitle: "Koningskrab: alleen met een vergunde aanbieder",
       crabBody: "Toeristen mogen zelf geen koningskrab vangen. Het is alleen legaal via een vergunde aanbieder met een toegewezen toeristenquotum, geconcentreerd rond Kirkenes en Varanger. Het quotagereguleerde gebied van Noorwegen ligt ten oosten van 26°O (ruwweg de Noordkaap), waar het minimale rugschild 13 cm is en het toeristenquotum voor 2026 10 ton mannelijke krabben bedraagt; ten westen van die lijn ligt een vrije bestrijdingszone. Vraag uw aanbieder naar de actuele regels voor maat en geslacht. De vergunningsvoorwaarden liggen bij hen. Volgens fiskeridir.no.",
-      cta: "Boek een koningskrab-safari in Kirkenes",
+      cta: "Boek een koningskrab-safari",
       ribLabel: "Zomerse RIB-safari",
       carNote: "Erheen gaan betekent Noorwegen inrijden. Zie de opmerking over autohuur hieronder, want de meeste huurauto's van brokers vereisen een voorafgaande autorisatie en een grensoverschrijdingstoeslag voordat ze u laten oversteken.",
     },

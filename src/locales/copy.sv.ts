@@ -636,7 +636,7 @@ const sv: SectionCopy = {
       exportBody: 'Att äta på plats, eller en dags fritt fiske, är helt okej. För att ta med fisk över gränsen är du begränsad till 15 kg per person, två gånger per kalenderår 2026, sjunker till 10 kg från 1 januari 2027, och bara om fångsten kommer från en turistfiskeverksamhet registrerad hos Fiskeridirektoratet, som måste lämna dagliga fångstrapporter och utfärda ditt exportdokument. Lägsta ålder 12 år; troféfiskar räknas inte in i gränsen. Att köra hem en kylbox med torsk från ett slumpmässigt fiskeskär är inte tillåtet. Enligt fiskeridir.no och toll.no.',
       crabTitle: 'Kungskrabba: bara med en licensierad researrangör',
       crabBody: 'Turister får inte fånga kungskrabba själva: det är bara lagligt via en licensierad researrangör med en tilldelad turistkvot, koncentrerad kring Kirkenes och Varanger. Norges kvotreglerade område ligger öster om 26°E (ungefär Nordkapp), där minsta skalbredd är 13 cm och turistkvoten för 2026 är 10 ton hankrabbor; väster om den linjen är en fri utrotningszon. Fråga din researrangör om aktuella storleks- och könsregler. De har tillståndsvillkoren. Enligt fiskeridir.no.',
-      cta: 'Boka en kungskrabbesafari i Kirkenes',
+      cta: 'Boka en kungskrabbesafari',
       ribLabel: 'Sommarens RIB-safari',
       carNote: 'Att ta sig dit innebär att köra in i Norge. Se biluthyrningsnoteringen nedan, eftersom de flesta förmedlade hyrbilar kräver förhandsgodkännande och en gränsövergångsavgift innan du får korsa gränsen.',
     },

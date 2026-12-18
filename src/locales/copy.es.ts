@@ -165,7 +165,7 @@ const es: SectionCopy = {
       exportBody: 'Comer in situ, o un día de pesca gratuita, no hay problema. Para cruzar pescado por la frontera está limitado a 15 kg por persona, dos veces por año natural en 2026, que bajan a 10 kg desde el 1 de enero de 2027, y solo si la captura vino a través de una empresa de pesca turística registrada ante la Dirección de Pesca, que debe presentar partes de capturas diarios y emitir su documento de exportación. Edad mínima 12 años; los peces trofeo no cuentan para el límite. Cruzar una nevera de bacalao desde una roca cualquiera no está permitido. Según fiskeridir.no y toll.no.',
       crabTitle: 'Cangrejo real: solo con un operador con licencia',
       crabBody: 'Los turistas no pueden capturar cangrejo real por su cuenta: es legal únicamente a través de un operador con licencia que tenga una cuota turística asignada, concentrada en torno a Kirkenes y Varanger. La zona regulada por cuotas de Noruega queda al este de 26°E (aproximadamente el Cabo Norte), donde el caparazón mínimo es de 13 cm y la cuota turística de 2026 es de 10 toneladas de cangrejos macho; al oeste de esa línea hay una zona libre de contención. Pregunte a su operador por las normas vigentes de talla y sexo: ellos tienen las condiciones del permiso. Según fiskeridir.no.',
-      cta: 'Reserve un safari de cangrejo real en Kirkenes',
+      cta: 'Reserve un safari de cangrejo real',
       ribLabel: 'Safari estival en lancha RIB',
       carNote: 'Llegar hasta allí implica conducir hasta Noruega: vea la nota sobre alquiler de coches más abajo, porque la mayoría de los alquileres de broker necesitan una preautorización y una tasa transfronteriza antes de dejarle cruzar.',
     },

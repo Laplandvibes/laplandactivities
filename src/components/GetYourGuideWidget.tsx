@@ -2,11 +2,12 @@
 // (see <head>, data-gyg-partner-id="VRMKD7N"). The SDK auto-scans the DOM and
 // renders any element with data-gyg-widget on every page including SPA route changes.
 
-import { useEffect, useRef, useState } from 'react';
+import { useRef } from 'react';
 import { Compass, ArrowUpRight } from 'lucide-react';
 import { useLang, type Lang } from '../i18n/useLang';
 import AffiliateCTA from './AffiliateCTA';
 import { Erotinrivi, erotinOsat } from '../shared/Erotin';
+import { useUpotusPuuttuu } from '../lib/useUpotusPuuttuu';
 
 const GYG_PARTNER_ID = 'VRMKD7N';
 
@@ -164,37 +165,7 @@ export default function GetYourGuideWidget({
   const resolvedEyebrow = eyebrow ?? d.eyebrow;
   const resolvedSubtitle = subtitle ?? d.subtitle;
   const boxRef = useRef<HTMLDivElement>(null);
-  const [blocked, setBlocked] = useState(false);
-
-  // If no iframe has mounted shortly after render, the embed is likely blocked
-  // (ad-block / tracking protection) → show the designed fallback panel. BUT
-  // keep polling: on slow loads the SDK mounts the iframe well after the first
-  // check, and the fallback must yield back to the real widget. A one-shot
-  // check left the fallback stuck on for slow loads (Vesa 2026-07-12).
-  useEffect(() => {
-    setBlocked(false);
-    let cancelled = false;
-    let waited = 0;
-    const FIRST_CHECK = 2500;
-    const STEP = 1000;
-    const MAX_WAIT = 12000;
-    const tick = (delay: number): ReturnType<typeof setTimeout> =>
-      setTimeout(() => {
-        if (cancelled) return;
-        waited += delay;
-        if (boxRef.current?.querySelector('iframe')) {
-          setBlocked(false);
-          return;
-        }
-        setBlocked(true);
-        if (waited < MAX_WAIT) tick(STEP);
-      }, delay);
-    const t = tick(FIRST_CHECK);
-    return () => {
-      cancelled = true;
-      clearTimeout(t);
-    };
-  }, [lang, locationId]);
+  const blocked = useUpotusPuuttuu(boxRef, `${lang}-${locationId}`);
   // 'auto' and 'city' widget modes are BANNED (2026-07-02 rule) — they ignore
   // location targeting and show GYG's global inventory.
   const widgetType = 'activities';

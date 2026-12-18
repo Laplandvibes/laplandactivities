@@ -165,7 +165,7 @@ const fi: SectionCopy = {
       exportBody: 'Paikan päällä syöminen tai päivän ilmainen kalastus on sallittua. Kalan vieminen rajan yli on rajoitettu 15 kiloon henkilöä kohti, kahdesti kalenterivuodessa 2026, pudoten 10 kiloon 1. tammikuuta 2027 alkaen, ja vain jos saalis tuli Kalastusdirektoraatille rekisteröidyn turistikalastusyrityksen kautta, jonka on tehtävä päivittäiset saalisilmoitukset ja annettava vientiasiakirjasi. Vähimmäisikä 12 vuotta; palkintokalat eivät lasketa rajaan mukaan. Turskalaatikon kuljettaminen sattumanvaraiselta kalliolta ei ole sallittua. fiskeridir.no:n ja toll.no:n mukaan.',
       crabTitle: 'Kuningasrapu: vain luvanvaraisen toimijan kanssa',
       crabBody: 'Turistit eivät saa pyytää kuningasrapua itse. Se on laillista vain luvanvaraisen toimijan kautta, jolla on osoitettu turistikiintiö, keskittyneenä Kirkenesin ja Varangin ympärille. Norjan kiintiösäädelty alue on 26°E itäpuolella (suunnilleen Nordkapp), missä kilven vähimmäisleveys on 13 cm ja vuoden 2026 turistikiintiö on 10 tonnia koirasrapuja; siitä länteen on vapaa torjuntavyöhyke. Kysy toimijaltasi voimassa olevista koko- ja sukupuolisäännöistä. Heillä on lupaehdot. fiskeridir.no:n mukaan.',
-      cta: 'Varaa Kirkenesin kuningasrapusafari',
+      cta: 'Varaa kuningasrapusafari',
       ribLabel: 'Kesän RIB-safari',
       carNote: 'Sinne pääsy tarkoittaa ajamista Norjaan. Katso alla oleva vuokra-autohuomautus, sillä useimmat välittäjävuokraukset vaativat ennakkovaltuutuksen ja rajanylitysmaksun ennen kuin sallivat ylityksen.',
     },

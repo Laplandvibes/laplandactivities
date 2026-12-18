@@ -6,6 +6,10 @@
 export const TAYSI_RUUDUKKO = 'grid grid-cols-1 md:grid-cols-6';
 export const TAYSI_RUUDUKKO_SM = 'grid grid-cols-1 sm:grid-cols-6';
 
+/** Retkilista, jonka vieressä on valintalaatikko: kaksi palstaa 768 px:stä ja kolme 1280 px:stä. Leveä kortti tunnistaa tilansa itse (rk-solu). */
+export const listanSolu = (i: number, n: number): string =>
+  `rk-solu ${n % 2 === 1 && i === n - 1 ? 'md:col-span-6' : 'md:col-span-3'} ${n % 3 === 1 && i === n - 1 ? 'xl:col-span-6' : n % 3 === 2 && i >= n - 2 ? 'xl:col-span-3' : 'xl:col-span-2'}`;
+
 /** `pienella` = montako korttia näkyy alle 1024 px leveällä, jos osa on vielä piilossa. */
 export function taysiRivi(i: number, n: number, pienella = n): { luokka: string; luokkaSm: string; levea?: { md: boolean; lg: boolean } } {
   const md = pienella % 2 === 1 && i === pienella - 1;

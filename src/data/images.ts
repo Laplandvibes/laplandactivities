@@ -211,6 +211,8 @@ const KEYWORD_IMAGE: Array<{ match: RegExp; img?: string; imgs?: string[] }> = [
   // imgs[0] EI ole slider-02/slider-01: ne ovat hero-sliderin kuvia.
   { match: /snowmobile|kelkka|skidoo/i,
         imgs: [local('activities/winter/snowmobile-river.webp'), local('activities/winter/snowmobile-ruka-lake.webp'), local('activities/winter/snowmobile-kuntivaara.webp'), local('activities/winter/snowmobile-ruka-forest.webp'), local('activities/winter/snowmobile-saariselka.webp'), local('heroes/slider-02-snowmobile-fells.webp')] },
+  // Kesän tarhavierailu: koira ja koirankoppi. Valjakko reen edessä lupaisi ajelun, jota kesällä ei ole.
+  { match: /summer.*(husky|kennel)|kennel.*summer/i, imgs: [local('activities/winter/husky-kennel.webp')] },
   { match: /husky|huskies|sled dogs?|kennel/i,
         // 18.12.2026 (Vesa: eläimen pitää näyttää rauhalliselta ja söötiltä; Hero: kortti myy valjakkoajoa, joten kuvassa on valjakko):
         // koirat verkkoaidan takana (husky-dogs-ruka, husky-kennel) pois. slider-10 viimeisenä, koska se on eläinsivun valinnassa.

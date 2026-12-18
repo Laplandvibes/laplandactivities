@@ -200,12 +200,12 @@ export default function DestinationPage() {
               kahden sarakkeen ruudukossa osa siruista oli yhdellä ja osa kahdella rivillä. Puhelimella nyt yksi
               samankorkuinen vieritettävä rivi, tabletilla keskitetyt rivit, tietokoneella vasemmalle. */}
           <div className="relative -mx-4 sm:mx-0 mb-10 after:pointer-events-none after:absolute after:inset-y-0 after:right-0 after:w-10 after:bg-gradient-to-l after:from-[#E4EDF8] after:to-transparent sm:after:hidden">
-          <div className="flex gap-2 overflow-x-auto snap-x px-4 pb-1 sm:px-0 sm:pb-0 sm:overflow-visible sm:flex-wrap sm:justify-center lg:justify-start [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+          <div className={`flex gap-2 overflow-x-auto snap-x px-4 pb-1 sm:px-0 sm:pb-0 sm:overflow-visible sm:flex-wrap sm:justify-center lg:justify-start [scrollbar-width:none] [&::-webkit-scrollbar]:hidden ${categoryGroups.length === 8 ? 'lg:grid lg:grid-cols-4' : categoryGroups.length === 9 ? 'lg:grid lg:grid-cols-3' : ''}`}>
             {categoryGroups.map((g) => (
               <Link
                 key={g.slug}
                 to={to(`/categories/${g.slug}`)}
-                className="inline-flex shrink-0 snap-start items-center gap-1.5 whitespace-nowrap px-3.5 py-2 sm:py-1.5 rounded-full text-[13px] sm:text-sm font-medium border border-white/15 bg-white/5 text-snow/80 hover:bg-vibe-pink/15 hover:border-vibe-pink/40 hover:text-snow transition-colors"
+                className="inline-flex shrink-0 snap-start items-center justify-center gap-1.5 whitespace-nowrap px-3.5 py-2 sm:py-1.5 rounded-full text-[13px] sm:text-sm font-medium border border-white/15 bg-white/5 text-snow/80 hover:bg-vibe-pink/15 hover:border-vibe-pink/40 hover:text-snow transition-colors"
               >
                 <g.icon className="w-3.5 h-3.5 shrink-0" /> <span>{g.name}{'\u00A0'}({g.activities.length})</span>
               </Link>
@@ -404,7 +404,7 @@ export default function DestinationPage() {
             <div className="lg:col-span-3 text-center lg:text-left">
               <span className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase">{c.mustDoKicker}</span>
               <h2 className="font-heading text-2xl sm:text-3xl lv-head tracking-wide mt-1 mb-4">{c.mustDoH2}</h2>
-              <ActivityCard activity={featured} image={imgFor(featured.id)} />
+              <ActivityCard activity={featured} image={imgFor(featured.id)} levea={{ md: true, lg: true }} />
             </div>
             {tips.length > 0 && (
               <div className="lg:col-span-2 text-center lg:text-left">

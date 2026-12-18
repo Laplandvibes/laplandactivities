@@ -1,9 +1,10 @@
-import { useEffect, useRef, useState } from 'react';
+import { useRef } from 'react';
 import { MapPin, Clock, Ticket, ArrowUpRight } from 'lucide-react';
 import { ACTIVITIES_PICKS, gygHref, GYG_PRICE_AS_OF, localizePicks } from '../shared/gyg/picks';
 import { pickIcon } from '../lib/pickIcon';
 import { useLang } from '../i18n/useLang';
 import type { Lang } from '../i18n/useLang';
+import { useUpotusPuuttuu } from '../lib/useUpotusPuuttuu';
 
 /** GetYourGuiden oma kielikoodi. Eri muoto kuin polun etuliite (`/fi-fi/`). */
 const GYG_LOCALE: Record<Lang, string> = {
@@ -213,23 +214,7 @@ export default function GygPicks() {
    * naytetaan sen sijaan. Ilman tata osio olisi silloin tyhja.
    */
   const boxRef = useRef<HTMLDivElement>(null);
-  const [blocked, setBlocked] = useState(false);
-
-  useEffect(() => {
-    let cancelled = false;
-    let waited = 0;
-    const FIRST = 2500, STEP = 1000, MAX = 12000;
-    const tick = (delay: number): ReturnType<typeof setTimeout> =>
-      setTimeout(() => {
-        if (cancelled) return;
-        waited += delay;
-        if (boxRef.current?.querySelector('iframe')) { setBlocked(false); return; }
-        setBlocked(true);
-        if (waited < MAX) tick(STEP);
-      }, delay);
-    const timer = tick(FIRST);
-    return () => { cancelled = true; clearTimeout(timer); };
-  }, [lang]);
+  const blocked = useUpotusPuuttuu(boxRef, lang);
 
   if (!rows.length) return null;
 

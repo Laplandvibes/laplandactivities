@@ -2,6 +2,7 @@ import { Helmet } from 'react-helmet-async';
 import { Link, useSearchParams } from 'react-router-dom';
 import { ChevronDown } from 'lucide-react';
 import { OwnTripCard } from '../components/OwnTrips';
+import { listanSolu } from '../lib/taysiRivi';
 import { LIST_AD } from '../data/listAd';
 import { useHtmlLang, useLang, useLocalePath } from '../i18n/useLang';
 import { inPlace } from '../lib/finnishPlace';
@@ -114,7 +115,11 @@ export default function LocalToursPage() {
           {shown.length > 0 ? (
             <>
               <div className="vr-kortit">
-                {shown.map((trip) => <OwnTripCard key={trip.id} trip={trip} placement="local_tours" showPlace={!place} />)}
+                {shown.map((trip, i) => (
+                  <div key={trip.id} className={listanSolu(i, shown.length)}>
+                    <OwnTripCard trip={trip} placement="local_tours" showPlace={!place} wide={{ md: false, lg: false }} />
+                  </div>
+                ))}
               </div>
               <ListAd preview={preview} />
               <p className="vr-pieni">{t.lead}</p>
@@ -129,7 +134,7 @@ export default function LocalToursPage() {
             </section>
           ) : (
             <div className="vr-kortit" aria-hidden="true">
-              {[0, 1, 2, 3, 4, 5].map((i) => <div key={i} className="aspect-[5/6] animate-pulse rounded-[20px] border-[1.5px] border-[#9DB4D2] bg-[#FFFFFF] motion-reduce:animate-none" />)}
+              {[0, 1, 2, 3, 4, 5].map((i) => <div key={i} className="aspect-[5/6] md:col-span-3 xl:col-span-2 animate-pulse rounded-[20px] border-[1.5px] border-[#9DB4D2] bg-[#FFFFFF] motion-reduce:animate-none" />)}
             </div>
           )}
         </div>

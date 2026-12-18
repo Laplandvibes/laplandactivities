@@ -281,7 +281,7 @@ export const COPY: Record<string, Copy> = {
       stay: 'Ingecheckt? De omgeving op zak.',
       move: 'Onderweg in Lapland? Wegdek en hulp op zak.',
       outdoors: 'De natuur in? Neem de routes mee.',
-      do: 'Wat te doen in Lapland? Tochten\u00A0en\u00A0evenementen op\u00A0zak.',
+      do: 'Wat te doen in Lapland? Tochten en\u00A0evenementen op\u00A0zak.',
       eat: 'Trek bij aankomst? Restaurants in de buurt op zak.',
     },
     screens: {

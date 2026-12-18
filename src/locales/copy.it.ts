@@ -165,7 +165,7 @@ const it: SectionCopy = {
       exportBody: 'Mangiare sul posto, o una giornata di pesca gratuita, va bene. Per portare pesce oltre il confine è limitato a 15 kg a persona, due volte per anno solare nel 2026, che scendono a 10 kg dal 1º gennaio 2027, e solo se il pescato proviene da un\'impresa di pesca turistica registrata presso la Direzione della Pesca, che deve presentare segnalazioni di cattura giornaliere ed emettere il suo documento di esportazione. Età minima 12 anni; i pesci trofeo non contano ai fini del limite. Portare oltre confine un frigo di merluzzo pescato da uno scoglio qualsiasi non è consentito. Secondo fiskeridir.no e toll.no.',
       crabTitle: 'Granchio reale: solo con un operatore autorizzato',
       crabBody: 'I turisti non possono catturare il granchio reale da soli: è legale unicamente tramite un operatore autorizzato che detenga una quota turistica assegnata, concentrata intorno a Kirkenes e al Varanger. L\'area regolata da quote della Norvegia si trova a est dei 26°E (grosso modo Capo Nord), dove il carapace minimo è di 13 cm e la quota turistica 2026 è di 10 tonnellate di granchi maschi; a ovest di quella linea c\'è una zona libera di contenimento. Chieda al suo operatore le regole vigenti di misura e sesso. Sono loro a detenere le condizioni del permesso. Secondo fiskeridir.no.',
-      cta: 'Prenota un safari al granchio reale a Kirkenes',
+      cta: 'Prenota un safari al granchio reale',
       ribLabel: 'Safari estivo in gommone RIB',
       carNote: 'Arrivarci significa guidare in Norvegia. Veda la nota sul noleggio auto qui sotto, perché la maggior parte delle auto da broker richiede una preautorizzazione e una tariffa transfrontaliera prima di lasciarla passare.',
     },

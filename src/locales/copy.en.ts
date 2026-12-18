@@ -636,7 +636,7 @@ const en: SectionCopy = {
       exportBody: 'Eat-on-site, or a day’s free fishing, is fine. To carry fish across the border you are limited to 15 kg per person, twice a calendar year in 2026, dropping to 10 kg from 1 January 2027, and only if the catch came through a tourist-fishing business registered with the Directorate of Fisheries, which must file daily catch reports and issue your export document. Minimum age 12; trophy fish do not count toward the limit. Driving a cooler of cod over from a random rock is not allowed. Per fiskeridir.no and toll.no.',
       crabTitle: 'King crab: only with a licensed operator',
       crabBody: 'Tourists may not catch king crab themselves; it is legal only through a licensed operator holding an allocated tourist quota, concentrated around Kirkenes and Varanger. Norway’s quota-regulated area lies east of 26°E (roughly North Cape), where the minimum carapace is 13 cm and the 2026 tourist quota is 10 tonnes of male crabs; west of that line is a free suppression zone. Ask your operator about the current size and sex rules; they hold the permit conditions. Per fiskeridir.no.',
-      cta: 'Book a Kirkenes king-crab safari',
+      cta: 'Book a king-crab safari',
       ribLabel: 'Summer RIB safari',
       carNote: 'Getting there means driving into Norway. See the car-rental note below, because most broker rentals need pre-authorisation and a cross-border fee before they will let you cross.',
     },

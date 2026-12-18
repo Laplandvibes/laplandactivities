@@ -13,6 +13,7 @@ import AffiliateCTA from '../components/AffiliateCTA';
 import { useLang, useLocalePath } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
 import { focalFor } from '../data/images';
+import { TAYSI_RUUDUKKO_SM, taysiRivi } from '../lib/taysiRivi';
 import PhotoCredit from '../components/PhotoCredit';
 import { withReferral } from '../lib/referral';
 import { Erotinrivi, erotinOsat } from '../shared/Erotin';
@@ -398,8 +399,8 @@ export default function FishingPage() {
               {c.tornioBox.facts.map((f) => (
                 // 17.10.2026 (Vesa: "miksi numero ei ole keskitetty laatikkoon"): luku ja selite keskelle
                 // laattaa vaaka- ja pystysuunnassa. Sääntö koko verkostolle: lukulaatta on aina keskitetty.
-                <div key={f.label} className="rounded-2xl bg-deep-night px-4 py-5 sm:px-5 sm:py-6 flex flex-col items-center justify-center text-center">
-                  <span className={`block font-heading text-snow tracking-wide leading-none ${factSize(f.value)}`}>{f.value}</span>
+                <div key={f.label} className="lvy-ruutu px-4 py-5 sm:px-5 sm:py-6 flex flex-col items-center justify-center text-center">
+                  <span className={`block font-heading text-[#002F6C] tracking-wide leading-none ${factSize(f.value)}`}>{f.value}</span>
                   <span className="block text-snow/80 text-sm leading-snug mt-2 text-balance">{f.label}</span>
                 </div>
               ))}
@@ -533,11 +534,11 @@ export default function FishingPage() {
                 <Ruler className="w-6 h-6 text-[#BE185D]" aria-hidden="true" />
                 {c.licenses.sizesTitle}
               </h3>
-              <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-6 sm:max-lg:[&>*:last-child:nth-child(odd)]:col-span-2">
-                {c.licenses.sizes.slice(0, -1).map((s, i) => {
+              <ul className={`${TAYSI_RUUDUKKO_SM} gap-3 mt-6`}>
+                {c.licenses.sizes.slice(0, -1).map((s, i, l) => {
                   const [label, rest] = splitLabel(s);
                   return (
-                    <li key={i} className="rounded-2xl bg-white border border-deep-night/10 p-4">
+                    <li key={i} className={`rounded-2xl bg-white border border-deep-night/10 p-4 ${taysiRivi(i, l.length).luokkaSm}`}>
                       {label && <span className="block font-heading text-2xl text-deep-night tracking-wide leading-none mb-1.5">{label}</span>}
                       <span className="block text-deep-night/80 text-sm leading-relaxed">{rest}</span>
                     </li>
@@ -593,7 +594,7 @@ export default function FishingPage() {
                     partner="activities"
                     sid="fishing_crab_kirkenes"
                     destination="kirkenes-l97740/saariselka-king-crab-safari-to-kirkenes-with-lunch-t1158887"
-                    className="inline-flex items-center gap-2 bg-[#DB2777] hover:bg-[#BE185D] text-white px-5 py-2.5 rounded-full text-sm font-semibold transition-all"
+                    className="inline-flex w-full sm:w-auto items-center justify-center gap-1.5 whitespace-nowrap bg-[#DB2777] hover:bg-[#BE185D] text-white px-3.5 lg:px-5 py-2.5 rounded-full text-sm font-semibold transition-all"
                   >
                     <Anchor className="w-4 h-4" />
                     {c.norway.cta}
