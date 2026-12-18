@@ -111,7 +111,7 @@ const sv: SectionCopy = {
     planVisit: 'Planera ditt besök',
   },
   home: {
-    metaTitle: 'Aktiviteter i Lappland: 79 upplevelser på 10 orter',
+    metaTitle: 'Aktiviteter i Lappland, 79 upplevelser på 10 orter',
     metaDescription: 'Skotersafari, hundspann, norrskensturer och rökbastu i Rovaniemi, Levi, Ylläs, Saariselkä och sex orter till. Priser direkt från arrangörerna.',
     ogTitle: 'LaplandActivities · Noggrant utvalda arktiska upplevelser',
     categoriesKicker: 'Vad du kan göra',
@@ -293,7 +293,7 @@ const sv: SectionCopy = {
     },
   },
   about: {
-    metaTitle: "Om LaplandActivities: vilka vi är och hur vi väljer turer",
+    metaTitle: "Om LaplandActivities, vilka vi är och hur vi väljer turer",
     metaDescription: "LaplandActivities drivs av finska LaPeso Oy. Vi listar turer i Lappland som vi själva skulle boka, länkar till arrangören eller GetYourGuide och får provision.",
     eyebrow: "Om oss",
     h1: "Vem som står bakom LaplandActivities",
@@ -406,7 +406,7 @@ const sv: SectionCopy = {
       }
     },
     "page": {
-      "metaTitle": "Så jämför vi turer i Lappland: källor och datum",
+      "metaTitle": "Så jämför vi turer i Lappland, källor och datum",
       "metaDescription": "Varje uppgift om en kontrollerad tur kommer från arrangörens egen sida, med läsdatum. Vad ”anges inte” betyder, hur ordningen bestäms och hur vi tjänar pengar.",
       "breadcrumb": "Så jämför vi",
       "eyebrow": "Metod",
@@ -580,7 +580,7 @@ const sv: SectionCopy = {
       body: 'Enare träsk, Finlands tredje största med sina cirka 1 040 km², är höjdpunkten: harr, abborre och sik inom räckhåll, plus den eftertraktade fjällrödingen (minimimått 45 cm i Inari, och en sällsynt fångst). Det är ett stort, exponerat vatten, så gå med en lokal guide. Mindre vatten som Ounasjärvi och sjöarna kring Levi ger lättfångad abborre, sik och harr. Enkelt pilkfiske på alla dessa är gratis; guidade turer säljs brett. Minimimått och tillstånd enligt eräluvat.fi.',
     },
     tornioBox: {
-      title: 'Torneälvens lax 2026, innan du kastar',
+      title: 'Torneälvens lax, innan du kastar',
       facts: [
         { value: "8/6–15/8", label: "Laxsäsong 2026, start kl. 19.00" },
         { value: "1", label: "lax per 24 timmar" },
@@ -714,7 +714,7 @@ const sv: SectionCopy = {
     ],
   },
   bearKuusamo: {
-    metaTitle: "Bear Kuusamo: etisk björnskådning vid Lapplands gräns",
+    metaTitle: "Bear Kuusamo, etisk björnskådning vid Lapplands gräns",
     metaDescription: "Bear Kuusamo tar dig till gömslen för att se vilda brunbjörnar i gränsskogarna öster om Kuusamo, vid kanten av Lappland.",
     breadcrumb: "Bear Kuusamo",
     partnershipLabel: "Kommersiellt samarbete: Bear Kuusamo",

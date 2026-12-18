@@ -109,7 +109,7 @@ const nl: SectionCopy = {
       body: "Het Inari-meer, met circa 1.040 km² het op twee na grootste van Finland, is de blikvanger: vlagzalm, baars en marene binnen bereik, plus de gewilde riddervis (minimaal 45 cm in Inari, en een zeldzame vangst). Het is groot, open water, dus ga met een local of een gids. Kleinere wateren zoals de Ounasjärvi en de meren rond Levi geven gemakkelijk baars, marene en vlagzalm. Basis-ijsvissen is er overal gratis; begeleide tochten worden ruim aangeboden. Minimummaten en vergunningen volgens eräluvat.fi.",
     },
     tornioBox: {
-      title: "Tornio-zalm 2026, voordat u uitwerpt",
+      title: "Tornio-zalm, voordat u uitwerpt",
       facts: [
         { value: "8 jun–15 aug", label: "Zalmseizoen 2026, opent om 19:00" },
         { value: "1", label: "zalm per 24 uur" },
@@ -322,7 +322,7 @@ const nl: SectionCopy = {
   },
   activityCard: { findBook: 'Zoek en boek', browseTours: 'Bekijk tours', planVisit: 'Plan uw bezoek' },
   home: {
-    metaTitle: 'Excursies in Lapland: 79 activiteiten in 10 bestemmingen',
+    metaTitle: 'Excursies in Lapland, 79 activiteiten in 10 bestemmingen',
     metaDescription: 'Sneeuwscootersafari\'s, huskysledetochten, noorderlichtjachten en rooksauna\'s in Rovaniemi, Levi, Ylläs, Saariselkä en zes andere bestemmingen.',
     ogTitle: 'LaplandActivities: zorgvuldig gekozen arctische ervaringen',
     categoriesKicker: 'Wat te doen', categoriesH2: 'Kies uw avontuur',
@@ -472,7 +472,7 @@ const nl: SectionCopy = {
     },
   },
   about: {
-    metaTitle: "Over LaplandActivities: wie wij zijn en hoe wij kiezen",
+    metaTitle: "Over LaplandActivities, wie wij zijn en hoe wij kiezen",
     metaDescription: "LaplandActivities wordt beheerd door het Finse LaPeso Oy. Wij tonen tours die wij zelf zouden boeken en ontvangen commissie op boekingen.",
     eyebrow: "Over ons",
     h1: "Wie er achter LaplandActivities zit",
@@ -585,7 +585,7 @@ const nl: SectionCopy = {
       }
     },
     "page": {
-      "metaTitle": "Zo vergelijken wij tours in Lapland: bronnen en datums",
+      "metaTitle": "Zo vergelijken wij tours in Lapland, bronnen en datums",
       "metaDescription": "Elk gegeven bij een gecontroleerde tour komt van de site van de aanbieder zelf, met datum. Wat ‘niet vermeld’ betekent, hoe wij sorteren en hoe wij verdienen.",
       "breadcrumb": "Zo vergelijken wij",
       "eyebrow": "Methode",
@@ -652,7 +652,7 @@ const nl: SectionCopy = {
     }
   },
   bearKuusamo: {
-    metaTitle: "Bear Kuusamo: ethisch beren kijken in Finland",
+    metaTitle: "Bear Kuusamo, ethisch beren kijken in Finland",
     metaDescription: "Bear Kuusamo brengt u naar hutten om wilde bruine beren te zien in de grensbossen ten oosten van Kuusamo, aan de rand van Lapland.",
     breadcrumb: "Bear Kuusamo",
     partnershipLabel: "Commercieel partnerschap: Bear Kuusamo",

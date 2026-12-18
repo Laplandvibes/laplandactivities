@@ -109,7 +109,7 @@ const zhCN: SectionCopy = {
       body: "伊纳里湖(Lake Inari)，面积约 1,040 平方公里，为芬兰第三大湖，是当仁不让的主角：茴鱼、河鲈和白鲑触手可及，还有珍贵的北极红点鲑（伊纳里最小 45 厘米，且为难得的收获）。这是一片开阔而暴露的大水面，因此请与当地人或向导同行。Ounasjärvi 和莱维(Levi)一带的湖泊等较小水域，则能轻松钓到河鲈、白鲑和茴鱼。这些水域的基础冰钓都是免费的；有向导的行程也广泛出售。最小尺寸和许可依据 eräluvat.fi。",
     },
     tornioBox: {
-      title: "下竿之前了解2026年托尔尼奥三文鱼",
+      title: "下竿之前了解托尔尼奥三文鱼",
       facts: [
         { value: "6.8–8.15", label: "2026 年三文鱼季（19:00 开始）" },
         { value: "1 条", label: "每 24 小时" },
@@ -351,7 +351,7 @@ const zhCN: SectionCopy = {
     planVisit: '规划行程',
   },
   home: {
-    metaTitle: '拉普兰旅游：10个目的地，79项活动',
+    metaTitle: '拉普兰旅游，10个目的地79项活动',
     metaDescription: '在罗瓦涅米、莱维、于拉斯、萨里塞尔卡等10个目的地预订雪地摩托、哈士奇雪橇、极光追寻与烟熏桑拿，价格直接来自当地运营商。',
     ogTitle: 'LaplandActivities: 精选北极体验',
     categoriesKicker: '可以做什么',
@@ -533,7 +533,7 @@ const zhCN: SectionCopy = {
     },
   },
   about: {
-    metaTitle: "关于LaplandActivities：我们是谁，如何挑选行程",
+    metaTitle: "关于LaplandActivities，我们是谁以及如何挑选行程",
     metaDescription: "LaplandActivities由芬兰公司LaPeso Oy运营。我们只收录自己也愿意预订的拉普兰行程，链接到运营商或GetYourGuide，并从预订中获得佣金。",
     eyebrow: "关于我们",
     h1: "LaplandActivities背后是谁",
@@ -646,7 +646,7 @@ const zhCN: SectionCopy = {
       }
     },
     "page": {
-      "metaTitle": "我们如何比较拉普兰行程：来源与查阅日期",
+      "metaTitle": "我们如何比较拉普兰行程，来源与查阅日期",
       "metaDescription": "经核实的行程，每个数字都来自运营商官网，并注明我们的查阅日期。本页还说明“未注明”的含义、排序如何决定，以及我们如何获得收入。",
       "breadcrumb": "我们如何比较",
       "eyebrow": "方法",
@@ -713,7 +713,7 @@ const zhCN: SectionCopy = {
     }
   },
   bearKuusamo: {
-    metaTitle: "Bear Kuusamo：在芬兰、拉普兰边缘进行合乎道德的观熊",
+    metaTitle: "Bear Kuusamo，在芬兰拉普兰边缘进行合乎道德的观熊",
     metaDescription: "Bear Kuusamo 在库萨莫以东、拉普兰边缘的边境森林中经营导览观熊掩体，观察野生棕熊。傍晚团与过夜团，5月1日至9月30日。",
     breadcrumb: "Bear Kuusamo",
     partnershipLabel: "商业合作：Bear Kuusamo",

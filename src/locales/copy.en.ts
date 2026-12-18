@@ -111,7 +111,7 @@ const en: SectionCopy = {
     planVisit: 'Plan your visit',
   },
   home: {
-    metaTitle: 'Things to Do in Lapland: 79 Activities in 10 Destinations',
+    metaTitle: 'Things to Do in Lapland, 79 Activities in 10 Destinations',
     metaDescription: 'Snowmobile safaris, husky sledding, aurora hunts and smoke saunas in Rovaniemi, Levi, Ylläs, Saariselkä and six more. Live prices from the operators.',
     ogTitle: 'LaplandActivities · Hand-Picked Arctic Experiences',
     categoriesKicker: 'What to Do',
@@ -293,7 +293,7 @@ const en: SectionCopy = {
     },
   },
   about: {
-    metaTitle: "About LaplandActivities: who we are and how we choose",
+    metaTitle: "About LaplandActivities, who we are and how we choose",
     metaDescription: "LaplandActivities is run by LaPeso Oy from Finland. We list Lapland tours we would book ourselves, link to the operator or GetYourGuide, and earn a commission.",
     eyebrow: "About",
     h1: "Who is behind LaplandActivities",
@@ -406,7 +406,7 @@ const en: SectionCopy = {
       }
     },
     "page": {
-      "metaTitle": "How we compare Lapland tours: sources and dates",
+      "metaTitle": "How we compare Lapland tours, sources and dates",
       "metaDescription": "Every figure on a checked tour comes from the operator's own page, with the date we read it. What “not stated” means, how we order tours and how we make money.",
       "breadcrumb": "How we compare",
       "eyebrow": "Method",
@@ -580,7 +580,7 @@ const en: SectionCopy = {
       body: 'Lake Inari, Finland’s third-largest at around 1,040 km², is the headline: grayling, perch and whitefish within reach, plus the prized Arctic char (a 45 cm minimum in Inari, and a rare catch). It is big, exposed water, so go with a local or a guide. Smaller waters like Ounasjärvi and the Levi-area lakes give easy perch, whitefish and grayling. Basic ice fishing on all of them is free; guided trips are widely sold. Minimums and permits per eräluvat.fi.',
     },
     tornioBox: {
-      title: 'Tornio salmon 2026, before you cast',
+      title: 'Tornio salmon, before you cast',
       facts: [
         { value: "8 Jun–15 Aug", label: "Salmon season 2026, opens 19:00" },
         { value: "1", label: "salmon per 24 hours" },
@@ -714,7 +714,7 @@ const en: SectionCopy = {
     ],
   },
   bearKuusamo: {
-    metaTitle: "Bear Kuusamo: ethical bear watching in Finland",
+    metaTitle: "Bear Kuusamo, ethical bear watching in Finland",
     metaDescription: "Bear Kuusamo runs guided hides for wild brown bears in the border forests east of Kuusamo, on the edge of Lapland.",
     breadcrumb: 'Bear Kuusamo',
     partnershipLabel: 'Commercial partnership · Bear Kuusamo',

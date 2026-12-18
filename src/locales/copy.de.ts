@@ -109,7 +109,7 @@ const de: SectionCopy = {
       body: 'Der Inarisee, mit rund 1.040 km² der drittgrößte Finnlands, ist der Star: Äsche, Barsch und Felchen in Reichweite, dazu der begehrte Saibling (Mindestmaß 45 cm im Inari, ein seltener Fang). Es ist großes, offenes Gewässer, gehen Sie also mit einem Einheimischen oder einem Guide. Kleinere Gewässer wie der Ounasjärvi und die Seen im Levi-Gebiet bieten leicht Barsch, Felchen und Äsche. Einfaches Eisangeln ist auf ihnen allen kostenlos; geführte Touren werden vielerorts angeboten. Mindestmaße und Genehmigungen laut eräluvat.fi.',
     },
     tornioBox: {
-      title: 'Tornio-Lachs 2026, vor dem ersten Wurf',
+      title: 'Tornio-Lachs, vor dem ersten Wurf',
       facts: [
         { value: "8.6.–15.8.", label: "Lachssaison 2026, Beginn 19:00 Uhr" },
         { value: "1", label: "Lachs pro 24 Stunden" },
@@ -351,7 +351,7 @@ const de: SectionCopy = {
     planVisit: 'Besuch planen',
   },
   home: {
-    metaTitle: 'Lappland Aktivitäten: 79 Touren in Rovaniemi, Levi & mehr',
+    metaTitle: 'Lappland Aktivitäten, 79 Touren in Rovaniemi, Levi & mehr',
     metaDescription: 'Schneemobil-Safaris, Husky-Schlittenfahrten, Nordlichter-Touren und Rauchsaunen in Rovaniemi, Levi, Ylläs, Saariselkä und sechs weiteren Orten.',
     ogTitle: 'LaplandActivities: handverlesene arktische Erlebnisse',
     categoriesKicker: 'Was zu tun ist',
@@ -533,7 +533,7 @@ const de: SectionCopy = {
     },
   },
   about: {
-    metaTitle: "Über LaplandActivities: wer wir sind und wie wir auswählen",
+    metaTitle: "Über LaplandActivities, wer wir sind und wie wir auswählen",
     metaDescription: "LaplandActivities gehört der finnischen LaPeso Oy. Wir zeigen Touren, die wir selbst buchen würden, und erhalten Provision, wenn Sie über unsere Links buchen.",
     eyebrow: "Über uns",
     h1: "Wer hinter LaplandActivities steht",
@@ -646,7 +646,7 @@ const de: SectionCopy = {
       }
     },
     "page": {
-      "metaTitle": "So vergleichen wir Touren in Lappland: Quellen und Stand",
+      "metaTitle": "So vergleichen wir Touren in Lappland, Quellen und Stand",
       "metaDescription": "Jede Angabe einer geprüften Tour stammt von der Seite des Veranstalters, mit Abrufdatum. Was „nicht angegeben“ heißt, wie wir sortieren und wie wir verdienen.",
       "breadcrumb": "So vergleichen wir",
       "eyebrow": "Methode",
@@ -713,7 +713,7 @@ const de: SectionCopy = {
     }
   },
   bearKuusamo: {
-    metaTitle: "Bear Kuusamo: Bärenbeobachtung am Rand Lapplands",
+    metaTitle: "Bear Kuusamo, Bärenbeobachtung am Rand Lapplands",
     metaDescription: "Bear Kuusamo führt zu Verstecken für wilde Braunbären in den Grenzwäldern östlich von Kuusamo. Abend- und Nachttouren, 1. Mai bis 30. September.",
     breadcrumb: "Bear Kuusamo",
     partnershipLabel: "Bezahlte Partnerschaft: Bear Kuusamo",

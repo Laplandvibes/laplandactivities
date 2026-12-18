@@ -109,7 +109,7 @@ const ko: SectionCopy = {
       body: "이나리 호수(Lake Inari), 약 1,040 km²로 핀란드에서 세 번째로 큰 호수, 가 대표 주자입니다: 그레일링, 퍼치, 화이트피시가 손닿는 거리에 있고, 여기에 귀한 북극곤들매기(이나리 최소 45 cm, 드문 손맛)까지. 넓고 노출된 수역이니 현지인이나 가이드와 함께 나가세요. 오우나스야르비(Ounasjärvi)와 레비 인근 호수 같은 작은 수역에서는 퍼치, 화이트피시, 그레일링을 쉽게 만납니다. 이 모든 곳의 기본 얼음낚시는 무료이며, 가이드 투어도 널리 판매됩니다. 최소 크기와 허가는 eräluvat.fi 기준입니다.",
     },
     tornioBox: {
-      title: "캐스팅 전에 보는 2026년 토르니오 연어",
+      title: "캐스팅 전에 보는 토르니오 연어",
       facts: [
         { value: "6.8~8.15", label: "2026년 연어 시즌(19:00 시작)" },
         { value: "1마리", label: "24시간당" },
@@ -322,7 +322,7 @@ const ko: SectionCopy = {
   },
   activityCard: { findBook: '찾아서 예약', browseTours: '투어 둘러보기', planVisit: '방문 계획하기' },
   home: {
-    metaTitle: '라플란드 여행: 10개 지역 79가지 액티비티',
+    metaTitle: '라플란드 여행, 10개 지역 79가지 액티비티',
     metaDescription: '로바니에미, 레비, 윌래스, 사리셀카 등 10개 지역의 스노모빌 사파리, 허스키 썰매, 오로라 투어, 스모크 사우나를 현지 운영사 가격으로 예약하세요.',
     ogTitle: 'LaplandActivities: 엄선한 북극 체험',
     categoriesKicker: '무엇을 할까', categoriesH2: '어드벤처를 선택하세요',
@@ -475,7 +475,7 @@ const ko: SectionCopy = {
     },
   },
   about: {
-    metaTitle: "LaplandActivities 소개: 운영자와 투어 선정 기준",
+    metaTitle: "LaplandActivities 소개, 운영자와 투어 선정 기준",
     metaDescription: "LaplandActivities는 핀란드 기업 LaPeso Oy가 운영합니다. 저희가 직접 예약할 만한 라플란드 투어만 싣고, 운영사나 GetYourGuide로 연결하며, 예약 시 수수료를 받습니다.",
     eyebrow: "사이트 소개",
     h1: "LaplandActivities를 만드는 사람들",
@@ -588,7 +588,7 @@ const ko: SectionCopy = {
       }
     },
     "page": {
-      "metaTitle": "라플란드 투어 비교 방법: 출처와 확인 날짜",
+      "metaTitle": "라플란드 투어 비교 방법, 출처와 확인 날짜",
       "metaDescription": "확인된 투어의 모든 수치는 운영사 공식 페이지에서 가져오며, 확인한 날짜도 함께 표시합니다. '명시되지 않음'의 뜻, 순서를 정하는 방식, 수익 구조도 설명합니다.",
       "breadcrumb": "비교 방법",
       "eyebrow": "방법",
@@ -655,7 +655,7 @@ const ko: SectionCopy = {
     }
   },
   bearKuusamo: {
-    metaTitle: "Bear Kuusamo: 핀란드, 라플란드 경계에서의 윤리적인 곰 관찰",
+    metaTitle: "핀란드와 라플란드 경계의 윤리적인 곰 관찰, Bear Kuusamo",
     metaDescription: "Bear Kuusamo는 라플란드 경계에 자리한 쿠사모 동쪽 국경 숲에서 야생 불곰을 관찰하는 가이드 은신처를 운영합니다. 저녁 투어와 1박 투어, 5월 1일부터 9월 30일까지.",
     breadcrumb: "Bear Kuusamo",
     partnershipLabel: "상업적 제휴: Bear Kuusamo",

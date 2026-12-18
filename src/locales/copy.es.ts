@@ -109,7 +109,7 @@ const es: SectionCopy = {
       body: 'El lago Inari, el tercero mayor de Finlandia, con unos 1.040 km², es el protagonista: tímalo, perca y corégono al alcance, además del apreciado salvelino ártico (mínimo de 45 cm en Inari, y captura rara). Es un agua grande y expuesta, así que vaya con un local o un guía. Aguas menores como el Ounasjärvi y los lagos de la zona de Levi dan perca, corégono y tímalo con facilidad. La pesca en hielo básica en todos ellos es gratuita; las salidas guiadas se venden por doquier. Tallas mínimas y permisos según eräluvat.fi.',
     },
     tornioBox: {
-      title: 'Salmón del Tornio 2026, antes de lanzar',
+      title: 'Salmón del Tornio, antes de lanzar',
       facts: [
         { value: "8 jun–15 ago", label: "Temporada de salmón 2026, abre a las 19:00" },
         { value: "1", label: "salmón cada 24 horas" },
@@ -351,7 +351,7 @@ const es: SectionCopy = {
     planVisit: 'Planifique su visita',
   },
   home: {
-    metaTitle: 'Qué hacer en Laponia: 79 actividades en 10 destinos',
+    metaTitle: 'Qué hacer en Laponia, 79 actividades en 10 destinos',
     metaDescription: 'Safaris en moto de nieve, trineos de huskies, cazas de auroras y saunas de humo en Rovaniemi, Levi, Ylläs, Saariselkä y seis destinos más.',
     ogTitle: 'LaplandActivities: Experiencias árticas cuidadosamente seleccionadas',
     categoriesKicker: 'Qué hacer',
@@ -533,7 +533,7 @@ const es: SectionCopy = {
     },
   },
   about: {
-    metaTitle: "Sobre LaplandActivities: quiénes somos y cómo elegimos",
+    metaTitle: "Sobre LaplandActivities, quiénes somos y cómo elegimos",
     metaDescription: "LaplandActivities lo gestiona la finlandesa LaPeso Oy. Publicamos excursiones que reservaríamos nosotros mismos y recibimos una comisión por las reservas.",
     eyebrow: "Sobre nosotros",
     h1: "Quién está detrás de LaplandActivities",
@@ -646,7 +646,7 @@ const es: SectionCopy = {
       }
     },
     "page": {
-      "metaTitle": "Cómo comparamos excursiones en Laponia: fuentes y fechas",
+      "metaTitle": "Cómo comparamos excursiones en Laponia, fuentes y fechas",
       "metaDescription": "Cada cifra de una excursión verificada sale del sitio del operador, con su fecha de consulta. Qué significa «no indicado», cómo se ordena y cómo ganamos dinero.",
       "breadcrumb": "Cómo comparamos",
       "eyebrow": "Método",
@@ -713,7 +713,7 @@ const es: SectionCopy = {
     }
   },
   bearKuusamo: {
-    metaTitle: "Bear Kuusamo: observación ética de osos",
+    metaTitle: "Bear Kuusamo, observación ética de osos",
     metaDescription: "Bear Kuusamo lleva a escondites para ver osos pardos salvajes cerca de Kuusamo, al borde de Laponia. Tours de tarde y noche, 1 de mayo–30 de septiembre.",
     breadcrumb: "Bear Kuusamo",
     partnershipLabel: "Colaboración comercial: Bear Kuusamo",

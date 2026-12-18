@@ -109,7 +109,7 @@ const ja: SectionCopy = {
       body: 'Inarijärvi（イナリ湖）、約1,040km²でフィンランド第3位、が主役です：グレイリング、パーチ、ホワイトフィッシュが手の届く範囲におり、さらに珍重されるホッキョクイワナ（イナリでは最小45cm、貴重な釣果）。大きく吹きさらしの水域なので、地元の人かガイドと一緒に。OunasjärviやLevi周辺の湖など小さな水域では、パーチ、ホワイトフィッシュ、グレイリングが手軽に狙えます。どの湖でも基本的なアイスフィッシングは無料で、ガイド付きツアーも広く販売されています。最小サイズと許可は eräluvat.fi による。',
     },
     tornioBox: {
-      title: '竿を出す前に知る2026年トルニオ川のサケ',
+      title: '竿を出す前に知るトルニオ川のサケ',
       facts: [
         { value: "6/8〜8/15", label: "2026年のサケ漁期（19:00開始）" },
         { value: "1匹", label: "24時間あたり" },
@@ -351,7 +351,7 @@ const ja: SectionCopy = {
     planVisit: '訪問を計画する',
   },
   home: {
-    metaTitle: 'ラップランド観光：10の拠点で79のアクティビティ',
+    metaTitle: 'ラップランド観光、10の拠点で79のアクティビティ',
     metaDescription: 'ロヴァニエミ、レヴィ、ユッラス、サーリセルカなど10の拠点で、スノーモービル、ハスキー犬ぞり、オーロラツアー、スモークサウナを予約できます。',
     ogTitle: 'LaplandActivities｜厳選の北極体験',
     categoriesKicker: 'やること',
@@ -533,7 +533,7 @@ const ja: SectionCopy = {
     },
   },
   about: {
-    metaTitle: "LaplandActivitiesについて：運営者とツアーの選び方",
+    metaTitle: "LaplandActivitiesについて、運営者とツアーの選び方",
     metaDescription: "LaplandActivitiesはフィンランドのLaPeso Oyが運営しています。自分たちでも予約したいラップランドのツアーを掲載し、催行会社やGetYourGuideにリンクし、予約から手数料を受け取ります。",
     eyebrow: "サイトについて",
     h1: "LaplandActivitiesの運営者",
@@ -646,7 +646,7 @@ const ja: SectionCopy = {
       }
     },
     "page": {
-      "metaTitle": "ラップランドのツアー比較方法：出典と確認日",
+      "metaTitle": "ラップランドのツアー比較方法、出典と確認日",
       "metaDescription": "確認済みツアーの数値はすべて催行会社の公式サイトから取り、確認日も示しています。「記載なし」の意味、並び順の決め方、収益の仕組みも説明します。",
       "breadcrumb": "比較の方法",
       "eyebrow": "方法",

@@ -109,7 +109,7 @@ const fi: SectionCopy = {
       body: 'Inarijärvi, Suomen kolmanneksi suurin, noin 1 040 km², on pääosassa: harjus, ahven ja siika ulottuvilla, ja lisäksi arvostettu nieriä (Inarissa 45 cm alamitta, harvinainen saalis). Se on suuri, avoin vesi, joten mene paikallisen tai oppaan kanssa. Pienemmät vedet kuten Ounasjärvi ja Levin alueen järvet tarjoavat helposti ahventa, siikaa ja harjusta. Peruspilkkiminen niillä kaikilla on ilmaista; opastettuja retkiä myydään laajasti. Alamitat ja luvat eräluvat.fi:n mukaan.',
     },
     tornioBox: {
-      title: 'Tornion lohi 2026, ennen ensimmäistä heittoa',
+      title: 'Tornion lohi, ennen ensimmäistä heittoa',
       facts: [
         { value: "8.6.–15.8.", label: "Lohikausi 2026, alkaa klo 19.00" },
         { value: "1", label: "lohi vuorokaudessa (24 h)" },
@@ -351,7 +351,7 @@ const fi: SectionCopy = {
     planVisit: 'Suunnittele käynti',
   },
   home: {
-    metaTitle: 'Tekemistä Lapissa: 79 aktiviteettia 10 kohteessa',
+    metaTitle: 'Tekemistä Lapissa, 79 aktiviteettia 10 kohteessa',
     metaDescription: 'Moottorikelkkasafarit, huskyajelut, revontuliretket ja savusaunat Rovaniemellä, Levillä, Ylläksellä, Saariselällä ja kuudessa muussa kohteessa.',
     ogTitle: 'LaplandActivities · käsin valitut arktiset elämykset',
     categoriesKicker: 'Mitä tehdä',
@@ -552,7 +552,7 @@ const fi: SectionCopy = {
     },
   },
   about: {
-    metaTitle: "Tietoa meistä: keitä olemme ja miten retket valitaan",
+    metaTitle: "Tietoa meistä, keitä olemme ja miten retket valitaan",
     metaDescription: "LaplandActivitiesin julkaisee LaPeso Oy. Listaamme Lapin retkiä, jotka varaisimme itsekin, linkitämme järjestäjälle tai GetYourGuideen ja saamme provision.",
     eyebrow: "Tietoa sivustosta",
     h1: "Kuka LaplandActivitiesin takana on",
@@ -665,7 +665,7 @@ const fi: SectionCopy = {
       }
     },
     "page": {
-      "metaTitle": "Miten vertailemme Lapin retkiä: lähteet ja lukupäivät",
+      "metaTitle": "Miten vertailemme Lapin retkiä, lähteet ja lukupäivät",
       "metaDescription": "Tarkistetun retken luvut on luettu järjestäjän omalta sivulta, ja lukupäivä näkyy. Mitä ”ei kerrottu” tarkoittaa, miten järjestys syntyy ja mistä saamme rahaa.",
       "breadcrumb": "Miten vertailemme",
       "eyebrow": "Menetelmä",
@@ -732,7 +732,7 @@ const fi: SectionCopy = {
     }
   },
   bearKuusamo: {
-    metaTitle: "Bear Kuusamo: eettistä karhunkatselua Lapin rajalla",
+    metaTitle: "Bear Kuusamo, eettistä karhunkatselua Lapin rajalla",
     metaDescription: "Bear Kuusamo vie kojuille katselemaan villejä ruskeakarhuja Kuusamon rajametsissä, aivan Lapin rajalla. Ilta- ja yöretket 1.5.–30.9.",
     breadcrumb: "Bear Kuusamo",
     partnershipLabel: "Kaupallinen yhteistyö: Bear Kuusamo",

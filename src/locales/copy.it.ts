@@ -109,7 +109,7 @@ const it: SectionCopy = {
       body: 'Il lago Inari, il terzo più grande della Finlandia con circa 1.040 km², è il protagonista: temolo, persico e coregone a portata, più il pregiato salmerino artico (minimo di 45 cm a Inari, e cattura rara). È un\'acqua ampia ed esposta, quindi vada con un locale o una guida. Acque minori come l\'Ounasjärvi e i laghi dell\'area di Levi offrono persico, coregone e temolo con facilità. La pesca sul ghiaccio di base su tutti è gratuita; le uscite guidate si vendono ovunque. Misure minime e permessi secondo eräluvat.fi.',
     },
     tornioBox: {
-      title: 'Salmone del Tornio 2026, prima di lanciare',
+      title: 'Salmone del Tornio, prima di lanciare',
       facts: [
         { value: "8 giu–15 ago", label: "Stagione del salmone 2026, apre alle 19:00" },
         { value: "1", label: "salmone ogni 24 ore" },
@@ -322,7 +322,7 @@ const it: SectionCopy = {
   },
   activityCard: { findBook: 'Trova e prenota', browseTours: 'Sfoglia i tour', planVisit: 'Pianifica la visita' },
   home: {
-    metaTitle: 'Cosa fare in Lapponia: 79 attività in 10 destinazioni',
+    metaTitle: 'Cosa fare in Lapponia, 79 attività in 10 destinazioni',
     metaDescription: 'Safari in motoslitta, slitte trainate dai husky, cacce all\'aurora e saune a fumo a Rovaniemi, Levi, Ylläs, Saariselkä e altre sei destinazioni.',
     ogTitle: 'LaplandActivities: esperienze artiche scelte con cura',
     categoriesKicker: 'Cosa fare', categoriesH2: 'Scelga la sua avventura',
@@ -472,7 +472,7 @@ const it: SectionCopy = {
     },
   },
   about: {
-    metaTitle: "Chi siamo: LaplandActivities e come scegliamo le escursioni",
+    metaTitle: "Chi siamo e come LaplandActivities sceglie le escursioni",
     metaDescription: "LaplandActivities è gestito dalla finlandese LaPeso Oy. Pubblichiamo escursioni che prenoteremmo noi stessi e riceviamo una commissione sulle prenotazioni.",
     eyebrow: "Chi siamo",
     h1: "Chi c'è dietro LaplandActivities",
@@ -585,7 +585,7 @@ const it: SectionCopy = {
       }
     },
     "page": {
-      "metaTitle": "Come confrontiamo le escursioni in Lapponia: fonti e date",
+      "metaTitle": "Come confrontiamo le escursioni in Lapponia, fonti e date",
       "metaDescription": "Ogni dato verificato viene dalla pagina dell'operatore, con la data di lettura. Cosa significa «non indicato», come nasce l'ordine e come guadagniamo.",
       "breadcrumb": "Come confrontiamo",
       "eyebrow": "Metodo",
@@ -652,7 +652,7 @@ const it: SectionCopy = {
     }
   },
   bearKuusamo: {
-    metaTitle: "Bear Kuusamo: osservazione degli orsi in Finlandia",
+    metaTitle: "Bear Kuusamo, osservazione degli orsi in Finlandia",
     metaDescription: "Bear Kuusamo porta in capanno a osservare orsi bruni selvatici nelle foreste a est di Kuusamo, ai margini della Lapponia.",
     breadcrumb: "Bear Kuusamo",
     partnershipLabel: "Collaborazione commerciale: Bear Kuusamo",

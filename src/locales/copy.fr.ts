@@ -109,7 +109,7 @@ const fr: SectionCopy = {
       body: 'Le lac Inari, troisième plus grand de Finlande avec environ 1 040 km², est la vedette : ombre, perche et corégone à portée, plus le précieux omble arctique (minimum de 45 cm à Inari, et prise rare). C\'est une eau vaste et exposée, alors partez avec un local ou un guide. Des eaux plus petites comme l\'Ounasjärvi et les lacs du secteur de Levi offrent perche, corégone et ombre sans difficulté. La pêche blanche de base y est gratuite partout ; les sorties guidées se vendent largement. Tailles minimales et permis selon eräluvat.fi.',
     },
     tornioBox: {
-      title: 'Saumon du Tornio 2026, avant de lancer',
+      title: 'Saumon du Tornio, avant de lancer',
       facts: [
         { value: "8 juin–15 août", label: "Saison du saumon 2026, ouverture à 19h00" },
         { value: "1", label: "saumon par 24 heures" },
@@ -322,7 +322,7 @@ const fr: SectionCopy = {
   },
   activityCard: { findBook: 'Trouver et réserver', browseTours: 'Voir les tours', planVisit: 'Préparez votre visite' },
   home: {
-    metaTitle: 'Que faire en Laponie : 79 activités dans 10 destinations',
+    metaTitle: 'Que faire en Laponie, 79 activités dans 10 destinations',
     metaDescription: 'Safaris en motoneige, traîneau à chiens, chasses aux aurores et saunas à fumée à Rovaniemi, Levi, Ylläs, Saariselkä et six autres destinations.',
     ogTitle: 'LaplandActivities : expériences arctiques choisies avec soin',
     categoriesKicker: 'Que faire', categoriesH2: 'Choisissez votre aventure',
@@ -472,7 +472,7 @@ const fr: SectionCopy = {
     },
   },
   about: {
-    metaTitle: "À propos de LaplandActivities : qui nous sommes",
+    metaTitle: "À propos de LaplandActivities, qui nous sommes",
     metaDescription: "LaplandActivities est édité par la société finlandaise LaPeso Oy. Nous listons des excursions que nous réserverions nous-mêmes et touchons une commission.",
     eyebrow: "À propos",
     h1: "Qui se cache derrière LaplandActivities",
@@ -585,7 +585,7 @@ const fr: SectionCopy = {
       }
     },
     "page": {
-      "metaTitle": "Comparer les excursions en Laponie : sources et dates",
+      "metaTitle": "Comparer les excursions en Laponie, sources et dates",
       "metaDescription": "Chaque chiffre vérifié vient de la page de l'opérateur, avec sa date de relevé. Ce que signifie « non précisé », l'ordre des cartes et nos revenus.",
       "breadcrumb": "Comment nous comparons",
       "eyebrow": "Méthode",
@@ -652,7 +652,7 @@ const fr: SectionCopy = {
     }
   },
   bearKuusamo: {
-    metaTitle: "Bear Kuusamo : observation des ours en Finlande",
+    metaTitle: "Bear Kuusamo, observation des ours en Finlande",
     metaDescription: "Bear Kuusamo emmène en affût observer des ours bruns sauvages près de Kuusamo, aux portes de la Laponie. Sorties du soir et de nuit, mai-septembre.",
     breadcrumb: "Bear Kuusamo",
     partnershipLabel: "Partenariat commercial : Bear Kuusamo",
