@@ -5,7 +5,7 @@ import { Link } from 'react-router-dom';
 import {
   Fish, Waves, Snowflake, ShieldCheck, AlertTriangle, MapPin, Car,
   Backpack, CalendarDays, HelpCircle, ExternalLink, ScrollText, Anchor,
-  Ticket, Ruler, Gift, ListChecks,
+  Ruler,
 } from 'lucide-react';
 import SplitHero from '../components/SplitHero';
 import PageBreadcrumb from '../components/PageBreadcrumb';
@@ -278,9 +278,9 @@ export default function FishingPage() {
           <p className={`${EYEBROW} mb-3 text-center lg:text-left`}>{c.chooser.kicker}</p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             {([
-              { href: '#ice', Icon: Snowflake, img: CHOOSER_IMG.ice, title: c.chooser.ice, sub: c.chooser.iceSub },
-              { href: '#rivers', Icon: Fish, img: CHOOSER_IMG.rivers, title: c.chooser.rivers, sub: c.chooser.riversSub },
-              { href: '#norway', Icon: Anchor, img: CHOOSER_IMG.norway, title: c.chooser.norway, sub: c.chooser.norwaySub },
+              { href: '#ice', img: CHOOSER_IMG.ice, title: c.chooser.ice, sub: c.chooser.iceSub },
+              { href: '#rivers', img: CHOOSER_IMG.rivers, title: c.chooser.rivers, sub: c.chooser.riversSub },
+              { href: '#norway', img: CHOOSER_IMG.norway, title: c.chooser.norway, sub: c.chooser.norwaySub },
             ] as const).map((t) => (
               <a key={t.href} href={t.href} className="group rounded-2xl overflow-hidden bg-white border border-[#9DB4D2] shadow-[0_24px_48px_-26px_rgba(15,23,42,0.5)] hover:border-vibe-pink/50 transition-colors flex flex-col">
                 <div className="relative h-28 sm:h-40 overflow-hidden">
@@ -288,7 +288,6 @@ export default function FishingPage() {
                   <PhotoCredit src={t.img} />
                 </div>
                 <div className="p-5 flex flex-row items-start gap-3">
-                  <span className="inline-flex shrink-0 w-10 h-10 rounded-xl bg-vibe-pink/12 items-center justify-center"><t.Icon className="w-5 h-5 text-vibe-pink" aria-hidden="true" /></span>
                   <span>
                     <span className="block font-heading text-2xl text-deep-night tracking-wide leading-none group-hover:text-vibe-pink transition-colors">{t.title}</span>
                     <span className="block text-deep-night/70 text-sm leading-relaxed mt-1.5">{t.sub}</span>
@@ -316,11 +315,9 @@ export default function FishingPage() {
             <h2 className={H2_PAPER}>{c.firstThings.title}</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10 mt-6">
               <div className="flex items-start gap-4">
-                <span className="inline-flex shrink-0 w-12 h-12 rounded-2xl bg-[#BE185D]/10 items-center justify-center"><Ticket className="w-6 h-6 text-[#BE185D]" aria-hidden="true" /></span>
                 <Clamp text={c.firstThings.body1} more={c.readMore} lang={lang} onPaper className="text-deep-night/80 text-base leading-relaxed" />
               </div>
               <div className="flex items-start gap-4">
-                <span className="inline-flex shrink-0 w-12 h-12 rounded-2xl bg-[#0E7490]/10 items-center justify-center"><Gift className="w-6 h-6 text-[#0E7490]" aria-hidden="true" /></span>
                 <Clamp text={c.firstThings.body2} more={c.readMore} lang={lang} onPaper className="text-deep-night/80 text-base leading-relaxed" />
               </div>
             </div>
@@ -518,12 +515,11 @@ export default function FishingPage() {
             <h2 className={`${H2} text-center lg:text-left`}>{c.licenses.title}</h2>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mt-8">
               {([
-                { Icon: Ticket, text: c.licenses.fee },
-                { Icon: Gift, text: c.licenses.freeRights },
-                { Icon: ListChecks, text: c.licenses.waterPermits },
-              ] as const).map(({ Icon, text }, i) => (
+                { text: c.licenses.fee },
+                { text: c.licenses.freeRights },
+                { text: c.licenses.waterPermits },
+              ] as const).map(({ text }, i) => (
                 <div key={i} className="lv-surface rounded-2xl p-6">
-                  <span className="inline-flex w-11 h-11 rounded-xl bg-vibe-pink/12 items-center justify-center mb-4"><Icon className="w-5 h-5 text-vibe-pink" aria-hidden="true" /></span>
                   <Clamp text={text} more={c.readMore} lang={lang} className="text-snow/80 text-sm leading-relaxed" />
                 </div>
               ))}

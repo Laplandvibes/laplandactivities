@@ -80,7 +80,11 @@ export function OwnTripGrid({ trips, placement, phone = trips.length }: {
   );
 }
 
-/** The trips as a section of another page: nothing at all while there are none. At most `max`, the rest behind the link to the trips page. */
+/**
+ * The trips as a section of another page: nothing at all while there are none. At most `max`, the rest behind the link to the trips page.
+ * Vesa 18.12.2026: "jotain fraamia tämä aktiviteettiosasto kaipaisi ympärilleen, ettei leijuisi näin". The heading, the cards and the
+ * button are one panel, and no GetYourGuide card stands next to it (SAANNOT.md kohta 58).
+ */
 export default function OwnTrips({ trips, total, placement, max = 6, phone, className = '' }: {
   trips: readonly OwnTrip[]; total: number; placement: string; max?: number; phone?: number; className?: string;
 }) {
@@ -89,15 +93,18 @@ export default function OwnTrips({ trips, total, placement, max = 6, phone, clas
   const t = RETKET[lang];
   if (trips.length === 0) return null;
   return (
-    <section data-own-trips={placement} className={className}>
-      <div className="mb-6 text-center">
-        <h2 className="font-heading text-3xl sm:text-4xl lv-head tracking-wide text-balance">{t.title}</h2>
-        <p className="mx-auto mt-2 max-w-2xl text-base leading-relaxed text-snow/80 text-pretty">{t.lead}</p>
+    <section
+      data-own-trips={placement}
+      className={`rounded-[26px] border-[1.5px] border-[#9DB4D2] bg-white px-3.5 pb-5 pt-6 shadow-[0_2px_6px_rgb(0_47_108/0.08),0_34px_60px_-34px_rgb(0_47_108/0.55)] sm:p-8 lg:rounded-[32px] lg:p-10 ${className}`}
+    >
+      <div className="mb-5 px-1.5 text-center sm:mb-7 lg:px-0 lg:text-left">
+        <h2 className="font-heading text-[28px] leading-tight sm:text-4xl lv-head text-balance">{t.title}</h2>
+        <p className="mx-auto mt-2 max-w-2xl text-left text-base leading-relaxed text-[#0F172A] text-pretty lg:mx-0">{t.lead}</p>
       </div>
       <OwnTripGrid trips={trips.slice(0, max)} placement={placement} phone={phone} />
-      {total > Math.min(trips.length, max) && (
-        <p className="mt-6 text-center">
-          <Link to={to('/local-tours')} className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border border-white/30 bg-white/10 px-6 text-sm font-semibold text-snow transition-colors">
+      {total > Math.min(trips.length, phone ?? max, max) && (
+        <p className="mt-5 text-center sm:mt-7">
+          <Link to={to('/local-tours')} className="lvy-nappi lvy-nappi--sini max-sm:w-full">
             {t.all.replace('{n}', String(total))} <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </Link>
         </p>

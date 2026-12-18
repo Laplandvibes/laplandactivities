@@ -3,7 +3,7 @@
 // renders any element with data-gyg-widget on every page including SPA route changes.
 
 import { useRef } from 'react';
-import { Compass, ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight } from 'lucide-react';
 import { useLang, type Lang } from '../i18n/useLang';
 import AffiliateCTA from './AffiliateCTA';
 import { Erotinrivi, erotinOsat } from '../shared/Erotin';
@@ -199,9 +199,6 @@ export default function GetYourGuideWidget({
 
         {blocked && (
           <div className="flex flex-col items-start text-left lg:items-center lg:text-center rounded-2xl border border-white/10 bg-white/[0.03] px-6 py-8">
-            <span className="grid place-items-center w-12 h-12 rounded-full bg-vibe-pink/15 border border-vibe-pink/40 text-vibe-pink mb-4">
-              <Compass className="w-6 h-6" strokeWidth={2} />
-            </span>
             <p className="text-snow/80 text-sm leading-relaxed max-w-md mb-5">
               {FALLBACK_LEAD[lang] ?? FALLBACK_LEAD.en}
             </p>

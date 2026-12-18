@@ -107,8 +107,19 @@ a.rk-laji:hover { text-decoration: underline; text-underline-offset: 3px; }
     .rk .rk-hinta { padding: 14px 18px 14px 26px; }
   }
 }
-/* Lyhyt muoto pitkään listaan: puhelimella kuvaus on piilossa, ja kortti on samankorkuinen kuin oman retken kortti. Teksti pysyy sivun koodissa. */
-@media (max-width: 767.98px) { .rk--lyhyt .rk-teksti { display: none; } }
+/* Tiivis muoto pitkään listaan: puhelimella kaksi korttia rinnakkain, joissa kuva, laji, nimi, paikka ja nappi. Kuvaus ja tiedot ovat
+   piilossa mutta pysyvät sivun koodissa, ja tabletista ylöspäin kortti on tavallinen. */
+@media (max-width: 767.98px) {
+  .rk--lyhyt :is(.rk-teksti, .rk-tiedot, .rk-lisa) { display: none; }
+  .rk--lyhyt { border-radius: 16px; }
+  .rk--lyhyt .rk-laji { left: 7px; top: 7px; max-width: calc(100% - 14px); min-height: 26px; padding: 3px 9px; }
+  .rk--lyhyt .rk-levy { padding: 11px 11px 8px; }
+  .rk--lyhyt .rk-nimi, .rk--lyhyt .rk-nimi:has(.rk-teksti) { margin: 0; }
+  .rk--lyhyt h3 { font-size: 17px; line-height: 1.22; letter-spacing: -.018em; hyphens: auto; hyphenate-limit-chars: 12 4 4; }
+  .rk--lyhyt .rk-kuka { margin-top: 2px !important; }
+  .rk--lyhyt .rk-hinta { min-height: 0; padding: 8px; }
+  .rk--lyhyt .rk-nappi { padding: 0 6px; font-size: 15px; }
+}
 /* Kapea hintapalkki: "ab 125 € pro Person" ja nappi mahtuvat samalle riville kaikilla kielillä. */
 @container rk-hinta (max-width: 300px) { .rk-hinta p b { font-size: 23px; } }
 @media (prefers-reduced-motion: reduce) { .rk, .rk * { transition: none !important; } .rk:hover .rk-kuva > img { transform: none; } }

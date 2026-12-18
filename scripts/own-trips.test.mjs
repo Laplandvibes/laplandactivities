@@ -108,3 +108,23 @@ test('the trips page is in twelve languages, noindex and outside the sitemap', (
   assert.match(r.robots, /noindex/); assert.equal(r.noSitemap, true);
   assert.equal(Object.keys(r.fallbackTitleByLang).length, 12);
 });
+
+// Hero 18.12.2026: esimerkkiretket eivät saa näkyä julkisella sivulla, ja osion on oltava piilossa, kun rajapinnassa ei ole retkiä.
+test("without approved trips nothing is listed, whatever the portal answers", () => {
+  for (const body of [{ activities: [] }, {}, null, undefined, [], "", { activities: null }, { activities: [{}] }, { error: "x" }]) {
+    assert.deepEqual(parseTrips(body, "fi"), [], JSON.stringify(body));
+  }
+});
+
+test("the pages draw the section only from the portal's list, and the component draws nothing for an empty one", async () => {
+  const { readFile, readdir } = await import("node:fs/promises");
+  const src = new URL("../src/", import.meta.url);
+  const osio = await readFile(new URL("components/OwnTrips.tsx", src), "utf8");
+  assert.match(osio, /if \(trips\.length === 0\) return null;/);
+  const etusivu = await readFile(new URL("pages/Home.tsx", src), "utf8");
+  assert.match(etusivu, /omat: own\.length > 0 && \(/);
+  assert.match(etusivu, /const own = useOwnTrips\(lang\)\.trips;/);
+  for (const nimi of (await readdir(src, { recursive: true })).filter((n) => /\.tsx?$/.test(n))) {
+    assert.doesNotMatch(await readFile(new URL(nimi.replaceAll("\\", "/"), src), "utf8"), /esikatselu-retket|Kilpissafarit/, nimi);
+  }
+});

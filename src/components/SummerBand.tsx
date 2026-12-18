@@ -1,19 +1,18 @@
 import { Link } from 'react-router-dom';
-import { respImg } from '../lib/respImg';
-import { Sun, Snowflake, ArrowRight, Compass, Waves, Mountain, Fish, Dog, Sparkles, Flame } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import AffiliateCTA from './AffiliateCTA';
-import SmartImage from './SmartImage';
-import { HERO } from '../data/images';
+import Kuvalaatta, { LAATTA } from './Kuvalaatta';
 import { useLang, useLocalePath } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
 import { WINTER_BAND } from '../i18n/winterBand';
 import { currentSeasonBucket } from '../i18n/seasonWords';
-import PhotoCredit from './PhotoCredit';
 
-// Summer highlight icons (slots 1:1 with copy.summerBand.highlights).
-const SUMMER_ICONS = [Mountain, Waves, Fish, Compass];
-// Winter highlight icons (slots 1:1 with WINTER_BAND.highlights).
-const WINTER_ICONS = [Dog, Sparkles, Flame, Fish];
+// Kortin valokuva, paikat 1:1 tekstien kanssa (copy.summerBand.highlights ja WINTER_BAND.highlights). Ennen kortissa oli viivaikoni;
+// Vesa 18.12.2026: "täällä on tekoälykuvakkeet vielä laatikoihin piirretty".
+const SUMMER_PHOTOS = ['/images/activities/summer/pallas-fells.webp', '/images/activities/summer/kayak-inari.webp', '/images/activities/fishing/kukkolankoski.webp', '/images/categories/summer.webp'];
+const WINTER_PHOTOS = ['/images/activities/winter/husky-ride-ruka.webp', '/images/activities/winter/snowmobile-saariselka.webp', '/images/activities/northern-lights/aurora-inari-bands.webp', '/images/activities/fishing/fishing-ice.webp'];
+
+export const KAUSIKAISTAN_KUVAT = [...SUMMER_PHOTOS, ...WINTER_PHOTOS];
 
 // GYG-polku per kortti (paikat 1:1 kuten ikonit). 🔴 8.10.2026 asti nämä olivat hakusanoja
 // ("salmon fishing lapland"), joita GYG:n /s?q= ei ole totellut 23.8. jälkeen; Worker taittoi
@@ -48,103 +47,45 @@ export default function SummerBand() {
   const isSummer = currentSeasonBucket() === 'summer';
 
   const c = isSummer ? COPY[lang].summerBand : WINTER_BAND[lang];
-  const SeasonIcon = isSummer ? Sun : Snowflake;
-  const icons = isSummer ? SUMMER_ICONS : WINTER_ICONS;
+  const photos = isSummer ? SUMMER_PHOTOS : WINTER_PHOTOS;
   const gygPaths = isSummer ? SUMMER_PATHS : WINTER_PATHS;
   const sids = isSummer
     ? ['summer_hiking', 'summer_kayak', 'summer_fishing', 'summer_midnight']
     : ['winter_husky', 'winter_snowmobile', 'winter_aurora', 'winter_icefishing'];
   const browseTo = isSummer ? '/categories/summer' : '/categories/northern-lights';
-  // Season-correct image: summer lake vs a DEDICATED winter trail scene —
-  // ei hero-sliderin kuvan kierrätystä (Vesa 2026-07-12).
-  const bandImg = isSummer ? '/images/categories/summer.webp' : '/images/heroes/winter-band-snowmobile-trail.webp';
-  const bandImgFallback = isSummer ? HERO.snowyForest : HERO.huskyAurora;
   // Pääpainike on selausnappi ("Selaa retkiä", 8.10.2026) ⇒ oma sid. Kesä: Lapin lista;
   // talvi: Lapin talvilajien kategoria (648 tuotetta, picks.ts CATEGORY_LINKS).
   const sectionSid = isSummer ? 'summer_band_browse' : 'winter_band_browse';
   const sectionPath = isSummer ? 'lappi-suomi-l2652' : `${LAPLAND_CAT}/snow-winter-sports-tc113`;
 
   return (
-    <section className="lv-aurora-veil bg-deep-night border-y border-white/5">
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 py-9 sm:py-20">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center mb-5 sm:mb-10">
-          <div className="lg:col-span-7 text-center lg:text-left">
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-vibe-pink/15 border border-vibe-pink/35 mb-4">
-              <SeasonIcon className="w-3.5 h-3.5 text-vibe-pink" />
-              <span className="text-vibe-pink text-[11px] font-semibold tracking-[0.2em] uppercase">{c.eyebrow}</span>
-            </div>
-            <h2 className="font-heading text-4xl sm:text-5xl md:text-6xl lv-head tracking-wide leading-[0.95] mb-4">
-              {c.h2}
-            </h2>
-            <p className="text-snow/80 text-base sm:text-lg leading-relaxed max-w-xl mx-auto lg:mx-0 mb-7 max-lg:text-left">
-              {c.lead}
-            </p>
-
-            <div className="flex flex-col sm:flex-row sm:justify-center lg:justify-start gap-3">
-              <AffiliateCTA
-                partner="activities"
-                sid={sectionSid}
-                destination={sectionPath}
-                className="inline-flex items-center justify-center gap-2 bg-[#DB2777] hover:bg-[#BE185D] text-white px-7 py-3.5 rounded-full text-base font-semibold transition-all shadow-xl shadow-vibe-pink/30"
-              >
-                <SeasonIcon className="w-5 h-5" />
-                {c.bookCta}
-              </AffiliateCTA>
-              <Link
-                to={to(browseTo)}
-                className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-snow border border-white/25 px-7 py-3.5 rounded-full text-base font-semibold transition-all"
-              >
-                {c.browseCta} <ArrowRight className="w-4 h-4" />
-              </Link>
-            </div>
-          </div>
-
-          <div className="lg:col-span-5 max-sm:hidden">
-            <div className="relative rounded-2xl overflow-hidden aspect-[4/5] sm:aspect-[16/10] lg:aspect-[4/5] border border-white/10">
-              <SmartImage
-                src={bandImg}
-                {...respImg(bandImg, 'half')}
-                fallback={bandImgFallback}
-                alt={c.imageH3}
-                loading="lazy"
-                className="absolute inset-0 w-full h-full object-cover"
-              />
-              <PhotoCredit src={bandImg} />
-              {/* Tummennus on tekstilohkon oma (lv-scrim-text), ei koko kuvan. pb-5: kuvakuitti
-                  ulottuu kortin alareunasta 17 px:iin, joten teksti jää sen yläpuolelle. */}
-              <div className="absolute inset-x-0 bottom-0 p-4 pt-14 pb-5 lv-scrim-text">
-                <p className="text-snow text-[10px] font-semibold tracking-[0.25em] uppercase mb-1">{c.imageKicker}</p>
-                <p className="font-heading text-snow text-2xl tracking-wide leading-tight">{c.imageH3}</p>
-              </div>
-            </div>
-          </div>
+    <section className="border-y border-white/5 bg-deep-night px-4 py-7 sm:px-6 sm:py-20">
+      <div className="mx-auto max-w-7xl">
+        <div className="mb-5 text-center sm:mb-8 lg:text-left">
+          <p className="mb-2 text-vibe-pink text-xs font-semibold tracking-[0.2em] uppercase max-sm:hidden">{c.eyebrow}</p>
+          <h2 className="font-heading text-[28px] leading-[1.06] sm:text-5xl lv-head text-balance">{c.h2}</h2>
+          <p className="mt-3 max-w-3xl text-left text-base leading-relaxed text-snow/90 text-pretty max-lg:mx-auto sm:text-lg">{c.lead}</p>
         </div>
 
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 items-stretch">
-          {c.highlights.map((h, i) => {
-            const Icon = icons[i] ?? Compass;
-            const sid = sids[i] ?? `season_${i}`;
-            return (
-              <AffiliateCTA
-                key={sid}
-                partner="activities"
-                sid={sid}
-                destination={gygPaths[i] ?? 'lappi-suomi-l2652'}
-                className="group bg-white border border-[#9DB4D2] hover:border-[#002F6C] rounded-2xl p-4 sm:p-5 transition-all flex flex-col shadow-[0_24px_48px_-34px_rgba(15,23,42,0.45)]"
-              >
-                <Icon className="w-5 h-5 text-vibe-pink mb-3" />
-                <p className="font-body font-bold text-deep-night text-[15px] leading-snug mb-1 hyphens-auto [overflow-wrap:anywhere] group-hover:text-vibe-pink transition-colors">{h.title}</p>
-                <p className="text-deep-night/75 text-xs sm:text-sm leading-relaxed">{h.body}</p>
-              </AffiliateCTA>
-            );
-          })}
+        <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+          {c.highlights.map((h, i) => (
+            <AffiliateCTA key={sids[i]} partner="activities" sid={sids[i]} destination={gygPaths[i]} className={`${LAATTA} flex-col`}>
+              <Kuvalaatta kuva={photos[i]} alt="" nimi={h.title} taso="p">
+                <p className="mt-1 text-base leading-snug max-sm:hidden">{h.body}</p>
+              </Kuvalaatta>
+            </AffiliateCTA>
+          ))}
+        </div>
+
+        <div className="mt-5 flex flex-col items-center gap-1 sm:mt-8 sm:flex-row sm:justify-center sm:gap-7 lg:justify-start">
+          <AffiliateCTA partner="activities" sid={sectionSid} destination={sectionPath} className="lvy-nappi max-sm:w-full">{c.bookCta}</AffiliateCTA>
+          <Link to={to(browseTo)} className="inline-flex min-h-[48px] items-center gap-2 text-base font-semibold text-[#002F6C] underline decoration-[#9DB4D2] decoration-2 underline-offset-[6px] hover:decoration-[#002F6C]">
+            {c.browseCta} <ArrowRight className="h-4 w-4" aria-hidden="true" />
+          </Link>
         </div>
       </div>
 
-      {/* No GYG widget here: Home already renders one ("top-rated this week",
-          same locationId) right below this band — two identical widget embeds
-          showed the same 3 products twice on one page (Vesa 2026-07-07). The
-          band's four curated season cards + CTAs carry the monetisation. */}
+      {/* Ei GetYourGuiden upotusta tänne: etusivulla on jo yksi (Vesa 2026-07-07: samat tuotteet kahdesti samalla sivulla). */}
     </section>
   );
 }

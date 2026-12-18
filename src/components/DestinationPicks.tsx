@@ -1,5 +1,4 @@
 import { ExternalLink } from 'lucide-react';
-import { pickIcon } from '../lib/pickIcon';
 import { gygHref } from '../shared/gyg/picks';
 import type { GygPick, GygLocale } from '../shared/gyg/picks';
 import { picksForDestination, PICKS_CHECKED } from '../data/destinationPicks';
@@ -18,8 +17,7 @@ import { trackAffiliateClick } from '../lib/analytics';
  *
  * 🔴 Ei valokuvia. Tuotekortti on lupaus yhdestä nimetystä tuotteesta, joten sen
  * kuvaksi ei kelpaa yleiskuva samasta lajista (lv_permanent_rules §24) eikä
- * tekoälykuva. Ilme tulee vaaleasta paperikortista ja ikonista — sama kieli kuin
- * etusivun vuodenaikakorteissa.
+ * tekoälykuva. Kortissa on nimi, paikka ja kesto, ei kuviketta (Vesa 18.12.2026).
  *
  * 🔴 Hintoja EI renderöidä täällä: heinäkuun katalogin hinnat ovat vanhentuneet
  * ja ajantasainen hinta näkyy kumppanin sivulla. Päivätön kumppanihinta on lupaus,
@@ -59,8 +57,7 @@ export default function DestinationPicks({ slug, place }: { slug: string; place:
   // Kortin nimi lukijan kielellä (Vesa 18.10.2026: "hae jokaisen poimintakortin nimi GetYourGuidelta
   // sillä kielellä, jolla lukija sivua katsoo"): GYG:n OMA nimi sen kieliversiosta, jonka linkki avaa,
   // joten kortti ja klikin jälkeinen sivu sanovat saman. Nimi puuttuu ⇒ korttia ei näytetä (verkoston
-  // sääntö, picks.ts localizePick: ei koskaan englantia toisen kielen sivulla). Ikoni luetaan yhä
-  // englanninkielisestä nimestä, koska pickIcon tuntee vain sen.
+  // sääntö, picks.ts localizePick: ei koskaan englantia toisen kielen sivulla).
   const all: GygPick[] | null = picksForDestination(slug);
   const rows = (all ?? []).flatMap((p) => {
     const shown = lang === 'en' ? p.title : p.titles?.[lang as GygLocale];
@@ -79,7 +76,6 @@ export default function DestinationPicks({ slug, place }: { slug: string; place:
 
         <div className="flex gap-4 overflow-x-auto pb-3 -mx-4 px-4 snap-x snap-mandatory sm:mx-0 sm:px-0 sm:overflow-visible sm:grid sm:grid-cols-2 lg:grid-cols-4 sm:gap-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
           {rows.map((p) => {
-            const Icon = pickIcon(p.title);
             return (
               <a
                 key={p.path}
@@ -89,9 +85,6 @@ export default function DestinationPicks({ slug, place }: { slug: string; place:
                 onClick={() => trackAffiliateClick('activities', `dest_picks:${p.sid}`, gygHref(p, lang))}
                 className="group shrink-0 w-[78%] snap-start sm:w-auto flex flex-col rounded-2xl bg-white border border-[#9DB4D2] shadow-[0_24px_48px_-34px_rgba(15,23,42,0.45)] hover:border-vibe-pink/50 transition-colors p-5 no-underline"
               >
-                <span className="inline-flex self-start w-11 h-11 rounded-xl bg-vibe-pink/12 items-center justify-center mb-4">
-                  <Icon className="w-5 h-5 text-vibe-pink" aria-hidden="true" />
-                </span>
                 <p className="font-body font-bold text-deep-night text-[15px] leading-snug group-hover:text-vibe-pink transition-colors">
                   {p.shown}
                 </p>

@@ -3,7 +3,7 @@ import { TAYSI_RUUDUKKO, taysiRivi } from '../lib/taysiRivi';
 import { useParams, Link } from 'react-router-dom';
 import { respImg } from '../lib/respImg';
 import { Helmet } from 'react-helmet-async';
-import { MapPin, Plane, Mountain, Compass, ArrowLeft, ArrowRight, Sparkles, Hotel, Car, ChevronDown } from 'lucide-react';
+import { MapPin, Plane, Mountain, Compass, ArrowLeft, ArrowRight, ListChecks, Hotel, Car, ChevronDown } from 'lucide-react';
 import { getDestinationBySlug, destinations } from '../data/destinations';
 import { getActivitiesByDestination } from '../data/activities';
 import { categories } from '../data/categories';
@@ -22,7 +22,7 @@ import { destinationMetaDescription } from '../lib/pageMeta';
 import { COPY } from '../locales/copy';
 import { localizeDestination, localizeCategory } from '../locales/data';
 import { destinationGuide } from '../data/guideI18n';
-import { SEASON_WORD, SEASON_SECTIONS, SEASON_ICON, currentSeason, inSeason as isInSeason, counterpartSeason } from '../i18n/seasonWords';
+import { SEASON_WORD, SEASON_SECTIONS, currentSeason, inSeason as isInSeason, counterpartSeason } from '../i18n/seasonWords';
 import OwnTrips from '../components/OwnTrips';
 import { useOwnTrips } from '../lib/useOwnTrips';
 import { tripsOfDestination } from '../lib/ownTrips';
@@ -99,8 +99,6 @@ export default function DestinationPage() {
   const rivi = (i: number) => taysiRivi(i, inSeason.length, showAll ? inSeason.length : Math.min(FIRST, inSeason.length));
   const seasonNowWord = words[bucket];
   const seasonOtherWord = words[otherBucket];
-  const SeasonNowIcon = SEASON_ICON[bucket];
-  const SeasonOtherIcon = SEASON_ICON[otherBucket];
 
   // Single list-aware image pass over [featured, in-season…, off-season…] so multi-image
   // themes (husky/reindeer) alternate and never repeat on adjacent cards across the grids.
@@ -158,7 +156,6 @@ export default function DestinationPage() {
             destination={gygSlug}
             className="inline-flex items-center justify-center gap-2 bg-[#DB2777] hover:bg-[#BE185D] text-white px-6 py-3 rounded-full text-sm font-semibold transition-all shadow-lg shadow-vibe-pink/30"
           >
-            <Sparkles className="w-4 h-4" />
             {c.bookActivitiesIn.replace('{dest}', destination.name)}
           </AffiliateCTA>
           <AffiliateCTA
@@ -207,7 +204,7 @@ export default function DestinationPage() {
                 to={to(`/categories/${g.slug}`)}
                 className="inline-flex shrink-0 snap-start items-center justify-center gap-1.5 whitespace-nowrap px-3.5 py-2 sm:py-1.5 rounded-full text-[13px] sm:text-sm font-medium border border-white/15 bg-white/5 text-snow/80 hover:bg-vibe-pink/15 hover:border-vibe-pink/40 hover:text-snow transition-colors"
               >
-                <g.icon className="w-3.5 h-3.5 shrink-0" /> <span>{g.name}{'\u00A0'}({g.activities.length})</span>
+                <span>{g.name}{'\u00A0'}({g.activities.length})</span>
               </Link>
             ))}
           </div>
@@ -217,9 +214,6 @@ export default function DestinationPage() {
           {inSeason.length > 0 && (
             <div className="mb-12">
               <div className="flex flex-col items-center text-center gap-2 mb-5 lg:flex-row lg:text-left lg:gap-2.5">
-                <span className="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-vibe-pink/15 border border-vibe-pink/30">
-                  <SeasonNowIcon className="w-5 h-5 text-vibe-pink" />
-                </span>
                 <div>
                   <p className="text-vibe-pink text-[11px] font-semibold tracking-[0.22em] uppercase">{sec.inSeasonKicker}</p>
                   <h3 className="font-body text-xl font-bold text-snow leading-tight">{sec.inSeasonNow(seasonNowWord)}</h3>
@@ -262,9 +256,6 @@ export default function DestinationPage() {
           {offSeason.length > 0 && (
             <div className={showAll ? '' : 'max-lg:hidden'}>
               <div className="flex flex-col items-center text-center gap-2 mb-5 lg:flex-row lg:text-left lg:gap-2.5">
-                <span className="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-white/8 border border-white/15">
-                  <SeasonOtherIcon className="w-5 h-5 text-arctic-cyan" />
-                </span>
                 <div>
                   <p className="text-arctic-cyan text-[11px] font-semibold tracking-[0.22em] uppercase">{sec.inSeasonKicker}</p>
                   <h3 className="font-body text-xl font-bold text-snow leading-tight">{sec.alsoGreat(seasonOtherWord)}</h3>
@@ -359,7 +350,7 @@ export default function DestinationPage() {
                 </div>
               </li>
               <li className="flex items-start gap-3">
-                <Sparkles className="w-5 h-5 text-vibe-pink shrink-0 mt-0.5" />
+                <ListChecks className="w-5 h-5 text-vibe-pink shrink-0 mt-0.5" />
                 <div>
                   <p className="text-snow/55 text-[11px] uppercase tracking-[0.15em] font-semibold">{c.activitiesShort}</p>
                   <p className="text-snow/90 text-sm leading-snug">{acts.length}</p>
@@ -412,10 +403,7 @@ export default function DestinationPage() {
                 <h2 className="font-heading text-2xl sm:text-3xl lv-head tracking-wide mt-1 mb-4">{c.localH2}</h2>
                 <div className="lv-surface rounded-2xl p-5 sm:p-6 space-y-4 text-left">
                   {tips.map((tip, i) => (
-                    <div key={i} className="flex gap-3 items-start">
-                      <span className="text-2xl shrink-0">{tip.icon}</span>
-                      <p className="text-snow/85 text-sm leading-relaxed">{tip.tip}</p>
-                    </div>
+                    <p key={i} className="border-l-[3px] border-[#9DB4D2] pl-3.5 text-snow/85 text-sm leading-relaxed">{tip.tip}</p>
                   ))}
                 </div>
               </div>

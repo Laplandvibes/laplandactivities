@@ -1,5 +1,3 @@
-import { Sun, Snowflake, Leaf, Sprout } from 'lucide-react';
-import type { LucideIcon } from 'lucide-react';
 import type { Lang } from './useLang';
 import type { Activity } from '../data/activities';
 
@@ -273,9 +271,3 @@ export function inBucket(a: Activity, bucket: 'winter' | 'summer'): boolean {
 
 /** Vuodenajan ikoni otsikkoon. Syksylla lehti, kevaalla verso — ei aurinkoa eika lunta,
  *  jotka olisivat vaara lupaus maassa olevasta saasta. */
-export const SEASON_ICON: Record<Season, LucideIcon> = {
-  winter: Snowflake,
-  spring: Sprout,
-  summer: Sun,
-  autumn: Leaf,
-};

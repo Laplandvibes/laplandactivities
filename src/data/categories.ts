@@ -1,4 +1,4 @@
-import { Zap, Dog, Sparkles, Mountain, Heart, Utensils, Sun, Shield, Fish } from 'lucide-react';
+import { Zap, Dog, Moon, Mountain, Heart, Utensils, Sun, Shield, Fish } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import { HERO, MKT } from './images';
 
@@ -35,7 +35,7 @@ export const categories: Category[] = [
     slug: 'northern-lights',
     name: 'Northern Lights',
     description: 'Guided aurora hunts, photography tours, snowmobile aurora chases, and snowshoe expeditions under the dancing lights.',
-    icon: Sparkles,
+    icon: Moon,
     color: 'bg-purple-500/10 text-purple-500 border-purple-500/20',
     image: HERO.auroraLake,  // aurora over frozen lake, no text
   },

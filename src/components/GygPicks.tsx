@@ -1,7 +1,6 @@
 import { useRef } from 'react';
 import { MapPin, Clock, Ticket, ArrowUpRight } from 'lucide-react';
 import { ACTIVITIES_PICKS, gygHref, GYG_PRICE_AS_OF, localizePicks } from '../shared/gyg/picks';
-import { pickIcon } from '../lib/pickIcon';
 import { useLang } from '../i18n/useLang';
 import type { Lang } from '../i18n/useLang';
 import { useUpotusPuuttuu } from '../lib/useUpotusPuuttuu';
@@ -219,10 +218,10 @@ export default function GygPicks() {
   if (!rows.length) return null;
 
   return (
-    <section className="py-9 sm:py-20 px-4 sm:px-6 bg-deep-night">
+    <section className="py-7 sm:py-20 px-4 sm:px-6 bg-deep-night">
       <div className="max-w-7xl mx-auto">
         <div className="mb-5 sm:mb-12 text-center lg:text-left">
-          <p className="font-bold tracking-[0.18em] uppercase text-sm mb-3 text-arctic-cyan">{t(L.kicker)}</p>
+          <p className="font-bold tracking-[0.18em] uppercase text-sm mb-3 text-arctic-cyan max-sm:hidden">{t(L.kicker)}</p>
           <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-normal tracking-wide mb-3 text-snow">
             {t(L.headingProduct)}
           </h2>
@@ -260,33 +259,17 @@ export default function GygPicks() {
             rel="sponsored nofollow noopener"
             className="group flex flex-row items-center gap-3 p-4 sm:flex-col sm:items-stretch sm:gap-0 sm:p-0 overflow-hidden rounded-2xl border bg-white/5 border-white/10 no-underline transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:border-white/30"
           >
-            {/* 🔴 Ei kuvaa: tuotekortti on lupaus yhdestä nimetystä tuotteesta, joten
-                yleiskuva samasta lajista (§24) ja tekoälykuva ovat molemmat poissuljettuja,
-                ja GetYourGuiden oma kuva kuuluu järjestäjälle. Ikoni + typografia kantavat
-                kortin, sama ratkaisu kuin kohdesivujen DestinationPicks-karusellissa.
-                Poistetut AI-kuvat: ks. src/data/gygImages.ts. */}
-            {(() => { const Icon = pickIcon(p.source.title); return (
-              <span className="self-start sm:mx-5 sm:mt-5 inline-flex w-11 h-11 shrink-0 rounded-xl bg-vibe-pink/15 items-center justify-center">
-                <Icon className="h-5 w-5 text-vibe-pink" aria-hidden="true" />
-              </span>
-            ); })()}
-
-            {/* Puhelimessa rivikortti (kuvake vieressä) vasemmalle; 640–1023 px pystykortti keskelle; lg+ vasemmalle. */}
+            {/* 🔴 Ei kuvaa eikä kuviketta: tuotekortti on lupaus yhdestä nimetystä tuotteesta, joten yleiskuva samasta lajista (§24) ja
+                tekoälykuva eivät kelpaa, ja GetYourGuiden oma kuva kuuluu järjestäjälle. Laatikossa ollut viivaikoni poistui 18.12.2026
+                (Vesa: "tekoälykuvakkeet vielä laatikoihin piirretty"). Poistetut AI-kuvat: ks. src/data/gygImages.ts. */}
+            {/* Puhelimessa rivikortti vasemmalle; 640–1023 px pystykortti keskelle; lg+ vasemmalle. */}
             <div className="flex min-w-0 flex-1 flex-col sm:p-5">
               <p className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-arctic-cyan">
                 <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
                 {p.place}
               </p>
 
-              {/* 🔴 This renders in Bebas Neue: the site's global rule sets the face
-                  for every h1..h6, so `text-base font-bold` gave the card's most
-                  important line — what you are actually buying — a 16px condensed
-                  display face at synthetic weight 700. Bebas ships one weight, so
-                  700 is browser-synthesised and smears the letterforms; measured
-                  live, the x-height came out smaller than the 11px legal line below
-                  it. Sized to match the site's other Bebas card titles and the fake
-                  bold dropped. */}
-              <h3 className="mt-0.5 sm:mt-2 sm:flex-1 text-lg sm:text-xl tracking-wide leading-tight text-snow">{p.title}</h3>
+              <h3 className="mt-0.5 sm:mt-2 sm:flex-1 text-[17px] font-bold sm:text-xl leading-snug text-snow">{p.title}</h3>
 
               {/* Only when a real length exists — one source row carried a sales
                   badge in this field, and a badge is not a duration. */}
@@ -319,7 +302,7 @@ export default function GygPicks() {
 
               {/* Per-rivin priceAsOf voittaa katalogin päiväyksen: rivin hinta on
                   voitu lukea eri päivänä kuin katalogiajo (ks. picks.ts). */}
-              <span className="mt-1 sm:mt-2 text-left text-[11px] text-white/60">
+              <span className={`mt-1 sm:mt-2 text-left text-[11px] text-white/60 ${p.price ? '' : 'max-sm:hidden'}`}>
                 {p.price ? `${t(L.priceSource)} ${fiDate(p.priceAsOf ?? GYG_PRICE_AS_OF, lang)}` : t(L.via)}
               </span>
             </div>

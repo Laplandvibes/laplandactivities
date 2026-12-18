@@ -1,9 +1,10 @@
-import { useEffect, useState } from 'react';
-import { Hotel, Car, ArrowRight, Users, BedDouble, Mountain, Luggage, CarFront, Plane } from 'lucide-react';
-import type { LucideIcon } from 'lucide-react';
+import { useEffect, useState, type ReactNode } from 'react';
+import { Users, BedDouble } from 'lucide-react';
 import AffiliateCTA from './AffiliateCTA';
+import Kuvalaatta, { LAATTA } from './Kuvalaatta';
 import { useLang, type Lang } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
+import { sido } from '../shared/ruutu';
 
 /**
  * BookingCTA — "Tours picked? Next, a bed and a car".
@@ -21,8 +22,11 @@ import { COPY } from '../locales/copy';
  *     scripts/audit_cabins_live.mjs in lv-ops: change both. Lomarengas' programme term: its NAME
  *     must be visible at the placement (the line under the row).
  *   - Car: the three car types a Lapland trip actually needs, each its own measurable click, and
- *     the four airports as pickup links (CLAUDE.md "Mainos rakennetaan sivun aiheesta käsin"). No
- *     car photos: a generated car grows plates and badges (carrental 14.9.2026), so icons.
+ *     the four airports as pickup links (CLAUDE.md "Mainos rakennetaan sivun aiheesta käsin").
+ * 18.12.2026 (Vesa: "tänne pitää laittaa autojen kuvat myös ja vähän parantaa yleistä ilmettä ammattimaisemmaksi"): real winter
+ * photographs of the three car types instead of line icons, and the two panels are the same: three photo tiles, one pink button.
+ * 🔴 The cars are photographs (Pexels, data/photoCredits.ts), never generated: a generated car grows plates and badges (carrental
+ * 14.9.2026). The tile names the class, not the model in the picture.
  * The car-type links open the same DiscoverCars airport page; the type is the reader's reason,
  * the filter is on DiscoverCars' side. Car titles are skiresorts MapContextAd's native-read ones.
  */
@@ -36,7 +40,7 @@ const CABIN_IDS: readonly string[] = [
   '16388', // Waskooli Saaga, Saariselkä — 5★, 190 m², 4 bedrooms
 ];
 
-const CAR_ICON: Record<CarKey, LucideIcon> = { suv: Mountain, wagon: Luggage, small: CarFront };
+const CAR_PHOTO: Record<CarKey, string> = { suv: '/images/cars/winter-suv.webp', wagon: '/images/cars/winter-estate.webp', small: '/images/cars/winter-small.webp' };
 const AIRPORTS: readonly Iata[] = ['RVN', 'KTT', 'IVL', 'KEM'];
 
 type TripCopy = {
@@ -278,167 +282,105 @@ export default function BookingCTA({
   const hd = heading ?? t.heading;
   const bb = blurb ?? t.blurb;
   const { cabins, updatedAt } = useCabins();
-  const showCabins = !!cabins && cabins.length >= 2;
   const date = feedDate(updatedAt, lang);
+  // Ennen vastausta kolme samankokoista paikkaa, jotta sivu ei hyppää. Alle kahden mökin vastaus jättää rivin pois.
+  const showCabins = cabins === null || cabins.length >= 2;
+  const rivi = 'grid gap-2.5 sm:gap-3.5';
 
   return (
-    <section className="relative py-9 sm:py-20 px-4 sm:px-6 aurora-bg overflow-hidden border-y border-white/5">
-      <div className="absolute inset-0 shimmer pointer-events-none" />
-
-      <div className="relative z-10 max-w-6xl mx-auto">
-        <div className="text-center mb-5 sm:mb-10">
-          <p className="text-vibe-pink text-xs sm:text-sm font-semibold tracking-[0.25em] uppercase mb-3">
-            {eb}
-          </p>
+    <section className="bg-deep-night px-4 py-7 sm:px-6 sm:py-20">
+      <div className="mx-auto max-w-7xl">
+        <div className="mb-5 text-center sm:mb-10">
+          <p className="mb-2 text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase max-sm:hidden">{eb}</p>
           <h2
-            className="font-heading text-3xl sm:text-5xl text-snow tracking-wide leading-tight mb-3"
+            className="mb-3 font-heading text-3xl leading-tight text-snow sm:text-5xl"
             dangerouslySetInnerHTML={{ __html: hd }}
           />
-          <p className="text-snow/70 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed max-lg:text-left">
-            {bb}
-          </p>
+          <p className="mx-auto max-w-2xl text-left text-base leading-relaxed text-snow/90 text-pretty lg:text-center">{bb}</p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 lg:gap-5">
-          {/* MAJOITUS — kolme mökkiä + vertailu */}
-          <div className="flex flex-col rounded-2xl bg-white/5 border border-arctic-cyan/40 p-5 sm:p-6 backdrop-blur-sm">
-            <div className="max-sm:hidden w-11 h-11 rounded-xl bg-arctic-cyan/15 border border-arctic-cyan/30 flex items-center justify-center mb-3">
-              <Hotel className="w-5 h-5 text-arctic-cyan" />
-            </div>
-            <p className="font-heading text-2xl text-snow tracking-wide mb-3 sm:mb-1">{c.stayNearby}</p>
-            <p className="max-sm:hidden text-snow/65 text-sm leading-relaxed mb-4">{c.stayNearbyDesc}</p>
-
+        <div className="grid gap-5 lg:grid-cols-2 lg:gap-6">
+          <Paneeli otsikko={c.stayNearby} teksti={c.stayNearbyDesc}>
             {showCabins && (
-              <div className="mb-5">
-                {/* Puhelimella sivuttain vieritettävä rivi, jonka oikea reuna häivytetään
-                    (gate:asettelu katkaistu-rivi); sm:stä alkaen kortit rinnakkain. */}
-                <div className={`relative -mx-5 flex snap-x snap-mandatory scroll-px-5 gap-3 overflow-x-auto px-5 pb-1 [mask-image:linear-gradient(to_right,#000_calc(100%_-_44px),transparent_100%)] sm:mx-0 sm:grid sm:overflow-visible sm:px-0 sm:[mask-image:none] ${cabins!.length >= 3 ? 'sm:grid-cols-3' : 'sm:grid-cols-2'}`}>
-                  {cabins!.map((cab) => {
-                    const name = properName(cab.name);
-                    return (
-                      <AffiliateCTA
-                        key={cab.id}
-                        partner="lomarengas"
-                        sid={`bookcta_cabin_${cab.id}_${tag}`}
-                        destination={cabinPage(cab.slug, lang)}
-                        className="group flex min-w-[62%] snap-start flex-col overflow-hidden rounded-xl border border-white/12 bg-white/5 no-underline transition-colors hover:border-white/35 sm:min-w-0"
-                      >
-                        <div className="aspect-[4/3] w-full overflow-hidden bg-deep-night">
-                          <img
-                            src={cab.img}
-                            alt={`${name}, ${cab.place}`}
-                            translate="no"
-                            loading="lazy"
-                            decoding="async"
-                            width={480}
-                            height={360}
-                            className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
-                          />
-                        </div>
-                        <div className="flex flex-1 flex-col px-3 py-2.5">
-                          <span className="text-[15px] font-semibold leading-snug text-snow" translate="no">{name}</span>
-                          <span className="text-xs text-snow/70" translate="no">{cab.place}</span>
-                          <span className="mt-1.5 flex flex-wrap gap-x-3 gap-y-0.5 text-xs text-snow/80">
+              <ul className={`${rivi} ${cabins === null || cabins.length >= 3 ? 'sm:grid-cols-3' : 'sm:grid-cols-2'}`}>
+                {cabins === null ? CABIN_IDS.map((id) => <li key={id} aria-hidden="true" className="h-[94px] rounded-2xl bg-[#E4EDF8] sm:h-[220px]" />) : cabins.map((cab) => {
+                  const name = properName(cab.name);
+                  return (
+                    <li key={cab.id}>
+                      <AffiliateCTA partner="lomarengas" sid={`bookcta_cabin_${cab.id}_${tag}`} destination={cabinPage(cab.slug, lang)} className={`${LAATTA} sm:flex-col`}>
+                        <Kuvalaatta rivi oma kuva={cab.img} alt={`${name}, ${cab.place}`} nimi={<span translate="no">{name}</span>}>
+                          <p className="text-[15px] leading-snug" translate="no">{cab.place}</p>
+                          <p className="mt-1 flex flex-wrap gap-x-3.5 text-[15px] leading-snug">
                             {cab.p ? (
-                              <span className="inline-flex items-center gap-1" aria-label={`${t.sleeps} ${cab.p}${cab.pe ? `+${cab.pe}` : ''}`}>
-                                <Users className="h-3.5 w-3.5" aria-hidden="true" />
-                                {cab.p}{cab.pe ? `+${cab.pe}` : ''}
+                              <span className="inline-flex items-center gap-1.5" aria-label={`${t.sleeps} ${cab.p}${cab.pe ? `+${cab.pe}` : ''}`}>
+                                <Users className="h-4 w-4 text-[#002F6C]" aria-hidden="true" /> {cab.p}{cab.pe ? `+${cab.pe}` : ''}
                               </span>
                             ) : null}
                             {cab.br ? (
-                              <span className="inline-flex items-center gap-1" aria-label={`${cab.br} ${t.bedrooms}`}>
-                                <BedDouble className="h-3.5 w-3.5" aria-hidden="true" />
-                                {cab.br}
+                              <span className="inline-flex items-center gap-1.5" aria-label={`${cab.br} ${t.bedrooms}`}>
+                                <BedDouble className="h-4 w-4 text-[#002F6C]" aria-hidden="true" /> {cab.br}
                               </span>
                             ) : null}
-                          </span>
-                        </div>
+                          </p>
+                        </Kuvalaatta>
                       </AffiliateCTA>
-                    );
-                  })}
-                </div>
-                {date && <p className="mt-2 text-xs leading-relaxed text-snow/70">{t.cabinsFrom(date)}</p>}
-              </div>
+                    </li>
+                  );
+                })}
+              </ul>
             )}
-
-            <AffiliateCTA
-              partner="hotels"
-              sid={`bookcta_hotels_${tag}`}
-              destination={hotelsQuery}
-              className="mt-auto inline-flex items-center gap-1 self-start text-arctic-cyan text-sm font-semibold hover:translate-x-1 transition-transform"
-            >
-              {c.compareHotels} <ArrowRight className="w-4 h-4" />
+            {showCabins && <p className="mb-4 mt-3 min-h-[1.4em] text-[14px] leading-snug">{date && sido(t.cabinsFrom(date)).replace(/(\d\.) (?=\p{Ll})/gu, '$1\u00A0')}</p>}
+            <AffiliateCTA partner="hotels" sid={`bookcta_hotels_${tag}`} destination={hotelsQuery} className="lvy-nappi mt-auto w-full">
+              {c.compareHotels}
             </AffiliateCTA>
-          </div>
+          </Paneeli>
 
-          {/* AUTO — autotyypit ja noutokentät, jokainen oma mitattava klikki */}
-          <div className="flex flex-col rounded-2xl bg-white/5 border border-aurora-green/40 p-5 sm:p-6 backdrop-blur-sm">
-            <div className="max-sm:hidden w-11 h-11 rounded-xl bg-aurora-green/15 border border-aurora-green/30 flex items-center justify-center mb-3">
-              <Car className="w-5 h-5 text-aurora-green" />
-            </div>
-            <p className="font-heading text-2xl text-snow tracking-wide mb-3 sm:mb-1">{c.rentCar}</p>
-            <p className="max-sm:hidden text-snow/65 text-sm leading-relaxed mb-4">{c.rentCarDesc}</p>
-
-            <ul className="mb-4 grid gap-2">
-              {(Object.keys(CAR_ICON) as CarKey[]).map((k) => {
-                const Icon = CAR_ICON[k];
-                return (
-                  <li key={k}>
-                    <AffiliateCTA
-                      partner="discovercars"
-                      sid={`bookcta_cars_${k}_${tag}`}
-                      destination={pickupIata}
-                      className="group flex items-center gap-3 rounded-xl border border-white/12 bg-white/5 px-3.5 py-3 no-underline transition-colors hover:border-white/35"
-                    >
-                      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-white/10 text-aurora-green">
-                        <Icon className="h-5 w-5" aria-hidden="true" />
-                      </span>
-                      <span className="min-w-0 flex-1">
-                        <span className="block text-[15px] font-semibold leading-snug text-snow">{t.car[k].title}</span>
-                        <span className="block text-sm leading-snug text-snow/70">{t.car[k].desc}</span>
-                      </span>
-                      <ArrowRight className="h-4 w-4 shrink-0 text-snow/60 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
-                    </AffiliateCTA>
-                  </li>
-                );
-              })}
-            </ul>
-
-            <div className="mb-5">
-              <p className="mb-2 inline-flex items-center gap-1.5 text-xs font-semibold text-snow/70">
-                <Plane className="h-3.5 w-3.5" aria-hidden="true" />
-                {t.pickup}
-              </p>
-              <div className="flex flex-wrap gap-2">
-                {AIRPORTS.map((iata) => (
-                  <AffiliateCTA
-                    key={iata}
-                    partner="discovercars"
-                    sid={`bookcta_cars_${iata.toLowerCase()}_${tag}`}
-                    destination={iata}
-                    className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/5 px-3 py-1.5 text-sm text-snow no-underline transition-colors hover:border-white/40"
-                  >
-                    {t.airport[iata]} <span className="text-xs text-snow/60">{iata}</span>
+          <Paneeli otsikko={c.rentCar} teksti={c.rentCarDesc}>
+            <ul className={`${rivi} sm:grid-cols-3`}>
+              {(Object.keys(CAR_PHOTO) as CarKey[]).map((k) => (
+                <li key={k}>
+                  <AffiliateCTA partner="discovercars" sid={`bookcta_cars_${k}_${tag}`} destination={pickupIata} className={`${LAATTA} sm:flex-col`}>
+                    <Kuvalaatta rivi kuva={CAR_PHOTO[k]} alt="" nimi={t.car[k].title}>
+                      <p className="mt-0.5 text-[15px] leading-snug text-pretty">{t.car[k].desc}</p>
+                    </Kuvalaatta>
                   </AffiliateCTA>
-                ))}
-              </div>
-            </div>
-
-            <AffiliateCTA
-              partner="discovercars"
-              sid={`bookcta_cars_${tag}`}
-              destination={pickupIata}
-              className="mt-auto inline-flex items-center gap-1 self-start text-aurora-green text-sm font-semibold hover:translate-x-1 transition-transform"
-            >
-              {c.findBestPrice} <ArrowRight className="w-4 h-4" />
+                </li>
+              ))}
+            </ul>
+            <p className="mb-3 mt-3 flex flex-wrap items-center gap-x-3 text-[14px] leading-snug">
+              <span className="max-sm:basis-full">{t.pickup}</span>
+              {AIRPORTS.map((iata) => (
+                <AffiliateCTA
+                  key={iata}
+                  partner="discovercars"
+                  sid={`bookcta_cars_${iata.toLowerCase()}_${tag}`}
+                  destination={iata}
+                  className="inline-flex min-h-[44px] items-center text-[15px] font-semibold text-[#002F6C] underline decoration-[#9DB4D2] underline-offset-4 hover:decoration-[#002F6C] sm:min-h-[32px]"
+                >
+                  {t.airport[iata]}
+                </AffiliateCTA>
+              ))}
+            </p>
+            <AffiliateCTA partner="discovercars" sid={`bookcta_cars_${tag}`} destination={pickupIata} className="lvy-nappi mt-auto w-full">
+              {c.findBestPrice}
             </AffiliateCTA>
-          </div>
+          </Paneeli>
         </div>
 
-        <p className="text-left lg:text-center text-snow/75 text-[11px] mt-4 sm:mt-7 max-w-xl mx-auto leading-relaxed">
-          {c.disclaimer}
-        </p>
+        <p className="mx-auto mt-5 max-w-2xl text-left text-[14px] leading-relaxed text-snow/90 lg:text-center">{c.disclaimer}</p>
       </div>
     </section>
+  );
+}
+
+/** Majoitus ja auto ovat samanlaiset: otsikko, kolme kuvakorttia ja yksi pinkki nappi alareunassa. */
+function Paneeli({ otsikko, teksti, children }: { otsikko: string; teksti: string; children: ReactNode }) {
+  return (
+    <div className="flex flex-col rounded-[26px] border-[1.5px] border-[#9DB4D2] bg-white p-3.5 pb-4 text-[#0F172A] shadow-[0_2px_6px_rgb(0_47_108/0.08),0_34px_60px_-34px_rgb(0_47_108/0.55)] sm:p-6 [&>a:last-child]:mt-auto">
+      <h3 className="px-1 font-heading text-2xl leading-tight sm:px-0 sm:text-[28px]">{otsikko}</h3>
+      <p className="mb-4 mt-1.5 text-base leading-relaxed text-pretty max-sm:hidden">{teksti}</p>
+      <div className="h-3 sm:hidden" />
+      {children}
+    </div>
   );
 }

@@ -5,7 +5,7 @@ import { topicRailFor } from '../data/topicRails'
 import { useEffect, useRef, useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
-import { ArrowLeft, Sparkles, Snowflake, Sun } from 'lucide-react';
+import { ArrowLeft } from 'lucide-react';
 import { getCategoryBySlug, categories } from '../data/categories';
 import { getActivitiesByCategory } from '../data/activities';
 import ActivityCard from '../components/ActivityCard';
@@ -27,7 +27,7 @@ import { COPY } from '../locales/copy';
 import { localizeCategory } from '../locales/data';
 import { categoryGuide } from '../data/guideI18n';
 import { CATEGORY_VIDEO } from '../data/heroVideo';
-import { SEASON_WORD, SEASON_SECTIONS, SEASON_ICON, currentSeason, inSeason as isInSeason, counterpartSeason } from '../i18n/seasonWords';
+import { SEASON_WORD, SEASON_SECTIONS, currentSeason, inSeason as isInSeason, counterpartSeason } from '../i18n/seasonWords';
 import GiftsGearLink, { type GearLabel } from '../components/GiftsGearLink';
 import OwnTrips from '../components/OwnTrips';
 import { useOwnTrips } from '../lib/useOwnTrips';
@@ -109,8 +109,6 @@ export default function CategoryPage() {
   const offSeason = splittable ? seasonOff : [];
   const seasonNowWord = words[bucket];
   const seasonOtherWord = words[otherBucket];
-  const SeasonNowIcon = SEASON_ICON[bucket];
-  const SeasonOtherIcon = otherBucket === 'summer' ? Sun : Snowflake;
   // Single list-aware image pass over the displayed order.
   const ordered = [...inSeason, ...offSeason];
   // heroImg mukaan: sama valokuva ei saa olla seka sivun hero etta kortin kuva.
@@ -201,7 +199,6 @@ export default function CategoryPage() {
           destination={gygPath}
           className="mt-5 flex w-full items-center justify-center gap-2 rounded-full bg-[#DB2777] px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-vibe-pink/30 transition-all hover:bg-[#BE185D] sm:inline-flex sm:w-auto"
         >
-          <Sparkles className="w-4 h-4" />
           {COPY[lang].bookingCta.browseTours}
         </AffiliateCTA>
       </SplitHero>
@@ -242,9 +239,6 @@ export default function CategoryPage() {
               {inSeason.length > 0 && (
                 <div className="mb-12">
                   <div className="flex flex-col items-center text-center gap-2 mb-5 lg:flex-row lg:text-left lg:gap-2.5">
-                    <span className="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-vibe-pink/15 border border-vibe-pink/30">
-                      <SeasonNowIcon className="w-5 h-5 text-vibe-pink" />
-                    </span>
                     <div>
                       <p className="text-vibe-pink text-[11px] font-semibold tracking-[0.22em] uppercase">{sec.inSeasonKicker}</p>
                       <h3 className="font-body text-xl font-bold text-snow leading-tight">{sec.inSeasonNow(seasonNowWord)}</h3>
@@ -258,9 +252,6 @@ export default function CategoryPage() {
               {offSeason.length > 0 && (
                 <div>
                   <div className="flex flex-col items-center text-center gap-2 mb-5 lg:flex-row lg:text-left lg:gap-2.5">
-                    <span className="inline-flex items-center justify-center w-9 h-9 rounded-xl bg-white/8 border border-white/15">
-                      <SeasonOtherIcon className="w-5 h-5 text-arctic-cyan" />
-                    </span>
                     <div>
                       <p className="text-arctic-cyan text-[11px] font-semibold tracking-[0.22em] uppercase">{sec.inSeasonKicker}</p>
                       <h3 className="font-body text-xl font-bold text-snow leading-tight">{sec.alsoGreat(seasonOtherWord)}</h3>
@@ -423,7 +414,6 @@ export default function CategoryPage() {
                   to={to(`/categories/${cat.slug}`)}
                   className="inline-flex shrink-0 snap-start items-center justify-center gap-2 whitespace-nowrap px-3.5 sm:px-4 py-2 rounded-full bg-white/5 border border-white/15 text-[13px] sm:text-sm text-snow/75 font-medium hover:border-vibe-pink/50 hover:text-snow transition-colors"
                 >
-                  <cat.icon className="w-4 h-4 text-vibe-pink shrink-0" />
                   <span>{cat.name}</span>
                 </Link>
               );
