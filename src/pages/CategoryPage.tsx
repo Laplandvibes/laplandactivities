@@ -227,14 +227,14 @@ export default function CategoryPage() {
             </>
           ) : !splittable ? (
             <>
-              <h2 className="font-heading text-3xl sm:text-4xl lv-head tracking-wide mb-8 text-center lg:text-left text-balance">{c.activitiesCount(acts.length, category.name)}</h2>
+              <h2 className="font-heading text-3xl sm:text-4xl lv-head tracking-wide mb-8 text-center lg:text-left text-balance">{c.activitiesCount(acts.length)}</h2>
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
                 {cards(ordered, true)}
               </div>
             </>
           ) : (
             <>
-              <h2 className="font-heading text-3xl sm:text-4xl lv-head tracking-wide mb-10 text-center lg:text-left text-balance">{c.activitiesCount(acts.length, category.name)}</h2>
+              <h2 className="font-heading text-3xl sm:text-4xl lv-head tracking-wide mb-10 text-center lg:text-left text-balance">{c.activitiesCount(acts.length)}</h2>
               {inSeason.length > 0 && (
                 <div className="mb-12">
                   <div className="flex flex-col items-center text-center gap-2 mb-5 lg:flex-row lg:text-left lg:gap-2.5">

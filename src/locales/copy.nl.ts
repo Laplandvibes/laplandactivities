@@ -389,7 +389,7 @@ const nl: SectionCopy = {
   categoryPage: {
     notFoundH1: 'Categorie niet gevonden', backCategories: '← Terug naar categorieën',
     allCategoriesNav: 'Alle categorieën',
-    activitiesCount: (n, name) => `${name}: ${n} activiteiten`,
+    activitiesCount: (n) => `${n} activiteiten`,
     comingSoon: 'Activiteiten voor deze categorie komen binnenkort.',
     gygTitlePrefix: 'Meest geboekt:', gygEyebrow: 'Zorgvuldig gekozen aanbieders',
     browseOthers: 'Bekijk andere categorieën', allCategoriesLink: 'Alle categorieën →',

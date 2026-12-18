@@ -433,7 +433,7 @@ const ja: SectionCopy = {
     notFoundH1: 'カテゴリーが見つかりません',
     backCategories: '← カテゴリーに戻る',
     allCategoriesNav: 'すべてのカテゴリー',
-    activitiesCount: (n, name) => `${name}：${n}件のアクティビティ`,
+    activitiesCount: (n) => `${n}件のアクティビティ`,
     comingSoon: 'このカテゴリーのアクティビティは近日公開予定。',
     gygTitlePrefix: '最も予約されている',
     gygEyebrow: '厳選オペレーター',

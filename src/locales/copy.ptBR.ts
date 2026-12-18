@@ -433,7 +433,7 @@ const ptBR: SectionCopy = {
     notFoundH1: 'Categoria não encontrada',
     backCategories: '← Voltar para Categorias',
     allCategoriesNav: 'Todas as categorias',
-    activitiesCount: (n, name) => `${name}: ${n} atividades`,
+    activitiesCount: (n) => `${n} atividades`,
     comingSoon: 'Atividades em breve para esta categoria.',
     gygTitlePrefix: 'Mais reservados',
     gygEyebrow: 'Operadoras selecionadas',

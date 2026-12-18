@@ -193,7 +193,7 @@ const en: SectionCopy = {
     notFoundH1: 'Category Not Found',
     backCategories: '← Back to Categories',
     allCategoriesNav: 'All Categories',
-    activitiesCount: (n, name) => `${name}: ${n} activities`,
+    activitiesCount: (n) => `${n} activities`,
     comingSoon: 'Activities coming soon for this category.',
     gygTitlePrefix: 'Most-booked',
     gygEyebrow: 'Hand-picked operators',

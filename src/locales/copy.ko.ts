@@ -389,7 +389,7 @@ const ko: SectionCopy = {
   categoryPage: {
     notFoundH1: '카테고리를 찾을 수 없음', backCategories: '← 카테고리로 돌아가기',
     allCategoriesNav: '모든 카테고리',
-    activitiesCount: (n, name) => `${name}: ${n}개 액티비티`,
+    activitiesCount: (n) => `액티비티 ${n}개`,
     comingSoon: '이 카테고리의 액티비티는 곧 추가됩니다.',
     gygTitlePrefix: '인기', gygEyebrow: '엄선한 운영자',
     browseOthers: '다른 카테고리 둘러보기', allCategoriesLink: '모든 카테고리 →',

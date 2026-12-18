@@ -433,7 +433,7 @@ const de: SectionCopy = {
     notFoundH1: 'Kategorie nicht gefunden',
     backCategories: '← Zurück zu den Kategorien',
     allCategoriesNav: 'Alle Kategorien',
-    activitiesCount: (n, name) => `${name}: ${n} Aktivitäten`,
+    activitiesCount: (n) => `${n} Aktivitäten`,
     comingSoon: 'Aktivitäten für diese Kategorie folgen bald.',
     gygTitlePrefix: 'Die meistgebuchten Touren:',
     gygEyebrow: 'Handverlesene Anbieter',

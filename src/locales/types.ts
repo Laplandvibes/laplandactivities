@@ -164,7 +164,7 @@ export type SectionCopy = {
     notFoundH1: string;
     backCategories: string;
     allCategoriesNav: string;
-    activitiesCount: (n: number, name: string) => string;
+    activitiesCount: (n: number) => string;
     comingSoon: string;
     gygTitlePrefix: string;
     gygEyebrow: string;

@@ -7,13 +7,14 @@
 .rk-kuva { position: relative; aspect-ratio: 3 / 2; overflow: hidden; background: #DCE4EE; }
 .rk-kuva > img { display: block; width: 100%; max-width: none; height: 100%; margin: 0; object-fit: cover; transition: transform .5s ease; }
 .rk:hover .rk-kuva > img { transform: scale(1.03); }
-.rk-laji { position: absolute; left: 12px; top: 12px; max-width: calc(100% - 24px); display: inline-flex; align-items: center; min-height: 32px; padding: 4px 12px; border-radius: 16px; background: #fff; color: #002F6C; font-size: 14px; font-weight: 700; line-height: 1.2; text-decoration: none; }
+.rk-laji { position: absolute; left: 12px; top: 12px; max-width: calc(100% - 24px); display: inline-flex; align-items: center; min-height: 32px; padding: 4px 12px; border-radius: 16px; background: #fff; box-shadow: 0 0 0 1px rgb(0 47 108 / .22), 0 3px 10px -3px rgb(0 47 108 / .5); color: #002F6C; font-size: 14px; font-weight: 700; line-height: 1.2; text-decoration: none; }
 a.rk-laji { z-index: 2; }
 a.rk-laji::after { content: ""; position: absolute; inset: -6px; }
 a.rk-laji:hover { text-decoration: underline; text-underline-offset: 3px; }
 .rk-levy { container: rk-levy / inline-size; flex: 1; display: flex; flex-direction: column; padding: 15px 16px 16px; }
 /* Lyhyen otsikon ylimääräinen tila jaetaan otsikon ylä- ja alapuolelle, joten rivin kortit pysyvät tasapainossa. */
 .rk-nimi { margin: auto 0; }
+.rk-nimi:has(.rk-teksti) { margin-top: 0; }
 .rk h3 { font-family: inherit; font-size: 21px; font-weight: 750; line-height: 1.14; letter-spacing: -.028em; text-transform: none; text-wrap: balance; overflow-wrap: break-word; color: #0F172A; }
 .rk h3:lang(ja), .rk h3:lang(zh), .rk h3:lang(ko) { letter-spacing: 0; line-height: 1.28; }
 .rk:lang(ko) { word-break: keep-all; overflow-wrap: break-word; }
@@ -29,16 +30,18 @@ a.rk-laji:hover { text-decoration: underline; text-underline-offset: 3px; }
 .rk-tiedot svg { flex: none; width: 20px; height: 20px; color: #DB2777; }
 .rk-tiedot i { flex: none; width: 8px; height: 8px; border-radius: 50%; background: #DB2777; }
 .rk-tiedot small { display: block; font-size: 13px; font-weight: 500; line-height: 1.2; color: #334155; }
-.rk-tiedot b { display: block; font-size: 15.5px; font-weight: 700; line-height: 1.2; }
+.rk-tiedot b { display: block; overflow-wrap: break-word; font-size: 15.5px; font-weight: 700; line-height: 1.2; }
+/* Sanalliset tiedot (pallo, ei kuvaketta) ovat samassa ruudussa allekkain. Pitkäkin sana ("Poronhoitokulttuurin esittely") mahtuu kokonaisena,
+   ja saman rivin kortit ovat yhtä korkeita joka kielellä. */
+.rk-tiedot:has(i) { display: block; padding: 8px 12px; border: 1px solid #C5D2E5; border-radius: 13px; background: #EDF3FB; }
+.rk-tiedot:has(i) > div { align-items: flex-start; gap: 9px; min-height: 0; padding: 3px 0; border: 0; border-radius: 0; background: none; }
+.rk-tiedot:has(i) i { margin-top: 6px; }
+.rk-tiedot:has(i) b { font-weight: 600; line-height: 1.3; }
 /* Kapea kortti (alle 330 px): kuvakkeet pois, jotta nimi ja arvo mahtuvat kokonaisina 12 kielellä (mitattu 18.12.2026).
    Vielä kapeampana tiedot menevät allekkain kielen mukaan, ei kortin mukaan: saman rivin kortit ovat aina samanlaisia. */
-@container rk-levy (max-width: 295px) { .rk-tiedot { gap: 5px; } .rk-tiedot svg { display: none; } .rk-tiedot > div { padding-inline: 7px 3px; } .rk-tiedot b { font-size: 15px; } }
-@container rk-levy (max-width: 229px) { .rk:lang(nl) .rk-tiedot { grid-template-columns: minmax(0, 1fr); } }
+@container rk-levy (max-width: 295px) { .rk-tiedot { gap: 6px; } .rk-tiedot svg { display: none; } .rk-tiedot > div { padding-inline: 7px 5px; } .rk-tiedot b { font-size: 14.5px; letter-spacing: -.01em; } }
+@container rk-levy (max-width: 233px) { .rk:lang(nl) .rk-tiedot { grid-template-columns: minmax(0, 1fr); } }
 @container rk-levy (max-width: 209px) { .rk .rk-tiedot { grid-template-columns: minmax(0, 1fr); } }
-/* Vapaat tekstit (Lämpimät varusteet): yhtä leveät, mutta pitkä sana saa tilaa toiselta eikä mene ruudun yli. */
-.rk-tiedot--vapaa { display: flex; flex-wrap: wrap; gap: 6px; }
-.rk-tiedot--vapaa > div { flex: 1 1 0; min-width: min-content; gap: 6px; padding-inline: 8px 6px; }
-.rk-tiedot--vapaa b { font-size: 14.5px; }
 .rk-lisa { margin-top: 12px; font-size: 14px; line-height: 1.4; color: #334155; }
 .rk-hinta { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 70px; padding: 12px 12px 12px 16px; background: #002F6C; color: #fff; }
 .rk-hinta p { min-width: 0; font-size: 14px; font-weight: 500; line-height: 1.2; color: #DCE9F9; }
@@ -57,5 +60,6 @@ a.rk-laji:hover { text-decoration: underline; text-underline-offset: 3px; }
 .rk :is(a, button):focus-visible { outline: 3px solid #DB2777; outline-offset: 2px; }
 .rk-hinta .rk-nappi:focus-visible { outline-color: #fff; }
 /* Kortti ilman hintaa: nappi koko palkin leveydeltä. */
+.rk-hinta--nappi { padding-inline: 16px; }
 .rk-hinta--nappi .rk-nappi { flex: 1; }
 @media (prefers-reduced-motion: reduce) { .rk, .rk * { transition: none !important; } .rk:hover .rk-kuva > img { transform: none; } }

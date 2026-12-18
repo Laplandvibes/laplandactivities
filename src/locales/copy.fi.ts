@@ -438,7 +438,7 @@ const fi: SectionCopy = {
     notFoundH1: 'Kategoriaa ei löydy',
     backCategories: '← Takaisin kategorioihin',
     allCategoriesNav: 'Kaikki kategoriat',
-    activitiesCount: (n, name) => `${name}: ${n} aktiviteettia`,
+    activitiesCount: (n) => `${n} aktiviteettia`,
     comingSoon: 'Tämän kategorian aktiviteetit tulossa pian.',
     gygTitlePrefix: 'Varatuimmat',
     gygEyebrow: 'Luotettavat toimijat',

@@ -433,7 +433,7 @@ const zhCN: SectionCopy = {
     notFoundH1: '分类未找到',
     backCategories: '← 返回分类',
     allCategoriesNav: '全部分类',
-    activitiesCount: (n, name) => `${name}：共${n}项活动`,
+    activitiesCount: (n) => `共${n}项活动`,
     comingSoon: '该分类的活动即将上线。',
     gygTitlePrefix: '预订最多',
     gygEyebrow: '精选运营商',

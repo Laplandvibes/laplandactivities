@@ -389,7 +389,7 @@ const fr: SectionCopy = {
   categoryPage: {
     notFoundH1: 'Catégorie introuvable', backCategories: '← Retour aux catégories',
     allCategoriesNav: 'Toutes les catégories',
-    activitiesCount: (n, name) => `${name} : ${n} activités`,
+    activitiesCount: (n) => `${n} activités`,
     comingSoon: 'Les activités pour cette catégorie arrivent bientôt.',
     gygTitlePrefix: 'Les plus réservées', gygEyebrow: 'Opérateurs choisis avec soin',
     browseOthers: 'Parcourir les autres catégories', allCategoriesLink: 'Toutes les catégories →',

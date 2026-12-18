@@ -193,7 +193,7 @@ const sv: SectionCopy = {
     notFoundH1: 'Kategorin hittades inte',
     backCategories: '← Tillbaka till kategorier',
     allCategoriesNav: 'Alla kategorier',
-    activitiesCount: (n, name) => `${name}: ${n} aktiviteter`,
+    activitiesCount: (n) => `${n} aktiviteter`,
     comingSoon: 'Aktiviteter för den här kategorin kommer snart.',
     gygTitlePrefix: 'Mest bokade',
     gygEyebrow: 'Noggrant utvalda researrangörer',
