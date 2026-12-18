@@ -516,6 +516,19 @@
     --lv-line:      inherit;
     color: var(--lv-teksti);
   }
+  /* Laatta, joka on tumma vasta leveällä (lg:bg-deep-night/70 valokuvan päällä), on kapealla vaalea: kuvake perii sivun musteen.
+     Ilman tätä oletussääntö osui luokan nimen osaan ja kuvake jäi vaaleansiniseksi valkoiselle (1,3:1, 18.12.). */
+  @media (max-width: 1023.98px) {
+    .lv-light :where([class*="lg:bg-deep-night/"]):not(:where([class*=" bg-deep-night/"], [class^="bg-deep-night/"])) {
+      --lv-ink-pink:  inherit;
+      --lv-ink-cyan:  inherit;
+      --lv-ink-green: inherit;
+      --lv-ink-hover: inherit;
+      --lv-line:      inherit;
+    }
+  }
+  /* Ei yksittäistä sanaa kappaleen viimeiselle riville. */
+  .lv-light p { text-wrap: pretty; }
   /* Pieni versaaliyläotsikko: 66 % musteesta jää jäälaatalla alle rajan, joten vaalealla 80 % ja linkissä 90 %. */
   .lv-light :where(.uppercase):not(:where(h1, h2, h3, h4, h5, h6, .font-heading)) {
     --lv-ink-pink: color-mix(in oklab, currentColor 80%, transparent);

@@ -117,7 +117,7 @@ export default function GiftsGearLink({ lang, label, surface }: { lang: Lang; la
       data-umami-event-surface={surface}
       className="inline-flex max-w-full items-center gap-2.5 rounded-2xl border border-white/25 bg-white/[0.06] px-5 py-3 text-left text-sm font-semibold leading-snug text-white transition-colors hover:border-white/45 hover:bg-white/10"
     >
-      <ShoppingBag className="h-4 w-4 shrink-0 text-[#BAE6FD]" aria-hidden="true" />
+      <ShoppingBag className="h-4 w-4 shrink-0 text-vibe-pink" aria-hidden="true" />
       <span
         className={lang === 'ko' ? '[word-break:keep-all]' : lang === 'ja' ? '[word-break:auto-phrase]' : undefined}
         style={{ textWrap: 'balance' }}
