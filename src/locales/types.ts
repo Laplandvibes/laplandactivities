@@ -230,6 +230,8 @@ export type SectionCopy = {
     howItems: string[];
     earnH2: string;
     earnBody: string;
+    /** Shown after earnBody only while local companies have tours on the site (Hero 18.12.2026): nothing may hint at an open shop before that. */
+    earnLocal: string;
     notH2: string;
     notItems: string[];
     factsH2: string;

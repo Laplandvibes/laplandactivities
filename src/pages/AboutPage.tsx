@@ -4,6 +4,7 @@ import { Mail, ArrowRight } from 'lucide-react';
 import PageBreadcrumb from '../components/PageBreadcrumb';
 import { PhotoCreditList } from '../components/PhotoCredit';
 import { useLang, useLocalePath } from '../i18n/useLang';
+import { useOwnTrips } from '../lib/useOwnTrips';
 import { COPY } from '../locales/copy';
 
 /**
@@ -20,6 +21,7 @@ export default function AboutPage() {
   const lang = useLang();
   const to = useLocalePath();
   const c = COPY[lang].about;
+  const own = useOwnTrips(lang).trips;
   const path = to('/about');
 
   return (
@@ -95,6 +97,7 @@ export default function AboutPage() {
           <section className="mb-12 rounded-2xl border border-vibe-pink/25 bg-vibe-pink/5 p-6 sm:p-8">
             <h2 className="font-heading text-3xl text-snow tracking-wide mb-3 max-lg:text-center">{c.earnH2}</h2>
             <p className="text-snow/80 leading-relaxed">{c.earnBody}</p>
+            {own.length > 0 && <p className="mt-3 text-snow/80 leading-relaxed">{c.earnLocal}</p>}
           </section>
 
           <section className="mb-12">
