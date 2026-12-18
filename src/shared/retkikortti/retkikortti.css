@@ -32,9 +32,8 @@ a.rk-laji:hover { text-decoration: underline; text-underline-offset: 3px; }
 .rk-tiedot b { display: block; font-size: 15.5px; font-weight: 700; line-height: 1.2; }
 /* Kapea kortti (alle 330 px): kuvakkeet pois, jotta nimi ja arvo mahtuvat kokonaisina 12 kielellä (mitattu 18.12.2026).
    Vielä kapeampana tiedot menevät allekkain kielen mukaan, ei kortin mukaan: saman rivin kortit ovat aina samanlaisia. */
-@container rk-levy (max-width: 295px) { .rk-tiedot { gap: 6px; } .rk-tiedot svg { display: none; } .rk-tiedot > div { padding-inline: 7px 5px; } }
-@container rk-levy (max-width: 233px) { .rk:lang(nl) .rk-tiedot { grid-template-columns: minmax(0, 1fr); } }
-@container rk-levy (max-width: 221px) { .rk:lang(de) .rk-tiedot { grid-template-columns: minmax(0, 1fr); } }
+@container rk-levy (max-width: 295px) { .rk-tiedot { gap: 5px; } .rk-tiedot svg { display: none; } .rk-tiedot > div { padding-inline: 7px 3px; } .rk-tiedot b { font-size: 15px; } }
+@container rk-levy (max-width: 229px) { .rk:lang(nl) .rk-tiedot { grid-template-columns: minmax(0, 1fr); } }
 @container rk-levy (max-width: 209px) { .rk .rk-tiedot { grid-template-columns: minmax(0, 1fr); } }
 .rk-lisa { margin-top: 12px; font-size: 14px; line-height: 1.4; color: #334155; }
 .rk-hinta { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 70px; padding: 12px 12px 12px 16px; background: #002F6C; color: #fff; }
