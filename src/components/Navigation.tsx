@@ -38,6 +38,8 @@ const MUU = `${LINKKI} font-semibold text-[#1E3557] hover:text-[#002F6C]`;
 const VALIKKO = 'absolute left-0 top-full mt-3 max-h-[calc(100vh-6rem)] w-72 overflow-y-auto rounded-2xl border border-[#B9CCE4] bg-white p-2 shadow-[0_30px_70px_-24px_rgb(0_47_108/0.5)]';
 const RIVI = 'block rounded-lg px-3 py-2 text-[15px] font-semibold text-[#0F172A] hover:bg-[#E4EDF8]';
 const KAIKKI = 'block rounded-lg px-3 py-2 text-[15px] font-bold text-[#BE185D] hover:bg-[#FDF2F8]';
+/** Kielivalikko samoissa sinisissä sävyissä kuin muu palkki (kanoninen LanguageMenu on harmaa vaalealla pohjalla). */
+const KIELET = '[&>button]:!border-[#B9CCE4] [&>button]:!bg-[#F1F6FC] [&>button]:!text-[#002F6C] [&_[aria-selected=true]>a]:!bg-[#E4EDF8]';
 
 export default function Navigation() {
   const [open, setOpen] = useState(false);
@@ -197,7 +199,7 @@ export default function Navigation() {
             {c.about}
           </Link>
 
-          <LanguageSwitcher tone="light" />
+          <LanguageSwitcher tone="light" className={KIELET} />
 
           <AffiliateCTA
             partner="activities"
@@ -211,7 +213,7 @@ export default function Navigation() {
         </nav>
 
         <div className="lg:hidden flex items-center gap-2">
-          <LanguageSwitcher tone="light" />
+          <LanguageSwitcher tone="light" className={KIELET} />
           <button
             onClick={() => setOpen(!open)}
             className="inline-flex min-h-11 min-w-11 items-center justify-center text-[#002F6C]"

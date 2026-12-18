@@ -1495,7 +1495,7 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
 
       {/* ═══ BAND A: BLUE, Network badge, Logo + socials, full site network ═══ */}
       <div style={{ background: BLUE }}>
-        <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-12 py-8 sm:py-10">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
 
           {/* Finnish Lapland Network badge */}
           <div className="flex items-center gap-3 mb-6 sm:mb-7">
@@ -1587,7 +1587,7 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
               group fell to a second row next to an empty slot and the footer was 2 409 px tall on a tablet
               (1 554 px at 1024 px). At 768 px five columns with a 20 px gap leave ~128 px each: long names wrap
               to two lines, nothing overflows (measured de, the longest). */}
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-x-6 gap-y-7 sm:gap-x-10 md:gap-x-5 lg:gap-x-10 sm:gap-y-8">
+          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-x-5 gap-y-7 sm:gap-x-8 md:gap-x-5 lg:gap-x-7 sm:gap-y-8">
             {siteGroups.map((group) => (
               <div key={group.title}>
                 <h3
@@ -1643,7 +1643,7 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
 
       {/* ═══ BAND B: WHITE, Pillar pills, About, contact CTAs, copyright + legal ═══ */}
       <div style={{ background: WHITE }}>
-        <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-12 py-10">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
 
           {/* Travel Guide pillar pills */}
           <div className="mb-8">
