@@ -388,7 +388,7 @@ const fi: SectionCopy = {
     h2: 'Suunnittele loputkin Lapin-reissustasi',
     lead: 'Aktiviteetit ovat vain puolet matkasta. Nämä sisaroppaat Lapin-verkostostamme syventyvät loppuun.',
     links: [
-      { pre: 'Koiravaljakot kiinnostavat? Oma', anchor: 'huskysafarien erikoisopas', post: 'vertailee tarhoja, matkoja ja hintoja.' },
+      { pre: 'Koiravaljakot kiinnostavat? Oma', anchor: "opas huskysafareihin", post: 'vertailee tarhoja, matkoja ja hintoja.' },
       { pre: 'Mieluummin oma kaasukahva? Katso parhaat', anchor: 'moottorikelkkareitit ja hinnat', post: 'eri puolilta Lappia.' },
       { pre: 'Tuoretta puuteria etsimässä? Selvitä', anchor: 'missä Lapissa kannattaa lasketella', post: 'rinnekeskusten vertailuilla.' },
       { pre: 'Arktiksen hiljaisesta puolesta lue lisää aiheesta', anchor: 'revontulet ja kansallispuistot', post: 'ja parhaat revontulitaivaat.' },

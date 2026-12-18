@@ -2,17 +2,11 @@ import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import AffiliateCTA from './AffiliateCTA';
 import Kuvalaatta, { LAATTA } from './Kuvalaatta';
+import { SUMMER_PHOTOS, WINTER_PHOTOS } from '../data/kausikuvat';
 import { useLang, useLocalePath } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
 import { WINTER_BAND } from '../i18n/winterBand';
 import { currentSeasonBucket } from '../i18n/seasonWords';
-
-// Kortin valokuva, paikat 1:1 tekstien kanssa (copy.summerBand.highlights ja WINTER_BAND.highlights). Ennen kortissa oli viivaikoni;
-// Vesa 18.12.2026: "täällä on tekoälykuvakkeet vielä laatikoihin piirretty".
-const SUMMER_PHOTOS = ['/images/activities/summer/pallas-fells.webp', '/images/activities/summer/kayak-inari.webp', '/images/activities/fishing/kukkolankoski.webp', '/images/categories/summer.webp'];
-const WINTER_PHOTOS = ['/images/activities/winter/husky-ride-ruka.webp', '/images/activities/winter/snowmobile-saariselka.webp', '/images/activities/northern-lights/aurora-inari-bands.webp', '/images/activities/fishing/fishing-ice.webp'];
-
-export const KAUSIKAISTAN_KUVAT = [...SUMMER_PHOTOS, ...WINTER_PHOTOS];
 
 // GYG-polku per kortti (paikat 1:1 kuten ikonit). 🔴 8.10.2026 asti nämä olivat hakusanoja
 // ("salmon fishing lapland"), joita GYG:n /s?q= ei ole totellut 23.8. jälkeen; Worker taittoi
