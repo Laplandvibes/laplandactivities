@@ -360,7 +360,7 @@ export default function Home() {
             })}
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 sm:gap-4">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4">
             {destinations.slice(2).map((rawDest) => {
               const dest = localizeDestination(rawDest, lang);
               return (
@@ -380,7 +380,7 @@ export default function Home() {
                 {/* lg+: pb-5 (20 px), koska kuvakuitti ulottuu laatan alareunasta 17 px:iin. */}
                 <div className="lg:lv-night flex-1 p-3 lg:absolute lg:bottom-0 lg:left-0 lg:right-0 lg:pb-5">
                   <h3 className="font-heading text-lg text-snow tracking-wide leading-tight group-hover:text-vibe-pink transition-colors">{dest.name}</h3>
-                  <p className="text-snow/80 text-xs leading-snug mt-0.5 line-clamp-2 lg:line-clamp-1 lg:text-snow/75 lg:text-[10px]">{dest.tagline}</p>
+                  <p className="text-snow/80 text-xs leading-snug mt-0.5 line-clamp-2 lg:line-clamp-1 lg:text-[13px]">{dest.tagline}</p>
                 </div>
               </Link>
               );
@@ -412,7 +412,7 @@ export default function Home() {
             <p className="text-snow/65 mt-3 max-w-2xl mx-auto text-sm sm:text-base max-lg:text-left">{rs.lead}</p>
           </div>
 
-          <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-4 md:max-lg:[&>*:last-child:nth-child(odd)]:col-span-2 md:max-lg:[&>*:last-child:nth-child(odd)]:justify-self-center md:max-lg:[&>*:last-child:nth-child(odd)]:w-[calc(50%_-_0.5rem)]">
+          <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-4 md:[&>*:last-child:nth-child(odd)]:col-span-2 md:[&>*:last-child:nth-child(odd)]:justify-self-center md:[&>*:last-child:nth-child(odd)]:w-[calc(50%_-_0.5rem)]">
             {rs.links.map((link, i) => {
               const site = RELATED_SITES[i];
               if (!site) return null;

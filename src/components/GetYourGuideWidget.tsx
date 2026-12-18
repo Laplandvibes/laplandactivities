@@ -59,7 +59,7 @@ const DEFAULTS: Record<Lang, { title: string; eyebrow: string; subtitle: string;
   fi: {
     title: 'Varaa käsin valittuja kierroksia',
     eyebrow: 'GetYourGuiden tarjoama',
-    subtitle: 'Useimmissa tuotteissa ilmainen peruutus 24 h asti · Vahvistus heti',
+    subtitle: 'Useimmissa tuotteissa ilmainen peruutus 24 h asti · Vahvistus heti',
     pricesNote: 'Hinnat ja saatavuus muuttuvat päivittäin. Varaa ajoissa ennen sesonkihuippua.',
   },
   de: {
@@ -77,7 +77,7 @@ const DEFAULTS: Record<Lang, { title: string; eyebrow: string; subtitle: string;
   es: {
     title: 'Reserve tours seleccionados',
     eyebrow: 'Powered by GetYourGuide',
-    subtitle: 'En la mayoría de tours, cancelación gratuita hasta 24 h · Confirmación inmediata',
+    subtitle: 'En la mayoría de tours, cancelación gratuita hasta 24 h · Confirmación inmediata',
     pricesNote: 'Precios y disponibilidad cambian a diario. Reserve con antelación en temporada alta.',
   },
   'pt-BR': {
@@ -101,13 +101,13 @@ const DEFAULTS: Record<Lang, { title: string; eyebrow: string; subtitle: string;
   fr: {
     title: 'Réservez des tours sélectionnés',
     eyebrow: 'Propulsé par GetYourGuide',
-    subtitle: "Annulation gratuite jusqu'à 24 h sur la plupart des tours · Confirmation immédiate",
+    subtitle: "Annulation gratuite jusqu'à 24 h sur la plupart des tours · Confirmation immédiate",
     pricesNote: "Prix et disponibilité changent chaque jour. Réservez à l'avance pour la haute saison.",
   },
   it: {
     title: 'Prenoti tour selezionati',
     eyebrow: 'Powered by GetYourGuide',
-    subtitle: 'Cancellazione gratuita fino a 24 h sulla maggior parte dei tour · Conferma immediata',
+    subtitle: 'Cancellazione gratuita fino a 24 h sulla maggior parte dei tour · Conferma immediata',
     pricesNote: "Prezzi e disponibilità cambiano ogni giorno. Prenoti in anticipo per l'alta stagione.",
   },
   nl: {

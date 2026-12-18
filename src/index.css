@@ -63,29 +63,37 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
-/* Schibsted Grotesk (OFL 1.1, Google Fonts), latinalainen osa, omalta palvelimelta. Ladataan vain, kun FONTIN VAIHTO on päällä.
-   "LV Otsikko" on sama tiedosto otsikoille, jotka on mitoitettu kapealle Bebas Neuelle: lihava ja pienennetty, jotta rivit
-   pysyvät samanlevyisinä. Japani, korea ja kiina käyttävät selaimen omaa varafonttia kuten ennenkin. */
+/* Schibsted Grotesk (OFL 1.1), Vesan hyväksymä 18.12.2026 ("on todella hyvä fontti, ja leipätekstit erottaa nyt"). Samat
+   tiedostot ja mitat kuin hubissa (OpenBot Shared/etusivu-ulkoasu-20261217/fontti.css). "LV Otsikko" on sama kirjain otsikoille,
+   jotka on mitoitettu kapealle Bebas Neuelle: lihava ja 77 %. Japani, korea ja kiina käyttävät varafonttiaan kuten ennenkin. */
 @font-face {
   font-family: 'Schibsted Grotesk'; font-style: normal; font-weight: 400 900; font-display: swap;
-  src: url(/fonts/schibsted-grotesk-latin.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212, U+2215;
+  src: url(/fonts/SchibstedGrotesk-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 @font-face {
-  font-family: 'LV Otsikko'; font-style: normal; font-weight: 750; font-display: swap; size-adjust: 72%;
-  src: url(/fonts/schibsted-grotesk-latin.woff2) format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212, U+2215;
+  font-family: 'Schibsted Grotesk'; font-style: normal; font-weight: 400 900; font-display: swap;
+  src: url(/fonts/SchibstedGrotesk-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+1EF2-1EFF, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'LV Otsikko'; font-style: normal; font-weight: 400 900; font-display: swap; size-adjust: 77%;
+  src: url(/fonts/SchibstedGrotesk-otsikko-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'LV Otsikko'; font-style: normal; font-weight: 400 900; font-display: swap; size-adjust: 77%;
+  src: url(/fonts/SchibstedGrotesk-otsikko-latin-ext.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+1EF2-1EFF, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
 
 @import "tailwindcss";
 
-/* FONTIN VAIHTO (odottaa Vesan vastausta 17.12.2026): ota alla oleva rivi käyttöön, niin koko sivusto vaihtuu Schibsted Groteskiin. */
-/* :root { --lv-fontti: 'Schibsted Grotesk'; --lv-fontti-otsikko: 'LV Otsikko'; } */
-
 @theme {
-  /* Fontti on muuttujan takana: vaihto on alla oleva FONTIN VAIHTO -rivi. */
-  --font-heading: var(--lv-fontti-otsikko, 'Bebas Neue'), sans-serif;
-  --font-body:    var(--lv-fontti, 'DM Sans'), sans-serif;
+  --font-heading: 'LV Otsikko', 'Schibsted Grotesk', sans-serif;
+  --font-body:    'Schibsted Grotesk', system-ui, sans-serif;
+  /* Ohut 400 näyttää haalealta vaalealla, joten leipäteksti on 450. */
+  --font-weight-normal: 450;
 
   /* Canonical LV ecosystem tokens */
   --color-deep-night:   #0F172A;
@@ -201,6 +209,7 @@
 
   body {
     font-family: var(--font-body);
+    font-weight: 450;
     color: var(--color-snow);
     background: #E4EDF8; /* vaalea sivusto: ylivieritys ja lataushetki */
     -webkit-font-smoothing: antialiased;
@@ -410,6 +419,7 @@
 @layer base {
   .lv-light {
     --lv-muste:    #0F172A;
+    --lv-leipa:    #0F172A;
     --lv-muste-v:  #0F172A;
     --lv-muste-s2: #1E293B;
     --lv-muste-s3: #334155;
@@ -451,6 +461,7 @@
     --lv-muste-punainen: initial;
     --lv-muste-keltainen: initial;
     --lv-muste-violetti: initial;
+    --lv-leipa: initial;
     --lv-pohja: initial;
     --lv-reuna: initial;
     --lv-jaa: initial;
@@ -480,6 +491,7 @@
       --lv-muste-punainen: initial;
       --lv-muste-keltainen: initial;
     --lv-muste-violetti: initial;
+    --lv-leipa: initial;
       --lv-pohja: initial;
       --lv-reuna: initial;
       --lv-jaa: initial;
@@ -730,3 +742,15 @@ h1 > span, h2 > span, h3 > span, h4 > span, button > span, summary > span {
 .lv-light .text-black\/50[class*="tracking-[0.16em]"] { color: rgb(0 0 0 / 0.62); }
 /* Varoituspalkki (kalastus): keltainen sävy näkyi vaalealla beigenä, joten sama jäänsininen laatikko kuin muualla. */
 .lv-light .bg-amber-500\/10:not(.lv-night *) { background-color: #F3F7FC; border-color: #9DB4D2; }
+
+/* ── LEIPÄTEKSTI JA OTSIKOT (Vesa 18.12.2026: leipäteksti #0F172A, paino noin 450, vähintään 16 px) ──
+   Kappale on täyttä mustetta eikä 70–85 % siitä. Valokuvan päällä (--lv-leipa tyhjä) se on lähes valkoinen. Pieni
+   versaaliyläotsikko, merkit ja kuvien tekijät jäävät omaan kokoonsa. */
+.lv-light p:where([class*="text-snow/"], [class*="text-white/"], [class*="text-slate-"], [class*="text-deep-night/"]):not(:where(.uppercase)) { color: var(--lv-leipa, rgb(249 250 251 / 0.9)); }
+.lv-light :where(.bg-white, .lv-vaalea) p:where([class*="text-deep-night/"], [class*="text-slate-"]) { color: #0F172A; }
+.lv-light p:where([class~="text-sm"], [class~="text-[13px]"], [class~="text-[14px]"], [class~="text-[14.5px]"], [class~="text-[15px]"], [class~="text-[15.5px]"]):not(:where(.uppercase, [class*=":text-"])) { font-size: 1rem; }
+@media (max-width: 639.98px) {
+  .lv-light p:where([class~="text-sm"], [class~="text-[15px]"]):not(:where(.uppercase)) { font-size: 1rem; }
+}
+/* Bebas tarvitsi harvennuksen, tämä kirjain ei. Sanamerkit ovat piirroksia ja pitävät mittansa. */
+:is(h1, h2, h3, h4, .font-heading):not(:where([data-lv-sanamerkki], .notranslate, .lv-wm, .lv-wm *)) { letter-spacing: -0.015em; }

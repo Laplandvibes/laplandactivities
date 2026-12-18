@@ -102,7 +102,7 @@ export default function HotelsStrip() {
                 sid={m.sid}
                 destination={m.partner === 'lomarengas' && lang === 'fi' ? m.destFi : m.query}
                 query={Object.keys(propParams).length ? propParams : undefined}
-                className={`group relative rounded-2xl overflow-hidden border border-white/10 hover:border-vibe-pink/40 hover:shadow-2xl hover:shadow-vibe-pink/10 transition-all aspect-[4/3] ${idx === 0 ? 'lg:col-span-2 lg:row-span-2 lg:aspect-auto lg:min-h-[480px]' : ''}`}
+                className={`group relative rounded-2xl overflow-hidden border border-white/10 hover:border-vibe-pink/40 hover:shadow-2xl hover:shadow-vibe-pink/10 transition-all aspect-[4/3] ${idx === 0 ? 'lg:col-span-2 lg:row-span-2 lg:aspect-auto lg:min-h-[480px]' : idx === 4 && c.lodging.length === 5 ? 'lg:col-span-2 lg:aspect-auto' : ''}`}
               >
                 {m.src ? (
                   <SmartImage
