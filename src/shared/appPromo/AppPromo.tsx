@@ -58,8 +58,9 @@ const SEEN_KEY = 'lv_app_promo_seen';
 
 const copyFor = (locale: string): Copy => COPY[locale] ?? COPY.en;
 const plain = (s: string): string => s.split('|').join('');
-/** Kaksi viimeistä sanaa pysyvät yhdessä, jottei otsikon viimeiselle riville jää yksi sana. */
-const parina = (s: string): string => s.replace(/ (\S+)$/, '\u00A0$1');
+/** Kaksi viimeistä sanaa pysyvät yhdessä, jottei otsikon viimeiselle riville jää yksi sana. Pitkä pari ("tapahtumat taskussa") ei mahdu
+ *  puhelimen palstalle ja katkeaisi keskeltä sanaa, joten se saa jakautua. */
+const parina = (s: string): string => s.replace(/(\S+) (\S+)$/, (pari, a: string, b: string) => (pari.length > 16 ? pari : `${a}\u00A0${b}`));
 /** CJK-fraasirajat: | ⇒ <wbr>, ja otsikolle keep-all (cjk_otsikot_rivitys_20260927). Muilla kielillä | ei esiinny. */
 function Phr({ text }: { text: string }) {
   const osat = text.split('|');

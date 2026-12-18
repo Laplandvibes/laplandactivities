@@ -72,21 +72,24 @@
 .lvy-app-toimet .lvy-linkki { justify-content: center; }
 .lvy-app-huom { margin-top: 10px !important; font-size: 15px; color: var(--sivu); text-wrap: pretty; }
 .lvy-app-qr { display: none; }
-/* Yhden näkymän yksiköt (revontulet, hätänumerot): rivit ovat tekstiä ja pidempiä, joten ne alkavat kuvan alta. */
-.lvy-app--yksi .lvy-app-kuva { grid-row: 1; }
-.lvy-app--yksi .lvy-app-rivit { grid-column: 1 / -1; margin-top: 14px !important; }
-.lvy-app--yksi .lvy-app-rivit li { padding: 9px 0; line-height: 1.45; }
+/* Yhden näkymän yksiköt (revontulet, hätänumerot): rivit ovat tekstiä. Ne ovat kuvan vieressä myös puhelimella, ettei kuvan oikealle
+   puolelle jää tyhjää (SAANNOT.md kohta 41). */
+.lvy-app--yksi .lvy-app-kortti { grid-template-columns: 118px minmax(0, 1fr); column-gap: 14px; }
+.lvy-app--yksi .lvy-app-rivit { align-self: start; }
+.lvy-app--yksi .lvy-app-rivit li { padding: 7px 0; font-size: 15.5px; line-height: 1.35; text-wrap: balance; }
 @container (max-width: 319.98px) {
-  .lvy-app-kortti { grid-template-columns: 84px minmax(0, 1fr); column-gap: 12px; padding: 14px 14px 8px; }
+  .lvy-app-kortti, .lvy-app--yksi .lvy-app-kortti { grid-template-columns: 84px minmax(0, 1fr); column-gap: 12px; padding: 14px 14px 8px; }
   .lvy-app-ots { font-size: 18px; }
   .lvy-app .lvy-merkki { font-size: 19px; }
 }
 @container (min-width: 560px) {
   .lvy-app-kortti { grid-template-columns: 108px minmax(0, 1fr); column-gap: 24px; padding: 20px 24px; }
-  .lvy-app-kuva, .lvy-app--yksi .lvy-app-kuva { grid-row: 1 / span 3; }
+  .lvy-app--yksi .lvy-app-kortti { grid-template-columns: 108px minmax(0, 1fr); column-gap: 24px; }
+  .lvy-app-kuva { grid-row: 1 / span 3; }
   .lvy-app-nimi span { display: inline; }
   .lvy-app-ots span { display: inline-block; }
   .lvy-app-ots { font-size: 27px; }
+  .lvy-app--yksi .lvy-app-rivit li { padding-top: 10px; font-size: 16px; }
   .lvy-app-rivit, .lvy-app--yksi .lvy-app-rivit { grid-column: 2; align-self: start; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 20px; margin-top: 14px !important; }
   .lvy-app-rivit a { align-items: flex-start; justify-content: flex-start; padding: 10px 0 0; }
   .lvy-app-rivit svg { display: none; }
@@ -99,13 +102,13 @@
 }
 @media (pointer: fine) {
   @container (min-width: 680px) {
-    .lvy-app-kortti { grid-template-columns: 108px minmax(0, 1fr) 124px; }
+    .lvy-app-kortti, .lvy-app--yksi .lvy-app-kortti { grid-template-columns: 108px minmax(0, 1fr) 124px; }
     .lvy-app-qr { grid-column: 3; grid-row: 1 / span 3; align-self: center; display: flex; flex-direction: column; align-items: center; gap: 8px; text-align: center; font-size: 14px; font-weight: 600; line-height: 1.35; color: var(--muste); text-wrap: balance; }
     .lvy-app-qr img { display: block; width: 116px; height: 116px; margin: 0; padding: 6px; border: 1px solid var(--viiva); border-radius: 14px; background: #fff; }
   }
 }
 @container (min-width: 1000px) {
-  .lvy-app-kortti { column-gap: 32px; padding: 22px 32px; }
+  .lvy-app-kortti, .lvy-app--yksi .lvy-app-kortti { column-gap: 32px; padding: 22px 32px; }
   .lvy-app-ots { font-size: 34px; }
   .lvy-app-rivit, .lvy-app--yksi .lvy-app-rivit { column-gap: 32px; }
 }

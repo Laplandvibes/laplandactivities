@@ -1,5 +1,6 @@
 import ProductRail from '../shared/ads/ProductRail'
 import { respImg } from '../lib/respImg';
+import { TAYSI_RUUDUKKO, taysiRivi } from '../lib/taysiRivi';
 import { topicRailFor } from '../data/topicRails'
 import { useEffect, useRef, useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
@@ -147,7 +148,8 @@ export default function CategoryPage() {
     </div>
   );
   const cards = (list: typeof ordered, first: boolean) => list.flatMap((act, i) => {
-    const out = [<ActivityCard key={act.id} activity={act} image={imgFor(act.id)} />];
+    const { luokka, levea } = taysiRivi(i, list.length);
+    const out = [<div key={act.id} className={luokka}><ActivityCard activity={act} image={imgFor(act.id)} levea={levea} /></div>];
     if (auroraFeed && first) {
       if (i === Math.min(1, list.length - 1)) out.push(auroraUnit('lvap-s', 'lg:hidden'));
       if (i === Math.min(2, list.length - 1)) out.push(auroraUnit('lvap-l', 'hidden lg:block'));
@@ -220,15 +222,18 @@ export default function CategoryPage() {
           ) : chosen ? (
             <>
               <h2 data-valittu tabIndex={-1} className="font-heading text-3xl sm:text-4xl lv-head tracking-wide mb-8 text-center lg:text-left text-balance outline-none">{chosen.label}</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
-                {ordered.filter((a) => chosen.choice.ids.includes(a.id)).map((a) => <ActivityCard key={a.id} activity={a} image={imgFor(a.id)} />)}
+              <div className={`${TAYSI_RUUDUKKO} gap-6 items-stretch`}>
+                {ordered.filter((a) => chosen.choice.ids.includes(a.id)).map((a, i, l) => {
+                  const { luokka, levea } = taysiRivi(i, l.length);
+                  return <div key={a.id} className={luokka}><ActivityCard activity={a} image={imgFor(a.id)} levea={levea} /></div>;
+                })}
               </div>
               <OwnTrips trips={ownBelow} total={own.length} placement={`cat_${slug}_muut`} max={3} className="mt-14" />
             </>
           ) : !splittable ? (
             <>
               <h2 className="font-heading text-3xl sm:text-4xl lv-head tracking-wide mb-8 text-center lg:text-left text-balance">{c.activitiesCount(acts.length)}</h2>
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+              <div className={`${TAYSI_RUUDUKKO} gap-6 items-stretch`}>
                 {cards(ordered, true)}
               </div>
             </>
@@ -246,7 +251,7 @@ export default function CategoryPage() {
                       <h3 className="font-body text-xl font-bold text-snow leading-tight">{sec.inSeasonNow(seasonNowWord)}</h3>
                     </div>
                   </div>
-                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+                  <div className={`${TAYSI_RUUDUKKO} gap-6 items-stretch`}>
                     {cards(inSeason, true)}
                   </div>
                 </div>
@@ -262,7 +267,7 @@ export default function CategoryPage() {
                       <h3 className="font-body text-xl font-bold text-snow leading-tight">{sec.alsoGreat(seasonOtherWord)}</h3>
                     </div>
                   </div>
-                  <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+                  <div className={`${TAYSI_RUUDUKKO} gap-6 items-stretch`}>
                     {cards(offSeason, inSeason.length === 0)}
                   </div>
                 </div>

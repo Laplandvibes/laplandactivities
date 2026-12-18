@@ -533,7 +533,7 @@ export default function FishingPage() {
                 <Ruler className="w-6 h-6 text-[#BE185D]" aria-hidden="true" />
                 {c.licenses.sizesTitle}
               </h3>
-              <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-6 sm:max-lg:[&>*:last-child:nth-child(odd)]:col-span-2 sm:max-lg:[&>*:last-child:nth-child(odd)]:justify-self-center sm:max-lg:[&>*:last-child:nth-child(odd)]:w-[calc(50%_-_0.375rem)]">
+              <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-6 sm:max-lg:[&>*:last-child:nth-child(odd)]:col-span-2">
                 {c.licenses.sizes.slice(0, -1).map((s, i) => {
                   const [label, rest] = splitLabel(s);
                   return (

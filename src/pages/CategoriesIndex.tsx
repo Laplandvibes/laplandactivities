@@ -1,4 +1,5 @@
 import { Helmet } from 'react-helmet-async';
+import { TAYSI_RUUDUKKO_SM, taysiRivi } from '../lib/taysiRivi';
 import { respImg } from '../lib/respImg';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
@@ -63,14 +64,14 @@ export default function CategoriesIndex() {
             </div>
           </Link>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {localized.slice(1).map((cat) => {
+          <div className={`${TAYSI_RUUDUKKO_SM} gap-6`}>
+            {localized.slice(1).map((cat, i, l) => {
               const count = getActivitiesByCategory(cat.slug).length;
               return (
                 <Link
                   key={cat.slug}
                   to={to(`/categories/${cat.slug}`)}
-                  className="group relative rounded-2xl overflow-hidden h-72 sm:h-80 border border-white/10 hover:border-vibe-pink/30 hover:shadow-2xl hover:shadow-vibe-pink/10 transition-all"
+                  className={`group relative rounded-2xl overflow-hidden h-72 sm:h-80 border border-white/10 hover:border-vibe-pink/30 hover:shadow-2xl hover:shadow-vibe-pink/10 transition-all ${taysiRivi(i, l.length).luokkaSm}`}
                 >
                   <img src={imageForCategory(cat.slug)} {...respImg(imageForCategory(cat.slug), 'card')} alt={cat.name} className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" style={{ objectPosition: focalFor(imageForCategory(cat.slug)) }} loading="lazy"  decoding="async" width="800" height="600"/>
                   <PhotoCredit src={imageForCategory(cat.slug)} />

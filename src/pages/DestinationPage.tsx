@@ -1,4 +1,5 @@
 import { Fragment, useState } from 'react';
+import { TAYSI_RUUDUKKO, taysiRivi } from '../lib/taysiRivi';
 import { useParams, Link } from 'react-router-dom';
 import { respImg } from '../lib/respImg';
 import { Helmet } from 'react-helmet-async';
@@ -95,6 +96,7 @@ export default function DestinationPage() {
   const soldPartner = DESTINATION_PARTNERS[slug || ''];
   const PARTNER_AFTER = 1;
   const hiddenCount = Math.max(0, inSeason.length - FIRST) + offSeason.length;
+  const rivi = (i: number) => taysiRivi(i, inSeason.length, showAll ? inSeason.length : Math.min(FIRST, inSeason.length));
   const seasonNowWord = words[bucket];
   const seasonOtherWord = words[otherBucket];
   const SeasonNowIcon = SEASON_ICON[bucket];
@@ -226,11 +228,11 @@ export default function DestinationPage() {
               {/* grid-flow-row-dense: myyty kortti vie oman rivinsä, ja seuraavat aktiviteetit täyttävät ylärivin tyhjät
                   paikat isommilla näytöillä. Puhelimella kortti on ensimmäisen aktiviteetin jälkeen eikä ruudukon alla
                   (Vesa 20.10.: oma mainos näkyvään kohtaan, 1–2,5 näyttöä). */}
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch grid-flow-row-dense">
+              <div className={`${TAYSI_RUUDUKKO} gap-6 items-stretch grid-flow-row-dense`}>
                 {inSeason.map((act, i) => (
                   <Fragment key={act.id}>
-                    <div className={`flex [&>*]:w-full ${!showAll && i >= FIRST ? 'max-lg:hidden' : ''}`}>
-                      <ActivityCard activity={act} image={imgFor(act.id)} />
+                    <div className={`flex [&>*]:w-full ${rivi(i).luokka} ${!showAll && i >= FIRST ? 'max-lg:hidden' : ''}`}>
+                      <ActivityCard activity={act} image={imgFor(act.id)} levea={rivi(i).levea} />
                     </div>
                     {soldPartner && i === Math.min(PARTNER_AFTER, inSeason.length) - 1 && (
                       <div className="col-span-full" data-destination-partner>
@@ -268,8 +270,11 @@ export default function DestinationPage() {
                   <h3 className="font-body text-xl font-bold text-snow leading-tight">{sec.alsoGreat(seasonOtherWord)}</h3>
                 </div>
               </div>
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
-                {offSeason.map((act) => <ActivityCard key={act.id} activity={act} image={imgFor(act.id)} />)}
+              <div className={`${TAYSI_RUUDUKKO} gap-6 items-stretch`}>
+                {offSeason.map((act, i) => {
+                  const { luokka, levea } = taysiRivi(i, offSeason.length);
+                  return <div key={act.id} className={luokka}><ActivityCard activity={act} image={imgFor(act.id)} levea={levea} /></div>;
+                })}
               </div>
             </div>
           )}

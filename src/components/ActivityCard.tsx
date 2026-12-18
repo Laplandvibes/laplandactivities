@@ -31,7 +31,7 @@ function Kuvaus({ teksti, lisaa, nimi }: { teksti: string; lisaa: string; nimi: 
   );
 }
 
-export default function ActivityCard({ activity: rawActivity, image }: { activity: Activity; image?: string }) {
+export default function ActivityCard({ activity: rawActivity, image, levea }: { activity: Activity; image?: string; levea?: { md: boolean; lg: boolean } }) {
   const lang = useLang();
   const to = useLocalePath();
   const c = COPY[lang].activityCard;
@@ -126,7 +126,8 @@ export default function ActivityCard({ activity: rawActivity, image }: { activit
   return (
     <Retkikortti
       className="lv-vaalea"
-      kuva={omaKuva ? { src: img, ...respImg(img, 'card'), alt: activity.title, height: 600 } : null}
+      levea={levea}
+      kuva={omaKuva ? { src: img, ...respImg(img, levea ? 'half' : 'card'), alt: activity.title, height: 600 } : null}
       kuvanPaalla={omaKuva && <PhotoCredit src={img} />}
       laji={<Link to={to(`/categories/${activity.categorySlug}`)} className="rk-laji">{activity.category}</Link>}
       nimi={activity.title}

@@ -1,5 +1,6 @@
 import ProductRail from '../shared/ads/ProductRail'
 import { respImg } from '../lib/respImg';
+import { TAYSI_RUUDUKKO, taysiRivi } from '../lib/taysiRivi';
 import scandinavianoutdoorRail from '../shared/ads/rails/scandinavianoutdoor'
 import scandinavianoutdoorPicks from '../shared/ads/data/scandinavianoutdoorPicks'
 import { Helmet } from 'react-helmet-async';
@@ -287,8 +288,11 @@ export default function Home() {
             </AffiliateCTA>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {featured.map((act, i) => <ActivityCard key={act.id} activity={act} image={featuredImgs[i]} />)}
+          <div className={`${TAYSI_RUUDUKKO} gap-6`}>
+            {featured.map((act, i) => {
+              const { luokka, levea } = taysiRivi(i, featured.length);
+              return <div key={act.id} className={luokka}><ActivityCard activity={act} image={featuredImgs[i]} levea={levea} /></div>;
+            })}
           </div>
         </div>
       </section>
@@ -412,7 +416,7 @@ export default function Home() {
             <p className="text-snow/65 mt-3 max-w-2xl mx-auto text-sm sm:text-base max-lg:text-left">{rs.lead}</p>
           </div>
 
-          <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-4 md:[&>*:last-child:nth-child(odd)]:col-span-2 md:[&>*:last-child:nth-child(odd)]:justify-self-center md:[&>*:last-child:nth-child(odd)]:w-[calc(50%_-_0.5rem)]">
+          <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-4 md:[&>*:last-child:nth-child(odd)]:col-span-2">
             {rs.links.map((link, i) => {
               const site = RELATED_SITES[i];
               if (!site) return null;

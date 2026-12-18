@@ -1,4 +1,5 @@
 import { Helmet } from 'react-helmet-async';
+import { TAYSI_RUUDUKKO_SM, taysiRivi } from '../lib/taysiRivi';
 import { respImg } from '../lib/respImg';
 import { Link } from 'react-router-dom';
 import { MapPin, ArrowRight } from 'lucide-react';
@@ -90,14 +91,14 @@ export default function DestinationsIndex() {
             })}
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {rest.map((dest) => {
+          <div className={`${TAYSI_RUUDUKKO_SM} gap-6`}>
+            {rest.map((dest, i, l) => {
               const count = getActivitiesByDestination(dest.slug).length;
               return (
                 <Link
                   key={dest.slug}
                   to={to(`/destinations/${dest.slug}`)}
-                  className="group relative rounded-2xl overflow-hidden h-64 sm:h-72 border border-white/10 hover:border-vibe-pink/30 transition-all"
+                  className={`group relative rounded-2xl overflow-hidden h-64 sm:h-72 border border-white/10 hover:border-vibe-pink/30 transition-all ${taysiRivi(i, l.length).luokkaSm}`}
                 >
                   <img src={imageForDestination(dest.slug)} {...respImg(imageForDestination(dest.slug), 'card')} alt={dest.name} className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" style={{ objectPosition: focalFor(imageForDestination(dest.slug)) }} loading="lazy"  decoding="async" width="800" height="600"/>
                   <PhotoCredit src={imageForDestination(dest.slug)} />

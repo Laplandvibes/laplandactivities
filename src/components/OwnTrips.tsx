@@ -4,6 +4,7 @@ import { useHtmlLang, useLang, useLocalePath } from '../i18n/useLang';
 import { trackEvent } from '../lib/analytics';
 import { durationText, euroText } from '../lib/externalBooking';
 import { tripHref, type OwnTrip } from '../lib/ownTrips';
+import { TAYSI_RUUDUKKO, taysiRivi } from '../lib/taysiRivi';
 import { RETKET } from '../locales/retket';
 import { VARAA } from '../locales/varaa';
 import Retkikortti, { type RetkiTieto } from '../shared/retkikortti/Retkikortti';
@@ -65,17 +66,11 @@ export function OwnTripCard({ trip, placement, showPlace = true, wide }: {
  * alone is a wide one (Hero 18.12.2026: one trip on the animals page left two empty places beside it).
  */
 export function OwnTripGrid({ trips, placement }: { trips: readonly OwnTrip[]; placement: string }) {
-  const n = trips.length;
   return (
-    <div className="grid grid-cols-1 gap-5 md:grid-cols-6">
+    <div className={`${TAYSI_RUUDUKKO} gap-5`}>
       {trips.map((trip, i) => {
-        const wide = { md: n % 2 === 1 && i === n - 1, lg: n % 3 === 1 && i === n - 1 };
-        const half = n % 3 === 2 && i >= n - 2;
-        return (
-          <div key={trip.id} className={`${wide.md ? 'md:col-span-6' : 'md:col-span-3'} ${wide.lg ? 'lg:col-span-6' : half ? 'lg:col-span-3' : 'lg:col-span-2'}`}>
-            <OwnTripCard trip={trip} placement={placement} wide={wide.md || wide.lg ? wide : undefined} />
-          </div>
-        );
+        const { luokka, levea } = taysiRivi(i, trips.length);
+        return <div key={trip.id} className={luokka}><OwnTripCard trip={trip} placement={placement} wide={levea} /></div>;
       })}
     </div>
   );
