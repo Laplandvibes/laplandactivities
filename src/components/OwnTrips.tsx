@@ -17,8 +17,11 @@ export function OwnTripCard({ trip, placement, showPlace = true }: { trip: OwnTr
   const to = useLocalePath();
   const t = RETKET[lang];
   const external = trip.booking !== 'external';
+  const priceLine = trip.per === 'person' ? t.perPerson : trip.per === 'group' ? t.perGroup : VARAA[lang].fromOnly;
+  const [priceBefore = '', priceAfter = ''] = priceLine.split('{price}');
   const price = trip.fromCents === null ? null : {
-    line: trip.per === 'person' ? t.perPerson : trip.per === 'group' ? t.perGroup : VARAA[lang].fromOnly,
+    before: priceBefore.trim(),
+    after: priceAfter.trim(),
     value: euroText(trip.fromCents, locale),
   };
   const facts = [showPlace ? trip.dest : null, trip.durationMinutes === null ? null : durationText(trip.durationMinutes, locale)].filter(Boolean).join(', ');
@@ -34,7 +37,10 @@ export function OwnTripCard({ trip, placement, showPlace = true }: { trip: OwnTr
         <div className="mt-auto flex items-center justify-between gap-3">
           {price ? (
             <p className="min-w-0 text-[14.5px] leading-snug text-[#334155]" data-own-trip-price>
-              {price.line.split('{price}')[0]}<b className="whitespace-nowrap text-[21px] font-[750] leading-none tracking-[-0.03em] text-[#0F172A]">{price.value}</b>{price.line.split('{price}')[1]}
+              {/* "alkaen" omalle rivilleen ja yksikkö hinnan perään yhtenä palana, ettei "/" jää rivin loppuun (18.12.). */}
+              {price.before && <><span className="block">{price.before}</span>{' '}</>}
+              <b className="whitespace-nowrap text-[21px] font-[750] leading-none tracking-[-0.03em] text-[#0F172A]">{price.value}</b>
+              {price.after && <>{' '}<span className="whitespace-nowrap">{price.after}</span></>}
             </p>
           ) : <span />}
           <a
