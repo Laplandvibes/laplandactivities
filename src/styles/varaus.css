@@ -209,7 +209,8 @@
 .vr-mainos a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; color: #002F6C; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; }
 .vr-mainos a::after { content: ""; position: absolute; inset: 0; }
 .vr-mainos:hover { border-color: #002F6C; }
-.vr-mainos.vr-sivussa { display: none; }
+.vr-kortit + .vr-mainos { margin-top: 28px; }
+@media (min-width: 640px) { .vr-mainos { flex-direction: row; align-items: center; } .vr-mainos img { width: 38%; max-width: 360px; height: 200px; flex: none; } .vr-mainos > div { flex: 1; } }
 .vr-kentta select:focus-visible { outline: 3px solid #0F172A; outline-offset: -3px; border-radius: 14px; }
 @media (min-width: 640px) { .vr-palkki { grid-template-columns: repeat(3, 1fr); } .vr-kentta.vr-mitakentta { border-top: 0; border-left: 1.5px solid #9DB4D2; grid-column: auto; } .vr-kortit { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; } .vr-ruudukko { padding: 22px 24px 0; gap: 22px; } .vr-sivu .vr-listaotsikko h1 { font-size: 38px; } }
 @media (min-width: 1024px) {
@@ -223,8 +224,6 @@
   .vr-kentta select:hover { border-color: #002F6C; }
   .vr-kentta svg { right: 14px; bottom: 18px; }
   .vr-mita { display: block; padding-top: 16px; }
-  .vr-mainos.vr-sivussa { display: flex; margin-top: 18px; }
-  .vr-mainos.vr-valissa { display: none; }
   .vr-sivu .vr-listaotsikko h1 { font-size: 46px; }
   .vr-listaotsikko { margin: 2px 2px 18px; }
 }

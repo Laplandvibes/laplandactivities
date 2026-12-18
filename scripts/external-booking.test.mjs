@@ -42,6 +42,9 @@ test('the portal answer is read: the reader language, the seller, the channel an
   // No translation into the reader's language: the English one, and without it the company's own text. The page names the language.
   const de = parseBooking(answer(), 'de');
   assert.deepEqual([de.title, de.textLang], ['Husky safari 10 km', 'en']);
+  // a half translation: what it lacks is English, never the company's Finnish
+  const half = parseBooking(answer({ product: { lang: 'fi', description: 'Suomeksi.' }, texts: { de: { title: 'Husky-Safari' }, en: { title: 'Husky safari 10 km', description: 'In English.' } } }), 'de');
+  assert.deepEqual([half.title, half.description, half.textLang], ['Husky-Safari', ['In English.'], 'de']);
   const own = parseBooking({ ...answer(), texts: {} }, 'de');
   assert.deepEqual([own.title, own.textLang], ['Huskysafari 10 km', 'fi']);
 });

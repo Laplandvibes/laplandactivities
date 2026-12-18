@@ -77,14 +77,15 @@ export function parseTrips(body: unknown, siteLang: string, portal: string = POR
     if (!id || !title || !dest || !category || !booking || !company || !str(c?.businessId, 20) || !image) continue;
     // The reader's language, else English, else the company's own words (the booking page's rule).
     const texts = r.texts as Record<string, Record<string, unknown>> | null | undefined;
-    const trLang = own === r.lang ? null : texts?.[own] ? own : r.lang !== "en" && texts?.en ? "en" : null;
+    const en = r.lang === "en" ? undefined : texts?.en;
+    const trLang = own === r.lang ? null : str(texts?.[own]?.title, 200) ? own : str(en?.title, 200) ? "en" : null;
     const tr = trLang ? texts?.[trLang] : undefined;
     const trTitle = str(tr?.title, 200);
     const from = fromPrice(pricesOf(r.prices), r.pricing);
     out.push({
       id, category, dest,
       title: trTitle ?? title,
-      summary: trTitle ? str(tr?.summary, 600) : str(r.summary, 300),
+      summary: trTitle ? str(tr?.summary, 600) ?? str(en?.summary, 600) : str(r.summary, 300),
       textLang: trTitle ? (trLang as string) : r.lang === "en" ? "en" : "fi",
       durationMinutes: int(r.durationMinutes, 1, 10080),
       minAge: int(r.minAge, 1, 99),

@@ -1,4 +1,3 @@
-import { Fragment } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link, useSearchParams } from 'react-router-dom';
 import { ChevronDown } from 'lucide-react';
@@ -13,9 +12,6 @@ import { RETKET } from '../locales/retket';
 import { adLocaleEnabled, adSlotsCopy, mediaSiteUrl } from '../shared/adSlotsCopy';
 import '../styles/varaus.css';
 
-/** The phone's advertising place comes after this many cards (the owner 17.12.2026). */
-const AD_AFTER = 3;
-
 /**
  * [LV-OMAT-RETKET] Every trip local companies sell through LaplandVibes, with a choice of place, month and kind: the one list on this
  * site that also has the places without a page of their own (Kilpisjärvi, Muonio…). The list is read in the visitor's browser, so the
@@ -29,6 +25,9 @@ export default function LocalToursPage() {
   const t = RETKET[lang];
   const { trips, loaded, failed } = useOwnTrips(lang);
   const [params, setParams] = useSearchParams();
+
+  /** The preview for businesses, the same address as in the app: the unsold advertising place is drawn only here. */
+  const preview = params.get('esikatselu') === '1';
 
   const places = [...new Set(trips.map((x) => x.dest))].sort((a, b) => a.localeCompare(b, lang));
   const kinds = TRIP_CATEGORIES.filter((c) => trips.some((x) => x.category === c));
@@ -105,7 +104,6 @@ export default function LocalToursPage() {
               </div>
             )}
           </div>
-          <ListAd className="vr-sivussa" />
         </aside>
 
         <div>
@@ -116,13 +114,9 @@ export default function LocalToursPage() {
           {shown.length > 0 ? (
             <>
               <div className="vr-kortit">
-                {shown.map((trip, i) => (
-                  <Fragment key={trip.id}>
-                    <OwnTripCard trip={trip} placement="local_tours" showPlace={!place} />
-                    {i === Math.min(AD_AFTER, shown.length) - 1 && <ListAd className="vr-valissa" />}
-                  </Fragment>
-                ))}
+                {shown.map((trip) => <OwnTripCard key={trip.id} trip={trip} placement="local_tours" showPlace={!place} />)}
               </div>
+              <ListAd preview={preview} />
               <p className="vr-pieni">{t.lead}</p>
             </>
           ) : loaded ? (
@@ -130,7 +124,7 @@ export default function LocalToursPage() {
               <h2>{failed ? t.failed : trips.length > 0 ? t.noneTitle : t.emptyTitle}</h2>
               {!failed && trips.length === 0 && <p>{t.emptyBody}</p>}
               {trips.length > 0
-                ? <button type="button" onClick={() => setParams({}, { replace: true, preventScrollReset: true })} className="vr-nappi">{t.showAll}</button>
+                ? <button type="button" onClick={() => setParams(preview ? { esikatselu: '1' } : {}, { replace: true, preventScrollReset: true })} className="vr-nappi">{t.showAll}</button>
                 : <Link to={to('/destinations')} className="vr-nappi">{t.emptyLink}</Link>}
             </section>
           ) : (
@@ -144,15 +138,19 @@ export default function LocalToursPage() {
   );
 }
 
-/** The list's one advertising place: a sold one says "Mainos", an unsold one invites a company to it (data/listAd.ts). */
-function ListAd({ className }: { className: string }) {
+/**
+ * The list's one advertising place, below the trips so that it never cuts the list. A sold one says "Mainos" and every reader sees
+ * it; an unsold one invites a company to it and is drawn only in the preview for businesses (?esikatselu=1; Hero 18.12.2026: no
+ * traveller sees "Mainospaikka vapaana").
+ */
+function ListAd({ preview }: { preview: boolean }) {
   const lang = useLang();
   const t = RETKET[lang];
   const ad = LIST_AD;
-  if (!ad && !adLocaleEnabled(lang)) return null;
+  if (!ad && (!preview || !adLocaleEnabled(lang))) return null;
   const image = ad?.image ?? '/images/heroes/saariselka-fell.webp';
   return (
-    <section className={`vr-mainos ${className}`} data-list-ad={ad ? 'sold' : 'open'}>
+    <section className="vr-mainos" data-list-ad={ad ? 'sold' : 'open'}>
       <img src={image} {...(ad ? {} : respImg(image, 'card'))} alt="" width={592} height={344} loading="lazy" decoding="async" />
       <small>{ad ? t.adSold : adSlotsCopy(lang).slotOpen}</small>
       <div>

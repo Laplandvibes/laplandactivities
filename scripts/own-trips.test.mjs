@@ -30,6 +30,11 @@ test('a trip is read in the reader language, with the price an adult pays', () =
   assert.deepEqual([de.title, de.summary, de.textLang], ['Border of Three Countries', 'A trip to the border.', 'en']);
   const own = read({ texts: {} }, 'de')[0];
   assert.deepEqual([own.title, own.summary, own.textLang], ['Kolmen valtakunnan rajapyykki', 'Retki rajalle.', 'fi']);
+  // a half translation is filled from the English one, and one without a name does not count
+  const en2 = { title: 'Border of Three Countries', summary: 'A trip to the border.' };
+  const half = read({ texts: { en: en2, de: { title: 'Dreiländereck' }, fr: { summary: 'Sans nom.' } } }, 'de')[0];
+  assert.deepEqual([half.title, half.summary, half.textLang], ['Dreiländereck', 'A trip to the border.', 'de']);
+  assert.equal(read({ texts: { en: en2, fr: { summary: 'Sans nom.' } } }, 'fr')[0].title, 'Border of Three Countries');
   // the same rule as on the booking page: a sum for two is halved, and only when the label surely says it
   const two = read({ prices: [{ label: 'Tuplakelkka kahdelle yhteensä (18+)', cents: 30000 }, { label: 'Sinkkukelkka yhdelle (18+)', cents: 20500 }] })[0];
   assert.deepEqual([two.fromCents, two.per], [15000, 'person']);
@@ -85,6 +90,14 @@ test('the texts: twelve languages, every key filled, the placeholders kept, ever
     for (const [k, v] of Object.entries(t)) if (typeof v === 'string') { assert.ok(v.trim(), `${lang}.${k}`); assert.doesNotMatch(v, /—/, `${lang}.${k}`); }
     assert.match(t.all, /\{n\}/, lang); assert.match(t.perPerson, /\{price\}/, lang); assert.match(t.perGroup, /\{price\}/, lang); assert.match(t.bookAria, /\{title\}/, lang);
   }
+});
+
+test('the unsold advertising place is drawn only in the preview for businesses, below the trips', () => {
+  const page = readFileSync(`${root}src/pages/LocalToursPage.tsx`, 'utf8');
+  assert.match(page, /preview = params\.get\('esikatselu'\) === '1'/);
+  assert.match(page, /if \(!ad && \(!preview \|\| !adLocaleEnabled\(lang\)\)\) return null;/);
+  assert.equal((page.match(/<ListAd /g) ?? []).length, 1);
+  assert.ok(page.indexOf('<ListAd ') > page.indexOf('shown.map('), 'below the trips');
 });
 
 test('the trips page is in twelve languages, noindex and outside the sitemap', () => {

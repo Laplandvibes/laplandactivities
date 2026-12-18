@@ -237,17 +237,22 @@ export function parseBooking(raw: unknown, siteLang: string, portal: string = PO
   const company = text(r?.company?.name, 120);
   if (!company) return null;
   const businessId = text(r?.company?.businessId, 20);
-  // The company's checked translation in the reader's language, else the English one, else the company's own text.
+  // The company's checked translation in the reader's language, else the English one, else the company's own text. What a
+  // translation lacks comes from the English one: a German name never stands above a Finnish description.
   const own = PORTAL_LANG[siteLang] ?? "en";
-  const trLang = own === p.lang ? null : r?.texts?.[own] ? own : p.lang !== "en" && r?.texts?.en ? "en" : null;
+  const en = p.lang === "en" || own === p.lang ? undefined : r?.texts?.en;
+  const trLang = own === p.lang ? null : text(r?.texts?.[own]?.title, 200) ? own : text(en?.title, 200) ? "en" : null;
   const tr = trLang ? r?.texts?.[trLang] : undefined;
-  const field = (key: string, trKey: string, max: number): string | null => text(tr?.[trKey], max) ?? text(p[key], max);
+  const field = (key: string, trKey: string, max: number): string | null => text(tr?.[trKey], max) ?? text(en?.[trKey], max) ?? text(p[key], max);
   const images = Array.isArray(p.images) ? p.images : [];
   const pictures = images.filter((u): u is string => typeof u === "string" && u.startsWith(`${portal}/media/`)).slice(0, 8);
   const minutes = typeof p.durationMinutes === "number" && Number.isInteger(p.durationMinutes) && p.durationMinutes > 0 ? p.durationMinutes : null;
   // The price rows' names in the reader's language, one to a line in the rows' order; only when every row has its name.
   const rows = pricesOf(p.prices);
-  const labels = (text(tr?.price_labels, 1000) ?? "").split("\n").map((l) => l.trim()).filter(Boolean);
+  const labelsOf = (v: unknown) => (text(v, 1000) ?? "").split("\n").map((l) => l.trim()).filter(Boolean);
+  const trLabels = labelsOf(tr?.price_labels);
+  const trNamed = trLabels.length === rows.length;
+  const labels = trNamed ? trLabels : labelsOf(en?.price_labels);
   const named = rows.length > 0 && labels.length === rows.length;
   const title = field("title", "title", 200);
   if (!title) return null;
@@ -275,7 +280,7 @@ export function parseBooking(raw: unknown, siteLang: string, portal: string = PO
     freeCancelHours: freeCancelHoursOf(text(p.cancellation, 600)) ?? freeCancelHoursOf(cancellation),
     paymentNote: field("paymentNote", "payment_note", 300),
     cancellation,
-    priceLang: named ? (trLang as string) : p.lang === "fi" ? "fi" : "en",
+    priceLang: named ? (trNamed ? (trLang as string) : "en") : p.lang === "fi" ? "fi" : "en",
     company: { name: company, businessId },
     system,
     systemName: text(x.name, 40) ?? (system === "bokun" ? "Bókun" : "FareHarbor"),
