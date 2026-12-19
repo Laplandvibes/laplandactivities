@@ -184,7 +184,7 @@ export default function Home() {
                     <h3 className={`font-heading text-snow tracking-wide group-hover:text-vibe-pink transition-colors ${
                       isBig ? 'text-base leading-tight sm:text-4xl' : 'text-base leading-tight sm:text-xl'
                     }`}>{cat.name}</h3>
-                    <p className="max-sm:hidden text-snow/80 text-xs mt-1">{count} {c.activitiesLabel}</p>
+                    <p className="max-sm:hidden text-snow/80 text-[0.875rem] mt-1">{count} {c.activitiesLabel}</p>
                   </div>
                 </Link>
               );
@@ -332,8 +332,8 @@ export default function Home() {
                 <PhotoCredit src={imageForDestination(dest.slug)} />
                 <div className="lv-night absolute bottom-0 left-0 right-0 p-6 sm:p-8">
                   <h3 className="font-heading text-3xl text-snow tracking-wide group-hover:text-vibe-pink transition-colors">{dest.name}</h3>
-                  <p className="text-arctic-cyan-light text-xs font-medium mt-0.5">{dest.tagline}</p>
-                  <p className="mt-3 text-snow/80 text-xs">{getActivitiesByDestination(dest.slug).length} {c.activitiesShort}</p>
+                  <p className="text-arctic-cyan-light text-[0.875rem] font-medium mt-0.5">{dest.tagline}</p>
+                  <p className="mt-3 text-snow/80 text-[0.875rem]">{getActivitiesByDestination(dest.slug).length} {c.activitiesShort}</p>
                 </div>
               </Link>
               );
@@ -360,7 +360,7 @@ export default function Home() {
                 {/* lg+: pb-5 (20 px), koska kuvakuitti ulottuu laatan alareunasta 17 px:iin. */}
                 <div className="lg:lv-night flex-1 px-3 py-2.5 sm:p-3 lg:absolute lg:bottom-0 lg:left-0 lg:right-0 lg:pb-5">
                   <h3 className="font-body text-base sm:text-[17px] font-bold text-snow leading-tight group-hover:text-vibe-pink transition-colors">{dest.name}</h3>
-                  <p className="max-sm:hidden text-snow/80 text-xs leading-snug mt-0.5 line-clamp-2 lg:line-clamp-1 lg:text-[13px]">{dest.tagline}</p>
+                  <p className="max-sm:hidden text-snow/80 text-[0.875rem] leading-snug mt-0.5 line-clamp-2 lg:line-clamp-1">{dest.tagline}</p>
                 </div>
               </Link>
               );

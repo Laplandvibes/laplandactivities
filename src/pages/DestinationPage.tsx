@@ -316,7 +316,7 @@ export default function DestinationPage() {
               <p className="text-snow/70 text-xs uppercase tracking-[0.18em] font-semibold mb-2">{sec.operatorsShort}</p>
               <div className="flex flex-wrap gap-2">
                 {destination.operators.map((op) => (
-                  <span key={op} className="text-xs text-snow/75 font-medium bg-white/5 border border-white/10 px-3 py-1 rounded-full">{op}</span>
+                  <span key={op} className="text-[0.875rem] text-snow/75 font-medium bg-white/5 border border-white/10 px-3 py-1 rounded-full">{op}</span>
                 ))}
               </div>
             </div>
@@ -441,8 +441,8 @@ export default function DestinationPage() {
                     3,3:1 (raja 4,5:1). Kuva näkyy yhä tekstin yläpuolella; alle lg ennallaan. */}
                 <div className="flex-1 p-3 sm:p-4 lg:absolute lg:bottom-0 lg:left-0 lg:right-0 lg:pt-14 lg:pb-5 lg:text-left lv-scrim-text-lg">
                   <h3 className="font-heading text-xl lv-head tracking-wide group-hover:text-vibe-pink transition-colors">{d.name}</h3>
-                  <p className="text-snow/80 text-xs leading-snug line-clamp-2 lg:line-clamp-1 lg:text-snow/90">{d.tagline}</p>
-                  <div className="flex items-center gap-1 mt-1.5 text-arctic-cyan text-xs font-medium">
+                  <p className="text-snow/80 text-[0.875rem] leading-snug line-clamp-2 lg:line-clamp-1 lg:text-snow/90">{d.tagline}</p>
+                  <div className="flex items-center gap-1 mt-1.5 text-arctic-cyan text-[0.875rem] font-medium">
                     <MapPin className="w-3 h-3" /> {getActivitiesByDestination(d.slug).length} {c.activitiesShort}
                   </div>
                 </div>

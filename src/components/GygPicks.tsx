@@ -302,7 +302,7 @@ export default function GygPicks() {
 
               {/* Per-rivin priceAsOf voittaa katalogin päiväyksen: rivin hinta on
                   voitu lukea eri päivänä kuin katalogiajo (ks. picks.ts). */}
-              <span className={`mt-1 sm:mt-2 text-left text-[11px] text-white/60 ${p.price ? '' : 'max-sm:hidden'}`}>
+              <span className={`mt-1 sm:mt-2 text-left text-[0.875rem] text-white/60 ${p.price ? '' : 'max-sm:hidden'}`}>
                 {p.price ? `${t(L.priceSource)} ${fiDate(p.priceAsOf ?? GYG_PRICE_AS_OF, lang)}` : t(L.via)}
               </span>
             </div>

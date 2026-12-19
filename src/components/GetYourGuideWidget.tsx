@@ -214,7 +214,7 @@ export default function GetYourGuideWidget({
           </div>
         )}
 
-        <p className="text-center mt-6 text-[11px] text-snow/75">
+        <p className="text-center mt-6 text-[0.875rem] text-snow/75">
           {d.pricesNote}
         </p>
       </div>
