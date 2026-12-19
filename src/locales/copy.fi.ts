@@ -368,10 +368,10 @@ const fi: SectionCopy = {
     seasonsH2: 'Neljä vuodenaikaa, neljä seikkailua',
     seasonsLead: 'Jokainen vuodenaika tekee Lapista aivan toisen maan.',
     seasons: [
-      { name: 'Talvi', months: 'marras – maalis', blurb: 'Paksu lumi, kaamos, parhaat revontulet. Moottorikelkat, huskyt, savusaunat.', temp: '-15…-5°C' },
-      { name: 'Kevät', months: 'huhti – touko', blurb: 'Lunta ja päivänvaloa. Kevätlaskettelua, poron vasomista, revontulia huhtikuun puoliväliin.', temp: '-5…+5°C' },
-      { name: 'Kesä', months: 'kesä – elo', blurb: 'Keskiyön aurinko ei laske. Vaellus, melonta, lohenkalastus, maastopyöräily.', temp: '+10…+25°C' },
-      { name: 'Syksy', months: 'syys – loka', blurb: 'Ruska värittää tunturit. Ensimmäiset revontulet palaavat. Sienien ja marjojen kausi.', temp: '+5…-5°C' },
+      { name: 'Talvi', months: 'marras–maaliskuu', blurb: 'Paksu lumi, kaamos, parhaat revontulet. Moottorikelkat, huskyt, savusaunat.', temp: '−15…−5 °C' },
+      { name: 'Kevät', months: 'huhti–toukokuu', blurb: 'Lunta ja päivänvaloa. Kevätlaskettelua, poron vasomista, revontulia huhtikuun puoliväliin.', temp: '−5…+5 °C' },
+      { name: 'Kesä', months: 'kesä–elokuu', blurb: 'Keskiyön aurinko ei laske. Vaellus, melonta, lohenkalastus, maastopyöräily.', temp: '+10…+25 °C' },
+      { name: 'Syksy', months: 'syys–lokakuu', blurb: 'Ruska värittää tunturit. Ensimmäiset revontulet palaavat. Sienien ja marjojen kausi.', temp: '+5…−5 °C' },
     ],
     destinationsKicker: 'Minne mennä',
     // Otsikko renderöityy "{lukumäärä} {tämä}" → partitiivi, ei "10 Matkakohteet"
