@@ -23,6 +23,7 @@ import { activities, getFeaturedActivities, getActivitiesByCategory, getActiviti
 import { imageForActivity, imageForCategory, imageForDestination, assignActivityImages, SLIDERIN_KUVAT, focalFor } from '../data/images';
 import PhotoCredit from '../components/PhotoCredit';
 import Kuvalaatta, { LAATTA } from '../components/Kuvalaatta';
+import HakemistoKortti from '../components/HakemistoKortti';
 import { hotelsQueryForDestination } from '../data/affiliate';
 import { useLang, useLocalePath, type Lang } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
@@ -322,20 +323,11 @@ export default function Home() {
             {destinations.slice(0, 2).map((rawDest) => {
               const dest = localizeDestination(rawDest, lang);
               return (
-              <Link
-                key={dest.slug}
-                to={to(`/destinations/${dest.slug}`)}
-                className="group relative rounded-2xl overflow-hidden h-72 sm:h-80 border border-white/10 hover:border-vibe-pink/30 hover:shadow-2xl hover:shadow-vibe-pink/10 transition-all"
-              >
-                <img src={imageForDestination(dest.slug)} {...respImg(imageForDestination(dest.slug), 'half')} alt={dest.name} className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" style={{ objectPosition: focalFor(imageForDestination(dest.slug)) }} loading="lazy"  decoding="async" width="800" height="600"/>
-                <div className="absolute inset-0 bg-gradient-to-t from-deep-night/95 via-deep-night/55 via-30% to-transparent to-60%" />
-                <PhotoCredit src={imageForDestination(dest.slug)} />
-                <div className="lv-night absolute bottom-0 left-0 right-0 p-6 sm:p-8">
-                  <h3 className="font-heading text-3xl text-snow tracking-wide group-hover:text-vibe-pink transition-colors">{dest.name}</h3>
-                  <p className="text-arctic-cyan-light text-[0.875rem] font-medium mt-0.5">{dest.tagline}</p>
-                  <p className="mt-3 text-snow/80 text-[0.875rem]">{getActivitiesByDestination(dest.slug).length} {c.activitiesShort}</p>
-                </div>
-              </Link>
+              <HakemistoKortti
+                key={dest.slug} koko="half" taso="h3"
+                to={to(`/destinations/${dest.slug}`)} kuva={imageForDestination(dest.slug)} nimi={dest.name} lause={dest.tagline}
+                maara={`${getActivitiesByDestination(dest.slug).length} ${c.activitiesShort}`}
+              />
               );
             })}
           </div>
