@@ -295,7 +295,7 @@ export default function Home() {
               <li key={s.name} className={i === kausi ? '' : 'max-sm:hidden'}>
                 <div className={`${LAATTA} flex-col`}>
                   <Kuvalaatta kuva={KAUSIKUVAT[i]} alt="" nimi={s.name}>
-                    <p className="mt-0.5 text-[15px] font-semibold leading-snug text-[#002F6C]">{s.months}, {s.temp}</p>
+                    <p className="mt-0.5 text-[15px] font-semibold leading-snug text-[#002F6C]">{s.months}{lang === 'ja' ? '、' : lang === 'zh-CN' ? '，' : ', '}{s.temp}</p>
                     <p className="mt-1.5 text-base leading-snug text-pretty">{s.blurb}</p>
                   </Kuvalaatta>
                 </div>

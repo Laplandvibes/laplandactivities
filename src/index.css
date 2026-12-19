@@ -789,5 +789,7 @@ h1 > span, h2 > span, h3 > span, h4 > span, button > span, summary > span {
 @media (max-width: 639.98px) { .lv-light :is(h2, h3, h4, h5, .font-heading):is([class~="text-sm"], [class~="text-base"], [class~="text-[17px]"], [class~="text-lg"], [class~="text-xl"]):is([class*="sm:text-"], [class*="md:text-"], [class*="lg:text-"]):not([data-lv-sanamerkki], .notranslate, .lv-wm) { font-family: var(--font-body); font-weight: 700; letter-spacing: -0.01em; } }
 /* Japani, kiina ja korea: varafontti piirsi otsikon ohuena ja latinalaiset kirjaimet olivat 77 %, joten sama otsikko näytti kahdelta eri tekstiltä. */
 .lv-light :is(h1, h2, h3, h4, .font-heading):is(:lang(ja), :lang(zh), :lang(ko)):not([data-lv-sanamerkki], .notranslate, .lv-wm) { font-family: var(--font-body); font-weight: 700; letter-spacing: 0; }
+/* Japani: rivi vaihtuu lauseen osien välistä eikä kesken sanan ("決めた|ら、" etusivun otsikossa 19.12.2026). Vanhempi selain ohittaa tämän. */
+html:lang(ja) .lv-light { word-break: auto-phrase; line-break: strict; overflow-wrap: anywhere; }
 /* Schibsted Groteskin tasalevyiset numerot levittävät myös pisteen ja pilkun, joten numerot ovat tavalliset. */
 .tabular-nums { font-variant-numeric: normal; }

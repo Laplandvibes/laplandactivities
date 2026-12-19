@@ -424,7 +424,7 @@ export default function FishingPage() {
                 <MapPin className="w-4 h-4" />
                 {c.tornioBox.ctaStay}
               </AffiliateCTA>
-              <OfficialLink href={OFFICIAL.tornioArea} onPaper>eräluvat.fi: area 2502</OfficialLink>
+              <OfficialLink href={OFFICIAL.tornioArea} onPaper>eräluvat.fi (2502)</OfficialLink>
               <OfficialLink href={OFFICIAL.tornioVN} onPaper>valtioneuvosto.fi</OfficialLink>
             </div>
           </div>
@@ -481,13 +481,13 @@ export default function FishingPage() {
             </div>
             <div className="p-6 sm:p-8 lg:p-10">
               <div className="flex items-center gap-2.5 mb-3">
-                <Snowflake className="w-6 h-6 text-arctic-cyan" aria-hidden="true" />
+                <Snowflake className="shrink-0 w-6 h-6 text-arctic-cyan" aria-hidden="true" />
                 <h2 className={H2}>{c.iceFishing.title}</h2>
               </div>
               <Clamp text={c.iceFishing.body} more={c.readMore} lang={lang} className="text-snow/80 text-base leading-relaxed" />
               <div className="mt-5 rounded-xl bg-amber-500/10 border border-amber-400/30 p-4">
                 <h3 className="font-heading text-lg text-snow tracking-wide mb-1 flex items-center gap-2">
-                  <AlertTriangle className="w-4 h-4 text-amber-400" aria-hidden="true" />
+                  <AlertTriangle className="shrink-0 w-4 h-4 text-amber-400" aria-hidden="true" />
                   {c.iceFishing.safetyTitle}
                 </h3>
                 <Clamp text={c.iceFishing.safetyBody} more={c.readMore} lang={lang} className="text-snow/75 text-sm leading-relaxed" />
@@ -527,7 +527,7 @@ export default function FishingPage() {
 
             <div className={`${PAPER} p-6 sm:p-10 mt-8`}>
               <h3 className="font-heading text-2xl sm:text-3xl text-deep-night tracking-wide flex items-center gap-2.5">
-                <Ruler className="w-6 h-6 text-[#BE185D]" aria-hidden="true" />
+                <Ruler className="shrink-0 w-6 h-6 text-[#BE185D]" aria-hidden="true" />
                 {c.licenses.sizesTitle}
               </h3>
               <ul className={`${TAYSI_RUUDUKKO_SM} gap-3 mt-6`}>
@@ -567,7 +567,7 @@ export default function FishingPage() {
               </div>
               <div>
                 <div className="flex flex-col items-center gap-2 mb-3 lg:flex-row lg:gap-2.5">
-                  <Waves className="w-6 h-6 text-arctic-cyan" aria-hidden="true" />
+                  <Waves className="shrink-0 w-6 h-6 text-arctic-cyan" aria-hidden="true" />
                   <h2 className={`${H2} text-center lg:text-left`}>{c.norway.title}</h2>
                 </div>
                 <Clamp text={c.norway.seaBody} more={c.readMore} lang={lang} className="text-snow/80 text-base leading-relaxed" />
@@ -630,7 +630,7 @@ export default function FishingPage() {
                 const Icon = ECO_ICONS[i] ?? Fish;
                 return (
                   <div key={s.title} className="lv-surface rounded-2xl p-6">
-                    <Icon className="w-6 h-6 text-vibe-pink mb-3" aria-hidden="true" />
+                    <Icon className="shrink-0 w-6 h-6 text-vibe-pink mb-3" aria-hidden="true" />
                     <h3 className="font-heading text-xl text-snow tracking-wide mb-2">{s.title}</h3>
                     <Clamp text={s.body} more={c.readMore} lang={lang} className="text-snow/70 text-sm leading-relaxed" />
                   </div>
@@ -644,7 +644,7 @@ export default function FishingPage() {
         <section className="px-4 sm:px-6 pb-14 sm:pb-18">
           <div className={`max-w-7xl mx-auto ${PAPER} p-6 sm:p-10`}>
             <h2 className={`${H2_PAPER} flex items-center gap-2.5`}>
-              <CalendarDays className="w-7 h-7 text-[#BE185D]" aria-hidden="true" />
+              <CalendarDays className="shrink-0 w-7 h-7 text-[#BE185D]" aria-hidden="true" />
               {c.season.title}
             </h2>
             <dl className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-6">
@@ -669,7 +669,7 @@ export default function FishingPage() {
           <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-5">
             <div className="lv-surface rounded-2xl p-6 sm:p-8">
               <div className="flex items-center gap-2.5 mb-3">
-                <Car className="w-6 h-6 text-vibe-pink" aria-hidden="true" />
+                <Car className="shrink-0 w-6 h-6 text-vibe-pink" aria-hidden="true" />
                 <h2 className="font-heading text-2xl sm:text-3xl text-snow tracking-wide">{c.gettingThere.title}</h2>
               </div>
               <Clamp text={c.gettingThere.body} more={c.readMore} lang={lang} className="text-snow/75 text-sm leading-relaxed" />
@@ -703,7 +703,7 @@ export default function FishingPage() {
             </div>
             <div className="lv-surface rounded-2xl p-6 sm:p-8">
               <div className="flex items-center gap-2.5 mb-3">
-                <Backpack className="w-6 h-6 text-vibe-pink" aria-hidden="true" />
+                <Backpack className="shrink-0 w-6 h-6 text-vibe-pink" aria-hidden="true" />
                 <h2 className="font-heading text-2xl sm:text-3xl text-snow tracking-wide">{c.gear.title}</h2>
               </div>
               <Clamp text={c.gear.body} more={c.readMore} lang={lang} className="text-snow/75 text-sm leading-relaxed" />
@@ -715,7 +715,7 @@ export default function FishingPage() {
         <section className="py-14 sm:py-18 border-t border-white/5">
           <div className="max-w-3xl mx-auto px-4 sm:px-6">
             <div className="flex items-center justify-center lg:justify-start gap-2.5 mb-6 max-sm:flex-col max-sm:gap-2">
-              <HelpCircle className="w-6 h-6 text-vibe-pink" aria-hidden="true" />
+              <HelpCircle className="shrink-0 w-6 h-6 text-vibe-pink" aria-hidden="true" />
               <h2 className={`${H2} text-center lg:text-left`}>{c.faq.title}</h2>
             </div>
             <div className="space-y-3">
@@ -738,7 +738,7 @@ export default function FishingPage() {
             <p className={`${EYEBROW} mb-3 text-center lg:text-left`}>{c.eyebrows.explore}</p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               <Link to={to('/categories/fishing')} className="lv-surface rounded-2xl p-6 hover:border-vibe-pink/40 transition-colors block">
-                <Fish className="w-6 h-6 text-vibe-pink mb-3" aria-hidden="true" />
+                <Fish className="shrink-0 w-6 h-6 text-vibe-pink mb-3" aria-hidden="true" />
                 <h3 className="font-heading text-xl text-snow tracking-wide mb-1">{c.crossLinks[0].title}</h3>
                 <p className="text-snow/65 text-sm">{c.crossLinks[0].blurb}</p>
               </Link>
@@ -748,7 +748,7 @@ export default function FishingPage() {
                 rel="noopener noreferrer"
                 className="lv-surface rounded-2xl p-6 hover:border-vibe-pink/40 transition-colors block"
               >
-                <Waves className="w-6 h-6 text-arctic-cyan mb-3" aria-hidden="true" />
+                <Waves className="shrink-0 w-6 h-6 text-arctic-cyan mb-3" aria-hidden="true" />
                 <h3 className="font-heading text-xl text-snow tracking-wide mb-1 inline-flex items-center gap-1.5">
                   {c.crossLinks[1].title} <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
                 </h3>
@@ -760,7 +760,7 @@ export default function FishingPage() {
                 rel="noopener noreferrer"
                 className="lv-surface rounded-2xl p-6 hover:border-vibe-pink/40 transition-colors block"
               >
-                <MapPin className="w-6 h-6 text-arctic-cyan mb-3" aria-hidden="true" />
+                <MapPin className="shrink-0 w-6 h-6 text-arctic-cyan mb-3" aria-hidden="true" />
                 <h3 className="font-heading text-xl text-snow tracking-wide mb-1 inline-flex items-center gap-1.5">
                   {c.crossLinks[2].title} <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
                 </h3>

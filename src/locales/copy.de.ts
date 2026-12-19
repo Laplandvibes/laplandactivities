@@ -10,7 +10,7 @@ const de: SectionCopy = {
     hero: {
       eyebrow: 'Finnisch-Lappland, Arktisches Norwegen',
       title: 'Angeln in Lappland & im Nordmeer',
-      sub: 'Drei Angelreviere, eine Reise: kostenloses Eisangeln auf zugefrorenen Seen, lizenzierte Lachsflüsse im Sommer und Königskrabben-Safaris über die norwegische Grenze. Was 2026 geöffnet ist – und die Regeln, die dafür sorgen, dass die Fische zurückkehren.',
+      sub: 'Drei Angelreviere, eine Reise: kostenloses Eisangeln auf zugefrorenen Seen, lizenzierte Lachsflüsse im Sommer und Königskrabben-Safaris über die norwegische Grenze. Was 2026 geöffnet ist, und die Regeln, die dafür sorgen, dass die Fische zurückkehren.',
       ctaBook: 'Geführte Eisangeltour buchen',
       ctaRules: 'Lizenzen & Regeln →',
       trustLine: 'Geprüft anhand offizieller finnischer (eräluvat.fi, MMM) und norwegischer (fiskeridir.no) Quellen. Die Vorschriften ändern sich jedes Jahr. Prüfen Sie Ihr Gewässer vor dem Angeln.',
@@ -356,7 +356,7 @@ const de: SectionCopy = {
     ogTitle: 'LaplandActivities: handverlesene arktische Erlebnisse',
     categoriesKicker: 'Was zu tun ist',
     categoriesH2: 'Wählen Sie Ihr Abenteuer',
-    categoriesLead: 'Neun Wege, die Arktis zu erleben. Wählen Sie eine Kategorie – wir führen Sie zu handverlesenen Anbietern.',
+    categoriesLead: 'Neun Wege, die Arktis zu erleben. Wählen Sie eine Kategorie, wir führen Sie zu handverlesenen Anbietern.',
     activitiesLabel: 'Aktivitäten',
     viewAllCategories: 'Alle Kategorien ansehen',
     gygTitle: 'Bestbewertete Lappland-Touren diese Woche',
@@ -409,7 +409,7 @@ const de: SectionCopy = {
       },
       {
         q: 'Sind Aktivitäten in Lappland für kleine Kinder geeignet?',
-        a: 'Viele schon – wenn Sie richtig wählen. Rentierschlittenfahrten, Besuche auf der Huskyfarm, sanfte Schneeschuhwanderungen, Schlittenfahren und das Treffen mit dem Weihnachtsmann eignen sich gut für kleine Kinder. Beim Schneemobilfahren gilt meist ein Mindestalter für Fahrer (Kinder fahren im Schlitten oder Anhänger mit), und späte Nordlicht-Touren können für die Kleinsten lang und kalt sein. Die meisten Anbieter nennen Altersgrenzen und Familienoptionen auf der Aktivitätsseite, also am besten vor der Buchung prüfen.',
+        a: 'Viele schon, wenn Sie richtig wählen. Rentierschlittenfahrten, Besuche auf der Huskyfarm, sanfte Schneeschuhwanderungen, Schlittenfahren und das Treffen mit dem Weihnachtsmann eignen sich gut für kleine Kinder. Beim Schneemobilfahren gilt meist ein Mindestalter für Fahrer (Kinder fahren im Schlitten oder Anhänger mit), und späte Nordlicht-Touren können für die Kleinsten lang und kalt sein. Die meisten Anbieter nennen Altersgrenzen und Familienoptionen auf der Aktivitätsseite, also am besten vor der Buchung prüfen.',
       },
       {
         q: 'Muss man Aktivitäten in Lappland im Voraus buchen?',
