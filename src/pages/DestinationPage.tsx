@@ -331,12 +331,14 @@ export default function DestinationPage() {
                   <p className="text-snow/90 text-sm leading-snug">{destination.access}</p>
                 </div>
               </li>
-              <li className="flex items-start gap-3">
-                <div>
-                  <p className="text-snow/55 text-[11px] uppercase tracking-[0.15em] font-semibold">{sec.elevationLabel}</p>
-                  <p className="text-snow/90 text-sm leading-snug">{destination.elevation}</p>
-                </div>
-              </li>
+              {destination.elevation && (
+                <li className="flex items-start gap-3">
+                  <div>
+                    <p className="text-snow/55 text-[11px] uppercase tracking-[0.15em] font-semibold">{sec.elevationLabel}</p>
+                    <p className="text-snow/90 text-sm leading-snug">{destination.elevation}</p>
+                  </div>
+                </li>
+              )}
               <li className="flex items-start gap-3">
                 <div>
                   <p className="text-snow/55 text-[11px] uppercase tracking-[0.15em] font-semibold">{sec.bestForLabel}</p>

@@ -89,9 +89,9 @@ export default function DestinationPicks({ slug, place }: { slug: string; place:
                 <p className="font-body font-bold text-deep-night text-[15px] leading-snug group-hover:text-vibe-pink transition-colors">
                   {p.shown}
                 </p>
-                <p className="text-deep-night/60 text-xs mt-1.5">
-                  {p.place}
-                  {p.duration ? ` · ${kesto(p.duration, lang)}` : ''}
+                <p className="mt-1.5 flex flex-wrap gap-x-3 text-[14px] text-[#475569]">
+                  <span>{p.place}</span>{' '}
+                  {p.duration ? <span>{kesto(p.duration, lang)}</span> : null}
                 </p>
                 <span className="mt-auto pt-4 inline-flex self-start items-center gap-1.5 text-vibe-pink text-sm font-semibold">
                   {c.cta} <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />

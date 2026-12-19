@@ -374,7 +374,7 @@ export default function FishingPage() {
                           className="inline-flex items-center gap-1.5 text-vibe-pink hover:text-pink-300 text-sm font-semibold"
                         >
                           <MapPin className="w-3.5 h-3.5" />
-                          {compareHotels} · {meta.ss}
+                          {compareHotels}, {meta.ss}
                         </AffiliateCTA>
                       </div>
                     </div>
