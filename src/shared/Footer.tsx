@@ -1491,7 +1491,7 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
   // data-fv: footer build version. Bump when a footer fix must bypass a stale
   // Cloudflare edge-cached chunk that rebuilt to the same hashed name.
   return (
-    <footer data-fv="20261218b">
+    <footer data-fv="20261219a">
 
       {/* ═══ BAND A: BLUE, Network badge, Logo + socials, full site network ═══ */}
       <div style={{ background: BLUE }}>
@@ -1625,7 +1625,7 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
                            kaksirivinen 4 px laatikkonsa yläreunasta: palstojen ensimmäiset rivit olivat tabletilla ja
                            puhelimella 9 px eri tasolla ja rivivälit vaihtelivat (mitattu 820 ja 375 px). Nyt teksti alkaa
                            aina 12 px laatikon yläreunasta ja tekstien väli on sama; kosketuskorkeus yhä vähintään 44 px. */
-                        className="text-[15px] font-medium leading-snug transition-colors duration-200 inline-flex items-start py-3 min-h-[44px] min-w-[44px] lg:inline lg:py-0 lg:min-h-0 lg:min-w-0"
+                        className="text-[15px] md:text-[14px] lg:text-[15px] hyphens-auto font-medium leading-snug transition-colors duration-200 inline-flex items-start py-3 min-h-[44px] min-w-[44px] lg:inline lg:py-0 lg:min-h-0 lg:min-w-0"
                         style={{ color: 'rgba(248,250,252,0.92)' }}
                         onMouseEnter={e => ((e.currentTarget as HTMLElement).style.color = '#EC4899')}
                         onMouseLeave={e => ((e.currentTarget as HTMLElement).style.color = 'rgba(248,250,252,0.92)')}
@@ -1913,7 +1913,7 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
                        locale label ("Tietoa") gave a 42px-wide hit box even
                        though the height was already 44. Same trap as the
                        ecosystem links above. */
-                    className="transition-colors duration-200 inline-flex items-center min-h-[44px] min-w-[44px] lg:min-w-0 justify-start sm:justify-center px-1"
+                    className="transition-colors duration-200 inline-flex items-center min-h-[44px] min-w-[44px] lg:min-w-0 justify-start sm:justify-center sm:px-1"
                     style={{ color: BLUE }}
                     onMouseEnter={e => ((e.currentTarget as HTMLElement).style.color = '#EC4899')}
                     onMouseLeave={e => ((e.currentTarget as HTMLElement).style.color = BLUE)}
@@ -1929,7 +1929,7 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
                   data-umami-event="advertise_here"
                   data-umami-event-surface="footer"
                   onClick={() => fireAdvertiseHereClick(siteSlug, 'footer')}
-                  className="transition-colors duration-200 inline-flex items-center min-h-[44px] min-w-[44px] lg:min-w-0 justify-start sm:justify-center px-1"
+                  className="transition-colors duration-200 inline-flex items-center min-h-[44px] min-w-[44px] lg:min-w-0 justify-start sm:justify-center sm:px-1"
                   style={{ color: BLUE }}
                 >
                   {ADVERTISE_HERE[normalizeAdLocale(lang)]}
@@ -1945,7 +1945,7 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
                   <button
                     type="button"
                     onClick={() => setContactKind('general')}
-                    className="transition-colors duration-200 inline-flex items-center min-h-[44px] min-w-[44px] lg:min-w-0 justify-start sm:justify-center px-1 bg-transparent border-0 cursor-pointer text-[15px] font-normal"
+                    className="transition-colors duration-200 inline-flex items-center min-h-[44px] min-w-[44px] lg:min-w-0 justify-start sm:justify-center sm:px-1 bg-transparent border-0 cursor-pointer text-[15px] font-normal"
                     style={{ color: BLUE }}
                     onMouseEnter={e => ((e.currentTarget as HTMLElement).style.color = '#EC4899')}
                     onMouseLeave={e => ((e.currentTarget as HTMLElement).style.color = BLUE)}
@@ -1953,13 +1953,6 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
                     {d.legal.contact}
                   </button>
                 )}
-              </div>
-              <div className="flex flex-col sm:flex-row items-center gap-0.5 sm:gap-3">
-                <p style={{ color: BLUE }}>
-                  {/* Some dicts ship the symbol in the string (spoke copy.ts, footerDict.ts),
-                      others don't (hub i18n JSON, hoteldeals, visit). Strip it, then emit one. */}
-                  &copy; {d.copyright.replace('{{year}}', String(new Date().getFullYear())).replace(/^\s*©\s*/, '')}
-                </p>
                 {/* Sama peruste kuin ekosysteemiruudukossa: yrityspaketit.fi on Vesan
                     oma toinen yritys, ja noreferrer estaa sita nakemasta etta liikenne
                     tulee LV-verkostosta. `sponsored` sailyy — se on maksettu/vastavuoroinen
@@ -1968,13 +1961,20 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
                   href={websiteByHref}
                   target="_blank"
                   rel="noopener sponsored"
-                  className="transition-colors duration-200 inline-flex items-center min-h-[44px] min-w-[44px] lg:min-w-0 justify-center"
+                  className="transition-colors duration-200 inline-flex items-center min-h-[44px] min-w-[44px] lg:min-w-0 justify-start sm:justify-center sm:px-1"
                   style={{ color: BLUE }}
                   onMouseEnter={e => ((e.currentTarget as HTMLElement).style.color = '#EC4899')}
                   onMouseLeave={e => ((e.currentTarget as HTMLElement).style.color = BLUE)}
                 >
                   {d.websiteBy}
                 </a>
+              </div>
+              <div className="flex flex-col sm:flex-row items-center gap-0.5 sm:gap-3">
+                <p style={{ color: BLUE }}>
+                  {/* Some dicts ship the symbol in the string (spoke copy.ts, footerDict.ts),
+                      others don't (hub i18n JSON, hoteldeals, visit). Strip it, then emit one. */}
+                  &copy; {d.copyright.replace('{{year}}', String(new Date().getFullYear())).replace(/^\s*©\s*/, '')}
+                </p>
               </div>
             </div>
           </div>
