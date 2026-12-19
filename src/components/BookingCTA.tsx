@@ -1,5 +1,4 @@
 import { useEffect, useState, type ReactNode } from 'react';
-import { Users, BedDouble } from 'lucide-react';
 import AffiliateCTA from './AffiliateCTA';
 import Kuvalaatta, { LAATTA } from './Kuvalaatta';
 import { useLang, type Lang } from '../i18n/useLang';
@@ -64,7 +63,7 @@ const TRIP: Record<Lang, TripCopy> = {
     heading: 'Retket valittu? Seuraavaksi majoitus ja auto',
     blurb: 'Retkien lisäksi tarvitset Lapissa kaksi asiaa: paikan, jossa nukut, ja kulkuneuvon safarin lähtöpaikalle.',
     cabinsFrom: (d) => `Mökit Lomarenkaalta, tiedot päivitetty ${d}`,
-    sleeps: 'nukkuu', bedrooms: 'makuuhuonetta', pickup: 'Auton nouto lentokentältä',
+    sleeps: 'Henkilöitä', bedrooms: 'Makuuhuoneita', pickup: 'Auton nouto lentokentältä',
     car: {
       suv: { title: 'Neliveto / SUV', desc: 'Tunturitiet ja safarien lähtöpaikat kylän ulkopuolella' },
       wagon: { title: 'Farmari', desc: 'Talvivaatteet, sukset ja matkalaukut mahtuvat kyytiin' },
@@ -76,7 +75,7 @@ const TRIP: Record<Lang, TripCopy> = {
     heading: 'Picked your tours? Next, a bed and a car',
     blurb: 'Alongside the tours, you’ll need two things in Lapland: somewhere to sleep and a way to get to the safari meeting point.',
     cabinsFrom: (d) => `Cabins from Lomarengas, details updated ${d}`,
-    sleeps: 'sleeps', bedrooms: 'bedrooms', pickup: 'Pick up your car at the airport',
+    sleeps: 'Guests', bedrooms: 'Bedrooms', pickup: 'Pick up your car at the airport',
     car: {
       suv: { title: '4×4 / SUV', desc: 'Fell roads and safari meeting points outside the village' },
       wagon: { title: 'Estate', desc: 'Winter gear, skis and suitcases all fit in' },
@@ -88,7 +87,7 @@ const TRIP: Record<Lang, TripCopy> = {
     heading: 'Klart med turerna? Dags för boende och bil',
     blurb: 'Förutom turerna behöver du två saker på din Lapplandsresa: någonstans att sova och ett sätt att ta dig till safarins samlingsplats.',
     cabinsFrom: (d) => `Stugor från Lomarengas, uppgifter uppdaterade ${d}`,
-    sleeps: 'sover', bedrooms: 'sovrum', pickup: 'Hämta bilen på flygplatsen',
+    sleeps: 'Gäster', bedrooms: 'Sovrum', pickup: 'Hämta bilen på flygplatsen',
     car: {
       suv: { title: 'Fyrhjulsdrift / SUV', desc: 'Fjällvägar och safariernas samlingsplatser utanför byn' },
       wagon: { title: 'Kombi', desc: 'Vinterkläder, skidor och resväskor får plats' },
@@ -100,7 +99,7 @@ const TRIP: Record<Lang, TripCopy> = {
     heading: 'Touren ausgewählt? Jetzt noch Unterkunft und Auto',
     blurb: 'Neben den Touren brauchen Sie auf Ihrer Lapplandreise noch zwei Dinge: eine Unterkunft und ein Fahrzeug, um zum Treffpunkt der Safari zu kommen.',
     cabinsFrom: (d) => `Hütten von Lomarengas, Angaben aktualisiert am ${d}`,
-    sleeps: 'Schlafplätze', bedrooms: 'Schlafzimmer', pickup: 'Auto am Flughafen abholen',
+    sleeps: 'Gäste', bedrooms: 'Schlafzimmer', pickup: 'Auto am Flughafen abholen',
     car: {
       suv: { title: 'Allrad / SUV', desc: 'Fjällstraßen und Safari-Treffpunkte außerhalb des Dorfes' },
       wagon: { title: 'Kombi', desc: 'Winterkleidung, Ski und Koffer passen hinein' },
@@ -112,7 +111,7 @@ const TRIP: Record<Lang, TripCopy> = {
     heading: 'Tochten gekozen? Nu nog een bed en een auto',
     blurb: 'Naast de tochten heeft u voor uw reis naar Lapland nog twee dingen nodig: een plek om te slapen en vervoer naar het vertrekpunt van de safari.',
     cabinsFrom: (d) => `Hutten van Lomarengas, gegevens bijgewerkt op ${d}`,
-    sleeps: 'slaapt', bedrooms: 'slaapkamers', pickup: 'Auto ophalen op de luchthaven',
+    sleeps: 'Gasten', bedrooms: 'Slaapkamers', pickup: 'Auto ophalen op de luchthaven',
     car: {
       suv: { title: '4×4 / SUV', desc: 'Fjällwegen en vertrekpunten van safari’s buiten het dorp' },
       wagon: { title: 'Stationwagen', desc: 'Winterkleding, ski’s en koffers passen erin' },
@@ -124,7 +123,7 @@ const TRIP: Record<Lang, TripCopy> = {
     heading: 'Excursions choisies ? Place à l’hébergement et à la voiture',
     blurb: 'En plus des excursions, un voyage en Laponie demande deux choses : un endroit où dormir et un moyen de rejoindre le point de départ du safari.',
     cabinsFrom: (d) => `Chalets proposés par Lomarengas, informations mises à jour le ${d}`,
-    sleeps: 'couche', bedrooms: 'chambres', pickup: 'Retrait à l’aéroport',
+    sleeps: 'Voyageurs', bedrooms: 'Chambres', pickup: 'Retrait à l’aéroport',
     car: {
       suv: { title: '4×4 / SUV', desc: 'Routes de fjäll et points de départ des safaris hors du village' },
       wagon: { title: 'Break', desc: 'Vêtements d’hiver, skis et valises tiennent dans le coffre' },
@@ -136,7 +135,7 @@ const TRIP: Record<Lang, TripCopy> = {
     heading: 'Escursioni scelte? Ora alloggio e auto',
     blurb: 'Oltre alle escursioni, un viaggio in Lapponia richiede due cose: un posto dove dormire e un modo per raggiungere il punto di ritrovo del safari.',
     cabinsFrom: (d) => `Baite di Lomarengas, dati aggiornati il ${d}`,
-    sleeps: 'posti letto', bedrooms: 'camere', pickup: 'Ritiro in aeroporto',
+    sleeps: 'Ospiti', bedrooms: 'Camere', pickup: 'Ritiro in aeroporto',
     car: {
       suv: { title: '4×4 / SUV', desc: 'Strade di fjäll e punti di ritrovo dei safari fuori dal villaggio' },
       wagon: { title: 'Station wagon', desc: 'C’è posto per abbigliamento invernale, sci e valigie' },
@@ -148,7 +147,7 @@ const TRIP: Record<Lang, TripCopy> = {
     heading: '¿Excursiones elegidas? Ahora, alojamiento y coche',
     blurb: 'Además de las excursiones, un viaje a Laponia requiere dos cosas: un lugar donde dormir y una forma de llegar al punto de encuentro del safari.',
     cabinsFrom: (d) => `Cabañas de Lomarengas, datos actualizados el ${d}`,
-    sleeps: 'duerme', bedrooms: 'dormitorios', pickup: 'Recogida en el aeropuerto',
+    sleeps: 'Huéspedes', bedrooms: 'Dormitorios', pickup: 'Recogida en el aeropuerto',
     car: {
       suv: { title: '4×4 / SUV', desc: 'Carreteras de montaña y puntos de encuentro de safaris fuera del pueblo' },
       wagon: { title: 'Familiar', desc: 'Caben la ropa de invierno, los esquís y las maletas' },
@@ -160,7 +159,7 @@ const TRIP: Record<Lang, TripCopy> = {
     heading: 'Passeios escolhidos? Agora, hospedagem e carro',
     blurb: 'Além dos passeios, uma viagem à Lapônia precisa de duas coisas: um lugar para dormir e um jeito de chegar ao ponto de encontro do safári.',
     cabinsFrom: (d) => `Cabanas da Lomarengas, dados atualizados em ${d}`,
-    sleeps: 'acomoda', bedrooms: 'quartos', pickup: 'Retirada no aeroporto',
+    sleeps: 'Hóspedes', bedrooms: 'Quartos', pickup: 'Retirada no aeroporto',
     car: {
       suv: { title: '4×4 / SUV', desc: 'Estradas de montanha e pontos de encontro de safáris fora da vila' },
       wagon: { title: 'Perua', desc: 'Roupas de inverno, esquis e malas cabem no porta-malas' },
@@ -184,7 +183,7 @@ const TRIP: Record<Lang, TripCopy> = {
     heading: '투어를 골랐다면, 이제 숙소와 차량',
     blurb: '라플란드 여행에는 투어 말고도 두 가지가 필요합니다. 묵을 곳, 그리고 사파리 집합 장소까지 갈 교통편입니다.',
     cabinsFrom: (d) => `Lomarengas 제공 오두막, 정보는 ${d} 기준`,
-    sleeps: '숙박', bedrooms: '침실', pickup: '공항에서 차량 인수',
+    sleeps: '인원', bedrooms: '침실', pickup: '공항에서 차량 인수',
     car: {
       suv: { title: '4륜 / SUV', desc: '산길, 마을 밖 사파리 집합 장소까지' },
       wagon: { title: '왜건', desc: '겨울옷, 스키, 여행 가방까지 실을 수 있음' },
@@ -196,7 +195,7 @@ const TRIP: Record<Lang, TripCopy> = {
     heading: '选好行程了？接下来是住宿和租车',
     blurb: '除了行程，拉普兰之旅还需要两样东西：住的地方，以及前往活动集合点的交通方式。',
     cabinsFrom: (d) => `Lomarengas 小屋，信息更新于 ${d}`,
-    sleeps: '可住', bedrooms: '间卧室', pickup: '机场取车',
+    sleeps: '可住人数', bedrooms: '卧室', pickup: '机场取车',
     car: {
       suv: { title: '四驱 / SUV', desc: '山路和村外的活动集合点' },
       wagon: { title: '旅行车', desc: '冬装、滑雪板和行李箱都装得下' },
@@ -314,16 +313,8 @@ export default function BookingCTA({
                         <Kuvalaatta rivi oma kuva={cab.img} alt={`${name}, ${cab.place}`} nimi={<span translate="no">{name}</span>}>
                           <p className="text-[15px] leading-snug" translate="no">{cab.place}</p>
                           <p className="mt-1 flex flex-wrap gap-x-3.5 text-[15px] leading-snug">
-                            {cab.p ? (
-                              <span className="inline-flex items-center gap-1.5" aria-label={`${t.sleeps} ${cab.p}${cab.pe ? `+${cab.pe}` : ''}`}>
-                                <Users className="h-4 w-4 text-[#002F6C]" aria-hidden="true" /> {cab.p}{cab.pe ? `+${cab.pe}` : ''}
-                              </span>
-                            ) : null}
-                            {cab.br ? (
-                              <span className="inline-flex items-center gap-1.5" aria-label={`${cab.br} ${t.bedrooms}`}>
-                                <BedDouble className="h-4 w-4 text-[#002F6C]" aria-hidden="true" /> {cab.br}
-                              </span>
-                            ) : null}
+                            {cab.p ? <span>{t.sleeps} <b className="font-bold">{cab.p}{cab.pe ? `+${cab.pe}` : ''}</b></span> : null}{' '}
+                            {cab.br ? <span>{t.bedrooms} <b className="font-bold">{cab.br}</b></span> : null}
                           </p>
                         </Kuvalaatta>
                       </AffiliateCTA>
