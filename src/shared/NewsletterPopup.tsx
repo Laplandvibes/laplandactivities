@@ -814,7 +814,10 @@ export default function NewsletterPopup({
     const onScroll = () => {
       if (odottaaRuutua) { trigger(); return; }
       if (scrollPercent <= 0) return;
-      const total = document.documentElement.scrollHeight - window.innerHeight;
+      // Kutsu lasketaan sisällöstä eikä alatunnisteesta: puhelimella alatunniste on 3–4 ruutua, joten 75 % koko sivusta tuli vasta
+      // sivun oman uutiskirjeosion kohdalla ja kutsu ei näkynyt koskaan. Ikkuna (laplandwork) laukeaa kuten ennen.
+      const ala = presentation === 'window' ? null : document.querySelector('footer[data-fv]');
+      const total = (ala ? ala.getBoundingClientRect().top + window.scrollY : document.documentElement.scrollHeight) - window.innerHeight;
       if (total <= 0) return;
       const pct = (window.scrollY / total) * 100;
       if (pct >= scrollPercent) trigger();
