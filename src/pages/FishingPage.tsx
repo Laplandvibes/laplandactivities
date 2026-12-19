@@ -290,7 +290,7 @@ export default function FishingPage() {
                 <div className="p-5 flex flex-row items-start gap-3">
                   <span>
                     <span className="block font-heading text-2xl text-deep-night tracking-wide leading-none group-hover:text-vibe-pink transition-colors">{t.title}</span>
-                    <span className="block text-deep-night/70 text-sm leading-relaxed mt-1.5">{t.sub}</span>
+                    <span className="block text-[#334155] text-base leading-normal mt-1.5">{t.sub}</span>
                   </span>
                 </div>
               </a>
@@ -352,7 +352,7 @@ export default function FishingPage() {
                     <div className="relative h-48 overflow-hidden">
                       <img src={img} {...respImg(img, 'card')} alt={card.name} loading="lazy" decoding="async" width="1600" height="900" className="absolute inset-0 w-full h-full object-cover" style={{ objectPosition: focalFor(img) }} />
                       {/* Ei tummennusta: tilamerkillä ja kuitilla on oma pohja (17.10.2026). */}
-                      <span className={`absolute left-4 top-3 inline-flex items-center rounded-full border px-3 py-1 text-[11px] font-semibold tracking-wide uppercase backdrop-blur-sm ${badgeColor}`}>
+                      <span className={`absolute left-4 top-3 inline-flex items-center rounded-full border px-3 py-1 text-[13.5px] font-semibold backdrop-blur-sm ${badgeColor}`}>
                         {card.badge}
                       </span>
                       <PhotoCredit src={img} />
@@ -360,8 +360,8 @@ export default function FishingPage() {
                     <div className="p-6 flex flex-col flex-1">
                       <h3 className="font-heading text-2xl text-snow tracking-wide mb-2">{card.name}</h3>
                       <Clamp text={card.body} more={c.readMore} lang={lang} className="text-snow/75 text-sm leading-relaxed" />
-                      <p className="mt-4 rounded-xl bg-vibe-pink/10 border border-vibe-pink/20 px-3.5 py-2.5 text-snow/85 text-xs leading-relaxed flex items-start gap-2 text-left">
-                        <Fish className="w-3.5 h-3.5 text-vibe-pink shrink-0 mt-0.5" aria-hidden="true" />
+                      <p className="mt-4 rounded-xl bg-[#F3F7FC] border border-[#9DB4D2] px-3.5 py-3 text-[#0F172A] text-[15px] leading-normal flex items-start gap-2.5 text-left">
+                        <Fish className="w-4 h-4 text-[#002F6C] shrink-0 mt-1" aria-hidden="true" />
                         <span>{card.crNote}</span>
                       </p>
                       <div className="mt-auto pt-5 flex flex-col gap-2.5">
