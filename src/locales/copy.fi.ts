@@ -504,8 +504,7 @@ const fi: SectionCopy = {
       ],
       levi: [
         { tip: 'Hullu Poro on Lapin äänekkäin après-ski. Käy perjantaina.', icon: '🍺' },
-        { tip: 'Bearhill Husky myydään loppuun viikkoja etukäteen huippuviikkoina.', icon: '🐕' },
-        { tip: 'Yölaskettelu revontulien alla on vain Levin juttu, joulu- ja tammikuussa.', icon: '⛷️' },
+        { tip: 'Suurin osa Levin rinteistä on valaistu, joten laskea voi aamusta iltaan myös keskitalven pimeässä.', icon: '⛷️' },
       ],
       yllas: [
         { tip: 'Ylläksellä on yhdet Suomen pimeimmistä ja kirkkaimmista revontulitaivaista.', icon: '✨' },

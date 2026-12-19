@@ -424,8 +424,7 @@ const fr: SectionCopy = {
       ],
       levi: [
         { tip: 'Hullu Poro est l\'après-ski le plus animé de Laponie, allez-y un vendredi.', icon: '🍺' },
-        { tip: 'Bearhill Husky est complet plusieurs semaines à l\'avance en haute saison.', icon: '🐕' },
-        { tip: 'Le ski nocturne sous les aurores est unique à Levi, uniquement en déc./janv.', icon: '⛷️' },
+        { tip: 'La plupart des pistes de Levi sont éclairées, vous pouvez donc skier du matin au soir même au plus sombre de l\'hiver.', icon: '⛷️' },
       ],
       yllas: [
         { tip: 'Ylläs offre parmi les ciels d\'aurores les plus sombres et dégagés de Finlande.', icon: '✨' },

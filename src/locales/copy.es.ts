@@ -485,8 +485,7 @@ const es: SectionCopy = {
       ],
       levi: [
         { tip: 'El Hullu Poro es el après-ski más animado de Laponia, vaya un viernes.', icon: '🍺' },
-        { tip: 'Bearhill Husky se llena con semanas de antelación en temporada alta.', icon: '🐕' },
-        { tip: 'Esquiar de noche bajo la aurora es exclusivo de Levi, solo en dic/ene.', icon: '⛷️' },
+        { tip: 'La mayoría de las pistas de Levi están iluminadas, así que puede esquiar de la mañana a la noche incluso en pleno invierno, cuando hay poca luz.', icon: '⛷️' },
       ],
       yllas: [
         { tip: 'Ylläs tiene unos de los cielos de aurora más oscuros y despejados de Finlandia.', icon: '✨' },

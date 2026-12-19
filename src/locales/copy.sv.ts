@@ -245,8 +245,7 @@ const sv: SectionCopy = {
       ],
       levi: [
         { tip: 'Hullu Poro är Lapplands mest högljudda après-ski. Gå dit en fredag.', icon: '🍺' },
-        { tip: 'Bearhill Husky blir fullbokat veckor i förväg under högsäsong.', icon: '🐕' },
-        { tip: 'Nattskidåkning under norrsken är unikt för Levi, bara i dec/jan.', icon: '⛷️' },
+        { tip: 'De flesta av Levis backar är belysta, så du kan åka från morgon till kväll även mitt i den mörka vintern.', icon: '⛷️' },
       ],
       yllas: [
         { tip: 'Ylläs har några av Finlands mörkaste och klaraste norrskenshimlar.', icon: '✨' },

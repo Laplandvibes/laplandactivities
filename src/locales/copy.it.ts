@@ -424,8 +424,7 @@ const it: SectionCopy = {
       ],
       levi: [
         { tip: 'Hullu Poro è l\'après-ski più chiassoso della Lapponia, vada di venerdì.', icon: '🍺' },
-        { tip: 'Bearhill Husky si esaurisce settimane prima nelle settimane di punta.', icon: '🐕' },
-        { tip: 'Lo sci notturno sotto l\'aurora esiste solo a Levi, solo dic./gen.', icon: '⛷️' },
+        { tip: 'La maggior parte delle piste di Levi è illuminata, quindi può sciare dalla mattina alla sera anche nel buio del pieno inverno.', icon: '⛷️' },
       ],
       yllas: [
         { tip: 'Ylläs ha alcuni dei cieli aurora più bui e limpidi della Finlandia.', icon: '✨' },

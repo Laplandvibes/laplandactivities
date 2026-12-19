@@ -485,8 +485,7 @@ const zhCN: SectionCopy = {
       ],
       levi: [
         { tip: 'Hullu Poro是拉普兰最热闹的雪后酒吧，周五去最对。', icon: '🍺' },
-        { tip: '旺季时Bearhill Husky提前数周就订满。', icon: '🐕' },
-        { tip: '极光下的夜间滑雪是莱维独有，仅限12至1月。', icon: '⛷️' },
+        { tip: '莱维大部分雪道都有照明，即使在日照很短的隆冬，也能从早滑到晚。', icon: '⛷️' },
       ],
       yllas: [
         { tip: '于拉斯拥有芬兰数一数二黑暗清澈的极光夜空。', icon: '✨' },

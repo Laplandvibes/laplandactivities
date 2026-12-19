@@ -485,8 +485,7 @@ const de: SectionCopy = {
       ],
       levi: [
         { tip: 'Hullu Poro ist das lauteste Après-Ski Lapplands, am besten freitags.', icon: '🍺' },
-        { tip: 'Bearhill Husky ist in der Hochsaison Wochen im Voraus ausgebucht.', icon: '🐕' },
-        { tip: 'Nachtskifahren unter Nordlichtern gibt es nur in Levi, und nur im Dezember und Januar.', icon: '⛷️' },
+        { tip: 'Die meisten Pisten in Levi sind beleuchtet, daher können Sie auch im dunklen Hochwinter von morgens bis abends Ski fahren.', icon: '⛷️' },
       ],
       yllas: [
         { tip: 'Ylläs hat einen der dunkelsten, klarsten Nordlicht-Himmel Finnlands.', icon: '✨' },

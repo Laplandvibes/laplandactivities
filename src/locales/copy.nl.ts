@@ -424,8 +424,7 @@ const nl: SectionCopy = {
       ],
       levi: [
         { tip: 'Hullu Poro is de luidruchtigste après-ski van Lapland, ga op een vrijdag.', icon: '🍺' },
-        { tip: 'Bearhill Husky is in piekweken weken van tevoren uitverkocht.', icon: '🐕' },
-        { tip: 'Nachtskiën onder het noorderlicht is typisch Levi, alleen in dec./jan.', icon: '⛷️' },
+        { tip: 'De meeste pistes in Levi zijn verlicht, dus u kunt ook in de donkere wintermaanden van ochtend tot avond skiën.', icon: '⛷️' },
       ],
       yllas: [
         { tip: 'Ylläs heeft een van de donkerste, helderste noorderlichthemels van Finland.', icon: '✨' },

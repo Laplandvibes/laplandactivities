@@ -245,8 +245,7 @@ const en: SectionCopy = {
       ],
       levi: [
         { tip: 'Hullu Poro is the loudest après-ski in Lapland. Go on a Friday.', icon: '🍺' },
-        { tip: 'Bearhill Husky books out weeks ahead in peak weeks.', icon: '🐕' },
-        { tip: 'Night skiing under aurora is a Levi-only thing, Dec/Jan only.', icon: '⛷️' },
+        { tip: 'Most of Levi\'s slopes are lit, so you can ski from morning to evening even in the dark of midwinter.', icon: '⛷️' },
       ],
       yllas: [
         { tip: 'Ylläs has some of the darkest, clearest aurora skies in Finland.', icon: '✨' },
