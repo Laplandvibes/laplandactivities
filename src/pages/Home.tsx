@@ -359,7 +359,7 @@ export default function Home() {
                 </div>
                 {/* lg+: pb-5 (20 px), koska kuvakuitti ulottuu laatan alareunasta 17 px:iin. */}
                 <div className="lg:lv-night flex-1 px-3 py-2.5 sm:p-3 lg:absolute lg:bottom-0 lg:left-0 lg:right-0 lg:pb-5">
-                  <h3 className="font-heading text-base sm:text-lg text-snow tracking-wide leading-tight group-hover:text-vibe-pink transition-colors">{dest.name}</h3>
+                  <h3 className="font-body text-base sm:text-[17px] font-bold text-snow leading-tight group-hover:text-vibe-pink transition-colors">{dest.name}</h3>
                   <p className="max-sm:hidden text-snow/80 text-xs leading-snug mt-0.5 line-clamp-2 lg:line-clamp-1 lg:text-[13px]">{dest.tagline}</p>
                 </div>
               </Link>
@@ -441,7 +441,7 @@ export default function Home() {
                 className="group rounded-2xl border border-white/10 bg-white/[0.03] open:bg-white/[0.05] transition-colors"
               >
                 <summary className="flex items-center justify-between gap-4 cursor-pointer list-none px-4 py-3.5 sm:p-6">
-                  <span className="font-heading text-[17px] leading-snug sm:text-2xl text-snow tracking-wide">{item.q}</span>
+                  <span className="font-body text-[17px] font-bold leading-snug sm:text-xl text-snow">{item.q}</span>
                   <ArrowRight className="w-5 h-5 text-vibe-pink shrink-0 transition-transform duration-200 group-open:rotate-90" aria-hidden="true" />
                 </summary>
                 <div className="px-5 sm:px-6 pb-5 sm:pb-6 -mt-1">

@@ -269,7 +269,7 @@ export default function GygPicks() {
                 {p.place}
               </p>
 
-              <h3 className="mt-0.5 sm:mt-2 sm:flex-1 text-[17px] font-bold sm:text-xl leading-snug text-snow">{p.title}</h3>
+              <h3 className="mt-0.5 sm:mt-2 sm:flex-1 font-body text-[17px] font-bold sm:text-lg leading-snug text-snow">{p.title}</h3>
 
               {/* Only when a real length exists — one source row carried a sales
                   badge in this field, and a badge is not a duration. */}
