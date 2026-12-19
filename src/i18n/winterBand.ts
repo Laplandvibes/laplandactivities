@@ -24,7 +24,7 @@ export type WinterBandCopy = {
 
 export const WINTER_BAND: Record<Lang, WinterBandCopy> = {
   en: {
-    eyebrow: 'Winter season: booking now',
+    eyebrow: 'Winter season, booking now',
     h2: 'Lapland in winter is the real thing.',
     lead: 'Snow settles in November and the polar night brings the strongest aurora. Husky and snowmobile safaris, reindeer sleighs and smoke saunas run all season. The Christmas and February–March peaks book out first.',
     bookCta: 'Browse tours',
@@ -41,7 +41,7 @@ export const WINTER_BAND: Record<Lang, WinterBandCopy> = {
     gygEyebrow: 'Bookable now · Free cancellation',
   },
   fi: {
-    eyebrow: 'Talvikausi: varattavissa nyt',
+    eyebrow: 'Talvikausi, varattavissa nyt',
     h2: 'Lappi on talvella taianomaisimmillaan.',
     lead: 'Lumi asettuu marraskuussa ja kaamos tuo voimakkaimmat revontulet. Husky- ja moottorikelkkasafarit, porokyydit ja savusaunat pyörivät koko kauden. Joulun ja helmi–maaliskuun huiput varataan ensimmäisinä.',
     bookCta: 'Selaa retkiä',
@@ -58,7 +58,7 @@ export const WINTER_BAND: Record<Lang, WinterBandCopy> = {
     gygEyebrow: 'Varattavissa nyt · Ilmainen peruutus',
   },
   de: {
-    eyebrow: 'Wintersaison: jetzt buchbar',
+    eyebrow: 'Wintersaison, jetzt buchbar',
     h2: 'Lappland im Winter ist das Echte.',
     lead: 'Im November fällt der Schnee, und die Polarnacht bringt die stärksten Polarlichter. Husky- und Schneemobil-Safaris, Rentierschlitten und Rauchsaunen laufen die ganze Saison. Die Hochzeiten um Weihnachten und im Februar/März sind zuerst ausgebucht.',
     bookCta: 'Touren ansehen',
@@ -75,7 +75,7 @@ export const WINTER_BAND: Record<Lang, WinterBandCopy> = {
     gygEyebrow: 'Jetzt buchbar · Kostenlose Stornierung',
   },
   ja: {
-    eyebrow: '冬シーズン：予約受付中',
+    eyebrow: '冬シーズン、予約受付中',
     h2: '冬のラップランドこそ本物。',
     lead: '11月に雪が積もり、極夜が最も強いオーロラをもたらします。ハスキーやスノーモービルのサファリ、トナカイそり、スモークサウナはシーズン中ずっと楽しめます。クリスマスと2〜3月の繁忙期から先に埋まります。',
     bookCta: 'ツアーを見る',
@@ -92,7 +92,7 @@ export const WINTER_BAND: Record<Lang, WinterBandCopy> = {
     gygEyebrow: '予約受付中 · 無料キャンセル',
   },
   es: {
-    eyebrow: 'Temporada de invierno: reserva ahora',
+    eyebrow: 'Temporada de invierno, reserva ahora',
     h2: 'La Laponia de invierno es lo auténtico.',
     lead: 'La nieve llega en noviembre y la noche polar trae las auroras más intensas. Los safaris en husky y moto de nieve, los trineos de renos y las saunas de humo funcionan toda la temporada: la Navidad y el pico de febrero-marzo se agotan primero.',
     bookCta: 'Ver tours',
@@ -109,7 +109,7 @@ export const WINTER_BAND: Record<Lang, WinterBandCopy> = {
     gygEyebrow: 'Reservable ahora · Cancelación gratis',
   },
   'pt-BR': {
-    eyebrow: 'Temporada de inverno: reserve agora',
+    eyebrow: 'Temporada de inverno, reserve agora',
     h2: 'A Lapônia no inverno é a coisa de verdade.',
     lead: 'A neve chega em novembro e a noite polar traz as auroras mais fortes. Safáris de husky e moto de neve, trenós de renas e saunas de fumaça funcionam a temporada toda. O Natal e o pico de fevereiro-março esgotam primeiro.',
     bookCta: 'Ver tours',
@@ -126,7 +126,7 @@ export const WINTER_BAND: Record<Lang, WinterBandCopy> = {
     gygEyebrow: 'Reservável agora · Cancelamento grátis',
   },
   'zh-CN': {
-    eyebrow: '冬季：现在预订',
+    eyebrow: '冬季，现在预订',
     h2: '冬天的拉普兰才是真正的拉普兰。',
     lead: '11月开始积雪，极夜带来最强的极光。哈士奇与雪地摩托之旅、驯鹿雪橇和烟熏桑拿整个冬季运营，圣诞节和2至3月的旺季最先订满。',
     bookCta: '浏览行程',
@@ -143,7 +143,7 @@ export const WINTER_BAND: Record<Lang, WinterBandCopy> = {
     gygEyebrow: '现可预订 · 免费取消',
   },
   ko: {
-    eyebrow: '겨울 시즌: 지금 예약',
+    eyebrow: '겨울 시즌, 지금 예약',
     h2: '겨울의 라플란드가 진짜입니다.',
     lead: '11월에 눈이 쌓이고 극야가 가장 강한 오로라를 선사합니다. 허스키와 스노모빌 사파리, 순록 썰매, 스모크 사우나가 시즌 내내 운영되며, 크리스마스와 2~3월 성수기가 가장 먼저 마감됩니다.',
     bookCta: '투어 둘러보기',
@@ -160,7 +160,7 @@ export const WINTER_BAND: Record<Lang, WinterBandCopy> = {
     gygEyebrow: '지금 예약 가능 · 무료 취소',
   },
   fr: {
-    eyebrow: "Saison d'hiver : réservez maintenant",
+    eyebrow: "Saison d'hiver, réservez maintenant",
     h2: "La Laponie en hiver, c'est l'essentiel.",
     lead: "La neige s'installe en novembre et la nuit polaire offre les aurores les plus intenses. Safaris en traîneau de huskies et en motoneige, traîneaux de rennes et saunas à fumée fonctionnent toute la saison. Noël et le pic de février-mars partent en premier.",
     bookCta: 'Voir les tours',
@@ -177,7 +177,7 @@ export const WINTER_BAND: Record<Lang, WinterBandCopy> = {
     gygEyebrow: 'Réservable maintenant · Annulation gratuite',
   },
   it: {
-    eyebrow: 'Stagione invernale: prenota ora',
+    eyebrow: 'Stagione invernale, prenota ora',
     h2: "La Lapponia d'inverno è quella vera.",
     lead: "La neve arriva a novembre e la notte polare porta le aurore più intense. Safari in husky e motoslitta, slitte trainate da renne e saune a fumo sono attivi tutta la stagione: Natale e il picco di febbraio-marzo si esauriscono per primi.",
     bookCta: 'Sfoglia i tour',
@@ -194,7 +194,7 @@ export const WINTER_BAND: Record<Lang, WinterBandCopy> = {
     gygEyebrow: 'Prenotabile ora · Cancellazione gratuita',
   },
   nl: {
-    eyebrow: 'Winterseizoen: nu boeken',
+    eyebrow: 'Winterseizoen, nu boeken',
     h2: 'Lapland in de winter is het echte werk.',
     lead: 'In november valt de sneeuw en de poolnacht brengt het sterkste noorderlicht. Husky- en sneeuwscootersafari\'s, rendiersleeën en rooksauna\'s draaien het hele seizoen. Kerst en de piek van februari-maart zijn het eerst vol.',
     bookCta: 'Bekijk tours',
@@ -211,7 +211,7 @@ export const WINTER_BAND: Record<Lang, WinterBandCopy> = {
     gygEyebrow: 'Nu boekbaar · Gratis annulering',
   },
   sv: {
-    eyebrow: 'Vintersäsong: bokningsbart nu',
+    eyebrow: 'Vintersäsong, bokningsbart nu',
     h2: 'Lappland på vintern är den äkta varan.',
     lead: 'Snön lägger sig i november och polarnatten ger det starkaste norrskenet. Hundspann- och snöskotersafarier, renslädar och rökbastur går hela säsongen. Julen och februari–mars-toppen bokas upp först.',
     bookCta: 'Utforska turer',
