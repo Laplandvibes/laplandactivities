@@ -350,17 +350,15 @@ export default function Home() {
                 // 18.10.2026 (Vesa: "ihan päin vittua tekstit kohdennettu"): alle lg kuva ylhäällä puhtaana ja teksti
                 // sen alla vasemmalla. Ennen nimi, katkeava kuvaus ja kuvateksti oli ahdettu 176 px:n laatan alareunaan,
                 // ja pitkä nimi ("Tornio, Haaparanta ja Kemi") nosti tekstin eri korkeudelle kuin naapurissa.
-                className={`group relative flex flex-col rounded-xl overflow-hidden bg-white/[0.04] border border-white/10 hover:border-vibe-pink/30 transition-all lg:block lg:h-52 lg:bg-transparent ${i < 2 ? 'sm:!hidden' : ''}`}
+                className={`${LAATTA} flex-col ${i < 2 ? 'sm:!hidden' : ''}`}
               >
-                <div className="relative h-[72px] sm:h-32 overflow-hidden lg:absolute lg:inset-0 lg:h-auto">
+                <div className="relative h-[72px] shrink-0 overflow-hidden bg-[#DCE4EE] sm:h-32 lg:h-40">
                   <img src={imageForDestination(dest.slug)} {...respImg(imageForDestination(dest.slug), 'card')} alt={dest.name} className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" style={{ objectPosition: focalFor(imageForDestination(dest.slug)) }} loading="lazy"  decoding="async" width="800" height="600"/>
-                  <div className="hidden lg:block absolute inset-0 bg-gradient-to-t from-deep-night/95 via-deep-night/55 via-30% to-transparent to-60%" />
                   <PhotoCredit src={imageForDestination(dest.slug)} />
                 </div>
-                {/* lg+: pb-5 (20 px), koska kuvakuitti ulottuu laatan alareunasta 17 px:iin. */}
-                <div className="lg:lv-night flex-1 px-3 py-2.5 sm:p-3 lg:absolute lg:bottom-0 lg:left-0 lg:right-0 lg:pb-5">
-                  <h3 className="font-body text-base sm:text-[17px] font-bold text-snow leading-tight group-hover:text-vibe-pink transition-colors">{dest.name}</h3>
-                  <p className="max-sm:hidden text-snow/80 text-[0.875rem] leading-snug mt-0.5 line-clamp-2 lg:line-clamp-1">{dest.tagline}</p>
+                <div className="flex-1 px-3 py-2.5 sm:p-3 lg:p-4">
+                  <h3 className="font-body text-base sm:text-[17px] font-bold text-[#0F172A] leading-tight group-hover:text-vibe-pink transition-colors">{dest.name}</h3>
+                  <p className="max-sm:hidden text-[0.9375rem] text-[#0F172A] leading-snug mt-0.5">{dest.tagline}</p>
                 </div>
               </Link>
               );

@@ -425,24 +425,20 @@ export default function DestinationPage() {
               // 18.10.2026 (Vesa: "muita matkakohteita on outo, teksti liian alhaalla ja kaikki ihan lytyssä"):
               // alle 1024 px kuva ylhäällä puhtaana ja teksti sen alla (sama malli kuin herot); ennen nimi,
               // katkeava kuvaus, määrä ja kuvateksti olivat ahdettuina 176 px:n laatan alareunaan.
-              // lg+ ennallaan: teksti kuvan päällä alareunan liukuvärin varassa.
+              // 19.12.2026 sama myös leveällä näytöllä: ei tummaa harsoa kuvan päällä (SAANNOT.md kohta 57).
               <Link
                 key={d.slug}
                 to={to(`/destinations/${d.slug}`)}
-                className="group relative flex flex-col rounded-xl overflow-hidden bg-white/[0.04] border border-white/10 hover:border-vibe-pink/30 transition-all lg:block lg:h-56 lg:bg-transparent"
+                className={`${LAATTA} flex-col`}
               >
-                <div className="relative h-28 sm:h-36 overflow-hidden lg:absolute lg:inset-0 lg:h-auto">
+                <div className="relative h-28 shrink-0 overflow-hidden bg-[#DCE4EE] sm:h-36 lg:h-44">
                   <img src={imageForDestination(d.slug)} {...respImg(imageForDestination(d.slug), 'card')} alt={d.name} className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" style={{ objectPosition: focalFor(imageForDestination(d.slug)) }} loading="lazy" decoding="async" width="800" height="600"/>
                   <PhotoCredit src={imageForDestination(d.slug)} />
                 </div>
-                {/* lg+: pb-5 (20 px), koska kuvakuitti ulottuu laatan alareunasta 17 px:iin.
-                    15.11.2026: lg+:n tummennus on tekstilohkon oma (.lv-scrim-text-lg + lg:pt-14), ei kuvan
-                    liukuväri, joka hiipui nimen kohdalla: Ylläksen ja Inarin nimi kirkkaan taivaan päällä
-                    3,3:1 (raja 4,5:1). Kuva näkyy yhä tekstin yläpuolella; alle lg ennallaan. */}
-                <div className="flex-1 p-3 sm:p-4 lg:absolute lg:bottom-0 lg:left-0 lg:right-0 lg:pt-14 lg:pb-5 lg:text-left lv-scrim-text-lg">
-                  <h3 className="font-heading text-xl lv-head tracking-wide group-hover:text-vibe-pink transition-colors">{d.name}</h3>
-                  <p className="text-snow/80 text-[0.875rem] leading-snug line-clamp-2 lg:line-clamp-1 lg:text-snow/90">{d.tagline}</p>
-                  <div className="flex items-center gap-1 mt-1.5 text-arctic-cyan text-[0.875rem] font-medium">
+                <div className="flex flex-1 flex-col p-3 sm:p-4">
+                  <h3 className="font-body text-[17px] font-bold leading-snug text-[#0F172A] sm:text-lg">{d.name}</h3>
+                  <p className="mt-0.5 text-[0.9375rem] leading-snug text-[#0F172A]">{d.tagline}</p>
+                  <div className="mt-auto flex items-center gap-1 pt-2 text-[0.875rem] font-semibold text-[#002F6C]">
                     <MapPin className="w-3 h-3" /> {getActivitiesByDestination(d.slug).length} {c.activitiesShort}
                   </div>
                 </div>
