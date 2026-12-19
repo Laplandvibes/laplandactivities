@@ -230,7 +230,7 @@ const d: LangData = {
       "description": "Ontmoet arctische dieren, waaronder de enige ijsberen van Finland. Loop over besneeuwde paden langs veelvraten, lynxen, wolven en zo'n 50 arctische soorten.",
       "highlights": [
         "IJsberen",
-        "50+ arctische soorten",
+        "50 arctische soorten",
         "Wandelpaden"
       ],
       "duration": "3-4 uur",

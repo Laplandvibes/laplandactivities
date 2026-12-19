@@ -230,7 +230,7 @@ const d: LangData = {
       "description": "Rencontrez les animaux arctiques, dont les seuls ours polaires de Finlande. Parcourez des sentiers enneigés bordés de gloutons, lynx, loups et une cinquantaine d'espèces arctiques.",
       "highlights": [
         "Ours polaires",
-        "Plus de 50 espèces arctiques",
+        "50 espèces arctiques",
         "Sentiers de randonnée"
       ],
       "duration": "3-4 h",

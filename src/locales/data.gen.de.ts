@@ -290,7 +290,7 @@ const d: LangData = {
       "description": "Begegnen Sie arktischen Tieren, darunter die einzigen Eisbären Finnlands. Wandern Sie auf verschneiten Pfaden zwischen Vielfraßen, Luchsen, Wölfen und rund 50 arktischen Arten.",
       "highlights": [
         "Eisbären",
-        "Über 50 arktische Arten",
+        "50 arktische Arten",
         "Wanderwege"
       ],
       "duration": "3-4 Std.",

@@ -230,7 +230,7 @@ const d: LangData = {
       "description": "Incontri gli animali artici, compresi gli unici orsi polari della Finlandia. Cammini su sentieri innevati tra ghiottoni, linci, lupi e una cinquantina di specie artiche.",
       "highlights": [
         "Orsi polari",
-        "Oltre 50 specie artiche",
+        "50 specie artiche",
         "Sentieri"
       ],
       "duration": "3-4 h",

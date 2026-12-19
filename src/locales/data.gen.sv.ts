@@ -230,7 +230,7 @@ const d: LangData = {
       "description": "Möt arktiska djur, däribland Finlands enda isbjörnar. Vandra på snötäckta stigar förbi järvar, lodjur, vargar och omkring 50 arktiska arter.",
       "highlights": [
         "Isbjörnar",
-        "50+ arktiska arter",
+        "50 arktiska arter",
         "Vandringsstigar"
       ],
       "duration": "3-4 timmar",

@@ -290,7 +290,7 @@ const d: LangData = {
       "description": "Tapaa arktiset eläimet, mukaan lukien Suomen ainoat jääkarhut. Kävele lumisia polkuja ahmojen, ilvesten, susien ja noin 50 arktisen lajin keskellä.",
       "highlights": [
         "Jääkarhut",
-        "Yli 50 arktista lajia",
+        "50 arktista lajia",
         "Kävelypolut"
       ],
       "duration": "3-4 h",

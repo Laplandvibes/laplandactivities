@@ -173,7 +173,7 @@ export const activities: Activity[] = [
     season: ['winter', 'spring', 'summer', 'autumn'],
     description: 'Meet arctic animals including the only polar bears in Finland. Walk through snow-covered trails past wolverines, lynx, wolves, and around 50 arctic species.',
     groupSize: 'Unlimited',
-    highlights: ['Polar bears', '50+ arctic species', 'Walking trails'],
+    highlights: ['Polar bears', '50 arctic species', 'Walking trails'],
   },
   {
     id: 'rov-ice-floating',

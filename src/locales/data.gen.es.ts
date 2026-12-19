@@ -230,7 +230,7 @@ const d: LangData = {
       "description": "Conozca a los animales árticos, incluidos los únicos osos polares de Finlandia. Camine por senderos nevados entre glotones, linces, lobos y alrededor de 50 especies árticas.",
       "highlights": [
         "Osos polares",
-        "Más de 50 especies árticas",
+        "50 especies árticas",
         "Senderos"
       ],
       "duration": "3-4 h",

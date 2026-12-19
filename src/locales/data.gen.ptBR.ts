@@ -230,7 +230,7 @@ const d: LangData = {
       "description": "Conheça os animais árticos, incluindo os únicos ursos polares da Finlândia. Caminhe por trilhas nevadas entre carcajus, linces, lobos e cerca de 50 espécies árticas.",
       "highlights": [
         "Ursos polares",
-        "Mais de 50 espécies árticas",
+        "50 espécies árticas",
         "Trilhas"
       ],
       "duration": "3-4 h",
