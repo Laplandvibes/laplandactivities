@@ -385,7 +385,7 @@ export default function AdUnit({
         </>}
         <p
           className="text-sm sm:text-base leading-relaxed max-w-2xl"
-          style={{ color: dark ? 'rgba(249,250,251,0.80)' : 'rgba(16,24,40,0.75)' }}
+          style={{ color: dark ? 'rgba(249,250,251,0.80)' : 'rgba(16,24,40,0.92)' }}
         >
           {c.sub}
         </p>
@@ -396,7 +396,7 @@ export default function AdUnit({
             <li
               key={point}
               className="flex items-center gap-2 text-sm"
-              style={{ color: dark ? 'rgba(249,250,251,0.85)' : 'rgba(16,24,40,0.80)' }}
+              style={{ color: dark ? 'rgba(249,250,251,0.85)' : 'rgba(16,24,40,0.92)' }}
             >
               <span className="h-1.5 w-1.5 rounded-full shrink-0" style={{ backgroundColor: ink }} aria-hidden="true" />
               <span>{point}</span>

@@ -61,7 +61,7 @@ const LATIN_AIRPORTS: Record<Iata, string> = { RVN: 'Rovaniemi', KTT: 'Kittilä'
 const TRIP: Record<Lang, TripCopy> = {
   fi: {
     heading: 'Retket valittu? Seuraavaksi majoitus ja auto',
-    blurb: 'Retkien lisäksi tarvitset Lapissa kaksi asiaa: paikan, jossa nukut, ja kulkuneuvon safarin lähtöpaikalle.',
+    blurb: 'Retkien lisäksi tarvitset Lapissa paikan, jossa nukut, ja kulkuneuvon safarin lähtöpaikalle.',
     cabinsFrom: (d) => `Mökit Lomarenkaalta, tiedot päivitetty ${d}`,
     sleeps: 'Henkilöitä', bedrooms: 'Makuuhuoneita', pickup: 'Auton nouto lentokentältä',
     car: {
@@ -298,7 +298,7 @@ export default function BookingCTA({
             className="mb-3 font-heading text-3xl leading-tight text-snow sm:text-5xl"
             dangerouslySetInnerHTML={{ __html: hd }}
           />
-          <p className="mx-auto max-w-2xl text-left text-base leading-relaxed text-snow/90 text-pretty lg:text-center">{bb}</p>
+          <p className="mx-auto max-w-2xl text-left text-base leading-relaxed text-snow/90 text-pretty sm:text-center">{bb}</p>
         </div>
 
         <div className="grid gap-5 lg:grid-cols-2 lg:gap-6">

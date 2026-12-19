@@ -210,7 +210,7 @@ export default function ProductRail({
 
   const allHref = linkFor(categoryUrl, `${sid}_all`)
   const ink = dark ? 'text-snow' : 'text-[#141413]'
-  const muted = dark ? 'text-white/60' : 'text-black/55'
+  const muted = dark ? 'text-white/60' : 'text-black/80'
   // Hintarivi on täysi virke ⇒ leipätekstiä: ≥ 16 px ja muste ≥ /75 (§33, gate:kuvateksti, 18.10.2026; oli 11 px /40).
   const faint = dark ? 'text-white/75' : 'text-black/75'
 

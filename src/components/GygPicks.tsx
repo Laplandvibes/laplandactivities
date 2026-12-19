@@ -225,7 +225,7 @@ export default function GygPicks() {
           <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-normal tracking-wide mb-3 text-snow">
             {t(L.headingProduct)}
           </h2>
-          <p className="max-w-2xl mx-auto lg:mx-0 text-white/70 max-lg:text-left">{t(L.ledeProduct)}</p>
+          <p className="max-w-2xl mx-auto lg:mx-0 text-white/70 max-sm:text-left">{t(L.ledeProduct)}</p>
         </div>
 
         {/* Jarjestajien omat tuotekuvat, arvosanat ja TAMAN PAIVAN hinnat.

@@ -293,7 +293,7 @@ const fi: SectionCopy = {
   destPicks: {
     kicker: "Meidän poimintamme",
     h2: (n, place) => `${['', '', '', 'Kolme', 'Neljä', 'Viisi', 'Kuusi'][n] || n} tarkistettua retkeä ${place}`,
-    lede: (date) => `Valitsimme nämä käsin ja avasimme jokaisen ${date}: tuote on yhä myynnissä. Hinta ja saatavuus elävät kumppanin sivulla, joten emme painata niitä tähän.`,
+    lede: (date) => `Valitsimme retket käsin, ja ${date.replace('. ', '.\u00a0')} jokainen niistä oli myynnissä. Hinnan ja vapaat ajat näet kumppanin sivulta.`,
     cta: "Katso saatavuus",
     disclosure: "Kumppanilinkit: varauksesta maksetaan meille provisio, sinulle hinta on sama.",
   },

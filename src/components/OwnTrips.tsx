@@ -97,9 +97,9 @@ export default function OwnTrips({ trips, total, placement, max = 6, phone, clas
       data-own-trips={placement}
       className={`rounded-[26px] border-[1.5px] border-[#9DB4D2] bg-white px-3.5 pb-5 pt-6 shadow-[0_2px_6px_rgb(0_47_108/0.08),0_34px_60px_-34px_rgb(0_47_108/0.55)] sm:p-8 lg:rounded-[32px] lg:p-10 ${className}`}
     >
-      <div className="mb-5 px-1.5 text-center sm:mb-7 lg:px-0 lg:text-left">
+      <div className="mb-5 px-1.5 sm:mb-7 lg:px-0">
         <h2 className="font-heading text-[28px] leading-tight sm:text-4xl lv-head text-balance">{t.title}</h2>
-        <p className="mx-auto mt-2 max-w-2xl text-left text-base leading-relaxed text-[#0F172A] text-pretty lg:mx-0">{t.lead}</p>
+        <p className="mt-2 max-w-2xl text-base leading-relaxed text-[#0F172A] text-pretty">{t.lead}</p>
       </div>
       <OwnTripGrid trips={trips.slice(0, max)} placement={placement} phone={phone} />
       {total > Math.min(trips.length, phone ?? max, max) && (

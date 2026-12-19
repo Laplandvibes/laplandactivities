@@ -197,7 +197,7 @@ export default function DestinationPage() {
               kahden sarakkeen ruudukossa osa siruista oli yhdellä ja osa kahdella rivillä. Puhelimella nyt yksi
               samankorkuinen vieritettävä rivi, tabletilla keskitetyt rivit, tietokoneella vasemmalle. */}
           <div className="relative -mx-4 sm:mx-0 mb-10 after:pointer-events-none after:absolute after:inset-y-0 after:right-0 after:w-10 after:bg-gradient-to-l after:from-[#E4EDF8] after:to-transparent sm:after:hidden">
-          <div className={`flex gap-2 overflow-x-auto snap-x px-4 pb-1 sm:px-0 sm:pb-0 sm:overflow-visible sm:flex-wrap sm:justify-center lg:justify-start [scrollbar-width:none] [&::-webkit-scrollbar]:hidden ${categoryGroups.length === 8 ? 'lg:grid lg:grid-cols-4' : categoryGroups.length === 9 ? 'lg:grid lg:grid-cols-3' : ''}`}>
+          <div className={`flex gap-2 overflow-x-auto snap-x scroll-px-4 px-4 pb-1 sm:px-0 sm:pb-0 sm:overflow-visible sm:flex-wrap sm:justify-center lg:justify-start [scrollbar-width:none] [&::-webkit-scrollbar]:hidden ${categoryGroups.length === 8 ? 'lg:grid lg:grid-cols-4' : categoryGroups.length === 9 ? 'lg:grid lg:grid-cols-3' : ''}`}>
             {categoryGroups.map((g) => (
               <Link
                 key={g.slug}
@@ -343,12 +343,6 @@ export default function DestinationPage() {
                 <div>
                   <p className="text-snow/55 text-[11px] uppercase tracking-[0.15em] font-semibold">{sec.bestForLabel}</p>
                   <p className="text-snow/90 text-sm leading-snug">{destination.bestFor}</p>
-                </div>
-              </li>
-              <li className="flex items-start gap-3">
-                <div>
-                  <p className="text-snow/55 text-[11px] uppercase tracking-[0.15em] font-semibold">{c.activitiesShort}</p>
-                  <p className="text-snow/90 text-sm leading-snug">{acts.length}</p>
                 </div>
               </li>
             </ul>

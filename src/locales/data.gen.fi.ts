@@ -6,7 +6,7 @@ const d: LangData = {
   "categories": {
     "fishing": {
       "name": "Kalastus ja pilkkiminen",
-      "description": "Ilmaista pilkkimistä jäätyneillä järvillä, luvanvaraisia lohijoita kuten Tornionjoki ja kuningasrapusafareja Norjan rajan yli. Kalakannat edellä: tunne säännöt ja vapauta se, minkä joki tarvitsee takaisin."
+      "description": "Ilmaista pilkkimistä jäätyneillä järvillä, luvanvaraisia lohijoita kuten Tornionjoki ja kuningasrapusafareja Norjan rajan yli. Tunne säännöt ja vapauta se, minkä joki tarvitsee takaisin."
     },
     "adventure": {
       "name": "Seikkailu",

@@ -28,18 +28,18 @@ const BROWSE_CTA: Record<Lang, string> = {
   sv: 'Bläddra bland turer på GetYourGuide',
 };
 const FALLBACK_LEAD: Record<Lang, string> = {
-  en: 'Hand-picked Lapland tours: live prices, free cancellation on most, instant confirmation.',
-  fi: 'Käsin valittuja Lapin retkiä: live-hinnat, useimmissa ilmainen peruutus, vahvistus heti.',
-  de: 'Handverlesene Lappland-Touren: Live-Preise, bei den meisten kostenlose Stornierung, sofortige Bestätigung.',
-  ja: '厳選したラップランドのツアー：リアルタイムの料金、多くが無料キャンセル、即時確定。',
-  es: 'Tours seleccionados de Laponia: precios en tiempo real, cancelación gratuita en la mayoría, confirmación inmediata.',
-  'pt-BR': 'Passeios selecionados da Lapônia: preços em tempo real, cancelamento grátis na maioria, confirmação imediata.',
-  'zh-CN': '精选拉普兰行程：实时价格、多数可免费取消、即时确认。',
-  ko: '엄선한 라플란드 투어: 실시간 가격, 대부분 무료 취소, 즉시 확정.',
-  fr: 'Excursions sélectionnées en Laponie : prix en temps réel, annulation gratuite sur la plupart, confirmation immédiate.',
-  it: 'Tour selezionati della Lapponia: prezzi in tempo reale, cancellazione gratuita sulla maggior parte, conferma immediata.',
-  nl: 'Zorgvuldig gekozen Lapland-tours: actuele prijzen, gratis annulering op de meeste, directe bevestiging.',
-  sv: 'Handplockade Lappland-turer: priser i realtid, gratis avbokning på de flesta, bekräftelse direkt.',
+  en: 'Tours across Lapland with today’s prices. Most can be cancelled free of charge.',
+  fi: 'Retkiä ympäri Lappia päivän hinnoilla. Useimmat voi perua maksutta.',
+  de: 'Touren in ganz Lappland zu tagesaktuellen Preisen. Die meisten lassen sich kostenlos stornieren.',
+  ja: 'ラップランド各地のツアーを当日の料金でご覧いただけます。多くは無料でキャンセルできます。',
+  es: 'Tours por toda Laponia con los precios del día. La mayoría se puede cancelar gratis.',
+  'pt-BR': 'Passeios por toda a Lapônia com os preços do dia. A maioria pode ser cancelada grátis.',
+  'zh-CN': '拉普兰各地行程，显示当日价格，多数可免费取消。',
+  ko: '라플란드 전역의 투어를 오늘 가격으로 볼 수 있습니다. 대부분 무료로 취소할 수 있습니다.',
+  fr: 'Des excursions dans toute la Laponie aux prix du jour. La plupart s’annulent sans frais.',
+  it: 'Tour in tutta la Lapponia ai prezzi del giorno. La maggior parte si può cancellare gratis.',
+  nl: 'Tours door heel Lapland met de prijzen van vandaag. De meeste kunt u gratis annuleren.',
+  sv: 'Turer i hela Lappland med dagens priser. De flesta kan avbokas kostnadsfritt.',
 };
 
 // Map the page language → GetYourGuide widget locale code, so the embedded tour
@@ -180,7 +180,8 @@ export default function GetYourGuideWidget({
           <h2 className="font-heading text-3xl sm:text-4xl text-snow tracking-wide mb-2 leading-tight">
             {resolvedTitle}
           </h2>
-          <Erotinrivi className="text-snow/70 text-sm max-lg:text-left lg:justify-center" osat={erotinOsat(resolvedSubtitle)} />
+          {/* Ilman upotusta alla oleva laatikko kertoo saman asian, joten riviä ei toisteta (SAANNOT.md kohta 19). */}
+          {!blocked && <Erotinrivi className="text-snow/70 text-sm max-sm:text-left sm:justify-center" osat={erotinOsat(resolvedSubtitle)} />}
         </div>
 
         <div
@@ -198,7 +199,7 @@ export default function GetYourGuideWidget({
         />
 
         {blocked && (
-          <div className="flex flex-col items-start text-left lg:items-center lg:text-center rounded-2xl border border-white/10 bg-white/[0.03] px-6 py-8">
+          <div className="flex flex-col items-start text-left sm:items-center sm:text-center rounded-2xl border border-white/10 bg-white/[0.03] px-6 py-8">
             <p className="text-snow/80 text-sm leading-relaxed max-w-md mb-5">
               {FALLBACK_LEAD[lang] ?? FALLBACK_LEAD.en}
             </p>

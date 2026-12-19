@@ -27,7 +27,7 @@ export default function HakemistoKortti({ to, kuva, koko, nimi, paikka, lause, k
         <Otsikko className={`font-body font-bold leading-tight text-[#0F172A] ${vaaka ? 'text-[26px] lg:text-[32px]' : 'text-[22px]'}`}>{nimi}</Otsikko>
         {lause && <p className="mt-1 text-base font-semibold leading-snug text-[#002F6C]">{lause}</p>}
         {kuvaus && <p className="mt-2 text-base leading-normal text-[#0F172A] [text-wrap:pretty]">{kuvaus}</p>}
-        {paikka && <p className="mt-2 flex items-start gap-1.5 text-base leading-snug text-[#334155]"><MapPin className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" /><span>{paikka}</span></p>}
+        {paikka && <p className="mt-2 flex items-start gap-1.5 text-base leading-snug text-[#334155]"><MapPin className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" /><span className="[text-wrap:balance]">{paikka}</span></p>}
         <div className={`flex flex-wrap items-center justify-between gap-x-4 gap-y-1 pt-4 ${vaaka ? 'md:justify-start md:gap-x-6' : 'mt-auto'}`}>
           <span className="text-[0.9375rem] text-[#334155]">{maara}</span>
           <span className="inline-flex items-center gap-1.5 text-base font-bold text-[#002F6C]">{cta} <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" /></span>

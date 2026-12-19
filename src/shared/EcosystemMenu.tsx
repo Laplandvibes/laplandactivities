@@ -465,7 +465,6 @@ const CSS = `
 .lv-eco-dom{font-size:12.5px}
 .lv-eco-app{margin-top:4px;min-height:58px}
 }
-/* Valkoinen yläpalkki (Vesa 18.12.2026): sininen nappi ja vaalea paneeli. */
 .lv-eco-btn--sini{background:#002F6C;border-color:#002F6C;color:#fff}
 .lv-eco-btn--sini .lv-eco-lbl{text-shadow:none}
 .lv-eco-btn--sini:hover,.lv-eco-btn--sini[aria-expanded="true"]{background:#0D4A9C;border-color:#0D4A9C}

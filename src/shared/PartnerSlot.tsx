@@ -356,7 +356,7 @@ export default function PartnerSlot({ partner, variant, locale, className, surfa
               <p
                 className={[
                   'hidden sm:block text-sm md:text-base leading-relaxed',
-                  lightCard ? 'text-[#0F172A]/70' : 'text-snow/70',
+                  lightCard ? 'text-[#0F172A]/90' : 'text-snow/70',
                 ].join(' ')}
               >
                 {description}
@@ -600,7 +600,7 @@ export default function PartnerSlot({ partner, variant, locale, className, surfa
             </p>
             {tagline && (
               <p
-                className={`text-sm leading-snug ${lightCard ? 'text-[#0F172A]/70' : 'text-snow/65'}`}
+                className={`text-sm leading-snug ${lightCard ? 'text-[#0F172A]/90' : 'text-snow/65'}`}
                 style={{ display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}
               >
                 {tagline}

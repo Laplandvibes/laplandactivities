@@ -1625,7 +1625,7 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
                            kaksirivinen 4 px laatikkonsa yläreunasta: palstojen ensimmäiset rivit olivat tabletilla ja
                            puhelimella 9 px eri tasolla ja rivivälit vaihtelivat (mitattu 820 ja 375 px). Nyt teksti alkaa
                            aina 12 px laatikon yläreunasta ja tekstien väli on sama; kosketuskorkeus yhä vähintään 44 px. */
-                        className="text-[15px] md:text-[14px] lg:text-[15px] hyphens-auto font-medium leading-snug transition-colors duration-200 inline-flex items-start py-3 min-h-[44px] min-w-[44px] lg:inline lg:py-0 lg:min-h-0 lg:min-w-0"
+                        className="text-[15px] md:text-[14px] lg:text-[15px] hyphens-auto [hyphenate-limit-chars:16_6_6] [text-wrap:balance] font-medium leading-snug transition-colors duration-200 inline-flex items-start py-3 min-h-[44px] min-w-[44px] lg:inline lg:py-0 lg:min-h-0 lg:min-w-0"
                         style={{ color: 'rgba(248,250,252,0.92)' }}
                         onMouseEnter={e => ((e.currentTarget as HTMLElement).style.color = '#EC4899')}
                         onMouseLeave={e => ((e.currentTarget as HTMLElement).style.color = 'rgba(248,250,252,0.92)')}
@@ -1770,7 +1770,7 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
                   <button
                     type="button"
                     onClick={() => setContactKind('error')}
-                    className="inline-flex items-center justify-center w-full @md:w-auto @md:self-start px-3 @md:px-6 py-2.5 rounded-full text-[15px] font-semibold transition-all duration-200 min-h-[44px] shadow-sm cursor-pointer whitespace-nowrap"
+                    className="inline-flex items-center justify-center w-full @md:w-auto @md:self-start px-3 md:px-4 lg:px-6 py-2.5 rounded-full text-[15px] font-semibold transition-all duration-200 min-h-[44px] shadow-sm cursor-pointer whitespace-nowrap"
                     style={{ background: PINK_FILL, border: `2px solid ${PINK_FILL}`, color: '#FFFFFF' }}
                     onMouseEnter={e => { (e.currentTarget as HTMLElement).style.background = PINK_FILL_HOVER; (e.currentTarget as HTMLElement).style.borderColor = PINK_FILL_HOVER; }}
                     onMouseLeave={e => { (e.currentTarget as HTMLElement).style.background = PINK_FILL; (e.currentTarget as HTMLElement).style.borderColor = PINK_FILL; }}
@@ -1797,7 +1797,7 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
                   <button
                     type="button"
                     onClick={() => setContactKind('partner')}
-                    className="inline-flex items-center justify-center w-full @md:w-auto @md:self-start px-3 @md:px-6 py-2.5 rounded-full text-[15px] font-semibold transition-all duration-200 min-h-[44px] shadow-sm cursor-pointer whitespace-nowrap"
+                    className="inline-flex items-center justify-center w-full @md:w-auto @md:self-start px-3 md:px-4 lg:px-6 py-2.5 rounded-full text-[15px] font-semibold transition-all duration-200 min-h-[44px] shadow-sm cursor-pointer whitespace-nowrap"
                     style={{ background: PINK_FILL, border: `2px solid ${PINK_FILL}`, color: '#FFFFFF' }}
                     onMouseEnter={e => { (e.currentTarget as HTMLElement).style.background = PINK_FILL_HOVER; (e.currentTarget as HTMLElement).style.borderColor = PINK_FILL_HOVER; }}
                     onMouseLeave={e => { (e.currentTarget as HTMLElement).style.background = PINK_FILL; (e.currentTarget as HTMLElement).style.borderColor = PINK_FILL; }}
@@ -1830,7 +1830,7 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
                       on olemassa kaikilla 11 kielellä — mitattu 11/11 ennen lokalisointia. */}
                   <a
                     href={localeHref('https://laplandvibes.com/press/', localePrefix)}
-                    className="inline-flex items-center justify-center w-full @md:w-auto @md:self-start px-3 @md:px-6 py-2.5 rounded-full text-[15px] font-semibold transition-all duration-200 min-h-[44px] shadow-sm cursor-pointer whitespace-nowrap no-underline"
+                    className="inline-flex items-center justify-center w-full @md:w-auto @md:self-start px-3 md:px-4 lg:px-6 py-2.5 rounded-full text-[15px] font-semibold transition-all duration-200 min-h-[44px] shadow-sm cursor-pointer whitespace-nowrap no-underline"
                     style={{ background: PINK_FILL, border: `2px solid ${PINK_FILL}`, color: '#FFFFFF' }}
                     onMouseEnter={e => { (e.currentTarget as HTMLElement).style.background = PINK_FILL_HOVER; (e.currentTarget as HTMLElement).style.borderColor = PINK_FILL_HOVER; }}
                     onMouseLeave={e => { (e.currentTarget as HTMLElement).style.background = PINK_FILL; (e.currentTarget as HTMLElement).style.borderColor = PINK_FILL; }}
@@ -1896,7 +1896,7 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
                 (Vesa 2026-07-03); full width + centre fits all six cleanly and
                 wraps evenly if it ever needs to. */}
             <div className="flex flex-col items-start gap-3 text-[15px] font-normal sm:items-center">
-              <div className="grid w-full grid-cols-2 gap-x-4 gap-y-0 sm:flex sm:w-auto sm:flex-wrap sm:justify-center sm:items-center sm:gap-x-5 sm:gap-y-1">
+              <div className="grid w-full grid-cols-2 gap-x-4 gap-y-0 sm:w-auto sm:grid-cols-3 sm:gap-x-8 lg:flex lg:flex-wrap lg:justify-center lg:items-center lg:gap-x-5 lg:gap-y-1">
                 {[
                   { to: `${localePrefix}${legalPaths?.privacy ?? '/privacy'}/`, label: d.legal.privacy },
                   { to: `${localePrefix}${legalPaths?.cookie ?? '/cookie-policy'}/`, label: d.legal.cookie },

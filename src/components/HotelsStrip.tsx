@@ -1,5 +1,4 @@
 import { ArrowRight } from 'lucide-react';
-import { Erotinrivi } from '../shared/Erotin';
 
 /** Oikeita mökkejä Rovaniemeltä (Pexels, data/photoCredits.ts). Ennen kuvassa oli asuntoauto eikä yhtään mökkiä (Sivustovahti 18.12.2026). */
 const LOMARENGAS_PHOTO = '/images/hotels/winter-cabins-forest.webp';
@@ -97,8 +96,9 @@ export default function HotelsStrip() {
                   <Kuvalaatta kuva={m.src || LOMARENGAS_PHOTO} alt={m.hotel ?? ''} nimi={l.name}>
                     <p className="mt-0.5 text-[15px] font-semibold leading-snug text-[#002F6C]" translate="no">{m.hotel ?? m.label}</p>
                     <p className="mt-1.5 text-base leading-snug text-pretty">{l.blurb}</p>
-                    <span className="mt-auto inline-flex items-center gap-1.5 pt-3 text-base font-semibold text-[#BE185D] group-hover:underline">
-                      <Erotinrivi as="span" osat={[c.comparePrices, m.label ? null : partnerLabel]} /> <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
+                    <span className="mt-auto flex flex-wrap items-center justify-between gap-x-3 pt-3 text-base">
+                      <span className="inline-flex items-center gap-1.5 font-semibold text-[#BE185D] group-hover:underline">{c.comparePrices} <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" /></span>
+                      {!m.label && <span className="text-[0.9375rem] text-[#475569]" translate="no">{partnerLabel}</span>}
                     </span>
                   </Kuvalaatta>
                 </AffiliateCTA>
