@@ -56,6 +56,15 @@ export function ensiruutuOhi(): boolean {
   return scrollY > innerHeight * 0.7 || (scrollY > 60 && scrollY + innerHeight >= document.documentElement.scrollHeight - 4);
 }
 
+/** Kuinka suuri osa sivun sisällöstä on vieritetty, 0–1. Alatunnistetta ei lasketa: puhelimella se on 3–4 ruutua, joten 75 % koko
+ *  sivusta tuli vasta sivun oman uutiskirjeosion kohdalla eikä kutsu näkynyt koskaan. */
+export function luettuOsuus(): number {
+  const ala = document.querySelector('footer[data-fv]');
+  const loppu = ala ? ala.getBoundingClientRect().top + window.scrollY : document.documentElement.scrollHeight;
+  const matka = loppu - window.innerHeight;
+  return matka > 0 ? window.scrollY / matka : 0;
+}
+
 /** Päivittyy vierittäessä, joten ylös palatessa vastaus on taas ei. */
 export function useEnsiruutuOhi(): boolean {
   const [ohi, setOhi] = useState(ensiruutuOhi);

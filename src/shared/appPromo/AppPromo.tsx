@@ -28,6 +28,7 @@ import { useLocation } from 'react-router-dom';
 import { ChevronRight, Download } from 'lucide-react';
 import APP_STATS from '../appStats';
 import AlaKutsu from '../AlaKutsu';
+import { luettuOsuus } from '../ruutu';
 import { COPY, UNIT_COPY, type Copy, type TextFocus } from './copy';
 import { FOCUS_SCREENS, SCREEN_TAB, shotSrc, type Focus, type Screen } from './screens';
 import '../perhe.css';
@@ -370,8 +371,7 @@ export function AppPromoNudge({ focus }: Props) {
       cleanup();
     };
     const onScroll = () => {
-      const max = document.documentElement.scrollHeight - window.innerHeight;
-      if (max > 0 && window.scrollY / max >= 0.5) fire();
+      if (luettuOsuus() >= 0.5) fire();
     };
     const onExit = (e: MouseEvent) => {
       if (e.clientY <= 0) fire();

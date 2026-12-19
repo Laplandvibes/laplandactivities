@@ -3,7 +3,7 @@ import { useLocation } from 'react-router-dom';
 import { AlertCircle, Loader2, X } from 'lucide-react';
 import AlaKutsu from './AlaKutsu';
 import { founderText } from './FounderByline';
-import { ensiruutuOhi, sido } from './ruutu';
+import { luettuOsuus, ensiruutuOhi, sido } from './ruutu';
 import './perhe.css';
 
 // Uutiskirjeen kieliohje sivun kielestä (ei <html lang>:sta, joka on esirenderöinnissä aina 'en').
@@ -814,12 +814,9 @@ export default function NewsletterPopup({
     const onScroll = () => {
       if (odottaaRuutua) { trigger(); return; }
       if (scrollPercent <= 0) return;
-      // Kutsu lasketaan sisällöstä eikä alatunnisteesta: puhelimella alatunniste on 3–4 ruutua, joten 75 % koko sivusta tuli vasta
-      // sivun oman uutiskirjeosion kohdalla ja kutsu ei näkynyt koskaan. Ikkuna (laplandwork) laukeaa kuten ennen.
-      const ala = presentation === 'window' ? null : document.querySelector('footer[data-fv]');
-      const total = (ala ? ala.getBoundingClientRect().top + window.scrollY : document.documentElement.scrollHeight) - window.innerHeight;
-      if (total <= 0) return;
-      const pct = (window.scrollY / total) * 100;
+      // Kutsu lasketaan sisällöstä ilman alatunnistetta (ruutu.ts luettuOsuus). Ikkuna (laplandwork) laukeaa kuten ennen.
+      const total = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = presentation === 'window' ? (total > 0 ? (window.scrollY / total) * 100 : 0) : luettuOsuus() * 100;
       if (pct >= scrollPercent) trigger();
     };
     const kuuntelee = scrollPercent > 0 || (presentation === 'window' && delaySeconds > 0);
