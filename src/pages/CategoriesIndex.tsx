@@ -1,15 +1,12 @@
 import { Helmet } from 'react-helmet-async';
 import { TAYSI_RUUDUKKO_SM, taysiRivi } from '../lib/taysiRivi';
-import { respImg } from '../lib/respImg';
-import { Link } from 'react-router-dom';
-import { ArrowRight } from 'lucide-react';
 import { categories } from '../data/categories';
 import { getActivitiesByCategory } from '../data/activities';
-import { imageForCategory, focalFor } from '../data/images';
+import { imageForCategory } from '../data/images';
 import GetYourGuideWidget from '../components/GetYourGuideWidget';
 import BookingCTA from '../components/BookingCTA';
 import PageBreadcrumb from '../components/PageBreadcrumb';
-import PhotoCredit from '../components/PhotoCredit';
+import HakemistoKortti from '../components/HakemistoKortti';
 import { useLang, useLocalePath } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
 import { localizeCategory } from '../locales/data';
@@ -42,53 +39,20 @@ export default function CategoriesIndex() {
             <p className="text-snow/65 mt-4 max-w-2xl xl:max-w-4xl mx-auto text-lg xl:text-xl max-lg:text-left">{c.lead}</p>
           </div>
 
-          <Link
-            to={to(`/categories/${hero.slug}`)}
-            className="group relative block rounded-2xl overflow-hidden h-72 sm:h-96 mb-6 border border-white/10 hover:border-vibe-pink/30 hover:shadow-2xl hover:shadow-vibe-pink/10 transition-all"
-          >
-            <img src={imageForCategory(hero.slug)} {...respImg(imageForCategory(hero.slug), 'hero')} alt={hero.name} className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" style={{ objectPosition: focalFor(imageForCategory(hero.slug)) }} loading="eager" decoding="async" width="1920" height="1080" fetchPriority="high"/>
-            <PhotoCredit src={imageForCategory(hero.slug)} />
-            {/* 17.10.2026 (Vesa: sumennetut tekstitaustat "kauheat"): sumennettu laikku pois, sama
-                alareunan tekstisoikko (lv-scrim-text) kuin muissa tämän sivun korteissa. */}
-            <div className="absolute bottom-0 left-0 right-0 p-8 sm:p-12 pt-16 sm:pt-16 lv-scrim-text">
-              <div className="max-w-xl">
-              <h2 className="font-heading text-4xl sm:text-5xl text-snow tracking-wide mb-2 group-hover:text-vibe-pink transition-colors">{hero.name}</h2>
-              <p className="text-snow/80 text-sm sm:text-base leading-relaxed mb-3">{hero.description}</p>
-              <div className="flex items-center gap-4">
-                <span className="text-[0.875rem] text-snow/75">{heroCount} {c.activitiesLabel}</span>
-                <span className="text-[#BAE6FD] text-sm font-semibold inline-flex items-center gap-1 group-hover:translate-x-2 transition-transform">
-                  {c.exploreAdventures} <ArrowRight className="w-4 h-4" />
-                </span>
-              </div>
-              </div>
-            </div>
-          </Link>
+          <HakemistoKortti
+            vaaka heti className="mb-6" koko="hero"
+            to={to(`/categories/${hero.slug}`)} kuva={imageForCategory(hero.slug)} nimi={hero.name} kuvaus={hero.description}
+            maara={`${heroCount} ${c.activitiesLabel}`} cta={c.exploreAdventures}
+          />
 
           <div className={`${TAYSI_RUUDUKKO_SM} gap-6`}>
-            {localized.slice(1).map((cat, i, l) => {
-              const count = getActivitiesByCategory(cat.slug).length;
-              return (
-                <Link
-                  key={cat.slug}
-                  to={to(`/categories/${cat.slug}`)}
-                  className={`group relative rounded-2xl overflow-hidden h-72 sm:h-80 border border-white/10 hover:border-vibe-pink/30 hover:shadow-2xl hover:shadow-vibe-pink/10 transition-all ${taysiRivi(i, l.length).luokkaSm}`}
-                >
-                  <img src={imageForCategory(cat.slug)} {...respImg(imageForCategory(cat.slug), 'card')} alt={cat.name} className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" style={{ objectPosition: focalFor(imageForCategory(cat.slug)) }} loading="lazy"  decoding="async" width="800" height="600"/>
-                  <PhotoCredit src={imageForCategory(cat.slug)} />
-                  {/* Tummennus on tekstilohkon oma (lv-scrim-text), ei koko kortin: kuva näkyy tekstin yläpuolella. */}
-                  <div className="absolute bottom-0 left-0 right-0 p-6 pt-14 lv-scrim-text">
-                    <h2 className="font-heading text-3xl text-snow tracking-wide group-hover:text-vibe-pink transition-colors">{cat.name}</h2>
-                    <p className="text-snow/80 text-sm leading-relaxed mb-3 line-clamp-2 mt-1">{cat.description}</p>
-                    <div className="flex items-center justify-center gap-4 lg:justify-between">
-                      <span className="text-[0.875rem] text-snow/75">{count} {c.activitiesLabel}</span>
-                      <span className="text-[#BAE6FD] text-sm font-semibold inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">
-                        {c.explore} <ArrowRight className="w-4 h-4" />
-                      </span>
-                    </div>
-                  </div>
-                </Link>
-              );
-            })}
+            {localized.slice(1).map((cat, i, l) => (
+              <HakemistoKortti
+                key={cat.slug} koko="card" className={taysiRivi(i, l.length).luokkaSm}
+                to={to(`/categories/${cat.slug}`)} kuva={imageForCategory(cat.slug)} nimi={cat.name} kuvaus={cat.description}
+                maara={`${getActivitiesByCategory(cat.slug).length} ${c.activitiesLabel}`} cta={c.explore}
+              />
+            ))}
           </div>
 
           {/* Editorial lead — src/data/guides.<lang>.ts, same record the prerenderer
