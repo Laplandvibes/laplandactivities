@@ -8,7 +8,7 @@ const ptBR: SectionCopy = {
     verifyBanner: "As regras mudam todo ano. Confira os termos oficiais da licença antes de pescar. Cada número abaixo cita e faz link para sua fonte.",
     readMore: "Ler mais",
     hero: {
-      eyebrow: "Lapônia finlandesa · Noruega Ártica",
+      eyebrow: "Lapônia finlandesa, Noruega Ártica",
       title: "Pesca na Lapônia e no Oceano Ártico",
       sub: "Três áreas de pesca, uma viagem: pesca no gelo gratuita em lagos congelados, rios de salmão com pesca mediante licença no verão e safáris de caranguejo-real do outro lado da fronteira norueguesa. Veja o que está aberto em 2026, e as regras que fazem os peixes voltarem.",
       ctaBook: "Reserve uma pescaria no gelo com guia",
@@ -253,7 +253,7 @@ const ptBR: SectionCopy = {
     allCategories: 'Todas as categorias →',
   },
   hero: {
-    eyebrow: 'Lapônia finlandesa · da aurora ao sol da meia-noite',
+    eyebrow: 'Lapônia finlandesa, da aurora ao sol da meia-noite',
     lead: 'Safáris de snowmobile, trenó de huskies, caçadas de aurora, saunas a fumaça e rafting sob o sol da meia-noite. Reserve direto com operadoras escolhidas a dedo em Rovaniemi, Levi, Ylläs, Saariselkä e mais.',
     primaryCta: 'Ver tours',
     secondaryCta: 'Explorar destinos',
@@ -274,7 +274,7 @@ const ptBR: SectionCopy = {
     scrollAria: 'Rolar até as categorias',
   },
   summerBand: {
-    eyebrow: "Temporada de verão · reserve agora",
+    eyebrow: "Temporada de verão, reserve agora",
     h2: 'O verão na Lapônia é o segredo mais bem guardado.',
     lead: 'O sol da meia-noite nunca se põe. As florestas se abrem. O salmão sobe e os montes ficam vermelhos com o ruska a partir de agosto. A maioria das operadoras tem boa disponibilidade até junho, em julho as melhores vagas vão embora.',
     bookCta: 'Ver tours',
@@ -719,7 +719,7 @@ const ptBR: SectionCopy = {
     anchorWatching: "observação de ursos na Finlândia",
     anchorTour: "tour de observação de ursos na Finlândia",
     hero: {
-      eyebrow: "Vida selvagem · Na borda da Lapônia",
+      eyebrow: "Vida selvagem, na borda da Lapônia",
       title: "Bear Kuusamo, observação de ursos na Finlândia na borda da Lapônia",
     },
     intro: {

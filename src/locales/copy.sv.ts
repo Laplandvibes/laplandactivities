@@ -13,7 +13,7 @@ const sv: SectionCopy = {
     allCategories: 'Alla kategorier →',
   },
   hero: {
-    eyebrow: 'Finska Lappland · Norrsken till midnattssol',
+    eyebrow: 'Finska Lappland, norrsken till midnattssol',
     lead: 'Snöskotersafarier, hundspann, norrskensjakt, rökbastu och forsränning under midnattssolen. Boka direkt hos noggrant utvalda researrangörer i Rovaniemi, Levi, Ylläs, Saariselkä och andra orter.',
     primaryCta: 'Utforska turer',
     secondaryCta: 'Utforska resmål',
@@ -34,7 +34,7 @@ const sv: SectionCopy = {
     scrollAria: 'Skrolla till kategorier',
   },
   summerBand: {
-    eyebrow: "Sommarsäsongen · boka nu",
+    eyebrow: "Sommarsäsongen, boka nu",
     h2: 'Lappland på sommaren är den bäst bevarade hemligheten.',
     lead: 'Midnattssolen går aldrig ner. Skogarna öppnar sig. Laxen vandrar och fjällen färgas röda av ruska från augusti. De flesta researrangörer har fortfarande gott om lediga platser i juni. I juli är de bästa tiderna redan bokade.',
     bookCta: 'Utforska turer',
@@ -478,7 +478,7 @@ const sv: SectionCopy = {
     verifyBanner: 'Reglerna ändras varje år. Kontrollera de officiella tillståndsvillkoren innan du fiskar. Varje uppgift nedan namnger och länkar till sin källa.',
     readMore: "Läs mer",
     hero: {
-      eyebrow: 'Finska Lappland · Nordnorge',
+      eyebrow: 'Finska Lappland, Nordnorge',
       title: 'Fiske i Lappland och Norra ishavet',
       sub: 'Tre fiskevatten, en resa: gratis pilkfiske på tillfrusna sjöar, licensbelagda sommarlaxälvar och kungskrabbsafarier över den norska gränsen. Så här ser 2026 ut, och reglerna som gör att fisken kommer tillbaka.',
       ctaBook: 'Boka en guidad pilkfisketur',
@@ -720,7 +720,7 @@ const sv: SectionCopy = {
     anchorWatching: "björnskådning i Finland",
     anchorTour: "björntur i Finland",
     hero: {
-      eyebrow: "Vilda djur · Vid kanten av Lappland",
+      eyebrow: "Vilda djur, vid kanten av Lappland",
       title: "Bear Kuusamo, björnskådning i Finland vid kanten av Lappland",
     },
     intro: {

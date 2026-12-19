@@ -13,7 +13,7 @@ const en: SectionCopy = {
     allCategories: 'All categories →',
   },
   hero: {
-    eyebrow: 'Finnish Lapland · Aurora to midnight sun',
+    eyebrow: 'Finnish Lapland, aurora to midnight sun',
     lead: 'Snowmobile safaris, husky sledding, aurora hunts, smoke saunas, river rafting under the midnight sun. Book directly from hand-picked operators across Rovaniemi, Levi, Ylläs, Saariselkä and beyond.',
     primaryCta: 'Browse tours',
     secondaryCta: 'Browse Destinations',
@@ -34,7 +34,7 @@ const en: SectionCopy = {
     scrollAria: 'Scroll to categories',
   },
   summerBand: {
-    eyebrow: "Summer season · booking now",
+    eyebrow: "Summer season, booking now",
     h2: 'Lapland in summer is the best-kept secret.',
     lead: 'Midnight sun never sets. Forests open up. Salmon are running and the fells turn red with ruska from August. Most operators still have wide availability through June. By July the best slots are gone.',
     bookCta: 'Browse tours',
@@ -478,7 +478,7 @@ const en: SectionCopy = {
     verifyBanner: 'Regulations change every year. Check the official permit terms before you fish. Every figure below names and links its source.',
     readMore: 'Read more',
     hero: {
-      eyebrow: 'Finnish Lapland · Arctic Norway',
+      eyebrow: 'Finnish Lapland, Arctic Norway',
       title: 'Fishing in Lapland & the Arctic Ocean',
       sub: 'Three kinds of fishing, one trip: free ice fishing on frozen lakes, licensed summer salmon rivers, and king-crab safaris across the Norwegian border. Here is what is open in 2026, and the rules that keep the fish coming back.',
       ctaBook: 'Book a guided ice-fishing trip',
@@ -720,7 +720,7 @@ const en: SectionCopy = {
     anchorWatching: 'bear watching in Finland',
     anchorTour: 'bear tour in Finland',
     hero: {
-      eyebrow: 'Wildlife · On the edge of Lapland',
+      eyebrow: 'Wildlife, on the edge of Lapland',
       title: 'Bear Kuusamo, bear watching in Finland on the edge of Lapland',
     },
     intro: {

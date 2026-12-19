@@ -8,7 +8,7 @@ const nl: SectionCopy = {
     verifyBanner: "De regels veranderen elk jaar. Controleer de officiële vergunningsvoorwaarden voordat u gaat vissen. Elk cijfer hieronder noemt en linkt naar zijn bron.",
     readMore: "Lees verder",
     hero: {
-      eyebrow: "Fins Lapland · Arctisch Noorwegen",
+      eyebrow: "Fins Lapland, Arctisch Noorwegen",
       title: "Vissen in Lapland en de Noordelijke IJszee",
       sub: "Drie visgronden, één reis: gratis ijsvissen op bevroren meren, vergunningsplichtige zalmrivieren in de zomer en koningskrab-safari's over de Noorse grens. Wat er in 2026 open is – en de regels die de vis laten terugkeren.",
       ctaBook: "Boek een begeleide ijsvistocht",
@@ -247,7 +247,7 @@ const nl: SectionCopy = {
     bookCta: 'Bekijk tours', bookCtaShort: 'Bekijk tours', allDestinations: 'Alle bestemmingen →', allCategories: 'Alle categorieën →',
   },
   hero: {
-    eyebrow: 'Fins Lapland · Van noorderlicht tot middernachtzon',
+    eyebrow: 'Fins Lapland, van noorderlicht tot middernachtzon',
     lead: "Sneeuwscootersafari's, husky-safari's, noorderlichttochten, rooksauna's, rafting onder de middernachtzon. Boek direct bij zorgvuldig gekozen aanbieders in Rovaniemi, Levi, Ylläs, Saariselkä en daarbuiten.",
     primaryCta: 'Bekijk tours', secondaryCta: 'Bestemmingen bekijken',
     stayNearby: 'Overnachten in de buurt', stayNearbyDesc: 'Trip.com, beste tarieven',
@@ -263,7 +263,7 @@ const nl: SectionCopy = {
     scrollAria: 'Scroll naar categorieën',
   },
   summerBand: {
-    eyebrow: "Zomerseizoen · nu te boeken",
+    eyebrow: "Zomerseizoen, nu te boeken",
     h2: 'De zomer in Lapland is het best bewaarde geheim.',
     lead: 'De middernachtzon gaat nooit onder. Bossen openen zich. Zalm zwemt stroomopwaarts en vanaf augustus kleuren de fjälls rood door de ruska. De meeste aanbieders hebben tot juni ruime beschikbaarheid, in juli zijn de beste tijdslots al weg.',
     bookCta: 'Bekijk tours', browseCta: 'Bekijk zomergids',
@@ -658,7 +658,7 @@ const nl: SectionCopy = {
     anchorWatching: "beren spotten in Finland",
     anchorTour: "berentour in Finland",
     hero: {
-      eyebrow: "Wilde dieren · Aan de rand van Lapland",
+      eyebrow: "Wilde dieren, aan de rand van Lapland",
       title: "Bear Kuusamo, ethisch beren kijken in Finland aan de rand van Lapland",
     },
     intro: {

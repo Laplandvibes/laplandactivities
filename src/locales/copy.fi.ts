@@ -253,7 +253,7 @@ const fi: SectionCopy = {
     allCategories: 'Kaikki kategoriat →',
   },
   hero: {
-    eyebrow: 'Suomen Lappi · revontulet ja keskiyön aurinko',
+    eyebrow: 'Suomen Lappi, revontulet ja keskiyön aurinko',
     lead: 'Moottorikelkkasafareja, huskysafareja, revontuliretkiä, savusaunoja ja koskenlaskua keskiyön auringossa. Varaa suoraan luotettavilta paikallisilta toimijoilta Rovaniemellä, Levillä, Ylläksellä, Saariselällä ja muualla.',
     primaryCta: 'Selaa retkiä',
     secondaryCta: 'Selaa matkakohteita',
@@ -274,7 +274,7 @@ const fi: SectionCopy = {
     scrollAria: 'Vieritä kategorioihin',
   },
   summerBand: {
-    eyebrow: "Kesäkausi · varattavissa nyt",
+    eyebrow: "Kesäkausi, varattavissa nyt",
     h2: 'Lappi kesällä on parhaiten varjeltu salaisuus.',
     lead: 'Keskiyön aurinko ei laske. Metsät avautuvat. Lohi nousee ja tunturit punertuvat ruskan myötä elokuusta alkaen. Useimmilla toimijoilla on hyvin tilaa kesäkuun loppuun asti. Heinäkuussa parhaat ajat on jo varattu.',
     bookCta: 'Selaa retkiä',
@@ -740,7 +740,7 @@ const fi: SectionCopy = {
     anchorWatching: "karhunkatselua Suomessa",
     anchorTour: "karhuretkeä Suomessa",
     hero: {
-      eyebrow: "Luonto · Lapin rajalla",
+      eyebrow: "Luonto, Lapin rajalla",
       title: "Bear Kuusamo, karhunkatselua Suomessa aivan Lapin rajalla",
     },
     intro: {

@@ -8,7 +8,7 @@ const ko: SectionCopy = {
     verifyBanner: "규정은 해마다 바뀝니다. 낚시 전에 공식 허가 조건을 확인하세요. 아래 모든 수치는 출처를 명시하고 링크를 답니다.",
     readMore: "더 읽기",
     hero: {
-      eyebrow: "핀란드 라플란드 · 북극 노르웨이",
+      eyebrow: "핀란드 라플란드, 북극 노르웨이",
       title: "라플란드와 북극해에서 즐기는 낚시",
       sub: "세 곳의 어장, 한 번의 여행: 얼어붙은 호수에서의 무료 얼음낚시, 여름철 허가제 연어강, 그리고 노르웨이 국경 너머의 킹크랩 사파리. 2026년에 열려 있는 것과, 물고기가 계속 돌아오게 하는 규정을 정리했습니다.",
       ctaBook: "가이드 얼음낚시 투어 예약하기",
@@ -247,7 +247,7 @@ const ko: SectionCopy = {
     bookCta: '투어 둘러보기', bookCtaShort: '투어 둘러보기', allDestinations: '모든 목적지 →', allCategories: '모든 카테고리 →',
   },
   hero: {
-    eyebrow: '라플란드 · 오로라부터 백야까지',
+    eyebrow: '라플란드, 오로라부터 백야까지',
     lead: '스노모빌 사파리, 허스키 썰매, 오로라 헌트, 스모크 사우나, 백야 아래의 강 래프팅. 로바니에미, 레비, 윌래스, 사리셀카 등에서 엄선한 운영자에게 직접 예약하세요.',
     primaryCta: '투어 둘러보기', secondaryCta: '목적지 둘러보기',
     stayNearby: '인근 숙소', stayNearbyDesc: 'Trip.com, 최저가',
@@ -263,7 +263,7 @@ const ko: SectionCopy = {
     scrollAria: '카테고리로 스크롤',
   },
   summerBand: {
-    eyebrow: "여름 시즌 · 지금 예약 가능",
+    eyebrow: "여름 시즌, 지금 예약 가능",
     h2: '라플란드의 여름은 가장 잘 알려지지 않은 비밀입니다.',
     lead: '백야는 결코 지지 않습니다. 숲이 열립니다. 연어가 거슬러 오르고, 8월부터 산맥은 루스카로 붉게 물듭니다. 대부분의 운영자는 6월까지 폭넓은 가용성이 있지만, 7월이 되면 가장 좋은 시간은 모두 매진됩니다.',
     bookCta: '투어 둘러보기', browseCta: '여름 가이드 둘러보기',
@@ -661,7 +661,7 @@ const ko: SectionCopy = {
     anchorWatching: "핀란드 곰 관찰",
     anchorTour: "핀란드 곰 관찰 투어",
     hero: {
-      eyebrow: "야생동물 · 라플란드 경계에서",
+      eyebrow: "야생동물, 라플란드 경계에서",
       title: "Bear Kuusamo, 라플란드 경계의 핀란드 곰 관찰",
     },
     intro: {

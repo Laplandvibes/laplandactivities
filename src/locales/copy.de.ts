@@ -8,7 +8,7 @@ const de: SectionCopy = {
     verifyBanner: 'Die Vorschriften ändern sich jedes Jahr. Prüfen Sie die offiziellen Genehmigungsbedingungen vor dem Angeln. Jede Zahl unten nennt und verlinkt ihre Quelle.',
     readMore: "Weiterlesen",
     hero: {
-      eyebrow: 'Finnisch-Lappland · Arktisches Norwegen',
+      eyebrow: 'Finnisch-Lappland, Arktisches Norwegen',
       title: 'Angeln in Lappland & im Nordmeer',
       sub: 'Drei Angelreviere, eine Reise: kostenloses Eisangeln auf zugefrorenen Seen, lizenzierte Lachsflüsse im Sommer und Königskrabben-Safaris über die norwegische Grenze. Was 2026 geöffnet ist – und die Regeln, die dafür sorgen, dass die Fische zurückkehren.',
       ctaBook: 'Geführte Eisangeltour buchen',
@@ -253,7 +253,7 @@ const de: SectionCopy = {
     allCategories: 'Alle Kategorien →',
   },
   hero: {
-    eyebrow: 'Finnisch-Lappland · Nordlicht bis Mitternachtssonne',
+    eyebrow: 'Finnisch-Lappland, Nordlicht bis Mitternachtssonne',
     lead: 'Schneemobiltouren, Schlittenhundefahrten, Nordlicht-Touren, Rauchsaunas und Wildwasserfahrten unter der Mitternachtssonne. Buchen Sie direkt bei handverlesenen Anbietern in Rovaniemi, Levi, Ylläs, Saariselkä und darüber hinaus.',
     primaryCta: 'Touren ansehen',
     secondaryCta: 'Reiseziele entdecken',
@@ -274,7 +274,7 @@ const de: SectionCopy = {
     scrollAria: 'Zu Kategorien scrollen',
   },
   summerBand: {
-    eyebrow: "Sommersaison · jetzt buchbar",
+    eyebrow: "Sommersaison, jetzt buchbar",
     h2: 'Lappland im Sommer ist das bestgehütete Geheimnis.',
     lead: 'Die Mitternachtssonne geht nicht unter. Die Wälder öffnen sich. Der Lachs zieht, und ab August färben sich die Fjälls durch die Ruska rot. Bis Ende Juni haben die meisten Anbieter gute Verfügbarkeit, im Juli sind die besten Slots vergeben.',
     bookCta: 'Touren ansehen',
@@ -719,7 +719,7 @@ const de: SectionCopy = {
     anchorWatching: "Bärenbeobachtung in Finnland",
     anchorTour: "Bärentour in Finnland",
     hero: {
-      eyebrow: "Wildtiere · Am Rand Lapplands",
+      eyebrow: "Wildtiere, am Rand Lapplands",
       title: "Bear Kuusamo, Bärenbeobachtung in Finnland am Rand Lapplands",
     },
     intro: {

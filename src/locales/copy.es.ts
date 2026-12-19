@@ -8,7 +8,7 @@ const es: SectionCopy = {
     verifyBanner: 'Las normas cambian cada año: consulte las condiciones oficiales del permiso antes de pescar. Cada cifra de abajo cita y enlaza su fuente.',
     readMore: "Leer más",
     hero: {
-      eyebrow: 'Laponia finlandesa · Noruega ártica',
+      eyebrow: 'Laponia finlandesa, Noruega ártica',
       title: 'Pesca en Laponia y el océano Ártico',
       sub: 'Tres modalidades de pesca, un solo viaje: pesca en hielo gratuita en lagos helados, ríos de salmón con licencia en verano y safaris de cangrejo real al otro lado de la frontera noruega. Estas son las temporadas abiertas en 2026, y las normas que hacen que los peces sigan volviendo.',
       ctaBook: 'Reserve una salida guiada de pesca en hielo',
@@ -253,7 +253,7 @@ const es: SectionCopy = {
     allCategories: 'Todas las categorías →',
   },
   hero: {
-    eyebrow: 'Laponia finlandesa · de la aurora al sol de medianoche',
+    eyebrow: 'Laponia finlandesa, de la aurora al sol de medianoche',
     lead: 'Safaris en motonieve, trineo de huskies, caza de auroras, saunas de humo y rafting bajo el sol de medianoche. Reserve directamente con operadores cuidadosamente seleccionados en Rovaniemi, Levi, Ylläs, Saariselkä y más.',
     primaryCta: 'Ver tours',
     secondaryCta: 'Explorar destinos',
@@ -274,7 +274,7 @@ const es: SectionCopy = {
     scrollAria: 'Bajar a categorías',
   },
   summerBand: {
-    eyebrow: "Temporada de verano · reserva ya",
+    eyebrow: "Temporada de verano, reserva ya",
     h2: 'El verano en Laponia es el secreto mejor guardado.',
     lead: 'El sol de medianoche nunca se pone. Los bosques se abren. Suben los salmones y los fjells se vuelven rojos con el ruska desde agosto. La mayoría de operadores tienen disponibilidad hasta junio; en julio se acaban las mejores plazas.',
     bookCta: 'Ver tours',
@@ -719,7 +719,7 @@ const es: SectionCopy = {
     anchorWatching: "observación de osos en Finlandia",
     anchorTour: "tour de observación de osos en Finlandia",
     hero: {
-      eyebrow: "Fauna · Al borde de Laponia",
+      eyebrow: "Fauna, al borde de Laponia",
       title: "Bear Kuusamo, observación de osos en Finlandia al borde de Laponia",
     },
     intro: {

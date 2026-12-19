@@ -8,7 +8,7 @@ const fr: SectionCopy = {
     verifyBanner: 'La réglementation change chaque année : vérifiez les conditions officielles du permis avant de pêcher. Chaque chiffre ci-dessous cite et relie sa source.',
     readMore: "Lire la suite",
     hero: {
-      eyebrow: 'Laponie finlandaise · Norvège arctique',
+      eyebrow: 'Laponie finlandaise, Norvège arctique',
       title: 'Pêche en Laponie et dans l\'océan Arctique',
       sub: 'Trois terrains de pêche, un seul voyage : pêche sur glace gratuite sur les lacs gelés, rivières à saumon soumises à permis en été et safaris au crabe royal de l\'autre côté de la frontière norvégienne. Voici ce qui est ouvert en 2026, et les règles qui font revenir le poisson.',
       ctaBook: 'Réserver une sortie guidée de pêche blanche',
@@ -247,7 +247,7 @@ const fr: SectionCopy = {
     bookCta: 'Voir les tours', bookCtaShort: 'Voir les tours', allDestinations: 'Toutes les destinations →', allCategories: 'Toutes les catégories →',
   },
   hero: {
-    eyebrow: 'Laponie finlandaise · Des aurores au soleil de minuit',
+    eyebrow: 'Laponie finlandaise, des aurores au soleil de minuit',
     lead: "Safaris en motoneige, traîneau de huskies, chasse aux aurores, saunas à fumée, rafting sous le soleil de minuit. Réservez directement auprès d'opérateurs choisis avec soin à Rovaniemi, Levi, Ylläs, Saariselkä et au-delà.",
     primaryCta: 'Voir les tours', secondaryCta: 'Parcourir les destinations',
     stayNearby: 'Hébergement à proximité', stayNearbyDesc: 'Trip.com, meilleurs tarifs',
@@ -263,7 +263,7 @@ const fr: SectionCopy = {
     scrollAria: 'Faire défiler vers les catégories',
   },
   summerBand: {
-    eyebrow: "Saison estivale · réservez maintenant",
+    eyebrow: "Saison estivale, réservez maintenant",
     h2: "L'été en Laponie est le secret le mieux gardé.",
     lead: "Le soleil de minuit ne se couche jamais. Les forêts s'ouvrent. Le saumon remonte les rivières et les fjälls virent au rouge avec le ruska dès août. La plupart des opérateurs ont encore beaucoup de disponibilité jusqu'en juin ; en juillet, les meilleurs créneaux sont déjà partis.",
     bookCta: 'Voir les tours', browseCta: "Voir le guide d'été",
@@ -658,7 +658,7 @@ const fr: SectionCopy = {
     anchorWatching: "observation des ours en Finlande",
     anchorTour: "circuit d'observation des ours en Finlande",
     hero: {
-      eyebrow: "Faune · Aux portes de la Laponie",
+      eyebrow: "Faune, aux portes de la Laponie",
       title: "Bear Kuusamo, observation des ours en Finlande aux portes de la Laponie",
     },
     intro: {

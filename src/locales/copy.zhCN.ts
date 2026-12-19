@@ -8,7 +8,7 @@ const zhCN: SectionCopy = {
     verifyBanner: "规定每年都会变化，钓鱼前请查阅官方许可条款。下文每一个数字都标明并链接其来源。",
     readMore: "展开全文",
     hero: {
-      eyebrow: "芬兰拉普兰 · 北极挪威",
+      eyebrow: "芬兰拉普兰，北极挪威",
       title: "拉普兰与北冰洋钓鱼指南",
       sub: "三处渔场，一趟旅程：冰封湖面上的免费冰钓、夏季的持证三文鱼河，以及跨越挪威边境的帝王蟹之旅。这里列出 2026 年开放的项目，以及让鱼群得以延续的规定。",
       ctaBook: "预订有向导的冰钓之旅",
@@ -253,7 +253,7 @@ const zhCN: SectionCopy = {
     allCategories: '全部分类 →',
   },
   hero: {
-    eyebrow: '芬兰拉普兰 · 从北极光到午夜阳光',
+    eyebrow: '芬兰拉普兰，从北极光到午夜阳光',
     lead: '雪地摩托安全游、哈士奇雪橇、极光追逐、烟桑拿、午夜阳光下的漂流。直接向罗瓦涅米、莱维、于拉斯、萨利色尔卡等地的精选运营商预订。',
     primaryCta: '浏览行程',
     secondaryCta: '浏览目的地',
@@ -274,7 +274,7 @@ const zhCN: SectionCopy = {
     scrollAria: '滚动到分类',
   },
   summerBand: {
-    eyebrow: "夏季 · 现可预订",
+    eyebrow: "夏季，现可预订",
     h2: '夏天的拉普兰是最被低估的秘密。',
     lead: '午夜阳光永不落下，森林敞开，八月起鲑鱼洄游、山地泛红。多数运营商在六月仍有充足名额，七月后好位置便所剩无几。',
     bookCta: '浏览行程',
@@ -719,7 +719,7 @@ const zhCN: SectionCopy = {
     anchorWatching: "芬兰观熊体验",
     anchorTour: "芬兰观熊之旅",
     hero: {
-      eyebrow: "野生动物 · 拉普兰边缘",
+      eyebrow: "野生动物，拉普兰边缘",
       title: "Bear Kuusamo，在芬兰拉普兰边缘观熊",
     },
     intro: {

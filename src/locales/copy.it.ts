@@ -8,7 +8,7 @@ const it: SectionCopy = {
     verifyBanner: 'Le regole cambiano ogni anno: verifichi le condizioni ufficiali del permesso prima di pescare. Ogni cifra qui sotto cita e collega la propria fonte.',
     readMore: "Continua a leggere",
     hero: {
-      eyebrow: 'Lapponia finlandese · Norvegia artica',
+      eyebrow: 'Lapponia finlandese, Norvegia artica',
       title: 'Pesca in Lapponia e nell\'oceano Artico',
       sub: 'Tre aree di pesca, un solo viaggio: pesca sul ghiaccio gratuita sui laghi gelati, fiumi da salmone con permesso di pesca in estate e safari al granchio reale oltre il confine norvegese. Ecco cosa è aperto nel 2026, e le regole che fanno tornare il pesce.',
       ctaBook: 'Prenota un\'uscita guidata di pesca sul ghiaccio',
@@ -247,7 +247,7 @@ const it: SectionCopy = {
     bookCta: 'Sfoglia i tour', bookCtaShort: 'Sfoglia i tour', allDestinations: 'Tutte le destinazioni →', allCategories: 'Tutte le categorie →',
   },
   hero: {
-    eyebrow: 'Lapponia finlandese · Dall\'aurora al sole di mezzanotte',
+    eyebrow: 'Lapponia finlandese, dall\'aurora al sole di mezzanotte',
     lead: 'Safari in motoslitta, slitta trainata dagli husky, caccia all\'aurora, saune a fumo, rafting fluviale sotto il sole di mezzanotte. Prenoti direttamente da operatori scelti con cura a Rovaniemi, Levi, Ylläs, Saariselkä e oltre.',
     primaryCta: 'Sfoglia i tour', secondaryCta: 'Sfoglia destinazioni',
     stayNearby: 'Alloggio vicino', stayNearbyDesc: 'Trip.com, tariffe migliori',
@@ -263,7 +263,7 @@ const it: SectionCopy = {
     scrollAria: 'Scorri verso le categorie',
   },
   summerBand: {
-    eyebrow: "Stagione estiva · prenota ora",
+    eyebrow: "Stagione estiva, prenota ora",
     h2: "L'estate in Lapponia è il segreto meglio custodito.",
     lead: "Il sole di mezzanotte non tramonta mai. Le foreste si aprono. Risalgono i salmoni e i fjell virano al rosso del ruska da agosto. La maggior parte degli operatori ha ampia disponibilità fino a giugno, a luglio i posti migliori sono già andati.",
     bookCta: 'Sfoglia i tour', browseCta: 'Sfoglia la guida estiva',
@@ -658,7 +658,7 @@ const it: SectionCopy = {
     anchorWatching: "osservazione degli orsi in Finlandia",
     anchorTour: "tour di osservazione degli orsi in Finlandia",
     hero: {
-      eyebrow: "Fauna selvatica · Ai margini della Lapponia",
+      eyebrow: "Fauna selvatica, ai margini della Lapponia",
       title: "Bear Kuusamo, osservazione degli orsi in Finlandia ai margini della Lapponia",
     },
     intro: {
