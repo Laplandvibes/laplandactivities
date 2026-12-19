@@ -83,7 +83,7 @@ const nl: SectionCopy = {
         },
         {
           name: "Ivalojoki",
-          badge: "Vlagzalm en forel · maandags gesloten",
+          badge: "Vlagzalm en forel, maandags gesloten",
           body: "Goudzoekgebied dat uitmondt in het Inari-meer, en de belangrijkste paairivier voor de wilde meerforel van Inari. Het seizoen van 2026 op het traject Toloskoski–Appisjokisuu loopt van 17 juni tot 31 augustus, met alle visserij gesloten op elke maandag (00:00–23:59) vanaf 15 juni. Data volgens eräluvat.fi-gebied 1581.",
           crNote: "De meerforel van de Inari-stam is beschermd: forel met intacte vetvin onder 50 cm (ten noorden van 67°N) gaat meteen terug, en de rivier sluit voor forel van 1 sept–30 nov.",
           officialLabel: "Vergunning: eräluvat.fi gebied 1581",
@@ -290,7 +290,7 @@ const nl: SectionCopy = {
     lodging: [
       { name: 'Glazen iglo\'s', blurb: 'Slaap onder het noorderlicht door een gewelfd glazen dak. De meest geboekte Lapland-nachten.' },
       { name: 'Houten hutten aan het meer', blurb: 'Rooksauna, houtgestookte hot tub, eigen steiger. Het hele jaar door.' },
-      { name: 'Fjäll-resorts', blurb: 'Levi · Ylläs · Saariselkä · Ruka (Kuusamo, net ten zuiden van Lapland), ski-in/ski-out plus zomeractiviteiten.' },
+      { name: 'Fjäll-resorts', blurb: 'Levi, Ylläs, Saariselkä en Ruka (Kuusamo, net ten zuiden van Lapland), ski-in/ski-out plus zomeractiviteiten.' },
       { name: 'Boutique in de stad', blurb: 'Rovaniemi, Kemi, Ivalo, designhotels met keuken en toegang tot het centrum.' },
       { name: 'Rooksauna-hutten', blurb: 'De echte savusauna-ervaring, klein, donker, belachelijk heet.' },
     ],

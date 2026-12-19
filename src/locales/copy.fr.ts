@@ -83,7 +83,7 @@ const fr: SectionCopy = {
         },
         {
           name: 'Ivalojoki',
-          badge: 'Ombre et truite · fermé le lundi',
+          badge: 'Ombre et truite, fermé le lundi',
           body: 'Pays d\'orpaillage se jetant dans le lac Inari, et la rivière de fraie clé de la truite lacustre sauvage d\'Inari. La saison 2026 sur la section Toloskoski–Appisjokisuu court du 17 juin au 31 août, toute pêche fermée chaque lundi (00h00–23h59) à partir du 15 juin. Dates selon la zone 1581 d\'eräluvat.fi.',
           crNote: 'La truite lacustre de souche Inari est protégée : les truites à adipeuse intacte de moins de 50 cm (au nord du 67e N) repartent directement, et la rivière ferme à la truite du 1er sep au 30 nov.',
           officialLabel: 'Permis : eräluvat.fi zone 1581',
@@ -290,7 +290,7 @@ const fr: SectionCopy = {
     lodging: [
       { name: 'Igloos de verre', blurb: 'Dormez sous les aurores à travers un toit de verre bombé. Les nuitées les plus réservées de Laponie.' },
       { name: 'Chalets en rondins au bord du lac', blurb: 'Sauna à fumée, bain chaud au feu de bois, ponton privé. Toute l\'année.' },
-      { name: 'Resorts en fjäll', blurb: 'Levi · Ylläs · Saariselkä · Ruka (Kuusamo, juste au sud de la Laponie), ski au pied et activités d\'été.' },
+      { name: 'Resorts en fjäll', blurb: 'Levi, Ylläs, Saariselkä et Ruka (Kuusamo, juste au sud de la Laponie), ski au pied et activités d\'été.' },
       { name: 'Boutique en ville', blurb: 'Rovaniemi, Kemi, Ivalo, hôtels design avec cuisine et accès au centre.' },
       { name: 'Cabanes sauna à fumée', blurb: 'La vraie expérience savusauna, petite, sombre, ridiculement chaude.' },
     ],

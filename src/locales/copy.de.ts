@@ -83,7 +83,7 @@ const de: SectionCopy = {
         },
         {
           name: 'Ivalojoki',
-          badge: 'Äsche & Forelle · montags gesperrt',
+          badge: 'Äsche & Forelle, montags gesperrt',
           body: 'Goldwäscher-Land, das in den Inarisee mündet, und der wichtigste Laichfluss für die wilde Inari-Seeforelle. Die Saison 2026 auf der Strecke Toloskoski–Appisjokisuu läuft vom 17. Juni bis 31. August, wobei ab dem 15. Juni jeden Montag (00:00–23:59) jegliches Angeln gesperrt ist. Daten laut eräluvat.fi-Gebiet 1581.',
           crNote: 'Die Seeforelle des Inari-Stamms ist geschützt; Forellen mit intakter Fettflosse unter 50 cm (nördlich von 67°N) gehen sofort zurück, und der Fluss ist vom 1. Sept.–30. Nov. für Forelle gesperrt.',
           officialLabel: 'Genehmigung: eräluvat.fi Gebiet 1581',
@@ -305,7 +305,7 @@ const de: SectionCopy = {
     lodging: [
       { name: 'Glas-Iglus', blurb: 'Schlafen Sie unter Nordlichtern durch ein gewölbtes Glasdach. Die meistgebuchten Nächte Lapplands.' },
       { name: 'Blockhütten am See', blurb: 'Rauchsauna, holzbefeuerter Hot Tub, eigener Steg. Ganzjährig.' },
-      { name: 'Fjäll-Resorts', blurb: 'Levi · Ylläs · Saariselkä · Ruka (Kuusamo, knapp südlich der Grenze Lapplands): Ski-in/Ski-out plus Sommeraktivitäten.' },
+      { name: 'Fjäll-Resorts', blurb: 'Levi, Ylläs, Saariselkä und Ruka (Kuusamo, knapp südlich der Grenze Lapplands): Ski-in/Ski-out plus Sommeraktivitäten.' },
       { name: 'Boutique-Stadthotels', blurb: 'Rovaniemi, Kemi, Ivalo: Designhotels mit Küche und Stadtzugang.' },
       { name: 'Rauchsaunahütten', blurb: 'Das echte Savusauna-Erlebnis: klein, dunkel, unfassbar heiß.' },
     ],

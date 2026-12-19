@@ -83,7 +83,7 @@ const it: SectionCopy = {
         },
         {
           name: 'Ivalojoki',
-          badge: 'Temolo e trota · lunedì chiuso',
+          badge: 'Temolo e trota, lunedì chiuso',
           body: 'Terra di ricerca dell\'oro che sfocia nel lago Inari, e il fiume di frega chiave per la trota lacustre selvatica di Inari. La stagione 2026 sul tratto Toloskoski–Appisjokisuu va dal 17 giugno al 31 agosto, con ogni pesca chiusa ogni lunedì (00:00–23:59) dal 15 giugno. Date secondo l\'area 1581 di eräluvat.fi.',
           crNote: 'La trota lacustre del ceppo di Inari è protetta: le trote con pinna adiposa intatta sotto i 50 cm (a nord dei 67°N) tornano subito in acqua, e il fiume chiude alla trota dal 1º set al 30 nov.',
           officialLabel: 'Permesso: eräluvat.fi area 1581',
@@ -290,7 +290,7 @@ const it: SectionCopy = {
     lodging: [
       { name: 'Iglù di vetro', blurb: 'Dorma sotto l\'aurora attraverso un tetto di vetro curvo. Le notti più prenotate della Lapponia.' },
       { name: 'Baite in legno sul lago', blurb: 'Sauna a fumo, vasca riscaldata a legna, pontile privato. Tutto l\'anno.' },
-      { name: 'Resort in fjell', blurb: 'Levi · Ylläs · Saariselkä · Ruka (Kuusamo, appena a sud della Lapponia), ski-in/ski-out più attività estive.' },
+      { name: 'Resort in fjell', blurb: 'Levi, Ylläs, Saariselkä e Ruka (Kuusamo, appena a sud della Lapponia), ski-in/ski-out più attività estive.' },
       { name: 'Boutique in città', blurb: 'Rovaniemi, Kemi, Ivalo, hotel di design con cucina e accesso al centro.' },
       { name: 'Cabine sauna a fumo', blurb: 'La vera esperienza savusauna, piccola, buia, incredibilmente calda.' },
     ],

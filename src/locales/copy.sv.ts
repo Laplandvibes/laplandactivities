@@ -65,7 +65,7 @@ const sv: SectionCopy = {
     lodging: [
       { name: 'Glasigloo', blurb: 'Sov under norrskenet genom ett välvt glastak. Lapplands mest bokade nätter.' },
       { name: 'Timmerstugor vid sjön', blurb: 'Rökbastu, vedeldad badtunna, egen brygga. Året runt.' },
-      { name: 'Fjällorter', blurb: 'Levi · Ylläs · Saariselkä · Ruka (Kuusamo, strax söder om Lapplands gräns). Ski-in/ski-out samt sommaraktiviteter.' },
+      { name: 'Fjällorter', blurb: 'Levi, Ylläs, Saariselkä och Ruka (Kuusamo, strax söder om Lapplands gräns). Ski-in/ski-out samt sommaraktiviteter.' },
       { name: 'Boutiquehotell i stan', blurb: 'Rovaniemi, Kemi, Ivalo. Designhotell med kök och nära till stadslivet.' },
       { name: 'Rökbastustugor', blurb: 'Den äkta savusaunan: liten, mörk och absurt varm.' },
     ],
@@ -553,7 +553,7 @@ const sv: SectionCopy = {
         },
         {
           name: 'Ivalojoki',
-          badge: 'Harr och öring · Stängt på måndagar',
+          badge: 'Harr och öring, stängt på måndagar',
           body: 'Guldvaskningsland som rinner ut i Enare träsk, och den viktigaste lekälven för den vilda Inari-insjööringen. Säsongen 2026 på sträckan Toloskoski–Appisjokisuu löper 17 juni–31 augusti, med allt fiske stängt varje måndag (00.00–23.59) från och med 15 juni. Datum enligt eräluvat.fi område 1581.',
           crNote: 'Inari-stammens insjööring är fridlyst: öring med kvarsittande fettfena under 50 cm (norr om 67°N) släpps direkt tillbaka, och älven stängs för öring 1 september–30 november.',
           officialLabel: 'Tillstånd: eräluvat.fi område 1581',

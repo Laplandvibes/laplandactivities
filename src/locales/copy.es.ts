@@ -83,7 +83,7 @@ const es: SectionCopy = {
         },
         {
           name: 'Ivalojoki',
-          badge: 'Tímalo y trucha · lunes cerrado',
+          badge: 'Tímalo y trucha, lunes cerrado',
           body: 'Tierra de búsqueda de oro que desemboca en el lago Inari, y el río de desove clave para la trucha lacustre salvaje de Inari. La temporada de 2026 en el tramo Toloskoski–Appisjokisuu va del 17 de junio al 31 de agosto, con toda la pesca cerrada cada lunes (00:00–23:59) desde el 15 de junio. Fechas según la zona 1581 de eräluvat.fi.',
           crNote: 'La trucha lacustre de la cepa de Inari está protegida: las truchas con aleta adiposa intacta de menos de 50 cm (al norte de 67°N) vuelven directas al agua, y el río cierra para la trucha del 1 sep al 30 nov.',
           officialLabel: 'Permiso: eräluvat.fi zona 1581',
@@ -305,7 +305,7 @@ const es: SectionCopy = {
     lodging: [
       { name: 'Iglús de cristal', blurb: 'Duerma bajo la aurora con un techo curvo de cristal. Las noches más reservadas de Laponia.' },
       { name: 'Cabañas junto al lago', blurb: 'Saunas de humo, jacuzzis a leña, embarcadero propio. Todo el año.' },
-      { name: 'Resorts en fjell', blurb: 'Levi · Ylläs · Saariselkä · Ruka (Kuusamo, justo al sur de Laponia): ski-in/ski-out y actividades de verano.' },
+      { name: 'Resorts en fjell', blurb: 'Levi, Ylläs, Saariselkä y Ruka (Kuusamo, justo al sur de Laponia): ski-in/ski-out y actividades de verano.' },
       { name: 'Hoteles boutique de ciudad', blurb: 'Rovaniemi, Kemi, Ivalo: hoteles de diseño con cocina y acceso urbano.' },
       { name: 'Cabañas con sauna de humo', blurb: 'La auténtica savusauna: pequeña, oscura, ridículamente caliente.' },
     ],

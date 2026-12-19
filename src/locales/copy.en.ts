@@ -65,7 +65,7 @@ const en: SectionCopy = {
     lodging: [
       { name: 'Glass Igloos', blurb: 'Sleep under aurora through a curved glass roof. Most-booked Lapland nights.' },
       { name: 'Lakeside log cabins', blurb: 'Smoke saunas, wood-fired hot tubs, your own dock. Year-round.' },
-      { name: 'Fell resorts', blurb: 'Levi · Ylläs · Saariselkä · Ruka (Kuusamo, just south of the Lapland border). Ski-in, ski-out, plus summer activities.' },
+      { name: 'Fell resorts', blurb: 'Levi, Ylläs, Saariselkä and Ruka (Kuusamo, just south of the Lapland border). Ski-in, ski-out, plus summer activities.' },
       { name: 'Boutique city', blurb: 'Rovaniemi, Kemi, Ivalo. Design hotels with a kitchen and city access.' },
       { name: 'Smoke sauna cabins', blurb: 'The real savusauna: small, dark, ridiculously hot.' },
     ],
@@ -553,7 +553,7 @@ const en: SectionCopy = {
         },
         {
           name: 'Ivalojoki',
-          badge: 'Grayling & trout · Mondays closed',
+          badge: 'Grayling and trout, closed on Mondays',
           body: 'Gold-panning country flowing into Lake Inari, and the key spawning river for the wild Inari lake trout. The 2026 season on the Toloskoski–Appisjokisuu stretch runs 17 June to 31 August, with all fishing closed every Monday (00:00–23:59) from 15 June. Dates per eräluvat.fi area 1581.',
           crNote: 'The Inari-strain lake trout is protected; adipose-fin-present trout under 50 cm (north of 67°N) go straight back, and the river closes for trout 1 Sept–30 Nov.',
           officialLabel: 'Permit: eräluvat.fi area 1581',

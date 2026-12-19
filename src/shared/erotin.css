@@ -9,24 +9,16 @@
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  column-gap: var(--lv-erotin-vali, 1.1em);
+  column-gap: var(--lv-erotin-vali, 1.6em);
   row-gap: 0.15em;
   overflow: clip;
   overflow-clip-margin: 3px;
 }
 .lv-erotin > * { position: relative; min-width: 0; }
-.lv-erotin > * + *::before {
-  content: "·";
-  content: "·" / "";
-  position: absolute;
-  inset-inline-start: calc(var(--lv-erotin-vali, 1.1em) / -2);
-  transform: translateX(-50%);
-  opacity: 0.5;
-  pointer-events: none;
-}
+/* 19.12.2026: ei pistettä kohtien välissä (Vesa 17.12.2026: "ei välipisteitä tekstien erottimena", SAANNOT.md kohta 21).
+   Väli erottaa kohdat, ja sitä kasvatettiin, jotta ne eivät lue yhtenä lauseena. */
 /* A centred row (text-center below lg, left from lg): below 1024 px the items stack, centred, with no dots
    (a centred line's first item is not at the box edge, so its dot would show); from 1024 px the row above. */
 @media (max-width: 1023.98px) {
   .lv-erotin.lv-erotin-pino { flex-direction: column; align-items: center; }
-  .lv-erotin.lv-erotin-pino > *::before { content: none; }
 }

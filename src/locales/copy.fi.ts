@@ -83,7 +83,7 @@ const fi: SectionCopy = {
         },
         {
           name: 'Ivalojoki',
-          badge: 'Harjus ja taimen · maanantaisin kiinni',
+          badge: 'Harjus ja taimen, maanantaisin kiinni',
           body: 'Kullanhuuhdontaseutua, joka laskee Inarijärveen, ja villin Inarin järvitaimenen keskeinen kutujoki. Vuoden 2026 kausi Toloskoski–Appisjokisuu-osuudella kestää 17. kesäkuuta–31. elokuuta, ja kaikki kalastus on kiellettyä joka maanantai (00:00–23:59) 15. kesäkuuta alkaen. Päivämäärät eräluvat.fi-alueelta 1581.',
           crNote: 'Inarin kannan järvitaimen on rauhoitettu: rasvaevällinen taimen alle 50 cm (67°N pohjoispuolella) menee suoraan takaisin, ja joki on taimenelle kiinni 1.9.–30.11.',
           officialLabel: 'Lupa: eräluvat.fi alue 1581',
@@ -305,7 +305,7 @@ const fi: SectionCopy = {
     lodging: [
       { name: 'Lasi-iglut', blurb: 'Nuku revontulien alla kaarevan lasikaton kautta. Lapin kysytyimmät yöt.' },
       { name: 'Järvenrantamökit', blurb: 'Savusauna, puulämmitteinen palju, oma laituri. Ympärivuotinen.' },
-      { name: 'Tunturikeskukset', blurb: 'Levi · Ylläs · Saariselkä · Ruka (Kuusamo, aivan Lapin rajan eteläpuolella). Rinteet vieressä ja kesäaktiviteetit.' },
+      { name: 'Tunturikeskukset', blurb: 'Levi, Ylläs, Saariselkä ja Ruka (Kuusamo, aivan Lapin rajan eteläpuolella). Rinteet vieressä ja kesäaktiviteetit.' },
       { name: 'Boutique-kaupunkihotellit', blurb: 'Rovaniemi, Kemi, Ivalo. Design-hotellit keittiöllä ja keskustan vieressä.' },
       { name: 'Savusaunamökit', blurb: 'Aito savusaunakokemus: pieni, pimeä, järjettömän kuuma.' },
     ],
