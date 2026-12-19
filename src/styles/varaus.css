@@ -184,8 +184,9 @@
 .vr-palkki > div + div { border-left: 1.5px solid #9DB4D2; }
 .vr-kentta { position: relative; min-width: 0; }
 .vr-kentta label { display: block; padding: 10px 14px 0; font-size: 13.5px; font-weight: 600; line-height: 1.2; color: #475569; }
-.vr-kentta select { appearance: none; width: 100%; height: 40px; padding: 0 34px 6px 14px; border: 0; background: transparent; color: #0F172A; font: 700 16px/1.2 var(--font-body); text-overflow: ellipsis; cursor: pointer; }
-.vr-kentta svg { position: absolute; right: 12px; bottom: 14px; width: 18px; height: 18px; color: #002F6C; pointer-events: none; }
+.vr-kentta select { appearance: none; -webkit-appearance: none; width: 100%; height: 40px; padding: 0 50px 6px 14px; border: 0; background: transparent; color: #0F172A; font: 700 16px/1.2 var(--font-body); text-overflow: ellipsis; cursor: pointer; }
+/* Sääntö 64 (Vesa 18.12.2026): nuoli 32 px ruudussa 11 px reunasta, teksti loppuu ennen sitä. Puhelimen puolikas kenttä 50 px, muuten 62 px. */
+.vr-kentta svg { position: absolute; right: 11px; bottom: 9px; width: 32px; height: 32px; padding: 8px; border-radius: 10px; background: #E3ECF8; color: #002F6C; stroke-width: 2.4; pointer-events: none; }
 .vr-kentta.vr-mitakentta { border-top: 1.5px solid #9DB4D2; grid-column: 1 / -1; }
 .vr-mita { display: none; }
 .vr-mita > p { font-size: 16px; font-weight: 650; line-height: 1.2; color: #0F172A; margin-bottom: 7px; }
@@ -212,7 +213,7 @@
 .vr-kortit + .vr-mainos { margin-top: 28px; }
 @media (min-width: 640px) { .vr-mainos { flex-direction: row; align-items: center; } .vr-mainos img { width: 38%; max-width: 360px; height: 200px; flex: none; } .vr-mainos > div { flex: 1; } }
 .vr-kentta select:focus-visible { outline: 3px solid #0F172A; outline-offset: -3px; border-radius: 14px; }
-@media (min-width: 640px) { .vr-palkki { grid-template-columns: repeat(3, 1fr); } .vr-kentta.vr-mitakentta { border-top: 0; border-left: 1.5px solid #9DB4D2; grid-column: auto; } .vr-ruudukko { padding: 22px 24px 0; gap: 22px; } .vr-sivu .vr-listaotsikko h1 { font-size: 38px; } }
+@media (min-width: 640px) { .vr-kentta select { padding-right: 62px; } .vr-palkki { grid-template-columns: repeat(3, 1fr); } .vr-kentta.vr-mitakentta { border-top: 0; border-left: 1.5px solid #9DB4D2; grid-column: auto; } .vr-ruudukko { padding: 22px 24px 0; gap: 22px; } .vr-sivu .vr-listaotsikko h1 { font-size: 38px; } }
 @media (min-width: 1024px) {
   .vr-ruudukko { grid-template-columns: 296px minmax(0, 1fr); gap: 28px; padding: 28px 32px 0; align-items: start; }
   .vr-valinnat { border-radius: 20px; overflow: visible; padding: 18px; }
@@ -220,9 +221,9 @@
   .vr-palkki > div + div { border-left: 0; margin-top: 16px; }
   .vr-kentta.vr-mitakentta { display: none; }
   .vr-kentta label { padding: 0; margin-bottom: 7px; font-size: 16px; font-weight: 650; color: #0F172A; }
-  .vr-kentta select { height: 54px; padding: 0 40px 0 14px; border: 1.5px solid #7F9CC2; border-radius: 12px; background: #FFFFFF; font-size: 16.5px; }
+  .vr-kentta select { height: 54px; padding: 0 62px 0 14px; border: 1.5px solid #7F9CC2; border-radius: 12px; background: #FFFFFF; font-size: 16.5px; }
   .vr-kentta select:hover { border-color: #002F6C; }
-  .vr-kentta svg { right: 14px; bottom: 18px; }
+  .vr-kentta svg { right: 11px; bottom: 11px; }
   .vr-mita { display: block; padding-top: 16px; }
   .vr-sivu .vr-listaotsikko h1 { font-size: 46px; }
   .vr-listaotsikko { margin: 2px 2px 18px; }
