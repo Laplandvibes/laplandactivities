@@ -288,7 +288,7 @@ const ko: SectionCopy = {
     lead: '액티비티는 쉽습니다. 대부분의 운영자가 자리를 추가하기 때문입니다. 정작 원하시는 숙소는 몇 달 전에 매진됩니다. 방을 먼저 잡고 그 다음에 투어를 예약하세요.',
     compareCta: '라플란드 호텔 비교',
     lodging: [
-      { name: '글래스 이글루', blurb: '곡면 유리 천장으로 오로라 아래서 잠들기. 라플란드에서 가장 많이 예약되는 숙소.' },
+      { name: '글래스 이글루', blurb: '곡면 유리 천장으로 오로라 아래서 잠들기.' },
       { name: '호숫가 로그 캐빈', blurb: '스모크 사우나, 장작 핫텁, 전용 부두. 연중 운영.' },
       { name: '산악 리조트', blurb: '레비, 윌래스, 사리셀카, 루카(쿠사모, 라플란드 바로 남쪽), 스키인/스키아웃과 여름 액티비티.' },
       { name: '부티크 시티', blurb: '로바니에미, 케미, 이발로, 주방이 있는 디자인 호텔, 도심 접근성.' },
@@ -384,7 +384,7 @@ const ko: SectionCopy = {
     kicker: '무엇을 할까', h1: '액티비티 카테고리',
     lead: '북극을 체험하는 9가지 방법, 주제를 고르면 엄선한 운영자로 안내해드립니다.',
     activitiesLabel: '액티비티', exploreAdventures: '어드벤처 탐색', explore: '둘러보기',
-    gygTitle: '가장 많이 예약된 투어 둘러보기', gygEyebrow: '모든 카테고리에서',
+    gygTitle: '라플란드 투어 둘러보기', gygEyebrow: '모든 카테고리에서',
   },
   categoryPage: {
     notFoundH1: '카테고리를 찾을 수 없음', backCategories: '← 카테고리로 돌아가기',
@@ -400,7 +400,7 @@ const ko: SectionCopy = {
     kicker: '어디로 갈까', h1: '목적지',
     lead: '라플란드와 이웃한 쿠사모의 10개 대표 목적지, 각각 고유한 개성과 운영자 네트워크를 갖추고 있습니다.',
     activitiesLabel: '액티비티', explore: '둘러보기',
-    gygTitle: '가장 많이 예약된 라플란드 투어', gygEyebrow: '모든 목적지에서',
+    gygTitle: '라플란드 전역의 예약 가능한 투어', gygEyebrow: '모든 목적지에서',
   },
   destinationPage: {
     notFoundH1: '목적지를 찾을 수 없음', backDestinations: '← 목적지로 돌아가기',
@@ -424,7 +424,6 @@ const ko: SectionCopy = {
       rovaniemi: [
         { tip: '크루즈 버스 인파를 피하려면 산타클로스 마을은 이른 아침에 방문하세요.', icon: '🎅' },
         { tip: '북극권 선을 넘는 것은 무료지만, 횡단 증명서는 유료 기념품으로 북극권 관광안내소에서 구입합니다.', icon: '📜' },
-        { tip: 'Arktikum에는 라플란드 최고의 오로라 전시가 있습니다.', icon: '🏛️' },
       ],
       levi: [
         { tip: '훌루 포로(Hullu Poro)는 라플란드에서 가장 시끌벅적한 애프터 스키, 금요일에 가세요.', icon: '🍺' },

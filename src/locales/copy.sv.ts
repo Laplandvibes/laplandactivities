@@ -63,7 +63,7 @@ const sv: SectionCopy = {
     lead: 'Aktiviteter är enkelt, eftersom de flesta researrangörer utökar kapaciteten. Boendet du egentligen vill ha blir slutbokat månader i förväg. Säkra rummet först och boka sedan turerna.',
     compareCta: 'Jämför hotell i Lappland',
     lodging: [
-      { name: 'Glasigloo', blurb: 'Sov under norrskenet genom ett välvt glastak. Lapplands mest bokade nätter.' },
+      { name: 'Glasigloo', blurb: 'Sov under norrskenet genom ett välvt glastak.' },
       { name: 'Timmerstugor vid sjön', blurb: 'Rökbastu, vedeldad badtunna, egen brygga. Året runt.' },
       { name: 'Fjällorter', blurb: 'Levi, Ylläs, Saariselkä och Ruka (Kuusamo, strax söder om Lapplands gräns). Ski-in/ski-out samt sommaraktiviteter.' },
       { name: 'Boutiquehotell i stan', blurb: 'Rovaniemi, Kemi, Ivalo. Designhotell med kök och nära till stadslivet.' },
@@ -186,7 +186,7 @@ const sv: SectionCopy = {
     activitiesLabel: 'aktiviteter',
     exploreAdventures: 'Utforska äventyr',
     explore: 'Utforska',
-    gygTitle: 'Utforska de mest bokade turerna',
+    gygTitle: 'Utforska turer i Lappland',
     gygEyebrow: 'I alla kategorier',
   },
   categoryPage: {
@@ -208,7 +208,7 @@ const sv: SectionCopy = {
     lead: 'Tio ikoniska resmål i Lappland och grannstaden Kuusamo, var och en med sin egen karaktär och sitt eget nätverk av researrangörer.',
     activitiesLabel: 'aktiviteter',
     explore: 'Utforska',
-    gygTitle: 'Lapplands mest bokade turer',
+    gygTitle: 'Bokningsbara turer i hela Lappland',
     gygEyebrow: 'På alla resmål',
   },
   destinationPage: {
@@ -242,7 +242,6 @@ const sv: SectionCopy = {
       rovaniemi: [
         { tip: 'Besök Jultomtens by tidigt på morgonen för att slippa bussgrupperna.', icon: '🎅' },
         { tip: 'Att korsa polcirkeln är gratis, men diplomet är en souvenir som kostar och köps på turistinformationen vid polcirkeln.', icon: '📜' },
-        { tip: 'Arktikum har Finlands mest omfattande norrskensutställning.', icon: '🏛️' },
       ],
       levi: [
         { tip: 'Hullu Poro är Lapplands mest högljudda après-ski. Gå dit en fredag.', icon: '🍺' },

@@ -303,7 +303,7 @@ const zhCN: SectionCopy = {
     lead: '活动容易安排，运营商会扩容。您真正想住的地方提前数月就订满。先锁定住宿，再订行程。',
     compareCta: '比较拉普兰酒店',
     lodging: [
-      { name: '玻璃冰屋', blurb: '在弧形玻璃顶下入眠，共赏极光。拉普兰最热预订的房型。' },
+      { name: '玻璃冰屋', blurb: '在弧形玻璃顶下入眠，共赏极光。' },
       { name: '湖畔木屋', blurb: '烟桑拿、柴火热水池、独立码头。全年可订。' },
       { name: '山地度假村', blurb: '莱维、于拉斯、萨利色尔卡和鲁卡（库萨莫，拉普兰以南不远），ski-in/ski-out，夏季活动一应俱全。' },
       { name: '城市精品酒店', blurb: '罗瓦涅米、凯米、伊瓦洛，带厨房的设计酒店，出门即可入城。' },
@@ -426,7 +426,7 @@ const zhCN: SectionCopy = {
     activitiesLabel: '项目',
     exploreAdventures: '探索冒险',
     explore: '探索',
-    gygTitle: '预订最多的行程',
+    gygTitle: '浏览拉普兰行程',
     gygEyebrow: '覆盖全部分类',
   },
   categoryPage: {
@@ -448,7 +448,7 @@ const zhCN: SectionCopy = {
     lead: '拉普兰与邻近的库萨莫十个标志性目的地，每个都有自己的气质与运营商网络。',
     activitiesLabel: '项目',
     explore: '探索',
-    gygTitle: '拉普兰预订最多的行程',
+    gygTitle: '拉普兰各地可预订的行程',
     gygEyebrow: '覆盖全部目的地',
   },
   destinationPage: {
@@ -482,7 +482,6 @@ const zhCN: SectionCopy = {
       rovaniemi: [
         { tip: '一早就去圣诞老人村，避开邮轮团的人潮。', icon: '🎅' },
         { tip: '跨过北极圈的分界线免费，但穿越证书是付费纪念品，需在北极圈游客信息中心购买。', icon: '📜' },
-        { tip: 'Arktikum拥有芬兰最出色的极光主题展。', icon: '🏛️' },
       ],
       levi: [
         { tip: 'Hullu Poro是拉普兰最热闹的雪后酒吧，周五去最对。', icon: '🍺' },

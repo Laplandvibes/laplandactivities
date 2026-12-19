@@ -303,7 +303,7 @@ const ptBR: SectionCopy = {
     lead: 'Atividades são fáceis, as operadoras adicionam capacidade. A hospedagem que você realmente quer esgota com meses. Garanta o quarto e depois reserve os tours.',
     compareCta: 'Comparar hotéis da Lapônia',
     lodging: [
-      { name: 'Iglus de vidro', blurb: 'Durma sob a aurora com teto curvo de vidro. As noites mais reservadas da Lapônia.' },
+      { name: 'Iglus de vidro', blurb: 'Durma sob a aurora com teto curvo de vidro.' },
       { name: 'Cabanas à beira do lago', blurb: 'Sauna a fumaça, hidromassagem a lenha, seu próprio deque. O ano todo.' },
       { name: 'Resorts em fell', blurb: 'Levi, Ylläs, Saariselkä e Ruka (Kuusamo, logo ao sul da Lapônia), ski-in/ski-out e atividades de verão.' },
       { name: 'Boutique urbano', blurb: 'Rovaniemi, Kemi, Ivalo, hotéis-design com cozinha e acesso urbano.' },
@@ -426,7 +426,7 @@ const ptBR: SectionCopy = {
     activitiesLabel: 'atividades',
     exploreAdventures: 'Explorar aventuras',
     explore: 'Explorar',
-    gygTitle: 'Tours mais reservados',
+    gygTitle: 'Veja passeios na Lapônia',
     gygEyebrow: 'Em todas as categorias',
   },
   categoryPage: {
@@ -448,7 +448,7 @@ const ptBR: SectionCopy = {
     lead: 'Dez destinos icônicos na Lapônia e na vizinha Kuusamo, cada um com seu caráter e sua rede de operadoras.',
     activitiesLabel: 'atividades',
     explore: 'Explorar',
-    gygTitle: 'Tours mais reservados da Lapônia',
+    gygTitle: 'Passeios para reservar em toda a Lapônia',
     gygEyebrow: 'Em todos os destinos',
   },
   destinationPage: {
@@ -482,7 +482,6 @@ const ptBR: SectionCopy = {
       rovaniemi: [
         { tip: 'Visite a Vila do Papai Noel logo de manhã para escapar das excursões dos cruzeiros.', icon: '🎅' },
         { tip: 'Cruzar a linha do Círculo Polar é grátis, mas o certificado é uma lembrança paga, vendida no posto de informações turísticas do Círculo Polar.', icon: '📜' },
-        { tip: 'O Arktikum tem a melhor exposição sobre aurora da Finlândia.', icon: '🏛️' },
       ],
       levi: [
         { tip: 'O Hullu Poro é o après-ski mais agitado da Lapônia, vá numa sexta.', icon: '🍺' },

@@ -303,7 +303,7 @@ const de: SectionCopy = {
     lead: 'Aktivitäten lassen sich leicht arrangieren, denn die meisten Anbieter erweitern ihre Kapazitäten. Die wirklich gefragte Unterkunft ist Monate im Voraus ausgebucht. Sichern Sie sich das Zimmer, dann die Touren.',
     compareCta: 'Lappland-Hotels vergleichen',
     lodging: [
-      { name: 'Glas-Iglus', blurb: 'Schlafen Sie unter Nordlichtern durch ein gewölbtes Glasdach. Die meistgebuchten Nächte Lapplands.' },
+      { name: 'Glas-Iglus', blurb: 'Schlafen Sie unter Nordlichtern durch ein gewölbtes Glasdach.' },
       { name: 'Blockhütten am See', blurb: 'Rauchsauna, holzbefeuerter Hot Tub, eigener Steg. Ganzjährig.' },
       { name: 'Fjäll-Resorts', blurb: 'Levi, Ylläs, Saariselkä und Ruka (Kuusamo, knapp südlich der Grenze Lapplands): Ski-in/Ski-out plus Sommeraktivitäten.' },
       { name: 'Boutique-Stadthotels', blurb: 'Rovaniemi, Kemi, Ivalo: Designhotels mit Küche und Stadtzugang.' },
@@ -426,7 +426,7 @@ const de: SectionCopy = {
     activitiesLabel: 'Aktivitäten',
     exploreAdventures: 'Abenteuer entdecken',
     explore: 'Entdecken',
-    gygTitle: 'Meistgebuchte Touren ansehen',
+    gygTitle: 'Lappland-Touren ansehen',
     gygEyebrow: 'Über alle Kategorien',
   },
   categoryPage: {
@@ -448,7 +448,7 @@ const de: SectionCopy = {
     lead: 'Zehn ikonische Reiseziele in Lappland und im benachbarten Kuusamo, jedes mit eigenem Charakter und Anbieternetzwerk.',
     activitiesLabel: 'Aktivitäten',
     explore: 'Entdecken',
-    gygTitle: 'Meistgebuchte Lappland-Touren',
+    gygTitle: 'Buchbare Touren in ganz Lappland',
     gygEyebrow: 'Über alle Reiseziele',
   },
   destinationPage: {
@@ -482,7 +482,6 @@ const de: SectionCopy = {
       rovaniemi: [
         { tip: 'Besuchen Sie das Weihnachtsmanndorf am frühen Morgen, um den Reisebus-Andrang zu vermeiden.', icon: '🎅' },
         { tip: 'Den Polarkreis überqueren Sie gratis, die Urkunde ist ein kostenpflichtiges Souvenir aus der Touristeninformation am Polarkreis.', icon: '📜' },
-        { tip: 'Das Arktikum zeigt die ausführlichste Nordlicht-Ausstellung Finnlands.', icon: '🏛️' },
       ],
       levi: [
         { tip: 'Hullu Poro ist das lauteste Après-Ski Lapplands, am besten freitags.', icon: '🍺' },

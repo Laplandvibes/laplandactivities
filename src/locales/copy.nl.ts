@@ -288,7 +288,7 @@ const nl: SectionCopy = {
     lead: 'Activiteiten zijn eenvoudig te regelen, want de meeste aanbieders schalen op. De accommodatie die u écht wilt is maanden van tevoren vol. Leg eerst de kamer vast en boek dan pas de tours.',
     compareCta: 'Vergelijk Lapland-hotels',
     lodging: [
-      { name: 'Glazen iglo\'s', blurb: 'Slaap onder het noorderlicht door een gewelfd glazen dak. De meest geboekte Lapland-nachten.' },
+      { name: 'Glazen iglo\'s', blurb: 'Slaap onder het noorderlicht door een gewelfd glazen dak.' },
       { name: 'Houten hutten aan het meer', blurb: 'Rooksauna, houtgestookte hot tub, eigen steiger. Het hele jaar door.' },
       { name: 'Fjäll-resorts', blurb: 'Levi, Ylläs, Saariselkä en Ruka (Kuusamo, net ten zuiden van Lapland), ski-in/ski-out plus zomeractiviteiten.' },
       { name: 'Boutique in de stad', blurb: 'Rovaniemi, Kemi, Ivalo, designhotels met keuken en toegang tot het centrum.' },
@@ -384,7 +384,7 @@ const nl: SectionCopy = {
     kicker: 'Wat te doen', h1: 'Activiteitencategorieën',
     lead: '9 manieren om het Noordpoolgebied te beleven, kies een thema en we verwijzen u door naar zorgvuldig gekozen aanbieders.',
     activitiesLabel: 'activiteiten', exploreAdventures: 'Ontdek avonturen', explore: 'Ontdek',
-    gygTitle: 'Bekijk de meest geboekte tours', gygEyebrow: 'Alle categorieën',
+    gygTitle: 'Bekijk tours in Lapland', gygEyebrow: 'Alle categorieën',
   },
   categoryPage: {
     notFoundH1: 'Categorie niet gevonden', backCategories: '← Terug naar categorieën',
@@ -400,7 +400,7 @@ const nl: SectionCopy = {
     kicker: 'Waarheen', h1: 'Bestemmingen',
     lead: 'Tien iconische bestemmingen in Lapland en het naburige Kuusamo, elk met een eigen karakter en aanbiedersnetwerk.',
     activitiesLabel: 'activiteiten', explore: 'Ontdek',
-    gygTitle: 'Meest geboekte Lapland-tours', gygEyebrow: 'Alle bestemmingen',
+    gygTitle: 'Boekbare tours in heel Lapland', gygEyebrow: 'Alle bestemmingen',
   },
   destinationPage: {
     notFoundH1: 'Bestemming niet gevonden', backDestinations: '← Terug naar bestemmingen',
@@ -421,7 +421,6 @@ const nl: SectionCopy = {
       rovaniemi: [
         { tip: 'Bezoek het Kerstmandorp \'s ochtends vroeg om de drukte van de cruisebussen te ontlopen.', icon: '🎅' },
         { tip: 'De poolcirkellijn oversteken is gratis, maar het certificaat is een betaald souvenir bij de toeristeninformatie op de poolcirkel.', icon: '📜' },
-        { tip: 'Arktikum heeft de meest uitgebreide noorderlichttentoonstelling van Finland.', icon: '🏛️' },
       ],
       levi: [
         { tip: 'Hullu Poro is de luidruchtigste après-ski van Lapland, ga op een vrijdag.', icon: '🍺' },

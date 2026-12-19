@@ -288,7 +288,7 @@ const fr: SectionCopy = {
     lead: "Les activités, c'est facile, la plupart des opérateurs ajoutent des places. L'hébergement que vous voulez vraiment se réserve des mois à l'avance. Verrouillez la chambre, puis réservez les visites.",
     compareCta: 'Comparer les hôtels de Laponie',
     lodging: [
-      { name: 'Igloos de verre', blurb: 'Dormez sous les aurores à travers un toit de verre bombé. Les nuitées les plus réservées de Laponie.' },
+      { name: 'Igloos de verre', blurb: 'Dormez sous les aurores à travers un toit de verre bombé.' },
       { name: 'Chalets en rondins au bord du lac', blurb: 'Sauna à fumée, bain chaud au feu de bois, ponton privé. Toute l\'année.' },
       { name: 'Resorts en fjäll', blurb: 'Levi, Ylläs, Saariselkä et Ruka (Kuusamo, juste au sud de la Laponie), ski au pied et activités d\'été.' },
       { name: 'Boutique en ville', blurb: 'Rovaniemi, Kemi, Ivalo, hôtels design avec cuisine et accès au centre.' },
@@ -384,7 +384,7 @@ const fr: SectionCopy = {
     kicker: 'Que faire', h1: 'Catégories d\'activités',
     lead: '9 façons de vivre l\'Arctique, choisissez un fil et nous vous orientons vers des opérateurs choisis avec soin.',
     activitiesLabel: 'activités', exploreAdventures: 'Découvrir les aventures', explore: 'Découvrir',
-    gygTitle: 'Parcourez les tours les plus réservés', gygEyebrow: 'Toutes catégories',
+    gygTitle: 'Parcourez les excursions en Laponie', gygEyebrow: 'Toutes catégories',
   },
   categoryPage: {
     notFoundH1: 'Catégorie introuvable', backCategories: '← Retour aux catégories',
@@ -400,7 +400,7 @@ const fr: SectionCopy = {
     kicker: 'Où aller', h1: 'Destinations',
     lead: 'Dix destinations emblématiques en Laponie et dans la voisine Kuusamo, chacune avec son caractère et son réseau d\'opérateurs.',
     activitiesLabel: 'activités', explore: 'Découvrir',
-    gygTitle: 'Tours de Laponie les plus réservés', gygEyebrow: 'Toutes destinations',
+    gygTitle: 'Excursions à réserver dans toute la Laponie', gygEyebrow: 'Toutes destinations',
   },
   destinationPage: {
     notFoundH1: 'Destination introuvable', backDestinations: '← Retour aux destinations',
@@ -421,7 +421,6 @@ const fr: SectionCopy = {
       rovaniemi: [
         { tip: 'Visitez le village du Père Noël tôt le matin pour éviter la foule des bus de croisière.', icon: '🎅' },
         { tip: 'Franchir la ligne du cercle polaire est gratuit, mais le certificat est un souvenir payant vendu à l\'office de tourisme du cercle polaire.', icon: '📜' },
-        { tip: 'Arktikum présente l\'exposition d\'aurores la plus complète de Finlande.', icon: '🏛️' },
       ],
       levi: [
         { tip: 'Hullu Poro est l\'après-ski le plus animé de Laponie, allez-y un vendredi.', icon: '🍺' },

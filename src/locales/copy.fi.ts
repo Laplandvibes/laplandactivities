@@ -303,7 +303,7 @@ const fi: SectionCopy = {
     lead: 'Aktiviteetit järjestyvät, sillä useimmat oppaat lisäävät paikkoja. Halutuin majoitus loppuu kuukausia etukäteen. Lukitse huone ensin, varaa retket sen jälkeen.',
     compareCta: 'Vertaile Lapin hotelleja',
     lodging: [
-      { name: 'Lasi-iglut', blurb: 'Nuku revontulien alla kaarevan lasikaton kautta. Lapin kysytyimmät yöt.' },
+      { name: 'Lasi-iglut', blurb: 'Nuku revontulien alla kaarevan lasikaton kautta.' },
       { name: 'Järvenrantamökit', blurb: 'Savusauna, puulämmitteinen palju, oma laituri. Ympärivuotinen.' },
       { name: 'Tunturikeskukset', blurb: 'Levi, Ylläs, Saariselkä ja Ruka (Kuusamo, aivan Lapin rajan eteläpuolella). Rinteet vieressä ja kesäaktiviteetit.' },
       { name: 'Boutique-kaupunkihotellit', blurb: 'Rovaniemi, Kemi, Ivalo. Design-hotellit keittiöllä ja keskustan vieressä.' },
@@ -431,7 +431,7 @@ const fi: SectionCopy = {
     activitiesLabel: 'aktiviteettia',
     exploreAdventures: 'Tutustu seikkailuihin',
     explore: 'Tutustu',
-    gygTitle: 'Selaa varatuimpia retkiä',
+    gygTitle: 'Selaa Lapin retkiä',
     gygEyebrow: 'Kaikissa kategorioissa',
   },
   categoryPage: {
@@ -453,7 +453,7 @@ const fi: SectionCopy = {
     lead: 'Kymmenen ikonista matkakohdetta Lapissa ja Kuusamossa, jokaisella oma luonne ja toimijaverkosto.',
     activitiesLabel: 'aktiviteettia',
     explore: 'Tutustu',
-    gygTitle: 'Varatuimmat Lapin retket',
+    gygTitle: 'Varattavat retket eri puolilla Lappia',
     gygEyebrow: 'Kaikissa kohteissa',
   },
   destinationPage: {
@@ -501,7 +501,6 @@ const fi: SectionCopy = {
       rovaniemi: [
         { tip: 'Mene Joulupukin pajakylään heti aamusta, niin vältät risteilybussien ruuhkat.', icon: '🎅' },
         { tip: 'Napapiirin viivan ylitys on ilmainen, mutta ylitystodistus on maksullinen matkamuisto Napapiirin matkailuneuvonnasta.', icon: '📜' },
-        { tip: 'Arktikumissa on Suomen vahvin revontulinäyttely.', icon: '🏛️' },
       ],
       levi: [
         { tip: 'Hullu Poro on Lapin äänekkäin après-ski. Käy perjantaina.', icon: '🍺' },

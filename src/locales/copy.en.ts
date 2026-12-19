@@ -63,7 +63,7 @@ const en: SectionCopy = {
     lead: 'Activities are easy, since most operators add capacity. The lodging you actually want sells out months ahead. Lock the room, then book the tours.',
     compareCta: 'Compare Lapland hotels',
     lodging: [
-      { name: 'Glass Igloos', blurb: 'Sleep under aurora through a curved glass roof. Most-booked Lapland nights.' },
+      { name: 'Glass Igloos', blurb: 'Sleep under aurora through a curved glass roof.' },
       { name: 'Lakeside log cabins', blurb: 'Smoke saunas, wood-fired hot tubs, your own dock. Year-round.' },
       { name: 'Fell resorts', blurb: 'Levi, Ylläs, Saariselkä and Ruka (Kuusamo, just south of the Lapland border). Ski-in, ski-out, plus summer activities.' },
       { name: 'Boutique city', blurb: 'Rovaniemi, Kemi, Ivalo. Design hotels with a kitchen and city access.' },
@@ -186,7 +186,7 @@ const en: SectionCopy = {
     activitiesLabel: 'activities',
     exploreAdventures: 'Explore adventures',
     explore: 'Explore',
-    gygTitle: 'Browse the most-booked tours',
+    gygTitle: 'Browse Lapland tours',
     gygEyebrow: 'Across all categories',
   },
   categoryPage: {
@@ -208,7 +208,7 @@ const en: SectionCopy = {
     lead: 'Ten iconic destinations across Lapland and neighbouring Kuusamo, each with its own character and its own set of operators.',
     activitiesLabel: 'activities',
     explore: 'Explore',
-    gygTitle: 'Most-booked Lapland tours',
+    gygTitle: 'Bookable tours across Lapland',
     gygEyebrow: 'Across all destinations',
   },
   destinationPage: {
@@ -242,7 +242,6 @@ const en: SectionCopy = {
       rovaniemi: [
         { tip: 'Visit Santa Claus Village early morning to skip the cruise-coach crowds.', icon: '🎅' },
         { tip: 'Crossing the Arctic Circle line is free, but the certificate is a paid souvenir from the Arctic Circle Information point.', icon: '📜' },
-        { tip: 'Arktikum has the strongest aurora exhibition in Finland.', icon: '🏛️' },
       ],
       levi: [
         { tip: 'Hullu Poro is the loudest après-ski in Lapland. Go on a Friday.', icon: '🍺' },
