@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef, useCallback } from 'react';
 import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
-import { AlertCircle, Briefcase, Newspaper, X } from 'lucide-react';
+import { AlertCircle, Briefcase, ChevronDown, Newspaper, X } from 'lucide-react';
 import { Erotinrivi, erotinOsat } from './Erotin';
 import { ADVERTISE_HERE, fireAdvertiseHereClick, mediaSiteUrl, normalizeAdLocale, siteSlugFromHost } from './adSlotsCopy';
 import { sido } from './ruutu';
@@ -1261,6 +1261,8 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
   const d = mergeDict(dict);
   const siteGroups = buildSiteGroups(d);
   const [contactKind, setContactKind] = useState<ContactKind | null>(null);
+  // Puhelimella verkoston sivustolinkit ovat napin takana (20.12.2026, sääntö 53: etusivu enintään noin 12 000 px). Linkit ovat HTML:ssä koko ajan.
+  const [verkkoAuki, setVerkkoAuki] = useState(false);
   const lang = detectLangFromURL();
   const contactCopy = CONTACT_FORM_COPY[lang] ?? CONTACT_FORM_COPY.en;
   const siteSlug = typeof window === 'undefined' ? 'laplandvibes' : siteSlugFromHost(window.location.hostname);
@@ -1498,7 +1500,7 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
         <div className="mx-auto px-4 sm:px-6 py-8 sm:py-10" style={{ maxWidth: 1328 }}>
 
           {/* Finnish Lapland Network badge */}
-          <div className="flex items-center gap-3 mb-6 sm:mb-7">
+          <div className="flex items-center gap-3 mb-6 sm:mb-7 max-sm:hidden">
             <div className="flex-1 h-px" style={{ background: 'rgba(248,250,252,0.25)' }} />
             <div
               /* text-[12px] not text-xs: text-xs also sets line-height, which
@@ -1587,7 +1589,19 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
               group fell to a second row next to an empty slot and the footer was 2 409 px tall on a tablet
               (1 554 px at 1024 px). At 768 px five columns with a 20 px gap leave ~128 px each: long names wrap
               to two lines, nothing overflows (measured de, the longest). */}
-          <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-x-5 gap-y-7 sm:gap-x-8 md:gap-x-5 lg:gap-x-7 sm:gap-y-8">
+          <button
+            type="button"
+            aria-expanded={verkkoAuki}
+            aria-controls="lv-footer-verkko"
+            onClick={() => setVerkkoAuki((v) => !v)}
+            data-lv="footer-verkko"
+            className="sm:hidden flex min-h-[48px] w-full items-center justify-between gap-3 rounded-xl px-4 text-left text-[15px] font-semibold"
+            style={{ background: 'rgba(248,250,252,0.08)', border: '1px solid rgba(248,250,252,0.3)', color: WHITE }}
+          >
+            <span>{d.networkBadge}</span>
+            <ChevronDown className="h-5 w-5 shrink-0 transition-transform duration-200" style={{ transform: verkkoAuki ? 'rotate(180deg)' : undefined }} aria-hidden="true" />
+          </button>
+          <div id="lv-footer-verkko" className={`grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-x-5 gap-y-7 sm:gap-x-8 md:gap-x-5 lg:gap-x-7 sm:gap-y-8 max-sm:mt-6 ${verkkoAuki ? '' : 'max-sm:hidden'}`}>
             {siteGroups.map((group) => (
               <div key={group.title}>
                 <h3

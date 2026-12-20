@@ -62,11 +62,11 @@ export default function HotelsStrip() {
   return (
     <section className="border-t border-white/5 bg-deep-night px-4 py-16 sm:px-6 sm:py-20">
       <div className="mx-auto max-w-7xl">
-        <div className="mb-8 flex flex-col items-center gap-4 text-center lg:flex-row lg:items-end lg:justify-between lg:text-left">
+        <div className="mb-8 flex flex-col items-start gap-4 text-left lg:flex-row lg:items-end lg:justify-between">
           <div>
             <p className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase">{c.kicker}</p>
             <h2 className="mt-1 font-heading text-4xl leading-tight text-snow sm:text-5xl">{c.h2}</h2>
-            <p className="mt-3 max-w-xl text-left text-base text-snow/90 max-lg:mx-auto">{c.lead}</p>
+            <p className="mt-3 max-w-xl text-left text-base text-snow/90">{c.lead}</p>
           </div>
           <AffiliateCTA partner="hotels" sid="hotels_strip_browse_all" destination="Lapland, Finland" className="lvy-nappi">
             {c.compareCta}

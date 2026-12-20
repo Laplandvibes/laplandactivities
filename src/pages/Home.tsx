@@ -131,7 +131,7 @@ export default function Home() {
     kategoriat: (
       <section id="categories" className="pt-8 pb-9 sm:py-24 px-4 bg-deep-night">
         <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-6 sm:mb-14">
+          <div className="text-center max-sm:text-left mb-6 sm:mb-14">
             <span className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase max-sm:hidden">{c.categoriesKicker}</span>
             <h2 className="font-heading text-4xl sm:text-6xl text-snow mt-2 tracking-wide">{c.categoriesH2}</h2>
             <p className="text-snow/65 mt-3 max-w-xl mx-auto text-sm sm:text-base max-sm:text-left">
@@ -192,7 +192,7 @@ export default function Home() {
             })}
           </div>
 
-          <div className="text-center mt-5 sm:mt-10">
+          <div className="text-center max-sm:text-left mt-5 sm:mt-10">
             <Link to={to('/categories')} className="lv-tap inline-flex items-center gap-2 text-vibe-pink hover:text-pink-300 font-semibold transition-colors">
               {c.viewAllCategories} <ArrowRight className="w-4 h-4" />
             </Link>
@@ -231,7 +231,7 @@ export default function Home() {
     poiminnat: (
       <section id="experiences" className="py-7 sm:py-24 px-4 bg-deep-night border-t border-white/5">
         <div className="max-w-7xl mx-auto">
-          <div className="flex flex-col items-center text-center gap-4 mb-10 lg:flex-row lg:items-end lg:justify-between lg:text-left max-sm:mb-5">
+          <div className="flex flex-col items-center text-center max-sm:items-start max-sm:text-left gap-4 mb-10 lg:flex-row lg:items-end lg:justify-between lg:text-left max-sm:mb-5">
             <div>
               <span className="text-arctic-cyan text-xs font-semibold tracking-[0.25em] uppercase max-sm:hidden">{c.featuredKicker}</span>
               <h2 className="font-heading text-3xl sm:text-5xl text-snow mt-1 tracking-wide">{c.featuredH2}</h2>
@@ -270,7 +270,7 @@ export default function Home() {
     kaudet: (
       <section id="seasons" className="bg-deep-night px-4 py-7 sm:py-20">
         <div className="mx-auto max-w-7xl">
-          <div className="text-center mb-5 sm:mb-10">
+          <div className="text-center max-sm:text-left mb-5 sm:mb-10">
             <span className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase max-sm:hidden">{c.seasonsKicker}</span>
             <h2 className="font-heading text-3xl sm:text-5xl text-snow mt-2 tracking-wide">{c.seasonsH2}</h2>
             <p className="text-snow/65 mt-3 max-w-xl mx-auto max-sm:text-left">{c.seasonsLead}</p>
@@ -308,12 +308,12 @@ export default function Home() {
     kohteet: (
       <section id="destinations" className="py-7 sm:py-24 px-4 bg-deep-night">
         <div className="max-w-7xl mx-auto">
-          <div className="flex flex-col items-center text-center gap-4 mb-10 lg:flex-row lg:items-end lg:justify-between lg:text-left max-sm:mb-5 max-sm:gap-2">
+          <div className="flex flex-col items-center text-center max-sm:items-start max-sm:text-left gap-4 mb-10 lg:flex-row lg:items-end lg:justify-between lg:text-left max-sm:mb-5 max-sm:gap-2">
             <div>
               <span className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase max-sm:hidden">{c.destinationsKicker}</span>
               <h2 className="font-heading text-3xl sm:text-5xl text-snow mt-1 tracking-wide">{totalDestinations} {c.destinationsH2}</h2>
             </div>
-            <Link to={to('/destinations')} className="lv-tap inline-flex items-center gap-2 text-vibe-pink hover:text-pink-300 text-sm font-semibold">
+            <Link to={to('/destinations')} className="lv-tap inline-flex items-center gap-2 text-vibe-pink hover:text-pink-300 text-sm font-semibold max-sm:hidden">
               {c.viewAll} <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
@@ -342,7 +342,7 @@ export default function Home() {
                 // 18.10.2026 (Vesa: "ihan päin vittua tekstit kohdennettu"): alle lg kuva ylhäällä puhtaana ja teksti
                 // sen alla vasemmalla. Ennen nimi, katkeava kuvaus ja kuvateksti oli ahdettu 176 px:n laatan alareunaan,
                 // ja pitkä nimi ("Tornio, Haaparanta ja Kemi") nosti tekstin eri korkeudelle kuin naapurissa.
-                className={`${LAATTA} flex-col ${i < 2 ? 'sm:!hidden' : ''}`}
+                className={`${LAATTA} flex-col ${i < 2 ? 'sm:!hidden' : ''} ${i >= 6 ? 'max-sm:!hidden' : ''}`}
               >
                 <div className="relative h-[72px] shrink-0 overflow-hidden bg-[#DCE4EE] sm:h-32 lg:h-40">
                   <img src={imageForDestination(dest.slug)} {...respImg(imageForDestination(dest.slug), 'card')} alt={dest.name} className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" style={{ objectPosition: focalFor(imageForDestination(dest.slug)) }} loading="lazy"  decoding="async" width="800" height="600"/>
@@ -356,6 +356,12 @@ export default function Home() {
               );
             })}
           </div>
+          {/* Puhelimella kuusi ensimmäistä ja nappi, joka avaa kaikki (sääntö 53). Kaikki linkit ovat HTML:ssä hakua varten. */}
+          <p className="mt-4 sm:hidden">
+            <Link to={to('/destinations')} className="lvy-nappi lvy-nappi--sini w-full">
+              {c.viewAll} <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </Link>
+          </p>
         </div>
       </section>
     ),
@@ -370,7 +376,7 @@ export default function Home() {
     muut: (
       <section id="related-sites" className="border-t border-white/5 bg-deep-night px-4 py-7 sm:py-20">
         <div className="mx-auto max-w-7xl">
-          <div className="mb-5 text-center sm:mb-10">
+          <div className="mb-5 text-center max-sm:text-left sm:mb-10">
             <span className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase max-sm:hidden">{rs.kicker}</span>
             <h2 className="mt-2 font-heading text-3xl text-snow sm:text-5xl">{rs.h2}</h2>
           </div>
@@ -418,7 +424,7 @@ export default function Home() {
     faq: (
       <section id="faq" className="py-7 sm:py-24 px-4 bg-deep-night border-t border-white/5" aria-labelledby="faq-h2">
         <div className="max-w-3xl mx-auto">
-          <div className="text-center mb-5 sm:mb-14">
+          <div className="text-center max-sm:text-left mb-5 sm:mb-14">
             <span className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase max-sm:hidden">{faq.kicker}</span>
             <h2 id="faq-h2" className="font-heading text-3xl sm:text-5xl text-snow mt-2 tracking-wide">{faq.h2}</h2>
             <p className="max-sm:hidden text-snow/65 mt-3 max-w-2xl mx-auto text-sm sm:text-base max-sm:text-left">{faq.lead}</p>

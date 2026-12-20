@@ -743,9 +743,8 @@ const d: LangData = {
     },
     "ruk-bear-watching": {
       "title": "Wilde berenobservatie vanuit schuilhut",
-      "description": "Breng een nacht door in een fotografiehut nabij de Russische grens en observeer wilde bruine beren in hun natuurlijke habitat. 95% slagingskans.",
+      "description": "Breng een nacht door in een fotografiehut nabij de Russische grens en observeer wilde bruine beren in hun natuurlijke habitat.",
       "highlights": [
-        "95% slagingskans",
         "Fotografiehut",
         "Wilde beren"
       ],

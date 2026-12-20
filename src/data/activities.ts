@@ -873,9 +873,9 @@ export const activities: Activity[] = [
     duration: 'Overnight',
     difficulty: 'Moderate',
     season: ['spring', 'summer'],
-    description: 'Spend a night in a photography hide near the Russian border watching wild brown bears in their natural habitat. 95% sighting success rate.',
+    description: 'Spend a night in a photography hide near the Russian border watching wild brown bears in their natural habitat.',
     groupSize: '2-8',
-    highlights: ['95% success rate', 'Photography hide', 'Wild bears'],
+    highlights: ['Photography hide', 'Wild bears'],
     featured: true,
   },
   {

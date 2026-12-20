@@ -793,3 +793,11 @@ h1 > span, h2 > span, h3 > span, h4 > span, button > span, summary > span {
 html:lang(ja) .lv-light { word-break: auto-phrase; line-break: strict; overflow-wrap: anywhere; }
 /* Schibsted Groteskin tasalevyiset numerot levittävät myös pisteen ja pilkun, joten numerot ovat tavalliset. */
 .tabular-nums { font-variant-numeric: normal; }
+
+/* 20.12.2026 (Hero, sääntö 42 ja 83 b): appimainoksen otsikko oli kapealla kortilla keskellä ja johdantoteksti vasemmalla. Tällä sivustolla
+   koko otsikkolohko tasataan vasemmalle; jaettua src/shared/appPromo/-kopiota ei kosketa (gate:apppromo-kopiot). */
+@container (max-width: 559.98px) {
+  .lvap .lvap-txt0 { text-align: left; }
+  .lvap .lvap-lockup { justify-content: flex-start; }
+  .lvap .lvap-lead { margin-left: 0; margin-right: 0; }
+}

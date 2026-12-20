@@ -803,9 +803,8 @@ const d: LangData = {
     },
     "ruk-bear-watching": {
       "title": "Villien karhujen tarkkailu kojusta",
-      "description": "Vietä yö valokuvauskojussa lähellä Venäjän rajaa tarkkaillaksesi villejä ruskeakarhuja niiden luonnollisessa elinympäristössä. 95 %:n havaintoaste.",
+      "description": "Vietä yö valokuvauskojussa lähellä Venäjän rajaa tarkkaillaksesi villejä ruskeakarhuja niiden luonnollisessa elinympäristössä.",
       "highlights": [
-        "95 %:n onnistuminen",
         "Valokuvauskoju",
         "Villit karhut"
       ],

@@ -55,10 +55,10 @@ export default function SummerBand() {
   return (
     <section className="border-y border-white/5 bg-deep-night px-4 py-7 sm:px-6 sm:py-20">
       <div className="mx-auto max-w-7xl">
-        <div className="mb-5 text-center sm:mb-8 lg:text-left">
+        <div className="mb-5 text-left sm:mb-8">
           <p className="mb-2 text-vibe-pink text-xs font-semibold tracking-[0.2em] uppercase max-sm:hidden">{c.eyebrow}</p>
           <h2 className="font-heading text-[28px] leading-[1.06] sm:text-5xl lv-head text-balance">{c.h2}</h2>
-          <p className="mt-3 max-w-3xl text-left text-base leading-relaxed text-snow/90 text-pretty max-lg:mx-auto sm:text-lg">{c.lead}</p>
+          <p className="mt-3 max-w-3xl text-left text-base leading-relaxed text-snow/90 text-pretty sm:text-lg">{c.lead}</p>
         </div>
 
         <div className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
@@ -71,7 +71,7 @@ export default function SummerBand() {
           ))}
         </div>
 
-        <div className="mt-5 flex flex-col items-center gap-1 sm:mt-8 sm:flex-row sm:justify-center sm:gap-7 lg:justify-start">
+        <div className="mt-5 flex flex-col items-center max-sm:items-start gap-1 sm:mt-8 sm:flex-row sm:justify-start sm:gap-7">
           <AffiliateCTA partner="activities" sid={sectionSid} destination={sectionPath} className="lvy-nappi max-sm:w-full">{c.bookCta}</AffiliateCTA>
           <Link to={to(browseTo)} className="inline-flex min-h-[48px] items-center gap-2 text-base font-semibold text-[#002F6C] underline decoration-[#9DB4D2] decoration-2 underline-offset-[6px] hover:decoration-[#002F6C]">
             {c.browseCta} <ArrowRight className="h-4 w-4" aria-hidden="true" />

@@ -743,9 +743,8 @@ const d: LangData = {
     },
     "ruk-bear-watching": {
       "title": "Observation d'ours sauvages depuis un affût",
-      "description": "Passez une nuit dans un affût photo près de la frontière russe pour observer les ours bruns dans leur habitat naturel. Taux de réussite 95 %.",
+      "description": "Passez une nuit dans un affût photo près de la frontière russe pour observer les ours bruns dans leur habitat naturel.",
       "highlights": [
-        "Taux de réussite 95 %",
         "Affût photo",
         "Ours sauvages"
       ],

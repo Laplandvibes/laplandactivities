@@ -743,9 +743,8 @@ const d: LangData = {
     },
     "ruk-bear-watching": {
       "title": "Observação de ursos selvagens a partir de esconderijo",
-      "description": "Passe uma noite em um esconderijo fotográfico perto da fronteira russa para observar os ursos-pardos selvagens em seu habitat natural. Taxa de avistamento de 95%.",
+      "description": "Passe uma noite em um esconderijo fotográfico perto da fronteira russa para observar os ursos-pardos selvagens em seu habitat natural.",
       "highlights": [
-        "95% de sucesso",
         "Esconderijo fotográfico",
         "Ursos selvagens"
       ],

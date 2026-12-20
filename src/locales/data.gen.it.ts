@@ -743,9 +743,8 @@ const d: LangData = {
     },
     "ruk-bear-watching": {
       "title": "Avvistamento di orsi selvatici da capanno",
-      "description": "Trascorra una notte in un capanno fotografico vicino al confine russo per osservare gli orsi bruni selvatici nel loro habitat naturale. Tasso di avvistamento del 95%.",
+      "description": "Trascorra una notte in un capanno fotografico vicino al confine russo per osservare gli orsi bruni selvatici nel loro habitat naturale.",
       "highlights": [
-        "95% di successo",
         "Capanno fotografico",
         "Orsi selvatici"
       ],

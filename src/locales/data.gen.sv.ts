@@ -743,9 +743,8 @@ const d: LangData = {
     },
     "ruk-bear-watching": {
       "title": "Skådning av vilda björnar från gömsle",
-      "description": "Tillbringa en natt i ett fotogömsle nära den ryska gränsen och observera vilda brunbjörnar i sin naturliga miljö. 95 % chans att få se björn.",
+      "description": "Tillbringa en natt i ett fotogömsle nära den ryska gränsen och observera vilda brunbjörnar i sin naturliga miljö.",
       "highlights": [
-        "95 % chans att lyckas",
         "Fotogömsle",
         "Vilda björnar"
       ],

@@ -6,7 +6,7 @@ import { COPY } from '../locales/copy';
 import { sido } from '../shared/ruutu';
 import { KUMPPANILINKKI } from '../i18n/kumppanilinkki';
 
-const PIENI = 'mt-2 text-center text-[14px] leading-snug text-[#475569]';
+const PIENI = 'mt-2 text-center max-sm:text-left text-[14px] leading-snug text-[#475569]';
 
 /**
  * BookingCTA — "Tours picked? Next, a bed and a car".
@@ -292,7 +292,7 @@ export default function BookingCTA({
   return (
     <section className="bg-deep-night px-4 py-7 sm:px-6 sm:py-20">
       <div className="mx-auto max-w-7xl">
-        <div className="mb-5 text-center sm:mb-10">
+        <div className="mb-5 text-center max-sm:text-left sm:mb-10">
           <p className="mb-2 text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase max-sm:hidden">{eb}</p>
           <h2
             className="mb-3 font-heading text-3xl leading-tight text-snow sm:text-5xl"
@@ -304,7 +304,7 @@ export default function BookingCTA({
         <div className="grid gap-5 lg:grid-cols-2 lg:gap-6">
           <Paneeli otsikko={c.stayNearby} teksti={c.stayNearbyDesc}>
             {showCabins && (
-              <ul className={`${rivi} ${cabins === null || cabins.length >= 3 ? 'sm:grid-cols-3' : 'sm:grid-cols-2'}`}>
+              <ul className={`${rivi} max-sm:[&>li:nth-child(n+3)]:hidden ${cabins === null || cabins.length >= 3 ? 'sm:grid-cols-3' : 'sm:grid-cols-2'}`}>
                 {cabins === null ? CABIN_IDS.map((id) => <li key={id} aria-hidden="true" className="h-[94px] rounded-2xl bg-[#E4EDF8] sm:h-[220px]" />) : cabins.map((cab) => {
                   const name = properName(cab.name);
                   return (
@@ -331,7 +331,7 @@ export default function BookingCTA({
           </Paneeli>
 
           <Paneeli otsikko={c.rentCar} teksti={c.rentCarDesc}>
-            <ul className={`${rivi} sm:grid-cols-3`}>
+            <ul className={`${rivi} max-sm:[&>li:nth-child(n+3)]:hidden sm:grid-cols-3`}>
               {(Object.keys(CAR_PHOTO) as CarKey[]).map((k) => (
                 <li key={k}>
                   <AffiliateCTA partner="discovercars" sid={`bookcta_cars_${k}_${tag}`} destination={pickupIata} className={`${LAATTA} sm:flex-col`}>

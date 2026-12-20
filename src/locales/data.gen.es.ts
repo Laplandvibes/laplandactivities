@@ -743,9 +743,8 @@ const d: LangData = {
     },
     "ruk-bear-watching": {
       "title": "Avistamiento de osos salvajes desde escondite",
-      "description": "Pase una noche en un escondite fotográfico cerca de la frontera rusa para observar osos pardos salvajes en su hábitat natural. Tasa de avistamiento del 95%.",
+      "description": "Pase una noche en un escondite fotográfico cerca de la frontera rusa para observar osos pardos salvajes en su hábitat natural.",
       "highlights": [
-        "95% de éxito",
         "Escondite fotográfico",
         "Osos salvajes"
       ],

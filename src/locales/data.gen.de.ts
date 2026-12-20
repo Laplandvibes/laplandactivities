@@ -803,9 +803,8 @@ const d: LangData = {
     },
     "ruk-bear-watching": {
       "title": "Beobachtung wilder Bären vom Versteck aus",
-      "description": "Verbringen Sie eine Nacht in einem Fotoversteck nahe der russischen Grenze, um wilde Braunbären in ihrem natürlichen Lebensraum zu beobachten. Sichtungsrate von 95 %.",
+      "description": "Verbringen Sie eine Nacht in einem Fotoversteck nahe der russischen Grenze, um wilde Braunbären in ihrem natürlichen Lebensraum zu beobachten.",
       "highlights": [
-        "95 % Erfolgsquote",
         "Fotoversteck",
         "Wilde Bären"
       ],
