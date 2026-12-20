@@ -289,8 +289,8 @@ const ko: SectionCopy = {
     disclosure: "제휴 링크입니다. 예약 시 저희에게 수수료가 지급되며 고객 가격은 동일합니다.",
   },
   hotelsStrip: {
-    kicker: '어디에 묵을지', h2: '먼저 방을 잡으세요.',
-    lead: '액티비티는 쉽습니다. 대부분의 운영자가 자리를 추가하기 때문입니다. 정작 원하시는 숙소는 몇 달 전에 매진됩니다. 방을 먼저 잡고 그 다음에 투어를 예약하세요.',
+    kicker: '어디에 묵을지', h2: "라플란드 숙소",
+    lead: "라플란드 곳곳의 글래스 이글루, 로그 캐빈, 호텔. 숙소를 비교하고 원하는 곳에서 묵으세요.",
     compareCta: '라플란드 호텔 비교',
     lodging: [
       { name: '글래스 이글루', blurb: '곡면 유리 천장으로 오로라 아래서 잠들기.' },
@@ -306,7 +306,7 @@ const ko: SectionCopy = {
     blurb: "오두막은 Lomarengas에서, 차량은 DiscoverCars에서 예약합니다. LaplandVibes는 여행을 기획하지 않으며, 계약은 해당 업체와 직접 체결합니다.",
     activities: '액티비티', activitiesDesc: '허스키 사파리, 스노모빌, 오로라 투어, 빙어 낚시, GetYourGuide 즉시 확정.',
     browseTours: '투어 둘러보기',
-    stayNearby: '인근 숙소', stayNearbyDesc: '글래스 이글루, 로그 캐빈, 스키인 호텔, 좋은 곳은 빨리 매진되니 방을 먼저 잡으세요.',
+    stayNearby: '인근 숙소', stayNearbyDesc: "글래스 이글루, 로그 캐빈, 스키인 호텔.",
     compareHotels: "숙소 비교",
     rentCar: '렌터카', rentCarDesc: '로바니에미, 키틸래, 이발로, 케미 공항의 렌터카 업체 비교. 윈터 타이어 포함.',
     findBestPrice: '최저가 찾기',
@@ -327,7 +327,7 @@ const ko: SectionCopy = {
   },
   activityCard: { findBook: '찾아서 예약', browseTours: '투어 둘러보기', planVisit: '방문 계획하기' },
   home: {
-    metaTitle: "핀란드 라플란드 여행, 79가지 액티비티와 투어",
+    metaTitle: "핀란드 라플란드 여행",
     metaDescription: "로바니에미, 레비, 윌래스, 사리셀카 등 10개 지역에서 스노모빌 사파리, 허스키 썰매, 오로라 투어, 스모크 사우나를 예약하세요.",
     ogTitle: 'LaplandActivities: 엄선한 북극 체험',
     categoriesKicker: '무엇을 할까', categoriesH2: '어드벤처를 선택하세요',

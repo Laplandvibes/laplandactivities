@@ -304,8 +304,8 @@ const fi: SectionCopy = {
   },
   hotelsStrip: {
     kicker: 'Missä yöpyä',
-    h2: 'Varaa ensin sänky.',
-    lead: 'Aktiviteetit järjestyvät, sillä useimmat oppaat lisäävät paikkoja. Halutuin majoitus loppuu kuukausia etukäteen. Lukitse huone ensin, varaa retket sen jälkeen.',
+    h2: "Majoitus Lapissa",
+    lead: "Lasi-iglut, hirsimökit ja hotellit ympäri Lappia. Vertaa vaihtoehtoja ja valitse oma yöpymispaikka.",
     compareCta: 'Vertaile Lapin hotelleja',
     lodging: [
       { name: 'Lasi-iglut', blurb: 'Nuku revontulien alla kaarevan lasikaton kautta.' },
@@ -324,7 +324,7 @@ const fi: SectionCopy = {
     activitiesDesc: 'Huskysafarit, moottorikelkka, revontuliretket ja pilkkiminen, vahvistus heti GetYourGuiden kautta.',
     browseTours: 'Selaa retkiä',
     stayNearby: 'Majoitus lähistöllä',
-    stayNearbyDesc: 'Lasi-iglut, hirsimökit, rinnehotellit. Varaa ensin sänky, sillä parhaat menevät nopeasti.',
+    stayNearbyDesc: "Lasi-iglut, hirsimökit, rinnehotellit.",
     compareHotels: "Vertaile majoituksia",
     rentCar: 'Vuokraa auto',
     rentCarDesc: 'Vertaile vuokraamoja Rovaniemen, Kittilän, Ivalon ja Kemin lentokentillä. Talvirenkaat sisältyvät.',
@@ -356,7 +356,7 @@ const fi: SectionCopy = {
     planVisit: 'Suunnittele käynti',
   },
   home: {
-    metaTitle: "Lapin aktiviteetit ja safarit, 79 retkeä 10 kohteessa",
+    metaTitle: "Lapin aktiviteetit ja safarit",
     metaDescription: "Moottorikelkkasafarit, huskyajelut, revontuliretket ja savusaunat Rovaniemellä, Levillä, Ylläksellä, Saariselällä ja kuudessa muussa kohteessa.",
     ogTitle: 'LaplandActivities · käsin valitut arktiset elämykset',
     categoriesKicker: 'Mitä tehdä',

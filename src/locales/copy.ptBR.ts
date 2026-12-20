@@ -304,8 +304,8 @@ const ptBR: SectionCopy = {
   },
   hotelsStrip: {
     kicker: 'Onde se hospedar',
-    h2: 'Reserve a cama primeiro.',
-    lead: 'Atividades são fáceis, as operadoras adicionam capacidade. A hospedagem que você realmente quer esgota com meses. Garanta o quarto e depois reserve os tours.',
+    h2: "Hospedagem na Lapônia",
+    lead: "Iglus de vidro, cabanas e hotéis em toda a Lapônia. Compare opções e escolha onde dormir.",
     compareCta: 'Comparar hotéis da Lapônia',
     lodging: [
       { name: 'Iglus de vidro', blurb: 'Durma sob a aurora com teto curvo de vidro.' },
@@ -324,7 +324,7 @@ const ptBR: SectionCopy = {
     activitiesDesc: 'Safáris de huskies, snowmobiles, tours de aurora, pesca no gelo, confirmação imediata via GetYourGuide.',
     browseTours: 'Ver tours',
     stayNearby: 'Hospede-se perto',
-    stayNearbyDesc: 'Iglus de vidro, cabanas, hotéis ski-in, reserve a cama primeiro, porque os melhores lotam rápido.',
+    stayNearbyDesc: "Iglus de vidro, cabanas, hotéis ski-in.",
     compareHotels: "Comparar hospedagens",
     rentCar: 'Alugue um carro',
     rentCarDesc: 'Compare locadoras nos aeroportos de Rovaniemi, Kittilä, Ivalo e Kemi. Pneus de inverno inclusos.',
@@ -356,7 +356,7 @@ const ptBR: SectionCopy = {
     planVisit: 'Planeje sua visita',
   },
   home: {
-    metaTitle: "Atividades e passeios na Lapônia, 79 opções em 10 destinos",
+    metaTitle: "Atividades e passeios na Lapônia",
     metaDescription: "Safáris de moto de neve, passeios de trenó com huskies, caça à aurora e saunas a fumaça em Rovaniemi, Levi, Ylläs, Saariselkä e mais seis destinos.",
     ogTitle: 'LaplandActivities: Experiências árticas escolhidas a dedo',
     categoriesKicker: 'O que fazer',

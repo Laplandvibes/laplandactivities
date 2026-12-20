@@ -304,8 +304,8 @@ const ja: SectionCopy = {
   },
   hotelsStrip: {
     kicker: 'どこに泊まるか',
-    h2: 'まずベッドを予約。',
-    lead: 'アクティビティは簡単。オペレーターは枠を増やせます。本当に欲しい宿泊は数ヶ月前に売り切れます。部屋を確保してから、ツアーを予約しましょう。',
+    h2: "ラップランドの宿泊",
+    lead: "ラップランド各地のグラスイグルー、ログキャビン、ホテル。宿泊先を比較して選べます。",
     compareCta: 'ラップランドのホテルを比較',
     lodging: [
       { name: 'グラスイグルー', blurb: '曲面ガラス屋根越しにオーロラの下で眠る。' },
@@ -324,7 +324,7 @@ const ja: SectionCopy = {
     activitiesDesc: 'ハスキーサファリ、スノーモービル、オーロラツアー、アイスフィッシング。GetYourGuide経由で即時確認。',
     browseTours: 'ツアーを見る',
     stayNearby: '近くに泊まる',
-    stayNearbyDesc: 'グラスイグルー、ログキャビン、スキーインホテル。ベストのものは早く売り切れるので、ベッドを先に予約しましょう。',
+    stayNearbyDesc: "グラスイグルー、ログキャビン、スキーインホテル。",
     compareHotels: "宿泊先を比較",
     rentCar: 'レンタカー',
     rentCarDesc: 'ロヴァニエミ、キッティラ、イヴァロ、ケミ空港のレンタカー会社を比較。冬タイヤ込み。',
@@ -356,7 +356,7 @@ const ja: SectionCopy = {
     planVisit: '訪問を計画する',
   },
   home: {
-    metaTitle: "フィンランドのラップランドでツアーとアクティビティ、10拠点79プラン",
+    metaTitle: "フィンランドのラップランドでツアーとアクティビティ",
     metaDescription: "ロヴァニエミ、レヴィ、ユッラス、サーリセルカなど10の拠点で、スノーモービル、ハスキー犬ぞり、オーロラツアー、スモークサウナを予約できます。",
     ogTitle: 'LaplandActivities｜厳選の北極体験',
     categoriesKicker: 'やること',

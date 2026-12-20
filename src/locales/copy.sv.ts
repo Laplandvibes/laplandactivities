@@ -64,8 +64,8 @@ const sv: SectionCopy = {
   },
   hotelsStrip: {
     kicker: 'Var du kan bo',
-    h2: 'Boka sängen först.',
-    lead: 'Aktiviteter är enkelt, eftersom de flesta researrangörer utökar kapaciteten. Boendet du egentligen vill ha blir slutbokat månader i förväg. Säkra rummet först och boka sedan turerna.',
+    h2: "Boende i Lappland",
+    lead: "Glasigloer, timmerstugor och hotell runt om i Lappland. Jämför boenden och välj var du ska sova.",
     compareCta: 'Jämför hotell i Lappland',
     lodging: [
       { name: 'Glasigloo', blurb: 'Sov under norrskenet genom ett välvt glastak.' },
@@ -84,7 +84,7 @@ const sv: SectionCopy = {
     activitiesDesc: 'Hundspannssafarier, snöskoter, norrskensturer och pilkfiske, med omedelbar bekräftelse via GetYourGuide.',
     browseTours: 'Utforska turer',
     stayNearby: 'Boende i närheten',
-    stayNearbyDesc: 'Glasiglo, timmerstugor, ski-in-hotell. Boka sängen först, för de bästa blir snabbt slutbokade.',
+    stayNearbyDesc: "Glasiglo, timmerstugor, ski-in-hotell.",
     compareHotels: "Jämför boenden",
     rentCar: 'Hyr bil',
     rentCarDesc: 'Jämför biluthyrare vid flygplatserna i Rovaniemi, Kittilä, Ivalo och Kemi. Vinterdäck ingår.',
@@ -116,8 +116,8 @@ const sv: SectionCopy = {
     planVisit: 'Planera ditt besök',
   },
   home: {
-    metaTitle: "Lappland resor och aktiviteter, 79 upplevelser på 10 orter",
-    metaDescription: "Skotersafari, hundspann, norrskensturer och rökbastu i Rovaniemi, Levi, Ylläs, Saariselkä och sex orter till. Boka bland 79 upplevelser.",
+    metaTitle: "Lappland resor och aktiviteter",
+    metaDescription: "Skotersafari, hundspann, norrskensturer och rökbastu i Rovaniemi, Levi, Ylläs, Saariselkä och sex orter till.",
     ogTitle: 'LaplandActivities · Noggrant utvalda arktiska upplevelser',
     categoriesKicker: 'Vad du kan göra',
     categoriesH2: 'Välj ditt äventyr',

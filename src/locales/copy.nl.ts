@@ -289,8 +289,8 @@ const nl: SectionCopy = {
     disclosure: "Affiliate links: een boeking levert ons commissie op, voor u blijft de prijs gelijk.",
   },
   hotelsStrip: {
-    kicker: 'Waar te verblijven', h2: 'Boek eerst het bed.',
-    lead: 'Activiteiten zijn eenvoudig te regelen, want de meeste aanbieders schalen op. De accommodatie die u écht wilt is maanden van tevoren vol. Leg eerst de kamer vast en boek dan pas de tours.',
+    kicker: 'Waar te verblijven', h2: "Overnachten in Lapland",
+    lead: "Glazen iglo's, houten hutten en hotels in heel Lapland. Vergelijk accommodaties en kies waar u slaapt.",
     compareCta: 'Vergelijk Lapland-hotels',
     lodging: [
       { name: 'Glazen iglo\'s', blurb: 'Slaap onder het noorderlicht door een gewelfd glazen dak.' },
@@ -306,7 +306,7 @@ const nl: SectionCopy = {
     blurb: "De hut boekt u bij Lomarengas en de auto bij DiscoverCars. LaplandVibes organiseert geen reizen: u sluit de overeenkomst rechtstreeks met het bedrijf.",
     activities: 'Activiteiten', activitiesDesc: 'Husky-safari\'s, sneeuwscooters, noorderlicht-tours, ijsvissen, directe bevestiging via GetYourGuide.',
     browseTours: 'Bekijk tours',
-    stayNearby: 'Overnachten in de buurt', stayNearbyDesc: 'Glazen iglo\'s, houten hutten, ski-in-hotels, boek eerst het bed, de beste zijn snel weg.',
+    stayNearby: 'Overnachten in de buurt', stayNearbyDesc: "Glazen iglo's, houten hutten, ski-in-hotels.",
     compareHotels: "Accommodaties vergelijken",
     rentCar: 'Auto huren', rentCarDesc: 'Vergelijk verhuurbedrijven op de luchthavens Rovaniemi, Kittilä, Ivalo en Kemi. Winterbanden inbegrepen.',
     findBestPrice: 'Beste prijs vinden',
@@ -327,7 +327,7 @@ const nl: SectionCopy = {
   },
   activityCard: { findBook: 'Zoek en boek', browseTours: 'Bekijk tours', planVisit: 'Plan uw bezoek' },
   home: {
-    metaTitle: "Lapland activiteiten en excursies, 79 tours in 10 bestemmingen",
+    metaTitle: "Lapland activiteiten en excursies",
     metaDescription: "Sneeuwscootersafari's, huskysledentochten, noorderlichtexcursies en rooksauna's in Rovaniemi, Levi, Ylläs, Saariselkä en zes andere bestemmingen.",
     ogTitle: 'LaplandActivities: zorgvuldig gekozen arctische ervaringen',
     categoriesKicker: 'Wat te doen', categoriesH2: 'Kies uw avontuur',

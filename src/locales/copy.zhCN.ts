@@ -304,8 +304,8 @@ const zhCN: SectionCopy = {
   },
   hotelsStrip: {
     kicker: '住在哪里',
-    h2: '先订好住宿。',
-    lead: '活动容易安排，运营商会扩容。您真正想住的地方提前数月就订满。先锁定住宿，再订行程。',
+    h2: "拉普兰住宿",
+    lead: "拉普兰各地的玻璃冰屋、木屋和酒店。比较住宿选项，选择您想住的地方。",
     compareCta: '比较拉普兰酒店',
     lodging: [
       { name: '玻璃冰屋', blurb: '在弧形玻璃顶下入眠，共赏极光。' },
@@ -324,7 +324,7 @@ const zhCN: SectionCopy = {
     activitiesDesc: '哈士奇之旅、雪地摩托、极光行程、冰钓，通过 GetYourGuide即时确认。',
     browseTours: '浏览行程',
     stayNearby: '就近住宿',
-    stayNearbyDesc: '玻璃冰屋、木屋、ski-in酒店，先订住宿，因为最佳房源最快被抢光。',
+    stayNearbyDesc: "玻璃冰屋、木屋、ski-in酒店。",
     compareHotels: "比较住宿",
     rentCar: '租车',
     rentCarDesc: '比较罗瓦涅米、基蒂莱、伊瓦洛、凯米机场的租车公司。已配冬季轮胎。',
@@ -356,7 +356,7 @@ const zhCN: SectionCopy = {
     planVisit: '规划行程',
   },
   home: {
-    metaTitle: "拉普兰旅游活动与行程，10个目的地79项体验",
+    metaTitle: "拉普兰旅游活动与行程",
     metaDescription: "在罗瓦涅米、莱维、于拉斯、萨里塞尔卡等10个目的地预订雪地摩托、哈士奇雪橇、极光追寻与烟熏桑拿。",
     ogTitle: 'LaplandActivities: 精选北极体验',
     categoriesKicker: '可以做什么',

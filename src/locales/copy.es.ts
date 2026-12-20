@@ -304,8 +304,8 @@ const es: SectionCopy = {
   },
   hotelsStrip: {
     kicker: 'Dónde alojarse',
-    h2: 'Reserve la cama primero.',
-    lead: 'Las actividades son fáciles: los operadores añaden capacidad. El alojamiento que de verdad quiere se agota con meses. Asegure la habitación y luego reserve los tours.',
+    h2: "Alojamiento en Laponia",
+    lead: "Iglús de cristal, cabañas y hoteles por toda Laponia. Compare alojamientos y elija dónde dormir.",
     compareCta: 'Comparar hoteles de Laponia',
     lodging: [
       { name: 'Iglús de cristal', blurb: 'Duerma bajo la aurora con un techo curvo de cristal.' },
@@ -324,7 +324,7 @@ const es: SectionCopy = {
     activitiesDesc: 'Safaris de huskies, motonieves, tours de aurora, pesca en hielo: confirmación instantánea por GetYourGuide.',
     browseTours: 'Ver tours',
     stayNearby: 'Alójese cerca',
-    stayNearbyDesc: 'Iglús de cristal, cabañas, hoteles ski-in: reserve la cama primero, las mejores se llenan rápido.',
+    stayNearbyDesc: "Iglús de cristal, cabañas, hoteles ski-in.",
     compareHotels: "Comparar alojamientos",
     rentCar: 'Alquilar coche',
     rentCarDesc: 'Compare empresas de alquiler en los aeropuertos de Rovaniemi, Kittilä, Ivalo y Kemi. Con neumáticos de invierno.',
@@ -356,7 +356,7 @@ const es: SectionCopy = {
     planVisit: 'Planifique su visita',
   },
   home: {
-    metaTitle: "Actividades y excursiones en Laponia, 79 planes en 10 destinos",
+    metaTitle: "Actividades y excursiones en Laponia",
     metaDescription: "Safaris en moto de nieve, paseos en trineo de huskies, auroras y saunas de humo en Rovaniemi, Levi, Ylläs, Saariselkä y otros seis destinos.",
     ogTitle: 'LaplandActivities: Experiencias árticas cuidadosamente seleccionadas',
     categoriesKicker: 'Qué hacer',

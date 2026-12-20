@@ -64,8 +64,8 @@ const en: SectionCopy = {
   },
   hotelsStrip: {
     kicker: 'Where to stay',
-    h2: 'Book the bed first.',
-    lead: 'Activities are easy, since most operators add capacity. The lodging you actually want sells out months ahead. Lock the room, then book the tours.',
+    h2: "Stays in Lapland",
+    lead: "Glass igloos, log cabins and hotels across Lapland. Compare stays and choose where to sleep.",
     compareCta: 'Compare Lapland hotels',
     lodging: [
       { name: 'Glass Igloos', blurb: 'Sleep under aurora through a curved glass roof.' },
@@ -84,7 +84,7 @@ const en: SectionCopy = {
     activitiesDesc: 'Husky safaris, snowmobiles, aurora tours and ice-fishing, with instant confirmation via GetYourGuide.',
     browseTours: 'Browse tours',
     stayNearby: 'Stay nearby',
-    stayNearbyDesc: 'Glass igloos, log cabins, ski-in hotels. Book the bed first, since the best ones sell out fast.',
+    stayNearbyDesc: "Glass igloos, log cabins, ski-in hotels.",
     compareHotels: "Compare places to stay",
     rentCar: 'Rent a car',
     rentCarDesc: 'Compare rental companies at Rovaniemi, Kittilä, Ivalo and Kemi airports. Winter tires included.',
@@ -116,7 +116,7 @@ const en: SectionCopy = {
     planVisit: 'Plan your visit',
   },
   home: {
-    metaTitle: "Lapland Activities and Tours, 79 Excursions in 10 Destinations",
+    metaTitle: "Lapland Activities and Tours",
     metaDescription: "Snowmobile safaris, husky sledding, aurora hunts and smoke saunas in Rovaniemi, Levi, Ylläs, Saariselkä and six more destinations.",
     ogTitle: 'LaplandActivities · Hand-Picked Arctic Experiences',
     categoriesKicker: 'What to Do',

@@ -289,8 +289,8 @@ const fr: SectionCopy = {
     disclosure: "Liens d'affiliation : une réservation nous rapporte une commission, le prix reste le même pour vous.",
   },
   hotelsStrip: {
-    kicker: 'Où séjourner', h2: "Réservez d'abord le lit.",
-    lead: "Les activités, c'est facile, la plupart des opérateurs ajoutent des places. L'hébergement que vous voulez vraiment se réserve des mois à l'avance. Verrouillez la chambre, puis réservez les visites.",
+    kicker: 'Où séjourner', h2: "Hébergement en Laponie",
+    lead: "Igloos de verre, chalets en rondins et hôtels partout en Laponie. Comparez les hébergements et choisissez où dormir.",
     compareCta: 'Comparer les hôtels de Laponie',
     lodging: [
       { name: 'Igloos de verre', blurb: 'Dormez sous les aurores à travers un toit de verre bombé.' },
@@ -306,7 +306,7 @@ const fr: SectionCopy = {
     blurb: "Vous réservez le chalet auprès de Lomarengas et la voiture auprès de DiscoverCars. LaplandVibes n’organise pas de voyages : vous concluez le contrat directement avec l’entreprise.",
     activities: 'Activités', activitiesDesc: 'Safaris en traîneau de huskies, motoneiges, tours aurores, pêche blanche, confirmation immédiate via GetYourGuide.',
     browseTours: 'Voir les tours',
-    stayNearby: 'Hébergement à proximité', stayNearbyDesc: 'Igloos de verre, chalets en rondins, hôtels ski-in, réservez le lit d\'abord, les meilleurs partent vite.',
+    stayNearby: 'Hébergement à proximité', stayNearbyDesc: "Igloos de verre, chalets en rondins, hôtels ski-in.",
     compareHotels: "Comparer les hébergements",
     rentCar: 'Louer une voiture', rentCarDesc: 'Comparez les loueurs aux aéroports de Rovaniemi, Kittilä, Ivalo et Kemi. Pneus hiver inclus.',
     findBestPrice: 'Meilleur prix',
@@ -327,7 +327,7 @@ const fr: SectionCopy = {
   },
   activityCard: { findBook: 'Trouver et réserver', browseTours: 'Voir les tours', planVisit: 'Préparez votre visite' },
   home: {
-    metaTitle: "Activités et excursions en Laponie, 79 idées en 10 destinations",
+    metaTitle: "Activités et excursions en Laponie",
     metaDescription: "Safaris en motoneige, traîneau à chiens, chasses aux aurores et saunas à fumée à Rovaniemi, Levi, Ylläs, Saariselkä et six autres destinations.",
     ogTitle: 'LaplandActivities : expériences arctiques choisies avec soin',
     categoriesKicker: 'Que faire', categoriesH2: 'Choisissez votre aventure',

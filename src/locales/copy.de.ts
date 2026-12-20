@@ -304,8 +304,8 @@ const de: SectionCopy = {
   },
   hotelsStrip: {
     kicker: 'Wo Sie übernachten',
-    h2: 'Buchen Sie zuerst das Bett.',
-    lead: 'Aktivitäten lassen sich leicht arrangieren, denn die meisten Anbieter erweitern ihre Kapazitäten. Die wirklich gefragte Unterkunft ist Monate im Voraus ausgebucht. Sichern Sie sich das Zimmer, dann die Touren.',
+    h2: "Unterkünfte in Lappland",
+    lead: "Glas-Iglus, Blockhütten und Hotels in ganz Lappland. Vergleichen Sie Unterkünfte und wählen Sie Ihre Schlafgelegenheit.",
     compareCta: 'Lappland-Hotels vergleichen',
     lodging: [
       { name: 'Glas-Iglus', blurb: 'Schlafen Sie unter Nordlichtern durch ein gewölbtes Glasdach.' },
@@ -324,7 +324,7 @@ const de: SectionCopy = {
     activitiesDesc: 'Husky-Safaris, Schneemobile, Nordlicht-Touren, Eisangeln. Sofortige Bestätigung über GetYourGuide.',
     browseTours: 'Touren ansehen',
     stayNearby: 'Übernachten in der Nähe',
-    stayNearbyDesc: 'Glas-Iglus, Blockhütten, Ski-in-Hotels. Buchen Sie zuerst das Bett, denn die besten sind schnell weg.',
+    stayNearbyDesc: "Glas-Iglus, Blockhütten, Ski-in-Hotels.",
     compareHotels: "Unterkünfte vergleichen",
     rentCar: 'Mietwagen',
     rentCarDesc: 'Vergleichen Sie Autovermieter an den Flughäfen Rovaniemi, Kittilä, Ivalo und Kemi. Winterreifen inklusive.',
@@ -356,7 +356,7 @@ const de: SectionCopy = {
     planVisit: 'Besuch planen',
   },
   home: {
-    metaTitle: "Lappland Aktivitäten und Safaris, 79 Touren in 10 Orten",
+    metaTitle: "Lappland Aktivitäten und Safaris",
     metaDescription: "Schneemobil-Safaris, Husky-Schlittenfahrten, Nordlichter-Touren und Rauchsaunen in Rovaniemi, Levi, Ylläs, Saariselkä und sechs weiteren Orten.",
     ogTitle: 'LaplandActivities: handverlesene arktische Erlebnisse',
     categoriesKicker: 'Was zu tun ist',

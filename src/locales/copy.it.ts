@@ -289,8 +289,8 @@ const it: SectionCopy = {
     disclosure: "Link di affiliazione: una prenotazione ci frutta una commissione, per te il prezzo è lo stesso.",
   },
   hotelsStrip: {
-    kicker: 'Dove soggiornare', h2: 'Prima prenoti il letto.',
-    lead: 'Le attività sono facili, la maggior parte degli operatori aggiunge capienza. L\'alloggio che vuole davvero si esaurisce con mesi di anticipo. Si assicuri prima la stanza, poi prenoti i tour.',
+    kicker: 'Dove soggiornare', h2: "Alloggio in Lapponia",
+    lead: "Iglù di vetro, baite e hotel in tutta la Lapponia. Confronta le strutture e scegli dove dormire.",
     compareCta: 'Confronta hotel in Lapponia',
     lodging: [
       { name: 'Iglù di vetro', blurb: 'Dorma sotto l\'aurora attraverso un tetto di vetro curvo.' },
@@ -306,7 +306,7 @@ const it: SectionCopy = {
     blurb: "La baita la prenota con Lomarengas e l’auto con DiscoverCars. LaplandVibes non organizza viaggi: il contratto lo conclude direttamente con l’azienda.",
     activities: 'Attività', activitiesDesc: 'Safari husky, motoslitte, tour aurora, pesca sul ghiaccio, conferma immediata via GetYourGuide.',
     browseTours: 'Sfoglia i tour',
-    stayNearby: 'Alloggio vicino', stayNearbyDesc: 'Iglù di vetro, baite, hotel ski-in, prenoti prima il letto, i migliori si esauriscono in fretta.',
+    stayNearby: 'Alloggio vicino', stayNearbyDesc: "Iglù di vetro, baite, hotel ski-in.",
     compareHotels: "Confronta gli alloggi",
     rentCar: 'Noleggia un\'auto', rentCarDesc: 'Confronti gli autonoleggi negli aeroporti di Rovaniemi, Kittilä, Ivalo e Kemi. Pneumatici invernali inclusi.',
     findBestPrice: 'Trova il miglior prezzo',
@@ -327,7 +327,7 @@ const it: SectionCopy = {
   },
   activityCard: { findBook: 'Trova e prenota', browseTours: 'Sfoglia i tour', planVisit: 'Pianifica la visita' },
   home: {
-    metaTitle: "Escursioni e attività in Lapponia, 79 tour in 10 destinazioni",
+    metaTitle: "Escursioni e attività in Lapponia",
     metaDescription: "Safari in motoslitta, slitte trainate dai husky, cacce all'aurora e saune a fumo a Rovaniemi, Levi, Ylläs, Saariselkä e altre sei destinazioni.",
     ogTitle: 'LaplandActivities: esperienze artiche scelte con cura',
     categoriesKicker: 'Cosa fare', categoriesH2: 'Scelga la sua avventura',
