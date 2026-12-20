@@ -253,7 +253,7 @@ const zhCN: SectionCopy = {
     allCategories: '全部分类 →',
   },
   hero: {
-    h1: "预订您的拉普兰之旅",
+    h1: "预订拉普兰活动",
     eyebrowWinter: "芬兰拉普兰，北极光与冬季探险",
     leadWinter: "雪地摩托游、哈士奇雪橇、极光追逐、烟桑拿。直接向罗瓦涅米、莱维、于拉斯、萨利色尔卡等地的精选运营商预订。",
     eyebrow: '芬兰拉普兰，从北极光到午夜阳光',
@@ -275,6 +275,7 @@ const zhCN: SectionCopy = {
     summerAdventures: "夏季探险",
     summerAdventuresDesc: "徒步、河流、极昼",
     scrollAria: '滚动到分类',
+
 
   },
   summerBand: {

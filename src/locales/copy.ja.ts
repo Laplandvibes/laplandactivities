@@ -253,7 +253,7 @@ const ja: SectionCopy = {
     allCategories: 'すべてのカテゴリー →',
   },
   hero: {
-    h1: "ラップランドのツアーを予約",
+    h1: "ラップランドのアクティビティを予約",
     eyebrowWinter: "フィンランド・ラップランド、オーロラと冬の冒険",
     leadWinter: "スノーモービルサファリ、ハスキーそり、オーロラハント、スモークサウナ。ロヴァニエミ、レヴィ、ユッラス、サーリセルカほかの厳選オペレーターから直接予約。",
     eyebrow: 'フィンランド・ラップランド、オーロラから白夜まで',
@@ -275,6 +275,7 @@ const ja: SectionCopy = {
     summerAdventures: "夏のアドベンチャー",
     summerAdventuresDesc: "ハイキング、川、白夜",
     scrollAria: 'カテゴリーへスクロール',
+
 
   },
   summerBand: {

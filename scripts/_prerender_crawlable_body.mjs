@@ -325,7 +325,7 @@ export function stripBrandTail(title, siteName) {
  */
 export function buildCrawlableBody(
   network,
-  { title, description, lang, siteOrigin, siteName, internalLinks, selfUrl, paragraphs }
+  { title, h1: h1Override, description, lang, siteOrigin, siteName, internalLinks, selfUrl, paragraphs }
 ) {
   if (!network) return null;
   const dict = { ...(network.labelsByLang.en || {}), ...(network.labelsByLang[lang] || {}) };
@@ -370,7 +370,7 @@ export function buildCrawlableBody(
     : [];
 
   // ── H1 ilman brändihäntää (sääntö: stripBrandTail yllä, portti: prerender-h1)
-  const h1Text = stripBrandTail(title, siteName);
+  const h1Text = stripBrandTail(h1Override || title, siteName);
 
   const wrap = 'max-width:52rem;margin:0 auto;padding:12vh 1.5rem 4rem;color:inherit';
   // 🔴 font-weight MUST stay 400. Bebas Neue ships a single 400 face on every site

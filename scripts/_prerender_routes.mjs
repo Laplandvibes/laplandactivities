@@ -1722,7 +1722,7 @@ function crumbPageName(lang, logicalPath) {
   return CRUMB_PAGES.get(`${lang} ${logicalPath}`) || null;
 }
 
-function injectShell({ shell, bcp47, og, canonical, title, description, hreflangs, ogImage, faq, article, lang, internalLinks, paragraphs }) {
+function injectShell({ shell, bcp47, og, canonical, title, h1, description, hreflangs, ogImage, faq, article, lang, internalLinks, paragraphs }) {
   description = clampDescription(description);
   let html = shell;
   title = shortenTitle(title);
@@ -1930,6 +1930,7 @@ function injectShell({ shell, bcp47, og, canonical, title, description, hreflang
     html,
     buildCrawlableBody(NETWORK, {
       title,
+      h1,
       description,
       lang,
       siteOrigin: SITE,
@@ -2106,6 +2107,14 @@ for (const route of routes) {
     if (paragraphs && paragraphs.length) harvestStats.with++; else harvestStats.without++;
     harvestStats.words += (paragraphs || []).reduce((a, t) => a + t.split(/\s+/).length, 0);
 
+    // Home page's visible hero H1 (copy.<lang>.ts hero.h1) goes into the no-JS crawlable block too:
+    // without it that block shows metaTitle as <h1> (old "Tekemistä Lapissa..." text), which SEO readers
+    // and non-JS crawlers then read instead of the real H1.
+    const homeH1 = routePath === '/' ? (() => {
+      const src = perLangSources[loc.lang] || '';
+      const m = src.match(/\bhero:\s*\{\s*\n?\s*h1:\s*(['"`])((?:\\.|(?!\1).)*)\1/);
+      return m ? m[2].replace(/\\(['"`\\])/g, '$1') : undefined;
+    })() : undefined;
     const html = injectShell({
       shell: SHELL,
       bcp47: loc.bcp47,
@@ -2113,6 +2122,7 @@ for (const route of routes) {
       og: loc.og,
       canonical,
       title: meta.title,
+      h1: homeH1,
       description: meta.description,
       hreflangs,
       ogImage,

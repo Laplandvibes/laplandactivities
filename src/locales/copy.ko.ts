@@ -247,7 +247,7 @@ const ko: SectionCopy = {
     bookCta: '투어 둘러보기', bookCtaShort: '투어 둘러보기', allDestinations: '모든 목적지 →', allCategories: '모든 카테고리 →',
   },
   hero: {
-    h1: "라플란드 여행을 예약하세요",
+    h1: "라플란드 액티비티를 예약하세요",
     eyebrowWinter: "라플란드, 오로라와 겨울 액티비티",
     leadWinter: "스노모빌 사파리, 허스키 썰매, 오로라 헌트, 스모크 사우나. 로바니에미, 레비, 윌래스, 사리셀카 등에서 엄선한 운영자에게 직접 예약하세요.",
     eyebrow: '라플란드, 오로라부터 백야까지',
@@ -264,6 +264,7 @@ const ko: SectionCopy = {
     summerAdventures: "여름 어드벤처",
     summerAdventuresDesc: "하이킹, 강, 백야",
     scrollAria: '카테고리로 스크롤',
+
 
   },
   summerBand: {

@@ -247,7 +247,7 @@ const nl: SectionCopy = {
     bookCta: 'Bekijk tours', bookCtaShort: 'Bekijk tours', allDestinations: 'Alle bestemmingen →', allCategories: 'Alle categorieën →',
   },
   hero: {
-    h1: "Boek je Lapland-avontuur",
+    h1: "Boek Lapland-activiteiten",
     eyebrowWinter: "Fins Lapland, noorderlicht en winteravonturen",
     leadWinter: "Sneeuwscootersafari's, husky-safari's, noorderlichttochten en rooksauna's. Boek direct bij zorgvuldig gekozen aanbieders in Rovaniemi, Levi, Ylläs, Saariselkä en daarbuiten.",
     eyebrow: 'Fins Lapland, van noorderlicht tot middernachtzon',
@@ -264,6 +264,7 @@ const nl: SectionCopy = {
     summerAdventures: "Zomeravonturen",
     summerAdventuresDesc: "Wandelingen, rivieren, middernachtzon",
     scrollAria: 'Scroll naar categorieën',
+
 
   },
   summerBand: {

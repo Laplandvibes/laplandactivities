@@ -253,7 +253,7 @@ const es: SectionCopy = {
     allCategories: 'Todas las categorías →',
   },
   hero: {
-    h1: "Reserve su aventura en Laponia",
+    h1: "Reserve actividades en Laponia",
     eyebrowWinter: "Laponia finlandesa, aurora y aventuras de invierno",
     leadWinter: "Safaris en motonieve, trineo de huskies, caza de auroras y saunas de humo. Reserve directamente con operadores cuidadosamente seleccionados en Rovaniemi, Levi, Ylläs, Saariselkä y más.",
     eyebrow: 'Laponia finlandesa, de la aurora al sol de medianoche',
@@ -275,6 +275,7 @@ const es: SectionCopy = {
     summerAdventures: "Aventuras de verano",
     summerAdventuresDesc: "Senderismo, ríos, sol de medianoche",
     scrollAria: 'Bajar a categorías',
+
 
   },
   summerBand: {

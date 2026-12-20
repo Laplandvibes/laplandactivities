@@ -247,7 +247,7 @@ const fr: SectionCopy = {
     bookCta: 'Voir les tours', bookCtaShort: 'Voir les tours', allDestinations: 'Toutes les destinations →', allCategories: 'Toutes les catégories →',
   },
   hero: {
-    h1: "Réservez votre aventure en Laponie",
+    h1: "Réservez des activités en Laponie",
     eyebrowWinter: "Laponie finlandaise, aurores et aventures d'hiver",
     leadWinter: "Safaris en motoneige, traîneau de huskies, chasse aux aurores et saunas à fumée. Réservez directement auprès d'opérateurs choisis avec soin à Rovaniemi, Levi, Ylläs, Saariselkä et au-delà.",
     eyebrow: 'Laponie finlandaise, des aurores au soleil de minuit',
@@ -264,6 +264,7 @@ const fr: SectionCopy = {
     summerAdventures: "Aventures d'été",
     summerAdventuresDesc: "Randonnées, rivières, soleil de minuit",
     scrollAria: 'Faire défiler vers les catégories',
+
 
   },
   summerBand: {

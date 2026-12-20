@@ -253,7 +253,7 @@ const de: SectionCopy = {
     allCategories: 'Alle Kategorien →',
   },
   hero: {
-    h1: "Buchen Sie Ihr Lappland-Erlebnis",
+    h1: "Buchen Sie Lappland-Aktivitäten",
     eyebrowWinter: "Finnisch-Lappland, Nordlicht und Winterabenteuer",
     leadWinter: "Schneemobiltouren, Schlittenhundefahrten, Nordlicht-Touren und Rauchsaunas. Buchen Sie direkt bei handverlesenen Anbietern in Rovaniemi, Levi, Ylläs, Saariselkä und darüber hinaus.",
     eyebrow: 'Finnisch-Lappland, Nordlicht bis Mitternachtssonne',
@@ -275,6 +275,7 @@ const de: SectionCopy = {
     summerAdventures: "Sommerabenteuer",
     summerAdventuresDesc: "Wanderungen, Flüsse, Mitternachtssonne",
     scrollAria: 'Zu Kategorien scrollen',
+
 
   },
   summerBand: {
