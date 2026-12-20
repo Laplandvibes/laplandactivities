@@ -12,6 +12,7 @@ import LanguageSwitcher from '../i18n/LanguageSwitcher';
 import type { CSSProperties } from 'react';
 
 import { LV_SANAMERKKI_PIENI } from './lvSanamerkki';
+import './ylapalkki.css';
 // Sanamerkin leveys 1 px:n fontilla (Bebas Neue + tracking-wide). Puhelin- ja tablettinavissa koko lasketaan
 // tästä ja vapaasta tilasta (index.css LV-NAV-SANAMERKKI): 24 px (tabletilla 30 px), pienempi vain kun ei mahdu.
 const WM_STYLE = { '--lv-wm-k': 6.79, '--lv-wm-max-md': '30px' } as CSSProperties;
@@ -44,6 +45,14 @@ const KIELET = '[&>button]:!border-[#B9CCE4] [&>button]:!bg-[#F1F6FC] [&>button]
 export default function Navigation() {
   const [open, setOpen] = useState(false);
   const [drop, setDrop] = useState<null | 'destinations' | 'categories'>(null);
+  // Sama yläpalkki kuin laplandvibes.comissa (ylapalkki.css): sinisen vasemman pään ja valkoisen palkin tyylit.
+  const [vieritetty, setVieritetty] = useState(false);
+  useEffect(() => {
+    const lue = () => setVieritetty(window.scrollY > 8);
+    lue();
+    window.addEventListener('scroll', lue, { passive: true });
+    return () => window.removeEventListener('scroll', lue);
+  }, []);
   const dropRef = useRef<HTMLDivElement | null>(null);
   const { pathname } = useLocation();
   const lang = useLang();
@@ -81,7 +90,7 @@ export default function Navigation() {
     // sivun ylätunnisteen <header>-maamerkistä (hubin merkintätapa) eikä löytänyt sitä
     // täältä: 36 löydöstä, 12 kieltä × 3 leveyttä, kaikki "<header> puuttuu".
     // <header> on oikea maamerkki sivun ylätunnisteelle; linkkirivi sen sisällä on <nav>.
-    <header className="fixed inset-x-0 top-0 z-50 bg-white text-[#0F172A] shadow-[0_14px_30px_-22px_rgb(0_47_108/0.55)] after:absolute after:inset-x-0 after:-bottom-[3px] after:h-[3px] after:bg-[#002F6C]">
+    <header className={`yp fixed inset-x-0 top-0 z-50${vieritetty ? ' yp--vieritetty' : ''}`}>
       <div className="lv-navrivi max-w-screen-2xl mx-auto px-4 sm:px-6 xl:px-8 h-16 flex items-center justify-between">
         <div className="lv-navvasen flex items-center gap-3 sm:gap-5 shrink-0">
           <EcosystemMenu lang={lang} currentDomain="laplandactivities.fi" variant="valko" />
@@ -91,14 +100,9 @@ export default function Navigation() {
                   CTA) on kortilla. 30 px:n sanamerkki työnsi "Varaa nyt" -painikkeen 9 px yli
                   palstan oikean reunan (mitattu 20.9.2026). Täysi koko palaa xl:stä ylöspäin. */}
               <span translate="no" className="notranslate lv-wm font-heading tracking-wide text-2xl sm:text-3xl lg:text-2xl xl:text-3xl" data-lv-sanamerkki="" style={WM_STYLE}>
-                {/* VIRALLINEN sanamerkki (Vesa 14.11.2026; yläpalkki 15.11.2026 "sama leveys kuin nyt"): piirros ./lvSanamerkki.ts,
-                    leveys = entisen tekstin leveys, osat perivät entiset värinsä (currentColor). Teksti ruudunlukijalle ja hakukoneelle. */}
-                <svg viewBox={LV_SANAMERKKI_PIENI.viewBox} aria-hidden="true" focusable="false" style={{ width: `${LV_SANAMERKKI_PIENI.leveysEm}em`, height: 'auto', display: 'inline-block', verticalAlign: 'middle', overflow: 'visible' }}>
-                  <path className="text-vibe-pink" fill="currentColor" fillRule="evenodd" d={LV_SANAMERKKI_PIENI.d[0]} />
-                  <path className="text-[#0F172A]" fill="currentColor" fillRule="evenodd" d={LV_SANAMERKKI_PIENI.d[1]} />
-                  <path className="text-vibe-pink" fill="currentColor" fillRule="evenodd" d={LV_SANAMERKKI_PIENI.d[2]} />
-                </svg>
-                <span className="sr-only">#LAPLANDACTIVITIES</span>
+                {/* VIRALLINEN sanamerkki 20.12.2026 (Vesa "logo kyllä", OpenBot/Shared/brandi):
+                    oma tiedosto valkoiselle sinipohjalle, sama leveys kuin ennen (6.7828 em). */}
+                <img src="/brand/laplandactivities-new.svg" alt="#LAPLANDACTIVITIES" width={1453} height={142} decoding="async" draggable={false} style={{ width: `${LV_SANAMERKKI_PIENI.leveysEm}em`, height: 'auto', display: 'inline-block', verticalAlign: 'middle' }} />
               </span>
             </Link>
           </div>
@@ -216,7 +220,7 @@ export default function Navigation() {
           <LanguageSwitcher tone="light" className={KIELET} />
           <button
             onClick={() => setOpen(!open)}
-            className="inline-flex min-h-11 min-w-11 items-center justify-center text-[#002F6C]"
+            className="yp-nappi inline-flex min-h-11 min-w-11 items-center justify-center rounded-full text-[#002F6C]"
             aria-label={ariaToggleMenu}
           >
             {open ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}

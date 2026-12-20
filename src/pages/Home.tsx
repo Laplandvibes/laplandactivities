@@ -86,6 +86,8 @@ const KAUSIKUVAT = [
 const kausiNyt = (): number => { const k = new Date().getMonth() + 1; return k >= 11 || k <= 3 ? 0 : k <= 5 ? 1 : k <= 8 ? 2 : 3; };
 /** Puhelimella pitkästä listasta näkyy näin monta, ja nappi avaa loput samaan kohtaan (SAANNOT.md kohta 53). */
 const PUHELIMELLA = 4;
+/** Tabletilla (alle 1024 px) näkyy kuusi ensimmäistä ja nappi, joka avaa loput (Hero 20.12.2026, sääntö 53). */
+const TABLETILLA = 6;
 /** Kuvat, jotka näkyvät jo muualla etusivulla (yläosa, talviosio, oppaat): aktiviteettikortti saa niistä eri kuvan. */
 const MUUALLA_SIVULLA = [...SLIDERIN_KUVAT, ...KAUSIKUVAT, ...KAUSIKAISTAN_KUVAT, ...RELATED_SITES.flatMap((s) => s.kuva ?? []), ...destinations.map((d) => imageForDestination(d.slug))];
 
@@ -139,7 +141,7 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
             {categories.map((rawCat, i) => {
               const cat = localizeCategory(rawCat, lang);
               const isBig = i === 0 || i === 5;
@@ -154,7 +156,7 @@ export default function Home() {
                   className={`group relative rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-vibe-pink/10 transition-all border border-white/10 hover:border-vibe-pink/30 ${
                     // Pienet kortit 184 → 216 px (sm+): valokuvasta näkyi alle puolet tekstipohjan yläpuolella.
                     // Puhelimella kaikki laatat ovat yhtä matalia kahdessa palstassa (SAANNOT.md 49): nimi ja kuva, lukumäärä tabletista ylöspäin.
-                    isBig ? 'h-28 sm:col-span-2 sm:row-span-2 sm:h-[28rem]' : isWide ? 'col-span-2 h-28 sm:h-[13.5rem]' : 'h-28 sm:h-[13.5rem]'
+                    isBig ? 'h-28 sm:h-[13.5rem] lg:col-span-2 lg:row-span-2 lg:h-[28rem]' : isWide ? 'col-span-2 h-28 sm:col-span-1 sm:h-[13.5rem] lg:col-span-2' : 'h-28 sm:h-[13.5rem]'
                   }`}
                 >
                   {/* 17.10.2026 (Vesa: "kuvat näyttää pixelöidyltä"): leveä kortti on puolet ruudukosta,
@@ -183,7 +185,7 @@ export default function Home() {
                       otsikon yläriville asti; häivytys vain yläpehmusteessa (pt-10 / sm:pt-12). */}
                   <div className="absolute inset-x-0 bottom-0 p-3 sm:p-6 pt-8 sm:pt-12 lv-scrim-kortti">
                     <h3 className={`font-heading text-snow tracking-wide group-hover:text-vibe-pink transition-colors ${
-                      isBig ? 'text-base leading-tight sm:text-4xl' : 'text-base leading-tight sm:text-2xl'
+                      isBig ? 'text-base leading-tight sm:text-2xl lg:text-4xl' : 'text-base leading-tight sm:text-2xl'
                     }`}>{cat.name}</h3>
                     <p className="max-sm:hidden text-snow/80 text-[0.875rem] mt-1">{count} {c.activitiesLabel}</p>
                   </div>
@@ -248,12 +250,12 @@ export default function Home() {
 
           <div className={`${TAYSI_RUUDUKKO} gap-3 max-md:grid-cols-2 md:gap-6`}>
             {featured.map((act, i) => {
-              const { luokka, levea } = taysiRivi(i, featured.length);
-              return <div key={act.id} className={`${luokka} ${!kaikkiPoiminnat && i >= PUHELIMELLA ? 'max-md:hidden' : ''}`}><ActivityCard activity={act} image={featuredImgs[i]} levea={levea} lyhyt /></div>;
+              const { luokka, levea } = taysiRivi(i, featured.length, kaikkiPoiminnat ? featured.length : TABLETILLA);
+              return <div key={act.id} className={`${luokka} ${!kaikkiPoiminnat && i >= PUHELIMELLA ? 'max-md:hidden' : ''} ${!kaikkiPoiminnat && i >= TABLETILLA ? 'max-lg:hidden' : ''}`}><ActivityCard activity={act} image={featuredImgs[i]} levea={levea} lyhyt /></div>;
             })}
           </div>
           {!kaikkiPoiminnat && featured.length > PUHELIMELLA && (
-            <p className="mt-5 text-center md:hidden">
+            <p className="mt-5 text-center lg:hidden">
               <button
                 type="button"
                 onClick={() => setKaikkiPoiminnat(true)}
@@ -313,13 +315,13 @@ export default function Home() {
               <span className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase max-sm:hidden">{c.destinationsKicker}</span>
               <h2 className="font-heading text-3xl sm:text-5xl text-snow mt-1 tracking-wide">{totalDestinations} {c.destinationsH2}</h2>
             </div>
-            <Link to={to('/destinations')} className="lv-tap inline-flex items-center gap-2 text-vibe-pink hover:text-pink-300 text-sm font-semibold max-sm:hidden">
+            <Link to={to('/destinations')} className="lv-tap inline-flex items-center gap-2 text-vibe-pink hover:text-pink-300 text-sm font-semibold max-lg:hidden">
               {c.viewAll} <ArrowRight className="w-4 h-4" />
             </Link>
           </div>
 
           {/* Puhelimella kaikki kohteet ovat samanlaisia pieniä laattoja alla, joten kahta isoa ei näytetä siellä. */}
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4 max-sm:hidden">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4 max-lg:hidden">
             {destinations.slice(0, 2).map((rawDest) => {
               const dest = localizeDestination(rawDest, lang);
               return (
@@ -342,7 +344,7 @@ export default function Home() {
                 // 18.10.2026 (Vesa: "ihan päin vittua tekstit kohdennettu"): alle lg kuva ylhäällä puhtaana ja teksti
                 // sen alla vasemmalla. Ennen nimi, katkeava kuvaus ja kuvateksti oli ahdettu 176 px:n laatan alareunaan,
                 // ja pitkä nimi ("Tornio, Haaparanta ja Kemi") nosti tekstin eri korkeudelle kuin naapurissa.
-                className={`${LAATTA} flex-col ${i < 2 ? 'sm:!hidden' : ''} ${i >= 6 ? 'max-sm:!hidden' : ''}`}
+                className={`${LAATTA} flex-col ${i < 2 ? 'lg:!hidden' : ''} ${i >= 6 ? 'max-sm:!hidden' : ''} ${i >= 8 ? 'max-lg:!hidden' : ''}`}
               >
                 <div className="relative h-[72px] shrink-0 overflow-hidden bg-[#DCE4EE] sm:h-32 lg:h-40">
                   <img src={imageForDestination(dest.slug)} {...respImg(imageForDestination(dest.slug), 'card')} alt={dest.name} className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" style={{ objectPosition: focalFor(imageForDestination(dest.slug)) }} loading="lazy"  decoding="async" width="800" height="600"/>
@@ -357,7 +359,7 @@ export default function Home() {
             })}
           </div>
           {/* Puhelimella kuusi ensimmäistä ja nappi, joka avaa kaikki (sääntö 53). Kaikki linkit ovat HTML:ssä hakua varten. */}
-          <p className="mt-4 sm:hidden">
+          <p className="mt-4 lg:hidden">
             <Link to={to('/destinations')} className="lvy-nappi lvy-nappi--sini w-full">
               {c.viewAll} <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
@@ -371,8 +373,8 @@ export default function Home() {
         <AppPromoHero />
       </div>
     ),
-    // Majoitus ja auto ovat puhelimella kerran (varaus). Tabletista ylöspäin majoitus näkyy myös isoina kuvina.
-    hotellit: <div className="max-sm:hidden"><HotelsStrip /></div>,
+    // Majoitus ja auto ovat alle 1024 px:n näytöllä kerran (varaus). Vasta työpöydällä majoitus näkyy myös isoina kuvina (Hero 20.12.2026).
+    hotellit: <div className="max-lg:hidden"><HotelsStrip /></div>,
     muut: (
       <section id="related-sites" className="border-t border-white/5 bg-deep-night px-4 py-7 sm:py-20">
         <div className="mx-auto max-w-7xl">

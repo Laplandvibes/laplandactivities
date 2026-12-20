@@ -640,8 +640,11 @@
 .lv-light .lv-aurora-veil::before { display: none; }
 /* Hento varjo otsikoissa, korteissa ja napeissa (Vesa 18.12.2026). Arvot ovat yhteisessä tiedostossa shared/perhe.css.
    Valokuvan ja tumman pinnan päällä muuttuja on tyhjä, jolloin otsikon varjo on tumma. */
-.lv-light :where(h1, h2, h3):not(:where(.rk *, .lvy *)) { text-shadow: var(--lv-ots-varjo, 0 2px 3px rgb(8 15 26 / 0.6), 0 8px 26px rgb(8 15 26 / 0.6)); }
-.lv-light .vr-korttiotsake { --lv-ots-varjo: 0 2px 7px rgb(0 15 45 / 0.5); }
+/* 20.12.2026 (Hero, Vesa 19.12. klo 22.06): otsikoissa ei ole varjoa. Sovellus ja kirje menivät ilman, ja sama koskee sivustoja. */
+.lv-light :where(h1, h2, h3):not(:where(.rk *, .lvy *)) { text-shadow: none; }
+.lv-light .vr-korttiotsake { --lv-ots-varjo: none; }
+.lv-light .lvy-ots, .lvy-ots { text-shadow: none; }
+.lv-light .rk h3 { text-shadow: none; }
 .lv-light :where([class*="rounded-2xl"], [class*="rounded-3xl"]):where([class~="bg-white/5"], [class~="bg-white/[0.03]"], [class~="bg-white/[0.04]"], [class~="bg-white/[0.05]"], [class~="bg-white/[0.06]"]):not(:where(.lv-surface *, .lv-night *, .lv-yo *)) { box-shadow: var(--lv-kortti-varjo); }
 .lv-light :where(a, button, span):where([class~="bg-[#DB2777]"]):where([class*="px-"], .vr-nappi), .lv-light :where(.vr-nappi) {
   background-image: var(--lvy-pinkki); box-shadow: var(--lvy-pinkki-varjo); text-shadow: var(--lvy-pinkki-teksti);
