@@ -102,9 +102,9 @@ const CSS = `
 .lvap-card{position:relative;overflow:hidden;border-radius:24px;background:linear-gradient(120deg,#002F6C 0,#0A2A5C 48%,#0F172A 100%);box-shadow:0 2px 6px rgb(15 23 42 / .1),0 22px 48px -18px rgb(0 47 108 / .55);padding:20px}
 .lvap-in{position:relative;display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
 .lvap-title,.lvap-lead,.lvap-lab,.lvap-line,.lvap-feat{overflow-wrap:break-word}
-.lvap-lockup{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;column-gap:10px;row-gap:2px}
-.lvap-wm{font-family:'Bebas Neue','Arial Narrow',sans-serif;font-size:22px;line-height:1;letter-spacing:.025em;color:#F9FAFB}
-.lvap-wm b{font-weight:400;color:#EC4899}
+.lvap-lockup{margin:0;display:flex;flex-wrap:wrap;align-items:center;column-gap:12px;row-gap:4px}
+.lvap-logo{display:block;flex:none;width:auto;height:22px;max-width:100%}
+.lvap-logo--nudge{height:20px;width:auto}
 .lvap-slogan{font-size:14px;color:rgba(249,250,251,.75)}
 .lvap-title{margin:10px 0 0;font-family:inherit;font-weight:740;font-size:26px;line-height:1.1;letter-spacing:-.028em;text-shadow:none;color:#F9FAFB;text-wrap:balance;text-transform:none}
 .lvap-cjk .lvap-title,.lvap-cjk .lvap-lab{word-break:keep-all;overflow-wrap:anywhere;letter-spacing:0;line-height:1.24;font-weight:700}
@@ -227,7 +227,7 @@ const CSS = `
 `;
 
 function Merkki() {
-  return <p translate="no" className="lvy-merkki notranslate"><b>#</b>LAPLAND<b>VIBES</b> APP</p>;
+  return <img className="lvap-logo lvap-logo--nudge" src="/brand/laplandvibes-tummalle.svg" alt="LaplandVibes" width={1179} height={142} decoding="async" />;
 }
 
 type Props = { focus: Focus; placement?: string };
@@ -235,7 +235,7 @@ type Props = { focus: Focus; placement?: string };
 function Lockup() {
   return (
     <p className="lvap-lockup">
-      <span translate="no" className="lvap-wm notranslate"><b>#</b>LAPLAND<b>VIBES</b> APP</span>
+      <img className="lvap-logo" src="/brand/laplandvibes-tummalle.svg" alt="LaplandVibes" width={1179} height={142} decoding="async" />
       <span lang="en" className="lvap-slogan">Everything Lapland.</span>
     </p>
   );

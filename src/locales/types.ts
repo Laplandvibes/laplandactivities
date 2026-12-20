@@ -24,8 +24,11 @@ export type SectionCopy = {
     allCategories: string;
   };
   hero: {
+    h1: string;
     eyebrow: string;
+    eyebrowWinter: string;
     lead: string;
+    leadWinter: string;
     /** Hero CTA → GetYourGuide's Lapland list. Browse label since 8.10.2026 (a list, not a product). */
     primaryCta: string;
     secondaryCta: string;

@@ -304,8 +304,7 @@ export default function App() {
         </Routes>
         </Suspense>
       </MainOrDiv>
-      <PagePhotoCredits />
-      <SharedFooter pillarLinks={pillarLinks} />
+      <SharedFooter pillarLinks={pillarLinks} photoCredits={<PagePhotoCredits embedded />} />
       </CopyGate>
       <SharedCookieBanner consentKey="laplandactivities_cookie_consent" lang={lang} />
       {/* Not on the booking page: a pop-up over Bókun's calendar or checkout would be in the traveller's way. */}

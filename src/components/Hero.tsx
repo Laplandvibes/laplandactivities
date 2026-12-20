@@ -4,8 +4,8 @@ import AffiliateCTA from './AffiliateCTA';
 import HeroSlider from './HeroSlider';
 import { useLang, useLocalePath } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
+import { currentSeasonBucket } from '../i18n/seasonWords';
 import { Erotinrivi, erotinOsat } from '../shared/Erotin';
-import { LV_SANAMERKKI_PIENI } from './lvSanamerkki';
 
 const NAPPI = 'lvy-nappi w-full !min-h-[54px] !px-9 !text-[17px] sm:w-auto';
 
@@ -23,6 +23,9 @@ export default function Hero({ omiaRetkia = false }: {
   const lang = useLang();
   const to = useLocalePath();
   const c = COPY[lang].hero;
+  const winter = currentSeasonBucket() === 'winter';
+  const eyebrow = winter ? c.eyebrowWinter : c.eyebrow;
+  const lead = winter ? c.leadWinter : c.lead;
 
   // Keep the hero height in `vh`. Tailwind v4 does NOT emit CSS for `svh`
   // arbitrary values here (min-h-[92svh] compiles to nothing at all), so the
@@ -44,23 +47,12 @@ export default function Hero({ omiaRetkia = false }: {
 
       <div className="relative z-10 mx-auto w-full max-w-[83rem] px-4 pb-8 pt-6 sm:px-6 sm:pb-10 lg:py-16">
         <div className="mx-auto max-w-2xl text-center lg:mx-0 lg:max-w-[23.5rem] lg:text-left xl:max-w-[31rem]">
-        <Erotinrivi pino className="mb-4 font-body text-[14px] font-semibold text-[#002F6C] lg:mb-5" osat={erotinOsat(c.eyebrow)} />
+        <Erotinrivi pino className="mb-4 font-body text-[14px] font-semibold text-[#002F6C] lg:mb-5" osat={erotinOsat(eyebrow)} />
 
-        <h1 translate="no" className="notranslate font-heading text-[#0F172A] text-[clamp(2.25rem,11.5vw,3.75rem)] sm:text-7xl lg:text-[3.4rem] xl:text-[4.5rem] whitespace-nowrap mb-4 leading-[0.95]">
-          <span className="sr-only">#LAPLANDACTIVITIES</span>
-          {/* PIENI koko myös täällä (Vesa 19.11.2026 laplandworkin herosta: sama vika kuin yläpalkissa). Virallisen muodon
-              paksunnus kavensi kirjainten reiät tietokoneella 4–5 näyttöpikseliin (tällä sivulla 4,2–4,7, transportin 27 px:n
-              yläotsakkeessa 1,9) ja kirjaimet näyttivät tukkoisilta; pieni muoto (lv-ops geometria.mjs koko 'pieni') avaa ne
-              7–8 px:iin samalla leveydellä. Virallinen muoto on kuviin, painoon ja sähköpostikuviin, ei sivun piirrokseen. */}
-          <svg viewBox={LV_SANAMERKKI_PIENI.viewBox} aria-hidden="true" focusable="false" style={{ width: `${LV_SANAMERKKI_PIENI.leveysEm}em`, height: 'auto', display: 'inline-block', verticalAlign: 'middle', overflow: 'visible' }}>
-            <path className="text-[#EC4899]" fill="currentColor" fillRule="evenodd" d={LV_SANAMERKKI_PIENI.d[0]} />
-            <path className="text-[#0F172A]" fill="currentColor" fillRule="evenodd" d={LV_SANAMERKKI_PIENI.d[1]} />
-            <path className="text-[#EC4899]" fill="currentColor" fillRule="evenodd" d={LV_SANAMERKKI_PIENI.d[2]} />
-          </svg>
-        </h1>
+        <h1 className="font-heading text-[#0F172A] text-[clamp(2.25rem,10.5vw,3.75rem)] sm:text-6xl lg:text-[3.4rem] xl:text-[4.4rem] mb-4 leading-[1.02] tracking-wide text-balance">{c.h1}</h1>
 
         <p className="mx-auto mb-7 max-w-2xl text-left text-[17px] leading-relaxed text-[#0F172A] text-pretty sm:text-lg lg:mx-0 lg:mb-8">
-          {c.lead}
+          {lead}
         </p>
 
         {/* 🔴 Pääpainike on SELAUSNAPPI ("Selaa retkiä", 8.10.2026): se avaa listan, ei tuotetta, joten se ei lupaa varausta. */}

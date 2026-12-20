@@ -247,6 +247,9 @@ const it: SectionCopy = {
     bookCta: 'Sfoglia i tour', bookCtaShort: 'Sfoglia i tour', allDestinations: 'Tutte le destinazioni →', allCategories: 'Tutte le categorie →',
   },
   hero: {
+    h1: "Prenota la tua avventura in Lapponia",
+    eyebrowWinter: "Lapponia finlandese, aurora e avventure invernali",
+    leadWinter: "Safari in motoslitta, slitta trainata dagli husky, caccia all'aurora e saune a fumo. Prenoti direttamente da operatori scelti con cura a Rovaniemi, Levi, Ylläs, Saariselkä e oltre.",
     eyebrow: 'Lapponia finlandese, dall\'aurora al sole di mezzanotte',
     lead: 'Safari in motoslitta, slitta trainata dagli husky, caccia all\'aurora, saune a fumo, rafting fluviale sotto il sole di mezzanotte. Prenoti direttamente da operatori scelti con cura a Rovaniemi, Levi, Ylläs, Saariselkä e oltre.',
     primaryCta: 'Sfoglia i tour', secondaryCta: 'Sfoglia destinazioni',
@@ -261,6 +264,7 @@ const it: SectionCopy = {
     summerAdventures: "Avventure estive",
     summerAdventuresDesc: "Escursioni, fiumi, sole di mezzanotte",
     scrollAria: 'Scorri verso le categorie',
+
   },
   summerBand: {
     eyebrow: "Stagione estiva, prenota ora",

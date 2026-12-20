@@ -13,6 +13,9 @@ const sv: SectionCopy = {
     allCategories: 'Alla kategorier →',
   },
   hero: {
+    h1: "Boka din Lapplandsresa",
+    eyebrowWinter: "Finska Lappland, norrsken och vinteräventyr",
+    leadWinter: "Snöskotersafarier, hundspann, norrskensjakt och rökbastu. Boka direkt hos noggrant utvalda researrangörer i Rovaniemi, Levi, Ylläs, Saariselkä och andra orter.",
     eyebrow: 'Finska Lappland, norrsken till midnattssol',
     lead: 'Snöskotersafarier, hundspann, norrskensjakt, rökbastu och forsränning under midnattssolen. Boka direkt hos noggrant utvalda researrangörer i Rovaniemi, Levi, Ylläs, Saariselkä och andra orter.',
     primaryCta: 'Utforska turer',
@@ -32,6 +35,7 @@ const sv: SectionCopy = {
     summerAdventures: "Sommaräventyr",
     summerAdventuresDesc: "Vandringar, älvar, midnattssol",
     scrollAria: 'Skrolla till kategorier',
+
   },
   summerBand: {
     eyebrow: "Sommarsäsongen, boka nu",

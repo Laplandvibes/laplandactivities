@@ -207,7 +207,7 @@ export default function NewsletterInline({ siteId, source, texts, onDone, lang, 
           <h2 className="lvy-ots lvy-kirje-ots">{s.headline}</h2>
           <p>{s.sub}</p>
           <div className="lvy-tekija">
-            <img src="/vesa-founder.webp" alt="" width={48} height={48} loading="lazy" onError={(e) => { e.currentTarget.style.display = 'none'; }} />
+            <img src="/vesa-founder.webp" alt="" width={48} height={48} loading="eager" decoding="async" onError={(e) => { e.currentTarget.style.display = 'none'; }} />
             <p><b>{founder.role}</b><span>{founder.note}</span></p>
           </div>
         </div>

@@ -84,12 +84,13 @@ export default function HotelsStrip() {
               ...(m.trip ? { trip_city: m.trip[0], trip_hotel: m.trip[1] } : {}),
               ...(m.sembo ? { sembo_hotel: m.sembo[0], sembo_poly: m.sembo[1] } : {}),
             };
+            const isProperty = !!(m.trip || m.sembo);
             return (
               <li key={m.sid}>
                 <AffiliateCTA
                   partner={m.partner ?? 'hotels'}
                   sid={m.sid}
-                  destination={m.partner === 'lomarengas' && lang === 'fi' ? m.destFi : m.query}
+                  destination={isProperty ? undefined : m.partner === 'lomarengas' && lang === 'fi' ? m.destFi : m.query}
                   query={Object.keys(propParams).length ? propParams : undefined}
                   className={`${LAATTA} flex-col`}
                 >

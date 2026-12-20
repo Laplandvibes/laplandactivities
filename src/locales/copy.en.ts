@@ -13,6 +13,9 @@ const en: SectionCopy = {
     allCategories: 'All categories →',
   },
   hero: {
+    h1: "Book your Lapland adventure",
+    eyebrowWinter: "Finnish Lapland, aurora and winter adventures",
+    leadWinter: "Snowmobile safaris, husky sledding, aurora hunts and smoke saunas. Book directly from hand-picked operators across Rovaniemi, Levi, Ylläs, Saariselkä and beyond.",
     eyebrow: 'Finnish Lapland, aurora to midnight sun',
     lead: 'Snowmobile safaris, husky sledding, aurora hunts, smoke saunas, river rafting under the midnight sun. Book directly from hand-picked operators across Rovaniemi, Levi, Ylläs, Saariselkä and beyond.',
     primaryCta: 'Browse tours',
@@ -32,6 +35,7 @@ const en: SectionCopy = {
     summerAdventures: "Summer adventures",
     summerAdventuresDesc: "Hikes, rivers, midnight sun",
     scrollAria: 'Scroll to categories',
+
   },
   summerBand: {
     eyebrow: "Summer season, booking now",

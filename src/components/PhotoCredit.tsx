@@ -72,12 +72,12 @@ export default function PhotoCredit({ src, below = false }: { src?: string; belo
 }
 
 /** Sivun kuvien tekijät yhtenä avattavana luettelona alatunnisteen yläpuolella. Ilman ilmoitettuja kuvia mitään ei piirry. */
-export function PagePhotoCredits() {
+export function PagePhotoCredits({ embedded = false }: { embedded?: boolean } = {}) {
   const lang = useLang();
   const kuvat = useSyncExternalStore(tilaa, () => luettelo, () => luettelo);
   if (kuvat.length === 0) return null;
   return (
-    <details data-photo-credits className="bg-[#F1F6FC] px-4 sm:px-6 text-[#0F172A]">
+    <details data-photo-credits className={embedded ? "" : "bg-[#F1F6FC] px-4 sm:px-6 text-[#0F172A]"}>
       <summary className="mx-auto flex min-h-12 max-w-7xl cursor-pointer list-none items-center gap-2 text-[15px] font-semibold text-[#002F6C] [&::-webkit-details-marker]:hidden">
         {LIST_TITLE[lang] ?? LIST_TITLE.en} ({kuvat.length}) <ChevronDown className="h-4 w-4 transition-transform [details[open]_&]:rotate-180" aria-hidden="true" />
       </summary>

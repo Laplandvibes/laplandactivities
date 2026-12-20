@@ -253,6 +253,9 @@ const fi: SectionCopy = {
     allCategories: 'Kaikki kategoriat →',
   },
   hero: {
+    h1: "Varaa Lapin retki",
+    eyebrowWinter: "Suomen Lappi, revontulet ja talviset elämykset",
+    leadWinter: "Moottorikelkkasafareja, huskysafareja, revontuliretkiä ja savusaunoja. Varaa suoraan luotettavilta paikallisilta toimijoilta Rovaniemellä, Levillä, Ylläksellä, Saariselällä ja muualla.",
     eyebrow: 'Suomen Lappi, revontulet ja keskiyön aurinko',
     lead: 'Moottorikelkkasafareja, huskysafareja, revontuliretkiä, savusaunoja ja koskenlaskua keskiyön auringossa. Varaa suoraan luotettavilta paikallisilta toimijoilta Rovaniemellä, Levillä, Ylläksellä, Saariselällä ja muualla.',
     primaryCta: 'Selaa retkiä',
@@ -272,6 +275,7 @@ const fi: SectionCopy = {
     summerAdventures: "Kesäretket",
     summerAdventuresDesc: "Vaellukset, joet, keskiyön aurinko",
     scrollAria: 'Vieritä kategorioihin',
+
   },
   summerBand: {
     eyebrow: "Kesäkausi, varattavissa nyt",

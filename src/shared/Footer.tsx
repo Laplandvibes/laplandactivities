@@ -1,5 +1,5 @@
 import { useState, useEffect, useId, useRef, useCallback } from 'react';
-import type { CSSProperties } from 'react';
+import type { CSSProperties, ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { X } from 'lucide-react';
 import { Erotinrivi } from './Erotin';
@@ -1004,6 +1004,15 @@ const LVF_TYYLI = `
 .lvf .lvf-laki :is(a,button){display:flex;align-items:center;width:100%;min-height:44px;word-break:keep-all;font-size:16px;line-height:1.2;color:#002F6C}
 .lvf .lvf-laki :is(a,button):hover{text-decoration:underline;text-decoration-color:#DB2777;text-underline-offset:4px}
 .lvf-pieni{display:grid;gap:8px;margin-top:16px;font-size:15px;line-height:1.5;color:#475569}
+.lvf-krediitit{margin-top:16px;border-top:1px solid #D5E0EE}
+.lvf-krediitit summary{display:flex;align-items:center;gap:8px;min-height:48px;cursor:pointer;list-style:none;font-size:16px;font-weight:700;color:#002F6C}
+.lvf-krediitit summary::-webkit-details-marker{display:none}
+.lvf-krediitit summary svg{width:16px;height:16px;transition:transform .2s}
+.lvf-krediitit details[open] summary svg{transform:rotate(180deg)}
+.lvf-krediitit ul{display:grid;gap:4px 32px;padding:0 0 16px!important;font-size:14px;line-height:1.5;color:#334155}
+@media (min-width:768px){.lvf-krediitit ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lvf-krediitit li{break-inside:avoid;overflow-wrap:anywhere}
+.lvf .lvf-krediitit a{color:#002F6C;text-decoration:underline;text-decoration-color:#9DB4D2;text-underline-offset:3px}
 .lvf-pieni p{text-wrap:pretty}
 .lvf-pieni a{text-decoration:underline;text-decoration-color:#9DB4D2;text-underline-offset:3px}
 .lvf-tekija{display:flex;flex-wrap:wrap;align-items:center;gap:0 18px}
@@ -1058,6 +1067,8 @@ const LVF_TYYLI = `
 
 interface SharedFooterProps {
   pillarLinks?: { name: string; href: string; key?: keyof typeof DEFAULT_DICT.pillars }[];
+  /** Sivun omat kuvien tekijätiedot alaosan sisällä (laplandactivities 20.12.2026). */
+  photoCredits?: ReactNode;
   onPillarClick?: (name: string) => void;
   /**
    * Per-site editorial note. Renders above the affiliate-disclosure line in the
@@ -1313,7 +1324,7 @@ const SOVELLUSKUVAN_OTSIKKO = {
   es: 'Fotos de la imagen de la aplicación', pt: 'Fotos na imagem do aplicativo', nl: 'Foto’s in de app-afbeelding', ja: 'アプリ画像内の写真', ko: '앱 이미지 속 사진', zh: '应用图片中的照片',
 };
 
-export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPillarClick, editorialNote, extraLegalLinks = [], legalPaths, dict, websiteByHref = 'https://yrityspaketit.fi' }: SharedFooterProps) {
+export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPillarClick, editorialNote, extraLegalLinks = [], legalPaths, dict, websiteByHref = 'https://yrityspaketit.fi', photoCredits }: SharedFooterProps) {
   const d = mergeDict(dict);
   // Palstat: verkoston sivustot ja sivuston omat oppaat (pillarLinks). Revontuliopas on Tekemistä-palstan kärjessä kuten mallissa,
   // muut oppaat omana ryhmänään palstojen alla, joten yksikään linkki ei jäänyt pois pinkkien nappien mukana (18.12.2026).
@@ -1638,6 +1649,8 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
                 absoluuttinen, koska /press on vain hubissa; kielietuliite ja kauttaviiva mitattu kaikilla kielillä (25.9.). */}
             <a className="lvf-kortti" href={localeHref('https://laplandvibes.com/press/', localePrefix)}>{kortti('utu', d.press.title, repliikki.press)}</a>
           </div>
+
+          {photoCredits && <div className="lvf-krediitit">{photoCredits}</div>}
 
           <ul className="lvf-laki" style={{ '--lvf-rivit': Math.ceil(lakirivi.length / 2) } as CSSProperties}>
             {lakirivi.map((l) => (

@@ -12,7 +12,6 @@ import ActivityCard from '../components/ActivityCard';
 import BookingCTA from '../components/BookingCTA';
 import Newsletter from '../components/Newsletter';
 import AffiliateCTA from '../components/AffiliateCTA';
-import SummerBand from '../components/SummerBand';
 import { KAUSIKAISTAN_KUVAT } from '../data/kausikuvat';
 import HotelsStrip from '../components/HotelsStrip';
 import HomeAdSlots, { MainPartnerBanner } from '../shared/HomeAdSlots';
@@ -86,8 +85,8 @@ const KAUSIKUVAT = [
 const kausiNyt = (): number => { const k = new Date().getMonth() + 1; return k >= 11 || k <= 3 ? 0 : k <= 5 ? 1 : k <= 8 ? 2 : 3; };
 /** Puhelimella pitkästä listasta näkyy näin monta, ja nappi avaa loput samaan kohtaan (SAANNOT.md kohta 53). */
 const PUHELIMELLA = 4;
-/** Tabletilla (alle 1024 px) näkyy kuusi ensimmäistä ja nappi, joka avaa loput (Hero 20.12.2026, sääntö 53). */
-const TABLETILLA = 6;
+/** Poiminnoista näkyy kuusi ensimmäistä ja nappi, joka avaa loput kaikilla leveyskuvilla (Hero 20.12.2026, sääntö 53). */
+const POIMINTOJA = 6;
 /** Kuvat, jotka näkyvät jo muualla etusivulla (yläosa, talviosio, oppaat): aktiviteettikortti saa niistä eri kuvan. */
 const MUUALLA_SIVULLA = [...SLIDERIN_KUVAT, ...KAUSIKUVAT, ...KAUSIKAISTAN_KUVAT, ...RELATED_SITES.flatMap((s) => s.kuva ?? []), ...destinations.map((d) => imageForDestination(d.slug))];
 
@@ -102,7 +101,7 @@ const FAQ_LINKS: { route: string; label: 'categories' | 'destinations' | 'about'
   [{ route: '/destinations', label: 'destinations' }, { route: '/categories', label: 'categories' }], // 5 booking ahead
 ];
 
-type Osa = 'kategoriat' | 'omat' | 'gyg' | 'varusteet' | 'varaus' | 'poiminnat' | 'kausikaista' | 'kaudet' | 'kohteet' | 'kumppani' | 'appi' | 'hotellit' | 'muut' | 'faq';
+type Osa = 'kategoriat' | 'omat' | 'gyg' | 'varusteet' | 'varaus' | 'poiminnat' | 'kaudet' | 'kohteet' | 'kumppani' | 'appi' | 'hotellit' | 'muut' | 'faq';
 /**
  * Etusivun järjestys. Heti heron alla on aina se, mitä lukija tuli hakemaan (Vesa 18.9.2026, "heti action"), eikä mainosta.
  * - Ilman omia retkiä: kategoriat ja niiden perässä varattavat GetYourGuide-retket ja varusteet (Vesa 3.8. ja 21.9.2026).
@@ -111,8 +110,8 @@ type Osa = 'kategoriat' | 'omat' | 'gyg' | 'varusteet' | 'varaus' | 'poiminnat' 
  * Varusteet (Scandinavian Outdoor) ja majoitus ja auto ovat yläpuoliskolla (Vesa 21.9. ja 13.11.2026), myyty kumppanikortti heti
  * sisällön perässä ja sovellusmainos sen jälkeen, ei sivun lopussa (Vesa 18.10.2026). Vain yksi GetYourGuide-upotus sivulla.
  */
-const JARJESTYS: readonly Osa[] = ['kategoriat', 'gyg', 'varusteet', 'varaus', 'poiminnat', 'kausikaista', 'kaudet', 'kohteet', 'kumppani', 'appi', 'hotellit', 'muut', 'faq'];
-const JARJESTYS_OMAT: readonly Osa[] = ['omat', 'kategoriat', 'varaus', 'varusteet', 'kaudet', 'kohteet', 'kumppani', 'appi', 'kausikaista', 'poiminnat', 'gyg', 'hotellit', 'muut', 'faq'];
+const JARJESTYS: readonly Osa[] = ['kategoriat', 'gyg', 'varusteet', 'varaus', 'poiminnat', 'kaudet', 'kohteet', 'kumppani', 'appi', 'hotellit', 'muut', 'faq'];
+const JARJESTYS_OMAT: readonly Osa[] = ['omat', 'kategoriat', 'varaus', 'varusteet', 'kaudet', 'kohteet', 'kumppani', 'appi', 'poiminnat', 'gyg', 'hotellit', 'muut', 'faq'];
 
 export default function Home() {
   const lang = useLang();
@@ -250,12 +249,12 @@ export default function Home() {
 
           <div className={`${TAYSI_RUUDUKKO} gap-3 max-md:grid-cols-2 md:gap-6`}>
             {featured.map((act, i) => {
-              const { luokka, levea } = taysiRivi(i, featured.length, kaikkiPoiminnat ? featured.length : TABLETILLA);
-              return <div key={act.id} className={`${luokka} ${!kaikkiPoiminnat && i >= PUHELIMELLA ? 'max-md:hidden' : ''} ${!kaikkiPoiminnat && i >= TABLETILLA ? 'max-lg:hidden' : ''}`}><ActivityCard activity={act} image={featuredImgs[i]} levea={levea} lyhyt /></div>;
+              const { luokka, levea } = taysiRivi(i, featured.length, kaikkiPoiminnat ? featured.length : POIMINTOJA);
+              return <div key={act.id} className={`${luokka} ${!kaikkiPoiminnat && i >= PUHELIMELLA ? 'max-md:hidden' : ''} ${!kaikkiPoiminnat && i >= POIMINTOJA ? 'hidden' : ''}`}><ActivityCard activity={act} image={featuredImgs[i]} levea={levea} lyhyt /></div>;
             })}
           </div>
-          {!kaikkiPoiminnat && featured.length > PUHELIMELLA && (
-            <p className="mt-5 text-center lg:hidden">
+          {!kaikkiPoiminnat && featured.length > POIMINTOJA && (
+            <p className="mt-5 text-center">
               <button
                 type="button"
                 onClick={() => setKaikkiPoiminnat(true)}
@@ -268,7 +267,6 @@ export default function Home() {
         </div>
       </section>
     ),
-    kausikaista: <SummerBand />,
     kaudet: (
       <section id="seasons" className="bg-deep-night px-4 py-7 sm:py-20">
         <div className="mx-auto max-w-7xl">

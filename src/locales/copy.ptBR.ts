@@ -253,6 +253,9 @@ const ptBR: SectionCopy = {
     allCategories: 'Todas as categorias →',
   },
   hero: {
+    h1: "Reserve sua aventura na Lapônia",
+    eyebrowWinter: "Lapônia finlandesa, aurora e aventuras de inverno",
+    leadWinter: "Safáris de snowmobile, trenó de huskies, caçadas de aurora e saunas a fumaça. Reserve direto com operadoras escolhidas a dedo em Rovaniemi, Levi, Ylläs, Saariselkä e mais.",
     eyebrow: 'Lapônia finlandesa, da aurora ao sol da meia-noite',
     lead: 'Safáris de snowmobile, trenó de huskies, caçadas de aurora, saunas a fumaça e rafting sob o sol da meia-noite. Reserve direto com operadoras escolhidas a dedo em Rovaniemi, Levi, Ylläs, Saariselkä e mais.',
     primaryCta: 'Ver tours',
@@ -272,6 +275,7 @@ const ptBR: SectionCopy = {
     summerAdventures: "Aventuras de verão",
     summerAdventuresDesc: "Trilhas, rios, sol da meia-noite",
     scrollAria: 'Rolar até as categorias',
+
   },
   summerBand: {
     eyebrow: "Temporada de verão, reserve agora",
