@@ -60,8 +60,8 @@ const LATIN_AIRPORTS: Record<Iata, string> = { RVN: 'Rovaniemi', KTT: 'Kittilä'
 
 const TRIP: Record<Lang, TripCopy> = {
   fi: {
-    heading: 'Retket valittu? Seuraavaksi majoitus ja auto',
-    blurb: 'Retkien lisäksi tarvitset Lapissa paikan, jossa nukut, ja kulkuneuvon safarin lähtöpaikalle.',
+    heading: "Majoitus ja vuokra-auto Lapissa",
+    blurb: "Mökin varaat Lomarenkaalta ja auton DiscoverCarsilta. LaplandVibes ei järjestä matkoja, vaan teet sopimuksen suoraan yrityksen kanssa.",
     cabinsFrom: (d) => `Mökit Lomarenkaalta, tiedot päivitetty ${d}`,
     sleeps: 'Henkilöitä', bedrooms: 'Makuuhuoneita', pickup: 'Auton nouto lentokentältä',
     car: {
@@ -72,8 +72,8 @@ const TRIP: Record<Lang, TripCopy> = {
     airport: LATIN_AIRPORTS,
   },
   en: {
-    heading: 'Picked your tours? Next, a bed and a car',
-    blurb: 'Alongside the tours, you’ll need two things in Lapland: somewhere to sleep and a way to get to the safari meeting point.',
+    heading: "Stays and car rental in Lapland",
+    blurb: "You book a cabin from Lomarengas and a car from DiscoverCars. LaplandVibes does not organise trips: you make the contract directly with the company.",
     cabinsFrom: (d) => `Cabins from Lomarengas, details updated ${d}`,
     sleeps: 'Guests', bedrooms: 'Bedrooms', pickup: 'Pick up your car at the airport',
     car: {
@@ -84,8 +84,8 @@ const TRIP: Record<Lang, TripCopy> = {
     airport: LATIN_AIRPORTS,
   },
   sv: {
-    heading: 'Klart med turerna? Dags för boende och bil',
-    blurb: 'Förutom turerna behöver du två saker på din Lapplandsresa: någonstans att sova och ett sätt att ta dig till safarins samlingsplats.',
+    heading: "Boende och hyrbil i Lappland",
+    blurb: "Stugan bokar du hos Lomarengas och bilen hos DiscoverCars. LaplandVibes ordnar inga resor, du ingår avtalet direkt med företaget.",
     cabinsFrom: (d) => `Stugor från Lomarengas, uppgifter uppdaterade ${d}`,
     sleeps: 'Gäster', bedrooms: 'Sovrum', pickup: 'Hämta bilen på flygplatsen',
     car: {
@@ -96,8 +96,8 @@ const TRIP: Record<Lang, TripCopy> = {
     airport: LATIN_AIRPORTS,
   },
   de: {
-    heading: 'Touren ausgewählt? Jetzt noch Unterkunft und Auto',
-    blurb: 'Neben den Touren brauchen Sie auf Ihrer Lapplandreise noch zwei Dinge: eine Unterkunft und ein Fahrzeug, um zum Treffpunkt der Safari zu kommen.',
+    heading: "Unterkunft und Mietwagen in Lappland",
+    blurb: "Die Hütte buchen Sie bei Lomarengas, das Auto bei DiscoverCars. LaplandVibes veranstaltet keine Reisen: Sie schließen den Vertrag direkt mit dem jeweiligen Unternehmen.",
     cabinsFrom: (d) => `Hütten von Lomarengas, Angaben aktualisiert am ${d}`,
     sleeps: 'Gäste', bedrooms: 'Schlafzimmer', pickup: 'Auto am Flughafen abholen',
     car: {
@@ -108,8 +108,8 @@ const TRIP: Record<Lang, TripCopy> = {
     airport: LATIN_AIRPORTS,
   },
   nl: {
-    heading: 'Tochten gekozen? Nu nog een bed en een auto',
-    blurb: 'Naast de tochten heeft u voor uw reis naar Lapland nog twee dingen nodig: een plek om te slapen en vervoer naar het vertrekpunt van de safari.',
+    heading: "Verblijf en huurauto in Lapland",
+    blurb: "De hut boekt u bij Lomarengas en de auto bij DiscoverCars. LaplandVibes organiseert geen reizen: u sluit de overeenkomst rechtstreeks met het bedrijf.",
     cabinsFrom: (d) => `Hutten van Lomarengas, gegevens bijgewerkt op ${d}`,
     sleeps: 'Gasten', bedrooms: 'Slaapkamers', pickup: 'Auto ophalen op de luchthaven',
     car: {
@@ -120,8 +120,8 @@ const TRIP: Record<Lang, TripCopy> = {
     airport: LATIN_AIRPORTS,
   },
   fr: {
-    heading: 'Excursions choisies ? Place à l’hébergement et à la voiture',
-    blurb: 'En plus des excursions, un voyage en Laponie demande deux choses : un endroit où dormir et un moyen de rejoindre le point de départ du safari.',
+    heading: "Hébergement et voiture de location en Laponie",
+    blurb: "Vous réservez le chalet auprès de Lomarengas et la voiture auprès de DiscoverCars. LaplandVibes n’organise pas de voyages : vous concluez le contrat directement avec l’entreprise.",
     cabinsFrom: (d) => `Chalets proposés par Lomarengas, informations mises à jour le ${d}`,
     sleeps: 'Voyageurs', bedrooms: 'Chambres', pickup: 'Retrait à l’aéroport',
     car: {
@@ -132,8 +132,8 @@ const TRIP: Record<Lang, TripCopy> = {
     airport: LATIN_AIRPORTS,
   },
   it: {
-    heading: 'Escursioni scelte? Ora alloggio e auto',
-    blurb: 'Oltre alle escursioni, un viaggio in Lapponia richiede due cose: un posto dove dormire e un modo per raggiungere il punto di ritrovo del safari.',
+    heading: "Alloggio e auto a noleggio in Lapponia",
+    blurb: "La baita la prenota con Lomarengas e l’auto con DiscoverCars. LaplandVibes non organizza viaggi: il contratto lo conclude direttamente con l’azienda.",
     cabinsFrom: (d) => `Baite di Lomarengas, dati aggiornati il ${d}`,
     sleeps: 'Ospiti', bedrooms: 'Camere', pickup: 'Ritiro in aeroporto',
     car: {
@@ -144,8 +144,8 @@ const TRIP: Record<Lang, TripCopy> = {
     airport: LATIN_AIRPORTS,
   },
   es: {
-    heading: '¿Excursiones elegidas? Ahora, alojamiento y coche',
-    blurb: 'Además de las excursiones, un viaje a Laponia requiere dos cosas: un lugar donde dormir y una forma de llegar al punto de encuentro del safari.',
+    heading: "Alojamiento y coche de alquiler en Laponia",
+    blurb: "La cabaña la reserva con Lomarengas y el coche con DiscoverCars. LaplandVibes no organiza viajes: usted firma el contrato directamente con la empresa.",
     cabinsFrom: (d) => `Cabañas de Lomarengas, datos actualizados el ${d}`,
     sleeps: 'Huéspedes', bedrooms: 'Dormitorios', pickup: 'Recogida en el aeropuerto',
     car: {
@@ -156,8 +156,8 @@ const TRIP: Record<Lang, TripCopy> = {
     airport: LATIN_AIRPORTS,
   },
   'pt-BR': {
-    heading: 'Passeios escolhidos? Agora, hospedagem e carro',
-    blurb: 'Além dos passeios, uma viagem à Lapônia precisa de duas coisas: um lugar para dormir e um jeito de chegar ao ponto de encontro do safári.',
+    heading: "Hospedagem e carro alugado na Lapônia",
+    blurb: "A cabana você reserva com a Lomarengas e o carro com a DiscoverCars. A LaplandVibes não organiza viagens: o contrato é feito diretamente com a empresa.",
     cabinsFrom: (d) => `Cabanas da Lomarengas, dados atualizados em ${d}`,
     sleeps: 'Hóspedes', bedrooms: 'Quartos', pickup: 'Retirada no aeroporto',
     car: {
@@ -168,8 +168,8 @@ const TRIP: Record<Lang, TripCopy> = {
     airport: LATIN_AIRPORTS,
   },
   ja: {
-    heading: 'ツアーを決めたら、次は宿と車',
-    blurb: 'ラップランドの旅には、ツアーのほかにも必要なものが2つあります。泊まる場所と、サファリの集合場所までの移動手段です。',
+    heading: "ラップランドの宿泊とレンタカー",
+    blurb: "コテージはLomarengas、レンタカーはDiscoverCarsで予約します。LaplandVibesは旅行を手配しません。契約は各社と直接結びます。",
     cabinsFrom: (d) => `Lomarengasのコテージ（${d}更新）`,
     sleeps: '定員', bedrooms: '寝室', pickup: '空港で受け取り',
     car: {
@@ -180,8 +180,8 @@ const TRIP: Record<Lang, TripCopy> = {
     airport: { RVN: 'ロヴァニエミ', KTT: 'キッティラ', IVL: 'イヴァロ', KEM: 'ケミ' },
   },
   ko: {
-    heading: '투어를 골랐다면, 이제 숙소와 차량',
-    blurb: '라플란드 여행에는 투어 말고도 두 가지가 필요합니다. 묵을 곳, 그리고 사파리 집합 장소까지 갈 교통편입니다.',
+    heading: "라플란드 숙소와 렌터카",
+    blurb: "오두막은 Lomarengas에서, 차량은 DiscoverCars에서 예약합니다. LaplandVibes는 여행을 기획하지 않으며, 계약은 해당 업체와 직접 체결합니다.",
     cabinsFrom: (d) => `Lomarengas 제공 오두막, 정보는 ${d} 기준`,
     sleeps: '인원', bedrooms: '침실', pickup: '공항에서 차량 인수',
     car: {
@@ -192,8 +192,8 @@ const TRIP: Record<Lang, TripCopy> = {
     airport: { RVN: '로바니에미', KTT: '키틸래', IVL: '이발로', KEM: '케미' },
   },
   'zh-CN': {
-    heading: '选好行程了？接下来是住宿和租车',
-    blurb: '除了行程，拉普兰之旅还需要两样东西：住的地方，以及前往活动集合点的交通方式。',
+    heading: "拉普兰住宿与租车",
+    blurb: "小屋向 Lomarengas 预订，租车向 DiscoverCars 预订。LaplandVibes 不组织旅行，您直接与相关公司签订合同。",
     cabinsFrom: (d) => `Lomarengas 小屋，信息更新于 ${d}`,
     sleeps: '可住人数', bedrooms: '卧室', pickup: '机场取车',
     car: {
