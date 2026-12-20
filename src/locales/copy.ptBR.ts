@@ -356,8 +356,8 @@ const ptBR: SectionCopy = {
     planVisit: 'Planeje sua visita',
   },
   home: {
-    metaTitle: 'O que fazer na Lapônia, 79 atividades em 10 destinos',
-    metaDescription: 'Safáris de snowmobile, passeios de trenó com huskies, caça à aurora e saunas a fumaça em Rovaniemi, Levi, Ylläs, Saariselkä e mais seis destinos.',
+    metaTitle: "Atividades e passeios na Lapônia, 79 opções em 10 destinos",
+    metaDescription: "Safáris de moto de neve, passeios de trenó com huskies, caça à aurora e saunas a fumaça em Rovaniemi, Levi, Ylläs, Saariselkä e mais seis destinos.",
     ogTitle: 'LaplandActivities: Experiências árticas escolhidas a dedo',
     categoriesKicker: 'O que fazer',
     categoriesH2: 'Escolha sua aventura',

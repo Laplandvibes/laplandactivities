@@ -356,8 +356,8 @@ const fi: SectionCopy = {
     planVisit: 'Suunnittele käynti',
   },
   home: {
-    metaTitle: 'Tekemistä Lapissa, 79 aktiviteettia 10 kohteessa',
-    metaDescription: 'Moottorikelkkasafarit, huskyajelut, revontuliretket ja savusaunat Rovaniemellä, Levillä, Ylläksellä, Saariselällä ja kuudessa muussa kohteessa.',
+    metaTitle: "Lapin aktiviteetit ja safarit, 79 retkeä 10 kohteessa",
+    metaDescription: "Moottorikelkkasafarit, huskyajelut, revontuliretket ja savusaunat Rovaniemellä, Levillä, Ylläksellä, Saariselällä ja kuudessa muussa kohteessa.",
     ogTitle: 'LaplandActivities · käsin valitut arktiset elämykset',
     categoriesKicker: 'Mitä tehdä',
     categoriesH2: 'Valitse seikkailusi',

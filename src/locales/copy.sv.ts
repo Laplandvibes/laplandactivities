@@ -116,8 +116,8 @@ const sv: SectionCopy = {
     planVisit: 'Planera ditt besök',
   },
   home: {
-    metaTitle: 'Aktiviteter i Lappland, 79 upplevelser på 10 orter',
-    metaDescription: 'Skotersafari, hundspann, norrskensturer och rökbastu i Rovaniemi, Levi, Ylläs, Saariselkä och sex orter till. Priser direkt från arrangörerna.',
+    metaTitle: "Lappland resor och aktiviteter, 79 upplevelser på 10 orter",
+    metaDescription: "Skotersafari, hundspann, norrskensturer och rökbastu i Rovaniemi, Levi, Ylläs, Saariselkä och sex orter till. Boka bland 79 upplevelser.",
     ogTitle: 'LaplandActivities · Noggrant utvalda arktiska upplevelser',
     categoriesKicker: 'Vad du kan göra',
     categoriesH2: 'Välj ditt äventyr',

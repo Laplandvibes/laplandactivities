@@ -116,8 +116,8 @@ const en: SectionCopy = {
     planVisit: 'Plan your visit',
   },
   home: {
-    metaTitle: 'Things to Do in Lapland, 79 Activities in 10 Destinations',
-    metaDescription: 'Snowmobile safaris, husky sledding, aurora hunts and smoke saunas in Rovaniemi, Levi, Ylläs, Saariselkä and six more. Live prices from the operators.',
+    metaTitle: "Lapland Activities and Tours, 79 Excursions in 10 Destinations",
+    metaDescription: "Snowmobile safaris, husky sledding, aurora hunts and smoke saunas in Rovaniemi, Levi, Ylläs, Saariselkä and six more destinations.",
     ogTitle: 'LaplandActivities · Hand-Picked Arctic Experiences',
     categoriesKicker: 'What to Do',
     categoriesH2: 'Choose Your Adventure',

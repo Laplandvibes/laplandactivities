@@ -356,8 +356,8 @@ const ja: SectionCopy = {
     planVisit: '訪問を計画する',
   },
   home: {
-    metaTitle: 'ラップランド観光、10の拠点で79のアクティビティ',
-    metaDescription: 'ロヴァニエミ、レヴィ、ユッラス、サーリセルカなど10の拠点で、スノーモービル、ハスキー犬ぞり、オーロラツアー、スモークサウナを予約できます。',
+    metaTitle: "フィンランドのラップランドでツアーとアクティビティ、10拠点79プラン",
+    metaDescription: "ロヴァニエミ、レヴィ、ユッラス、サーリセルカなど10の拠点で、スノーモービル、ハスキー犬ぞり、オーロラツアー、スモークサウナを予約できます。",
     ogTitle: 'LaplandActivities｜厳選の北極体験',
     categoriesKicker: 'やること',
     categoriesH2: '冒険を選ぶ',

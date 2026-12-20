@@ -356,8 +356,8 @@ const es: SectionCopy = {
     planVisit: 'Planifique su visita',
   },
   home: {
-    metaTitle: 'Qué hacer en Laponia, 79 actividades en 10 destinos',
-    metaDescription: 'Safaris en moto de nieve, trineos de huskies, cazas de auroras y saunas de humo en Rovaniemi, Levi, Ylläs, Saariselkä y seis destinos más.',
+    metaTitle: "Actividades y excursiones en Laponia, 79 planes en 10 destinos",
+    metaDescription: "Safaris en moto de nieve, paseos en trineo de huskies, auroras y saunas de humo en Rovaniemi, Levi, Ylläs, Saariselkä y otros seis destinos.",
     ogTitle: 'LaplandActivities: Experiencias árticas cuidadosamente seleccionadas',
     categoriesKicker: 'Qué hacer',
     categoriesH2: 'Elija su aventura',

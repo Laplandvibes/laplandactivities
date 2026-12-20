@@ -356,8 +356,8 @@ const de: SectionCopy = {
     planVisit: 'Besuch planen',
   },
   home: {
-    metaTitle: 'Lappland Aktivitäten, 79 Touren in Rovaniemi, Levi & mehr',
-    metaDescription: 'Schneemobil-Safaris, Husky-Schlittenfahrten, Nordlichter-Touren und Rauchsaunen in Rovaniemi, Levi, Ylläs, Saariselkä und sechs weiteren Orten.',
+    metaTitle: "Lappland Aktivitäten und Safaris, 79 Touren in 10 Orten",
+    metaDescription: "Schneemobil-Safaris, Husky-Schlittenfahrten, Nordlichter-Touren und Rauchsaunen in Rovaniemi, Levi, Ylläs, Saariselkä und sechs weiteren Orten.",
     ogTitle: 'LaplandActivities: handverlesene arktische Erlebnisse',
     categoriesKicker: 'Was zu tun ist',
     categoriesH2: 'Wählen Sie Ihr Abenteuer',

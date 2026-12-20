@@ -327,8 +327,8 @@ const fr: SectionCopy = {
   },
   activityCard: { findBook: 'Trouver et réserver', browseTours: 'Voir les tours', planVisit: 'Préparez votre visite' },
   home: {
-    metaTitle: 'Que faire en Laponie, 79 activités dans 10 destinations',
-    metaDescription: 'Safaris en motoneige, traîneau à chiens, chasses aux aurores et saunas à fumée à Rovaniemi, Levi, Ylläs, Saariselkä et six autres destinations.',
+    metaTitle: "Activités et excursions en Laponie, 79 idées en 10 destinations",
+    metaDescription: "Safaris en motoneige, traîneau à chiens, chasses aux aurores et saunas à fumée à Rovaniemi, Levi, Ylläs, Saariselkä et six autres destinations.",
     ogTitle: 'LaplandActivities : expériences arctiques choisies avec soin',
     categoriesKicker: 'Que faire', categoriesH2: 'Choisissez votre aventure',
     categoriesLead: '9 façons de vivre l\'Arctique, choisissez une catégorie et nous vous orientons vers des opérateurs choisis avec soin.',
