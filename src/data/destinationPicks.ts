@@ -199,22 +199,6 @@ export const DESTINATION_PICKS: Record<string, GygPick[]> = {
         "zh-CN": "初学者越野滑雪之旅",
       },
     },
-    {
-      path: 'sirkka-l139331/levi-northern-lights-canoe-tour-t985209', title: 'Canoeing Under the Arctic Night Sky', place: 'Levi', duration: '3 h', sid: 'dest_levi_night_canoe',
-      titles: {
-        fi: "Melontaa arktisen yötaivaan alla",
-        sv: "Kanotpaddling under den arktiska natthimlen",
-        de: "Kanufahrt unter dem arktischen Nachthimmel",
-        es: "Piragüismo bajo el cielo nocturno del Ártico",
-        fr: "Canoë sous le ciel nocturne de l'Arctique",
-        it: "In canoa sotto il cielo artico notturno",
-        nl: "Kanoën onder de Arctische nachthemel",
-        "pt-BR": "Canoagem sob o céu noturno do Ártico",
-        ja: "北極圏の夜空の下でのカヌー体験",
-        ko: "북극의 밤하늘 아래에서 카누 타기",
-        "zh-CN": "在北极夜空下划独木舟",
-      },
-    },
   ],
   yllas: [
     {

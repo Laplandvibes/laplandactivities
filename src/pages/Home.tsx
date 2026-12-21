@@ -1,8 +1,7 @@
-import ProductRail from '../shared/ads/ProductRail'
 import { respImg } from '../lib/respImg';
 import { TAYSI_RUUDUKKO, taysiRivi } from '../lib/taysiRivi';
-import scandinavianoutdoorRail from '../shared/ads/rails/scandinavianoutdoor'
-import scandinavianoutdoorPicks from '../shared/ads/data/scandinavianoutdoorPicks'
+import { ScandinavianOutdoorKortti } from '../shared/ads/KampanjaKortti'
+import type { SoTuote } from '../shared/ads/KampanjaKortti'
 import { Fragment, useState, type ReactNode } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
@@ -51,6 +50,34 @@ const AVAA_OPAS: Record<Lang, string> = {
   'zh-CN': '查看指南', ko: '가이드 보기', fr: 'Voir le guide', it: 'Apri la guida', nl: 'Bekijk de gids', sv: 'Utforska guiden',
 };
 const isolla = (t: string): string => t.charAt(0).toUpperCase() + t.slice(1);
+
+/** Scandinavian Outdoorin talvituotteet, tarkistettu Adtractionin syötteestä 21.12.2026. */
+const SCANDINAVIANOUTDOOR_TUOTTEET: readonly SoTuote[] = [
+  {
+    sku: '7028567100516',
+    title: 'Merinopoolo',
+    meta: 'Devold, naisten',
+    price: 119.0,
+    url: 'https://scandinavianoutdoor.fi/devold/vaatteet/alus-ja-valiasut/merinovilla-alusasut/expedition-poolo-lady/?currency=EUR&delivery_country=FI&select-color=black&select-size=l',
+    image: '/images/ads/so-merinopoolo.jpg',
+  },
+  {
+    sku: '7028567100165',
+    title: 'Merinohousut',
+    meta: 'Devold, naisten',
+    price: 99.9,
+    url: 'https://scandinavianoutdoor.fi/devold/vaatteet/alus-ja-valiasut/merinovilla-alusasut/expedition-housut-lady/?currency=EUR&delivery_country=FI&select-color=black&select-size=l',
+    image: '/images/ads/so-merinohousut.jpg',
+  },
+  {
+    sku: '7332540711997',
+    title: 'Villalapaset',
+    meta: 'Hestra Basic Wool',
+    price: 34.9,
+    url: 'https://scandinavianoutdoor.fi/hestra/vaatteet/kasineet/basic-wool-mitt/?currency=EUR&delivery_country=FI&select-color=white&select-size=6',
+    image: '/images/ads/so-villalapaset.jpg',
+  },
+];
 
 const BCP47: Record<Lang, string> = {
   en: 'en-US', fi: 'fi-FI', de: 'de-DE', ja: 'ja-JP', es: 'es-ES',
@@ -207,15 +234,14 @@ export default function Home() {
       </div>
     ),
     gyg: <GygPicks />,
-    varusteet: (
+    varusteet: lang === 'fi' && (
       <section className="px-4 pb-9 sm:pb-16 bg-deep-night">
         <div className="max-w-5xl mx-auto">
-          <ProductRail
-            partner={scandinavianoutdoorRail}
-            snapshot={scandinavianoutdoorPicks}
+          <ScandinavianOutdoorKortti
             lang={lang}
             sid="home_activities_gear"
-            variant="light"
+            fetchedAt="2026-12-21"
+            items={SCANDINAVIANOUTDOOR_TUOTTEET}
             onCtaClick={(specKey, sid, url) => trackEvent('affiliate_click', { event_category: 'monetisation', event_label: specKey, affiliate_type: `ad_unit:${sid}`, outbound_url: url })}
           />
         </div>
