@@ -158,6 +158,8 @@ export type PartnerSlotProps = {
 
 function getBadgeLabel(partner: Partner, locale?: string): string {
   if (partner.badgeLabel) return partner.badgeLabel;
+  // SAANNOT 84: esittelyartikkeli tekee yrityksesta Premium-kumppanin; muu kumppanuus on Kumppani.
+  if (partner.articleUrl) return 'Premium';
   return adSlotsCopy(locale).badge;
 }
 

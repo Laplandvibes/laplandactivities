@@ -1,6 +1,9 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { Lang } from '../i18n/useLang';
-import { TRIPS_URL, inOrder, parseTrips, type OwnTrip } from './ownTrips.ts';
+import { inOrder, parseTrips, type OwnTrip } from './ownTrips.ts';
+
+/** Sama originin valitys (functions/api/public/activities.js): selaimelle ei CORS-virhetta. */
+const OWN_TRIPS_URL = '/api/public/activities';
 
 const TIMEOUT_MS = 8000;
 /** One read per visit, shared by every place that lists the trips. A failed read is tried again by the next page. */
@@ -10,7 +13,7 @@ function read(): Promise<unknown> {
   if (reading) return reading;
   const ctl = new AbortController();
   const timer = window.setTimeout(() => ctl.abort(), TIMEOUT_MS);
-  reading = fetch(TRIPS_URL, { credentials: 'omit', signal: ctl.signal })
+  reading = fetch(OWN_TRIPS_URL, { credentials: 'omit', signal: ctl.signal })
     .then((res) => (res.ok ? res.json() : Promise.reject(new Error(String(res.status)))))
     .catch(() => { reading = null; return null; })
     .finally(() => window.clearTimeout(timer));
