@@ -319,7 +319,7 @@ const ptBR: SectionCopy = {
   bookingCta: {
     eyebrow: "Serviços de empresas diferentes",
     heading: "Hospedagem e carro alugado na Lapônia",
-    blurb: "A cabana você reserva com a Lomarengas e o carro com a DiscoverCars. A LaplandVibes não organiza viagens: o contrato é feito diretamente com a empresa.",
+    blurb: "A cabana você reserva com a Lomarengas e o carro com a DiscoverCars. A equipe da LaplandVibes não organiza viagens: o contrato é feito diretamente com a empresa.",
     activities: 'Atividades',
     activitiesDesc: 'Safáris de huskies, snowmobiles, tours de aurora, pesca no gelo, confirmação imediata via GetYourGuide.',
     browseTours: 'Ver tours',
