@@ -9,8 +9,8 @@ test('pitkä yhdyssana katkeaa kapeassa kortissa saumasta eikä yhden kirjaimen 
   const odotus = {
     fi: [['Opas huskysafareihin', 'Opas husky|safareihin'], ['Moottorikelkkareitit ja hinnat', 'Moottori|kelkka|reitit ja hinnat'], ['Eläinkokemukset', 'Eläin|kokemukset']],
     sv: [['Guide till hundspannssafari', 'Guide till hundspanns|safari'], ['Rutter och priser för snöskotersafari', 'Rutter och priser för snöskoter|safari'], ['Heldags vildmarksexpedition', 'Heldags vildmarks|expedition']],
-    de: [['Sommerabenteuer', 'Sommer|abenteuer'], ['Erlebnis im Weihnachtsmanndorf', 'Erlebnis im Weihnachtsmann|dorf']],
-    nl: [['Dierenervaringen', 'Dieren|ervaringen'], ['Sneeuwscooter-routes & prijzen', 'Sneeuw|scooter-routes & prijzen'], ['Noorderlicht-sneeuwscootersafari', 'Noorderlicht-sneeuw|scooter|safari']],
+    de: [['Sommerabenteuer', 'Sommer|abenteuer'], ['Erlebnis im Weihnachtsmanndorf', 'Erlebnis im Weihnachts|mann|dorf']],
+    nl: [['Dierenervaringen', 'Dieren|ervaringen'], ['Sneeuwscooter-routes & prijzen', 'Sneeuw|scooter-routes & prijzen'], ['Stationwagen', 'Station|wagen'], ['Noorderlicht-sneeuwscootersafari', 'Noorderlicht-sneeuw|scooter|safari']],
     en: [['Husky safari guide', 'Husky safari guide']],
   };
   for (const [lang, parit] of Object.entries(odotus)) for (const [ennen, jalkeen] of parit) assert.equal(nakyva(tavuta(ennen, lang)), jalkeen, lang);

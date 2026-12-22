@@ -281,6 +281,8 @@ export default function BookingCTA({
   const c = COPY[lang].bookingCta;
   const t = TRIP[lang] ?? TRIP.en;
   const eb = eyebrow ?? c.eyebrow;
+  // Yhdysmerkillinen sana pysyy rivillä kokonaisena: 360 px:n puhelimella otsikko katkesi "vuokra- / auto Lapissa" (22.12.2026).
+  const ehyt = (s: string): string => (s.includes('<') ? s : s.replace(/\p{L}+-\p{L}+/gu, '<span style="white-space:nowrap">$&</span>'));
   const hd = heading ?? t.heading;
   const bb = blurb ?? t.blurb;
   const { cabins, updatedAt } = useCabins();
@@ -296,7 +298,7 @@ export default function BookingCTA({
           <p className="mb-2 text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase max-sm:hidden">{eb}</p>
           <h2
             className="mb-3 font-heading text-3xl leading-tight text-snow sm:text-5xl"
-            dangerouslySetInnerHTML={{ __html: hd }}
+            dangerouslySetInnerHTML={{ __html: ehyt(hd) }}
           />
           <p className="mx-auto max-w-2xl text-left text-base leading-relaxed text-snow/90 text-pretty sm:text-center">{bb}</p>
         </div>

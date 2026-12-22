@@ -6,7 +6,7 @@
 const SAUMAT: Partial<Record<string, RegExp>> = {
   fi: /(moottori|kelkka|revontuli|lumikenkä|jäänmurtaja|kuningas|hiihto|huippu|aktiviteetti|husky(?![ij])|kennel(?=v)|eläin|karhun|kukkolan|kullan|läskipyörä(?!i)|nuotio(?=ill)|ametisti|jää(?=k)|karting(?=y)|kellunta|kansallis|keramiikka|valokuvaus)(?=\p{L}{4,})/giu,
   sv: /(aktivitets|vildmarks|pilkfiske|norrskens|isbrytar|familje|vetenskaps|kungskrabb|hundspanns|djur|snöskoter|huskydags|längdskid|sommar)(?=\p{L}{4,})/giu,
-  de: /(aktivitäts|rentier|schlitten|schneeschuh|wissenschafts|weihnachtsmann|mitternachts|sommer|boots|tier(?=erl))(?=\p{L}{4,})/giu,
-  nl: /(activiteiten|sneeuw|schoen(?=wa)|scooter|wetenschaps|noorderlicht|dieren|rendier|gezins|puppy|beren|wildwater|keramiek)(?=\p{L}{4,})/giu,
+  de: /(aktivitäts|rentier|schlitten|schneeschuh|wissenschafts|weihnachts(?=mann)|mann(?=dorf)|mitternachts|sommer|boots|tier(?=erl))(?=\p{L}{4,})/giu,
+  nl: /(activiteiten|sneeuw|schoen(?=wa)|scooter|wetenschaps|noorderlicht|dieren|rendier|gezins|puppy|beren|wildwater|keramiek|station(?=wagen))(?=\p{L}{4,})/giu,
 };
 export const tavuta = (s: string, lang: string): string => (SAUMAT[lang] ? s.replace(SAUMAT[lang], '$1\u00AD') : s);
