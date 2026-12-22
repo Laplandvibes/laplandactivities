@@ -1,4 +1,5 @@
 import { respImg } from '../lib/respImg';
+import { tavuta } from '../lib/tavut';
 import { TAYSI_RUUDUKKO, taysiRivi } from '../lib/taysiRivi';
 import { ScandinavianOutdoorKortti } from '../shared/ads/KampanjaKortti'
 import type { SoTuote } from '../shared/ads/KampanjaKortti'
@@ -212,7 +213,7 @@ export default function Home() {
                   <div className="absolute inset-x-0 bottom-0 p-3 sm:p-6 pt-8 sm:pt-12 lv-scrim-kortti">
                     <h3 className={`font-heading text-snow tracking-wide group-hover:text-vibe-pink transition-colors ${
                       isBig ? 'text-base leading-tight sm:text-2xl lg:text-4xl' : 'text-base leading-tight sm:text-2xl'
-                    }`}>{cat.name}</h3>
+                    }`}>{tavuta(cat.name, lang)}</h3>
                     <p className="max-sm:hidden text-snow/80 text-[0.875rem] mt-1">{count} {c.activitiesLabel}</p>
                   </div>
                 </Link>

@@ -1,5 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import { TAYSI_RUUDUKKO_SM, taysiRivi } from '../lib/taysiRivi';
+import { tavuta } from '../lib/tavut';
 import { categories } from '../data/categories';
 import { getActivitiesByCategory } from '../data/activities';
 import { imageForCategory } from '../data/images';
@@ -35,7 +36,7 @@ export default function CategoriesIndex() {
         <section className="px-4 sm:px-6 max-w-7xl mx-auto pt-8">
           <div className="text-center mb-10 sm:mb-14">
             <span className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase">{c.kicker}</span>
-            <h1 className="font-heading text-5xl sm:text-7xl xl:text-8xl text-snow mt-2 tracking-wide">{c.h1}</h1>
+            <h1 className="font-heading text-5xl sm:text-7xl xl:text-8xl text-snow mt-2 tracking-wide">{tavuta(c.h1, lang)}</h1>
             <p className="text-snow/65 mt-4 max-w-2xl xl:max-w-4xl mx-auto text-lg xl:text-xl max-sm:text-left">{c.lead}</p>
           </div>
 

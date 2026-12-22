@@ -1,5 +1,6 @@
 import ProductRail from '../shared/ads/ProductRail'
 import { respImg } from '../lib/respImg';
+import { tavuta } from '../lib/tavut';
 import { TAYSI_RUUDUKKO, taysiRivi } from '../lib/taysiRivi';
 import { topicRailFor } from '../data/topicRails'
 import { useEffect, useRef, useState } from 'react';
@@ -182,7 +183,7 @@ export default function CategoryPage() {
         image={heroImg}
         alt={category.name}
         video={video}
-        title={category.name}
+        title={tavuta(category.name, lang)}
         above={
           <Link to={to('/categories')} className="lv-tap mb-3 inline-flex items-center gap-1 text-sm text-snow/70 transition-colors hover:text-snow">
             <ArrowLeft className="h-4 w-4 text-vibe-pink" /> {c.allCategoriesNav}
