@@ -1,0 +1,156 @@
+/* Hahmomainos (22.12.2026), sama tyyli kuin laplandvibes.comin HahmoMainos.css. Yksi runko, leveä kuva
+ * työpöydällä ja pystykuva puhelimella. Ei hahmoa logon päälle. */
+.hahmo-ad,
+.hahmo-ad * { box-sizing: border-box; }
+.hahmo-ad {
+  --hahmo-ink: #0F172A;
+  --hahmo-muted: #334155;
+  --hahmo-btn: #0F172A;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  margin: 0;
+  border: 1px solid #D7E6F1;
+  border-radius: 24px;
+  background: #F7FBFE;
+  color: var(--hahmo-ink);
+  box-shadow: 0 18px 42px -30px rgb(15 23 42 / 0.5);
+  font-family: var(--font-body, 'Schibsted Grotesk', 'DM Sans', system-ui, sans-serif);
+  font-weight: 450;
+  line-height: 1.5;
+  text-align: left;
+}
+.hahmo-ad--aava { --hahmo-btn: #004C93; }
+.hahmo-ad--tuisku { --hahmo-btn: #002F6C; }
+.hahmo-ad--otso { --hahmo-btn: #002F6C; }
+.hahmo-ad :is(h3, p) { margin: 0; padding: 0; }
+.hahmo-ad a { text-decoration: none; }
+
+.hahmo-ad-kuva { display: block; margin: 0; line-height: 0; }
+.hahmo-ad-kuva img { display: block; width: 100%; height: 256px; object-fit: cover; object-position: 50% 0; }
+
+.hahmo-ad-sisus {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 12px;
+  justify-items: start;
+  margin-top: -14px;
+  padding: 18px 20px 22px;
+  border-radius: 18px 18px 0 0;
+  background: #F7FBFE;
+}
+.hahmo-ad-yla { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; width: 100%; }
+.hahmo-ad-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+  border: 1px solid #D7E6F1;
+  border-radius: 10px;
+  background: #FFFFFF;
+  box-shadow: 0 1px 2px rgb(15 23 42 / 0.08);
+}
+.hahmo-ad-logo img { display: block; width: auto; height: 30px; max-width: min(220px, 100%); object-fit: contain; }
+.hahmo-ad-logo--tallink img { width: min(210px, 100%); height: auto; }
+.hahmo-ad-logo--lomarengas { padding: 4px 6px; }
+.hahmo-ad-logo--lomarengas img { height: 52px; max-width: 170px; }
+.hahmo-ad-logo--gyg { padding: 8px 10px; }
+.hahmo-ad-logo--gyg img { height: 44px; width: auto; max-width: 54px; }
+.hahmo-ad-merkki {
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  padding: 4px 11px;
+  border: 1px solid #CBD5E1;
+  border-radius: 999px;
+  background: #FFFFFF;
+  color: #1E293B;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .05em;
+  line-height: 1.25;
+  text-transform: uppercase;
+}
+.hahmo-ad-otsikko {
+  max-width: 26ch;
+  color: #0F172A;
+  font-family: var(--font-heading, var(--font-body, 'Schibsted Grotesk', system-ui, sans-serif));
+  font-size: 23px;
+  font-weight: 720;
+  line-height: 1.14;
+  letter-spacing: -.02em;
+  text-wrap: balance;
+}
+.hahmo-ad-teksti { max-width: 52ch; color: #263548; font-size: 16px; line-height: 1.5; text-wrap: pretty; }
+.hahmo-ad-nappi {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 20px;
+  border-radius: 999px;
+  background: var(--hahmo-btn);
+  color: #FFFFFF !important;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  white-space: normal;
+  transition: filter .18s ease-out, transform .18s ease-out;
+}
+.hahmo-ad-nappi:hover { filter: brightness(1.14); transform: translateY(-1px); }
+.hahmo-ad-nappi:focus-visible { outline: 3px solid #DB2777; outline-offset: 3px; }
+.hahmo-ad-huom { max-width: 58ch; color: var(--hahmo-muted); font-size: 12.5px; line-height: 1.45; text-wrap: pretty; }
+
+.al-mainososio > .ev-sisus > .hahmo-ad:not(:last-child) { margin-bottom: 20px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .hahmo-ad, .hahmo-ad * { transition: none !important; }
+}
+
+@media (min-width: 768px) {
+  .hahmo-ad {
+    min-height: 392px;
+    aspect-ratio: auto;
+    background: #9CC5DB;
+  }
+  .hahmo-ad-kuva { position: absolute; inset: 0; z-index: 0; }
+  .hahmo-ad-kuva img { width: 100%; height: 100%; object-fit: cover; object-position: right center; }
+  .hahmo-ad-sisus {
+    width: min(56%, 560px);
+    min-height: 392px;
+    margin: 0;
+    padding: 28px 0 26px 32px;
+    align-content: center;
+    gap: 12px;
+    border-radius: 0;
+    background: transparent;
+  }
+  .hahmo-ad-otsikko { font-size: clamp(25px, 2.5vw, 34px); }
+  .hahmo-ad-nappi { width: auto; padding-inline: 24px; }
+}
+
+@media (min-width: 1024px) {
+  .hahmo-ad { aspect-ratio: 2550 / 1200; }
+  .hahmo-ad-sisus { height: 100%; width: min(58%, 640px); padding: 34px 0 30px 44px; gap: 16px; }
+  .hahmo-ad-otsikko { max-width: 22ch; font-size: clamp(32px, 3.1vw, 42px); }
+  .hahmo-ad-logo img { height: 32px; }
+  .hahmo-ad-logo--lomarengas img { height: 60px; max-width: 190px; }
+  .hahmo-ad-logo--tallink img { width: min(250px, 100%); height: auto; }
+  .hahmo-ad-logo--gyg img { height: 48px; max-width: 60px; }
+  .hahmo-ad-merkki { font-size: 12.5px; }
+  .hahmo-ad-teksti { font-size: 16.5px; }
+  .hahmo-ad-huom { font-size: 13px; }
+}
+
+/* ?hahmo=0: vertailuversio ilman hahmoa samalla tekstillä (A/B-koe 11.1.2027). */
+.hahmo-ad--nochar { background: #EAF4FA; }
+.hahmo-ad--nochar .hahmo-ad-sisus { width: 100%; height: auto; margin-top: 0; padding: 20px 20px 22px; border-radius: 0; background: transparent; }
+@media (min-width: 768px) {
+  .hahmo-ad--nochar { min-height: 0; aspect-ratio: auto; }
+  .hahmo-ad--nochar .hahmo-ad-sisus { min-height: 0; }
+  .hahmo-ad--nochar .hahmo-ad-sisus { padding: 28px 32px; }
+  .hahmo-ad--nochar .hahmo-ad-otsikko { max-width: 40ch; }
+}
