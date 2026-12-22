@@ -55,6 +55,9 @@
 
 /* 3. Verkosto-nappi ja vihjekupla */
 :root .yp .lv-eco-btn { background: #fff; border-color: #fff; color: #002F6C; -webkit-backdrop-filter: none; backdrop-filter: none; }
+/* Napin teksti sivuston omalla fontilla ja samoilla mitoilla kuin hubissa (src/fontti.css); jaettu osa käyttää kapeaa Bebas Neueta. */
+:root .yp .lv-eco-btn { font-family: var(--font-body); font-size: 12px; font-weight: 700; letter-spacing: .06em; }
+:root .yp .lv-eco-btn .lv-eco-lbl { transform: none; }
 :root .yp .lv-eco-btn .lv-eco-grid { color: #DB2777; }
 :root .yp .lv-eco-btn:hover, :root .yp .lv-eco-btn[aria-expanded="true"] { background: #DCE9F7; border-color: #DCE9F7; color: #002F6C; }
 :root .yp .lv-eco-hint-pill { background: #fff; color: #002F6C; box-shadow: 0 10px 24px -10px rgb(0 47 108 / .5), inset 0 0 0 1px #9DB4D2; }
