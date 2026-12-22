@@ -54,7 +54,8 @@ export default function Hero({ omiaRetkia = false }: {
         </p>
 
         {/* 🔴 Pääpainike on SELAUSNAPPI ("Selaa retkiä", 8.10.2026): se avaa listan, ei tuotetta, joten se ei lupaa varausta. */}
-        <div className="flex flex-col items-center gap-2 sm:flex-row sm:justify-center sm:gap-7 lg:justify-start">
+        {/* 1024–1279 px: tekstipalsta on 376 px, ja vierekkäin linkki katkesi kahdelle riville ("Selaa / matkakohteita"). */}
+        <div className="flex flex-col items-center gap-2 sm:flex-row sm:justify-center sm:gap-7 lg:flex-col lg:items-start lg:gap-2 xl:flex-row xl:items-center xl:gap-7">
           {omiaRetkia ? (
             <Link to={to('/local-tours')} className={NAPPI}>{c.primaryCta}</Link>
           ) : (

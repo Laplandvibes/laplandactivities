@@ -27,6 +27,14 @@
   .yp .lv-navvasen .lv-wm-paikka { flex: 0 0 236px; }
   .yp .lv-wm-paikka .lv-wm { --lv-wm-max: 40px; }
 }
+/* Pieni tietokone: merkki, viisi linkkiä, kieli ja nappi mahtuvat riville kaikilla kielillä. Ilman tätä "Selaa retkiä" leikkautui
+   1024 px:n ruudun reunaan (mitattu 22.12.2026: suomeksi 13 px ja saksaksi 49 px yli). */
+@media (min-width: 1024px) and (max-width: 1279.98px) {
+  .yp .lv-navvasen { padding-right: 34px; }
+  .yp .lv-wm-paikka .lv-wm { font-size: 20px !important; }
+  .yp .lv-navrivi nav { margin-left: 8px; gap: 7px; }
+  .yp .lv-navrivi nav > a:last-child { padding-inline: 12px; }
+}
 @media (max-width: 767.98px) {
   .yp .lv-navrivi .lv-navvasen { padding-right: 18px; margin-right: 8px; }
   .yp .lv-navvasen::before { clip-path: polygon(0 0, 100% 0, calc(100% - 16px) 100%, 0 100%); }
@@ -53,7 +61,8 @@
 /* Valikon alareunan kielilista avautui vasemman reunan ja ruudun alareunan yli: nyt napin yläpuolelle ja keskelle. */
 .yp-peite [role="listbox"] { top: auto; bottom: 100%; right: auto; left: 50%; width: 240px; margin: 0 0 8px -120px; max-height: min(66vh, 35rem); transform-origin: bottom; }
 
-/* 3. Verkosto-nappi ja vihjekupla */
+/* 3. Verkosto-nappi ja vihjekupla. Jaetun osan oma fontti on DM Sans, tällä sivustolla sama kuin muualla. */
+:root .yp .lv-eco-wrap { font-family: var(--font-body); }
 :root .yp .lv-eco-btn { background: #fff; border-color: #fff; color: #002F6C; -webkit-backdrop-filter: none; backdrop-filter: none; }
 /* Napin teksti sivuston omalla fontilla ja samoilla mitoilla kuin hubissa (src/fontti.css); jaettu osa käyttää kapeaa Bebas Neueta. */
 :root .yp .lv-eco-btn { font-family: var(--font-body); font-size: 12px; font-weight: 700; letter-spacing: .06em; }
