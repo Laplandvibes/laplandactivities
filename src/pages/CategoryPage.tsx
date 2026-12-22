@@ -11,6 +11,7 @@ import { getActivitiesByCategory } from '../data/activities';
 import ActivityCard from '../components/ActivityCard';
 import AffiliateCTA from '../components/AffiliateCTA';
 import AdUnit from '../shared/ads/AdUnit';
+import TuiskuMainos from '../components/HahmoMainos';
 import { AppPromoAurora } from '../components/AppPromo';
 import bearKuusamoAd from '../shared/ads/advertisers/bearkuusamo';
 import { trackAffiliateClick, trackPartnerClick } from '../lib/analytics';
@@ -266,6 +267,13 @@ export default function CategoryPage() {
           )}
         </div>
       </section>
+
+      {/* Hahmomainos: huskyretket ja Tuisku heti retkilistan jälkeen. Sivun toinen mainos on Bear Kuusamo oppaan alla. */}
+      {slug === 'animals' && (
+        <section className="pb-12 sm:pb-16 px-4 sm:px-6 bg-deep-night">
+          <div className="max-w-7xl mx-auto"><TuiskuMainos /></div>
+        </section>
+      )}
 
       {/* WHAT THIS COVERS + HOW TO CHOOSE — the category page's own editorial.
           Written per language in src/data/guides.<lang>.ts; the prerenderer
