@@ -57,7 +57,7 @@ export default function HotelsStrip() {
   const c = COPY[lang].hotelsStrip;
   // The Worker routes fi_FI/sv_SE/de_DE/en_US to Sembo (SEMBO_MARKETS, en since 17.10.2026),
   // every other locale to Trip.com.
-  const partnerLabel = ['fi', 'sv', 'de', 'en'].includes(lang) ? 'Sembo' : 'Trip.com';
+  const partnerLabel = lang === 'en' ? 'Sembo or Trip.com' : ['fi', 'sv', 'de'].includes(lang) ? 'Sembo' : 'Trip.com';
 
   return (
     <section className="border-t border-white/5 bg-deep-night px-4 py-16 sm:px-6 sm:py-20">
