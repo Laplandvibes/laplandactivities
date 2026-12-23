@@ -61,7 +61,7 @@ const SCANDINAVIANOUTDOOR_TUOTTEET: readonly SoTuote[] = [
     meta: 'Devold, naisten',
     price: 119.0,
     url: 'https://scandinavianoutdoor.fi/devold/vaatteet/alus-ja-valiasut/merinovilla-alusasut/expedition-poolo-lady/?currency=EUR&delivery_country=FI&select-color=black&select-size=l',
-    image: '/images/ads/so-merinopoolo.jpg',
+    image: '/images/ads/so-merinopoolo-rajattu.webp',
   },
   {
     sku: '7028567100165',
@@ -69,7 +69,7 @@ const SCANDINAVIANOUTDOOR_TUOTTEET: readonly SoTuote[] = [
     meta: 'Devold, naisten',
     price: 99.9,
     url: 'https://scandinavianoutdoor.fi/devold/vaatteet/alus-ja-valiasut/merinovilla-alusasut/expedition-housut-lady/?currency=EUR&delivery_country=FI&select-color=black&select-size=l',
-    image: '/images/ads/so-merinohousut.jpg',
+    image: '/images/ads/so-merinohousut-rajattu.webp',
   },
   {
     sku: '7332540711997',
@@ -77,7 +77,7 @@ const SCANDINAVIANOUTDOOR_TUOTTEET: readonly SoTuote[] = [
     meta: 'Hestra Basic Wool',
     price: 44.9,
     url: 'https://scandinavianoutdoor.fi/hestra/vaatteet/kasineet/basic-wool-mitt/?currency=EUR&delivery_country=FI&select-color=white&select-size=6',
-    image: '/images/ads/so-villalapaset.jpg',
+    image: '/images/ads/so-villalapaset-rajattu.webp',
   },
 ];
 
