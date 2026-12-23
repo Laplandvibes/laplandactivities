@@ -19,6 +19,8 @@ interface Slide {
   fallback: string;
   /** Kuvan kohdistus isolla näytöllä, jossa kuva täyttää koko yläosan. Puhelimen kohdistus on images.ts:n FOCAL-taulussa. */
   iso: string;
+  /** Kohdistus vähintään 1680 px:n näytöllä, jossa kuva jatkuu seuraavan osion otsikon taakse. Oletus on sama kuin `iso`. */
+  leve?: string;
   /** Samat koot myös kevyempinä AVIF-tiedostoina (kuva-768.avif … kuva.avif). */
   avif?: boolean;
   /** Kuva on kehystään korkeampi, jolloin sen alareuna jää näkymän alle. */
@@ -37,7 +39,7 @@ const S = {
   hike:      { src: '/images/heroes/slider-09-hike-saana.webp', alt: 'Hiker descending the Saana fell trail at Kilpisjärvi, Enontekiö, in June', fallback: HERO.snowyForest, iso: '70% 50%' },
   // 23.12.2026: kuva on otettu rekikoirien ohjaajan paikalta, jotta katsoja tuntee olevansa itse kyydissä. Kuusamo 17.3.2015.
   // Kohta 25 % pitää koirat irti napeista 1024 px:n näytöllä, leveämmillä kuva täyttää koko leveyden. Alareunan kuudesosa (köysi ja reen nimi) jää pois.
-  driver:    { src: '/images/heroes/husky-sled-driver.webp', alt: 'Husky team pulling a sled across open snow in Kuusamo, seen from the driver’s position', fallback: HERO.huskyAurora, iso: '25% 40%', avif: true, korkeus: '120%' },
+  driver:    { src: '/images/heroes/husky-sled-driver.webp', alt: 'Husky team pulling a sled across open snow in Kuusamo, seen from the driver’s position', fallback: HERO.huskyAurora, iso: '25% 40%', leve: '50% 24%', avif: true, korkeus: '120%' },
 };
 
 // Kuvien altit sivun kielellä (gate:a11y-nimet 24.10.2026); englanti on avain ja oletus.
@@ -115,7 +117,7 @@ export default function HeroSlider() {
           loading="eager"
           decoding="async"
           fetchPriority="high"
-          style={{ '--kohta': focalFor(s.src), '--kohta-iso': s.iso, '--korkeus': s.korkeus ?? '100%' } as CSSProperties}
+          style={{ '--kohta': focalFor(s.src), '--kohta-iso': s.iso, '--kohta-leve': s.leve ?? s.iso, '--korkeus': s.korkeus ?? '100%' } as CSSProperties}
         />
       </picture>
       <PhotoCredit src={s.src} />

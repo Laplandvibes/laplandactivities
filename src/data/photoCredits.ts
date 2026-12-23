@@ -54,6 +54,7 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
   '/images/activities/fishing/inarijarvi-shore.webp': { kind: 'own', author: 'LaplandVibes', license: '© LaPeso Oy', place: "Inarijärvi, Ivalon ja Inarin välillä", date: '2026-10', title: "20261012_130322.jpg" },
   '/images/heroes/saariselka-autumn.webp': { kind: 'own', author: 'LaplandVibes', license: '© LaPeso Oy', place: "Saariselkä ja Kaunispää, Inari", date: '2026-10', title: "20261011_171902.jpg" },
   '/images/activities/adventure/kevo-river-frost.webp': { kind: 'own', author: 'LaplandVibes', license: '© LaPeso Oy', place: "Joki tie 4:n varrella Inarin ja Kevon välillä, Inari", date: '2026-10', title: "20261013_103038.jpg" },
+  '/images/activities/bear-kuusamo/bear-tree.webp': { kind: 'partner', author: 'Piritta Paija', license: 'Bear Kuusamo', pageUrl: 'https://bearkuusamo.com/' },
   '/images/sembo/levinIglut.webp': { kind: 'partner', author: "Golden Crown Levin Iglut", license: 'Sembo', pageUrl: "https://leviniglut.fi/", place: "Levi, Kittilä", date: '2026-09' },
   '/images/sembo/leviHotelSpa.webp': { kind: 'partner', author: "Levi Hotel Spa", license: 'Sembo', pageUrl: "https://www.levihotelspa.fi/en/", place: "Levi, Kittilä", date: '2026-09' },
   '/images/sembo/arcticTreeHouse.webp': { kind: 'partner', author: "Arctic TreeHouse Hotel", license: 'Sembo', pageUrl: "https://arctictreehousehotel.com/", place: "Rovaniemi", date: '2026-09' },

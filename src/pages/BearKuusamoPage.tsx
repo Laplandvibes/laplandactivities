@@ -3,6 +3,7 @@ import { respImg } from '../lib/respImg';
 import { Helmet } from 'react-helmet-async';
 import { Moon, Sun, MapPin, ExternalLink, PawPrint } from 'lucide-react';
 import PageBreadcrumb from '../components/PageBreadcrumb';
+import PhotoCredit from '../components/PhotoCredit';
 import { useLang, useLocalePath } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
 import { trackPartnerClick } from '../lib/analytics';
@@ -199,7 +200,7 @@ export default function BearKuusamoPage() {
             </div>
             <p className="text-snow/75 text-base leading-relaxed mt-2">{c.hide.body}</p>
 
-            {/* TREE PHOTO — caption + credit (Piritta Paija / Bear Kuusamo) */}
+            {/* Kuvaaja on sivun lopun luettelossa. */}
             <figure className="mt-8">
               <img
                 src={IMG.tree}
@@ -214,8 +215,9 @@ export default function BearKuusamoPage() {
               {/* Kuvateksti on virke ja krediitti lähdeviite ⇒ leipätekstiä: 16 px, muste /80 ja /75,
                   ei 14 px /60 ja /45 (§33, Vesa 20.9.2026). */}
               <figcaption className="text-snow/80 text-base leading-relaxed mt-3">
-                {c.treeCaption} <span className="text-snow/75">{c.treeCredit}</span>
+                {c.treeCaption}
               </figcaption>
+              <PhotoCredit src={IMG.tree} />
             </figure>
           </div>
         </section>

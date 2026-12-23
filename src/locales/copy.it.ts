@@ -675,7 +675,6 @@ const it: SectionCopy = {
       body: "Sette capanni di legno sorgono al limitare del bosco, costruiti per trattenere all'interno suoni e odori umani. Le vetrate panoramiche offrono a chi osserva una vista libera sulla radura, e i fotografi hanno aperture dedicate con bean bag e teste video, così nessuno scatta attraverso il vetro. Il capanno principale è accessibile in sedia a rotelle e i bagni si trovano in stanze separate. Dalle finestre puoi vedere orsi bruni e, in primavera, un ghiottone che passa di sfuggita, aquile di mare codabianca in alto e i corvi imperiali i cui richiami avvertono le guide che un orso è vicino.",
     },
     treeCaption: "Un giovane orso bruno si arrampica su un pino vicino ai capanni.",
-    treeCredit: "Foto: Piritta Paija / Bear Kuusamo",
     ways: {
       title: "Due modi per andarci",
       eveningLabel: "Uscita serale (circa 4 ore, dalle 18 alle 22)",

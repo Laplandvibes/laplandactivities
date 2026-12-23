@@ -757,7 +757,6 @@ const fi: SectionCopy = {
       body: "Seitsemän hirsikojua sijaitsee metsänreunassa, rakennettuina pitämään ihmisen äänet ja hajut sisällään. Panoraamaikkunoista katselijoilla on selkeä näkymä aukealle, ja valokuvaajilla on omat kamera-aukkonsa säkkituilla ja videopäillä, joten kenenkään ei tarvitse kuvata lasin läpi. Pääkoju on esteetön, ja käymälät ovat omissa erillisissä tiloissaan. Ikkunoista voit nähdä ruskeakarhuja, keväisin ohi livahtavan ahman, merikotkia yläpuolella ja korppeja, joiden huudot kertovat oppaille karhun olevan lähellä.",
     },
     treeCaption: "Nuori ruskeakarhu kiipeää mäntyyn kojujen lähellä.",
-    treeCredit: "Kuva: Piritta Paija / Bear Kuusamo",
     ways: {
       title: "Kaksi tapaa lähteä",
       eveningLabel: "Iltaretki (noin 4 tuntia, klo 18–22)",

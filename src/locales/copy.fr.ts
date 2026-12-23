@@ -675,7 +675,6 @@ const fr: SectionCopy = {
       body: "Sept affûts en bois se tiennent à la lisière de la forêt, conçus pour garder à l'intérieur les sons et les odeurs humaines. Des baies panoramiques offrent aux observateurs une vue dégagée sur la clairière, et les photographes disposent d'ouvertures dédiées avec sacs de calage et rotules vidéo, si bien que personne ne photographie à travers une vitre. L'affût principal est accessible en fauteuil roulant, et les toilettes se trouvent dans leurs propres pièces séparées. Depuis les fenêtres, vous pourrez voir des ours bruns et, au printemps, un glouton qui passe, des pygargues à queue blanche au-dessus de vous, et les grands corbeaux dont les cris préviennent les guides qu'un ours approche.",
     },
     treeCaption: "Un jeune ours brun grimpe à un pin près des affûts.",
-    treeCredit: "Photo : Piritta Paija / Bear Kuusamo",
     ways: {
       title: "Deux façons de partir",
       eveningLabel: "Sortie du soir (environ 4 heures, de 18 h à 22 h)",

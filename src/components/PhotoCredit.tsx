@@ -6,7 +6,7 @@ import { Erotinrivi } from '../shared/Erotin';
 
 /**
  * Kuvan tekijä ja lisenssi (+ linkit). CC BY / CC BY-SA -lisenssit vaativat tekijän, lisenssin JA lisenssilinkin
- * (CC BY-SA 4.0 §3(a)(1)(C)). Merkintä ei ole kuvan päällä: se on kuvan alla (below) tai sivun lopun luettelossa.
+ * (CC BY-SA 4.0 §3(a)(1)(C)). Merkintä ei ole kuvan päällä eikä sen alla, vaan aina sivun lopun avattavassa luettelossa.
  * Koko sivuston kuvat ovat Tietoja-sivulla (<PhotoCreditList />).
  */
 // "Public domain" on kuvaus, ei lisenssin nimi, joten se sanotaan lukijan kielellä (gate:a11y-nimet 24.10.2026).
@@ -22,11 +22,6 @@ const licenseLabel = (license: string, lang: string) =>
 const CROPPED: Record<string, string> = {
   en: 'cropped', fi: 'rajattu', sv: 'beskuren', de: 'zugeschnitten', es: 'recortada', fr: 'recadrée',
   it: 'ritagliata', nl: 'bijgesneden', ja: 'トリミング', ko: '일부 자름', 'zh-CN': '已裁剪', 'pt-BR': 'recortada',
-};
-
-/** "Kuva" kuvan alla olevaan merkintään. */
-const PHOTO_WORD: Record<string, string> = {
-  en: 'Photo', fi: 'Kuva', de: 'Foto', sv: 'Foto', ja: '写真', es: 'Foto', 'pt-BR': 'Foto', 'zh-CN': '摄影', ko: '사진', fr: 'Photo', it: 'Foto', nl: 'Foto',
 };
 
 /**
@@ -45,11 +40,10 @@ function ilmoita() {
 }
 const tilaa = (f: () => void) => { kuuntelijat.add(f); return () => { kuuntelijat.delete(f); }; };
 
-/** below: merkintä on kuvan alla omalla rivillään (jaettu yläosa, hyväksytty malli 18.12.2026). Silloin sitä ei toisteta luettelossa. */
-export default function PhotoCredit({ src, below = false }: { src?: string; below?: boolean }) {
-  const lang = useLang();
+/** Ilmoittaa kuvan sivun lopun luetteloon. Ei piirrä mitään kuvan kohdalle. */
+export default function PhotoCredit({ src }: { src?: string }) {
   const c = creditFor(src);
-  const avain = !below && c && c.kind !== 'own' ? src!.split('?')[0] : null;
+  const avain = c && c.kind !== 'own' ? src!.split('?')[0] : null;
   useEffect(() => {
     if (!avain) return;
     sivunKuvat.set(avain, (sivunKuvat.get(avain) ?? 0) + 1);
@@ -60,15 +54,7 @@ export default function PhotoCredit({ src, below = false }: { src?: string; belo
       ilmoita();
     };
   }, [avain]);
-  if (!below || !c || c.kind === 'own') return null;
-  const comma = lang === 'ja' ? '、' : lang === 'zh-CN' ? '，' : ', ';
-  const licence = licenseLabel(c.license, lang);
-  return (
-    <div className="mt-2 text-right text-[13px] leading-snug text-[#334155] [overflow-wrap:anywhere]">
-      {PHOTO_WORD[lang] ?? PHOTO_WORD.en} {c.pageUrl ? <a href={c.pageUrl} target="_blank" rel="noopener" className="lv-tap hover:underline">{c.author}</a> : c.author}{comma}
-      {c.licenseUrl ? <a href={c.licenseUrl} target="_blank" rel="license noopener" className="lv-tap whitespace-nowrap hover:underline">{licence}</a> : licence}
-    </div>
-  );
+  return null;
 }
 
 /** Sivun kuvien tekijät yhtenä avattavana luettelona alatunnisteen yläpuolella. Ilman ilmoitettuja kuvia mitään ei piirry. */
@@ -89,7 +75,7 @@ export function PagePhotoCredits({ embedded = false }: { embedded?: boolean } = 
           return (
             <li key={src} className="mb-1.5 break-inside-avoid [overflow-wrap:anywhere]">
               {c.pageUrl ? <a href={c.pageUrl} target="_blank" rel="noopener" className="text-[#002F6C] underline decoration-[#9DB4D2] underline-offset-4"><span translate="no">{nimi || c.author}</span></a> : nimi || c.place}
-              {', '}{c.author}{', '}
+              {nimi && `, ${c.author}`}{', '}
               {c.licenseUrl ? <a href={c.licenseUrl} target="_blank" rel="license noopener" className="whitespace-nowrap text-[#002F6C] underline decoration-[#9DB4D2] underline-offset-4">{licence}</a> : licence}
               {croppedLabel(c.title, lang) && `, ${croppedLabel(c.title, lang)}`}
             </li>

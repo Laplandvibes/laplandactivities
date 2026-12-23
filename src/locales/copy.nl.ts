@@ -675,7 +675,6 @@ const nl: SectionCopy = {
       body: "Zeven houten hutten staan aan de bosrand, gebouwd om menselijk geluid en geur binnen te houden. Panoramaramen geven kijkers een vrij zicht op de open plek, en fotografen hebben eigen camera-openingen met bean bags en videokoppen, zodat niemand door glas hoeft te fotograferen. De hoofdhut is rolstoeltoegankelijk en de toiletten zitten in eigen, aparte ruimtes. Vanuit de ramen ziet u misschien bruine beren en, in de lente, een veelvraat die voorbijglipt, zeearenden boven u en de raven wier geroep de gidsen vertelt dat een beer dichtbij is.",
     },
     treeCaption: "Een jonge bruine beer klimt in een den bij de hutten.",
-    treeCredit: "Foto: Piritta Paija / Bear Kuusamo",
     ways: {
       title: "Twee manieren om te gaan",
       eveningLabel: "Avondtocht (ongeveer 4 uur, 18–22 uur)",

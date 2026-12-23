@@ -56,3 +56,25 @@
 @media (min-width: 1024px) and (max-width: 1279.98px) {
   .yo-kuva::after { background: linear-gradient(90deg, rgb(4 20 48 / .86) 0%, rgb(4 20 48 / .74) 34%, rgb(4 20 48 / .46) 55%, rgb(4 20 48 / .1) 70%, transparent 78%); }
 }
+/* Iso näyttö: kuva jatkuu yläosasta seuraavan osion otsikon taakse ja häipyy juuri ennen kortteja, joten yläosa ja sisältö ovat yhtä
+   kuvaa eikä kuva jää matalaksi nauhaksi. Kääre .yo-kaari on Home.tsx:ssä, ja kuva on sen tausta, joten korkeutta ei mitata skriptillä.
+   Yläosa on matalalla ikkunalla matalampi, jotta korttien yläreuna näkyy heti. Tekstit ja napit kasvavat tasaisesti 2560 px:iin asti. */
+@media (min-width: 1680px) {
+  .yo { --ots: clamp(78px, 3.7vw, 94px); }
+  .yo:is(:lang(ja), :lang(zh), :lang(ko)) { --ots: clamp(60px, 2.85vw, 72px); }
+  .yo-kuva img { height: 100%; object-position: var(--kohta-leve); }
+  .yo-kuva::after { background: linear-gradient(90deg, rgb(4 20 48 / .86) 0%, rgb(4 20 48 / .72) 28%, rgb(4 20 48 / .44) 47%, rgb(4 20 48 / .16) 59%, transparent 70%); }
+  .yo-levy { gap: clamp(20px, .45vw + 12.4px, 24px); max-width: 1000px; }
+  .yo:is(:lang(fr), :lang(es)) .yo-levy h1 { max-width: 12.7em; }
+  .yo .yo-johdanto { font-size: clamp(19px, .341vw + 13.3px, 22px); }
+  .yo .lvy-nappi, .yo-reuna { min-height: clamp(58px, .682vw + 46.5px, 64px); padding-inline: clamp(26px, .682vw + 14.5px, 32px); font-size: clamp(18px, .227vw + 14.2px, 20px); }
+
+  .yo-kaari { position: relative; background: #E4EDF8; }
+  .yo-kaari .yo { position: static; min-height: min(830px, 100vh - 357px); min-height: min(830px, 100svh - 357px); overflow: visible; background: none; }
+  .yo-kaari .yo-kuva { inset: 0 0 10px; -webkit-mask-image: linear-gradient(#000 66%, rgb(0 0 0 / .52) 78%, rgb(0 0 0 / .27) 89%, transparent); mask-image: linear-gradient(#000 66%, rgb(0 0 0 / .52) 78%, rgb(0 0 0 / .27) 89%, transparent); }
+  .yo-kaari .yo-levy { padding: clamp(30px, 1010px - 100vh, 60px) 0 clamp(64px, 100vh - 886px, 110px); padding: clamp(30px, 1010px - 100svh, 60px) 0 clamp(64px, 100svh - 886px, 110px); }
+  .yo-kaari .yo-jatko { position: relative; background: none; }
+  .yo-kaari .yo-jatko > div { padding-top: clamp(40px, 100vh - 854px, 96px); padding-top: clamp(40px, 100svh - 854px, 96px); }
+  .yo-kaari .yo-jatko :is(h2, p) { color: #0F172A; }
+  .yo-kaari .yo-jatko span { display: none; }
+}

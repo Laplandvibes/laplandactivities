@@ -736,7 +736,6 @@ const es: SectionCopy = {
       body: "Siete escondites de madera se alzan al borde del bosque, construidos para mantener dentro el sonido y el olor humanos. Los ventanales panorámicos ofrecen a quienes observan una vista despejada del claro, y los fotógrafos disponen de aberturas de cámara propias con sacos de apoyo y rótulas de vídeo, así que nadie dispara a través del cristal. El escondite principal es accesible para sillas de ruedas, y los baños están en sus propias salas separadas. Desde las ventanas puede ver osos pardos y, en primavera, un glotón que pasa cerca, pigargos europeos sobre su cabeza y los cuervos cuyos graznidos avisan a los guías de que un oso está cerca.",
     },
     treeCaption: "Un joven oso pardo trepa a un pino cerca de los escondites.",
-    treeCredit: "Foto: Piritta Paija / Bear Kuusamo",
     ways: {
       title: "Dos maneras de ir",
       eveningLabel: "Tour de tarde (unas 4 horas, de 18 a 22 h)",

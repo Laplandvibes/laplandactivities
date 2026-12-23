@@ -737,7 +737,6 @@ const sv: SectionCopy = {
       body: "Sju timmergömslen står i skogsbrynet, byggda för att hålla mänskligt ljud och lukt inne. Panoramafönster ger den som skådar fri sikt över gläntan, och fotografer har egna kameraöppningar med bönpåsar och videohuvuden, så att ingen fotograferar genom glas. Huvudgömslet är tillgängligt för rullstol, och toaletterna ligger i egna separata rum. Från fönstren kan du se brunbjörnar och, på våren, en järv som smiter förbi, havsörnar ovanför och korparna vars läten talar om för guiderna att en björn är nära.",
     },
     treeCaption: "En ung brunbjörn klättrar i en tall nära gömslena.",
-    treeCredit: "Foto: Piritta Paija / Bear Kuusamo",
     ways: {
       title: "Två sätt att åka",
       eveningLabel: "Kvällstur (cirka 4 timmar, 18–22)",

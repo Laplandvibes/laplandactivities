@@ -360,7 +360,6 @@ export type SectionCopy = {
     intro: { para1: string; para2Pre: string; para2Post: string };
     hide: { title: string; body: string };
     treeCaption: string;
-    treeCredit: string;
     ways: {
       title: string;
       eveningLabel: string;

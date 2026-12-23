@@ -1,7 +1,7 @@
 import { useState, useEffect, useId, useRef, useCallback } from 'react';
 import type { CSSProperties, ReactNode } from 'react';
 import { Link } from 'react-router-dom';
-import { X } from 'lucide-react';
+import { ChevronDown, X } from 'lucide-react';
 import { Erotinrivi } from './Erotin';
 import { SomeKuvake, type SomePalvelu } from './SomeKuvake';
 import { ADVERTISE_HERE, fireAdvertiseHereClick, mediaSiteUrl, normalizeAdLocale, siteSlugFromHost } from './adSlotsCopy';
@@ -1654,7 +1654,14 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
             <a className="lvf-kortti" href={localeHref('https://laplandvibes.com/press/', localePrefix)}>{kortti('utu', d.press.title, repliikki.press)}</a>
           </div>
 
-          {photoCredits && <div className="lvf-krediitit">{photoCredits}</div>}
+          {/* Kuvien tekijät ovat vain näissä avattavissa riveissä, eivät kuvien päällä tai vieressä. */}
+          <div className="lvf-krediitit">
+            {photoCredits}
+            <details>
+              <summary>{SOVELLUSKUVAN_OTSIKKO[normalizeAdLocale(lang)]} ({SOVELLUSKUVAN_TEKIJAT.length}) <ChevronDown aria-hidden="true" /></summary>
+              <ul>{SOVELLUSKUVAN_TEKIJAT.map((x) => <li key={x.href}><a href={x.href} target="_blank" rel="noopener nofollow">{x.nimi}</a></li>)}</ul>
+            </details>
+          </div>
 
           <ul className="lvf-laki" style={{ '--lvf-rivit': Math.ceil(lakirivi.length / 2) } as CSSProperties}>
             {lakirivi.map((l) => (
@@ -1684,10 +1691,6 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
             )}
             {/* Kumppanuuslinkeistä kertova lause on lakisääteinen ja koko verkoston ainoa paikka, jossa se on joka sivulla (sääntö 63). */}
             <p>{d.affiliate}</p>
-            <p>
-              {SOVELLUSKUVAN_OTSIKKO[normalizeAdLocale(lang)]}{' '}
-              {SOVELLUSKUVAN_TEKIJAT.map((x) => <a key={x.href} href={x.href} target="_blank" rel="noopener nofollow" style={{ marginRight: 12, display: 'inline-block', textDecoration: 'underline' }}>{x.nimi}</a>)}
-            </p>
             <div className="lvf-tekija">
               {/* Osa sanakirjoista sisältää ©-merkin, osa ei: poistetaan ja kirjoitetaan kerran. */}
               <span>&copy; {d.copyright.replace('{{year}}', String(new Date().getFullYear())).replace(/^\s*©\s*/, '')}</span>

@@ -39,7 +39,7 @@ export default function SplitHero({ image, alt, video, title, above, children }:
               </video>
             )}
           </div>
-          <PhotoCredit src={image} below />
+          <PhotoCredit src={image} />
         </div>
         <div className="min-w-0 lg:order-1">
           {above}

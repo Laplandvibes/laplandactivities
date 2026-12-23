@@ -155,19 +155,24 @@ export default function Home() {
   const totalActivities = activities.length;
   const totalDestinations = destinations.length;
 
+  /** Kategorioiden otsikko. Isolla näytöllä yläosan kuva jatkuu sen taakse (components/ylaosa.css, yo-kaari). */
+  const kategoriaotsikko = (
+    <div id="categories" className="mx-auto max-w-7xl pt-8 pb-6 text-center max-sm:text-left sm:pt-24 sm:pb-14">
+      <span className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase max-sm:hidden">{c.categoriesKicker}</span>
+      <h2 id="categories-h2" className="font-heading text-4xl sm:text-6xl text-snow mt-2 tracking-wide">{c.categoriesH2}</h2>
+      <p className="text-snow/65 mt-3 max-w-xl mx-auto text-sm sm:text-base max-sm:text-left">
+        {c.categoriesLead}
+      </p>
+    </div>
+  );
+
   /** Sivun osat nimettyinä. Järjestys on alla JARJESTYS-luetteloissa. */
   const osat: Record<Osa, ReactNode> = {
     kategoriat: (
-      <section id="categories" className="pt-8 pb-9 sm:py-24 px-4 bg-deep-night">
+      <section aria-labelledby="categories-h2" className="pb-9 sm:pb-24 px-4 bg-deep-night">
         <div className="max-w-7xl mx-auto">
-          <div className="text-center max-sm:text-left mb-6 sm:mb-14">
-            <span className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase max-sm:hidden">{c.categoriesKicker}</span>
-            <h2 className="font-heading text-4xl sm:text-6xl text-snow mt-2 tracking-wide">{c.categoriesH2}</h2>
-            <p className="text-snow/65 mt-3 max-w-xl mx-auto text-sm sm:text-base max-sm:text-left">
-              {c.categoriesLead}
-            </p>
-          </div>
-
+          {/* Kun kategoriat ovat sivun ensimmäinen osio, otsikko on yläosan kääreessä (yo-kaari) eikä täällä. */}
+          {own.length > 0 && kategoriaotsikko}
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
             {categories.map((rawCat, i) => {
               const cat = localizeCategory(rawCat, lang);
@@ -553,7 +558,12 @@ export default function Home() {
         })}</script>
       </Helmet>
 
-      <Hero omiaRetkia={own.length > 0} />
+      {own.length > 0 ? <Hero omiaRetkia /> : (
+        <div className="yo-kaari">
+          <Hero />
+          <div className="yo-jatko bg-deep-night px-4">{kategoriaotsikko}</div>
+        </div>
+      )}
 
       {(own.length > 0 ? JARJESTYS_OMAT : JARJESTYS).map((o) => <Fragment key={o}>{osat[o]}</Fragment>)}
 

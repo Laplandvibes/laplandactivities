@@ -736,7 +736,6 @@ const de: SectionCopy = {
       body: "Sieben Holzverstecke stehen am Waldrand, gebaut, um menschliche Geräusche und Gerüche im Inneren zu halten. Panoramafenster geben den Beobachtenden freien Blick auf die Lichtung, und Fotografen haben eigene Kameraöffnungen mit Bohnensäcken und Videoneigern, sodass niemand durch Glas fotografiert. Das Hauptversteck ist rollstuhlgerecht, und die Toiletten liegen in eigenen, getrennten Räumen. Aus den Fenstern sehen Sie Braunbären, im Frühjahr einen vorbeiziehenden Vielfraß, Seeadler über sich und die Raben, deren Rufe den Guides verraten, dass ein Bär nah ist.",
     },
     treeCaption: "Ein junger Braunbär klettert auf eine Kiefer nahe den Verstecken.",
-    treeCredit: "Foto: Piritta Paija / Bear Kuusamo",
     ways: {
       title: "Zwei Wege",
       eveningLabel: "Abendtour (etwa 4 Stunden, 18–22 Uhr)",

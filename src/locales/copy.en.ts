@@ -737,7 +737,6 @@ const en: SectionCopy = {
       body: 'Seven timber hides sit at the forest edge, built to keep human sound and scent inside. Panoramic windows give watchers a clear view of the clearing, and photographers have dedicated camera openings with bean bags and video heads, so nobody shoots through glass. The main hide is wheelchair-accessible, and the toilets sit in their own separate rooms. From the windows you may see brown bears, and in spring a wolverine slipping past, white-tailed sea eagles overhead, and the ravens whose calls tell the guides a bear is close.',
     },
     treeCaption: 'A young brown bear climbs a pine near the hides.',
-    treeCredit: 'Photo: Piritta Paija / Bear Kuusamo',
     ways: {
       title: 'Two ways to go',
       eveningLabel: 'Evening tour (about 4 hours, 6–10 pm)',

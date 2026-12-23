@@ -736,7 +736,6 @@ const ptBR: SectionCopy = {
       body: "Sete esconderijos de madeira ficam na borda da floresta, construídos para manter o som e o cheiro humanos do lado de dentro. Janelas panorâmicas dão a quem observa uma vista limpa da clareira, e os fotógrafos têm aberturas de câmera próprias, com bean bags e cabeças de vídeo, então ninguém fotografa através do vidro. O esconderijo principal é acessível para cadeira de rodas, e os banheiros ficam em salas separadas. Das janelas você pode ver ursos-pardos e, na primavera, um carcaju passando de esguelha, águias-rabalvas lá no alto e os corvos cujos grasnados avisam aos guias que um urso está perto.",
     },
     treeCaption: "Um jovem urso-pardo sobe num pinheiro perto dos esconderijos.",
-    treeCredit: "Foto: Piritta Paija / Bear Kuusamo",
     ways: {
       title: "Dois jeitos de ir",
       eveningLabel: "Passeio ao entardecer (cerca de 4 horas, das 18h às 22h)",
