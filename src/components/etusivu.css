@@ -4,6 +4,8 @@
 @media (min-width: 1024px) { :root { --ev-vali: 96px; } }
 @media (min-width: 1720px) and (max-width: 2079.98px) { :root { --ev-max: 1472px; } }
 .lvf { --lvf-max: 1472px; --lvf-reuna: 16px; }
+/* Yhteinen uutiskirjekortti kapenisi 1720–2080 px:n näytöllä 1280 pikseliin. Täällä palsta, reunat ja väli ovat samat kuin muilla osioilla. */
+:root .lvuk.lvuk.lvuk { --lvuk-max: var(--ev-max); --lvuk-reuna: var(--ev-reuna); --lvuk-vali: var(--ev-vali); }
 @media (min-width: 640px) { .lvf { --lvf-reuna: 32px; } }
 @media (min-width: 640px) and (max-width: 1279.98px) { :root { --ev-reuna: 24px; } .lvf { --lvf-reuna: 24px; } } /* yläpalkin reuna tabletilla */
 
