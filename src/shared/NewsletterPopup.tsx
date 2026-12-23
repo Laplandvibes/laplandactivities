@@ -1,9 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
 import { useLocation } from 'react-router-dom';
-import AlaKutsu from './AlaKutsu';
-import { founderText } from './FounderByline';
-import { luettuOsuus, ensiruutuOhi } from './ruutu';
-import './perhe.css';
 
 // Uutiskirjeen kieliohje sivun kielestä (ei <html lang>:sta, joka on esirenderöinnissä aina 'en').
 // Kirjeitä lähtee vain suomeksi ja englanniksi, joten fi/en-sivulla ohje toistaisi itsestäänselvää
@@ -62,13 +58,13 @@ const withSlash = (href: string) => href.replace(/^([^?#]*[^/?#])(?=[?#]|$)/, '$
  * in the same Supabase + Resend pipeline. The `source` tag differentiates the
  * referring site in GA4 / mailing-list analytics.
  *
- * Ei peittävää ponnahdusta (Vesa 18.12.2026, verkosto-kuntoon/JONO.md). Aika tai vieritys tuo vain pienen kutsun ruudun
- * alareunaan (AlaKutsu), ja sekin vasta ensimmäisen ruudun jälkeen. Lomake aukeaa, kun lukija painaa kutsua. Ennen
- * ikkuna aukesi itse koko sivun päälle.
- * `presentation="window"` pitää itsestään aukeavan ikkunan sivustolla, jonka tilauksista valtaosa tulee siitä (laplandwork),
- * kunnes kutsun tulos on mitattu muualla. Ikkunakaan ei aukea ensimmäisellä ruudulla.
- *   nl_view = kutsu tai ikkuna näkyi · nl_open = lukija avasi lomakkeen kutsusta · mode: invite | window · muut vaiheet
- *   ennallaan, surface: popup, sama source.
+ * Founder edition: Vesa's photo spirals in above the wordmark (one-time CSS
+ * animation, fade-only under prefers-reduced-motion) and the default copy is a
+ * personal founder note instead of an anonymous brand pitch. The success view
+ * shows the Suomi-helmet trip photo + TikTok/Instagram/Facebook links. The
+ * old default copy promised "aurora alerts" — no alert system exists, so that
+ * promise is gone on every locale (same debt as the 2026-08-02 welcome-email
+ * truth audit).
  *
  * Per-site dress (Vesa 2026-09-23: "tekstit ja värimaailma sivustokohtaisiksi"
  * → "kyllä, vie kaikille"). `theme` sets the card, top strip, photo ring,
@@ -141,7 +137,7 @@ const SOCIAL_LINKS = {
   facebook: 'https://www.facebook.com/laplandvibes',
 };
 
-type Status = 'hidden' | 'kutsu' | 'visible' | 'loading' | 'success' | 'already' | 'error';
+type Status = 'hidden' | 'visible' | 'loading' | 'success' | 'already' | 'error';
 
 interface StoredState {
   subscribed?: number;
@@ -229,10 +225,6 @@ interface NewsletterPopupProps {
    * `headline`/`description` are not passed; those two still win if given.
    */
   copy?: NewsletterPopupCopy;
-  /** "invite" (oletus): pieni kutsu alareunassa. "window": lomake aukeaa itsestään, mutta vasta ensimmäisen ruudun jälkeen. */
-  presentation?: 'invite' | 'window';
-  /** Kutsun otsikko sivun kielellä, esimerkiksi sivuston uutiskirjeen oma otsikko. Oletus on verkoston "Lappi postiisi". */
-  inviteTitle?: string;
   /** Sivuston oma kirje, jos se ei ole verkoston yhteinen matkailukirje. Ks. NewsletterPopupLetter. */
   letter?: NewsletterPopupLetter;
   /**
@@ -365,20 +357,6 @@ function useNetworkMemory(storageKey: string, sessionShownKey: string) {
     return () => document.removeEventListener('click', onClick, true);
   }, [storageKey]);
 }
-
-/** Kutsun otsikko: samat sanat kuin sivun lopun uutiskirjeessä (shared/NewsletterInline). */
-const INVITE_TITLES: Record<SupportedLang, string> = {
-  en: 'Lapland in your inbox', fi: 'Lappi postiisi', de: 'Lappland in Ihrem Postfach', ja: 'ラップランドをあなたの受信箱へ',
-  es: 'Laponia en su correo', 'pt-BR': 'A Lapônia no seu e-mail', 'zh-CN': '拉普兰，直达你的邮箱', ko: '라플란드를 메일함으로',
-  fr: 'La Laponie dans votre boîte mail', it: 'La Lapponia nella Sua casella', nl: 'Lapland in je inbox', sv: 'Lappland i din inkorg',
-};
-
-/** Kutsun nappi sanoo suoraan, mistä on kyse. */
-const INVITE_BUTTONS: Record<SupportedLang, string> = {
-  en: 'Get the newsletter', fi: 'Tilaa uutiskirje', de: 'Newsletter abonnieren', ja: 'ニュースレターを購読する',
-  es: 'Suscribirse al boletín', 'pt-BR': 'Assinar a newsletter', 'zh-CN': '订阅邮件', ko: '뉴스레터 구독하기',
-  fr: 'S’abonner à la newsletter', it: 'Iscrizione alla newsletter', nl: 'Nieuwsbrief ontvangen', sv: 'Prenumerera på nyhetsbrevet',
-};
 
 /**
  * Ikkunan tekstit (Vesa hyväksyi 19.12.2026): minä-muoto, ei kirjeiden ajankohtia eikä lähetystahtia. `unsubscribe` on sama lause kuin
@@ -912,8 +890,6 @@ export default function NewsletterPopup({
   dict,
   lang,
   letter,
-  inviteTitle,
-  presentation = 'invite',
   onSubscribed,
   delaySeconds = 90,
   scrollPercent = 75,
@@ -959,7 +935,7 @@ export default function NewsletterPopup({
   const [ownFont] = useState(() => typeof document !== 'undefined' && [...(document.fonts ?? [])].some((f) => /Schibsted Grotesk/.test(f.family)));
   // [LV-FUNNEL] view/start kerran per mount; blocked kerran per submit-yritys
   // (natiivi invalid laukeaa per kenttä — ensimmäinen kertoo pysäyttäjän).
-  const funnelData = { surface: 'popup', mode: presentation, lang: resolvedLang };
+  const funnelData = { surface: 'popup', lang: resolvedLang };
   const viewTracked = useRef(false);
   const startTracked = useRef(false);
   const blockedTracked = useRef(false);
@@ -996,7 +972,6 @@ export default function NewsletterPopup({
 
     let fired = false;
     let pending = false;
-    let odottaaRuutua = false;
     const cookieObserver = new MutationObserver(() => {
       if (pending && !document.querySelector('[data-lv-cookie-prompt]')) trigger();
     });
@@ -1005,38 +980,36 @@ export default function NewsletterPopup({
       if (fired) return;
       // A newsletter prompt must not cover an unanswered cookie choice.
       if (document.querySelector('[data-lv-cookie-prompt]')) { pending = true; return; }
-      // Ikkuna odottaa, että lukija on vierittänyt ensimmäisen ruudun ohi. Kutsu katsoo saman itse (AlaKutsu).
-      if (presentation === 'window' && !ensiruutuOhi()) { odottaaRuutua = true; return; }
       fired = true;
       try { sessionStorage.setItem(sessionShownKey, '1'); } catch { /* private mode */ }
-      if (presentation === 'window') { setStatus('visible'); trackView(); } else setStatus('kutsu');
+      setStatus('visible');
+      trackView();
     };
 
     const timer =
       delaySeconds > 0 ? window.setTimeout(trigger, delaySeconds * 1000) : 0;
 
     const onScroll = () => {
-      if (odottaaRuutua) { trigger(); return; }
       if (scrollPercent <= 0) return;
-      // Kutsu lasketaan sisällöstä ilman alatunnistetta (ruutu.ts luettuOsuus). Ikkuna (laplandwork) laukeaa kuten ennen.
       const total = document.documentElement.scrollHeight - window.innerHeight;
-      const pct = presentation === 'window' ? (total > 0 ? (window.scrollY / total) * 100 : 0) : luettuOsuus() * 100;
+      if (total <= 0) return;
+      const pct = (window.scrollY / total) * 100;
       if (pct >= scrollPercent) trigger();
     };
-    const kuuntelee = scrollPercent > 0 || (presentation === 'window' && delaySeconds > 0);
-    if (kuuntelee) window.addEventListener('scroll', onScroll, { passive: true });
+    if (scrollPercent > 0) {
+      window.addEventListener('scroll', onScroll, { passive: true });
+    }
 
     return () => {
       cookieObserver.disconnect();
       if (timer) window.clearTimeout(timer);
-      if (kuuntelee) window.removeEventListener('scroll', onScroll);
+      if (scrollPercent > 0) window.removeEventListener('scroll', onScroll);
     };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [location.pathname, privacyHref, storageKey, sessionShownKey, defaultOpen, delaySeconds, scrollPercent, presentation]);
+  }, [location.pathname, privacyHref, storageKey, sessionShownKey, defaultOpen, delaySeconds, scrollPercent]);
 
   // Kohdistus ikkunaan sen avautuessa ja takaisin sen sulkeutuessa. Kohde on ikkuna eikä sähköpostikenttä: kenttä avaisi puhelimen
   // näppäimistön ja kirjaisi nl_startin, vaikka lukija ei ole tehnyt mitään.
-  const open = status !== 'hidden' && status !== 'kutsu';
+  const open = status !== 'hidden';
   useEffect(() => {
     if (!open) return;
     const before = document.activeElement as HTMLElement | null;
@@ -1046,7 +1019,7 @@ export default function NewsletterPopup({
 
   // Esc sulkee, Tab kiertää ikkunan sisällä.
   useEffect(() => {
-    if (status === 'hidden' || status === 'kutsu') return;
+    if (status === 'hidden') return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') { dismiss(); return; }
       const card = cardRef.current;
@@ -1064,7 +1037,7 @@ export default function NewsletterPopup({
 
   // Lock body scroll while open
   useEffect(() => {
-    if (status === 'hidden' || status === 'kutsu') return;
+    if (status === 'hidden') return;
     const prev = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
     return () => {
@@ -1142,24 +1115,6 @@ export default function NewsletterPopup({
   };
 
   if (status === 'hidden') return null;
-
-  if (status === 'kutsu') {
-    return (
-      <AlaKutsu
-        kuva={founderImage}
-        otsikko={inviteTitle ?? INVITE_TITLES[safeLang]}
-        teksti={founderText(safeLang).role}
-        sulje={D.closeAria}
-        onSulje={dismiss}
-        onNakyy={trackView}
-        sama="#newsletter"
-      >
-        <button type="button" className="lvy-nappi" onClick={() => { track('nl_open', funnelData); setStatus('visible'); }}>
-          {INVITE_BUTTONS[safeLang]}
-        </button>
-      </AlaKutsu>
-    );
-  }
 
   const isSuccess = status === 'success' || status === 'already';
   const langNotice = NL_LANG_NOTICE[nlLang(safeLang)];

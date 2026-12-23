@@ -1,3 +1,4 @@
+import { OsionOtsikko } from './osat/osat';
 import { useRef } from 'react';
 import { MapPin, Clock, Ticket, ArrowUpRight } from 'lucide-react';
 import { ACTIVITIES_PICKS, gygHref, GYG_PRICE_AS_OF, localizePicks } from '../shared/gyg/picks';
@@ -218,15 +219,9 @@ export default function GygPicks() {
   if (!rows.length) return null;
 
   return (
-    <section className="py-7 sm:py-20 px-4 sm:px-6 bg-deep-night">
-      <div className="max-w-7xl mx-auto">
-        <div className="mb-5 sm:mb-12 text-center max-sm:text-left lg:text-left">
-          <p className="font-bold tracking-[0.18em] uppercase text-sm mb-3 text-arctic-cyan max-sm:hidden">{t(L.kicker)}</p>
-          <h2 className="font-heading text-3xl sm:text-4xl md:text-5xl font-normal tracking-wide mb-3 text-snow">
-            {t(L.headingProduct)}
-          </h2>
-          <p className="max-w-2xl mx-auto lg:mx-0 text-white/70 max-sm:text-left">{t(L.ledeProduct)}</p>
-        </div>
+    <section className="ev-osio">
+      <div className="ev-sisus">
+        <OsionOtsikko otsikko={t(L.headingProduct)} johdanto={t(L.ledeProduct)} />
 
         {/* Jarjestajien omat tuotekuvat, arvosanat ja TAMAN PAIVAN hinnat.
             `key` kielella: kielenvaihto uudelleenrakentaa widgetin. */}
@@ -234,7 +229,7 @@ export default function GygPicks() {
             pinossa ~1 450 px), tabletilla kolme ja yksinäinen neljäs, ~1 100 px:stä
             neljä. Alle xl:n laatikko on siksi neljän kortin levyinen ja rivi
             vierittyy sivuttain, seuraava kortti näkyy reunassa; xl:stä palsta riittää. */}
-        <div className={blocked ? '' : '-mx-4 px-4 sm:-mx-6 sm:px-6 overflow-x-auto overscroll-x-contain xl:mx-0 xl:px-0 xl:overflow-visible [scrollbar-width:none] [&::-webkit-scrollbar]:hidden'}>
+        <div className={blocked ? '' : '-mx-4 px-4 sm:-mx-8 sm:px-8 overflow-x-auto overscroll-x-contain xl:mx-0 xl:px-0 xl:overflow-visible [scrollbar-width:none] [&::-webkit-scrollbar]:hidden'}>
           <div
             ref={boxRef}
             key={`gyg-${lang}`}

@@ -273,7 +273,7 @@ export default function FishingPage() {
           oli tekstimuuri). 17.10.2026 (Vesa: "kaikki on jotenkin tummaa taustaa vasten, ei mitään
           kerrostumisia"): laatat nousevat heron alareunan päälle, ja sivu vuorottelee tumman
           pohjan, valokuvakaistojen ja vaaleiden paperiarkkien välillä. */}
-      <section className="bg-deep-night px-4 sm:px-6 pt-4 pb-10">
+      <section className="bg-deep-night px-4 sm:px-6 xl:px-8 pt-4 pb-10">
         <div className="max-w-7xl mx-auto">
           <p className={`${EYEBROW} mb-3 text-center lg:text-left`}>{c.chooser.kicker}</p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
@@ -302,7 +302,7 @@ export default function FishingPage() {
 
       {/* VERIFY BANNER */}
       <div className="bg-amber-500/10 border-y border-amber-400/30">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex items-start justify-center lg:justify-start gap-2.5">
+        <div className="max-w-screen-2xl mx-auto px-4 sm:px-6 xl:px-8 py-3 flex items-start justify-center lg:justify-start gap-2.5">
           <AlertTriangle className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" aria-hidden="true" />
           <p className="text-amber-100/90 text-sm leading-relaxed">{c.verifyBanner}</p>
         </div>
@@ -310,7 +310,7 @@ export default function FishingPage() {
 
       <main className="bg-deep-night">
         {/* KAKSI ASIAA ENSIN — paperiarkki: maksu ja ilmainen pilkkiminen rinnakkain */}
-        <section className="px-4 sm:px-6 pt-12 sm:pt-16 pb-6">
+        <section className="px-4 sm:px-6 xl:px-8 pt-12 sm:pt-16 pb-6">
           <div className={`max-w-7xl mx-auto ${PAPER} p-6 sm:p-10`}>
             <h2 className={H2_PAPER}>{c.firstThings.title}</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10 mt-6">
@@ -332,7 +332,7 @@ export default function FishingPage() {
             näin paska osio ja kuva täysi leveä, ihan kuin olisi uusi hero osio"): koko leveyden
             valokuvakaista otsikon takana näytti toiselta herolta keskellä sivua. Kuvat ovat korteissa. */}
         <section id="rivers" className="scroll-mt-20 pt-6 sm:pt-10">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 pb-14 sm:pb-18">
+          <div className="max-w-screen-2xl mx-auto px-4 sm:px-6 xl:px-8 pb-14 sm:pb-18">
             <p className={`${EYEBROW} mb-3 text-center lg:text-left`}>{c.eyebrows.freshwater}</p>
             <h2 className={`${H2} mb-3 text-center lg:text-left`}>{c.rivers.title}</h2>
             <p className="text-snow/80 text-base leading-relaxed max-w-3xl mx-auto lg:mx-0 text-left">{c.rivers.lead}</p>
@@ -388,7 +388,7 @@ export default function FishingPage() {
         {/* TORNION LOHI 2026 — paperiarkki. 17.10.2026 (Vesa: "aivan kamala tyyli ja teksti ja kokonaisuus,
             selkeämmin ja firmimmät tekstit, rivitykset"): yhdeksän pitkää virkettä laatoissa oli puhelimessa
             ~1 700 px. Nyt neljä avainlukua tummissa laatoissa isolla ja loput säännöt lyhyinä riveinä. */}
-        <section className="px-4 sm:px-6 pb-14 sm:pb-18">
+        <section className="px-4 sm:px-6 xl:px-8 pb-14 sm:pb-18">
           <div className={`max-w-7xl mx-auto ${PAPER} p-6 sm:p-10`}>
             <p className={`${EYEBROW_PAPER} mb-2`}>{c.eyebrows.liability}</p>
             <h2 className={`${H2_PAPER} text-balance`}>{c.tornioBox.title}</h2>
@@ -431,7 +431,7 @@ export default function FishingPage() {
         </section>
 
         {/* JÄRVET + TENO — kaksi korttia rinnakkain */}
-        <section className="px-4 sm:px-6 pb-14 sm:pb-18">
+        <section className="px-4 sm:px-6 xl:px-8 pb-14 sm:pb-18">
           <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-5">
             <div className="lv-surface rounded-2xl overflow-hidden flex flex-col">
               <div className="relative h-52 overflow-hidden">
@@ -473,7 +473,7 @@ export default function FishingPage() {
         {/* PILKKIMINEN — kuva vasemmalla, teksti oikealla, kuten Järvet-kortti. 17.10.2026 (Vesa:
             "toteutettu tosi poor"): koko leveyden valokuva lasipaneelin takana oli kolmas
             hero-tyylinen kaista sivulla, ja kuva oli sama kuin valitsimen laatassa. */}
-        <section id="ice" className="scroll-mt-20 px-4 sm:px-6 pb-14 sm:pb-18">
+        <section id="ice" className="scroll-mt-20 px-4 sm:px-6 xl:px-8 pb-14 sm:pb-18">
           <div className="max-w-7xl mx-auto lv-surface rounded-2xl overflow-hidden grid grid-cols-1 lg:grid-cols-[2fr_3fr]">
             <div className="relative h-64 sm:h-80 lg:h-auto lg:min-h-[28rem] overflow-hidden">
               <img src={FISHING_IMG.ice} {...respImg(FISHING_IMG.ice, 'half')} alt={c.imageAlts.ice} loading="lazy" decoding="async" width="1704" height="959" className="absolute inset-0 w-full h-full object-cover" style={{ objectPosition: focalFor(FISHING_IMG.ice) }} />
@@ -509,7 +509,7 @@ export default function FishingPage() {
         </section>
 
         {/* LUVAT JA MAKSUT — kolme korttia + alamitat lajilaattoina paperilla */}
-        <section id="licences" className="scroll-mt-20 px-4 sm:px-6 py-14 sm:py-18">
+        <section id="licences" className="scroll-mt-20 px-4 sm:px-6 xl:px-8 py-14 sm:py-18">
           <div className="max-w-7xl mx-auto">
             <p className={`${EYEBROW} mb-3 text-center lg:text-left`}>{c.eyebrows.legal}</p>
             <h2 className={`${H2} text-center lg:text-left`}>{c.licenses.title}</h2>
@@ -558,7 +558,7 @@ export default function FishingPage() {
         </section>
 
         {/* NORJA — kuva ja meriosa rinnakkain, vienti ja kuningasrapu korteiksi */}
-        <section id="norway" className="scroll-mt-20 px-4 sm:px-6 pb-14 sm:pb-18">
+        <section id="norway" className="scroll-mt-20 px-4 sm:px-6 xl:px-8 pb-14 sm:pb-18">
           <div className="max-w-7xl mx-auto">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-10 items-center">
               <div className="relative rounded-3xl overflow-hidden border border-white/10 shadow-2xl shadow-black/40 aspect-[4/3]">
@@ -620,7 +620,7 @@ export default function FishingPage() {
         </section>
 
         {/* KALAT ENSIN — neljä lyhyttä tarinaa: otsikko näkyy, runko aukeaa */}
-        <section className="border-t border-white/5 px-4 sm:px-6 py-14 sm:py-18 bg-gradient-to-b from-white/[0.03] to-transparent">
+        <section className="border-t border-white/5 px-4 sm:px-6 xl:px-8 py-14 sm:py-18 bg-gradient-to-b from-white/[0.03] to-transparent">
           <div className="max-w-7xl mx-auto">
             <p className={`${EYEBROW} mb-3 text-center lg:text-left`}>{c.eyebrows.eco}</p>
             <h2 className={`${H2} text-center lg:text-left`}>{c.eco.title}</h2>
@@ -641,7 +641,7 @@ export default function FishingPage() {
         </section>
 
         {/* KAUSI YHDELLÄ SILMÄYKSELLÄ — paperiarkki, jaksot laattoina */}
-        <section className="px-4 sm:px-6 pb-14 sm:pb-18">
+        <section className="px-4 sm:px-6 xl:px-8 pb-14 sm:pb-18">
           <div className={`max-w-7xl mx-auto ${PAPER} p-6 sm:p-10`}>
             <h2 className={`${H2_PAPER} flex items-center gap-2.5`}>
               <CalendarDays className="shrink-0 w-7 h-7 text-[#BE185D]" aria-hidden="true" />
@@ -665,7 +665,7 @@ export default function FishingPage() {
         </section>
 
         {/* SINNE PÄÄSY + VARUSTEET — kaksi korttia rinnakkain */}
-        <section className="px-4 sm:px-6 pb-14 sm:pb-18">
+        <section className="px-4 sm:px-6 xl:px-8 pb-14 sm:pb-18">
           <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-5">
             <div className="lv-surface rounded-2xl p-6 sm:p-8">
               <div className="flex items-center gap-2.5 mb-3">
@@ -734,7 +734,7 @@ export default function FishingPage() {
 
         {/* KEEP EXPLORING — cross-links */}
         <section className="py-14 sm:py-18 border-t border-white/5">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6">
+          <div className="max-w-screen-2xl mx-auto px-4 sm:px-6 xl:px-8">
             <p className={`${EYEBROW} mb-3 text-center lg:text-left`}>{c.eyebrows.explore}</p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
               <Link to={to('/categories/fishing')} className="lv-surface rounded-2xl p-6 hover:border-vibe-pink/40 transition-colors block">

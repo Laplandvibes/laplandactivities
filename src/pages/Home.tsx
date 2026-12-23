@@ -1,7 +1,6 @@
 import { respImg } from '../lib/respImg';
 import { tavuta } from '../lib/tavut';
 import { TAYSI_RUUDUKKO, taysiRivi } from '../lib/taysiRivi';
-import { ScandinavianOutdoorKortti } from '../shared/ads/KampanjaKortti'
 import type { SoTuote } from '../shared/ads/KampanjaKortti'
 import { Fragment, useState, type ReactNode } from 'react';
 import { Helmet } from 'react-helmet-async';
@@ -31,6 +30,8 @@ import { trackEvent } from '../lib/analytics';
 import GygPicks from '../components/GygPicks';
 import { AppPromoHero } from '../components/AppPromo';
 import OwnTrips from '../components/OwnTrips';
+import VarusteMainos from '../components/VarusteMainos';
+import { Kysymykset, Nuoli, OsionOtsikko } from '../components/osat/osat';
 import { useOwnTrips } from '../lib/useOwnTrips';
 import { RETKET } from '../locales/retket';
 
@@ -157,20 +158,16 @@ export default function Home() {
 
   /** Kategorioiden otsikko. Isolla näytöllä yläosan kuva jatkuu sen taakse (components/ylaosa.css, yo-kaari). */
   const kategoriaotsikko = (
-    <div id="categories" className="mx-auto max-w-7xl pt-8 pb-6 text-center max-sm:text-left sm:pt-24 sm:pb-14">
-      <span className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase max-sm:hidden">{c.categoriesKicker}</span>
-      <h2 id="categories-h2" className="font-heading text-4xl sm:text-6xl text-snow mt-2 tracking-wide">{c.categoriesH2}</h2>
-      <p className="text-snow/65 mt-3 max-w-xl mx-auto text-sm sm:text-base max-sm:text-left">
-        {c.categoriesLead}
-      </p>
-    </div>
+    <OsionOtsikko id="categories-h2" otsikko={c.categoriesH2} johdanto={c.categoriesLead}>
+      <Link to={to('/categories')} className="ev-linkki">{c.viewAllCategories}<Nuoli /></Link>
+    </OsionOtsikko>
   );
 
   /** Sivun osat nimettyinä. Järjestys on alla JARJESTYS-luetteloissa. */
   const osat: Record<Osa, ReactNode> = {
     kategoriat: (
-      <section aria-labelledby="categories-h2" className="pb-9 sm:pb-24 px-4 bg-deep-night">
-        <div className="max-w-7xl mx-auto">
+      <section id={own.length > 0 ? 'categories' : undefined} aria-labelledby="categories-h2" className={own.length > 0 ? 'ev-osio' : 'ev-osio ak-jatko'}>
+        <div className="ev-sisus">
           {/* Kun kategoriat ovat sivun ensimmäinen osio, otsikko on yläosan kääreessä (yo-kaari) eikä täällä. */}
           {own.length > 0 && kategoriaotsikko}
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
@@ -226,25 +223,19 @@ export default function Home() {
             })}
           </div>
 
-          <div className="text-center max-sm:text-left mt-5 sm:mt-10">
-            <Link to={to('/categories')} className="lv-tap inline-flex items-center gap-2 text-vibe-pink hover:text-pink-300 font-semibold transition-colors">
-              {c.viewAllCategories} <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
         </div>
       </section>
     ),
     omat: own.length > 0 && (
-      <div className="relative z-[1] bg-deep-night px-4 pb-4 pt-7 sm:px-6 sm:pb-6 sm:pt-16">
-        <OwnTrips trips={own} total={own.length} placement="home" max={3} phone={2} className="mx-auto max-w-7xl" />
-      </div>
+      <section className="ev-osio">
+        <div className="ev-sisus"><OwnTrips trips={own} total={own.length} placement="home" max={3} phone={2} /></div>
+      </section>
     ),
     gyg: <GygPicks />,
     varusteet: lang === 'fi' && (
-      <section className="px-4 pb-9 sm:pb-16 bg-deep-night">
-        <div className="max-w-5xl mx-auto">
-          <ScandinavianOutdoorKortti
-            lang={lang}
+      <section className="ev-osio">
+        <div className="ev-sisus">
+          <VarusteMainos
             sid="home_activities_gear"
             fetchedAt="2026-12-23"
             items={SCANDINAVIANOUTDOOR_TUOTTEET}
@@ -262,22 +253,13 @@ export default function Home() {
       />
     ),
     poiminnat: (
-      <section id="experiences" className="py-7 sm:py-24 px-4 bg-deep-night border-t border-white/5">
-        <div className="max-w-7xl mx-auto">
-          <div className="flex flex-col items-center text-center max-sm:items-start max-sm:text-left gap-4 mb-10 lg:flex-row lg:items-end lg:justify-between lg:text-left max-sm:mb-5">
-            <div>
-              <span className="text-arctic-cyan text-xs font-semibold tracking-[0.25em] uppercase max-sm:hidden">{c.featuredKicker}</span>
-              <h2 className="font-heading text-3xl sm:text-5xl text-snow mt-1 tracking-wide">{c.featuredH2}</h2>
-            </div>
-            <AffiliateCTA
-              partner="activities"
-              sid="featured_browse_all"
-              destination="lappi-suomi-l2652"
-              className="inline-flex items-center gap-2 text-vibe-pink hover:text-pink-300 text-sm font-semibold"
-            >
-              {c.seeAllTours} <ArrowRight className="w-4 h-4" />
+      <section id="experiences" className="ev-osio">
+        <div className="ev-sisus">
+          <OsionOtsikko otsikko={c.featuredH2}>
+            <AffiliateCTA partner="activities" sid="featured_browse_all" destination="lappi-suomi-l2652" className="ev-linkki">
+              {c.seeAllTours}<Nuoli />
             </AffiliateCTA>
-          </div>
+          </OsionOtsikko>
 
           <div className={`${TAYSI_RUUDUKKO} gap-3 max-md:grid-cols-2 md:gap-6`}>
             {featured.map((act, i) => {
@@ -300,13 +282,9 @@ export default function Home() {
       </section>
     ),
     kaudet: (
-      <section id="seasons" className="bg-deep-night px-4 py-7 sm:py-20">
-        <div className="mx-auto max-w-7xl">
-          <div className="text-center max-sm:text-left mb-5 sm:mb-10">
-            <span className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase max-sm:hidden">{c.seasonsKicker}</span>
-            <h2 className="font-heading text-3xl sm:text-5xl text-snow mt-2 tracking-wide">{c.seasonsH2}</h2>
-            <p className="text-snow/65 mt-3 max-w-xl mx-auto max-sm:text-left">{c.seasonsLead}</p>
-          </div>
+      <section id="seasons" className="ev-osio">
+        <div className="ev-sisus">
+          <OsionOtsikko otsikko={c.seasonsH2} johdanto={c.seasonsLead} />
 
           {/* Puhelimella yksi kortti, jonka yläpuolelta valitaan kausi. Kaikki neljä tekstiä ovat sivun koodissa. */}
           <div className="mb-3 grid grid-cols-4 gap-1 rounded-full border border-[#9DB4D2] bg-white p-1 sm:hidden">
@@ -338,17 +316,11 @@ export default function Home() {
       </section>
     ),
     kohteet: (
-      <section id="destinations" className="py-7 sm:py-24 px-4 bg-deep-night">
-        <div className="max-w-7xl mx-auto">
-          <div className="flex flex-col items-center text-center max-sm:items-start max-sm:text-left gap-4 mb-10 lg:flex-row lg:items-end lg:justify-between lg:text-left max-sm:mb-5 max-sm:gap-2">
-            <div>
-              <span className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase max-sm:hidden">{c.destinationsKicker}</span>
-              <h2 className="font-heading text-3xl sm:text-5xl text-snow mt-1 tracking-wide">{totalDestinations} {c.destinationsH2}</h2>
-            </div>
-            <Link to={to('/destinations')} className="lv-tap inline-flex items-center gap-2 text-vibe-pink hover:text-pink-300 text-sm font-semibold max-lg:hidden">
-              {c.viewAll} <ArrowRight className="w-4 h-4" />
-            </Link>
-          </div>
+      <section id="destinations" className="ev-osio">
+        <div className="ev-sisus">
+          <OsionOtsikko otsikko={`${totalDestinations} ${c.destinationsH2}`}>
+            <Link to={to('/destinations')} className="ev-linkki max-lg:hidden">{c.viewAll}<Nuoli /></Link>
+          </OsionOtsikko>
 
           {/* Puhelimella kaikki kohteet ovat samanlaisia pieniä laattoja alla, joten kahta isoa ei näytetä siellä. */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4 max-lg:hidden">
@@ -397,21 +369,18 @@ export default function Home() {
         </div>
       </section>
     ),
-    kumppani: <HomeAdSlots config={AD_SLOTS} locale={lang} surface="light" className="bg-deep-night border-t border-white/5" />,
+    kumppani: <HomeAdSlots config={AD_SLOTS} locale={lang} surface="light" wide className="ev-osio ak-mainos" />,
     appi: (
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 max-sm:[&_.lvap]:my-4">
-        <AppPromoHero />
-      </div>
+      <section className="ev-osio ev-sovellus">
+        <div className="ev-sisus"><AppPromoHero /></div>
+      </section>
     ),
     // Majoitus ja auto ovat alle 1024 px:n näytöllä kerran (varaus). Vasta työpöydällä majoitus näkyy myös isoina kuvina (Hero 20.12.2026).
-    hotellit: <div className="max-lg:hidden"><HotelsStrip /></div>,
+    hotellit: <HotelsStrip className="max-lg:hidden" />,
     muut: (
-      <section id="related-sites" className="border-t border-white/5 bg-deep-night px-4 py-7 sm:py-20">
-        <div className="mx-auto max-w-7xl">
-          <div className="mb-5 text-center max-sm:text-left sm:mb-10">
-            <span className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase max-sm:hidden">{rs.kicker}</span>
-            <h2 className="mt-2 font-heading text-3xl text-snow sm:text-5xl">{rs.h2}</h2>
-          </div>
+      <section id="related-sites" className="ev-osio">
+        <div className="ev-sisus">
+          <OsionOtsikko otsikko={rs.h2} />
           <ul className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
             {rs.links.map((link, i) => {
               const site = RELATED_SITES[i];
@@ -437,7 +406,7 @@ export default function Home() {
             const site = RELATED_SITES[i];
             if (!site || site.kuva) return null;
             return (
-              <p key={site.host} className="mt-4 text-center sm:mt-6">
+              <p key={site.host} className="mt-4 sm:mt-6">
                 <a
                   href={site.url}
                   target="_blank"
@@ -454,43 +423,24 @@ export default function Home() {
       </section>
     ),
     faq: (
-      <section id="faq" className="py-7 sm:py-24 px-4 bg-deep-night border-t border-white/5" aria-labelledby="faq-h2">
-        <div className="max-w-3xl mx-auto">
-          <div className="text-center max-sm:text-left mb-5 sm:mb-14">
-            <span className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase max-sm:hidden">{faq.kicker}</span>
-            <h2 id="faq-h2" className="font-heading text-3xl sm:text-5xl text-snow mt-2 tracking-wide">{faq.h2}</h2>
-            <p className="max-sm:hidden text-snow/65 mt-3 max-w-2xl mx-auto text-sm sm:text-base max-sm:text-left">{faq.lead}</p>
-          </div>
-
-          <div className="space-y-3">
-            {faq.items.map((item, i) => (
-              <details
-                key={i}
-                className="group rounded-2xl border border-white/10 bg-white/[0.03] open:bg-white/[0.05] transition-colors"
-              >
-                <summary className="flex items-center justify-between gap-4 cursor-pointer list-none px-4 py-3.5 sm:p-6">
-                  <span className="font-body text-[17px] font-bold leading-snug sm:text-xl text-snow">{item.q}</span>
-                  <ArrowRight className="w-5 h-5 text-vibe-pink shrink-0 transition-transform duration-200 group-open:rotate-90" aria-hidden="true" />
-                </summary>
-                <div className="px-5 sm:px-6 pb-5 sm:pb-6 -mt-1">
-                  <p className="text-snow/75 text-sm sm:text-base leading-relaxed">{item.a}</p>
+      <section id="faq" className="ev-osio" aria-labelledby="faq-h2">
+        <div className="ev-sisus">
+          <OsionOtsikko id="faq-h2" otsikko={faq.h2} johdanto={faq.lead} />
+          <Kysymykset
+            items={faq.items.map((item, i) => ({
+              q: item.q,
+              a: (
+                <>
+                  <p>{item.a}</p>
                   {(FAQ_LINKS[i] ?? []).length > 0 && (
-                    <div className="flex flex-wrap gap-x-5 gap-y-2 mt-4">
-                      {FAQ_LINKS[i].map(({ route, label }) => (
-                        <Link
-                          key={route}
-                          to={to(route)}
-                          className="lv-tap inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold uppercase tracking-wider text-arctic-cyan hover:text-vibe-pink transition-colors"
-                        >
-                          {COPY[lang].nav[label]} <ArrowRight className="w-3.5 h-3.5 shrink-0" />
-                        </Link>
-                      ))}
-                    </div>
+                    <p className="ak-ukk-linkit">
+                      {FAQ_LINKS[i].map(({ route, label }) => <Link key={route} to={to(route)}>{COPY[lang].nav[label]}</Link>)}
+                    </p>
                   )}
-                </div>
-              </details>
-            ))}
-          </div>
+                </>
+              ),
+            }))}
+          />
         </div>
       </section>
     ),
@@ -561,16 +511,19 @@ export default function Home() {
       {own.length > 0 ? <Hero omiaRetkia /> : (
         <div className="yo-kaari">
           <Hero />
-          <div className="yo-jatko bg-deep-night px-4">{kategoriaotsikko}</div>
+          <div id="categories" className="yo-jatko"><div className="ev-sisus">{kategoriaotsikko}</div></div>
         </div>
       )}
 
-      {(own.length > 0 ? JARJESTYS_OMAT : JARJESTYS).map((o) => <Fragment key={o}>{osat[o]}</Fragment>)}
+      {/* Osiot ovat samassa säiliössä, jotta niiden taustat vuorottelevat (components/etusivu.css). */}
+      <div className="ak-etusivu">
+        {(own.length > 0 ? JARJESTYS_OMAT : JARJESTYS).map((o) => <Fragment key={o}>{osat[o]}</Fragment>)}
 
-      {/* Yksi myyntikyltti koko sivulla (verkostosääntö 4.9.2026), ja se on sivun lopussa, ei heron alla (Vesa 19.9.2026). */}
-      <MainPartnerBanner config={AD_SLOTS} locale={lang} surface="light" houseAdTone="subtle" className="bg-deep-night border-t border-white/5" />
+        {/* Yksi myyntikyltti koko sivulla (verkostosääntö 4.9.2026), ja se on sivun lopussa, ei heron alla (Vesa 19.9.2026). */}
+        <MainPartnerBanner config={AD_SLOTS} locale={lang} surface="light" houseAdTone="subtle" className="ev-osio ak-mainos" />
 
-      <Newsletter />
+        <Newsletter />
+      </div>
 
       {/* keep imageForActivity used */}
       <div hidden aria-hidden="true">{imageForActivity('decor')}{totalActivities}</div>

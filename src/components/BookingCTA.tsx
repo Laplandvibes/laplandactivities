@@ -1,3 +1,4 @@
+import { OsionOtsikko } from './osat/osat';
 import { useEffect, useState, type ReactNode } from 'react';
 import AffiliateCTA from './AffiliateCTA';
 import Kuvalaatta, { LAATTA } from './Kuvalaatta';
@@ -261,8 +262,7 @@ interface Props {
    * Oletus = destinationSlug, eli kohdesivut käyttäytyvät kuten ennenkin.
    */
   sidTag?: string;
-  /** Optional eyebrow + heading override (rare) */
-  eyebrow?: string;
+  /** Optional heading override (rare) */
   heading?: string;
   blurb?: string;
 }
@@ -272,7 +272,6 @@ export default function BookingCTA({
   hotelsQuery = 'Lapland, Finland',
   pickupIata = 'RVN',
   sidTag,
-  eyebrow,
   heading,
   blurb,
 }: Props) {
@@ -280,7 +279,6 @@ export default function BookingCTA({
   const lang = useLang();
   const c = COPY[lang].bookingCta;
   const t = TRIP[lang] ?? TRIP.en;
-  const eb = eyebrow ?? c.eyebrow;
   // Yhdysmerkillinen sana pysyy rivillä kokonaisena: 360 px:n puhelimella otsikko katkesi "vuokra- / auto Lapissa" (22.12.2026).
   const ehyt = (s: string): string => (s.includes('<') ? s : s.replace(/\p{L}+-\p{L}+/gu, '<span style="white-space:nowrap">$&</span>'));
   const hd = heading ?? t.heading;
@@ -292,16 +290,9 @@ export default function BookingCTA({
   const rivi = 'grid gap-2.5 sm:gap-3.5';
 
   return (
-    <section className="bg-deep-night px-4 py-7 sm:px-6 sm:py-20">
-      <div className="mx-auto max-w-7xl">
-        <div className="mb-5 text-center max-sm:text-left sm:mb-10">
-          <p className="mb-2 text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase max-sm:hidden">{eb}</p>
-          <h2
-            className="mb-3 font-heading text-3xl leading-tight text-snow sm:text-5xl"
-            dangerouslySetInnerHTML={{ __html: ehyt(hd) }}
-          />
-          <p className="mx-auto max-w-2xl text-left text-base leading-relaxed text-snow/90 text-pretty sm:text-center">{bb}</p>
-        </div>
+    <section className="ev-osio">
+      <div className="ev-sisus">
+        <OsionOtsikko otsikko={<span dangerouslySetInnerHTML={{ __html: ehyt(hd) }} />} johdanto={bb} />
 
         <div className="grid gap-5 lg:grid-cols-2 lg:gap-6">
           <Paneeli otsikko={c.stayNearby} teksti={c.stayNearbyDesc}>

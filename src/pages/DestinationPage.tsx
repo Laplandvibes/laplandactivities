@@ -180,7 +180,7 @@ export default function DestinationPage() {
           indeksisivuilla (Lappi-taso l2652, jossa Kuusamo-tuotteet eivät listaudu). */}
 
       {/* ALL ACTIVITIES — split by season (in-season first, then the other season) */}
-      <section className="pt-8 pb-12 sm:pt-12 sm:pb-16 px-4 sm:px-6 bg-deep-night">
+      <section className="pt-8 pb-12 sm:pt-12 sm:pb-16 px-4 sm:px-6 xl:px-8 bg-deep-night">
         <div className="max-w-7xl mx-auto">
           {/* [LV-OMAT-RETKET] Paikallisen yrityksen oma retki ennen muita; mitään ei piirry, kun niitä ei ole. */}
           <OwnTrips trips={tripsOfDestination(own, slug || '')} total={own.length} placement={`dest_${slug}`} max={3} className="mb-14" />
@@ -283,7 +283,7 @@ export default function DestinationPage() {
           lopun varausosion (BookingCTA) näki 10 sivulatausta 160:stä ja tämän osion 19, koska molemmat olivat neljän tekstiosion
           takana. Sivun lopun BookingCTA poistettu kohdesivulta: sen aktiviteettikortti toisti sivun pääsisällön ja majoitus- ja
           autokortit tätä osiota, mutta yleisellä tekstillä ("Majoitu lähellä") tämän kohteen nimen sijaan. */}
-      <section className="py-12 sm:py-16 px-4 sm:px-6 bg-deep-night border-t border-white/5">
+      <section className="py-12 sm:py-16 px-4 sm:px-6 xl:px-8 bg-deep-night border-t border-white/5">
         <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-4">
           {([
             { partner: 'hotels', sid: `crossell_${slug}_hotels`, dest: hotelsQ, kuva: '/images/hotels/winter-cabin.webp', nimi: `${c.sleepInPrefix} ${destIn}`, teksti: c.sleepInBlurb, nappi: c.compareHotels },
@@ -305,7 +305,7 @@ export default function DestinationPage() {
       </section>
 
       {/* WHY VISIT + GOOD TO KNOW — premium combined intro panel (no flat void) */}
-      <section className="lv-aurora-veil bg-deep-night py-12 sm:py-16 px-4 sm:px-6 border-b border-white/5">
+      <section className="lv-aurora-veil bg-deep-night py-12 sm:py-16 px-4 sm:px-6 xl:px-8 border-b border-white/5">
         <div className="relative max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-5 gap-6">
           <div className="lg:col-span-3 lv-surface rounded-3xl p-6 sm:p-8">
             <span className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase">{sec.whyKicker}</span>
@@ -355,7 +355,7 @@ export default function DestinationPage() {
           record (routes.json harvestRecord), so the crawlable body and the page a
           reader sees carry identical text in identical language. */}
       {guide && (
-        <section className="py-12 sm:py-16 px-4 sm:px-6 bg-deep-night border-b border-white/5">
+        <section className="py-12 sm:py-16 px-4 sm:px-6 xl:px-8 bg-deep-night border-b border-white/5">
           <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-6">
             <div className="lv-surface rounded-3xl p-6 sm:p-8">
               <h2 className="font-heading text-3xl sm:text-4xl lv-head tracking-wide mb-4">{guide.seasonsTitle}</h2>
@@ -379,7 +379,7 @@ export default function DestinationPage() {
       <DestinationPicks slug={slug || ''} place={destIn} />
 
       {featured && (
-        <section className="py-12 sm:py-16 px-4 sm:px-6 bg-deep-night">
+        <section className="py-12 sm:py-16 px-4 sm:px-6 xl:px-8 bg-deep-night">
           <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-5 gap-6 items-start">
             <div className="lg:col-span-3 text-center lg:text-left">
               <span className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase">{c.mustDoKicker}</span>
@@ -402,7 +402,7 @@ export default function DestinationPage() {
       )}
 
       {/* Other destinations */}
-      <section className="py-12 sm:py-16 px-4 sm:px-6 bg-deep-night border-t border-white/5">
+      <section className="py-12 sm:py-16 px-4 sm:px-6 xl:px-8 bg-deep-night border-t border-white/5">
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col items-center text-center gap-3 mb-8 lg:flex-row lg:items-end lg:justify-between lg:text-left">
             <div>

@@ -2,7 +2,7 @@
    pinkki ja yksi reunustettu nappi. Puhelimessa kuva on ylhäällä ja teksti sen alla vaalealla pohjalla. Tietokoneella kuva täyttää
    koko yläosan, ja tummennus on vain tekstin puolella. Pohja on sama kuin seuraavalla osiolla, joten rajaa ei näy.
    Korkeudet ovat tässä eivätkä luokissa, koska Tailwind v4 ei tee svh-arvoista tyyliä. */
-.yo { --ots: clamp(33px, 10.1vw, 48px); position: relative; padding-top: 67px; background: #E4EDF8; font-family: var(--font-body); color: #0F172A; }
+.yo { --ots: clamp(33px, 10.1vw, 48px); position: relative; padding-top: 67px; background: var(--ev-jaa, #DCE9F7); font-family: var(--font-body); color: #0F172A; }
 .yo-kuva { position: relative; height: clamp(240px, 40vh, 350px); height: clamp(240px, 40svh, 350px); overflow: hidden; -webkit-mask-image: linear-gradient(#000 70%, transparent); mask-image: linear-gradient(#000 70%, transparent); }
 .yo-kuva img { position: absolute; top: 0; left: 0; width: 100%; max-width: none; height: var(--korkeus, 100%); object-fit: cover; object-position: var(--kohta); }
 .yo-levy { position: relative; display: flex; flex-direction: column; gap: 16px; margin-top: -6px; padding-bottom: 18px; }
@@ -22,6 +22,9 @@
 .yo:lang(ko) .yo-levy { word-break: keep-all; }
 /* Espanjan pääotsikko mahtuu puhelimessa kolmelle riville. */
 @media (max-width: 639.98px) { .yo:lang(es) { --ots: clamp(30px, 9vw, 43px); } }
+
+/* Yläosan perässä on ensimmäisen osion otsikko samalla pohjalla. */
+.yo-jatko { display: flow-root; padding-top: calc(var(--ev-vali) / 2); background: var(--ev-jaa, #DCE9F7); }
 
 @media (min-width: 640px) {
   .yo { --ots: 52px; }
@@ -69,12 +72,12 @@
   .yo .yo-johdanto { font-size: clamp(19px, .341vw + 13.3px, 22px); }
   .yo .lvy-nappi, .yo-reuna { min-height: clamp(58px, .682vw + 46.5px, 64px); padding-inline: clamp(26px, .682vw + 14.5px, 32px); font-size: clamp(18px, .227vw + 14.2px, 20px); }
 
-  .yo-kaari { position: relative; background: #E4EDF8; }
+  .yo-kaari { position: relative; background: var(--ev-jaa, #DCE9F7); }
   .yo-kaari .yo { position: static; min-height: min(830px, 100vh - 357px); min-height: min(830px, 100svh - 357px); overflow: visible; background: none; }
   .yo-kaari .yo-kuva { inset: 0 0 10px; -webkit-mask-image: linear-gradient(#000 66%, rgb(0 0 0 / .52) 78%, rgb(0 0 0 / .27) 89%, transparent); mask-image: linear-gradient(#000 66%, rgb(0 0 0 / .52) 78%, rgb(0 0 0 / .27) 89%, transparent); }
+  .yo-kaari .yo-kuva::after { -webkit-mask-image: linear-gradient(#000 56%, transparent 76%); mask-image: linear-gradient(#000 56%, transparent 76%); }
   .yo-kaari .yo-levy { padding: clamp(30px, 1010px - 100vh, 60px) 0 clamp(64px, 100vh - 886px, 110px); padding: clamp(30px, 1010px - 100svh, 60px) 0 clamp(64px, 100svh - 886px, 110px); }
-  .yo-kaari .yo-jatko { position: relative; background: none; }
-  .yo-kaari .yo-jatko > div { padding-top: clamp(40px, 100vh - 854px, 96px); padding-top: clamp(40px, 100svh - 854px, 96px); }
+  .yo-kaari .yo-jatko { position: relative; }
+  .yo-kaari .yo-jatko { padding-top: clamp(40px, 100vh - 854px, 96px); padding-top: clamp(40px, 100svh - 854px, 96px); background: none; }
   .yo-kaari .yo-jatko :is(h2, p) { color: #0F172A; }
-  .yo-kaari .yo-jatko span { display: none; }
 }

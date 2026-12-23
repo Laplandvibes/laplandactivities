@@ -108,6 +108,9 @@
   --color-aurora-green: #10B981;
   --color-asphalt:      #1F2937;
   --color-ice:          #E2E8F0;
+
+  /* Sivun palsta on yhtä leveä kuin yläpalkki, 1472 px (sääntö 119, Vesa 23.12.2026). */
+  --container-7xl: 92rem;
 }
 
 /* ── RAUHALLINEN VÄRILINJA ───────────────────────────────────────────────────

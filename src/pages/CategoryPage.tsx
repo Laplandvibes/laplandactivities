@@ -205,7 +205,7 @@ export default function CategoryPage() {
         </AffiliateCTA>
       </SplitHero>
 
-      <section ref={list} className="scroll-mt-16 pt-8 pb-12 sm:pt-12 sm:pb-16 px-4 sm:px-6 bg-deep-night lg:border-t lg:border-white/5">
+      <section ref={list} className="scroll-mt-16 pt-8 pb-12 sm:pt-12 sm:pb-16 px-4 sm:px-6 xl:px-8 bg-deep-night lg:border-t lg:border-white/5">
         <div className="max-w-7xl mx-auto">
           {chosen && (
             <ChoiceBar
@@ -271,7 +271,7 @@ export default function CategoryPage() {
 
       {/* Hahmomainos: huskyretket ja Tuisku heti retkilistan jälkeen. Sivun toinen mainos on Bear Kuusamo oppaan alla. */}
       {slug === 'animals' && (
-        <section className="pb-12 sm:pb-16 px-4 sm:px-6 bg-deep-night">
+        <section className="pb-12 sm:pb-16 px-4 sm:px-6 xl:px-8 bg-deep-night">
           <div className="max-w-7xl mx-auto"><TuiskuMainos /></div>
         </section>
       )}
@@ -282,7 +282,7 @@ export default function CategoryPage() {
           same text in the same language. Before this the page carried only a
           20-word category description and read as thin in all 12 locales. */}
       {guide && (
-        <section className="py-12 sm:py-16 px-4 sm:px-6 bg-deep-night border-b border-white/5">
+        <section className="py-12 sm:py-16 px-4 sm:px-6 xl:px-8 bg-deep-night border-b border-white/5">
           <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-6">
             <div className="lv-surface rounded-3xl p-6 sm:p-8">
               <h2 className="font-heading text-3xl sm:text-4xl lv-head tracking-wide mb-4">{guide.coversTitle}</h2>
@@ -322,7 +322,7 @@ export default function CategoryPage() {
       {/* Maksettu kumppanimainos näkyy KAIKILLA 12 kielellä (Vesa 2026-07-30):
           speksi kantaa täydet käännökset, kieliportti poistettu. */}
       {slug === 'animals' && (
-        <section className="pt-10 sm:pt-14 px-4 sm:px-6 bg-deep-night">
+        <section className="pt-10 sm:pt-14 px-4 sm:px-6 xl:px-8 bg-deep-night">
           <div className="max-w-7xl mx-auto">
             <AdUnit
               spec={bearKuusamoAd}
@@ -346,7 +346,7 @@ export default function CategoryPage() {
           Vesa: "aivan helvetin ruma ja yrityksen logot ja mitkään ei näy". Bear Kuusamo
           (maksettu paikka) pysyy animals-sivulla, nyt ruudukon JÄLKEEN. */}
       {topicRail && (
-        <section className="pt-10 sm:pt-14 px-4 sm:px-6 bg-deep-night">
+        <section className="pt-10 sm:pt-14 px-4 sm:px-6 xl:px-8 bg-deep-night">
           <div className="max-w-7xl mx-auto">
             <ProductRail
               partner={topicRail.partner}
@@ -365,7 +365,7 @@ export default function CategoryPage() {
       {slug === 'animals' && (() => {
         const bk = COPY[lang].bearKuusamo;
         return (
-          <section className="py-6 sm:py-10 px-4 sm:px-6 bg-deep-night">
+          <section className="py-6 sm:py-10 px-4 sm:px-6 xl:px-8 bg-deep-night">
             <div className="max-w-7xl mx-auto">
               <Link
                 to={to('/bear-kuusamo')}
@@ -404,7 +404,7 @@ export default function CategoryPage() {
         );
       })()}
 
-      <section className="py-12 sm:py-16 px-4 sm:px-6 bg-deep-night border-t border-white/5">
+      <section className="py-12 sm:py-16 px-4 sm:px-6 xl:px-8 bg-deep-night border-t border-white/5">
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col items-center text-center gap-3 mb-8 lg:flex-row lg:items-end lg:justify-between lg:text-left">
             <h2 className="font-heading text-2xl sm:text-3xl text-snow tracking-wide">{c.browseOthers}</h2>

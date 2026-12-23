@@ -53,7 +53,7 @@ export default function SummerBand() {
   const sectionPath = isSummer ? 'lappi-suomi-l2652' : `${LAPLAND_CAT}/snow-winter-sports-tc113`;
 
   return (
-    <section className="border-y border-white/5 bg-deep-night px-4 py-7 sm:px-6 sm:py-20">
+    <section className="border-y border-white/5 bg-deep-night px-4 py-7 sm:px-6 xl:px-8 sm:py-20">
       <div className="mx-auto max-w-7xl">
         <div className="mb-5 text-left sm:mb-8">
           <p className="mb-2 text-vibe-pink text-xs font-semibold tracking-[0.2em] uppercase max-sm:hidden">{c.eyebrow}</p>

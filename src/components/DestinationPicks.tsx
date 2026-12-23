@@ -67,7 +67,7 @@ export default function DestinationPicks({ slug, place }: { slug: string; place:
   if (rows.length < 3) return null;
 
   return (
-    <section className="py-12 sm:py-16 px-4 sm:px-6 bg-deep-night border-t border-white/5">
+    <section className="py-12 sm:py-16 px-4 sm:px-6 xl:px-8 bg-deep-night border-t border-white/5">
       <div className="max-w-7xl mx-auto">
         <div className="mb-7 sm:mb-9 text-center lg:text-left">
           <p className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase">{c.kicker}</p>

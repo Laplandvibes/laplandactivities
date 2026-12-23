@@ -1,0 +1,43 @@
+/* Uutiskirjekortti: laplandvibes.comin etusivun kortti sellaisenaan (src/components/home/etusivu.css, origin/main 49a6d24c, 23.12.2026).
+   Vesa 23.12.2026: "eikö nämä uutiskirjeen jutut pitänyt olla yhtenäiset". Älä muokkaa sivustolla: lv-opsin check_uusi_ilme_osat.mjs vertaa. */
+/* ── Uutiskirje: valkoinen kortti sivun ja sinisen alaosan saumassa ── */
+.ev-osio.ev-kirje { --yla: var(--ev-jaa); --korostus: var(--ev-pinkki); padding-block: calc(var(--ev-vali) / 2) calc(var(--ev-vali) * .8); background: linear-gradient(180deg, var(--yla) 0, #B7CDE6 22%, #5C81B4 48%, #14437F 74%, var(--ev-sini) 92%); }
+.ev-kirje-jako { display: grid; }
+.ev-kirje-vasen { display: flex; flex-direction: column; align-items: center; gap: 18px; padding: 30px 22px 26px; text-align: center; }
+.ev-kirje-vasen > p { max-width: 50ch; text-align: left; font-size: 16.5px; line-height: 1.6; text-wrap: pretty; }
+.ev-sanamerkki { display: block; margin-bottom: 8px; font-size: 26px; line-height: 1; color: var(--ev-muste); }
+/* FounderByline on jaettu komponentti, jonka tyylit ovat rivityylejä: kortissa ilman laattaa. */
+.ev-perustaja > div { margin: 0 !important; }
+.ev-perustaja > div > div { padding: 0 !important; border: 0 !important; background: none !important; }
+.ev-perustaja img { width: 68px !important; height: 68px !important; box-shadow: none !important; }
+.ev-kirje-oikea { display: flex; flex-direction: column; justify-content: center; gap: 16px; padding: 26px 22px 30px; border-top: 1px solid #D5E2F0; background: #EFF5FC; }
+.ev-kirje-oikea .ev-nappi { width: 100%; }
+.ev-suostumus { display: grid; grid-template-columns: 22px 1fr; gap: 12px; font-size: 15px; line-height: 1.55; color: var(--ev-teksti); }
+.ev-suostumus input { width: 22px; height: 22px; margin: 0; accent-color: var(--ev-sini); }
+.ev-suostumus a { font-weight: 700; color: var(--ev-sini); text-decoration: underline; text-underline-offset: 3px; }
+.ev-kirje-oikea > p { font-size: 14px; color: var(--ev-sivu); }
+@media (min-width: 1024px) {
+  .ev-kirje-jako { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
+  .ev-kirje-vasen { align-items: flex-start; padding: 48px 56px; text-align: left; } .ev-kirje-vasen > p { font-size: 18px; }
+  .ev-kirje-oikea { padding: 48px 56px; border-top: 0; border-left: 1px solid #D5E2F0; }
+}
+
+.ev-kirje-oikea .ev-kirje-kieli { margin: -3px 0 8px; font-size: 14px; color: var(--ev-sivu); }
+.ev-kirje-oikea .ev-kentta input { border-radius: 14px; }
+.ev-kirje-oikea .ev-virhe { display: flex; align-items: center; gap: 8px; font-weight: 700; color: #B91C1C; }
+.ev-virhe svg { width: 18px; height: 18px; flex: none; }
+.ev-kirje-valmis { align-items: center; text-align: center; }
+.ev-kirje-valmis > svg { width: 44px; height: 44px; color: #047857; }
+.ev-kirje-valmis > p { font-size: 16.5px; line-height: 1.55; color: var(--ev-teksti); }
+.ev-kirje-valmis strong { font-size: 20px; color: var(--ev-muste); }
+
+.ev-kentta label { display: block; margin-bottom: 7px; font-size: 14px; font-weight: 700; color: var(--ev-muste); }
+.ev-kentta input { width: 100%; height: 54px; padding: 0 16px; border: 1.5px solid #8CA3BD; border-radius: 14px; background: #fff; font: 500 17px var(--font-body); color: var(--ev-muste); }
+.ev-kentta input::placeholder { color: #5D6B80; opacity: 1; }
+
+/* Lisäys hubin sääntöihin: sivuston oma lahja on pidempi otsikko kuin hubin "Tilaa uutiskirje", joten koko tulee palstan leveydestä ja otsikko pysyy yhdellä rivillä. */
+.ev-kirje-vasen { container-type: inline-size; }
+.ev-kirje-otsikko { width: 100%; }
+.ev-kirje-vasen .ev-h2 { font-size: min(clamp(26px, 20px + 1.7vw, 52px), var(--kirje-koko, 7cqi)); }
+.ev-kirje .ev-sanamerkki { width: 5.17em; max-width: 100%; height: auto; }
+@media (max-width: 1023.98px) { .ev-kirje .ev-sanamerkki { margin-inline: auto; } .ev-kirje-vasen > p { width: fit-content; } }

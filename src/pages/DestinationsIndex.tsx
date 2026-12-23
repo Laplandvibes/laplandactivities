@@ -35,7 +35,7 @@ export default function DestinationsIndex() {
 
       <main className="pt-16 pb-12 bg-deep-night min-h-screen">
         <PageBreadcrumb />
-        <section className="px-4 sm:px-6 max-w-7xl mx-auto pt-8">
+        <section className="px-4 sm:px-6 xl:px-8 max-w-screen-2xl mx-auto pt-8">
           <div className="text-center mb-10 sm:mb-14">
             <span className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase">{c.kicker}</span>
             <h1 className="font-heading text-5xl sm:text-7xl text-snow mt-2 tracking-wide">{c.h1}</h1>

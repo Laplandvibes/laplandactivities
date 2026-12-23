@@ -19,7 +19,7 @@ export default function SplitHero({ image, alt, video, title, above, children }:
   children: ReactNode;
 }) {
   return (
-    <section className="bg-deep-night px-4 pt-16 sm:px-6">
+    <section className="bg-deep-night px-4 pt-16 sm:px-6 xl:px-8">
       <div className="mx-auto grid max-w-7xl gap-5 pb-8 pt-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.12fr)] lg:items-center lg:gap-11 lg:pb-10 lg:pt-8">
         <div className="min-w-0 lg:order-2">
           <div className="relative h-[232px] overflow-hidden rounded-[22px] bg-[#C9D6E6] sm:h-[420px] lg:h-[520px] lg:rounded-[28px]" data-lv-tp-tausta="hero">

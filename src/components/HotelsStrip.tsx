@@ -1,3 +1,4 @@
+import { OsionOtsikko } from './osat/osat';
 import { ArrowRight } from 'lucide-react';
 
 /** Oikeita mökkejä Rovaniemeltä (Pexels, data/photoCredits.ts). Ennen kuvassa oli asuntoauto eikä yhtään mökkiä (Sivustovahti 18.12.2026). */
@@ -52,7 +53,7 @@ const META: {
     trip: ['56309', '8669535'], sembo: ['1679682', '360014'], hotel: 'Kakslauttanen Arctic Resort' },
 ];
 
-export default function HotelsStrip() {
+export default function HotelsStrip({ className = '' }: { className?: string }) {
   const lang = useLang();
   const c = COPY[lang].hotelsStrip;
   // The Worker routes fi_FI/sv_SE/de_DE/en_US to Sembo (SEMBO_MARKETS, en since 17.10.2026),
@@ -60,18 +61,13 @@ export default function HotelsStrip() {
   const partnerLabel = lang === 'en' ? 'Sembo or Trip.com' : ['fi', 'sv', 'de'].includes(lang) ? 'Sembo' : 'Trip.com';
 
   return (
-    <section className="border-t border-white/5 bg-deep-night px-4 py-16 sm:px-6 sm:py-20">
-      <div className="mx-auto max-w-7xl">
-        <div className="mb-8 flex flex-col items-start gap-4 text-left lg:flex-row lg:items-end lg:justify-between">
-          <div>
-            <p className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase">{c.kicker}</p>
-            <h2 className="mt-1 font-heading text-4xl leading-tight text-snow sm:text-5xl">{c.h2}</h2>
-            <p className="mt-3 max-w-xl text-left text-base text-snow/90">{c.lead}</p>
-          </div>
+    <section className={`ev-osio ${className}`}>
+      <div className="ev-sisus">
+        <OsionOtsikko otsikko={c.h2} johdanto={c.lead}>
           <AffiliateCTA partner="hotels" sid="hotels_strip_browse_all" destination="Lapland, Finland" className="lvy-nappi">
             {c.compareCta}
           </AffiliateCTA>
-        </div>
+        </OsionOtsikko>
 
         {/* Vaaleat kuvakortit (18.12.2026): ennen teksti oli kuvan päällä tumman harson alla, ja sivulla oli viisi pinkkiä nappia lisää.
             Kuva on siitä hotellista, johon kortti vie, ja hotellin nimi lukee kortissa. Kaupunkihotelli-kortti on pois, koska sen kohde
