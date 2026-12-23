@@ -61,7 +61,7 @@
  * scripts/app_promo_shots.mjs). Vanha app-screenshot.webp oli englanniksi kaikilla 12 kielellä.
  * Luvut tulevat ../appStats.ts:stä (laskettu appin datamoduuleista), ei käännöksestä.
  */
-import { Fragment, useEffect, useState } from 'react';
+import { Fragment, useEffect, useState, type CSSProperties } from 'react';
 import { useLocation } from 'react-router-dom';
 import { CalendarDays, CloudSun, Car, ChevronRight, Download, MapPin, Mountain, Phone as PhoneIcon, Route, Sun, Ticket, TreePine, Wrench, X, type LucideIcon } from 'lucide-react';
 import APP_STATS from '../appStats';
@@ -120,6 +120,12 @@ function Lauseet({ text }: { text: string }) {
   const raja = /[？、，]$/.test(eka) ? <wbr /> : ' ';
   return <><span className="lvap-s"><Phr text={eka} /></span>{raja}<span className="lvap-s"><Phr text={toka} /></span></>;
 }
+/** Otsikon pisimmän lauseen arvioitu leveys em-yksikköinä: matalassa puhelinkortissa kumpikin lause mahtuu omalle rivilleen. */
+const lauseenLeveys = (title: string, cjk: boolean): number => {
+  const m = LAUSERAJA.exec(title);
+  const pisin = Math.max(...(m ? [m[1], m[2]] : [title]).map((o) => [...plain(o)].length));
+  return Math.round(pisin * (cjk ? 0.95 : 0.47) * 10) / 10;
+};
 const fill = (s: string): string =>
   s.replace('{slopes}', String(APP_STATS.slopes)).replace('{lifts}', String(APP_STATS.lifts)).replace('{resorts}', String(APP_STATS.skiResorts));
 
@@ -278,6 +284,37 @@ const CSS = `
 }
 @container (max-width:899.98px){.blog-sheet .lvap-lead,.nw-sheet .lvap-lead{font-size:16px}}
 .blog-sheet .lvap-note,.nw-sheet .lvap-note{font-size:16px;color:rgba(249,250,251,.85)}
+@container (max-width:559.98px){
+ .lvap-three .lvap-card{padding:0 0 18px}
+ .lvap-three .lvap-in{display:flex;flex-direction:column;gap:0}
+ .lvap-three .lvap-b{order:-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;height:200px;padding:26px 14px 0;overflow:hidden}
+ .lvap-three .lvap-b li:nth-child(2){margin-top:-14px}
+ .lvap-three .lvap-b .lvap-lab,.lvap-three .lvap-b .lvap-line{display:none}
+ .lvap-three .lvap-txt0{padding:14px 20px 0;text-align:left}
+ .lvap-three .lvap-lockup{justify-content:flex-start;flex-wrap:nowrap;column-gap:10px}
+ .lvap-three .lvap-logo{height:19px}
+ .lvap-three .lvap-slogan{font-size:14.5px;white-space:nowrap}
+ .lvap-three .lvap-title{margin-top:10px;font-size:clamp(16px,min(5.95cqi,(100cqi - 40px)/var(--lvap-em,14)),24px);line-height:1.13}
+ .lvap-three .lvap-lead{margin:7px 0 0;max-width:none;text-align:left;font-size:14.5px;line-height:21px;text-wrap:pretty}
+ .lvap-three .lvap-a{padding:12px 20px 0;display:block}
+ .lvap-three .lvap-a .lvap-phone,.lvap-three .lvap-a .lvap-line,.lvap-three .lvap-a .lvap-chev{display:none}
+ .lvap-three .lvap-list{display:grid;grid-template-columns:minmax(0,1fr) max-content minmax(0,1fr);column-gap:5px;border:solid var(--lvap-viiva,rgba(255,255,255,.16));border-width:1px 0}
+ .lvap-three .lvap-list li{border-top:0}
+ .lvap-three .lvap-list li:last-child{border-bottom:0}
+ .lvap-three .lvap-list li+li{border-left:1px solid var(--lvap-viiva,rgba(255,255,255,.16));padding-left:5px}
+ .lvap-three .lvap-list li:nth-child(2){padding-right:6px;text-align:center}
+ .lvap-three .lvap-list li:nth-child(3){text-align:right}
+ .lvap-three .lvap-row{min-height:44px;align-items:center;padding:0}
+ .lvap-three .lvap-a .lvap-lab{font-size:14px;line-height:17px}
+ .lvap-three .lvap-act{padding:14px 20px 0;gap:0}
+ .lvap-three .lvap-cta{min-height:50px;padding:12px 20px}
+ .lvap-three .lvap-note,.lvap-three .lvap-more{display:none}
+}
+@container (max-width:339.98px){
+ .lvap-three .lvap-lockup{column-gap:8px}
+ .lvap-three .lvap-logo{height:16.5px}
+ .lvap-three .lvap-slogan{font-size:14px;letter-spacing:-.01em}
+}
 @media (prefers-reduced-motion:reduce){.lvap-chev,.lvap-cta{transition:none}}
 `;
 
@@ -357,7 +394,7 @@ export function AppPromoHero({ focus, placement = 'hero' }: Props) {
       ));
 
   return (
-    <section className={`lvap not-prose ${one ? 'lvap-one' : 'lvap-three'}${CJK.has(lang) ? ' lvap-cjk' : ''}`} aria-label={plain(title)}>
+    <section className={`lvap not-prose ${one ? 'lvap-one' : 'lvap-three'}${CJK.has(lang) ? ' lvap-cjk' : ''}`} aria-label={plain(title)} style={{ '--lvap-em': lauseenLeveys(title, CJK.has(lang)) } as CSSProperties}>
       <style>{CSS}</style>
       <div className="lvap-card">
         <div aria-hidden className="lvap-glow" />

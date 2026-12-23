@@ -77,7 +77,7 @@ export const COPY: Record<string, Copy> = {
   fi: {
     cta: 'Lataa ilmainen sovellus',
     note: 'Asennus on ilmainen, eikä sovelluskaupan tiliä tarvita.',
-    lead: 'Asennettuna appi toimii myös ilman verkkoa. Paikat, reitit ja hätänumerot ovat tallessa puhelimessa.',
+    lead: 'Asennettuna paikat, reitit ja hätänumerot toimivat myös ilman verkkoa.',
     scan: 'Skannaa ja avaa puhelimessa',
     dismiss: 'Sulje',
     more: 'Katso kaikki appin ominaisuudet',
