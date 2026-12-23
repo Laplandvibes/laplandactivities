@@ -10,7 +10,7 @@ const hinta = (n: number): string => new Intl.NumberFormat('fi', { style: 'curre
 /**
  * Scandinavian Outdoorin mainos verkoston leveän mainoksen rakenteella (Shared/mainokset-kuvina-20261223, tyo/uusi/perhe3.html):
  * kuva on kokonainen ja omassa ruudussaan, ei irti leikattu hahmo liukuvärin päällä (Vesa 23.12.2026). Mainos täyttää sivun palstan.
- * Kuva on tuotteen oma valokuva kaupan syötteestä. Ohjelma on Suomen kaupan, joten mainos näkyy vain suomeksi.
+ * Kuva on oma talvikuvamme, tuotekuvat ovat kaupan syötteestä. Ohjelma on Suomen kaupan, joten mainos näkyy vain suomeksi.
  */
 export default function VarusteMainos({ sid, fetchedAt, items, onCtaClick }: {
   sid: string; fetchedAt: string; items: readonly SoTuote[]; onCtaClick?: (kumppani: string, sid: string, href: string) => void;
@@ -22,8 +22,8 @@ export default function VarusteMainos({ sid, fetchedAt, items, onCtaClick }: {
     <aside className="vm" aria-labelledby="vm-otsikko">
       <div className="vm-kuva">
         <img
-          src="/images/ads/so-devold-kerrasto.webp" srcSet="/images/ads/so-devold-kerrasto-768.webp 768w, /images/ads/so-devold-kerrasto.webp 1280w"
-          sizes="(max-width: 1023px) 100vw, 700px" width={1280} height={768} alt="Musta merinovillainen kerrasto ja vihreä pipo naisen päällä" loading="lazy" decoding="async"
+          src="/images/ads/so-talvimetsa.webp" srcSet="/images/ads/so-talvimetsa-768.webp 768w, /images/ads/so-talvimetsa.webp 1480w"
+          sizes="(max-width: 1023px) 100vw, 700px" width={1480} height={986} alt="Lumisia puita ja oranssi taivas Vuotson eteläpuolella" loading="lazy" decoding="async"
         />
         <span className="vm-merkki">Mainos Scandinavian Outdoor</span>
       </div>

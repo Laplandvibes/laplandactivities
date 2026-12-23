@@ -1,7 +1,7 @@
 /* Leveä mainos: mitat ja tekstikoot ovat verkoston mainosmallista (Shared/mainokset-kuvina-20261223/LUE.md, Leveä). */
 .vm { display: flex; flex-direction: column; overflow: hidden; border-radius: 26px; background: #fff; box-shadow: 0 1px 2px rgb(15 23 42 / .05), 0 20px 40px -18px rgb(0 47 108 / .42); font-family: var(--font-body); color: #0F172A; }
 .vm-kuva { position: relative; flex: none; aspect-ratio: 16 / 10; overflow: hidden; background: #E3ECF6; }
-.vm-kuva > img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; mix-blend-mode: multiply; }
+.vm-kuva > img { width: 100%; height: 100%; object-fit: cover; object-position: 0 62%; }
 .vm-merkki { position: absolute; top: 14px; right: 14px; padding: 4px 10px; border-radius: 8px; background: rgb(255 255 255 / .95); font-size: 14px; font-weight: 650; line-height: 18px; color: #334155; }
 .vm-sisus { display: flex; flex: 1; flex-direction: column; gap: 12px; padding: 18px 20px 20px; }
 .vm h2 { font-family: var(--font-body); font-size: 25px; font-weight: 760; line-height: 1.12; letter-spacing: -.03em; color: #0F172A; text-wrap: balance; }
