@@ -2,6 +2,7 @@ import { ArrowRight } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import type { PartnerSnapshot } from './data/partnerTypes'
 import partnerBrand from './data/partnerBrand'
+import { saatavilla } from './data/loppuneet'
 
 // ─────────────────────────────────────────────────────────────────────────────
 // ProductRail — the reusable version of the Kalevala carousel, for any partner
@@ -181,6 +182,9 @@ export default function ProductRail({
   // A partner with no copy for this locale renders NOTHING rather than falling
   // back to a language the reader does not have — the same rule AdUnit follows.
   if (!c) return null
+  // Kaupasta loppunut ei näy, ja vajaa rivi jää kokonaan pois (sääntö 115).
+  const tuotteet = saatavilla(snapshot.route, snapshot.products)
+  if (!tuotteet.length) return null
 
   const dark = variant === 'dark'
   const brand = partnerBrand[partner.key]
@@ -304,8 +308,12 @@ export default function ProductRail({
             dark ? 'bg-white/[0.04] ring-1 ring-white/10' : 'bg-black/[0.02] ring-1 ring-black/[0.07]'
           }`}
         >
+        {/* Kun kortit mahtuvat ruutuun, ne täyttävät rivin leveyden (li: grow), joten vajaaseen riviin ei jää tyhjää
+            päätyä. Neljä mahtuu aina lg:stä ylöspäin: silloin ei häivytystä eikä vieritysvaraa oikealla. */}
         <ul
-          className="flex snap-x snap-mandatory gap-4 overflow-x-auto py-3 pl-3 pr-10 [scrollbar-width:thin]"
+          className={`flex snap-x snap-mandatory gap-4 overflow-x-auto py-3 pl-3 pr-10 [scrollbar-width:thin] ${
+            tuotteet.length <= 4 ? 'lg:pr-3 lg:![mask-image:none] lg:![-webkit-mask-image:none]' : ''
+          }`}
           style={{
             maskImage:
               'linear-gradient(to right, transparent 0, #000 12px, #000 calc(100% - 40px), transparent 100%)',
@@ -313,7 +321,7 @@ export default function ProductRail({
               'linear-gradient(to right, transparent 0, #000 12px, #000 calc(100% - 40px), transparent 100%)',
           }}
         >
-          {snapshot.products.map((p) => {
+          {tuotteet.map((p) => {
             // The shop's own language for that one locale; the feed's title
             // everywhere else. Both come from the partner, neither is ours.
             const label =
@@ -321,7 +329,7 @@ export default function ProductRail({
             const placement = `${sid}_${p.sku}`
             const href = linkFor(p.url, placement)
             return (
-              <li key={p.sku} className="w-[48vw] max-w-[11rem] shrink-0 snap-start sm:w-[11rem]">
+              <li key={p.sku} className="w-[48vw] max-w-[11rem] shrink-0 snap-start sm:w-auto sm:min-w-0 sm:max-w-none sm:grow sm:basis-[10.5rem]">
                 <a
                   href={href}
                   target="_blank"

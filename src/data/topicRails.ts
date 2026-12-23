@@ -20,6 +20,7 @@ import haltiRail from '../shared/ads/rails/halti';
 import haltiPicks from '../shared/ads/data/haltiPicks';
 import scandinavianoutdoorRail from '../shared/ads/rails/scandinavianoutdoor';
 import scandinavianoutdoorPicks from '../shared/ads/data/scandinavianoutdoorPicks';
+import { RIVI_VAHINTAAN, saatavilla } from '../shared/ads/data/loppuneet';
 
 type Copy = NonNullable<RailPartner['copy']['fi']>;
 
@@ -34,9 +35,10 @@ function withCopy(base: RailPartner, fi: Partial<Copy>, en: Partial<Copy>): Rail
 }
 
 function shelf(snapshot: PartnerSnapshot, keep: (shelf: string, name: string) => boolean): PartnerSnapshot {
-  const products = snapshot.products.filter((p) => keep(p.shelf ?? '', p.name ?? ''));
-  // Alle kolme tuotetta ei ole rivi vaan yksinäinen kortti: näytä silloin koko syöte.
-  return products.length >= 3 ? { ...snapshot, products } : snapshot;
+  // Kaupasta loppuneet pois ennen laskemista. Vajaa rivi jää kokonaan pois (topicRailFor), eikä tilalle näytetä muita tuotteita,
+  // koska otsikko lupaa juuri tämän aiheen varusteita (sääntö 115, Vesa 23.12.2026).
+  const products = saatavilla(snapshot.route, snapshot.products).filter((p) => keep(p.shelf ?? '', p.name ?? ''));
+  return { ...snapshot, products };
 }
 
 export interface TopicRail {
@@ -84,11 +86,11 @@ const RAILS: Record<string, () => TopicRail> = {
       haltiRail,
       {
         headline: 'Revontuliyö on tunteja paikallaan pakkasessa',
-        sub: 'Villakerrasto, untuvaliivi ja lämpimät kengät ratkaisevat, kuinka kauan jaksat odottaa.',
+        sub: 'Merinokerrasto, välitakki ja untuvaliivi ratkaisevat, kuinka kauan jaksat odottaa.',
       },
       {
         headline: 'An aurora night means hours standing still in the cold',
-        sub: 'Wool base layers, a down vest and warm boots decide how long you can wait.',
+        sub: 'Merino base layers, a mid layer and a down vest decide how long you can wait.',
       },
     ),
     snapshot: shelf(haltiPicks, (s) => /alusasut|liivit|midlayers|takit|jalkineet/i.test(s)),
@@ -118,5 +120,6 @@ export function topicRailFor(slug: string, lang: RailLang): TopicRail | null {
   const rail = make();
   // Ei copyä tälle kielelle => ei riviä (kaupat toimittavat vain Suomeen).
   if (!rail.partner.copy[lang]) return null;
+  if (rail.snapshot.products.length < RIVI_VAHINTAAN) return null;
   return rail;
 }

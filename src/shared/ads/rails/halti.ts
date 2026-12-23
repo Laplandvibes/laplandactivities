@@ -19,7 +19,7 @@ const halti: RailPartner = {
       sub: "Kuoritakkeja, teknisiä paitoja ja retkihousuja.",
       from: 'alk.',
       ctaAll: "Katso koko valikoima",
-      note: "Hinnat tarkistettu {date}. Ajantasainen hinta ja koot näkyvät Haltiin sivulla.",
+      note: "Hinnat tarkistettu {date}. Ajantasainen hinta ja koot näkyvät Haltin sivulla.",
     },
     en: {
       eyebrow: "Halti",

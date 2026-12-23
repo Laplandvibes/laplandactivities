@@ -52,7 +52,7 @@ const AVAA_OPAS: Record<Lang, string> = {
 };
 const isolla = (t: string): string => t.charAt(0).toUpperCase() + t.slice(1);
 
-/** Scandinavian Outdoorin talvituotteet, tarkistettu Adtractionin syötteestä 21.12.2026. */
+/** Scandinavian Outdoorin talvituotteet. Hinnat ja saatavuus luettu kaupan sivuilta 23.12.2026. */
 const SCANDINAVIANOUTDOOR_TUOTTEET: readonly SoTuote[] = [
   {
     sku: '7028567100516',
@@ -74,7 +74,7 @@ const SCANDINAVIANOUTDOOR_TUOTTEET: readonly SoTuote[] = [
     sku: '7332540711997',
     title: 'Villalapaset',
     meta: 'Hestra Basic Wool',
-    price: 34.9,
+    price: 44.9,
     url: 'https://scandinavianoutdoor.fi/hestra/vaatteet/kasineet/basic-wool-mitt/?currency=EUR&delivery_country=FI&select-color=white&select-size=6',
     image: '/images/ads/so-villalapaset.jpg',
   },
@@ -246,7 +246,7 @@ export default function Home() {
           <ScandinavianOutdoorKortti
             lang={lang}
             sid="home_activities_gear"
-            fetchedAt="2026-12-21"
+            fetchedAt="2026-12-23"
             items={SCANDINAVIANOUTDOOR_TUOTTEET}
             onCtaClick={(specKey, sid, url) => trackEvent('affiliate_click', { event_category: 'monetisation', event_label: specKey, affiliate_type: `ad_unit:${sid}`, outbound_url: url })}
           />
