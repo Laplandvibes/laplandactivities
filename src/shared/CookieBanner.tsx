@@ -438,7 +438,7 @@ export default function CookieBanner({
           </div>
           <div
             ref={cardRef}
-            data-lv-cookie="card"
+            data-lv-cookie="card" data-lv-cookie-prompt="true"
             className={`lv-cb-card${dismissing ? ' is-leaving' : ''}`}
             style={{ left: activeSpot.left, bottom: activeSpot.bottom, width: FLAG_W, height: FLAG_H }}
             role="dialog"
@@ -461,7 +461,7 @@ export default function CookieBanner({
         </>
       ) : (
         <div
-          data-lv-cookie="sheet"
+          data-lv-cookie="sheet" data-lv-cookie-prompt="true"
           className={`lv-cb-sheet${dismissing ? ' is-leaving' : ''}`}
           role="dialog"
           aria-label={D.ariaLabel}
