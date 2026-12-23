@@ -35,6 +35,11 @@
   .yp .lv-navrivi nav { margin-left: 8px; gap: 7px; }
   .yp .lv-navrivi nav > a:last-child { padding-inline: 12px; }
 }
+/* 1280 px:n ikkuna: rivi meni saksaksi 25,5 px, ranskaksi 2,6 px ja vierityspalkin kanssa suomeksi 7,1 px yli (Sivustovahti 23.12.2026).
+   Linkkiväli 24 -> 14 px ja vasen marginaali 40 -> 24 px. Leveydestä 1360 px ylöspäin kaikki kielet mahtuivat jo. */
+@media (min-width: 1280px) and (max-width: 1359.98px) {
+  .yp .lv-navrivi nav { gap: 14px; margin-left: 24px; }
+}
 @media (max-width: 767.98px) {
   .yp .lv-navrivi .lv-navvasen { padding-right: 18px; margin-right: 8px; }
   .yp .lv-navvasen::before { clip-path: polygon(0 0, 100% 0, calc(100% - 16px) 100%, 0 100%); }
