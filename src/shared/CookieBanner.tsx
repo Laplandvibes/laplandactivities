@@ -239,7 +239,7 @@ const COOKIE_CSS = `
 .lv-cb-mbody{margin:0;font-size:15px;line-height:1.36;color:#0F172A;text-align:left;text-wrap:pretty}
 .lv-cb-mbody a{color:#002F6C;font-weight:700;text-underline-offset:3px}
 .lv-cb-mbuttons{display:flex;gap:8px;margin-top:10px}
-@media (max-height:699.98px),(max-width:379.98px){
+@media (max-height:699.98px),(max-width:639.98px){
 .lv-cb-sheet{padding:9px 12px calc(9px + env(safe-area-inset-bottom));grid-template-columns:74px 1fr;gap:0 10px;border-radius:18px 18px 0 0}
 .lv-cb-mflag{width:74px;min-height:56px}
 .lv-cb-mpole{top:12px;bottom:-9px;width:5px}
