@@ -43,6 +43,8 @@
 .ev-osio.ak-mainos { padding: calc(var(--ev-vali) / 2) 0; }
 .ak-mainos > div { width: min(100% - 2 * var(--ev-reuna), var(--ev-max)); max-width: none; padding-inline: 0; }
 .ev-sovellus .lvap { margin: 0; }
+/* Matala puhelinkortti: tämän sivuston otsikot ovat pidempiä kuin etusivuston, joten kirjainkoko lasketaan väljemmin. Kumpikin lause pysyy omalla rivillään 12 kielellä. */
+@container (max-width: 559.98px) { .ev-sovellus .lvap-three:not(.lvap-cjk) .lvap-title { letter-spacing: -.03em; font-size: clamp(16px, min(5.95cqi, (100cqi - 42px) / (var(--lvap-em, 14) * 1.09)), 24px); } }
 .ak-ukk-linkit { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 10px; }
 .ak-ukk-linkit a { display: inline-flex; align-items: center; min-height: 40px; }
 
