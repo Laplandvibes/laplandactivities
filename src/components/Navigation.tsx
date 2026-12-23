@@ -93,7 +93,7 @@ export default function Navigation() {
     <header className={`yp fixed inset-x-0 top-0 z-50${vieritetty ? ' yp--vieritetty' : ''}`}>
       <div className="lv-navrivi max-w-screen-2xl mx-auto px-4 sm:px-6 xl:px-8 h-16 flex items-center justify-between">
         <div className="lv-navvasen flex items-center gap-3 sm:gap-5 shrink-0">
-          <EcosystemMenu lang={lang} currentDomain="laplandactivities.fi" variant="valko" />
+          <EcosystemMenu lang={lang} currentDomain="laplandactivities.fi" variant="light" />
           <div className="lv-wm-paikka">
             <Link to={to('/')} className="flex items-center min-h-11" aria-label={HOME_LABEL[lang] ?? HOME_LABEL.en}>
               {/* 🔴 lg:text-2xl: 1024 px:ssä koko rivi (sanamerkki + 5 linkkiä + kielivalitsin +

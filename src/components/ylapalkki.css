@@ -61,7 +61,7 @@
 /* Valikon alareunan kielilista avautui vasemman reunan ja ruudun alareunan yli: nyt napin yläpuolelle ja keskelle. */
 .yp-peite [role="listbox"] { top: auto; bottom: 100%; right: auto; left: 50%; width: 240px; margin: 0 0 8px -120px; max-height: min(66vh, 35rem); transform-origin: bottom; }
 
-/* 3. Verkosto-nappi ja vihjekupla. Jaetun osan oma fontti on DM Sans, tällä sivustolla sama kuin muualla. */
+/* 3. Verkosto-nappi. Pinkki vihjekupla tulee yhteisestä osasta sellaisenaan (Vesa 23.12.2026). */
 :root .yp .lv-eco-wrap { font-family: var(--font-body); }
 :root .yp .lv-eco-btn { background: #fff; border-color: #fff; color: #002F6C; -webkit-backdrop-filter: none; backdrop-filter: none; }
 /* Napin teksti sivuston omalla fontilla ja samoilla mitoilla kuin hubissa (src/fontti.css); jaettu osa käyttää kapeaa Bebas Neueta. */
@@ -69,10 +69,6 @@
 :root .yp .lv-eco-btn .lv-eco-lbl { transform: none; }
 :root .yp .lv-eco-btn .lv-eco-grid { color: #DB2777; }
 :root .yp .lv-eco-btn:hover, :root .yp .lv-eco-btn[aria-expanded="true"] { background: #DCE9F7; border-color: #DCE9F7; color: #002F6C; }
-:root .yp .lv-eco-hint-pill { background: #fff; color: #002F6C; box-shadow: 0 10px 24px -10px rgb(0 47 108 / .5), inset 0 0 0 1px #9DB4D2; }
-:root .yp .lv-eco-hint-arrow { background: #fff; box-shadow: inset 1px 1px 0 #9DB4D2; }
-:root .yp .lv-eco-hint-x { color: #002F6C; background: #DCE9F7; }
-:root .yp .lv-eco-hint-x:hover { color: #fff; background: #002F6C; }
 
 /* 4. Verkostovalikko(Vesa 19.12.2026: "verkosto on jotenkin nyt kontrastin puolesta huono, appi ei oikein erotu oikeasta
    alakulmasta"). Kolme selvää kerrosta: sininen pohja, valkoiset laatikot joilla on tummansininen otsikkopalkki, ja sovelluskortti
@@ -82,7 +78,7 @@
 :root .lv-eco-panel .lv-eco-brand:hover, :root .lv-eco-panel .lv-eco-brand.is-current { background: #fff; border-color: #002F6C; }
 :root .lv-eco-panel .lv-eco-brand-txt { gap: 6px; }
 /* Virallinen sanamerkki kirjoitetun tilalle, teksti jää ruudunlukijalle. */
-:root .lv-eco-panel .lv-eco-mark { display: block; width: min(176px, 100%); height: 23px; font-size: 0; background: url(/lv-sanamerkki-sininen.svg) left center / contain no-repeat; }
+:root .lv-eco-panel .lv-eco-mark { display: block; width: min(176px, 100%); height: 23px; font-size: 0; background: url(/lv-logo-vaalea.svg) left center / contain no-repeat; }
 :root .lv-eco-panel .lv-eco-sub { font-size: 14px; font-weight: 500; color: #334155; }
 :root .lv-eco-panel .lv-eco-brand .lv-eco-sep { clip-path: none; }
 :root .lv-eco-panel .lv-eco-brand .lv-eco-sep > span + span { display: none; }
