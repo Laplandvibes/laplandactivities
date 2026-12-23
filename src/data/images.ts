@@ -483,6 +483,7 @@ const FOCAL: Record<string, string> = {
   '/images/activities/winter/snowmobile-saariselka.webp': 'center 43%',
   '/images/activities/winter/snowshoe-forest.webp': 'center 41%',
   '/images/heroes/husky-sled-day.webp': 'center 41%',
+  '/images/heroes/husky-sled-driver.webp': '46% 40%', // hansikas, reen kahva ja koirat näkyvät puhelimessakin
   '/images/heroes/slider-08-ruska-hetta-pallas.webp': 'center 39%',
   '/images/hotels/boutique-hotel-rovaniemi.webp': 'center 41%',
   // 20.9.2026 (Vesa: "alasivujen herot leikattu liian mataliksi ja kuvat ei näy kuten pitää"):

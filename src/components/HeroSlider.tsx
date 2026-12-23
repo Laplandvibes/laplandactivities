@@ -9,17 +9,20 @@ import { useLang } from '../i18n/useLang';
 /**
  * Etusivun yläosan kuva: yksi valokuva kauden mukaan. Vesa 18.12.2026: ensimmäisen kuvan on oltava talvinen ja toiminnallinen, ei
  * kesäinen iglurivi. Kuva ei vaihdu itsestään (SAANNOT.md kohta 51), joten kävijä näkee varmasti sen, mikä on valittu.
- * Kuva on myös jakokortin lähde (harvest_heroes.mjs), joten sen lisenssi ei saa olla CC BY-SA (lv_permanent_rules §34.2).
+ * 🔴 Talvikuva on CC BY-SA (vain pienennetty, rajaus tehdään tyyleissä), joten siitä ei tehdä jakokorttia (lv_permanent_rules §34.2).
+ * Jakokortin talvikuva on yhä slider-10-husky-team, ja se nimetään rekisterin kohtaan og.korttikuva.
  */
 
 interface Slide {
   src: string;
   alt: string;
   fallback: string;
-  /** Kuvan kohdistus isolla näytöllä, jossa kuva alkaa tekstin vierestä ja sen vasen reuna häivytetään. */
+  /** Kuvan kohdistus isolla näytöllä, jossa kuva täyttää koko yläosan. Puhelimen kohdistus on images.ts:n FOCAL-taulussa. */
   iso: string;
-  /** Suurennus oikeasta reunasta, jotta kuvan vasemman reunan puolikas aihe jää pois (huskyvaljakon vasen koira). */
-  suurennus?: number;
+  /** Samat koot myös kevyempinä AVIF-tiedostoina (kuva-768.avif … kuva.avif). */
+  avif?: boolean;
+  /** Kuva on kehystään korkeampi, jolloin sen alareuna jää näkymän alle. */
+  korkeus?: string;
 }
 
 const S = {
@@ -30,10 +33,11 @@ const S = {
   // 26.9.2026: kesän ja talven ENSIMMÄINEN ruutu on sivuston jakokortin lähde (harvest_heroes.mjs
   // ottaa etusivun ensimmäisen kuvan heinä- ja tammikuun kellolla). Kortti on muunnelma, joten sen
   // lähde ei saa olla CC BY-SA (lv_permanent_rules §34.2): kajakki ja Saijan huskyt ovat BY-SA.
-  // Vaellus = Ninara CC BY 2.0, huskyt = Pexels 60050 (paikaton, alt ei väitä paikkaa). Kesä alkaa yhä
-  // aktiviteetilla (Vesa 19.9.). Pexels 2531014 hylättiin: sama kuva on laplandchristmasin herona.
+  // Vaellus = Ninara CC BY 2.0. Kesä alkaa yhä aktiviteetilla (Vesa 19.9.).
   hike:      { src: '/images/heroes/slider-09-hike-saana.webp', alt: 'Hiker descending the Saana fell trail at Kilpisjärvi, Enontekiö, in June', fallback: HERO.snowyForest, iso: '70% 50%' },
-  huskyTeam: { src: '/images/heroes/slider-10-husky-team.webp', alt: 'Four sled huskies in harness running along a snowy forest trail', fallback: HERO.huskyAurora, iso: '100% 40%', suurennus: 1.16 },
+  // 23.12.2026: kuva on otettu rekikoirien ohjaajan paikalta, jotta katsoja tuntee olevansa itse kyydissä. Kuusamo 17.3.2015.
+  // Kohta 25 % pitää koirat irti napeista 1024 px:n näytöllä, leveämmillä kuva täyttää koko leveyden. Alareunan kuudesosa (köysi ja reen nimi) jää pois.
+  driver:    { src: '/images/heroes/husky-sled-driver.webp', alt: 'Husky team pulling a sled across open snow in Kuusamo, seen from the driver’s position', fallback: HERO.huskyAurora, iso: '25% 40%', avif: true, korkeus: '120%' },
 };
 
 // Kuvien altit sivun kielellä (gate:a11y-nimet 24.10.2026); englanti on avain ja oletus.
@@ -77,40 +81,43 @@ const ALT_I18N: Record<string, Record<string, string>> = {
     "ko": "6월 에논테키외 킬피스야르비, 사나 펠 등산로를 내려오는 등산객",
     "zh-CN": "六月，埃农泰基厄基尔皮斯耶尔维，沿萨纳山步道下山的徒步者",
   },
-  "Four sled huskies in harness running along a snowy forest trail": {
-    "fi": "Neljä valjastettua rekikoiraa juoksemassa lumisella metsäpolulla",
-    "sv": "Fyra selade slädhundar som springer längs ett snöigt skogsspår",
-    "de": "Vier angeschirrte Schlittenhunde laufen auf einem verschneiten Waldweg",
-    "es": "Cuatro huskies de trineo con arnés corriendo por un sendero nevado del bosque",
-    "fr": "Quatre chiens de traîneau harnachés courant sur une piste forestière enneigée",
-    "it": "Quattro husky da slitta con imbracatura che corrono su un sentiero innevato nel bosco",
-    "nl": "Vier ingespannen sledehonden rennen over een besneeuwd bospad",
-    "pt-BR": "Quatro huskies de trenó com arreio correndo por uma trilha nevada na floresta",
-    "ja": "雪の森の道を走る、ハーネスを付けた4頭のそり犬",
-    "ko": "눈 덮인 숲길을 달리는 하네스를 찬 썰매견 네 마리",
-    "zh-CN": "四只套着挽具的雪橇犬在雪林小道上奔跑",
+  "Husky team pulling a sled across open snow in Kuusamo, seen from the driver’s position": {
+    "fi": "Huskyvaljakko vetää rekeä lumiaukealla Kuusamossa, kuva reen ohjaajan paikalta",
+    "sv": "Huskyspann drar en släde över en snöslätt i Kuusamo, sett från förarens plats",
+    "de": "Husky-Gespann zieht einen Schlitten über eine verschneite Ebene in Kuusamo, aus der Fahrerperspektive",
+    "es": "Huskies tirando de un trineo por una llanura nevada en Kuusamo, vistos desde el puesto del conductor",
+    "fr": "Attelage de huskys tirant un traîneau sur une plaine enneigée à Kuusamo, vu depuis la place du musher",
+    "it": "Husky che trainano una slitta su una distesa innevata a Kuusamo, visti dal posto di guida",
+    "nl": "Husky’s trekken een slee over een besneeuwde vlakte in Kuusamo, gezien vanaf de plek van de bestuurder",
+    "pt-BR": "Huskies puxando um trenó por um campo de neve em Kuusamo, vistos do lugar de quem conduz",
+    "ja": "クーサモの雪原を走るハスキーの犬ぞり、操縦する人の目線から見た眺め",
+    "ko": "쿠사모의 눈밭을 달리는 허스키 썰매, 썰매를 모는 사람의 시점에서 본 모습",
+    "zh-CN": "库萨莫雪原上的哈士奇雪橇队，驾驶者视角",
   },
 };
 
-const KUVA: Record<ReturnType<typeof currentSeason>, Slide> = { winter: S.huskyTeam, spring: S.ruka, summer: S.hike, autumn: S.ruska };
+const KUVA: Record<ReturnType<typeof currentSeason>, Slide> = { winter: S.driver, spring: S.ruka, summer: S.hike, autumn: S.ruska };
 
 export default function HeroSlider() {
   const lang = useLang();
   const s = KUVA[currentSeason()];
+  // Koko = ikkunan leveys. Sama arvo on index.html:n LV-HERO-PRELOAD-lohkossa, muuten puhelin lataisi kuvan kahteen kertaan.
+  const koot = respImg(s.src, 'hero');
   return (
     <>
-      {/* 'band': puhelimen kaista on lähes neliö, joten 16:9-kuva piirtyy ~1,6 × ikkunan levyisenä (sama kuin alasivujen herot 17.10.). */}
-      <SmartImage
-        src={s.src}
-        {...respImg(s.src, 'band')}
-        fallback={s.fallback}
-        alt={ALT_I18N[s.alt]?.[lang] ?? s.alt}
-        loading="eager"
-        decoding="async"
-        fetchPriority="high"
-        style={{ '--kohta': focalFor(s.src), '--kohta-iso': s.iso, '--suurennus': s.suurennus ?? 1 } as CSSProperties}
-        className="absolute inset-0 h-full w-full object-cover [object-position:var(--kohta)] lg:origin-right lg:[object-position:var(--kohta-iso)] lg:[transform:scale(var(--suurennus))]"
-      />
+      <picture>
+        {s.avif && koot.srcSet && <source type="image/avif" srcSet={koot.srcSet.replace(/\.webp/g, '.avif')} sizes={koot.sizes} />}
+        <SmartImage
+          src={s.src}
+          {...koot}
+          fallback={s.fallback}
+          alt={ALT_I18N[s.alt]?.[lang] ?? s.alt}
+          loading="eager"
+          decoding="async"
+          fetchPriority="high"
+          style={{ '--kohta': focalFor(s.src), '--kohta-iso': s.iso, '--korkeus': s.korkeus ?? '100%' } as CSSProperties}
+        />
+      </picture>
       <PhotoCredit src={s.src} />
     </>
   );

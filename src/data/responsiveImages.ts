@@ -8,7 +8,7 @@
 // esimerkiksi kumppanin hero on 1600 px. Väärä leveysluku srcset-rivillä saisi
 // selaimen valitsemaan liian pienen tiedoston ja kuva näyttäisi sumealta.
 //
-// Kuvia joilla kopiot: 149
+// Kuvia joilla kopiot: 150
 export const RESPONSIVE_WIDTHS: Record<string, { full: number; small: number[] }> = {
   "/images/activities/adventure/ice-climbing.webp": { full: 1600, small: [768, 1280] },
   "/images/activities/adventure/kevo-river-frost.webp": { full: 1920, small: [768, 1280] },
@@ -115,6 +115,7 @@ export const RESPONSIVE_WIDTHS: Record<string, { full: number; small: number[] }
   "/images/cars/winter-suv.webp": { full: 1200, small: [768] },
   "/images/categories/summer.webp": { full: 1920, small: [768, 1280] },
   "/images/heroes/husky-sled-day.webp": { full: 1920, small: [768, 1280] },
+  "/images/heroes/husky-sled-driver.webp": { full: 2560, small: [768, 1280, 1920] },
   "/images/heroes/inari-autumn-lake.webp": { full: 1920, small: [768, 1280] },
   "/images/heroes/inari-summer-lake.webp": { full: 1920, small: [768, 1280] },
   "/images/heroes/inari-winter-lake.webp": { full: 1920, small: [768, 1280] },

@@ -44,17 +44,21 @@
         try {
           if (!/^\/((fi|de|ja|es|br|cn|kr|fr|it|nl|sv)\/?)?$/.test(location.pathname || '/')) return;
           var m = new Date().getMonth() + 1;
+          var talvi = m <= 4 || m >= 11;
           var src = m >= 6 && m <= 8 ? '/images/heroes/slider-09-hike-saana.webp'
             : m >= 9 && m <= 10 ? '/images/heroes/slider-08-ruska-hetta-pallas.webp'
             : m === 5 ? '/images/heroes/slider-03-summer-hike.webp'
-            : '/images/heroes/slider-10-husky-team.webp';
+            : '/images/heroes/husky-sled-driver.webp';
           var puhdas = src.replace(/[?#].*$/, '');
           var q = src.slice(puhdas.length);
-          var set = [768, 1280].map(function (w) {
-            return puhdas.replace(/\.webp$/, '-' + w + '.webp') + q + ' ' + w + 'w';
-          }).concat(src + ' 1920w').join(', ');
+          var paate = talvi ? '.avif' : '.webp'; // talvikuva on myos AVIF-muodossa (HeroSlider.tsx avif)
+          if (talvi) src = puhdas.replace(/\.webp$/, paate) + q;
+          var set = (talvi ? [768, 1280, 1920] : [768, 1280]).map(function (w) {
+            return puhdas.replace(/\.webp$/, '-' + w + paate) + q + ' ' + w + 'w';
+          }).concat(src + (talvi ? ' 2560w' : ' 1920w')).join(', ');
           var l = document.createElement('link');
           l.rel = 'preload'; l.as = 'image';
+          if (talvi) l.type = 'image/avif';
           l.setAttribute('imagesrcset', set);
           l.setAttribute('imagesizes', '100vw');
           l.setAttribute('fetchpriority', 'high');

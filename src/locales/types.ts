@@ -25,6 +25,8 @@ export type SectionCopy = {
   };
   hero: {
     h1: string;
+    /** Pääotsikon alla talvella, kun kuva on otettu rekikoirien ohjaajan paikalta. */
+    sledLine: string;
     eyebrow: string;
     eyebrowWinter: string;
     lead: string;
