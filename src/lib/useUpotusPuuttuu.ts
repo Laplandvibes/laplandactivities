@@ -1,12 +1,11 @@
 import { useEffect, useState, type RefObject } from 'react';
 
-const lupa = (): boolean => {
-  try { return localStorage.getItem('laplandactivities_cookie_consent') === 'accepted'; } catch { return false; }
-};
+/** Markkinointilupa (src/shared/evasteet/lupa.ts). Kävijä voi antaa sen myös erikseen asetusten kytkimestä. */
+const lupa = (): boolean => window.lvLupa?.salli('marketing') ?? false;
 
 /**
- * Näytetäänkö GetYourGuide-upotuksen tilalla oma sisältö? Upotus latautuu vasta, kun lukija on hyväksynyt evästeet (index.html
- * lvLoadGyg), joten ilman lupaa oma sisältö on heti paikallaan eikä kohta ole hetkeäkään tyhjä (SAANNOT.md kohta 47). Luvan
+ * Näytetäänkö GetYourGuide-upotuksen tilalla oma sisältö? Upotus latautuu vasta, kun lukija on sallinut markkinoinnin evästeet,
+ * joten ilman lupaa oma sisältö on heti paikallaan eikä kohta ole hetkeäkään tyhjä (SAANNOT.md kohta 47). Luvan
  * jälkeen upotusta odotetaan: jos mainosesto pysäyttää sen, oma sisältö tulee 2,5 sekunnin päästä ja väistyy, jos upotus ehtii.
  */
 export function useUpotusPuuttuu(ref: RefObject<HTMLElement | null>, avain: string): boolean {

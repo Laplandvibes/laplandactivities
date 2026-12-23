@@ -4,7 +4,8 @@ import Navigation from './components/Navigation';
 import ScrollToTop from './components/ScrollToTop';
 import NewsletterPopup from './components/NewsletterPopup';
 import SharedFooter from './components/Footer';
-import SharedCookieBanner from './shared/CookieBanner';
+import Evastelippu from './shared/evasteet/Evastelippu';
+import { EVASTEET } from './evasteasetukset';
 const Home = lazy(() => import('./pages/Home'))
 const DestinationsIndex = lazy(() => import('./pages/DestinationsIndex'))
 const DestinationPage = lazy(() => import('./pages/DestinationPage'))
@@ -108,7 +109,6 @@ function CopyGate({ children }: { children: ReactNode }) {
 }
 
 export default function App() {
-  const lang = useLang();
   return (
     <div className="min-h-screen bg-[#E4EDF8] text-snow overflow-x-clip">
       <ScrollToTop />
@@ -306,7 +306,7 @@ export default function App() {
       </MainOrDiv>
       <SharedFooter pillarLinks={pillarLinks} photoCredits={<PagePhotoCredits embedded />} />
       </CopyGate>
-      <SharedCookieBanner consentKey="laplandactivities_cookie_consent" lang={lang} />
+      <Evastelippu asetukset={EVASTEET} />
       {/* Not on the booking page: a pop-up over Bókun's calendar or checkout would be in the traveller's way. */}
       <ConsumerNudges />
     </div>
