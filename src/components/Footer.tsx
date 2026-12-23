@@ -1,6 +1,8 @@
 import type { ComponentProps } from 'react';
 import SharedFooter from '../shared/Footer';
 import JobNetworkBanner from '../shared/JobNetworkBanner';
+import { useLang } from '../i18n/useLang';
+import { ALAOSA_TEKSTIT } from './alaosaTekstit';
 
 /**
  * Maksetun Network-tason ilmoituskortti tämän sivuston footerin yläpuolella
@@ -23,7 +25,7 @@ export default function FooterWithNetworkJobs(props: ComponentProps<typeof Share
       <JobNetworkBanner siteId="laplandactivities" />
       {/* relative: the footer's own 48 px fade is drawn over the band before it, not over the light page (Newsletter.tsx reaches under it). */}
       <div className="relative">
-        <SharedFooter {...props} />
+        <SharedFooter dict={ALAOSA_TEKSTIT[useLang()]} {...props} />
       </div>
     </>
   );

@@ -970,7 +970,7 @@ const LVF_TYYLI = `
 .lvf-sini :is(a,button):focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:6px}
 .lvf-val :is(a,button):focus-visible{outline:3px solid #DB2777;outline-offset:3px;border-radius:6px}
 .lvf-yla{padding-top:14px;padding-bottom:20px}
-.lvf-logo{display:block;width:250px;max-width:100%;height:auto}
+.lvf-logo{display:block;width:300px;max-width:100%;height:auto}
 .lvf-esittely{margin-top:14px!important;max-width:34ch;font-size:17px;line-height:1.45;color:#E3ECF8;text-wrap:pretty}
 .lvf .lvf-app{display:inline-flex;align-items:center;justify-content:center;min-height:50px;margin-top:18px;padding:8px 24px;border-radius:999px;background:#DB2777;color:#fff;font-weight:700;transition:background .15s}
 .lvf .lvf-app:hover{background:#BE185D}
@@ -992,6 +992,7 @@ const LVF_TYYLI = `
 .lvf-palsta a{display:flex;align-items:center;min-height:44px;font-size:16px;line-height:1.35;color:#E3ECF8}
 .lvf-palsta a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
 @media (max-width:767.98px){.lvf-palsta ul[data-auki=false]{display:none}}
+@media (max-width:767.98px){.lvf-merkki{display:grid;justify-items:center;text-align:center}.lvf-esittely{text-wrap:balance}.lvf-some{justify-content:center}}
 .lvf-val{background:#fff}
 .lvf-ala{padding-top:36px;padding-bottom:26px}
 .lvf-kortit{display:grid;gap:10px}
@@ -1064,6 +1065,7 @@ const LVF_TYYLI = `
 .lvf-some{margin-top:22px}
 .lvf-palstat{margin-top:0}
 }
+@media (min-width:768px) and (max-width:1279.98px){.lvf-pieni{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){.lvf *,.lvf *::before,.lvf *::after{transition:none!important}}
 `;
 
@@ -1601,7 +1603,7 @@ export default function SharedFooter({ pillarLinks = defaultPillarLinks, onPilla
         </svg>
         <div className="lvf-w lvf-yla">
           <div className="lvf-merkki">
-            <img className="lvf-logo" src="/brand/laplandvibes-tummalle.svg" alt="LaplandVibes" width={1179} height={142} loading="lazy" decoding="async" />
+            <img className="lvf-logo" src="/lv-footer-iso.webp" alt="#LaplandVibes" width={900} height={120} loading="lazy" decoding="async" />
             <p className="lvf-esittely">{d.tagline}</p>
             {/* App CTA: the network's only owned channel into the mobile app, and the footer's only pink button. */}
             <a className="lvf-app" href="https://app.laplandvibes.com" target="_blank" rel="noopener" data-umami-event="app_cta" data-umami-event-surface="footer">
