@@ -7,6 +7,7 @@ import { ArrowUpRight } from 'lucide-react';
 import { useLang, type Lang } from '../i18n/useLang';
 import AffiliateCTA from './AffiliateCTA';
 import { Erotinrivi, erotinOsat } from '../shared/Erotin';
+import { OsionOtsikko } from './osat/osat';
 import { useUpotusPuuttuu } from '../lib/useUpotusPuuttuu';
 
 const GYG_PARTNER_ID = 'VRMKD7N';
@@ -50,76 +51,64 @@ const GYG_LOCALE: Record<Lang, string> = {
   'pt-BR': 'pt-BR', 'zh-CN': 'zh-CN', ko: 'ko-KR', fr: 'fr-FR', it: 'it-IT', nl: 'nl-NL', sv: 'sv-SE',
 };
 
-const DEFAULTS: Record<Lang, { title: string; eyebrow: string; subtitle: string; pricesNote: string }> = {
+const DEFAULTS: Record<Lang, { title: string; subtitle: string; pricesNote: string }> = {
   en: {
     title: 'Book Hand-Picked Tours',
-    eyebrow: 'Powered by GetYourGuide',
     subtitle: 'Free cancellation up to 24h on most tours · Instant confirmation',
     pricesNote: 'Prices & availability change daily. Book ahead for peak season.',
   },
   fi: {
     title: 'Varaa käsin valittuja kierroksia',
-    eyebrow: 'GetYourGuiden tarjoama',
     subtitle: 'Useimmissa tuotteissa ilmainen peruutus 24 h asti · Vahvistus heti',
     pricesNote: 'Hinnat ja saatavuus muuttuvat päivittäin. Varaa ajoissa ennen sesonkihuippua.',
   },
   de: {
     title: 'Handverlesene Touren buchen',
-    eyebrow: 'Powered by GetYourGuide',
     subtitle: 'Bei den meisten Touren bis zu 24h kostenlose Stornierung · Sofortige Bestätigung',
     pricesNote: 'Preise & Verfügbarkeit ändern sich täglich. Buchen Sie früh für die Hauptsaison.',
   },
   ja: {
     title: '厳選ツアーを予約',
-    eyebrow: '提供：GetYourGuide',
     subtitle: 'ほとんどのツアーで24時間前まで無料キャンセル · 即時確定',
     pricesNote: '料金と空き状況は毎日変動します。ピークシーズンはお早めにご予約ください。',
   },
   es: {
     title: 'Reserve tours seleccionados',
-    eyebrow: 'Powered by GetYourGuide',
     subtitle: 'En la mayoría de tours, cancelación gratuita hasta 24 h · Confirmación inmediata',
     pricesNote: 'Precios y disponibilidad cambian a diario. Reserve con antelación en temporada alta.',
   },
   'pt-BR': {
     title: 'Reserve tours selecionados',
-    eyebrow: 'Por GetYourGuide',
     subtitle: 'Cancelamento grátis até 24h na maioria dos tours · Confirmação imediata',
     pricesNote: 'Preços e disponibilidade mudam diariamente. Reserve antes na alta temporada.',
   },
   'zh-CN': {
     title: '预订精选行程',
-    eyebrow: '由 GetYourGuide 提供',
     subtitle: '大多数行程在24小时前可免费取消 · 即时确认',
     pricesNote: '价格与可订情况每日变化。旺季请提前预订。',
   },
   ko: {
     title: '엄선한 투어 예약',
-    eyebrow: 'GetYourGuide 제공',
     subtitle: '대부분의 투어는 24시간 전까지 무료 취소 · 즉시 확정',
     pricesNote: '가격과 가능 여부는 매일 변동됩니다. 성수기에는 미리 예약하세요.',
   },
   fr: {
     title: 'Réservez des tours sélectionnés',
-    eyebrow: 'Propulsé par GetYourGuide',
     subtitle: "Annulation gratuite jusqu'à 24 h sur la plupart des tours · Confirmation immédiate",
     pricesNote: "Prix et disponibilité changent chaque jour. Réservez à l'avance pour la haute saison.",
   },
   it: {
     title: 'Prenoti tour selezionati',
-    eyebrow: 'Powered by GetYourGuide',
     subtitle: 'Cancellazione gratuita fino a 24 h sulla maggior parte dei tour · Conferma immediata',
     pricesNote: "Prezzi e disponibilità cambiano ogni giorno. Prenoti in anticipo per l'alta stagione.",
   },
   nl: {
     title: 'Boek zorgvuldig gekozen tours',
-    eyebrow: 'Mogelijk gemaakt door GetYourGuide',
     subtitle: 'Gratis annulering tot 24 u op de meeste tours · Directe bevestiging',
     pricesNote: 'Prijzen en beschikbaarheid wijzigen dagelijks. Boek vooraf voor het hoogseizoen.',
   },
   sv: {
     title: 'Boka handplockade turer',
-    eyebrow: 'Drivs av GetYourGuide',
     subtitle: 'Gratis avbokning upp till 24 timmar på de flesta turer · Bekräftelse direkt',
     pricesNote: 'Priser och tillgänglighet ändras dagligen. Boka i god tid inför högsäsong.',
   },
@@ -138,8 +127,6 @@ interface Props {
   numberOfItems?: number;
   /** Section heading. */
   title?: string;
-  /** Section eyebrow. */
-  eyebrow?: string;
   /** Optional sub-line under the heading. */
   subtitle?: string;
   /**
@@ -155,14 +142,12 @@ export default function GetYourGuideWidget({
   locationId,
   numberOfItems = 3,
   title,
-  eyebrow,
   subtitle,
   fallbackPath = 'lappi-suomi-l2652',
 }: Props) {
   const lang = useLang();
   const d = DEFAULTS[lang];
   const resolvedTitle = title ?? d.title;
-  const resolvedEyebrow = eyebrow ?? d.eyebrow;
   const resolvedSubtitle = subtitle ?? d.subtitle;
   const boxRef = useRef<HTMLDivElement>(null);
   const blocked = useUpotusPuuttuu(boxRef, `${lang}-${locationId}`);
@@ -171,18 +156,11 @@ export default function GetYourGuideWidget({
   const widgetType = 'activities';
 
   return (
-    <section className="py-14 sm:py-20 px-4 sm:px-6 bg-deep-night border-t border-white/5">
-      <div className="max-w-5xl mx-auto">
-        <div className="text-center mb-8 sm:mb-10">
-          <p className="text-vibe-pink text-xs sm:text-sm font-semibold tracking-[0.2em] uppercase mb-3">
-            {resolvedEyebrow}
-          </p>
-          <h2 className="font-heading text-3xl sm:text-4xl text-snow tracking-wide mb-2 leading-tight">
-            {resolvedTitle}
-          </h2>
-          {/* Ilman upotusta alla oleva laatikko kertoo saman asian, joten riviä ei toisteta (SAANNOT.md kohta 19). */}
-          {!blocked && <Erotinrivi className="text-snow/70 text-sm max-sm:text-left sm:justify-center" osat={erotinOsat(resolvedSubtitle)} />}
-        </div>
+    <section className="ev-osio">
+      <div className="ev-sisus">
+        <OsionOtsikko otsikko={resolvedTitle} johdanto={blocked ? undefined : d.pricesNote} />
+        {/* Ilman upotusta alla oleva laatikko kertoo saman asian, joten riviä ei toisteta (SAANNOT.md kohta 19). */}
+        {!blocked && <Erotinrivi className="-mt-4 mb-6 text-[15px]" osat={erotinOsat(resolvedSubtitle)} />}
 
         <div
           ref={boxRef}
@@ -199,25 +177,19 @@ export default function GetYourGuideWidget({
         />
 
         {blocked && (
-          <div className="flex flex-col items-start text-left sm:items-center sm:text-center rounded-2xl border border-white/10 bg-white/[0.03] px-6 py-8">
-            <p className="text-snow/80 text-sm leading-relaxed max-w-md mb-5">
-              {FALLBACK_LEAD[lang] ?? FALLBACK_LEAD.en}
-            </p>
+          <div className="ak-gyg">
+            <p>{FALLBACK_LEAD[lang] ?? FALLBACK_LEAD.en} {d.pricesNote}</p>
             <AffiliateCTA
               partner="activities"
               sid={`${cmpTag.replace(/[^a-z0-9_]/gi, '_')}_fallback`}
               destination={fallbackPath}
-              className="inline-flex items-center gap-2 bg-[#DB2777] hover:bg-[#BE185D] text-white font-bold px-6 py-3 rounded-full text-sm transition-colors"
+              className="lvy-nappi shrink-0"
             >
               {BROWSE_CTA[lang] ?? BROWSE_CTA.en}
               <ArrowUpRight className="w-4 h-4" strokeWidth={2.4} />
             </AffiliateCTA>
           </div>
         )}
-
-        <p className="text-center mt-6 text-[0.875rem] text-snow/75">
-          {d.pricesNote}
-        </p>
       </div>
     </section>
   );

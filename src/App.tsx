@@ -68,7 +68,7 @@ const pillarLinks = [
 function MainOrDiv({ children }: { children?: ReactNode }) {
   const { pathname } = useLocation();
   const Tag = /(^|\/)terms\/?$/.test(pathname) ? 'div' : 'main';
-  return <Tag className="lv-light bg-deep-night">{children}</Tag>;
+  return <Tag data-sivu className="lv-light bg-deep-night">{children}</Tag>;
 }
 
 function RouteTracker() {

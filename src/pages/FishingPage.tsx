@@ -4,10 +4,11 @@ import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import {
   Fish, Waves, Snowflake, ShieldCheck, AlertTriangle, MapPin, Car,
-  Backpack, CalendarDays, HelpCircle, ExternalLink, ScrollText, Anchor,
+  Backpack, CalendarDays, ExternalLink, ScrollText, Anchor,
   Ruler,
 } from 'lucide-react';
 import SplitHero from '../components/SplitHero';
+import { Kysymykset } from '../components/osat/osat';
 import PageBreadcrumb from '../components/PageBreadcrumb';
 import AffiliateCTA from '../components/AffiliateCTA';
 import { useLang, useLocalePath } from '../i18n/useLang';
@@ -140,7 +141,6 @@ function Clamp({ text, more, lang, className = '', onPaper = false }: { text: st
 }
 
 const EYEBROW = 'text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase';
-const CARD = 'rounded-2xl border border-white/10 bg-white/[0.04]';
 const H2 = 'font-heading text-3xl sm:text-4xl text-snow tracking-wide';
 // Kerros tumman sivun päällä: vaalea paperiarkki (sama #F3F6FA kuin valitse-tapasi-laatat ja
 // appin .sheet). Pinkki pieni teksti paperilla on #BE185D (6,1:1), ei #EC4899 (3,3:1).
@@ -713,22 +713,9 @@ export default function FishingPage() {
 
         {/* FAQ */}
         <section className="py-14 sm:py-18 border-t border-white/5">
-          <div className="max-w-3xl mx-auto px-4 sm:px-6">
-            <div className="flex items-center justify-center lg:justify-start gap-2.5 mb-6 max-sm:flex-col max-sm:gap-2">
-              <HelpCircle className="shrink-0 w-6 h-6 text-vibe-pink" aria-hidden="true" />
-              <h2 className={`${H2} text-center lg:text-left`}>{c.faq.title}</h2>
-            </div>
-            <div className="space-y-3">
-              {c.faq.items.map((it, i) => (
-                <details key={i} className={`${CARD} group`}>
-                  <summary className="cursor-pointer list-none px-5 py-4 flex items-center justify-between gap-3 text-snow font-semibold text-base">
-                    <span>{it.q}</span>
-                    <span className="text-vibe-pink text-xl leading-none group-open:rotate-45 transition-transform" aria-hidden="true">+</span>
-                  </summary>
-                  <p className="px-5 pb-4 text-snow/72 text-sm leading-relaxed">{it.a}</p>
-                </details>
-              ))}
-            </div>
+          <div className="max-w-screen-2xl mx-auto px-4 sm:px-6 xl:px-8">
+            <h2 className={`${H2} mb-6`}>{c.faq.title}</h2>
+            <Kysymykset items={c.faq.items} />
           </div>
         </section>
 

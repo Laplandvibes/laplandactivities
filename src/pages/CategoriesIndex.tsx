@@ -8,6 +8,7 @@ import GetYourGuideWidget from '../components/GetYourGuideWidget';
 import BookingCTA from '../components/BookingCTA';
 import PageBreadcrumb from '../components/PageBreadcrumb';
 import HakemistoKortti from '../components/HakemistoKortti';
+import { OpasKortti, SivunOtsikko } from '../components/osat/osat';
 import { useLang, useLocalePath } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
 import { localizeCategory } from '../locales/data';
@@ -34,11 +35,7 @@ export default function CategoriesIndex() {
       <main className="pt-16 pb-12 bg-deep-night min-h-screen">
         <PageBreadcrumb />
         <section className="px-4 sm:px-6 xl:px-8 max-w-screen-2xl mx-auto pt-8">
-          <div className="text-center mb-10 sm:mb-14">
-            <span className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase">{c.kicker}</span>
-            <h1 className="font-heading text-5xl sm:text-7xl xl:text-8xl text-snow mt-2 tracking-wide">{tavuta(c.h1, lang)}</h1>
-            <p className="text-snow/65 mt-4 max-w-2xl xl:max-w-4xl mx-auto text-lg xl:text-xl max-sm:text-left">{c.lead}</p>
-          </div>
+          <SivunOtsikko otsikko={tavuta(c.h1, lang)} johdanto={c.lead} />
 
           <HakemistoKortti
             vaaka heti className="mb-6" koko="hero"
@@ -58,18 +55,11 @@ export default function CategoriesIndex() {
 
           {/* Editorial lead — src/data/guides.<lang>.ts, same record the prerenderer
               harvests via routes.json, so crawler and reader see one text. */}
-          {guide && (
-            <section className="mt-12 sm:mt-16 mb-10 sm:mb-14 lv-surface rounded-3xl p-6 sm:p-8 max-w-4xl mx-auto">
-              <h2 className="font-heading text-3xl sm:text-4xl lv-head tracking-wide mb-4">{guide.leadTitle}</h2>
-              <p className="text-snow/80 text-sm sm:text-base leading-relaxed mb-4">{guide.lead}</p>
-              <p className="text-snow/80 text-sm sm:text-base leading-relaxed">{guide.note}</p>
-            </section>
-          )}
-
+          {guide && <OpasKortti className="mt-6" otsikko={guide.leadTitle} kappaleet={[guide.lead, guide.note]} />}
         </section>
       </main>
 
-      <GetYourGuideWidget locationId="2652" cmpTag="laplandactivities-categories-auto" title={c.gygTitle} eyebrow={c.gygEyebrow} />
+      <GetYourGuideWidget locationId="2652" cmpTag="laplandactivities-categories-auto" title={c.gygTitle} />
       <BookingCTA sidTag="categories_index" />
     </>
   );

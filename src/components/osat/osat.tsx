@@ -24,6 +24,26 @@ export function OsionOtsikko({ id, otsikko, johdanto, children }: { id?: string;
   );
 }
 
+/** Hakemistosivun pääotsikko: sama rakenne kuin osion otsikolla, samasta vasemmasta reunasta kuin alla olevat kortit. */
+export function SivunOtsikko({ otsikko, johdanto }: { otsikko: ReactNode; johdanto: string }) {
+  return (
+    <header className="ak-sivuots">
+      <h1>{otsikko}</h1>
+      <p>{sidoLuvut(johdanto)}</p>
+    </header>
+  );
+}
+
+/** Opasteksti koko palstan levyisessä kortissa: isolla näytöllä kappaleet vierekkäin, joten rivit eivät veny. */
+export function OpasKortti({ otsikko, kappaleet, className = '' }: { otsikko: string; kappaleet: readonly string[]; className?: string }) {
+  return (
+    <section className={`ak-opas ${className}`}>
+      <h2>{sido(otsikko)}</h2>
+      <div>{kappaleet.map((k) => <p key={k.slice(0, 40)}>{sidoLuvut(k)}</p>)}</div>
+    </section>
+  );
+}
+
 /** Usein kysytyt: kaksi palstaa. Parittomassa määrässä ensimmäinen on koko leveä ja valmiiksi auki, joten viimeinen rivi on täysi. */
 export function Kysymykset({ items }: { items: readonly { q: string; a: ReactNode }[] }) {
   const pariton = items.length % 2 === 1;

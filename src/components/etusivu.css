@@ -43,3 +43,33 @@
 .ev-sovellus .lvap { margin: 0; }
 .ak-ukk-linkit { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 10px; }
 .ak-ukk-linkit a { display: inline-flex; align-items: center; min-height: 40px; }
+
+/* ── Muut sivut samaan palstaan ── */
+/* Alaosan aalto nousee edellisen osion päälle, joten viimeinen osio saa sille tilan. Etusivulla sen hoitaa uutiskirjeen osio. */
+[data-sivu]:not(:has(.ak-etusivu)) { padding-bottom: clamp(32px, 5vw, 80px); }
+
+.ak-sivuots { margin-bottom: 28px; }
+.ak-sivuots h1 { margin: 0; font-size: clamp(38px, 10.4vw, 48px); font-weight: 800; line-height: 1.04; letter-spacing: -.035em; color: #0F172A; text-wrap: balance; }
+.ak-sivuots h1::after { content: ""; display: block; width: 56px; height: 4px; margin-top: 14px; border-radius: 4px; background: var(--ev-pinkki); }
+.ak-sivuots p { margin: 16px 0 0; max-width: 62ch; font-size: 18px; line-height: 1.5; color: #0F172A; text-wrap: pretty; }
+@media (min-width: 1024px) { .ak-sivuots { margin-bottom: 36px; } .ak-sivuots h1 { font-size: clamp(60px, 5vw, 76px); } .ak-sivuots p { font-size: 20px; } }
+
+.ak-opas { padding: 24px 20px; border: 1px solid var(--ev-reunaviiva); border-radius: 22px; background: #fff; box-shadow: var(--ev-varjo); color: #0F172A; }
+.ak-opas h2 { margin: 0; font-size: clamp(25px, 6.6vw, 30px); font-weight: 800; line-height: 1.12; letter-spacing: -.028em; text-wrap: balance; }
+.ak-opas > div { display: grid; gap: 14px; margin-top: 14px; font-size: 17px; line-height: 1.6; }
+.ak-opas p { margin: 0; text-wrap: pretty; }
+@media (min-width: 1024px) { .ak-opas { padding: 34px 38px; } .ak-opas h2 { font-size: 34px; } .ak-opas > div { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; margin-top: 18px; } }
+
+.ak-gyg { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; padding: 24px 20px; border: 1px solid var(--ev-reunaviiva); border-radius: 22px; background: #fff; box-shadow: var(--ev-varjo); }
+.ak-gyg p { margin: 0; max-width: 62ch; font-size: 17px; line-height: 1.55; color: #0F172A; text-wrap: pretty; }
+@media (min-width: 768px) { .ak-gyg { flex-direction: row; align-items: center; justify-content: space-between; gap: 32px; padding: 28px 38px; } .ak-gyg p { font-size: 18px; } }
+
+/* Kumppanin kortti: kuva matalampi ja teksti isompi, jolloin tekstipuoli ei jää tyhjäksi. */
+@media (min-width: 1024px) {
+  .ak-mainos [data-partner-slot="card"] > a > div { height: 380px !important; min-height: 0 !important; }
+  .ak-mainos [data-partner-slot="card"] > div { padding: 32px 48px; gap: 24px; }
+  .ak-mainos [data-partner-slot="card"] > div > p { max-width: 46ch; font-size: 20px; line-height: 1.5; text-wrap: pretty; }
+}
+
+/* Alaosan lakilinkit japaniksi, kiinaksi ja koreaksi: pitkä linkki saa taittua, muuten se jatkui kapealla puhelimella ruudun yli. */
+@media (max-width: 767.98px) { .lvf .lvf-laki { grid-template-columns: repeat(2, minmax(0, 1fr)); } .lvf .lvf-laki :is(a, button):lang(ja), .lvf .lvf-laki :is(a, button):lang(zh), .lvf .lvf-laki :is(a, button):lang(ko) { word-break: normal; overflow-wrap: anywhere; } }

@@ -143,7 +143,7 @@ export default function CategoryPage() {
   const auroraFeed = slug === 'northern-lights';
   const auroraUnit = (key: string, cls: string) => (
     <div key={key} className={`col-span-full ${cls}`}>
-      <div className="max-w-5xl mx-auto"><AppPromoAurora placement="category_northern_lights_feed" /></div>
+      <AppPromoAurora placement="category_northern_lights_feed" />
     </div>
   );
   const cards = (list: typeof ordered, first: boolean) => list.flatMap((act, i) => {
