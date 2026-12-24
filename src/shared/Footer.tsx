@@ -1312,16 +1312,14 @@ function policyNoticeText(lang: string): string | null {
 }
 
 /**
- * Sovelluksen etusivun kuvakaappaus (appPromo/shots/now-*) on sovellusmainoksessa ja verkostovalikossa joka sivulla. Siinä näkyy
- * viisi valokuvaa, joiden lisenssi vaatii tekijän nimen. Nimet ovat tässä luettelossa, eivät kuvan päällä (SAANNOT.md kohta 15).
- * Lähde: sovelluksen "Kuvien tekijät" -luettelo 18.12.2026. Päivitä, kun now-kuvat kaapataan uudelleen (scripts/app_promo_shots.mjs).
+ * Sovelluksen puhelinkuvat (public/images/app-promo) ovat sovellusmainoksessa, revontulisivulla ja verkostovalikossa joka sivulla. Niissä
+ * näkyy kolme valokuvaa, joiden lisenssi vaatii tekijän nimen: etusivun huskykortti, Tapahtumien latukuva ja Revontulien Saana. Nimet ovat
+ * tässä luettelossa, eivät kuvan päällä. Lähde: sovelluksen omat tekijäluettelot 24.12.2026. Päivitä, kun puhelinkuvat otetaan uudelleen.
  */
 const SOVELLUSKUVAN_TEKIJAT: { nimi: string; href: string }[] = [
-  { nimi: 'Moskenes (CC BY-SA 4.0)', href: 'https://commons.wikimedia.org/wiki/File:Santa_Claus_Village_11.jpg' },
   { nimi: 'Thomas Hubauer (CC BY 2.0)', href: 'https://www.flickr.com/photos/drth80/11480214216/' },
-  { nimi: 'Rovaniemen taidemuseo / Arto Liiti (CC BY-SA 3.0)', href: 'https://commons.wikimedia.org/wiki/File:Korundin_sali_1.jpg' },
-  { nimi: 'Timo Newton-Syms (CC BY-SA 2.0)', href: 'https://commons.wikimedia.org/wiki/File:Night_Ski_(31267990703).jpg' },
-  { nimi: 'Stefan Rimaila (CC BY 3.0)', href: 'https://commons.wikimedia.org/wiki/File:Polar_Night_(94208663).jpeg' },
+  { nimi: 'ThomasG (CC BY-SA 3.0)', href: 'https://commons.wikimedia.org/wiki/File:Cross-country_ski_trak_neay_Yll%C3%A4sj%C3%A4rvi_-_panoramio.jpg' },
+  { nimi: 'WikiLucas00 (CC BY-SA 4.0)', href: 'https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Saana_fell.jpg' },
 ];
 const SOVELLUSKUVAN_OTSIKKO = {
   en: 'Photos in the app screenshot', fi: 'Sovelluskuvan valokuvat', sv: 'Fotona i appbilden', de: 'Fotos im App-Screenshot', fr: 'Photos de la capture d’écran de l’application', it: 'Foto nella schermata dell’app',
