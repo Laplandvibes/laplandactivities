@@ -69,7 +69,7 @@ export default function Tanaan({ tieto, tila, nyt, t, locale, paikka: aloitus, k
 
   return (
     <div className="tn-kehys">
-    <div className="tn" data-tanaan={tama}>
+    <div className={paikkanapit ? 'tn' : 'tn tn--yksi'} data-tanaan={tama}>
       <div className="tn-yla">
         <div>
           <h2>{t.otsikko}</h2>

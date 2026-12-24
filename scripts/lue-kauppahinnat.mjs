@@ -20,7 +20,8 @@ import { TANAAN_RETKET } from '../src/shared/tanaan/retket.ts';
 const TIEDOSTO = path.join(path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), 'src/data/kauppaHinnat.ts');
 const MERKKI = '/*JSON*/';
 const UA = 'Mozilla/5.0 (compatible; LaplandVibes-hintaluku/1.0; +https://laplandactivities.fi/how-we-compare/)';
-const tanaan = new Date().toISOString().slice(0, 10);
+/** Päivä Suomen aikaa. */
+const tanaan = new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Helsinki' }).format(new Date());
 const tauko = (ms) => new Promise((r) => setTimeout(r, ms));
 /** Hyväksytään ilman tarkistusta vain, jos muutos edelliseen on enintään 60 %. */
 const PIDATYS = 0.6;

@@ -40,12 +40,21 @@
 .tn-saannot li { position: relative; padding-left: 19px; max-width: 90ch; text-wrap: pretty; }
 .tn-saannot li::before { content: ""; position: absolute; left: 0; top: .52em; width: 8px; height: 8px; border-radius: 50%; background: #DB2777; }
 .tn-pieni { font-size: 14.5px; color: #334155; text-wrap: pretty; }
+/* Kun paikan valinta on muualla, Lähelläni on otsikon rivillä oikealla. */
+.tn--yksi { position: relative; }
+.tn--yksi h2 { font-size: clamp(25px, 9cqi, 31px); line-height: 44px; }
+.tn--yksi .tn-yla p { margin-top: 3px; }
+@container tn (min-width: 320px) {
+  .tn--yksi .tn-paikat { position: absolute; right: 14px; top: 20px; margin: 0; padding: 0; }
+}
 @container tn (min-width: 640px) {
   .tn { padding: 26px 26px 18px; border-radius: 30px; }
   .tn h2 { font-size: 38px; }
   .tn-paikat { flex-wrap: wrap; margin-inline: 0; padding: 0; overflow: visible; }
   .tn-kortit { gap: 14px; margin-inline: -26px !important; padding-inline: 26px !important; scroll-padding-left: 26px; }
   .tn-kortit > * { width: 300px; }
+  .tn--yksi h2 { font-size: 36px; }
+  .tn--yksi .tn-paikat { right: 26px; top: 26px; }
 }
 @container tn (min-width: 900px) {
   .tn { padding: 34px 36px 22px; }
