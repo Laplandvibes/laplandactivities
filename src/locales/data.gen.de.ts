@@ -52,11 +52,11 @@ const d: LangData = {
     },
     "levi": {
       "name": "Levi",
-      "tagline": "Finnlands größtes Skigebiet",
+      "tagline": "44 Pisten und zwei Gondelbahnen",
       "description": "Ein erstklassiges Skigebiet mit 44 Pisten und 230 km Langlaufloipen. Lebhaftes Après-Ski im Hullu Poro und ganzjährige Outdoor-Aktivitäten.",
       "access": "Flughafen Kittilä (15 Min. mit dem Auto)",
       "bestFor": "Skifahrer und aktive Reisende",
-      "why": "Levi packt Finnlands größtes Skigebiet, 44 Pisten und 26 Lifte samt zwei Gondeln, in ein einziges Dorf, in dem alles zu Fuß erreichbar ist, am Fuß des Levitunturi. Jeden November eröffnet hier der alpine Weltcup seine Slalomsaison, und nach Liftschluss zieht die Menge ins Après-Ski des Hullu Poro. Perfekt für Skifahrer und Gruppen, die Restaurants und Nachtleben in Gehweite wollen; im Sommer bringt die Gondel Biker in den Levi Bike Park."
+      "why": "Levi packt 44 Pisten und 26 Lifte, darunter zwei Gondelbahnen, in ein einziges Dorf, in dem alles zu Fuß erreichbar ist, am Fuß des Levitunturi. Jeden November eröffnet hier der alpine Weltcup seine Slalomsaison, und nach Liftschluss zieht die Menge ins Après-Ski des Hullu Poro. Perfekt für Skifahrer und Gruppen, die Restaurants und Nachtleben in Gehweite wollen; im Sommer bringt die Gondel Biker in den Levi Bike Park."
     },
     "yllas": {
       "name": "Ylläs",
@@ -64,7 +64,7 @@ const d: LangData = {
       "description": "Zwei Skigebiete auf beiden Seiten des Fjälls Ylläs bieten die längsten Abfahrten Finnlands, bis zu 3 km. Ein ruhigeres, authentischeres Lappland-Erlebnis mit dem Nationalpark Pallas-Yllästunturi.",
       "access": "Flug nach Kittilä (35 Min. mit dem Auto)",
       "bestFor": "Naturliebhaber und erfahrene Skifahrer",
-      "why": "Ylläs besteht aus zwei ruhigen Dörfern, Äkäslompolo und Ylläsjärvi, auf beiden Seiten eines großen Fjälls: zusammen 62 Pisten und mit über drei Kilometern die längsten Abfahrten Finnlands. Drumherum liegen rund 300 km gespurte Loipen bis in den Nationalpark Pallas-Yllästunturi. Die bessere Wahl als Levi für dunklen Polarlichthimmel, Nationalpark-Stille und lange Skitage; Äkäslompolo ist die ruhigere Seite, in Ylläsjärvi sind die Bars."
+      "why": "Ylläs besteht aus zwei ruhigen Dörfern, Äkäslompolo und Ylläsjärvi, auf beiden Seiten eines großen Fjälls: zusammen 63 Pisten und mit über drei Kilometern die längsten Abfahrten Finnlands. Drumherum liegen rund 300 km gespurte Loipen bis in den Nationalpark Pallas-Yllästunturi. Die bessere Wahl als Levi für dunklen Polarlichthimmel, Nationalpark-Stille und lange Skitage; Äkäslompolo ist die ruhigere Seite, in Ylläsjärvi sind die Bars."
     },
     "saariselka": {
       "name": "Saariselkä",
@@ -359,7 +359,7 @@ const d: LangData = {
     },
     "lev-ski-resort": {
       "title": "Skigebiet Levi, 44 Pisten",
-      "description": "Das größte Skigebiet Finnlands mit 44 Pisten, 26 Liften, 230 km Langlaufloipen und einem erstklassigen Snowpark. Nachtskifahren unter dem Nordlicht.",
+      "description": "Skigebiet mit 44 Pisten, 26 Liften, 230 km Langlaufloipen und einem erstklassigen Snowpark. Nachtskifahren unter dem Nordlicht.",
       "highlights": [
         "44 Pisten",
         "Snowpark",
@@ -503,10 +503,10 @@ const d: LangData = {
     },
     "yll-ski-resort": {
       "title": "Skigebiet Ylläs, längste Pisten",
-      "description": "Die längsten Pisten Finnlands, 3 km auf beiden Seiten des Fjälls Ylläs. 62 Pisten, eine Gondelbahn und 300 km gespurte Langlaufloipen durch den Nationalpark.",
+      "description": "Die längsten Pisten Finnlands, 3 km auf beiden Seiten des Fjälls Ylläs. 63 Pisten, eine Gondelbahn und 300 km gespurte Langlaufloipen durch den Nationalpark.",
       "highlights": [
         "Längste Piste 3 km",
-        "62 Pisten",
+        "63 Pisten",
         "300 km Langlauf"
       ],
       "duration": "Tageskarte",

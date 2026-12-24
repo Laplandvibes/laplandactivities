@@ -52,11 +52,11 @@ const d: LangData = {
     },
     "levi": {
       "name": "Levi",
-      "tagline": "Suomen suurin hiihtokeskus",
+      "tagline": "44 rinnettä ja kaksi gondolia",
       "description": "Suomen johtava hiihtokohde, jossa on 44 rinnettä ja 230 km hiihtolatuja. Vilkas afterski Hullussa Porossa ja ulkoaktiviteetteja ympäri vuoden.",
       "access": "Lento Kittilään (15 min ajomatka)",
       "bestFor": "Hiihtäjät ja aktiiviset matkailijat",
-      "why": "Levi kokoaa Suomen suurimman hiihtokeskuksen, 44 rinnettä ja 26 hissiä kaksi gondolia mukaan lukien, yhteen kylään, jonka kävelee päästä päähän Levitunturin juurelle. Alppihiihdon maailmancupin pujottelukausi avataan täällä joka marraskuu, ja kun hissit sulkeutuvat, väki siirtyy Hullu Poron after skiihin. Sopii laskijoille, porukoille ja kaikille, jotka haluavat ravintolat ja menon kävelymatkan päähän rinteistä; kesällä gondoli palvelee Levi Bike Parkia."
+      "why": "Levi kokoaa 44 rinnettä ja 26 hissiä, kaksi gondolia mukaan lukien, yhteen kylään, jonka kävelee päästä päähän Levitunturin juurelle. Alppihiihdon maailmancupin pujottelukausi avataan täällä joka marraskuu, ja kun hissit sulkeutuvat, väki siirtyy Hullu Poron after skiihin. Sopii laskijoille, porukoille ja kaikille, jotka haluavat ravintolat ja menon kävelymatkan päähän rinteistä; kesällä gondoli palvelee Levi Bike Parkia."
     },
     "yllas": {
       "name": "Ylläs",
@@ -64,7 +64,7 @@ const d: LangData = {
       "description": "Kaksi hiihtokeskusta Yllästunturin molemmin puolin tarjoaa Suomen pisimmät laskut, jopa 3 km. Rauhallisempi ja aidompi Lapin kokemus Pallas-Yllästunturin kansallispuiston kupeessa.",
       "access": "Lento Kittilään (35 min ajomatka)",
       "bestFor": "Luonnonystävät ja kokeneet hiihtäjät",
-      "why": "Ylläs on kaksi rauhallista kylää, Äkäslompolo ja Ylläsjärvi, saman ison tunturin kahta puolta: yhteensä 62 rinnettä ja Suomen pisimmät, yli kolmen kilometrin laskut. Ympärillä levittäytyy noin 300 km hoidettua latua Pallas-Yllästunturin kansallispuistoon asti. Valitse Ylläs Levin sijaan, jos haluat yöelämän sijaan pimeän revontulitaivaan, kansallispuiston hiljaisuuden ja pitkät hiihtopäivät."
+      "why": "Ylläs on kaksi rauhallista kylää, Äkäslompolo ja Ylläsjärvi, saman ison tunturin kahta puolta: yhteensä 63 rinnettä ja Suomen pisimmät, yli kolmen kilometrin laskut. Ympärillä levittäytyy noin 300 km hoidettua latua Pallas-Yllästunturin kansallispuistoon asti. Valitse Ylläs Levin sijaan, jos haluat yöelämän sijaan pimeän revontulitaivaan, kansallispuiston hiljaisuuden ja pitkät hiihtopäivät."
     },
     "saariselka": {
       "name": "Saariselkä",
@@ -359,7 +359,7 @@ const d: LangData = {
     },
     "lev-ski-resort": {
       "title": "Levin hiihtokeskus, 44 rinnettä",
-      "description": "Suomen suurin hiihtokeskus, jossa on 44 rinnettä, 230 km hiihtolatuja ja huipputason lumilautapuisto. Iltalaskettelua revontulien alla.",
+      "description": "Hiihtokeskus, jossa on 44 rinnettä, 230 km hiihtolatuja ja huipputason lumilautapuisto. Iltalaskettelua revontulien alla.",
       "highlights": [
         "44 rinnettä",
         "Lumilautapuisto",
@@ -503,10 +503,10 @@ const d: LangData = {
     },
     "yll-ski-resort": {
       "title": "Ylläksen hiihtokeskus, pisimmät rinteet",
-      "description": "Suomen pisimmät rinteet, 3 km Ylläs-tunturin molemmin puolin. 62 rinnettä, gondolihissi ja 300 km kunnostettuja hiihtolatuja kansallispuiston halki.",
+      "description": "Suomen pisimmät rinteet, 3 km Ylläs-tunturin molemmin puolin. 63 rinnettä, gondolihissi ja 300 km kunnostettuja hiihtolatuja kansallispuiston halki.",
       "highlights": [
         "Pisin rinne 3 km",
-        "62 rinnettä",
+        "63 rinnettä",
         "300 km latuja"
       ],
       "duration": "Päivälippu",

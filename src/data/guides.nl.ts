@@ -25,7 +25,7 @@ const guides: Guides = {
     },
     yllas: {
       seasonsTitle: 'Ylläs per seizoen',
-      seasonWinter: 'Twee dorpen delen één fjäll en samen 62 pistes, waaronder afdalingen van ruim drie kilometer, de langste van Finland. Eromheen ligt zo\'n 300 kilometer geprepareerde loipe die tot in nationaal park Pallas-Yllästunturi reikt. De hemel is hier donker en open, en daarom vertrekken noorderlichttochten vanaf de fjäll zelf en niet vanuit een verlicht dorp.',
+      seasonWinter: 'Twee dorpen delen één fjäll en samen 63 pistes, waaronder afdalingen van ruim drie kilometer, de langste van Finland. Eromheen ligt zo\'n 300 kilometer geprepareerde loipe die tot in nationaal park Pallas-Yllästunturi reikt. De hemel is hier donker en open, en daarom vertrekken noorderlichttochten vanaf de fjäll zelf en niet vanuit een verlicht dorp.',
       seasonSummer: "Zodra de loipe smelt, wordt hetzelfde nationale park wandelgebied, gemarkeerde routes over open fjäll, oud sparrenbos en vlonderpaden door het veen. De nazomer is voor bessen en paddenstoelen, en in de herfst kleurt de ruska de hellingen voor de eerste sneeuw. De zomer op Ylläs is stil op een manier die de skiweken nooit zijn.",
       planTitle: 'Een reis naar Ylläs plannen',
       planGetting: "De luchthaven Kittilä ligt ongeveer 35 minuten rijden. De twee dorpen liggen aan weerszijden van de fjäll en de weg ertussen is lang, dus kies vóór het boeken welke kant het wordt. Äkäslompolo is de rustigste, in Ylläsjärvi zitten de bars. Een auto maakt het heen en weer gaan een stuk eenvoudiger.",
@@ -119,7 +119,7 @@ const guides: Guides = {
       covers: "Zes fjälls (heuvels) in deze gids hebben liften. Ounasvaara boven Rovaniemi, Levi, Ylläs, Ruka, Pyhä en Suomu. Samen dekken ze alles, van een beginnershelling in de stad tot de langste afdalingen van Finland op Ylläs. Naast de liften vallen langlaufen, sneeuwschoenwandelen door oud bos, fatbiken en schaatsen onder deze categorie.",
       whenToGo: 'Opgeslagen sneeuw laat Ruka in oktober openen en tot in mei skiën, het langste seizoen van het land. De meeste gebieden draaien van november of december tot april. Het hart van de winter heeft de sfeer maar zeer korte dagen; maart en april combineren volle sneeuw met echt daglicht, en dan is het loipenetwerk op zijn best.',
       chooseTitle: 'Het juiste skigebied kiezen',
-      choosing: 'Levi is het grootste, heeft de kortste transfer en de meeste après-ski. Ylläs heeft de langste afdalingen en het grootste loipenetwerk met veel minder drukte. Ruka heeft het langste seizoen en logies aan de piste. Pyhä past bij gezinnen én bultenskiërs, Ounasvaara bij een avond na een dag in Rovaniemi, en Suomu is de stille optie.',
+      choosing: 'Levi heeft de kortste transfer en de meeste après-ski. Ylläs heeft de langste afdalingen en het grootste loipenetwerk met veel minder drukte. Ruka heeft het langste seizoen en logies aan de piste. Pyhä past bij gezinnen én bultenskiërs, Ounasvaara bij een avond na een dag in Rovaniemi, en Suomu is de stille optie.',
       bring: "Verhuur is er in elk gebied en regelt u ter plaatse makkelijker dan excursies. Neem een skibril en gezichtsbedekking mee, wind op een open fjäll richt meer aan dan de thermometer doet vermoeden. Langlaufers checken beter het loiperapport voordat ze een kant van de fjäll kiezen, want het prepareren verschilt per dorp.",
     },
     wellness: {

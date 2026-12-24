@@ -52,11 +52,11 @@ const d: LangData = {
     },
     "levi": {
       "name": "Levi",
-      "tagline": "Het grootste skigebied van Finland",
+      "tagline": "44 pistes en twee gondelbanen",
       "description": "Een topbestemming met 44 pistes en 230 km langlaufloipes. Levendige après-ski in Hullu Poro en het hele jaar door outdoor-activiteiten.",
       "access": "Vlieg naar Kittilä (15 min met de auto)",
       "bestFor": "Skiërs en actieve reizigers",
-      "why": "Levi verenigt het grootste skigebied van Finland, 44 pistes en 26 liften met twee gondels, in één dorp waar alles op loopafstand ligt, aan de voet van de Levitunturi. Elke november opent de alpine wereldbeker hier zijn slalomseizoen, en na sluiting van de liften trekt het publiek naar de après-ski van Hullu Poro. Perfect voor skiërs en groepen die restaurants en nachtleven op loopafstand van de piste willen; in de zomer brengt de gondel bikers naar het Levi Bike Park."
+      "why": "Levi verenigt 44 pistes en 26 liften, waaronder twee gondelbanen, in één dorp waar alles op loopafstand ligt, aan de voet van de Levitunturi. Elke november opent de alpine wereldbeker hier zijn slalomseizoen, en na sluiting van de liften trekt het publiek naar de après-ski van Hullu Poro. Perfect voor skiërs en groepen die restaurants en nachtleven op loopafstand van de piste willen; in de zomer brengt de gondel bikers naar het Levi Bike Park."
     },
     "yllas": {
       "name": "Ylläs",
@@ -64,7 +64,7 @@ const d: LangData = {
       "description": "Twee skigebieden aan beide zijden van de Ylläs-fjäll met de langste afdalingen van Finland (3 km). Een rustigere, authentiekere Lapland-ervaring met het Nationaal Park Pallas-Yllästunturi.",
       "access": "Vlieg naar Kittilä (35 min met de auto)",
       "bestFor": "Natuurliefhebbers en ervaren skiërs",
-      "why": "Ylläs bestaat uit twee rustige dorpen, Äkäslompolo en Ylläsjärvi, aan weerszijden van één grote fjäll (heuvel): samen 62 pistes en met ruim drie kilometer de langste afdalingen van Finland. Eromheen ligt zo'n 300 km geprepareerde langlaufloipes tot in het nationale park Pallas-Yllästunturi. Kies Ylläs boven Levi voor donkere noorderlichtluchten, de stilte van het nationale park en lange skidagen; Äkäslompolo is de rustige kant, Ylläsjärvi heeft de bars."
+      "why": "Ylläs bestaat uit twee rustige dorpen, Äkäslompolo en Ylläsjärvi, aan weerszijden van één grote fjäll (heuvel): samen 63 pistes en met ruim drie kilometer de langste afdalingen van Finland. Eromheen ligt zo'n 300 km geprepareerde langlaufloipes tot in het nationale park Pallas-Yllästunturi. Kies Ylläs boven Levi voor donkere noorderlichtluchten, de stilte van het nationale park en lange skidagen; Äkäslompolo is de rustige kant, Ylläsjärvi heeft de bars."
     },
     "saariselka": {
       "name": "Saariselkä",
@@ -299,7 +299,7 @@ const d: LangData = {
     },
     "lev-ski-resort": {
       "title": "Levi skigebied, 44 pistes",
-      "description": "Het grootste skigebied van Finland met 44 pistes, 230 km langlauf-trails en een topklasse snowpark. Avondskiën onder het noorderlicht beschikbaar.",
+      "description": "Skigebied met 44 pistes, 230 km langlauf-trails en een topklasse snowpark. Avondskiën onder het noorderlicht beschikbaar.",
       "highlights": [
         "44 pistes",
         "Snowpark",
@@ -443,10 +443,10 @@ const d: LangData = {
     },
     "yll-ski-resort": {
       "title": "Ylläs skigebied, langste pistes",
-      "description": "De langste pistes van Finland (3 km) aan beide zijden van de Ylläs-fjäll. 62 pistes, een gondel en 300 km geprepareerde langlaufloipes door het nationaal park.",
+      "description": "De langste pistes van Finland (3 km) aan beide zijden van de Ylläs-fjäll. 63 pistes, een gondel en 300 km geprepareerde langlaufloipes door het nationaal park.",
       "highlights": [
         "3 km langste afdaling",
-        "62 pistes",
+        "63 pistes",
         "300 km langlauf"
       ],
       "duration": "Dagkaart",

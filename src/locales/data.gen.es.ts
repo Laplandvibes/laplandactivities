@@ -52,11 +52,11 @@ const d: LangData = {
     },
     "levi": {
       "name": "Levi",
-      "tagline": "La mayor estación de esquí de Finlandia",
+      "tagline": "44 pistas y dos telecabinas",
       "description": "Destino de esquí de primer nivel con 44 pistas y 230 km de recorridos de fondo. Animado après-ski en el Hullu Poro y actividades al aire libre durante todo el año.",
       "access": "Vuelo a Kittilä (15 min en coche)",
       "bestFor": "Esquiadores y viajeros activos",
-      "why": "Levi concentra la mayor estación de esquí de Finlandia, 44 pistas y 26 remontes con dos telecabinas, en un solo pueblo que se recorre a pie, al pie del Levitunturi. La Copa del Mundo de esquí alpino abre aquí su temporada de eslalon cada noviembre, y al cerrar los remontes la gente se traslada al après-ski del Hullu Poro. Perfecto para esquiadores y grupos que quieren restaurantes y vida nocturna a pie de pista; en verano la telecabina sirve al Levi Bike Park."
+      "why": "Levi concentra 44 pistas y 26 remontes, dos de ellos telecabinas, en un solo pueblo que se recorre a pie, al pie del Levitunturi. La Copa del Mundo de esquí alpino abre aquí su temporada de eslalon cada noviembre, y al cerrar los remontes la gente se traslada al après-ski del Hullu Poro. Perfecto para esquiadores y grupos que quieren restaurantes y vida nocturna a pie de pista; en verano la telecabina sirve al Levi Bike Park."
     },
     "yllas": {
       "name": "Ylläs",
@@ -64,7 +64,7 @@ const d: LangData = {
       "description": "Dos estaciones de esquí a ambos lados del monte Ylläs ofrecen las bajadas más largas de Finlandia, hasta 3 km. Una experiencia de Laponia más tranquila y auténtica junto al Parque nacional de Pallas-Yllästunturi.",
       "access": "Vuelo a Kittilä (35 min en coche)",
       "bestFor": "Amantes de la naturaleza y esquiadores expertos",
-      "why": "Ylläs son dos pueblos tranquilos, Äkäslompolo y Ylläsjärvi, a ambos lados de un gran fjell: 62 pistas en total y los descensos más largos de Finlandia, de más de tres kilómetros. Alrededor se extienden unos 300 km de pistas de fondo preparadas que llegan al parque nacional Pallas-Yllästunturi. Elíjalo en lugar de Levi si busca cielos oscuros de auroras, silencio de parque nacional y jornadas largas de esquí; Äkäslompolo es el lado tranquilo, Ylläsjärvi tiene los bares."
+      "why": "Ylläs son dos pueblos tranquilos, Äkäslompolo y Ylläsjärvi, a ambos lados de un gran fjell: 63 pistas en total y los descensos más largos de Finlandia, de más de tres kilómetros. Alrededor se extienden unos 300 km de pistas de fondo preparadas que llegan al parque nacional Pallas-Yllästunturi. Elíjalo en lugar de Levi si busca cielos oscuros de auroras, silencio de parque nacional y jornadas largas de esquí; Äkäslompolo es el lado tranquilo, Ylläsjärvi tiene los bares."
     },
     "saariselka": {
       "name": "Saariselkä",
@@ -299,7 +299,7 @@ const d: LangData = {
     },
     "lev-ski-resort": {
       "title": "Estación de esquí de Levi, 44 pistas",
-      "description": "La mayor estación de esquí de Finlandia, con 44 pistas, 230 km de recorridos de fondo y un snowpark de primer nivel. Esquí nocturno bajo la aurora boreal.",
+      "description": "Estación de esquí con 44 pistas, 230 km de recorridos de fondo y un snowpark de primer nivel. Esquí nocturno bajo la aurora boreal.",
       "highlights": [
         "44 pistas",
         "Snowpark",
@@ -443,10 +443,10 @@ const d: LangData = {
     },
     "yll-ski-resort": {
       "title": "Estación de esquí de Ylläs, las pistas más largas",
-      "description": "Las pistas más largas de Finlandia, 3 km a ambos lados del fjell Ylläs. 62 pistas, una telecabina y 300 km de recorridos de fondo preparados a través del parque nacional.",
+      "description": "Las pistas más largas de Finlandia, 3 km a ambos lados del fjell Ylläs. 63 pistas, una telecabina y 300 km de recorridos de fondo preparados a través del parque nacional.",
       "highlights": [
         "Pista más larga de 3 km",
-        "62 pistas",
+        "63 pistas",
         "300 km de fondo"
       ],
       "duration": "Pase diario",

@@ -52,11 +52,11 @@ const d: LangData = {
     },
     "levi": {
       "name": "Levi",
-      "tagline": "Finlands största skidort",
+      "tagline": "44 backar och två gondolliftar",
       "description": "En förstklassig skiddestination med 44 pister och 230 km längdskidspår. Livlig afterski-stämning på Hullu Poro och utomhusaktiviteter året runt.",
       "access": "Flyg till Kittilä (15 minuters bilfärd)",
       "bestFor": "Skidåkare och aktiva resenärer",
-      "why": "Levi rymmer Finlands största skidort, 44 pister och 26 liftar varav två gondoler, i en enda promenadvänlig by vid foten av Levitunturi. Alpina världscupen öppnar sin slalomsäsong här varje november, och när liftarna stänger drar folkmassan vidare till Hullu Poros afterski. Passar skidåkare och sällskap som vill ha restauranger och nattliv på gångavstånd från backen; på sommaren går gondolen till Levi Bike Park."
+      "why": "Levi rymmer 44 pister och 26 liftar, varav två gondolliftar, i en enda promenadvänlig by vid foten av Levitunturi. Alpina världscupen öppnar sin slalomsäsong här varje november, och när liftarna stänger drar folkmassan vidare till Hullu Poros afterski. Passar skidåkare och sällskap som vill ha restauranger och nattliv på gångavstånd från backen; på sommaren går gondolen till Levi Bike Park."
     },
     "yllas": {
       "name": "Ylläs",
@@ -64,7 +64,7 @@ const d: LangData = {
       "description": "Två skidorter på var sin sida om Ylläsfjället erbjuder Finlands längsta nedfarter på 3 km. En lugnare, mer autentisk Lapplandsupplevelse med Pallas-Yllästunturi nationalpark.",
       "access": "Flyg till Kittilä (35 minuters bilfärd)",
       "bestFor": "Naturälskare och erfarna skidåkare",
-      "why": "Ylläs är två lugna byar, Äkäslompolo och Ylläsjärvi, på var sin sida av ett stort fjäll: sammanlagt 62 pister och Finlands längsta nedfarter på över tre kilometer. Runtomkring breder cirka 300 km preparerade längdspår ut sig ända in i Pallas-Yllästunturi nationalpark. Välj Ylläs i stället för Levi om du vill ha mörk norrskenshimmel, nationalparkstystnad och långa skiddagar; Äkäslompolo är den lugnare sidan, Ylläsjärvi har barerna."
+      "why": "Ylläs är två lugna byar, Äkäslompolo och Ylläsjärvi, på var sin sida av ett stort fjäll: sammanlagt 63 pister och Finlands längsta nedfarter på över tre kilometer. Runtomkring breder cirka 300 km preparerade längdspår ut sig ända in i Pallas-Yllästunturi nationalpark. Välj Ylläs i stället för Levi om du vill ha mörk norrskenshimmel, nationalparkstystnad och långa skiddagar; Äkäslompolo är den lugnare sidan, Ylläsjärvi har barerna."
     },
     "saariselka": {
       "name": "Saariselkä",
@@ -299,7 +299,7 @@ const d: LangData = {
     },
     "lev-ski-resort": {
       "title": "Levi skidort, 44 pister",
-      "description": "Finlands största skidort med 44 pister, 230 km längdskidspår och en förstklassig terrängpark. Kvällsåkning under norrskenet finns.",
+      "description": "Skidort med 44 pister, 230 km längdskidspår och en förstklassig terrängpark. Kvällsåkning under norrskenet finns.",
       "highlights": [
         "44 pister",
         "Terrängpark",
@@ -443,10 +443,10 @@ const d: LangData = {
     },
     "yll-ski-resort": {
       "title": "Ylläs skidort, längsta pisterna",
-      "description": "Finlands längsta pister på 3 km på båda sidor av Ylläsfjället. 62 pister, en gondol och 300 km preparerade längdskidspår genom nationalparken.",
+      "description": "Finlands längsta pister på 3 km på båda sidor av Ylläsfjället. 63 pister, en gondol och 300 km preparerade längdskidspår genom nationalparken.",
       "highlights": [
         "3 km längsta nedfarten",
-        "62 pister",
+        "63 pister",
         "300 km längdskidspår"
       ],
       "duration": "Dagskort",

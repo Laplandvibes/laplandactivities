@@ -52,11 +52,11 @@ const d: LangData = {
     },
     "levi": {
       "name": "Levi",
-      "tagline": "La più grande stazione sciistica della Finlandia",
+      "tagline": "44 piste e due cabinovie",
       "description": "Destinazione sciistica di primo piano con 44 piste e 230 km di percorsi per il fondo. Vivace après-ski all'Hullu Poro e attività outdoor tutto l'anno.",
       "access": "Volo a Kittilä (15 min in auto)",
       "bestFor": "Sciatori e viaggiatori attivi",
-      "why": "Levi concentra la più grande stazione sciistica della Finlandia, 44 piste e 26 impianti con due cabinovie, in un unico paese percorribile a piedi ai piedi del Levitunturi. Ogni novembre la Coppa del Mondo di sci alpino apre qui la stagione dello slalom, e alla chiusura degli impianti la folla si sposta all’après-ski dell’Hullu Poro. Perfetta per sciatori e gruppi che vogliono ristoranti e vita notturna a due passi dalle piste; d’estate la cabinovia serve il Levi Bike Park."
+      "why": "Levi concentra 44 piste e 26 impianti, tra cui due cabinovie, in un unico paese percorribile a piedi ai piedi del Levitunturi. Ogni novembre la Coppa del Mondo di sci alpino apre qui la stagione dello slalom, e alla chiusura degli impianti la folla si sposta all’après-ski dell’Hullu Poro. Perfetta per sciatori e gruppi che vogliono ristoranti e vita notturna a due passi dalle piste; d’estate la cabinovia serve il Levi Bike Park."
     },
     "yllas": {
       "name": "Ylläs",
@@ -64,7 +64,7 @@ const d: LangData = {
       "description": "Due stazioni sciistiche sui due lati del fjell Ylläs offrono le discese più lunghe della Finlandia, fino a 3 km. Un'esperienza di Lapponia più tranquilla e autentica con il Parco nazionale di Pallas-Yllästunturi.",
       "access": "Volo a Kittilä (35 min in auto)",
       "bestFor": "Amanti della natura e sciatori esperti",
-      "why": "Ylläs è fatta di due paesi tranquilli, Äkäslompolo e Ylläsjärvi, sui due lati di un grande fjell: 62 piste in totale e le discese più lunghe della Finlandia, oltre tre chilometri. Intorno si stendono circa 300 km di piste da fondo battute fino al parco nazionale Pallas-Yllästunturi. Da preferire a Levi per cieli bui da aurora, silenzio da parco nazionale e lunghe giornate di sci."
+      "why": "Ylläs è fatta di due paesi tranquilli, Äkäslompolo e Ylläsjärvi, sui due lati di un grande fjell: 63 piste in totale e le discese più lunghe della Finlandia, oltre tre chilometri. Intorno si stendono circa 300 km di piste da fondo battute fino al parco nazionale Pallas-Yllästunturi. Da preferire a Levi per cieli bui da aurora, silenzio da parco nazionale e lunghe giornate di sci."
     },
     "saariselka": {
       "name": "Saariselkä",
@@ -299,7 +299,7 @@ const d: LangData = {
     },
     "lev-ski-resort": {
       "title": "Stazione sciistica di Levi, 44 piste",
-      "description": "La più grande stazione sciistica della Finlandia con 44 piste, 230 km di percorsi di fondo e uno snowpark di alto livello. Sci notturno sotto l'aurora boreale.",
+      "description": "Stazione sciistica con 44 piste, 230 km di percorsi di fondo e uno snowpark di alto livello. Sci notturno sotto l'aurora boreale.",
       "highlights": [
         "44 piste",
         "Snowpark",
@@ -443,10 +443,10 @@ const d: LangData = {
     },
     "yll-ski-resort": {
       "title": "Stazione sciistica di Ylläs, piste più lunghe",
-      "description": "Le piste più lunghe della Finlandia, 3 km su entrambi i lati del fjell Ylläs. 62 piste, una cabinovia e 300 km di percorsi di fondo battuti attraverso il parco nazionale.",
+      "description": "Le piste più lunghe della Finlandia, 3 km su entrambi i lati del fjell Ylläs. 63 piste, una cabinovia e 300 km di percorsi di fondo battuti attraverso il parco nazionale.",
       "highlights": [
         "Pista più lunga 3 km",
-        "62 piste",
+        "63 piste",
         "300 km di fondo"
       ],
       "duration": "Giornaliero",

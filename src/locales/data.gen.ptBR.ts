@@ -52,11 +52,11 @@ const d: LangData = {
     },
     "levi": {
       "name": "Levi",
-      "tagline": "A maior estação de esqui da Finlândia",
+      "tagline": "44 pistas e duas gôndolas",
       "description": "Destino de esqui de primeira linha com 44 pistas e 230 km de trilhas de cross-country. Animado après-ski no Hullu Poro e atividades ao ar livre o ano todo.",
       "access": "Voo para Kittilä (15 min de carro)",
       "bestFor": "Esquiadores e viajantes ativos",
-      "why": "Levi reúne a maior estação de esqui da Finlândia, 44 pistas e 26 teleféricos com duas gôndolas, num único vilarejo que dá para percorrer a pé, ao pé do Levitunturi. A Copa do Mundo de esqui alpino abre aqui sua temporada de slalom todo novembro, e quando os teleféricos fecham a multidão migra para o après-ski do Hullu Poro. Perfeito para esquiadores e grupos que querem restaurantes e vida noturna a poucos passos das pistas; no verão a gôndola serve o Levi Bike Park."
+      "why": "Levi reúne 44 pistas e 26 teleféricos, incluindo duas gôndolas, num único vilarejo que dá para percorrer a pé, ao pé do Levitunturi. A Copa do Mundo de esqui alpino abre aqui sua temporada de slalom todo novembro, e quando os teleféricos fecham a multidão migra para o après-ski do Hullu Poro. Perfeito para esquiadores e grupos que querem restaurantes e vida noturna a poucos passos das pistas; no verão a gôndola serve o Levi Bike Park."
     },
     "yllas": {
       "name": "Ylläs",
@@ -64,7 +64,7 @@ const d: LangData = {
       "description": "Duas estações de esqui nos dois lados do monte Ylläs oferecem as descidas mais longas da Finlândia, de até 3 km. Uma experiência mais tranquila e autêntica da Lapônia com o Parque Nacional de Pallas-Yllästunturi.",
       "access": "Voo para Kittilä (35 min de carro)",
       "bestFor": "Amantes da natureza e esquiadores experientes",
-      "why": "Ylläs é formada por dois vilarejos tranquilos, Äkäslompolo e Ylläsjärvi, em lados opostos de um grande monte: 62 pistas no total e as descidas mais longas da Finlândia, com mais de três quilômetros. Ao redor há cerca de 300 km de trilhas de cross-country preparadas que chegam ao parque nacional Pallas-Yllästunturi. Prefira Ylläs a Levi se você busca céus escuros para ver a aurora, silêncio de parque nacional e longos dias de esqui."
+      "why": "Ylläs é formada por dois vilarejos tranquilos, Äkäslompolo e Ylläsjärvi, em lados opostos de um grande monte: 63 pistas no total e as descidas mais longas da Finlândia, com mais de três quilômetros. Ao redor há cerca de 300 km de trilhas de cross-country preparadas que chegam ao parque nacional Pallas-Yllästunturi. Prefira Ylläs a Levi se você busca céus escuros para ver a aurora, silêncio de parque nacional e longos dias de esqui."
     },
     "saariselka": {
       "name": "Saariselkä",
@@ -299,7 +299,7 @@ const d: LangData = {
     },
     "lev-ski-resort": {
       "title": "Estação de esqui de Levi, 44 pistas",
-      "description": "A maior estação de esqui da Finlândia, com 44 pistas, 230 km de trilhas de cross-country e um snowpark de alto nível. Esqui noturno sob a aurora boreal.",
+      "description": "Estação de esqui com 44 pistas, 230 km de trilhas de cross-country e um snowpark de alto nível. Esqui noturno sob a aurora boreal.",
       "highlights": [
         "44 pistas",
         "Snowpark",
@@ -443,10 +443,10 @@ const d: LangData = {
     },
     "yll-ski-resort": {
       "title": "Estação de esqui de Ylläs, pistas mais longas",
-      "description": "As pistas mais longas da Finlândia, 3 km nos dois lados do monte Ylläs. 62 pistas, uma gôndola e 300 km de trilhas de cross-country preparadas por todo o parque nacional.",
+      "description": "As pistas mais longas da Finlândia, 3 km nos dois lados do monte Ylläs. 63 pistas, uma gôndola e 300 km de trilhas de cross-country preparadas por todo o parque nacional.",
       "highlights": [
         "Pista mais longa 3 km",
-        "62 pistas",
+        "63 pistas",
         "300 km de cross-country"
       ],
       "duration": "Diário",

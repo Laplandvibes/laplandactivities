@@ -26,7 +26,7 @@ const guides: Guides = {
     },
     yllas: {
       seasonsTitle: 'Ylläs kausi kerrallaan',
-      seasonWinter: 'Kaksi kylää jakaa yhden tunturin ja yhteensä 62 rinnettä, mukana yli kolmen kilometrin laskut, Suomen pisimmät. Ympärillä on noin 300 kilometriä hoidettua latua, joka ulottuu Pallas-Yllästunturin kansallispuistoon. Taivas on täällä pimeä ja avoin, minkä vuoksi revontuliretket lähtevät itse tunturilta eivätkä valaistusta kylästä.',
+      seasonWinter: 'Kaksi kylää jakaa yhden tunturin ja yhteensä 63 rinnettä, mukana yli kolmen kilometrin laskut, Suomen pisimmät. Ympärillä on noin 300 kilometriä hoidettua latua, joka ulottuu Pallas-Yllästunturin kansallispuistoon. Taivas on täällä pimeä ja avoin, minkä vuoksi revontuliretket lähtevät itse tunturilta eivätkä valaistusta kylästä.',
       seasonSummer: "Kun latu sulaa, sama kansallispuisto muuttuu vaellusmaastoksi, merkittyjä reittejä avotunturissa, vanhassa kuusikossa ja pitkospuilla suon yli. Loppukesä on marja- ja sieniaikaa, ja syksyllä ruska värittää rinteet ennen ensilunta. Ylläksen kesä on hiljainen tavalla, jollaista hiihtoviikot eivät koskaan ole.",
       planTitle: 'Ylläksen matkan suunnittelu',
       planGetting: "Kittilän lentoasemalta ajaa noin 35 minuuttia. Kylät ovat tunturin vastakkaisilla puolilla ja väliä on paljon, joten valitse puoli ennen varausta. Äkäslompolo on rauhallisempi, Ylläsjärvellä ovat baarit. Auto helpottaa liikkumista niiden välillä huomattavasti.",
@@ -120,7 +120,7 @@ const guides: Guides = {
       covers: "Tässä oppaassa kuusi tunturia pyörittää hissejä. Ounasvaara Rovaniemen yllä, Levi, Ylläs, Ruka, Pyhä ja Suomu. Yhdessä ne kattavat kaiken kaupungin alkeisrinteestä Suomen pisimpiin laskuihin Ylläksellä. Hissien ulkopuolella kategoriaan kuuluvat hiihto, lumikenkäily vanhassa metsässä, läskipyöräily ja luistelu.",
       whenToGo: 'Säilölumi antaa Rukan avata lokakuussa ja hiihtää toukokuulle, maan pisin kausi. Useimmat keskukset pyörivät marras- tai joulukuusta huhtikuuhun. Keskitalvessa on tunnelma mutta hyvin lyhyet päivät; maaliskuussa ja huhtikuussa on täysi lumipeite ja oikea päivänvalo, minkä takia latuverkosto on silloin parhaimmillaan.',
       chooseTitle: 'Hiihtokeskuksen valinta',
-      choosing: 'Levi on suurin, sillä on lyhyin lentokenttäsiirtymä ja eniten after skitä. Ylläksellä on pisimmät laskut ja laajin latuverkosto huomattavasti vähemmällä melulla. Rukalla on pisin kausi ja majoitus rinteen vieressä. Pyhä sopii sekä perheille että kumpparilaskijoille, Ounasvaara illaksi Rovaniemen päivän jälkeen ja Suomu on hiljainen vaihtoehto.',
+      choosing: 'Levillä on lyhyin lentokenttäsiirtymä ja eniten after skitä. Ylläksellä on pisimmät laskut ja laajin latuverkosto huomattavasti vähemmällä melulla. Rukalla on pisin kausi ja majoitus rinteen vieressä. Pyhä sopii sekä perheille että kumpparilaskijoille, Ounasvaara illaksi Rovaniemen päivän jälkeen ja Suomu on hiljainen vaihtoehto.',
       bring: "Välinevuokraus löytyy jokaisesta keskuksesta ja järjestyy helpommin paikan päällä kuin retket. Ota lasit ja kasvosuoja, avotunturin tuuli tekee enemmän vahinkoa kuin lämpömittarin lukema antaa ymmärtää. Hiihtäjän kannattaa katsoa latutilanne ennen tunturin puolen valintaa, sillä kunnossapito vaihtelee kylien välillä.",
     },
     wellness: {

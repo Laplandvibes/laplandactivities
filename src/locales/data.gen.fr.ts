@@ -52,11 +52,11 @@ const d: LangData = {
     },
     "levi": {
       "name": "Levi",
-      "tagline": "La plus grande station de ski de Finlande",
+      "tagline": "44 pistes et deux télécabines",
       "description": "Une destination de ski de premier plan avec 44 pistes et 230 km de pistes de fond. Ambiance après-ski animée au Hullu Poro et activités de plein air toute l'année.",
       "access": "Vol vers Kittilä (15 min en voiture)",
       "bestFor": "Skieurs et voyageurs actifs",
-      "why": "Levi réunit la plus grande station de ski de Finlande, 44 pistes et 26 remontées dont deux télécabines, en un seul village où tout se fait à pied, au pied du Levitunturi. La Coupe du monde de ski alpin y ouvre sa saison de slalom chaque novembre, et à la fermeture des remontées la foule migre vers l’après-ski du Hullu Poro. Parfait pour les skieurs et les groupes qui veulent restaurants et vie nocturne à distance de marche ; l’été, la télécabine dessert le Levi Bike Park."
+      "why": "Levi réunit 44 pistes et 26 remontées, dont deux télécabines, en un seul village où tout se fait à pied, au pied du Levitunturi. La Coupe du monde de ski alpin y ouvre sa saison de slalom chaque novembre, et à la fermeture des remontées la foule migre vers l’après-ski du Hullu Poro. Parfait pour les skieurs et les groupes qui veulent restaurants et vie nocturne à distance de marche ; l’été, la télécabine dessert le Levi Bike Park."
     },
     "yllas": {
       "name": "Ylläs",
@@ -64,7 +64,7 @@ const d: LangData = {
       "description": "Deux stations de ski de part et d'autre du fjäll Ylläs offrent les plus longues descentes de Finlande, jusqu'à 3 km. Une Laponie plus calme et authentique avec le parc national Pallas-Yllästunturi.",
       "access": "Vol vers Kittilä (35 min en voiture)",
       "bestFor": "Amoureux de la nature et skieurs aguerris",
-      "why": "Ylläs, ce sont deux villages tranquilles, Äkäslompolo et Ylläsjärvi, de part et d’autre d’un grand fjäll : 62 pistes au total et les plus longues descentes de Finlande, à plus de trois kilomètres. Autour s’étendent quelque 300 km de pistes de fond damées jusque dans le parc national de Pallas-Yllästunturi. À choisir plutôt que Levi pour des ciels d’aurores bien noirs, le silence du parc national et de longues journées de ski."
+      "why": "Ylläs, ce sont deux villages tranquilles, Äkäslompolo et Ylläsjärvi, de part et d’autre d’un grand fjäll : 63 pistes au total et les plus longues descentes de Finlande, à plus de trois kilomètres. Autour s’étendent quelque 300 km de pistes de fond damées jusque dans le parc national de Pallas-Yllästunturi. À choisir plutôt que Levi pour des ciels d’aurores bien noirs, le silence du parc national et de longues journées de ski."
     },
     "saariselka": {
       "name": "Saariselkä",
@@ -299,7 +299,7 @@ const d: LangData = {
     },
     "lev-ski-resort": {
       "title": "Station de ski de Levi, 44 pistes",
-      "description": "La plus grande station de ski de Finlande avec 44 pistes, 230 km de pistes de fond et un snowpark de premier plan. Ski nocturne sous les aurores boréales.",
+      "description": "Station de ski avec 44 pistes, 230 km de pistes de fond et un snowpark de premier plan. Ski nocturne sous les aurores boréales.",
       "highlights": [
         "44 pistes",
         "Snowpark",
@@ -443,10 +443,10 @@ const d: LangData = {
     },
     "yll-ski-resort": {
       "title": "Station de ski d'Ylläs, les plus longues pistes",
-      "description": "Les plus longues pistes de Finlande, jusqu'à 3 km, de part et d'autre du fjäll Ylläs. 62 pistes, une télécabine et 300 km de pistes de fond entretenues à travers le parc national.",
+      "description": "Les plus longues pistes de Finlande, jusqu'à 3 km, de part et d'autre du fjäll Ylläs. 63 pistes, une télécabine et 300 km de pistes de fond entretenues à travers le parc national.",
       "highlights": [
         "Plus longue piste 3 km",
-        "62 pistes",
+        "63 pistes",
         "300 km de ski de fond"
       ],
       "duration": "Pass journée",

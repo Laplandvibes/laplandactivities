@@ -28,7 +28,7 @@ const guides: Guides = {
     },
     yllas: {
       seasonsTitle: 'Ylläs season by season',
-      seasonWinter: 'Two villages share one fell and 62 slopes between them, including downhill runs of over three kilometres, the longest in Finland. Around them lies roughly 300 km of maintained cross-country track reaching into Pallas-Yllästunturi National Park. Skies here are dark and open, which is why aurora hunts leave from the fell itself rather than from a lit village.',
+      seasonWinter: 'Two villages share one fell and 63 slopes between them, including downhill runs of over three kilometres, the longest in Finland. Around them lies roughly 300 km of maintained cross-country track reaching into Pallas-Yllästunturi National Park. Skies here are dark and open, which is why aurora hunts leave from the fell itself rather than from a lit village.',
       seasonSummer: "Once the track melts, the same national park turns into hiking country, marked routes across open fell, old spruce forest and duckboard through mire. Late summer is berry and mushroom season, and autumn ruska colours the slopes before the first snow. Summer at Ylläs is quiet in a way the ski weeks never are.",
       planTitle: 'Planning an Ylläs trip',
       planGetting: "Kittilä airport is about a 35-minute drive. The two villages sit on opposite sides of the fell and the road between them is long, so decide which side you want before booking. Äkäslompolo is the calmer one, Ylläsjärvi has the bars. A car makes moving between them far easier.",
@@ -122,7 +122,7 @@ const guides: Guides = {
       covers: "Six fells in this guide run lifts. Ounasvaara above Rovaniemi, Levi, Ylläs, Ruka, Pyhä and Suomu. Between them they cover everything from a beginner slope in the city to the longest runs in Finland at Ylläs. Off the lifts the category takes in cross-country skiing, snowshoeing through old forest, fat biking and skating.",
       whenToGo: 'Stored snow lets Ruka open in October and ski into May, the longest season in the country. Most resorts run from November or December to April. Midwinter has the atmosphere but very short days; March and April combine full snow cover with real daylight, which is why the cross-country network is at its best then.',
       chooseTitle: 'Choosing a resort',
-      choosing: 'Levi is the largest, has the shortest airport transfer and the most après-ski. Ylläs has the longest runs and the biggest cross-country network with far less noise. Ruka has the longest season and slope-side lodging. Pyhä suits families and mogul skiers alike, Ounasvaara suits an evening after a day in Rovaniemi, and Suomu is the quiet option.',
+      choosing: 'Levi has the shortest airport transfer and the most après-ski. Ylläs has the longest runs and the biggest cross-country network with far less noise. Ruka has the longest season and slope-side lodging. Pyhä suits families and mogul skiers alike, Ounasvaara suits an evening after a day in Rovaniemi, and Suomu is the quiet option.',
       bring: "Rental gear is available at every resort and is easier to arrange on arrival than tours are. Bring goggles and a face covering, wind on an open fell does more damage than the temperature reading suggests. Cross-country skiers should check the track report before choosing a side of the fell, as grooming varies between villages.",
     },
     wellness: {

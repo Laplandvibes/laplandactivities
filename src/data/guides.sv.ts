@@ -25,7 +25,7 @@ const guides: Guides = {
     },
     yllas: {
       seasonsTitle: 'Ylläs säsong för säsong',
-      seasonWinter: 'Två byar delar ett fjäll och tillsammans 62 nedfarter, bland dem åk på över tre kilometer, de längsta i Finland. Runt omkring ligger ungefär 300 kilometer preparerat skidspår som når in i Pallas-Yllästunturi nationalpark. Himlen är mörk och öppen här, och därför startar norrskensturerna från själva fjället i stället för från en upplyst by.',
+      seasonWinter: 'Två byar delar ett fjäll och tillsammans 63 nedfarter, bland dem åk på över tre kilometer, de längsta i Finland. Runt omkring ligger ungefär 300 kilometer preparerat skidspår som når in i Pallas-Yllästunturi nationalpark. Himlen är mörk och öppen här, och därför startar norrskensturerna från själva fjället i stället för från en upplyst by.',
       seasonSummer: "När spåret smälter blir samma nationalpark vandringsmark, markerade leder över kalfjäll, gammal granskog och spänger genom myren. Sensommaren tillhör bär och svamp, och på hösten färgar ruskan sluttningarna före första snön. Sommaren på Ylläs är tyst på ett sätt som skidveckorna aldrig är.",
       planTitle: 'Planera en resa till Ylläs',
       planGetting: "Kittilä flygplats ligger ungefär 35 minuters bilväg bort. De två byarna ligger på var sin sida om fjället och vägen emellan är lång, så välj sida innan du bokar. Äkäslompolo är den lugnare, i Ylläsjärvi finns barerna. Bil gör det betydligt enklare att röra sig mellan dem.",
@@ -119,7 +119,7 @@ const guides: Guides = {
       covers: "Sex fjäll i den här guiden har liftar. Ounasvaara ovanför Rovaniemi, Levi, Ylläs, Ruka, Pyhä och Suomu. Tillsammans täcker de allt från en nybörjarbacke i staden till Finlands längsta nedfarter på Ylläs. Vid sidan av liftarna rymmer kategorin längdskidor, snöskovandring i gammelskog, fatbike och skridskor.",
       whenToGo: 'Lagrad snö låter Ruka öppna i oktober och åka in i maj, landets längsta säsong. De flesta orter går från november eller december till april. Midvintern har stämningen men mycket korta dagar; mars och april kombinerar fullt snötäcke med riktigt dagsljus, och då är spårnätet som bäst.',
       chooseTitle: 'Att välja skidort',
-      choosing: 'Levi är störst, har kortast flygplatstransfer och mest afterski. Ylläs har de längsta nedfarterna och det största spårnätet med betydligt mindre liv och rörelse. Ruka har längst säsong och boende vid backen. Pyhä passar både familjer och puckelåkare, Ounasvaara en kväll efter en dag i Rovaniemi, och Suomu är det tysta alternativet.',
+      choosing: 'Levi har kortast flygplatstransfer och mest afterski. Ylläs har de längsta nedfarterna och det största spårnätet med betydligt mindre liv och rörelse. Ruka har längst säsong och boende vid backen. Pyhä passar både familjer och puckelåkare, Ounasvaara en kväll efter en dag i Rovaniemi, och Suomu är det tysta alternativet.',
       bring: "Uthyrning finns på varje ort och ordnas lättare på plats än turerna. Ta med goggles och ansiktsskydd, vinden på kalfjäll gör mer skada än termometern antyder. Längdåkare bör kolla spårrapporten innan de väljer sida av fjället, eftersom prepareringen skiljer sig mellan byarna.",
     },
     wellness: {
