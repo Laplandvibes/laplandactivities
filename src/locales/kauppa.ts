@@ -47,7 +47,7 @@ const fi: KauppaCopy = {
   luovuttu: { max: 'hintaraja', time: 'kesto', month: 'kuukausi', place: 'paikka', kind: 'laji' }, ja: 'ja',
   hintarajasta: 'Mukana ovat vain retket, joiden hinnan olemme lukeneet.',
   lapset: 'Lapset', lapsetAlkaen: 'Lapset alkaen {x}.', aikuinen: 'Aikuiset', alkaen: 'alkaen', henkilo: '/ henkilö', valitseKesto: 'Valitse kesto',
-  varaa: 'Varaa', katsoHinta: 'Katso hinta ja varaa', varaaNimi: 'Varaa GetYourGuidessa, {nimi}', kumppanilinkki: 'Kumppanilinkki',
+  varaa: 'Varaa', katsoHinta: 'Katso hinta ja\u00A0varaa', varaaNimi: 'Varaa GetYourGuidessa, {nimi}', kumppanilinkki: 'Kumppanilinkki',
   omatOtsikko: 'Suoraan paikallisilta yrityksiltä', omatJohdanto: 'Varaat retken järjestävältä yritykseltä. LaplandVibes on tarkistanut jokaisen retken.', muutOtsikko: 'Kumppanien retket',
   lisaa: 'Näytä lisää retkiä', kaikki: 'Näytä kaikki {n} retkeä',
   alaviite: 'Hinnat on luettu {pvm} järjestäjien omilta sivuilta. Varaat retken GetYourGuidessa, jossa näet lopullisen hinnan ja vapaat ajat. Kuva näyttää retken lajin, ei aina samaa retkeä.',

@@ -10,6 +10,10 @@ const juuri = (p) => new URL(`../${p}`, import.meta.url).href;
 const polku = (p) => fileURLToPath(new URL(`../${p}`, import.meta.url));
 const { KAUPPA_LAJIT, KAUPPA_PAIKAT, KAUPPA_RETKET } = await import(juuri('src/data/kauppa.ts'));
 const { KAUPPA_SUOSIO } = await import(juuri('src/data/kauppaSuosio.ts'));
+const { KAUPPAHINNAT } = await import(juuri('src/data/kauppaHinnat.ts'));
+const { KAUPPA_KUVAT } = await import(juuri('src/data/kauppaKuvat.ts'));
+const { TOINEN_KUVA } = await import(juuri('src/data/tanaanKuvat.ts'));
+const { TANAAN_RETKET } = await import(juuri('src/shared/tanaan/retket.ts'));
 const { EI_VALINTOJA, hae, hintaTuore, jarjesta, kaudella, kestoluokka, kirjoitaValinnat, lueValinnat, omaKortti, suodata, tuoteKortti, omatKortit } = await import(juuri('src/lib/kauppa.ts'));
 const { nimiIlmanMittaa, samatRetket } = await import(juuri('src/lib/samaRetki.ts'));
 
@@ -149,4 +153,17 @@ test('kumppanin sama retki eri mittaisina löytyy kummallakin kestolla', () => {
   const kelkka = kortit.filter((k) => k.avain === 't1107299');
   assert.deepEqual(['short', 'half', 'day'].map((time) => suodata(kelkka, v({ time })).length), [1, 1, 0]);
   assert.deepEqual(kelkka[0].kestot, [120, 240]);
+});
+
+test('Mitä tänään -osan kuvat eivät ole etusivun korteissa', () => {
+  const lyhin = (r) => KAUPPAHINNAT[`t${r.kestot ? r.kestot[0].id : r.id}`]?.aikuinen ?? null;
+  const etusivu = jarjesta(KAUPPA_RETKET.map((r) => tuoteKortti(r, lyhin(r), KAUPPA_SUOSIO.indexOf(r.id))), 'best').slice(0, 12).map((k) => KAUPPA_KUVAT[k.tuote.id]);
+  for (const r of TANAAN_RETKET) {
+    const kuva = KAUPPA_KUVAT[TOINEN_KUVA[r.id]];
+    assert.ok(kuva, r.id);
+    assert.ok(!etusivu.includes(kuva), `${r.id}: ${kuva} on myös etusivun ruudukossa`);
+  }
+  // Kolmessa kortissa ei ole samaa kuvaa, kun retki on eri.
+  const kuvat = new Map(TANAAN_RETKET.map((r) => [r.sama ?? r.id, TOINEN_KUVA[r.id]]));
+  assert.equal(new Set(kuvat.values()).size, kuvat.size);
 });

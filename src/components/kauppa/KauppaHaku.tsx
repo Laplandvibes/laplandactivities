@@ -34,18 +34,19 @@ export default function KauppaHaku({ kauppa, t, sivu }: { kauppa: Kauppa; t: Kau
     const n = kuuNimi.format(new Date(2026, m - 1, 15));
     return { m, nimi: n.charAt(0).toLocaleUpperCase(locale) + n.slice(1) };
   });
-  const maarat = (n: number) => (n > 0 ? ` (${n})` : '');
+  // Määrä on muissa vaihtoehdoissa. Valitun määrä lukee napissa, ja pisinkin nimi mahtuu kenttään puhelimella.
+  const maarat = (n: number, valittu: boolean) => (n > 0 && !valittu ? ` (${n})` : '');
   const teksti = maaraTeksti(lahin ? t.retkia : t.nayta, osumat.length, locale);
   const mittaa = () => trackEvent('shop_search', { kind: v.kind ?? 'all', place: v.place ?? 'all', month: v.month ?? 0, max: v.max ?? 0, results: osumat.length, page: sivu });
   return (
     <div className="kp-haku" role="search">
       <Kentta id="kp-mita" nimi={t.mita} arvo={v.kind ?? ''} vaihda={(x) => aseta({ kind: (x || null) as KauppaLaji | null })}>
         <option value="">{t.kaikkiLajit}</option>
-        {KAUPPA_LAJIT.map((l) => <option key={l} value={l}>{t.laji[l]}{maarat(maara({ kind: l }))}</option>)}
+        {KAUPPA_LAJIT.map((l) => <option key={l} value={l}>{t.laji[l]}{maarat(maara({ kind: l }), v.kind === l)}</option>)}
       </Kentta>
       <Kentta id="kp-missa" nimi={t.missa} arvo={v.place ?? ''} vaihda={(x) => aseta({ place: (x || null) as KauppaPaikka | null })}>
         <option value="">{t.kokoLappi}</option>
-        {KAUPPA_PAIKAT.map((p) => <option key={p} value={p}>{t.paikka[p]}{maarat(maara({ place: p }))}</option>)}
+        {KAUPPA_PAIKAT.map((p) => <option key={p} value={p}>{t.paikka[p]}{maarat(maara({ place: p }), v.place === p)}</option>)}
       </Kentta>
       <Kentta id="kp-milloin" nimi={t.milloin} arvo={v.month ? String(v.month) : ''} vaihda={(x) => aseta({ month: x ? Number(x) : null })}>
         <option value="">{t.milloinVain}</option>

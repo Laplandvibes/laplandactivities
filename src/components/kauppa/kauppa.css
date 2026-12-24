@@ -22,8 +22,8 @@
 .kp-haku { position: relative; z-index: 2; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: -24px; padding: 10px; border: 1.5px solid #9DB4D2; border-radius: 20px; background: #fff; box-shadow: 0 2px 4px rgb(0 47 108 / .08), 0 24px 40px -24px rgb(0 47 108 / .6); }
 .kp-kentta { position: relative; min-width: 0; height: 54px; border: 1.5px solid #9DB4D2; border-radius: 13px; background: #F4F8FD; }
 .kp-kentta[data-valittu] { border-color: #002F6C; background: #E4EDF8; }
-.kp-kentta label { position: absolute; left: 13px; top: 6px; font-size: 13px; font-weight: 600; line-height: 1.2; color: #334155; pointer-events: none; }
-.kp-kentta select { width: 100%; height: 100%; padding: 21px 40px 4px 13px; border: 0; border-radius: 12px; background: transparent; appearance: none; font: 700 16px/1.25 var(--font-body); letter-spacing: -.01em; color: #0F172A; text-overflow: ellipsis; cursor: pointer; }
+.kp-kentta label { position: absolute; left: 12px; top: 5px; font-size: 14px; font-weight: 600; line-height: 1.2; color: #334155; pointer-events: none; }
+.kp-kentta select { width: 100%; height: 100%; padding: 21px 37px 4px 12px; border: 0; border-radius: 12px; background: transparent; appearance: none; font: 700 16px/1.25 var(--font-body); letter-spacing: -.025em; color: #0F172A; text-overflow: ellipsis; cursor: pointer; }
 .kp-kentta svg, .kp-jarjestys svg { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); width: 28px; height: 28px; padding: 6px; border-radius: 9px; background: #DCE9F7; color: #002F6C; stroke-width: 2.4; pointer-events: none; }
 .kp-hae.kp-hae { grid-column: 1 / -1; min-height: 50px; padding: 8px 18px; border-radius: 13px; font-size: 17px; white-space: nowrap; }
 
@@ -63,7 +63,7 @@
 .kp-merkit { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; }
 .kp-merkit button { border-color: #6485AE; background: #DCE9F7; color: #002F6C; }
 .kp-merkit svg { width: 16px; height: 16px; }
-.kp-merkit .kp-tyhjenna { border-color: transparent; background: transparent; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: #9DB4D2; }
+.kp-merkit .kp-tyhjenna { padding-inline: 6px; border-color: transparent; background: transparent; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: #9DB4D2; }
 .kp-lahin { margin-top: 12px; padding: 12px 16px; border: 1.5px solid #9DB4D2; border-left: 5px solid #DB2777; border-radius: 12px; background: #fff; font-size: 16.5px; line-height: 1.45; text-wrap: pretty; }
 .kp-pieni { margin-top: 10px; font-size: 15px; line-height: 1.5; color: #334155; text-wrap: pretty; }
 .kp-alaviite { max-width: 92ch; margin-top: 18px; }
@@ -99,7 +99,7 @@
 @media (max-width: 639.98px) {
   .kp-tanaan > svg:last-child { display: none; }
   .kp-ruudukko .rk { border-radius: 16px; }
-  .kp-ruudukko .rk-laji { left: 7px; top: 7px; max-width: calc(100% - 14px); min-height: 25px; padding: 3px 9px; font-size: 13px; }
+  .kp-ruudukko .rk-laji { left: 7px; top: 7px; max-width: calc(100% - 14px); min-height: 25px; padding: 3px 9px; font-size: 13.5px; }
   .kp-ruudukko .rk-levy { padding: 10px 10px 9px; }
   .kp-ruudukko .rk-nimi { margin: 0; }
   .kp-ruudukko .rk h3 { font-size: 16.5px; line-height: 1.2; letter-spacing: -.018em; hyphens: auto; hyphenate-limit-chars: 12 4 4; }
@@ -107,19 +107,19 @@
   .kp-ruudukko .rk-tiedot { gap: 5px; margin-top: auto; padding-top: 9px; }
   .kp-ruudukko .rk-tiedot > div { min-height: 34px; padding: 3px 6px; border-radius: 10px; }
   .kp-ruudukko .rk-tiedot b { font-size: 14.5px; }
-  .kp-ruudukko .rk-tiedot small { font-size: 13px; }
+  .kp-ruudukko .rk-tiedot small { font-size: 13.5px; }
   .kp-ruudukko .rk-tiedot svg { width: 16px; height: 16px; }
-  .kp-ruudukko .rk-lisa { margin-top: 7px; font-size: 13px; }
-  .kp-ruudukko .rk-lisa:has(> .kp-mitat) { margin-top: auto; padding-top: 9px; }
+  .kp-ruudukko .rk-lisa { margin-top: 7px; font-size: 13.5px; }
+  .kp-ruudukko .rk-levy:not(:has(.rk-tiedot)) .rk-lisa { margin-top: auto; padding-top: 9px; }
   .kp-mitat { gap: 5px; }
-  .kp-mitat a { flex-direction: column; align-items: center; padding: 3px 1px; border-radius: 10px; font-size: 13px; }
+  .kp-mitat a { flex-direction: column; align-items: center; padding: 3px 1px; border-radius: 10px; font-size: 13.5px; }
   .kp-mitat b { font-size: 14.5px; }
   .kp-mitat + p { margin-top: 7px; }
   .kp-ruudukko .rk-hinta { flex-direction: column; align-items: stretch; gap: 7px; min-height: 0; padding: 9px 9px 9px; }
   .kp-ruudukko .rk-hinta p { padding-inline: 2px; font-size: 13.5px; }
   .kp-ruudukko .rk-hinta p b { font-size: 22px; }
   .kp-ruudukko .rk-hinta p b > span { font-size: 13.5px; }
-  .kp-ruudukko .rk-nappi { min-height: 44px; padding: 0 6px; font-size: 15px; }
+  .kp-ruudukko .rk-nappi { min-height: 44px; padding: 0 6px; font-size: 15px; text-wrap: balance; }
 }
 @media (min-width: 640px) {
   .kp-ruudukko { gap: 16px; margin-top: 16px; }
@@ -148,6 +148,7 @@
   .kp-hae.kp-hae { grid-column: auto; min-height: 60px; min-width: 218px; padding-inline: 24px; }
   .kp-lajit { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); margin: 16px 0 0; padding: 0; overflow: visible; }
   .kp-lajit button { width: auto; }
+  .kp-lajit span { font-size: 13.5px; letter-spacing: -.02em; }
   .kp-tanaan { gap: 12px; min-height: 48px; margin-top: 12px; padding: 6px 18px; border-radius: 15px; font-size: 17px; }
   .kp-lajit img { height: 62px; }
   .kp-palkki { display: flex; margin-top: 18px; gap: 20px; }
@@ -164,6 +165,7 @@
 @media (min-width: 1024px) and (max-width: 1439.98px) { .kp-lajit button:nth-child(n + 11) { display: none; } }
 @media (min-width: 1440px) {
   .kp-lajit { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 11px; }
+  .kp-lajit span { letter-spacing: -.03em; }
   .kp-lajit img { height: 68px; }
   .kp-yla > div { padding-block: 34px 74px; }
   .kp-yla h1 { font-size: 54px; }
@@ -185,7 +187,7 @@
   .kp-kentta select { padding-top: 27px; font-size: 18px; }
   .kp-hae.kp-hae { min-height: 66px; min-width: 250px; font-size: 19px; }
   .kp-lajit img { height: 78px; }
-  .kp-lajit span { padding: 8px 1px 10px; font-size: 15px; letter-spacing: -.025em; }
+  .kp-lajit span { padding: 8px 1px 10px; font-size: 14.5px; letter-spacing: -.025em; }
   .kp-palkki h2 { font-size: 34px; }
 }
 

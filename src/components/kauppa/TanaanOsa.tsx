@@ -2,6 +2,7 @@ import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { KAUPPA_RETKET } from '../../data/kauppa';
 import { KAUPPA_KUVAT } from '../../data/kauppaKuvat';
+import { TOINEN_KUVA } from '../../data/tanaanKuvat';
 import { focalFor } from '../../data/images';
 import { useHtmlLang, useLang, useLocalePath } from '../../i18n/useLang';
 import { respImg } from '../../lib/respImg';
@@ -17,12 +18,6 @@ import PhotoCredit from '../PhotoCredit';
 import { sido } from '../osat/apu';
 
 const OSOITE = '/api/tanaan';
-/** Sama retki voi olla myös etusivun ruudukossa, joten täällä sillä on toisen samanlaisen retken kuva. */
-const TOINEN_KUVA: Record<string, string> = {
-  300556: '1106609', 437502: '404447', 195392: '468799', 349531: '462678', 509765: '330931', 486232: '97086', 1120706: '492901', 654057: '239642', 495459: '311913',
-  672280: '1220978', 96006: '699161', 97047: '183797', 1107156: '320613', 1107299: '997691', 673126: '853272', 1134130: '826892',
-  1107170: '828814', 1107191: '301148', 1106609: '805244', 1103626: '606672',
-};
 const paikaksi = (p: string | null): TanaanPaikka => (p === 'pyha-luosto' ? 'pyha' : p !== null && Object.prototype.hasOwnProperty.call(TANAAN_PAIKAT, p) ? (p as TanaanPaikka) : 'rovaniemi');
 
 /** Mitä tänään? retkikaupan korteilla. Aloituspaikka on haussa valittu paikkakunta, jos sieltä luetaan lähtöjä. */
