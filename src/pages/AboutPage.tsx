@@ -52,11 +52,13 @@ export default function AboutPage() {
 
       <main className="pt-16 pb-20 bg-deep-night min-h-screen">
         <PageBreadcrumb />
-        <div className="max-w-3xl mx-auto px-4 sm:px-6 pt-8">
+        {/* Tietokoneella sama leveys kuin yläpalkilla ja osiot kahdessa palstassa, muuten teksti jäi kapeaksi saarekkeeksi. */}
+        <div className="mx-auto max-w-3xl px-4 pt-8 sm:px-6 lg:max-w-screen-2xl xl:px-8">
           <p className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase mb-3">{c.eyebrow}</p>
           <h1 className="font-heading text-[33px] leading-tight sm:text-6xl text-snow tracking-wide mb-5 text-balance">{c.h1}</h1>
-          <p className="text-snow/80 text-lg leading-relaxed mb-10">{c.lead}</p>
+          <p className="mb-10 max-w-[68ch] text-lg leading-relaxed text-snow/80">{c.lead}</p>
 
+          <div className="lg:grid lg:grid-cols-2 lg:gap-x-16">
           {/* Kuka: aito valokuva perustajasta, ei kuvituskuvaa. */}
           <section className="grid grid-cols-1 sm:grid-cols-[160px_minmax(0,1fr)] gap-6 items-start mb-12">
             <img
@@ -94,7 +96,7 @@ export default function AboutPage() {
             </Link>
           </section>
 
-          <section className="mb-12 rounded-2xl border border-vibe-pink/25 bg-vibe-pink/5 p-6 sm:p-8">
+          <section className="mb-12 rounded-2xl border border-vibe-pink/25 bg-vibe-pink/5 p-6 sm:p-8 lg:self-start">
             <h2 className="font-heading text-3xl text-snow tracking-wide mb-3">{c.earnH2}</h2>
             <p className="text-snow/80 leading-relaxed">{c.earnBody}</p>
             {own.length > 0 && <p className="mt-3 text-snow/80 leading-relaxed">{c.earnLocal}</p>}
@@ -111,8 +113,9 @@ export default function AboutPage() {
               ))}
             </ul>
           </section>
+          </div>
 
-          <section className="mb-12 grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <section className="mb-12 grid grid-cols-1 sm:grid-cols-2 gap-6 lg:gap-x-16">
             <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-6">
               <h2 className="font-heading text-2xl text-snow tracking-wide mb-4">{c.factsH2}</h2>
               <dl className="space-y-2 text-sm">

@@ -3,7 +3,7 @@ import Retkikortti, { type RetkiTieto } from '../retkikortti/Retkikortti';
 import { TANAAN_PAIKAT, type TanaanPaikka, type TanaanVastaus } from './retket.ts';
 import { lahinPaikka, suomenPaiva, valitse, type Ehdotus, type Paikka } from './saannot.ts';
 import type { TanaanTekstit } from './tekstit.ts';
-import { euroa, isolla, kello, kesto, lampotila, maara } from './muotoilut.ts';
+import { euroa, isolla, kello, kesto, kilometrit, lampotila, maara } from './muotoilut.ts';
 import './tanaan.css';
 
 /** Mitä kortti näyttää retkestä: kutsujan omat kuva, nimi, järjestäjä ja varausnappi (luokka rk-nappi). */
@@ -67,7 +67,7 @@ export default function Tanaan({ tieto, tila, nyt, t, locale, paikka: aloitus, k
     : '';
   const tarjolla = tulos.ehdotukset.length === 0 ? '' : tulos.tanaan > 0 ? t.tarjollaTanaan.replace('{n}', String(tulos.tanaan)) : tulos.huomenna > 0 ? t.tarjollaHuomenna.replace('{n}', String(tulos.huomenna)) : t.tarjollaMyohemmin;
   const paiva = (e: Ehdotus) => (e.paivia === 0 ? t.tanaan : e.paivia === 1 ? t.huomenna : isolla(new Intl.DateTimeFormat(locale, { weekday: 'short', day: 'numeric', month: 'numeric', timeZone: 'UTC' }).format(new Date(`${e.lahto.pv}T12:00:00Z`)), locale));
-  const matka = (e: Ehdotus) => (oma ? t.matkaSinusta.replace('{n}', String(Math.max(1, e.km))) : e.km <= 2 ? t.lahtoKeskustasta.replace('{x}', t.paikat[paikka].mista) : t.matkaPaikasta.replace('{n}', String(e.km)).replace('{x}', t.paikat[paikka].mista));
+  const matka = (e: Ehdotus) => (oma ? t.matkaSinusta.replace('{matka}', kilometrit(Math.max(1, e.km), locale)) : e.km <= 2 ? t.lahtoKeskustasta.replace('{x}', t.paikat[paikka].mista) : t.matkaPaikasta.replace('{matka}', kilometrit(e.km, locale)).replace('{x}', t.paikat[paikka].mista));
 
   return (
     <div className="tn-kehys">

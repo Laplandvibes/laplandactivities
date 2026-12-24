@@ -10,4 +10,6 @@ export function lampotila(t: TanaanTekstit, n: number, locale: string): string {
 }
 /** "30 min", "2 h" tai "2,5 h". */
 export const kesto = (min: number, locale: string) => (min < 60 ? `${min} min` : `${new Intl.NumberFormat(locale, { maximumFractionDigits: 2 }).format(min / 60)} h`);
+/** "12 km": luku lukijan kielellä, eikä se irtoa yksiköstään. */
+export const kilometrit = (n: number, locale: string) => new Intl.NumberFormat(locale, { maximumFractionDigits: 0 }).format(n) + '\u00a0km';
 export const isolla = (s: string, locale: string) => s.charAt(0).toLocaleUpperCase(locale) + s.slice(1);

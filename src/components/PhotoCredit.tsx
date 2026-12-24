@@ -126,7 +126,7 @@ export function PhotoCreditList() {
         <ChevronDown className="h-5 w-5 shrink-0 text-[#002F6C] transition-transform [details[open]_&]:rotate-180" aria-hidden="true" />
       </summary>
       <p className="mb-4 text-base leading-relaxed text-[#0F172A]">{LIST_LEAD[lang] ?? LIST_LEAD.en}</p>
-      <ul className="columns-1 gap-6 pb-5 text-[14px] leading-relaxed text-[#334155] sm:columns-2">
+      <ul className="columns-1 gap-6 pb-5 text-[14px] leading-relaxed text-[#334155] sm:columns-2 lg:columns-3">
         {entries.map(([src, c]) => (
           <li key={src} className="break-inside-avoid mb-1">
             <Erotinrivi as="span" osat={[

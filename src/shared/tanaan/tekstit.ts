@@ -65,7 +65,7 @@ export const TANAAN_FI: TanaanTekstit = {
   klo: 'klo {x}',
   kestoJaMatka: 'Kesto {x}, {matka}',
   vapaana: 'Vapaana', paikkaa: { yksi: '{n} paikka', monta: '{n} paikkaa' }, paikkoja: 'Paikkoja', tilaa: 'on vapaana',
-  lahtoKeskustasta: 'lähtö {x}', matkaPaikasta: 'noin {n} km {x}', matkaSinusta: 'noin {n} km sinusta',
+  lahtoKeskustasta: 'lähtö {x}', matkaPaikasta: 'noin {matka} {x}', matkaSinusta: 'noin {matka} sinusta',
   tarjollaTanaan: 'Vapaita lähtöjä tänään {n}.', tarjollaHuomenna: 'Tänään ei ole enää vapaita lähtöjä, huomenna niitä on {n}.', tarjollaMyohemmin: 'Tänään ja huomenna ei ole vapaita lähtöjä. Tässä ovat seuraavat.',
   eiMitaan: 'Täältä ei löytynyt vapaita lähtöjä viikon sisällä.', virhe: 'Vapaita lähtöjä ei saatu juuri nyt luettua.', listaan: 'Katso kaikki retket',
   luettu: 'Vapaat paikat on luettu järjestäjien kalentereista {x}. Sää on Ilmatieteen laitoksen ennuste.',

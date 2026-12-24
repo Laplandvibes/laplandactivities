@@ -16,7 +16,7 @@ export default function Terms() {
         <meta name="description" content={c.metaDescription} />
         <link rel="canonical" href={`https://laplandactivities.fi${path}`.replace(/\/?$/, '/')} />
       </Helmet>
-      <TermsContent siteName="LaplandActivities" siteUrl="laplandactivities.fi" lang={lang} />
+      <div className="ak-ehdot"><TermsContent siteName="LaplandActivities" siteUrl="laplandactivities.fi" lang={lang} /></div>
     </>
   );
 }
