@@ -27,13 +27,15 @@ function syyLause(e: Ehdotus, t: TanaanTekstit, locale: string): string {
  * tekstit, kortin osat ja linkit. Sijaintia kysytään vain, kun kävijä painaa Lähelläni, eikä sitä lähetetä minnekään.
  * `kysymys` on paikka vapaalle kysymykselle ("meitä on kaksi ja lapsi, mitä illalla"), jota ei ole vielä.
  */
-export default function Tanaan({ tieto, tila, nyt, t, locale, paikka: aloitus, kortti, lista, kysymys }: {
+export default function Tanaan({ tieto, tila, nyt, t, locale, paikka: aloitus, kortti, lista, kysymys, paikkanapit = true }: {
   tieto: TanaanVastaus | null; tila: 'haetaan' | 'valmis' | 'virhe'; nyt: number; t: TanaanTekstit; locale: string;
   paikka: TanaanPaikka;
   kortti: (id: string) => TanaanKortti | null;
   /** Linkki koko listaan, kun vapaita lähtöjä ei ole. */
   lista: (p: TanaanPaikka) => ReactNode;
   kysymys?: ReactNode;
+  /** Paikkakuntien napit. Pois, kun samalla näkymällä on jo paikan valinta, kuten sovelluksen rulla. Lähelläni jää. */
+  paikkanapit?: boolean;
 }) {
   const [valittu, setValittu] = useState<TanaanPaikka | null>(null);
   const [oma, setOma] = useState<Paikka | null>(null);
@@ -66,6 +68,7 @@ export default function Tanaan({ tieto, tila, nyt, t, locale, paikka: aloitus, k
   const matka = (e: Ehdotus) => (oma ? t.matkaSinusta.replace('{n}', String(Math.max(1, e.km))) : e.km <= 2 ? t.lahtoKeskustasta.replace('{x}', t.paikat[paikka].mista) : t.matkaPaikasta.replace('{n}', String(e.km)).replace('{x}', t.paikat[paikka].mista));
 
   return (
+    <div className="tn-kehys">
     <div className="tn" data-tanaan={tama}>
       <div className="tn-yla">
         <div>
@@ -73,11 +76,11 @@ export default function Tanaan({ tieto, tila, nyt, t, locale, paikka: aloitus, k
           <p>{[saaLause, tarjolla].filter(Boolean).join(' ') || t.johdanto}</p>
         </div>
         <div className="tn-paikat" role="group" aria-label={t.valitse}>
-          <button type="button" className="tn-oma" aria-pressed={oma !== null} onClick={lahella}>
+          <button type="button" className="tn-oma" aria-pressed={oma !== null} onClick={oma && !paikkanapit ? () => { setOma(null); setValittu(null); } : lahella}>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z" /><circle cx="12" cy="10" r="2.4" /></svg>
             {haku === 'haetaan' ? t.haetaan : t.lahella}
           </button>
-          {(Object.keys(TANAAN_PAIKAT) as TanaanPaikka[]).map((p) => (
+          {paikkanapit && (Object.keys(TANAAN_PAIKAT) as TanaanPaikka[]).map((p) => (
             <button key={p} type="button" aria-pressed={!oma && p === paikka} onClick={() => { setOma(null); setValittu(p); setHaku('ei'); }}>{t.paikat[p].nimi}</button>
           ))}
         </div>
@@ -121,6 +124,7 @@ export default function Tanaan({ tieto, tila, nyt, t, locale, paikka: aloitus, k
         <ul>{t.saannot.map((s) => <li key={s}>{s}</li>)}</ul>
       </details>
       {tieto && tulos.ehdotukset.length > 0 && <p className="tn-pieni">{t.luettu.replace('{x}', t.klo.replace('{x}', new Intl.DateTimeFormat(locale, { hour: 'numeric', minute: '2-digit', timeZone: 'Europe/Helsinki' }).format(new Date(tieto.luettu))))}</p>}
+    </div>
     </div>
   );
 }

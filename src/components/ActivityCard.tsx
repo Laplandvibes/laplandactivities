@@ -13,6 +13,7 @@ import { KAUPPA_PAIKAT } from '../data/kauppa';
 import { KATEGORIAN_RETKET } from '../lib/kauppa';
 import { useLang, useLocalePath } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
+import { kauppaCopy } from '../locales/kauppa';
 import { localizeActivity, localizeDestination } from '../locales/data';
 import { getDestinationBySlug } from '../data/destinations';
 import TrustFacts from './TrustFacts';
@@ -102,7 +103,7 @@ export default function ActivityCard({ activity: rawActivity, image, levea, lyhy
       sid={gygSid} destination={gyg.path} className="rk-nappi"
       valinnat={{ ...KATEGORIAN_RETKET[rawActivity.categorySlug], place: KAUPPA_PAIKAT.find((p) => p === rawActivity.destinationSlug) ?? null }}
     >
-      {c.browseTours} <ArrowRight aria-hidden="true" />
+      {c.browseTours} {kauppaCopy(lang) ? <ArrowRight aria-hidden="true" /> : <ExternalLink aria-hidden="true" />}
     </SelaaRetkia>
   ) : bookable ? (
     <AffiliateCTA

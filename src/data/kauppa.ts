@@ -81,7 +81,7 @@ export const KAUPPA_RETKET: readonly KauppaRetki[] = [
   { id: '509765', nimi: 'Koko päivän moottorikelkkaretki erämaahan', lajit: ['snowmobile'], paikat: ['rovaniemi'], kesto: h(6), kuka: 'Wild About Lapland', kk: LUMI },
   { id: '1107299', nimi: 'Kelkkasafari ja välipala nuotiolla', lajit: ['snowmobile'], paikat: ['ruka'], kesto: h(2, 4), kestot: [{ id: '1103626', min: 120 }, { id: '1107299', min: 240 }], kuka: 'Lammintupa', kk: POHJOINEN },
   { id: '790865', nimi: 'Moottorikelkkasafari tunturissa', lajit: ['snowmobile'], paikat: ['saariselka'], kesto: h(3.5), kuka: 'Lapland Welcome', kk: POHJOINEN },
-  { id: '96006', nimi: 'Koko päivän kelkkasafari Ylläksellä', lajit: ['snowmobile'], paikat: ['yllas'], kesto: h(6), kuka: 'Safartica', kk: POHJOINEN },
+  { id: '96006', nimi: 'Kelkkasafari Ylläksellä, koko päivä', lajit: ['snowmobile'], paikat: ['yllas'], kesto: h(6), kuka: 'Safartica', kk: POHJOINEN },
   { id: '699161', nimi: 'Moottorikelkkasafari uusilla kelkoilla', lajit: ['snowmobile'], paikat: ['rovaniemi'], kesto: h(3), kk: LUMI },
   { id: '330931', nimi: 'Moottorikelkkasafari erämaahan, koko päivä', lajit: ['snowmobile'], paikat: ['rovaniemi'], kesto: h(6), kk: LUMI },
   { id: '54455', nimi: 'Helppo moottorikelkkasafari Rovaniemellä', lajit: ['snowmobile'], paikat: ['rovaniemi'], kesto: h(1), kk: LUMI },
