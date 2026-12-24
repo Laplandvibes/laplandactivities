@@ -42,7 +42,7 @@
 .tn-pieni { font-size: 14.5px; color: #334155; text-wrap: pretty; }
 /* Kun paikan valinta on muualla, Lähelläni on otsikon rivillä oikealla. */
 .tn--yksi { position: relative; }
-.tn--yksi h2 { font-size: clamp(25px, 9cqi, 31px); line-height: 44px; }
+.tn--yksi h2 { font-size: clamp(24px, 7.9cqi, 31px); line-height: 44px; }
 .tn--yksi .tn-yla p { margin-top: 3px; }
 @container tn (min-width: 320px) {
   .tn--yksi .tn-paikat { position: absolute; right: 14px; top: 20px; margin: 0; padding: 0; }
