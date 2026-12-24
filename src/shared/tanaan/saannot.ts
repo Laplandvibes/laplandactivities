@@ -12,7 +12,8 @@
  *    kahdelle aikuiselle ja yhdelle lapselle.
  * 6. Sopii tähän säähän saa eniten pisteitä retken ajan sääennusteesta (saapisteet), joten se etsitään enintään kahden vuorokauden
  *    päästä. Revontuliretki kelpaa vain, kun revontulien mahdollisuus on retken aikana vähintään 25 %.
- * 7. Sama retki on vain yhdessä kortissa. Ensin valitaan edullisin, sitten lasten retki ja viimeisenä säähän sopiva.
+ * 7. Sama retki on vain yhdessä kortissa, myös eri mittaisena. Ensin valitaan edullisin, sitten lasten retki ja viimeisenä säähän
+ *    sopiva.
  * 8. Jos jollekin syylle ei löydy retkeä, sen paikalla on seuraava vapaa lähtö (syy Lähtee ensin).
  */
 import { TANAAN_PAIKAT, TANAAN_RETKET, type Lahto, type SaaTunti, type TanaanPaikka, type TanaanRetki, type TanaanVastaus } from './retket.ts';
@@ -139,11 +140,12 @@ export function valitse(v: TanaanVastaus | null, kavija: Paikka, nyt: number): T
   });
   type E = (typeof ehdokkaat)[number];
   const kaytetty = new Set<string>();
+  const sama = (r: TanaanRetki) => r.sama ?? r.id;
   /** Paras lähimmältä päivältä, jolta kelpaava retki löytyy. */
   const paras = (kelpaa: (e: E) => boolean, vertaa: (a: E, b: E) => number): E | null => {
-    const l = ehdokkaat.filter((e) => !kaytetty.has(e.retki.id) && kelpaa(e)).sort((a, b) => a.paivia - b.paivia || vertaa(a, b) || a.alku - b.alku || a.km - b.km);
+    const l = ehdokkaat.filter((e) => !kaytetty.has(sama(e.retki)) && kelpaa(e)).sort((a, b) => a.paivia - b.paivia || vertaa(a, b) || a.alku - b.alku || a.km - b.km);
     if (l.length === 0) return null;
-    kaytetty.add(l[0].retki.id);
+    kaytetty.add(sama(l[0].retki));
     return l[0];
   };
   const edullisin = paras(() => true, (a, b) => a.lahto.aikuinen - b.lahto.aikuinen);

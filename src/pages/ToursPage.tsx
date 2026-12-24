@@ -3,6 +3,7 @@ import { Navigate } from 'react-router-dom';
 import PageBreadcrumb from '../components/PageBreadcrumb';
 import KauppaTulokset from '../components/kauppa/Kauppa';
 import KauppaHaku from '../components/kauppa/KauppaHaku';
+import KauppaOppaat from '../components/kauppa/KauppaOppaat';
 import LajiLaatat from '../components/kauppa/LajiLaatat';
 import '../components/kauppa/kauppa.css';
 import { useLang, useLocalePath } from '../i18n/useLang';
@@ -13,6 +14,7 @@ function Lista({ t }: { t: KauppaCopy }) {
   const to = useLocalePath();
   const kauppa = useKauppa();
   return (
+    <>
     <div className="kp kp--lista min-h-screen">
       <Helmet>
         <title>{t.lista.title}</title>
@@ -20,9 +22,9 @@ function Lista({ t }: { t: KauppaCopy }) {
         <meta name="robots" content="noindex, follow" />
         <link rel="canonical" href={`https://laplandactivities.fi${to('/tours')}/`} />
       </Helmet>
-      <PageBreadcrumb />
       <div className="ev-sisus">
         <header className="kp-listaots">
+          <PageBreadcrumb variant="inline" />
           <h1>{t.lista.h1}</h1>
           <p>{t.lista.lead}</p>
         </header>
@@ -31,6 +33,8 @@ function Lista({ t }: { t: KauppaCopy }) {
         <KauppaTulokset kauppa={kauppa} t={t} sivu="lista" />
       </div>
     </div>
+    <KauppaOppaat otsikko={t.oppaat.otsikko} johdanto={t.oppaat.johdanto} />
+    </>
   );
 }
 

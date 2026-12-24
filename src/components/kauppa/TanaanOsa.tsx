@@ -17,7 +17,13 @@ import PhotoCredit from '../PhotoCredit';
 import { sido } from '../osat/apu';
 
 const OSOITE = '/api/tanaan';
-const paikaksi = (p: string | null): TanaanPaikka => (p !== null && Object.prototype.hasOwnProperty.call(TANAAN_PAIKAT, p) ? (p as TanaanPaikka) : 'rovaniemi');
+/** Sama retki voi olla myös etusivun ruudukossa, joten täällä sillä on toisen samanlaisen retken kuva. */
+const TOINEN_KUVA: Record<string, string> = {
+  300556: '1106609', 437502: '404447', 195392: '468799', 349531: '462678', 509765: '330931', 486232: '97086', 1120706: '492901', 654057: '239642', 495459: '311913',
+  672280: '1220978', 96006: '699161', 97047: '183797', 1107156: '320613', 1107299: '997691', 673126: '853272', 1134130: '826892',
+  1107170: '828814', 1107191: '301148', 1106609: '805244', 1103626: '606672',
+};
+const paikaksi = (p: string | null): TanaanPaikka => (p === 'pyha-luosto' ? 'pyha' : p !== null && Object.prototype.hasOwnProperty.call(TANAAN_PAIKAT, p) ? (p as TanaanPaikka) : 'rovaniemi');
 
 /** Mitä tänään? retkikaupan korteilla. Aloituspaikka on haussa valittu paikkakunta, jos sieltä luetaan lähtöjä. */
 export default function TanaanOsa({ t, haettu }: { t: KauppaCopy; haettu: string | null }) {
@@ -26,9 +32,9 @@ export default function TanaanOsa({ t, haettu }: { t: KauppaCopy; haettu: string
   const to = useLocalePath();
   const { tieto, tila, nyt } = useTanaan(OSOITE);
   const kortti = (id: string): TanaanKortti | null => {
-    const r = KAUPPA_RETKET.find((x) => x.id === id);
+    const r = KAUPPA_RETKET.find((x) => x.id === id || x.kestot?.some((k) => k.id === id));
     if (!r) return null;
-    const kuva = KAUPPA_KUVAT[id];
+    const kuva = KAUPPA_KUVAT[TOINEN_KUVA[id] ?? id];
     const paikka = r.missa ?? t.paikka[r.paikat[0]];
     return {
       nimi: tavuta(sido(r.nimi), lang), kuka: r.kuka ? `${paikka}, ${r.kuka}` : paikka,
@@ -43,7 +49,7 @@ export default function TanaanOsa({ t, haettu }: { t: KauppaCopy; haettu: string
       <div className="ev-sisus">
         <Tanaan
           key={paikaksi(haettu)} tieto={tieto} tila={tila} nyt={nyt} t={t.tanaan} locale={locale} paikka={paikaksi(haettu)} kortti={kortti}
-          lista={(p) => <Link to={`${to('/tours')}/?place=${p}`} className="lvy-nappi lvy-nappi--sini">{t.tanaan.listaan} <ArrowRight aria-hidden="true" /></Link>}
+          lista={(p) => <Link to={`${to('/tours')}/?place=${p === 'pyha' ? 'pyha-luosto' : p}`} className="lvy-nappi lvy-nappi--sini">{t.tanaan.listaan} <ArrowRight aria-hidden="true" /></Link>}
         />
       </div>
     </section>

@@ -2,8 +2,31 @@
 export interface KauppaHinta { aikuinen: number; lapsi?: number; luettu: string; sivu: string }
 
 export const KAUPPAHINNAT: Record<string, KauppaHinta> = /*JSON*/{
+  "t1103626": {
+    "aikuinen": 105,
+    "luettu": "2026-12-24",
+    "sivu": "lammintupa.fi"
+  },
+  "t1106609": {
+    "aikuinen": 70,
+    "lapsi": 55,
+    "luettu": "2026-12-24",
+    "sivu": "lammintupa.fi"
+  },
   "t1107156": {
     "aikuinen": 170,
+    "lapsi": 115,
+    "luettu": "2026-12-24",
+    "sivu": "lammintupa.fi"
+  },
+  "t1107170": {
+    "aikuinen": 120,
+    "lapsi": 95,
+    "luettu": "2026-12-24",
+    "sivu": "lammintupa.fi"
+  },
+  "t1107191": {
+    "aikuinen": 40,
     "luettu": "2026-12-24",
     "sivu": "lammintupa.fi"
   },
@@ -24,6 +47,7 @@ export const KAUPPAHINNAT: Record<string, KauppaHinta> = /*JSON*/{
   },
   "t195392": {
     "aikuinen": 89,
+    "lapsi": 69,
     "luettu": "2026-12-24",
     "sivu": "wildaboutlapland.com"
   },
@@ -46,6 +70,7 @@ export const KAUPPAHINNAT: Record<string, KauppaHinta> = /*JSON*/{
   },
   "t349531": {
     "aikuinen": 145,
+    "lapsi": 109,
     "luettu": "2026-12-24",
     "sivu": "wildaboutlapland.com"
   },
@@ -56,6 +81,7 @@ export const KAUPPAHINNAT: Record<string, KauppaHinta> = /*JSON*/{
   },
   "t437502": {
     "aikuinen": 189,
+    "lapsi": 141.75,
     "luettu": "2026-12-24",
     "sivu": "safartica.com"
   },
@@ -78,7 +104,7 @@ export const KAUPPAHINNAT: Record<string, KauppaHinta> = /*JSON*/{
     "sivu": "beyondarctic.com"
   },
   "t486232": {
-    "aikuinen": 115,
+    "aikuinen": 119,
     "luettu": "2026-12-24",
     "sivu": "nordicadventures.fi"
   },
@@ -94,13 +120,21 @@ export const KAUPPAHINNAT: Record<string, KauppaHinta> = /*JSON*/{
   },
   "t654057": {
     "aikuinen": 145,
+    "lapsi": 125,
     "luettu": "2026-12-24",
     "sivu": "keowilderness.com"
   },
   "t672280": {
     "aikuinen": 119,
+    "lapsi": 89.25,
     "luettu": "2026-12-24",
     "sivu": "safartica.com"
+  },
+  "t673126": {
+    "aikuinen": 149,
+    "lapsi": 79,
+    "luettu": "2026-12-24",
+    "sivu": "kairankutsu.fi"
   },
   "t790865": {
     "aikuinen": 179,
@@ -120,6 +154,7 @@ export const KAUPPAHINNAT: Record<string, KauppaHinta> = /*JSON*/{
   },
   "t97047": {
     "aikuinen": 89,
+    "lapsi": 66.75,
     "luettu": "2026-12-24",
     "sivu": "safartica.com"
   }

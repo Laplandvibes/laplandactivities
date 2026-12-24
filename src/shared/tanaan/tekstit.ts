@@ -21,6 +21,7 @@ export interface TanaanTekstit {
   nyt: string; nytTaivas: string;
   tanaan: string; huomenna: string;
   klo: string;
+  kesto: string;
   vapaana: string; paikkaa: { yksi: string; monta: string }; paikkoja: string; tilaa: string;
   lahtoKeskustasta: string; matkaPaikasta: string; matkaSinusta: string;
   tarjollaTanaan: string; tarjollaHuomenna: string; tarjollaMyohemmin: string;
@@ -39,6 +40,7 @@ export const TANAAN_FI: TanaanTekstit = {
     levi: { nimi: 'Levi', missa: 'Levillä', mista: 'Levin keskustasta' },
     yllas: { nimi: 'Ylläs', missa: 'Ylläksellä', mista: 'Äkäslompolosta' },
     ruka: { nimi: 'Ruka', missa: 'Rukalla', mista: 'Rukan keskustasta' },
+    pyha: { nimi: 'Pyhä', missa: 'Pyhällä', mista: 'Pyhätunturilta' },
   },
   valitse: 'Valitse paikkakunta',
   lahella: 'Lähelläni',
@@ -57,6 +59,7 @@ export const TANAAN_FI: TanaanTekstit = {
   nyt: '{paikka} on nyt {x}.', nytTaivas: '{paikka} on nyt {x} ja {taivas}.',
   tanaan: 'Tänään', huomenna: 'Huomenna',
   klo: 'klo {x}',
+  kesto: 'Kesto {x}',
   vapaana: 'Vapaana', paikkaa: { yksi: '{n} paikka', monta: '{n} paikkaa' }, paikkoja: 'Paikkoja', tilaa: 'on vapaana',
   lahtoKeskustasta: 'lähtö {x}', matkaPaikasta: 'noin {n} km {x}', matkaSinusta: 'noin {n} km sinusta',
   tarjollaTanaan: 'Vapaita lähtöjä tänään {n}.', tarjollaHuomenna: 'Tänään ei ole enää vapaita lähtöjä, huomenna niitä on {n}.', tarjollaMyohemmin: 'Tänään ja huomenna ei ole vapaita lähtöjä. Tässä ovat seuraavat.',

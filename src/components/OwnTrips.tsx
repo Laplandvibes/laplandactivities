@@ -4,17 +4,21 @@ import { useHtmlLang, useLang, useLocalePath } from '../i18n/useLang';
 import { trackEvent } from '../lib/analytics';
 import { durationText, euroText } from '../lib/externalBooking';
 import { tripHref, type OwnTrip } from '../lib/ownTrips';
+import { nimiIlmanMittaa } from '../lib/samaRetki';
 import { TAYSI_RUUDUKKO, taysiRivi } from '../lib/taysiRivi';
 import { RETKET } from '../locales/retket';
 import { VARAA } from '../locales/varaa';
 import Retkikortti, { type RetkiTieto } from '../shared/retkikortti/Retkikortti';
+import { kestotTeksti } from './kauppa/apu';
 
 /**
  * [LV-OMAT-RETKET] The trips local companies sell through LaplandVibes (lib/ownTrips.ts), as cards. They are not affiliate links:
  * the company is the seller and is named on the card, and the button opens the booking page of this site.
  */
-export function OwnTripCard({ trip, placement, showPlace = true, wide }: {
+export function OwnTripCard({ trip, lengths = [], placement, showPlace = true, wide }: {
   trip: OwnTrip; placement: string; showPlace?: boolean;
+  /** The same trip in its other lengths, the shortest first and `trip` among them (lib/samaRetki.ts). Each opens its own booking. */
+  lengths?: readonly OwnTrip[];
   /** The card has a row of its own at these widths: the picture on the left and the facts on the right. */
   wide?: { md: boolean; lg: boolean };
 }) {
@@ -29,7 +33,11 @@ export function OwnTripCard({ trip, placement, showPlace = true, wide }: {
   // Two facts: how long, and how old one must be. Without an age limit the card tells the season; an empty box is never drawn.
   const month = (m: number) => new Intl.DateTimeFormat(locale, { month: 'short' }).format(new Date(2026, m - 1, 15));
   const facts: RetkiTieto[] = [];
-  if (trip.durationMinutes !== null) facts.push({ ikoni: 'kello', nimi: v.factDuration, arvo: durationText(trip.durationMinutes, locale) });
+  const many = lengths.length > 1;
+  const title = many ? nimiIlmanMittaa(trip.title) : trip.title;
+  const times = many ? kestotTeksti(lengths.map((x) => x.durationMinutes ?? 0), locale) : [];
+  const link = { ...(external ? { target: '_blank', rel: 'noopener' } : {}), onClick: () => trackEvent('own_trip_open', { placement, category: trip.category, mode: trip.booking }) };
+  if (!many && trip.durationMinutes !== null) facts.push({ ikoni: 'kello', nimi: v.factDuration, arvo: durationText(trip.durationMinutes, locale) });
   if (trip.minAge !== null) facts.push({ ikoni: 'ika', nimi: v.factAge, arvo: v.ageYears.replace('{n}', String(trip.minAge)) });
   else if (trip.seasonFrom !== null && trip.seasonTo !== null) facts.push({ ikoni: 'kausi', nimi: t.when, arvo: `${month(trip.seasonFrom)}–${month(trip.seasonTo)}` });
   // The legal form is on the booking page with the business ID; the card says the name people know.
@@ -40,18 +48,26 @@ export function OwnTripCard({ trip, placement, showPlace = true, wide }: {
       className="rk--koko lv-vaalea"
       kuva={{ src: trip.image }}
       laji={t.cat[trip.category]}
-      nimi={trip.title}
+      nimi={title}
       nimenKieli={trip.textLang}
       kuka={<>{showPlace && `${trip.dest}, `}<span data-own-trip-company>{company}</span></>}
       levea={wide && { ...wide, teksti: trip.summary }}
       tiedot={facts}
+      lisa={many && (
+        <div className="kp-mitat" role="group" aria-label={v.factDuration}>
+          {lengths.map((x, i) => (
+            <a key={x.id} href={tripHref(x, lang, to, placement)} {...link} aria-label={t.bookAria.replace('{title}', `${title}, ${times[i]}`)}>
+              <b>{times[i]}</b>{x.fromCents !== null && <span>{euroText(x.fromCents, locale)}</span>}
+            </a>
+          ))}
+        </div>
+      )}
       hinta={trip.fromCents === null ? null : { ennen: priceBefore.trim(), arvo: euroText(trip.fromCents, locale), jalkeen: priceAfter.trim() }}
       nappi={
         <a
           href={tripHref(trip, lang, to, placement)}
-          {...(external ? { target: '_blank', rel: 'noopener' } : {})}
-          aria-label={t.bookAria.replace('{title}', trip.title)}
-          onClick={() => trackEvent('own_trip_open', { placement, category: trip.category, mode: trip.booking })}
+          {...link}
+          aria-label={t.bookAria.replace('{title}', title)}
           className="rk-nappi"
         >
           {t.book}

@@ -57,7 +57,7 @@ async function lueKalenteri(r: TanaanRetki, paivat: readonly string[], hae: Hae)
     const [vuosi, kuu] = k.split('-').map(Number);
     const res = await hae(`https://widgets.bokun.io/widgets/${r.kanava}/activity/${r.tuote}/${vuosi}/${kuu}?currency=EUR&sessionId=${crypto.randomUUID()}&lang=en_GB`, {
       method: 'POST', headers: { 'User-Agent': UA, Accept: 'application/json', 'Content-Type': 'application/json' }, signal: AbortSignal.timeout(8000),
-      body: JSON.stringify({ pricingCategories: [{ id: r.aikuinen, quantity: 1 }, ...(r.lapsi === undefined ? [] : [{ id: r.lapsi, quantity: 1 }])] }),
+      body: JSON.stringify({ pricingCategories: [{ id: r.aikuinen, quantity: r.vahintaan ?? 1 }, ...(r.lapsi === undefined ? [] : [{ id: r.lapsi, quantity: 1 }])] }),
     });
     if (!res.ok) throw new Error(`kalenteri ${res.status}`);
     return lahdotKalenterista(r, await res.json(), paivat);

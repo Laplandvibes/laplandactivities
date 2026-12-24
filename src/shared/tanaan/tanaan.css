@@ -24,6 +24,7 @@
 .tn-kortit .rk-tiedot svg { display: none; }
 .tn-kortit .rk-tiedot b { font-size: 16.5px; }
 .tn-syy { font-size: 15px; line-height: 1.4; color: #0F172A; text-wrap: pretty; }
+.tn-syy b { font-weight: 720; }
 .tn-merkinta { margin-top: 4px !important; font-size: 13.5px; }
 .tn-tyhja { height: 420px; border: 1.5px solid #9DB4D2; border-radius: 22px; background: #fff; }
 .tn-ei { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-top: 16px; padding: 18px; border: 1.5px solid #9DB4D2; border-radius: 18px; background: #fff; }

@@ -24,7 +24,7 @@ function Ruudukko({ kortit, valinnat, t, sid, puhelin = kortit.length }: { korti
         const { luokka, iso } = solu(i, kortit.length);
         return (
           <div key={k.avain} className={i >= puhelin ? `${luokka} max-sm:hidden` : luokka}>
-            {k.oma ? <OwnTripCard trip={k.oma} placement={sid} showPlace wide={{ md: false, lg: false }} /> : <KauppaKortti retki={k.tuote!} t={t} sid={sid} laji={valinnat.kind} iso={iso} />}
+            {k.oma ? <OwnTripCard trip={k.oma} lengths={k.omat} placement={sid} showPlace wide={{ md: false, lg: false }} /> : <KauppaKortti retki={k.tuote!} t={t} sid={sid} laji={valinnat.kind} iso={iso} />}
           </div>
         );
       })}

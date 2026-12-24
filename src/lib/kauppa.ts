@@ -5,6 +5,7 @@
  */
 import { KAUPPA_LAJIT, KAUPPA_PAIKAT, type KauppaLaji, type KauppaPaikka, type KauppaRetki } from '../data/kauppa.ts';
 import type { OwnTrip } from './ownTrips.ts';
+import { samatRetket } from './samaRetki.ts';
 
 export const KESTOT = ['short', 'half', 'day'] as const;
 export type KestoValinta = (typeof KESTOT)[number];
@@ -62,12 +63,16 @@ export interface Kauppakortti {
   paikat: readonly KauppaPaikka[];
   /** Lyhin ja pisin kesto minuutteina, null = ei kerrottu. */
   kesto: readonly [number, number] | null;
+  /** Jokainen kesto, kun sama retki on eri mittaisina. Muuten null. */
+  kestot: readonly number[] | null;
   kk: readonly [number, number] | null;
-  /** Aikuisen hinta euroina, null = ei tiedossa juuri nyt. */
+  /** Aikuisen hinta euroina, null = ei tiedossa juuri nyt. Eri mittaisista alin. */
   hinta: number | null;
   /** Pienempi on suositumpi. */
   sija: number;
   oma: OwnTrip | null;
+  /** Oma retki eri mittaisina, lyhin ensin. Tyhjä, kun mittoja on yksi. */
+  omat: readonly OwnTrip[];
   tuote: KauppaRetki | null;
 }
 
@@ -83,11 +88,14 @@ export function kestoluokka(kesto: readonly [number, number] | null): KestoValin
   return kesto[0] <= 120 ? 'short' : kesto[0] <= 300 ? 'half' : 'day';
 }
 
+/** Eri mittaisina myytävä retki löytyy jokaisella kestollaan. */
+const kestoOsuu = (k: Kauppakortti, time: KestoValinta): boolean => (k.kestot ? k.kestot.some((m) => kestoluokka([m, m]) === time) : kestoluokka(k.kesto) === time);
+
 const osuu = (k: Kauppakortti, v: Valinnat): boolean =>
   (!v.kind || k.lajit.includes(v.kind)) &&
   (!v.place || k.paikat.includes(v.place)) &&
   (!v.month || kaudella(k.kk, v.month)) &&
-  (!v.time || kestoluokka(k.kesto) === v.time) &&
+  (!v.time || kestoOsuu(k, v.time)) &&
   // Hintarajalla mukana ovat vain retket, joiden hinta tiedetään: tuntematon hinta ei ole halpa.
   (!v.max || (k.hinta !== null && k.hinta <= v.max));
 
@@ -162,13 +170,22 @@ export function omaKortti(t: OwnTrip, sija: number): Kauppakortti {
   const laji: KauppaLaji = t.category === 'hiking' || t.category === 'paddling' || t.category === 'other' ? 'nature' : t.category;
   const paikka = Object.prototype.hasOwnProperty.call(OMA_PAIKKA, t.dest) ? OMA_PAIKKA[t.dest] : null;
   return {
-    avain: t.id, lajit: [laji], paikat: paikka ? [paikka] : [], kesto: t.durationMinutes === null ? null : [t.durationMinutes, t.durationMinutes],
+    avain: t.id, lajit: [laji], paikat: paikka ? [paikka] : [], kesto: t.durationMinutes === null ? null : [t.durationMinutes, t.durationMinutes], kestot: null,
     kk: t.seasonFrom === null || t.seasonTo === null ? null : [t.seasonFrom, t.seasonTo],
-    hinta: t.fromCents === null ? null : t.fromCents / 100, sija, oma: t, tuote: null,
+    hinta: t.fromCents === null ? null : t.fromCents / 100, sija, oma: t, omat: [], tuote: null,
   };
 }
+/** Paikallisten yritysten retket kortteina. Sama retki eri mittaisina on yksi kortti, jonka hinta on alin. */
+export function omatKortit(trips: readonly OwnTrip[]): Kauppakortti[] {
+  return samatRetket(trips).map((ryhma, i) => {
+    if (ryhma.length === 1) return omaKortti(ryhma[0], i);
+    const halvin = ryhma.reduce((a, b) => ((b.fromCents ?? Infinity) < (a.fromCents ?? Infinity) ? b : a));
+    const kestot = ryhma.map((t) => t.durationMinutes!);
+    return { ...omaKortti(halvin, i), kesto: [kestot[0], kestot[kestot.length - 1]], kestot, omat: ryhma };
+  });
+}
 export function tuoteKortti(r: KauppaRetki, hinta: number | null, sija: number): Kauppakortti {
-  return { avain: `t${r.id}`, lajit: r.lajit, paikat: r.paikat, kesto: r.kesto ?? null, kk: r.kk ?? null, hinta, sija, oma: null, tuote: r };
+  return { avain: `t${r.id}`, lajit: r.lajit, paikat: r.paikat, kesto: r.kesto ?? null, kestot: r.kestot?.map((k) => k.min) ?? null, kk: r.kk ?? null, hinta, sija, oma: null, omat: [], tuote: r };
 }
 
 /** Kategoriasivun nappi avaa retkilistan näillä valinnoilla. */

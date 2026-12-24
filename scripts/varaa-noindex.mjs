@@ -38,6 +38,18 @@ for (const page of PAGES) for (const p of PREFIXES) {
   }
   done += 1;
 }
+/**
+ * The list of all trips (/<lang>/tours/) is drawn in the visitor's browser too: `noindex, follow` until its cards are in the served
+ * HTML, so search engines follow its links but do not list an empty shell. Its canonical stays: every filtered address points to it.
+ */
+for (const p of PREFIXES) {
+  const file = join(DIST, p, 'tours', 'index.html');
+  if (!existsSync(file)) continue;
+  const html = readFileSync(file, 'utf8').replace(ROBOTS, '').replace(/<\/head>/i, '  <meta name="robots" content="noindex, follow" />\n</head>');
+  if (!/<link\s+rel=["']canonical["']/i.test(html)) { console.error(`[varaa-noindex] ${file}: canonical missing`); process.exit(1); }
+  writeFileSync(file, html);
+  console.log(`[varaa-noindex] ${p || 'en'}/tours: noindex, follow`);
+}
 const all = PREFIXES.length * PAGES.length;
 if (done !== all) {
   console.error(`[varaa-noindex] found ${done}/${all} shells in dist/`);

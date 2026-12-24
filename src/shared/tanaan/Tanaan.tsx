@@ -3,7 +3,7 @@ import Retkikortti, { type RetkiTieto } from '../retkikortti/Retkikortti';
 import { TANAAN_PAIKAT, type TanaanPaikka, type TanaanVastaus } from './retket.ts';
 import { lahinPaikka, suomenPaiva, valitse, type Ehdotus, type Paikka } from './saannot.ts';
 import type { TanaanTekstit } from './tekstit.ts';
-import { euroa, isolla, kello, lampotila, maara } from './muotoilut.ts';
+import { euroa, isolla, kello, kesto, lampotila, maara } from './muotoilut.ts';
 import './tanaan.css';
 
 /** Mitä kortti näyttää retkestä: kutsujan omat kuva, nimi, järjestäjä ja varausnappi (luokka rk-nappi). */
@@ -102,7 +102,7 @@ export default function Tanaan({ tieto, tila, nyt, t, locale, paikka: aloitus, k
                   className="rk--koko lv-vaalea"
                   kuva={k.kuva} kuvanPaalla={k.kuvanPaalla}
                   laji={t.syy[e.syy]} nimi={k.nimi} kuka={k.kuka} tiedot={tiedot}
-                  lisa={<><p className="tn-syy">{syy ? `${syy}, ${matka(e)}` : isolla(matka(e), locale)}</p>{k.merkinta && <p className="tn-merkinta">{k.merkinta}</p>}</>}
+                  lisa={<>{syy && <p className="tn-syy"><b>{syy}</b></p>}<p className="tn-syy">{t.kesto.replace('{x}', kesto(e.retki.kesto, locale))}, {matka(e)}</p>{k.merkinta && <p className="tn-merkinta">{k.merkinta}</p>}</>}
                   hinta={{ arvo: euroa(e.lahto.aikuinen, locale), jalkeen: t.henkilo }}
                   nappi={k.nappi}
                 />

@@ -10,12 +10,14 @@ const juuri = (p) => new URL(`../${p}`, import.meta.url).href;
 const polku = (p) => fileURLToPath(new URL(`../${p}`, import.meta.url));
 const { KAUPPA_LAJIT, KAUPPA_PAIKAT, KAUPPA_RETKET } = await import(juuri('src/data/kauppa.ts'));
 const { KAUPPA_SUOSIO } = await import(juuri('src/data/kauppaSuosio.ts'));
-const { EI_VALINTOJA, hae, hintaTuore, jarjesta, kaudella, kestoluokka, kirjoitaValinnat, lueValinnat, omaKortti, suodata, tuoteKortti } = await import(juuri('src/lib/kauppa.ts'));
+const { EI_VALINTOJA, hae, hintaTuore, jarjesta, kaudella, kestoluokka, kirjoitaValinnat, lueValinnat, omaKortti, suodata, tuoteKortti, omatKortit } = await import(juuri('src/lib/kauppa.ts'));
+const { nimiIlmanMittaa, samatRetket } = await import(juuri('src/lib/samaRetki.ts'));
 
 const HINNAT = { 462526: 63, 300556: 87, 404948: 35, 654057: 145, 495459: 95, 790865: 179, 195392: 89, 1120706: 135 };
 const kortit = KAUPPA_RETKET.map((r) => tuoteKortti(r, HINNAT[r.id] ?? null, KAUPPA_SUOSIO.indexOf(r.id)));
 const v = (yli) => ({ ...EI_VALINTOJA, ...yli });
-const oma = (yli = {}) => omaKortti({ id: 'aaaaaaaa-1', category: 'snowmobile', dest: 'Kilpisjärvi', title: 'Retki', summary: null, textLang: 'fi', durationMinutes: 180, minAge: null, seasonFrom: 11, seasonTo: 5, fromCents: 20500, per: 'person', image: 'x', company: 'Yritys Oy', booking: 'external', ...yli }, 0);
+const omaRetki = (yli = {}) => ({ id: 'aaaaaaaa-1', category: 'snowmobile', dest: 'Kilpisjärvi', title: 'Retki', summary: null, textLang: 'fi', durationMinutes: 180, minAge: null, seasonFrom: 11, seasonTo: 5, fromCents: 20500, per: 'person', image: 'x', company: 'Yritys Oy', booking: 'external', ...yli });
+const oma = (yli = {}) => omaKortti(omaRetki(yli), 0);
 
 test('jokainen rivi on yksi tuote, jolla on nimi, laji ja paikka', () => {
   const ids = KAUPPA_RETKET.map((r) => r.id);
@@ -30,6 +32,16 @@ test('jokainen rivi on yksi tuote, jolla on nimi, laji ja paikka', () => {
     if (r.kesto) assert.ok(r.kesto[0] > 0 && r.kesto[1] >= r.kesto[0]);
     if (r.kk) assert.ok(r.kk.every((k) => k >= 1 && k <= 12));
   }
+  // Sama retki eri mittaisina: lyhin ensin, jokaisella oma tuote, ja kortin oma tuote on yksi niistä.
+  const mitat = KAUPPA_RETKET.filter((r) => r.kestot);
+  assert.ok(mitat.length >= 2);
+  for (const r of mitat) {
+    assert.ok(r.kestot.length > 1 && r.kestot.some((k) => k.id === r.id), r.nimi);
+    assert.deepEqual(r.kestot.map((k) => k.min), [...new Set(r.kestot.map((k) => k.min))].sort((a, b) => a - b), r.nimi);
+    assert.deepEqual([...r.kesto], [r.kestot[0].min, r.kestot.at(-1).min], r.nimi);
+  }
+  const kaikki = KAUPPA_RETKET.flatMap((r) => (r.kestot ? r.kestot.map((k) => k.id) : [r.id]));
+  assert.equal(new Set(kaikki).size, kaikki.length, 'sama tuote kahdessa kortissa');
   const nimet = KAUPPA_RETKET.map((r) => `${r.nimi}|${r.paikat[0]}`);
   assert.equal(new Set(nimet).size, nimet.length, 'kahdella saman paikan retkellä on sama nimi');
 });
@@ -108,4 +120,33 @@ test('tyhjää listaa ei näytetä, ja sivu tietää, mistä valinnasta luovutti
 test('hinta vanhenee seitsemässä päivässä', () => {
   const nyt = Date.parse('2026-12-31T12:00:00Z');
   assert.ok(hintaTuore('2026-12-25', nyt) && !hintaTuore('2026-12-23', nyt));
+});
+
+test('nimi ilman mittaa on sama retki', () => {
+  for (const n of ['Huskyajelu 15 min', 'Huskyajelu, 30 minuuttia', 'Huskyajelu (1 tunti)', '30 minuutin huskyajelu', 'Tunnin huskyajelu', 'Puolen tunnin huskyajelu', 'Huskyajelu 1,5 h', 'Huskyajelu 2–3 tuntia', 'Huskyajelu 5 km']) assert.equal(nimiIlmanMittaa(n), 'Huskyajelu', n);
+  assert.equal(nimiIlmanMittaa('Husky ride 15 minutes'), 'Husky ride');
+  assert.equal(nimiIlmanMittaa('Safari 3 tunturin yli'), 'Safari 3 tunturin yli');
+  assert.equal(nimiIlmanMittaa('Yötön yö 24 asteessa'), 'Yötön yö 24 asteessa');
+  assert.equal(nimiIlmanMittaa('Lumikenkäretki'), 'Lumikenkäretki');
+});
+
+test('saman yrityksen sama retki eri mittaisina on yksi kortti, jossa on alin hinta', () => {
+  const r = (id, title, durationMinutes, fromCents, yli = {}) => omaRetki({ id, title, durationMinutes, fromCents, category: 'husky', dest: 'Rovaniemi', ...yli });
+  const kolme = [r('c', 'Huskyajelu 60 min', 60, 18900), r('a', 'Huskyajelu 15 min', 15, 8900), r('b', 'Huskyajelu 30 min', 30, 12900)];
+  const [k, ...muut] = omatKortit(kolme);
+  assert.equal(muut.length, 0);
+  assert.deepEqual([k.avain, k.hinta, k.kestot, k.kesto, k.omat.map((o) => o.id)], ['a', 89, [15, 30, 60], [15, 60], ['a', 'b', 'c']]);
+  // Haku löytää kortin jokaisella kestolla.
+  const pitka = omatKortit([r('a', 'Huskysafari 1 h', 60, 9900), r('b', 'Huskysafari 4 h', 240, 19900)])[0];
+  assert.deepEqual(['short', 'half', 'day'].map((time) => suodata([pitka], v({ time })).length), [1, 1, 0]);
+  // Eri yritys, laji, paikka, hintatapa tai kausi, sama kesto kahdesti tai puuttuva kesto: omat kortit.
+  for (const yli of [{ company: 'Toinen Oy' }, { category: 'reindeer' }, { dest: 'Levi' }, { per: 'group' }, { seasonFrom: 12 }, { durationMinutes: 15 }, { durationMinutes: null }, { title: 'Porotila 30 min' }]) {
+    assert.equal(samatRetket([kolme[1], { ...kolme[2], ...yli }]).length, 2, JSON.stringify(yli));
+  }
+});
+
+test('kumppanin sama retki eri mittaisina löytyy kummallakin kestolla', () => {
+  const kelkka = kortit.filter((k) => k.avain === 't1107299');
+  assert.deepEqual(['short', 'half', 'day'].map((time) => suodata(kelkka, v({ time })).length), [1, 1, 0]);
+  assert.deepEqual(kelkka[0].kestot, [120, 240]);
 });

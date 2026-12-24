@@ -9,11 +9,13 @@
  * tapa ld     = sivun rakenteinen tieto (Offer), aikuisen hinta
  * tapa teksti = hinta näkyvästä tekstistä, malli jokaiselle sivulle erikseen: [1] aikuinen, [2] lapsi
  * tapa bokun  = järjestäjän sivulle upotettu varauskalenteri (widgets.bokun.io/widgets, robots.txt sallii), halvin vapaa lähtö
+ *               ja lapsen hinta samalta lähdöltä
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { randomUUID } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import { TANAAN_RETKET } from '../src/shared/tanaan/retket.ts';
 
 const TIEDOSTO = path.join(path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'), 'src/data/kauppaHinnat.ts');
 const MERKKI = '/*JSON*/';
@@ -23,24 +25,17 @@ const tauko = (ms) => new Promise((r) => setTimeout(r, ms));
 /** Hyväksytään ilman tarkistusta vain, jos muutos edelliseen on enintään 60 %. */
 const PIDATYS = 0.6;
 
+/** Järjestäjän oma sivu, jonka varauskalenterista hinta luetaan. */
+const KALENTERIN_SIVU = {
+  300556: 'snowmobilepark.com', 437502: 'safartica.com', 672280: 'safartica.com', 96006: 'safartica.com', 97047: 'safartica.com', 195392: 'wildaboutlapland.com', 349531: 'wildaboutlapland.com',
+  509765: 'wildaboutlapland.com', 486232: 'nordicadventures.fi', 1120706: 'arcticgm.com', 654057: 'keowilderness.com', 495459: 'icekarting.fi', 673126: 'kairankutsu.fi', 1107156: 'lammintupa.fi',
+  1107299: 'lammintupa.fi', 1107170: 'lammintupa.fi', 1107191: 'lammintupa.fi', 1106609: 'lammintupa.fi', 1103626: 'lammintupa.fi', 1134130: 'rukaadventures.fi',
+};
 const LAHTEET = {
-  t1120706: { tapa: 'bokun', kanava: 'a49e5e42-748a-46dc-a9f3-faab670a5b7b', tuote: 1101809, sivu: 'arcticgm.com' },
-  t1107156: { tapa: 'bokun', kanava: '67ca850f-b2dc-462e-9ec5-a301e6c9b2c7', tuote: 383949, sivu: 'lammintupa.fi' },
-  t1107299: { tapa: 'bokun', kanava: '67ca850f-b2dc-462e-9ec5-a301e6c9b2c7', tuote: 958039, sivu: 'lammintupa.fi' },
-  t1134130: { tapa: 'bokun', kanava: '4773b1a5-f78a-46aa-80f6-043eea80b392', tuote: 153687, sivu: 'rukaadventures.fi' },
-  t654057: { tapa: 'bokun', kanava: '198ddfe4-c7d7-4f17-8b90-a6f3d96a2e70', tuote: 858545, sivu: 'keowilderness.com' },
-  t672280: { tapa: 'ld', url: 'https://www.safartica.com/experience/seeking-northern-lights-photo-tour-yllas/' },
-  t96006: { tapa: 'ld', url: 'https://www.safartica.com/experience/escape-to-wilderness-full-day-snowmobile-safari-in-yllas/' },
-  t97047: { tapa: 'ld', url: 'https://www.safartica.com/experience/snowshoe-delight-in-yllas/' },
-  t437502: { tapa: 'ld', url: 'https://www.safartica.com/experience/wild-run-5-km-husky-safari/' },
-  t509765: { tapa: 'ld', url: 'https://wildaboutlapland.com/snowmobile-rovaniemi/full-day-snowmobile-tour-in-rovaniemi/' },
-  t349531: { tapa: 'ld', url: 'https://wildaboutlapland.com/rovaniemi-hike/korouoma-canyon-frozen-waterfalls/' },
-  t195392: { tapa: 'ld', url: 'https://wildaboutlapland.com/rovaniemi-activities/ice-fishing-trip/' },
-  t486232: { tapa: 'ld', url: 'https://www.nordicadventures.fi/adventures/daytime-ice-floating' },
+  // Samat retket ja hintaluokat kuin Mitä tänään -osassa, joten hinta on molemmissa sama.
+  ...Object.fromEntries(TANAAN_RETKET.map((r) => [`t${r.id}`, { tapa: 'bokun', kanava: r.kanava, tuote: r.tuote, aikuinen: r.aikuinen, lapsi: r.lapsi, vahintaan: r.vahintaan, sivu: KALENTERIN_SIVU[r.id] }])),
   t468799: { tapa: 'ld', url: 'https://beyondarctic.com/tour/ice-fishing-on-a-frozen-lake-in-levi/' },
-  t300556: { tapa: 'teksti', url: 'https://snowmobilepark.com/tours/reindeer-experience-with-sledge-ride/', malli: /Adults 14\+ €\s*([\d.,]+) Children 4–13 €\s*([\d.,]+)/ },
   t311913: { tapa: 'teksti', url: 'https://accesslapland.com/ice-karting-in-lapland/', malli: /From €\s*([\d.,]+) \/ adult/ },
-  t495459: { tapa: 'teksti', url: 'https://icekarting.fi/ice-karting/', malli: /Standard program\s*([\d.,]+)\s*€ \/ person/ },
   t790865: { tapa: 'teksti', url: 'https://www.laplandwelcome.fi/activities/winter/inari-saariselka/snowmobile-safari-on-tundra/', malli: /Starting from\s*([\d.,]+)\s*€\/adult,\s*([\d.,]+)\s*€\/child/ },
   t462526: { tapa: 'teksti', url: 'https://bearhillhusky.com/winter-tours/husky-rides-at-santa-claus-village/', malli: /Price:\s*([\d.,]+)\s*€ \/ adult[^,]*,\s*([\d.,]+)\s*€ \/ child/ },
   t462648: { tapa: 'teksti', url: 'https://bearhillhusky.com/winter-tours/running-with-the-pack-winter-tour/', malli: /Price:\s*([\d.,]+)\s*€ \/ adult[^,]*,\s*([\d.,]+)\s*€ \/ child/ },
@@ -72,22 +67,20 @@ async function lueTeksti({ url, malli }) {
   const m = teksti(h).match(malli); if (!m) throw new Error('hintaa ei löytynyt tekstistä');
   return { aikuinen: luku(m[1]), ...(m[2] ? { lapsi: luku(m[2]) } : {}) };
 }
-async function lueBokun({ kanava, tuote }) {
-  const B = `https://widgets.bokun.io/widgets/${kanava}`;
-  const a = (await (await hae(`${B}/activity/${tuote}?currency=EUR&lang=en_GB`, { headers: { Accept: 'application/json' } })).json()).activity;
-  const luokat = a?.pricingCategories ?? []; if (!luokat.length) throw new Error('kalenterissa ei hintaluokkia');
-  const aikuinen = luokat.find((c) => c.defaultCategory) ?? luokat.find((c) => !(c.maxAge > 0 && c.maxAge < 18)) ?? luokat[0];
-  const sid = randomUUID(); const nyt = new Date(); let halvin = null;
+async function lueBokun({ kanava, tuote, aikuinen, lapsi, vahintaan = 1 }) {
+  const B = `https://widgets.bokun.io/widgets/${kanava}`; const sid = randomUUID(); const nyt = new Date(); let halvin = null;
+  const luokat = [{ id: aikuinen, quantity: vahintaan }, ...(lapsi ? [{ id: lapsi, quantity: 1 }] : [])];
+  const eur = (r, id) => { const t = r.priceByPricingCategory?.find((c) => c.pricingCategoryId === id)?.categoryPrice; const n = typeof t === 'string' && t.includes('€') ? Number(t.replace(/[^\d.]/g, '')) : NaN; return n > 0 ? n : null; };
   for (const n of [0, 1]) {
     const d = new Date(Date.UTC(nyt.getUTCFullYear(), nyt.getUTCMonth() + n, 1)); await tauko(1200);
-    const cal = (await (await hae(`${B}/activity/${tuote}/${d.getUTCFullYear()}/${d.getUTCMonth() + 1}?currency=EUR&sessionId=${sid}&lang=en_GB`, { method: 'POST', headers: { Accept: 'application/json', 'Content-Type': 'application/json' }, body: JSON.stringify({ pricingCategories: [{ id: aikuinen.id, quantity: 1 }] }) })).json()).calendar;
+    const cal = (await (await hae(`${B}/activity/${tuote}/${d.getUTCFullYear()}/${d.getUTCMonth() + 1}?currency=EUR&sessionId=${sid}&lang=en_GB`, { method: 'POST', headers: { Accept: 'application/json', 'Content-Type': 'application/json' }, body: JSON.stringify({ pricingCategories: luokat }) })).json()).calendar;
     for (const p of (cal?.weeks ?? []).flatMap((w) => w.days)) {
       if (p.activityAvailabilityStatus !== 'AVAILABLE' || new Date(p.dateObj).toISOString().slice(0, 10) < tanaan) continue;
-      for (const x of p.totalPriceByRate ?? []) { const s = x?.priceDetails; if (s?.currency === 'EUR' && s.amount > 0 && (halvin === null || s.amount < halvin)) halvin = s.amount; }
+      for (const x of p.totalPriceByRate ?? []) { const a = eur(x, aikuinen); if (a !== null && (halvin === null || a < halvin.aikuinen)) { const l = lapsi ? eur(x, lapsi) : null; halvin = { aikuinen: a, ...(l && l < a ? { lapsi: l } : {}) }; } }
     }
   }
   if (halvin === null) throw new Error('ei vapaita lähtöjä tässä ja ensi kuussa');
-  return { aikuinen: halvin };
+  return halvin;
 }
 
 const vanhat = fs.existsSync(TIEDOSTO) ? JSON.parse(fs.readFileSync(TIEDOSTO, 'utf8').split(MERKKI)[1] || '{}') : {};

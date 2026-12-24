@@ -2,19 +2,21 @@ import type { KauppaLaji, KauppaRetki } from '../../data/kauppa';
 import { KAUPPA_KUVAT } from '../../data/kauppaKuvat';
 import { focalFor } from '../../data/images';
 import { useHtmlLang, useLang } from '../../i18n/useLang';
-import { retkenHinta } from '../../lib/useKauppa';
+import { alinHinta, retkenHinta } from '../../lib/useKauppa';
 import { respImg } from '../../lib/respImg';
 import { tavuta } from '../../lib/tavut';
 import type { KauppaCopy } from '../../locales/kauppa';
 import Retkikortti, { type RetkiTieto } from '../../shared/retkikortti/Retkikortti';
+import { euroa } from '../../shared/tanaan/muotoilut';
 import AffiliateCTA from '../AffiliateCTA';
 import PhotoCredit from '../PhotoCredit';
 import { sido } from '../osat/apu';
-import { kestoTeksti } from './apu';
+import { kestoTeksti, kestotTeksti } from './apu';
 
 /**
  * Yksi kumppanin retki. Koko kortti on linkki juuri tähän retkeen, ei koskaan listaan. Hinta näkyy vain, kun se on luettu
  * viimeisten seitsemän päivän aikana, ja lasten hinta omana tietonaan. Järjestäjä on kortissa, kun se on tiedossa.
+ * Kun sama retki on eri mittaisina, jokainen kesto on linkki omaan varaukseensa ja kortin nappi vie halvimpaan.
  */
 export default function KauppaKortti({ retki, t, sid, laji, iso }: {
   retki: KauppaRetki; t: KauppaCopy;
@@ -27,13 +29,19 @@ export default function KauppaKortti({ retki, t, sid, laji, iso }: {
 }) {
   const lang = useLang();
   const locale = useHtmlLang();
-  const euro = (n: number) => `${new Intl.NumberFormat(locale, { maximumFractionDigits: 0 }).format(n)} €`;
-  const hinta = retkenHinta(retki.id);
+  const euro = (n: number) => euroa(n, locale);
+  const hinta = alinHinta(retki);
   const kuva = KAUPPA_KUVAT[retki.id];
   const paikka = retki.missa ?? t.paikka[retki.paikat[0]];
+  const nimet = retki.kestot && kestotTeksti(retki.kestot.map((k) => k.min), locale);
+  const kestot = retki.kestot?.map((k, i) => ({ id: k.id, kesto: nimet![i], hinta: retkenHinta(k.id) }));
+  const paa = kestot?.find((k) => hinta && k.hinta?.aikuinen === hinta.aikuinen) ?? kestot?.[0];
+  const varaa = (kesto?: string) => t.varaaNimi.replace('{nimi}', kesto ? `${retki.nimi}, ${kesto}` : retki.nimi);
   const tiedot: RetkiTieto[] = [];
-  if (retki.kesto) tiedot.push({ ikoni: 'kello', arvo: kestoTeksti(retki.kesto, locale) });
-  if (hinta?.lapsi) tiedot.push({ ikoni: 'ika', nimi: t.lapset, arvo: euro(hinta.lapsi) });
+  if (!kestot) {
+    if (retki.kesto) tiedot.push({ ikoni: 'kello', arvo: kestoTeksti(retki.kesto, locale) });
+    if (hinta?.lapsi) tiedot.push({ ikoni: 'ika', nimi: t.lapset, arvo: euro(hinta.lapsi) });
+  }
   return (
     <Retkikortti
       data-kauppa={retki.id}
@@ -44,10 +52,21 @@ export default function KauppaKortti({ retki, t, sid, laji, iso }: {
       nimi={tavuta(sido(retki.nimi), lang)}
       kuka={retki.kuka ? `${paikka}, ${retki.kuka}` : paikka}
       tiedot={tiedot}
-      lisa={t.kumppanilinkki}
+      lisa={kestot ? (
+        <>
+          <div className="kp-mitat" role="group" aria-label={t.valitseKesto}>
+            {kestot.map((k) => (
+              <AffiliateCTA key={k.id} partner="activities" sid={`${sid}_t${k.id}`} destination={`-t${k.id}`} aria-label={k.hinta ? `${varaa(k.kesto)}, ${euro(k.hinta.aikuinen)}` : varaa(k.kesto)}>
+                <b>{k.kesto}</b>{k.hinta && <span>{euro(k.hinta.aikuinen)}</span>}
+              </AffiliateCTA>
+            ))}
+          </div>
+          <p>{hinta?.lapsi ? `${t.lapsetAlkaen.replace('{x}', euro(hinta.lapsi))} ${t.kumppanilinkki}` : t.kumppanilinkki}</p>
+        </>
+      ) : t.kumppanilinkki}
       hinta={hinta && { ennen: t.alkaen, arvo: euro(hinta.aikuinen), jalkeen: t.henkilo }}
       nappi={
-        <AffiliateCTA partner="activities" sid={`${sid}_t${retki.id}`} destination={`-t${retki.id}`} className="rk-nappi" aria-label={t.varaaNimi.replace('{nimi}', retki.nimi)}>
+        <AffiliateCTA partner="activities" sid={`${sid}_t${paa?.id ?? retki.id}`} destination={`-t${paa?.id ?? retki.id}`} className="rk-nappi" aria-label={varaa(paa?.kesto)}>
           {hinta ? t.varaa : t.katsoHinta}
         </AffiliateCTA>
       }

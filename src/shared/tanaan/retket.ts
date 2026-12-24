@@ -14,6 +14,8 @@ export interface TanaanRetki {
   /** Kalenterin hintaluokat. */
   aikuinen: number;
   lapsi?: number;
+  /** Pienin varaus, jos se on enemmän kuin yksi: kalenteri näyttää lähdön vapaana vasta näin monelle. */
+  vahintaan?: number;
   ika: number | null;
   /** Minuuttia. */
   kesto: number;
@@ -21,6 +23,8 @@ export interface TanaanRetki {
   paikka: TanaanPaikka;
   lat: number;
   lng: number;
+  /** Pidemmän retken tunnus, kun sama retki on eri mittaisina. Kolmessa kortissa ei ole samaa retkeä kahdesti. */
+  sama?: string;
 }
 
 export const TANAAN_PAIKAT = {
@@ -28,6 +32,7 @@ export const TANAAN_PAIKAT = {
   levi: { lat: 67.8040, lng: 24.8025 },
   yllas: { lat: 67.6037, lng: 24.1500 },
   ruka: { lat: 66.1652, lng: 29.1500 },
+  pyha: { lat: 67.0200, lng: 27.2200 },
 } as const;
 export type TanaanPaikka = keyof typeof TANAAN_PAIKAT;
 
@@ -49,7 +54,12 @@ export const TANAAN_RETKET: readonly TanaanRetki[] = [
   { id: '96006', kanava: SAFARTICA, tuote: 25990, aikuinen: 18733, ika: 13, kesto: 360, saa: 'avoin', paikka: 'yllas', lat: 67.6037, lng: 24.1500 },
   { id: '97047', kanava: SAFARTICA, tuote: 26004, aikuinen: 18733, lapsi: 18734, ika: 4, kesto: 180, saa: 'metsa', paikka: 'yllas', lat: 67.6037, lng: 24.1500 },
   { id: '1107156', kanava: LAMMINTUPA, tuote: 383949, aikuinen: 69746, lapsi: 319405, ika: 0, kesto: 120, saa: 'metsa', paikka: 'ruka', lat: 66.1533, lng: 29.2474 },
+  { id: '1107170', kanava: LAMMINTUPA, tuote: 191568, aikuinen: 69746, lapsi: 319405, ika: 0, kesto: 90, saa: 'metsa', paikka: 'ruka', lat: 66.1533, lng: 29.2474, sama: '1107156' },
+  { id: '1107191', kanava: LAMMINTUPA, tuote: 76333, aikuinen: 1183098, vahintaan: 2, ika: 0, kesto: 30, saa: 'metsa', paikka: 'ruka', lat: 66.1534, lng: 29.2476 },
+  { id: '1106609', kanava: LAMMINTUPA, tuote: 76328, aikuinen: 50709, lapsi: 643347, ika: 0, kesto: 120, saa: 'metsa', paikka: 'ruka', lat: 66.1533, lng: 29.2470 },
+  { id: '1103626', kanava: LAMMINTUPA, tuote: 672077, aikuinen: 662285, ika: null, kesto: 120, saa: 'metsa', paikka: 'ruka', lat: 66.1530, lng: 29.2480, sama: '1107299' },
   { id: '1107299', kanava: LAMMINTUPA, tuote: 958039, aikuinen: 662285, ika: null, kesto: 240, saa: 'avoin', paikka: 'ruka', lat: 66.1535, lng: 29.2476 },
+  { id: '673126', kanava: 'fbc46fa5-f82b-49e6-84fb-037b497c4349', tuote: 73582, aikuinen: 1087222, lapsi: 178159, ika: 0, kesto: 90, saa: 'metsa', paikka: 'pyha', lat: 66.9991, lng: 27.3662 },
   { id: '1134130', kanava: '4773b1a5-f78a-46aa-80f6-043eea80b392', tuote: 153687, aikuinen: 15790, ika: 12, kesto: 180, saa: 'taivas', paikka: 'ruka', lat: 66.1634, lng: 29.1210 },
 ];
 

@@ -31,6 +31,11 @@ export interface KauppaRetki {
   missa?: string;
   /** Kesto minuutteina, lyhin ja pisin. */
   kesto?: readonly [number, number];
+  /**
+   * Sama retki eri mittaisina, lyhin ensin: järjestäjän sivulla sisältö on sama ja vain pituus vaihtuu, mutta jokaisella on oma
+   * tuotenumeronsa. Kortti on yksi, ja siinä näkyy jokainen kesto.
+   */
+  kestot?: readonly { id: string; min: number }[];
   kuka?: string;
   /** Kausi ensimmäisestä viimeiseen kuukauteen. Puuttuu = ympäri vuoden. */
   kk?: readonly [number, number];
@@ -48,7 +53,8 @@ export const KAUPPA_RETKET: readonly KauppaRetki[] = [
   { id: '462648', nimi: 'Huskyajelu 5 km ja kennelkierros', lajit: ['husky'], paikat: ['rovaniemi'], kesto: h(2.25), kuka: 'Bearhill Husky', kk: LUMI },
   { id: '437502', nimi: 'Huskysafari päivällä', lajit: ['husky'], paikat: ['rovaniemi'], kesto: h(1.5), kuka: 'Safartica', kk: LUMI },
   { id: '654057', nimi: 'Huskyajelu 5 km Levillä', lajit: ['husky'], paikat: ['levi'], kesto: h(2), kuka: 'Keo Wilderness', kk: POHJOINEN },
-  { id: '1107156', nimi: 'Huskysafari 10 km, välipala ja nuotio', lajit: ['husky'], paikat: ['ruka'], kesto: h(2), kuka: 'Lammintupa', kk: POHJOINEN },
+  { id: '1107156', nimi: 'Huskysafari, välipala ja nuotio', lajit: ['husky'], paikat: ['ruka'], kesto: h(1.5, 2), kestot: [{ id: '1107170', min: 90 }, { id: '1107156', min: 120 }], kuka: 'Lammintupa', kk: POHJOINEN },
+  { id: '1107191', nimi: 'Perheen huskyajelu 2,5 km', lajit: ['husky'], paikat: ['ruka'], kesto: h(0.5), kuka: 'Lammintupa', kk: POHJOINEN },
   { id: '331216', nimi: 'Huskyseikkailu 6 km, ohjaat itse', lajit: ['husky'], paikat: ['rovaniemi'], kesto: h(3.5), kuka: 'Apukka Resort', kk: LUMI },
   { id: '239642', nimi: 'Huskysafari 1–20 km, valitse matka', lajit: ['husky'], paikat: ['rovaniemi'], kesto: h(2.5, 4.5), kuka: 'NordicUnique Travels', kk: LUMI },
   { id: '404447', nimi: 'Huskysafari 7 km, ohjaat itse', lajit: ['husky'], paikat: ['levi'], kesto: h(3), kuka: 'Snowmobile Park Levi', kk: POHJOINEN },
@@ -65,7 +71,7 @@ export const KAUPPA_RETKET: readonly KauppaRetki[] = [
 
   // ── Porot ──
   { id: '300556', nimi: 'Porotila ja rekiajelu', lajit: ['reindeer'], paikat: ['rovaniemi'], kesto: h(2.5), kuka: 'Arctic Circle Snowmobile Park', kk: LUMI },
-  { id: '1106609', nimi: 'Poroajelu, välipala ja satuhetki', lajit: ['reindeer'], paikat: ['ruka'], kesto: h(2), kk: POHJOINEN },
+  { id: '1106609', nimi: 'Poroajelu, välipala ja satuhetki', lajit: ['reindeer'], paikat: ['ruka'], kesto: h(2), kuka: 'Lammintupa', kk: POHJOINEN },
   { id: '908250', nimi: 'Vierailu porotilalla', lajit: ['reindeer'], paikat: ['tornio'], kesto: h(2) },
   { id: '1303463', nimi: 'Saamelaisperheen porotila ja lounas', lajit: ['reindeer', 'culture'], paikat: ['inari'], kesto: h(4), kuka: 'Finntation' },
   { id: '805244', nimi: 'Revontulet ja pororeki', lajit: ['reindeer', 'aurora'], paikat: ['saariselka'], kesto: h(2.5), kk: POHJOINEN },
@@ -73,7 +79,7 @@ export const KAUPPA_RETKET: readonly KauppaRetki[] = [
 
   // ── Moottorikelkka ──
   { id: '509765', nimi: 'Koko päivän moottorikelkkaretki erämaahan', lajit: ['snowmobile'], paikat: ['rovaniemi'], kesto: h(6), kuka: 'Wild About Lapland', kk: LUMI },
-  { id: '1107299', nimi: 'Moottorikelkkasafari 4 tuntia ja välipala nuotiolla', lajit: ['snowmobile'], paikat: ['ruka'], kesto: h(4), kuka: 'Lammintupa', kk: POHJOINEN },
+  { id: '1107299', nimi: 'Moottorikelkkasafari ja välipala nuotiolla', lajit: ['snowmobile'], paikat: ['ruka'], kesto: h(2, 4), kestot: [{ id: '1103626', min: 120 }, { id: '1107299', min: 240 }], kuka: 'Lammintupa', kk: POHJOINEN },
   { id: '790865', nimi: 'Moottorikelkkasafari tunturissa', lajit: ['snowmobile'], paikat: ['saariselka'], kesto: h(3.5), kuka: 'Lapland Welcome', kk: POHJOINEN },
   { id: '96006', nimi: 'Koko päivän moottorikelkkasafari', lajit: ['snowmobile'], paikat: ['yllas'], kesto: h(6), kuka: 'Safartica', kk: POHJOINEN },
   { id: '699161', nimi: 'Moottorikelkkasafari uusilla kelkoilla', lajit: ['snowmobile'], paikat: ['rovaniemi'], kesto: h(3), kk: LUMI },
@@ -93,7 +99,6 @@ export const KAUPPA_RETKET: readonly KauppaRetki[] = [
   { id: '1139451', nimi: 'Moottorikelkalla Inarijärvelle pilkille', lajit: ['snowmobile', 'fishing'], paikat: ['inari'], missa: 'Ivalo', kesto: h(4), kk: POHJOINEN },
   { id: '788580', nimi: 'Moottorikelkkasafari kolmen valtakunnan rajalle', lajit: ['snowmobile'], paikat: ['kilpisjarvi'], kesto: h(3), kk: POHJOINEN },
   { id: '606672', nimi: 'Maisemasafari moottorikelkalla', lajit: ['snowmobile'], paikat: ['ruka'], kk: POHJOINEN },
-  { id: '1103626', nimi: 'Moottorikelkkasafari 2 tuntia, opas ja eväät', lajit: ['snowmobile'], paikat: ['ruka'], kesto: h(2), kk: POHJOINEN },
   { id: '1385664', nimi: 'Kahden päivän kelkkaretki ja yö hirsimökissä', lajit: ['snowmobile'], paikat: ['rovaniemi'], kesto: h(48), kk: LUMI },
 
   // ── Revontulet ──

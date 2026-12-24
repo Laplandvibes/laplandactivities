@@ -11,3 +11,8 @@ export function kestoTeksti(kesto: readonly [number, number], locale: string): s
   if (a !== b) return `${luku(a)}–${luku(b)} h`;
   return a % 60 !== 0 && a % 30 !== 0 ? `${Math.floor(a / 60)} h ${a % 60} min` : `${luku(a)} h`;
 }
+/** Saman retken kestot samassa yksikössä: "15 min", "30 min", "60 min" tai "1,5 h", "2 h". */
+export const kestotTeksti = (minuutit: readonly number[], locale: string): string[] => {
+  const minuutteina = Math.min(...minuutit) < 60 && Math.max(...minuutit) <= 90;
+  return minuutit.map((m) => (minuutteina ? `${m} min` : kestoTeksti([m, m], locale)));
+};

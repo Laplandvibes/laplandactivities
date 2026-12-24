@@ -1,4 +1,5 @@
-import { useLang, type Lang } from '../i18n/useLang';
+import { useLang, useLocalePath, type Lang } from '../i18n/useLang';
+import { kauppaCopy } from '../locales/kauppa';
 import { trackAffiliateClick } from '../lib/analytics';
 import { gygPathForCategory } from '../data/affiliate';
 import { buildAffiliateHref } from './AffiliateCTA';
@@ -130,22 +131,25 @@ function HahmoKortti({
   disclaimer,
   experiment = false,
   showCharacter,
+  oma = false,
 }: {
   hahmo: 'tuisku';
   label: string;
-  logoSrc: string;
-  logoAlt: string;
-  logoWidth: number;
-  logoHeight: number;
+  logoSrc?: string;
+  logoAlt?: string;
+  logoWidth?: number;
+  logoHeight?: number;
   logoClass?: string;
   headline: string;
   body?: string;
   ctaLabel: string;
   href: string;
-  onCtaClick: () => void;
+  onCtaClick?: () => void;
   disclaimer: string;
   experiment?: boolean;
   showCharacter?: boolean;
+  /** Linkki omalle sivulle: sama välilehti eikä mainoslinkin määreitä. */
+  oma?: boolean;
 }) {
   const withChar = experiment ? resolveShowCharacter(showCharacter) : true;
   return (
@@ -163,9 +167,11 @@ function HahmoKortti({
       )}
       <div className="hahmo-ad-sisus">
         <div className="hahmo-ad-yla">
-          <span className={`hahmo-ad-logo ${logoClass}`.trim()}>
-            <img src={logoSrc} alt={logoAlt} width={logoWidth} height={logoHeight} loading="lazy" decoding="async" />
-          </span>
+          {logoSrc && (
+            <span className={`hahmo-ad-logo ${logoClass}`.trim()}>
+              <img src={logoSrc} alt={logoAlt} width={logoWidth} height={logoHeight} loading="lazy" decoding="async" />
+            </span>
+          )}
           <span className="hahmo-ad-merkki">{label}</span>
         </div>
         <h3 className="hahmo-ad-otsikko">{headline}</h3>
@@ -173,9 +179,7 @@ function HahmoKortti({
         <a
           className="hahmo-ad-nappi"
           href={href}
-          target="_blank"
-          rel="sponsored nofollow noopener"
-          data-affbutton=""
+          {...(oma ? {} : { target: '_blank', rel: 'sponsored nofollow noopener', 'data-affbutton': '' })}
           onClick={onCtaClick}
         >
           {ctaLabel}
@@ -189,7 +193,13 @@ function HahmoKortti({
 /** Eläinsafarien sivu, retkilistan jälkeen: huskysafarit GetYourGuidessa ja Tuisku. */
 export default function TuiskuMainos() {
   const lang = useLang();
+  const to = useLocalePath();
   const copy = TUISKU_COPY[lang] ?? TUISKU_COPY.en;
+  const kauppa = kauppaCopy(lang);
+  // Retkikaupan kielillä Tuisku vie omaan retkilistaan, joten kortti ei ole kumppanin mainos.
+  if (kauppa) {
+    return <HahmoKortti hahmo="tuisku" oma label="LaplandVibes" headline={copy.headline} body={kauppa.tuisku.teksti} ctaLabel={kauppa.tuisku.nappi} href={`${to('/tours')}/?kind=husky`} disclaimer={kauppa.tuisku.huom} experiment />;
+  }
   const sid = 'cat_animals_tuisku_ad';
   const href = buildAffiliateHref({ partner: 'activities', sid, destination: gygPathForCategory('animals'), lang });
   return (

@@ -21,7 +21,7 @@ export default function KauppaEtusivu({ t }: { t: KauppaCopy }) {
         <HeroSlider />
         <div className="ev-sisus">
           <h1>{COPY[lang].hero.h1}</h1>
-          <p>{sido(t.lead)}</p>
+          <p><span className="max-sm:hidden">{t.leadAlku} </span>{sido(t.lead)}</p>
         </div>
       </div>
       <div className="ev-sisus">

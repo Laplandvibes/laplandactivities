@@ -8,7 +8,8 @@ import { TANAAN_FI, type TanaanTekstit } from '../shared/tanaan/tekstit';
  * lisätään tähän, sen etusivu ja /tours vaihtuvat itsestään. {n} on määrä, {x} luettelo, {pvm} päivä ja {nimi} retken nimi.
  */
 export interface KauppaCopy {
-  lead: string;
+  /** Alku näkyy vain tabletista ylöspäin, jotta puhelimella on yksi rivi. */
+  leadAlku: string; lead: string;
   mita: string; missa: string; milloin: string; hinta: string;
   kaikkiLajit: string; kokoLappi: string; milloinVain: string; eiRajaa: string;
   nayta: { yksi: string; monta: string };
@@ -19,20 +20,22 @@ export interface KauppaCopy {
   /** Kun tarkkoja osumia ei ole. */
   lahin: string; luovuttu: Record<Luovuttu, string>; ja: string;
   hintarajasta: string;
-  lapset: string; aikuinen: string; alkaen: string; henkilo: string;
+  lapset: string; lapsetAlkaen: string; aikuinen: string; alkaen: string; henkilo: string; valitseKesto: string;
   varaa: string; katsoHinta: string; varaaNimi: string; kumppanilinkki: string;
   omatOtsikko: string; omatJohdanto: string; muutOtsikko: string;
   lisaa: string; kaikki: string;
   alaviite: string;
   laji: Record<KauppaLaji, string>;
   paikka: Record<KauppaPaikka, string>;
-  lista: { title: string; description: string; h1: string; lead: string; oppaat: string; oppaatJohdanto: string };
+  lista: { title: string; description: string; h1: string; lead: string };
   oppaat: { otsikko: string; johdanto: string };
   tanaan: TanaanTekstit;
+  /** Tuisku eläinten sivulla: kehote omaan listaan. */
+  tuisku: { teksti: string; nappi: string; huom: string };
 }
 
 const fi: KauppaCopy = {
-  lead: 'Lapin retket samassa paikassa. Valitse, vertaa hintoja ja varaa heti.',
+  leadAlku: 'Lapin retket samassa paikassa.', lead: 'Valitse, vertaa hintoja ja varaa heti.',
   mita: 'Mitä', missa: 'Missä', milloin: 'Milloin', hinta: 'Hinta enintään',
   kaikkiLajit: 'Kaikki retket', kokoLappi: 'Koko Lappi', milloinVain: 'Milloin vain', eiRajaa: 'Ei ylärajaa',
   nayta: { yksi: 'Näytä {n} retki', monta: 'Näytä {n} retkeä' },
@@ -43,7 +46,7 @@ const fi: KauppaCopy = {
   lahin: 'Näillä valinnoilla ei löytynyt retkeä. Tässä ovat lähimmät, kun {x} jätetään pois.',
   luovuttu: { max: 'hintaraja', time: 'kesto', month: 'kuukausi', place: 'paikka', kind: 'laji' }, ja: 'ja',
   hintarajasta: 'Mukana ovat vain retket, joiden hinnan olemme lukeneet.',
-  lapset: 'Lapset', aikuinen: 'Aikuiset', alkaen: 'alkaen', henkilo: '/ henkilö',
+  lapset: 'Lapset', lapsetAlkaen: 'Lapset alkaen {x}.', aikuinen: 'Aikuiset', alkaen: 'alkaen', henkilo: '/ henkilö', valitseKesto: 'Valitse kesto',
   varaa: 'Varaa', katsoHinta: 'Katso hinta ja varaa', varaaNimi: 'Varaa GetYourGuidessa, {nimi}', kumppanilinkki: 'Kumppanilinkki',
   omatOtsikko: 'Suoraan paikallisilta yrityksiltä', omatJohdanto: 'Varaat retken järjestävältä yritykseltä. LaplandVibes on tarkistanut jokaisen retken.', muutOtsikko: 'Kumppanien retket',
   lisaa: 'Näytä lisää retkiä', kaikki: 'Näytä kaikki {n} retkeä',
@@ -61,10 +64,10 @@ const fi: KauppaCopy = {
     description: 'Selaa Lapin retkiä ja rajaa ne lajin, paikan, kuukauden ja hinnan mukaan. Huskyt, porot, moottorikelkat, revontulet ja kalastus samassa listassa.',
     h1: 'Retket Lapissa',
     lead: 'Rajaa retket lajin, paikan, kuukauden ja hinnan mukaan.',
-    oppaat: 'Oppaat lajeittain', oppaatJohdanto: 'Lue ennen varausta, mitä retkellä tapahtuu ja milloin sinne kannattaa lähteä.',
   },
   oppaat: { otsikko: 'Oppaat lajeittain', johdanto: 'Lue ennen varausta, mitä retkellä tapahtuu ja milloin sinne kannattaa lähteä.' },
   tanaan: TANAAN_FI,
+  tuisku: { teksti: 'Vertaa huskyretkien hintoja ja varaa heti.', nappi: 'Katso huskyretket', huom: 'Tuisku on LaplandVibesin tekoälyhahmo.' },
 };
 
 const KAUPPA: Partial<Record<Lang, KauppaCopy>> = { fi };

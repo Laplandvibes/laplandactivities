@@ -8,4 +8,6 @@ export function lampotila(t: TanaanTekstit, n: number, locale: string): string {
   const a = Math.round(n);
   return a === 0 ? t.nolla : maara(a < 0 ? t.pakkasta : t.lamminta, Math.abs(a), locale);
 }
+/** "30 min", "2 h" tai "2,5 h". */
+export const kesto = (min: number, locale: string) => (min < 60 ? `${min} min` : `${new Intl.NumberFormat(locale, { maximumFractionDigits: 2 }).format(min / 60)} h`);
 export const isolla = (s: string, locale: string) => s.charAt(0).toLocaleUpperCase(locale) + s.slice(1);

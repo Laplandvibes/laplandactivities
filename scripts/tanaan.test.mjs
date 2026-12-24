@@ -14,7 +14,7 @@ const NYT = Date.parse('2026-12-28T06:00:00Z'); // maanantai klo 8.00 Suomen aik
 const tunnit = (yli = {}) => Array.from({ length: 48 }, (_, i) => ({ t: new Date(NYT + i * 3_600_000).toISOString(), temp: -8, feels: -10, wind: 2, cloud: 80, rain: 0, ...yli }));
 const taivas = (pct) => Array.from({ length: 40 }, (_, i) => ({ t: new Date(NYT + i * 3_600_000).toISOString(), pct }));
 const L = (id, pv, klo, aikuinen, yli = {}) => ({ id, pv, klo, paikkoja: 8, aikuinen, lapsi: null, ...yli });
-const vastaus = (lahdot, yli = {}) => ({ luettu: new Date(NYT - 5 * 60_000).toISOString(), lahdot, luetut: TANAAN_RETKET.map((r) => r.id), saa: { rovaniemi: tunnit(), levi: tunnit(), yllas: tunnit(), ruka: tunnit() }, revontulet: { rovaniemi: taivas(10) }, ...yli });
+const vastaus = (lahdot, yli = {}) => ({ luettu: new Date(NYT - 5 * 60_000).toISOString(), lahdot, luetut: TANAAN_RETKET.map((r) => r.id), saa: { rovaniemi: tunnit(), levi: tunnit(), yllas: tunnit(), ruka: tunnit(), pyha: tunnit() }, revontulet: { rovaniemi: taivas(10) }, ...yli });
 const ROI = TANAAN_PAIKAT.rovaniemi;
 const syyt = (t) => t.ehdotukset.map((e) => `${e.syy}:${e.retki.id}:${e.paivia}`);
 
@@ -23,10 +23,12 @@ const PERUS = [L('195392', T, '14:00', 89, { lapsi: 69 }), L('300556', T, '13:45
 
 test('jokainen retki on kaupassa samalla tunnuksella, ja lähtöpaikka on paikkakunnan lähellä', () => {
   for (const r of TANAAN_RETKET) {
-    const k = KAUPPA_RETKET.find((x) => x.id === r.id);
+    const k = KAUPPA_RETKET.find((x) => x.id === r.id || x.kestot?.some((m) => m.id === r.id));
     assert.ok(k, r.id);
-    assert.equal(k.paikat[0], r.paikka);
-    if (k.kesto) assert.equal(k.kesto[0], r.kesto, `${k.nimi}: kesto eri kuin kaupassa`);
+    // Eri mittaisina myytävä retki on kaupassa yksi kortti, ja täällä sen lähdöt tiedetään samaksi retkeksi.
+    if (k.kestot) assert.equal(r.sama ?? r.id, k.id, r.id);
+    assert.equal(k.paikat[0], r.paikka === 'pyha' ? 'pyha-luosto' : r.paikka);
+    if (k.kesto) assert.equal(k.kestot ? k.kestot.find((m) => m.id === r.id).min : k.kesto[0], r.kesto, `${k.nimi}: kesto eri kuin kaupassa`);
     assert.ok(matkaKm(TANAAN_PAIKAT[r.paikka], r) <= 40, k.nimi);
   }
 });
@@ -35,6 +37,12 @@ test('kolme retkeä, kolme eri syytä, sama retki vain kerran', () => {
   const t = valitse(vastaus(PERUS), ROI, NYT);
   assert.deepEqual(syyt(t), ['edullisin:300556:0', 'saa:437502:0', 'lapset:195392:0']);
   assert.deepEqual([t.tanaan, t.huomenna, t.halvin], [3, 2, 87]);
+});
+
+test('sama retki eri mittaisina on vain yhdessä kortissa', () => {
+  const t = valitse(vastaus([L('1107170', T, '12:00', 120, { lapsi: 95 }), L('1107156', T, '13:00', 170, { lapsi: 115 }), L('1106609', T, '14:00', 130), L('1134130', H, '18:00', 185)]), TANAAN_PAIKAT.ruka, NYT);
+  const ids = t.ehdotukset.map((e) => e.retki.id);
+  assert.ok(ids.includes('1107170') && !ids.includes('1107156'), ids.join());
 });
 
 test('vain vapaat lähdöt, joihin ehtii', () => {
