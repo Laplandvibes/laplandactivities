@@ -53,7 +53,7 @@ const d: LangData = {
     "levi": {
       "name": "Levi",
       "tagline": "44 pistas e duas gôndolas",
-      "description": "Destino de esqui de primeira linha com 44 pistas e 230 km de trilhas de cross-country. Animado après-ski no Hullu Poro e atividades ao ar livre o ano todo.",
+      "description": "Estação de esqui com 44 pistas e 230 km de trilhas de cross-country. Animado après-ski no Hullu Poro e atividades ao ar livre o ano todo.",
       "access": "Voo para Kittilä (15 min de carro)",
       "bestFor": "Esquiadores e viajantes ativos",
       "why": "Levi reúne 44 pistas e 26 teleféricos, incluindo duas gôndolas, num único vilarejo que dá para percorrer a pé, ao pé do Levitunturi. A Copa do Mundo de esqui alpino abre aqui sua temporada de slalom todo novembro, e quando os teleféricos fecham a multidão migra para o après-ski do Hullu Poro. Perfeito para esquiadores e grupos que querem restaurantes e vida noturna a poucos passos das pistas; no verão a gôndola serve o Levi Bike Park."

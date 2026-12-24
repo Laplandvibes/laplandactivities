@@ -53,7 +53,7 @@ const d: LangData = {
     "levi": {
       "name": "Levi",
       "tagline": "44 rinnettä ja kaksi gondolia",
-      "description": "Suomen johtava hiihtokohde, jossa on 44 rinnettä ja 230 km hiihtolatuja. Vilkas afterski Hullussa Porossa ja ulkoaktiviteetteja ympäri vuoden.",
+      "description": "Hiihtokeskus, jossa on 44 rinnettä ja 230 km hiihtolatuja. Vilkas afterski Hullussa Porossa ja ulkoaktiviteetteja ympäri vuoden.",
       "access": "Lento Kittilään (15 min ajomatka)",
       "bestFor": "Hiihtäjät ja aktiiviset matkailijat",
       "why": "Levi kokoaa 44 rinnettä ja 26 hissiä, kaksi gondolia mukaan lukien, yhteen kylään, jonka kävelee päästä päähän Levitunturin juurelle. Alppihiihdon maailmancupin pujottelukausi avataan täällä joka marraskuu, ja kun hissit sulkeutuvat, väki siirtyy Hullu Poron after skiihin. Sopii laskijoille, porukoille ja kaikille, jotka haluavat ravintolat ja menon kävelymatkan päähän rinteistä; kesällä gondoli palvelee Levi Bike Parkia."

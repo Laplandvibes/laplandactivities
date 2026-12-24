@@ -53,7 +53,7 @@ const d: LangData = {
     "levi": {
       "name": "Levi",
       "tagline": "44 pistes en twee gondelbanen",
-      "description": "Een topbestemming met 44 pistes en 230 km langlaufloipes. Levendige après-ski in Hullu Poro en het hele jaar door outdoor-activiteiten.",
+      "description": "Skigebied met 44 pistes en 230 km langlaufloipes. Levendige après-ski in Hullu Poro en het hele jaar door outdoor-activiteiten.",
       "access": "Vlieg naar Kittilä (15 min met de auto)",
       "bestFor": "Skiërs en actieve reizigers",
       "why": "Levi verenigt 44 pistes en 26 liften, waaronder twee gondelbanen, in één dorp waar alles op loopafstand ligt, aan de voet van de Levitunturi. Elke november opent de alpine wereldbeker hier zijn slalomseizoen, en na sluiting van de liften trekt het publiek naar de après-ski van Hullu Poro. Perfect voor skiërs en groepen die restaurants en nachtleven op loopafstand van de piste willen; in de zomer brengt de gondel bikers naar het Levi Bike Park."

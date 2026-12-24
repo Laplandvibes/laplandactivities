@@ -53,7 +53,7 @@ const d: LangData = {
     "levi": {
       "name": "Levi",
       "tagline": "44 pistes et deux télécabines",
-      "description": "Une destination de ski de premier plan avec 44 pistes et 230 km de pistes de fond. Ambiance après-ski animée au Hullu Poro et activités de plein air toute l'année.",
+      "description": "Station de ski avec 44 pistes et 230 km de pistes de fond. Ambiance après-ski animée au Hullu Poro et activités de plein air toute l'année.",
       "access": "Vol vers Kittilä (15 min en voiture)",
       "bestFor": "Skieurs et voyageurs actifs",
       "why": "Levi réunit 44 pistes et 26 remontées, dont deux télécabines, en un seul village où tout se fait à pied, au pied du Levitunturi. La Coupe du monde de ski alpin y ouvre sa saison de slalom chaque novembre, et à la fermeture des remontées la foule migre vers l’après-ski du Hullu Poro. Parfait pour les skieurs et les groupes qui veulent restaurants et vie nocturne à distance de marche ; l’été, la télécabine dessert le Levi Bike Park."

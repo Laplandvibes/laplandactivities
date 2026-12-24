@@ -53,7 +53,7 @@ const d: LangData = {
     "levi": {
       "name": "Levi",
       "tagline": "44 piste e due cabinovie",
-      "description": "Destinazione sciistica di primo piano con 44 piste e 230 km di percorsi per il fondo. Vivace après-ski all'Hullu Poro e attività outdoor tutto l'anno.",
+      "description": "Stazione sciistica con 44 piste e 230 km di percorsi per il fondo. Vivace après-ski all'Hullu Poro e attività outdoor tutto l'anno.",
       "access": "Volo a Kittilä (15 min in auto)",
       "bestFor": "Sciatori e viaggiatori attivi",
       "why": "Levi concentra 44 piste e 26 impianti, tra cui due cabinovie, in un unico paese percorribile a piedi ai piedi del Levitunturi. Ogni novembre la Coppa del Mondo di sci alpino apre qui la stagione dello slalom, e alla chiusura degli impianti la folla si sposta all’après-ski dell’Hullu Poro. Perfetta per sciatori e gruppi che vogliono ristoranti e vita notturna a due passi dalle piste; d’estate la cabinovia serve il Levi Bike Park."

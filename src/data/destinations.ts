@@ -42,7 +42,7 @@ export const destinations: Destination[] = [
     gygLocationId: '150197',
     name: 'Levi',
     tagline: '44 slopes and two gondolas',
-    description: 'A premier ski destination with 44 slopes and 230 km of cross-country trails. Vibrant après-ski scene at Hullu Poro and year-round outdoor activities.',
+    description: 'Ski resort with 44 slopes and 230 km of cross-country trails. Vibrant après-ski scene at Hullu Poro and year-round outdoor activities.',
     why: 'Levi packs 44 slopes and 26 lifts, including two gondolas, into one walkable village at the foot of Levitunturi. The Alpine World Cup opens its slalom season here every November, and when the lifts close the crowd moves on to Hullu Poro\'s après-ski. It suits skiers, groups and anyone who wants restaurants, nightlife and activities within walking distance of the slopes; in summer the gondola serves Levi Bike Park instead.',
     access: 'Fly to Kittilä (15 min drive)',
     elevation: '531 m',

@@ -53,7 +53,7 @@ const d: LangData = {
     "levi": {
       "name": "Levi",
       "tagline": "44 Pisten und zwei Gondelbahnen",
-      "description": "Ein erstklassiges Skigebiet mit 44 Pisten und 230 km Langlaufloipen. Lebhaftes Après-Ski im Hullu Poro und ganzjährige Outdoor-Aktivitäten.",
+      "description": "Skigebiet mit 44 Pisten und 230 km Langlaufloipen. Lebhaftes Après-Ski im Hullu Poro und ganzjährige Outdoor-Aktivitäten.",
       "access": "Flughafen Kittilä (15 Min. mit dem Auto)",
       "bestFor": "Skifahrer und aktive Reisende",
       "why": "Levi packt 44 Pisten und 26 Lifte, darunter zwei Gondelbahnen, in ein einziges Dorf, in dem alles zu Fuß erreichbar ist, am Fuß des Levitunturi. Jeden November eröffnet hier der alpine Weltcup seine Slalomsaison, und nach Liftschluss zieht die Menge ins Après-Ski des Hullu Poro. Perfekt für Skifahrer und Gruppen, die Restaurants und Nachtleben in Gehweite wollen; im Sommer bringt die Gondel Biker in den Levi Bike Park."
