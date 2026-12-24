@@ -39,6 +39,13 @@ test('kolme retkeä, kolme eri syytä, sama retki vain kerran', () => {
   assert.deepEqual([t.tanaan, t.huomenna, t.halvin], [3, 2, 87]);
 });
 
+test('alkaen-hinta on saman päivän hinta kuin lähtöjen määrä', () => {
+  const t = valitse(vastaus([L('195392', T, '14:00', 89), L('300556', H, '13:45', 87)]), ROI, NYT);
+  assert.deepEqual([t.tanaan, t.huomenna, t.halvin], [1, 1, 89]);
+  const h = valitse(vastaus([L('195392', H, '14:00', 89), L('300556', H, '13:45', 87)]), ROI, NYT);
+  assert.deepEqual([h.tanaan, h.huomenna, h.halvin], [0, 2, 87]);
+});
+
 test('sama retki eri mittaisina on vain yhdessä kortissa', () => {
   const t = valitse(vastaus([L('1107170', T, '12:00', 120, { lapsi: 95 }), L('1107156', T, '13:00', 170, { lapsi: 115 }), L('1106609', T, '14:00', 130), L('1134130', H, '18:00', 185)]), TANAAN_PAIKAT.ruka, NYT);
   const ids = t.ehdotukset.map((e) => e.retki.id);

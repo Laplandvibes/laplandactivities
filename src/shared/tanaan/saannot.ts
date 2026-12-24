@@ -120,7 +120,7 @@ export interface Tulos {
   /** Vapaita lähtöjä säteen sisällä tänään ja huomenna. */
   tanaan: number;
   huomenna: number;
-  /** Aikuisen halvin hinta samoilta päiviltä. */
+  /** Aikuisen halvin hinta tältä päivältä. Kun tänään ei ole vapaata, huomiselta. */
   halvin: number | null;
 }
 
@@ -159,11 +159,13 @@ export function valitse(v: TanaanVastaus | null, kavija: Paikka, nyt: number): T
     const x = e ?? ensin();
     return x ? [{ syy: e ? syy : 'ensin', retki: x.retki, lahto: x.lahto, km: x.km, paivia: x.paivia, saaSyy: e && syy === 'saa' ? x.saa.syy : null }] : [];
   };
-  const lahipaivat = ehdokkaat.filter((e) => e.paivia <= 1);
+  const tanaan = ehdokkaat.filter((e) => e.paivia === 0);
+  const huomenna = ehdokkaat.filter((e) => e.paivia === 1);
+  const lahin = tanaan.length > 0 ? tanaan : huomenna;
   return {
     ehdotukset: [...kortti('edullisin', edullisin), ...kortti('saa', saa), ...kortti('lapset', lapset)],
-    tanaan: lahipaivat.filter((e) => e.paivia === 0).length,
-    huomenna: lahipaivat.filter((e) => e.paivia === 1).length,
-    halvin: lahipaivat.length > 0 ? Math.min(...lahipaivat.map((e) => e.lahto.aikuinen)) : null,
+    tanaan: tanaan.length,
+    huomenna: huomenna.length,
+    halvin: lahin.length > 0 ? Math.min(...lahin.map((e) => e.lahto.aikuinen)) : null,
   };
 }

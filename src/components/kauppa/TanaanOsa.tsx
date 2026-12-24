@@ -9,7 +9,7 @@ import { respImg } from '../../lib/respImg';
 import { tavuta } from '../../lib/tavut';
 import type { KauppaCopy } from '../../locales/kauppa';
 import Tanaan, { type TanaanKortti } from '../../shared/tanaan/Tanaan';
-import { euroa } from '../../shared/tanaan/muotoilut';
+import { euroa, maara } from '../../shared/tanaan/muotoilut';
 import { TANAAN_PAIKAT, type TanaanPaikka } from '../../shared/tanaan/retket';
 import { valitse } from '../../shared/tanaan/saannot';
 import { useTanaan } from '../../shared/tanaan/useTanaan';
@@ -59,7 +59,7 @@ export function TanaanNosto({ t, haettu }: { t: KauppaCopy; haettu: string | nul
   const v = valitse(tieto, TANAAN_PAIKAT[paikka], nyt);
   const n = v.tanaan || v.huomenna;
   const teksti = n > 0 && v.halvin !== null
-    ? (v.tanaan > 0 ? t.tanaan.nostoTanaan : t.tanaan.nostoHuomenna).replace('{paikka}', t.tanaan.paikat[paikka].missa).replace('{n}', String(n)).replace('{x}', euroa(v.halvin, locale))
+    ? maara(v.tanaan > 0 ? t.tanaan.nostoTanaan : t.tanaan.nostoHuomenna, n, locale).replace('{paikka}', t.tanaan.paikat[paikka].missa).replace('{x}', euroa(v.halvin, locale))
     : t.tanaan.nosto;
   return (
     <a href="#tanaan" className="kp-tanaan">

@@ -33,7 +33,7 @@ export interface TanaanTekstit {
   henkilo: string;
   /** Napin tekstit sovelluksessa: {nimi} on retken nimi. */
   varaa: string; varaaNimi: string; kumppanilinkki: string;
-  nosto: string; nostoTanaan: string; nostoHuomenna: string;
+  nosto: string; nostoTanaan: { yksi: string; monta: string }; nostoHuomenna: { yksi: string; monta: string };
 }
 
 export const TANAAN_FI: TanaanTekstit = {
@@ -80,6 +80,6 @@ export const TANAAN_FI: TanaanTekstit = {
   henkilo: '/ henkilö',
   varaa: 'Varaa', varaaNimi: 'Varaa GetYourGuidessa, {nimi}', kumppanilinkki: 'Kumppanilinkki',
   nosto: 'Kolme vapaata retkeä säähän, hintaan ja lapsille',
-  nostoTanaan: 'Tänään {paikka} {n} vapaata lähtöä alkaen {x}',
-  nostoHuomenna: 'Huomenna {paikka} {n} vapaata lähtöä alkaen {x}',
+  nostoTanaan: { yksi: 'Tänään {paikka} {n}\u00A0vapaa lähtö, hinta\u00A0{x}', monta: 'Tänään {paikka} {n}\u00A0vapaata lähtöä alkaen\u00A0{x}' },
+  nostoHuomenna: { yksi: 'Huomenna {paikka} {n}\u00A0vapaa lähtö, hinta\u00A0{x}', monta: 'Huomenna {paikka} {n}\u00A0vapaata lähtöä alkaen\u00A0{x}' },
 };
