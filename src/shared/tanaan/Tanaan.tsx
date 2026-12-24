@@ -13,7 +13,7 @@ function syyLause(e: Ehdotus, t: TanaanTekstit, locale: string): string {
   if (e.syy === 'edullisin') return t.halvin;
   if (e.syy === 'lapset') {
     const ika = e.retki.ika ? t.ikaraja.replace('{n}', String(e.retki.ika)) : t.kaikenikaisille;
-    return e.lahto.lapsi === null ? ika : `${ika}, ${t.lapsetHinta.replace('{x}', euroa(e.lahto.lapsi, locale))}`;
+    return e.lahto.lapsi === null ? ika : t.ikaJaLapset.replace('{ika}', ika).replace('{x}', euroa(e.lahto.lapsi, locale));
   }
   const s = e.saaSyy;
   if (!s) return '';
@@ -105,7 +105,7 @@ export default function Tanaan({ tieto, tila, nyt, t, locale, paikka: aloitus, k
                   className="rk--koko lv-vaalea"
                   kuva={k.kuva} kuvanPaalla={k.kuvanPaalla}
                   laji={t.syy[e.syy]} nimi={k.nimi} kuka={k.kuka} tiedot={tiedot}
-                  lisa={<>{syy && <p className="tn-syy"><b>{syy}</b></p>}<p className="tn-syy">{t.kesto.replace('{x}', kesto(e.retki.kesto, locale))}, {matka(e)}</p>{k.merkinta && <p className="tn-merkinta">{k.merkinta}</p>}</>}
+                  lisa={<>{syy && <p className="tn-syy"><b>{syy}</b></p>}<p className="tn-syy">{t.kestoJaMatka.replace('{x}', kesto(e.retki.kesto, locale)).replace('{matka}', matka(e))}</p>{k.merkinta && <p className="tn-merkinta">{k.merkinta}</p>}</>}
                   hinta={{ arvo: euroa(e.lahto.aikuinen, locale), jalkeen: t.henkilo }}
                   nappi={k.nappi}
                 />

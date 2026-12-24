@@ -14,14 +14,16 @@ export interface TanaanTekstit {
   halvin: string;
   kaikenikaisille: string;
   ikaraja: string;
-  lapsetHinta: string;
+  /** Ikä ja lasten hinta samalla rivillä. */
+  ikaJaLapset: string;
   tyyni: string; eiTuulta: string; selkea: string; pakkanen: string; tuuli: string; tuuliMetsa: string; sade: string; revontulet: string;
   pakkasta: { yksi: string; monta: string }; lamminta: { yksi: string; monta: string }; nolla: string;
   taivas: { selkea: string; puoli: string; pilvi: string };
   nyt: string; nytTaivas: string;
   tanaan: string; huomenna: string;
   klo: string;
-  kesto: string;
+  /** Kesto ja matka samalla rivillä. Väli- ja lauseenpäätemerkit ovat kielen omat. */
+  kestoJaMatka: string;
   vapaana: string; paikkaa: { yksi: string; monta: string }; paikkoja: string; tilaa: string;
   lahtoKeskustasta: string; matkaPaikasta: string; matkaSinusta: string;
   tarjollaTanaan: string; tarjollaHuomenna: string; tarjollaMyohemmin: string;
@@ -29,6 +31,8 @@ export interface TanaanTekstit {
   luettu: string;
   naotsikko: string; saannot: readonly string[];
   henkilo: string;
+  /** Napin tekstit sovelluksessa: {nimi} on retken nimi. */
+  varaa: string; varaaNimi: string; kumppanilinkki: string;
   nosto: string; nostoTanaan: string; nostoHuomenna: string;
 }
 
@@ -51,7 +55,7 @@ export const TANAAN_FI: TanaanTekstit = {
   halvin: 'Halvin vapaa retki',
   kaikenikaisille: 'Sopii kaikenikäisille',
   ikaraja: 'Ikäraja {n} vuotta',
-  lapsetHinta: 'lapset {x}',
+  ikaJaLapset: '{ika}, lapset {x}',
   tyyni: 'Tyyntä ja {x}', eiTuulta: 'Ei kovaa tuulta, {x}', selkea: 'Selkeää ja {x}', pakkanen: 'Kova pakkanen, {x}', tuuli: 'Tuulta {n} m/s ja {x}', tuuliMetsa: 'Tuulta {n} m/s, reitti on metsän suojassa',
   sade: 'Lunta tai vettä luvassa, {x}', revontulet: 'Revontulien mahdollisuus {n} %',
   pakkasta: { yksi: '{n} aste pakkasta', monta: '{n} astetta pakkasta' }, lamminta: { yksi: '{n} aste lämmintä', monta: '{n} astetta lämmintä' }, nolla: 'nolla astetta',
@@ -59,7 +63,7 @@ export const TANAAN_FI: TanaanTekstit = {
   nyt: '{paikka} on nyt {x}.', nytTaivas: '{paikka} on nyt {x} ja {taivas}.',
   tanaan: 'Tänään', huomenna: 'Huomenna',
   klo: 'klo {x}',
-  kesto: 'Kesto {x}',
+  kestoJaMatka: 'Kesto {x}, {matka}',
   vapaana: 'Vapaana', paikkaa: { yksi: '{n} paikka', monta: '{n} paikkaa' }, paikkoja: 'Paikkoja', tilaa: 'on vapaana',
   lahtoKeskustasta: 'lähtö {x}', matkaPaikasta: 'noin {n} km {x}', matkaSinusta: 'noin {n} km sinusta',
   tarjollaTanaan: 'Vapaita lähtöjä tänään {n}.', tarjollaHuomenna: 'Tänään ei ole enää vapaita lähtöjä, huomenna niitä on {n}.', tarjollaMyohemmin: 'Tänään ja huomenna ei ole vapaita lähtöjä. Tässä ovat seuraavat.',
@@ -74,6 +78,7 @@ export const TANAAN_FI: TanaanTekstit = {
     'Paikkaa tässä osassa ei voi ostaa.',
   ],
   henkilo: '/ henkilö',
+  varaa: 'Varaa', varaaNimi: 'Varaa GetYourGuidessa, {nimi}', kumppanilinkki: 'Kumppanilinkki',
   nosto: 'Kolme vapaata retkeä säähän, hintaan ja lapsille',
   nostoTanaan: 'Tänään {paikka} {n} vapaata lähtöä alkaen {x}',
   nostoHuomenna: 'Huomenna {paikka} {n} vapaata lähtöä alkaen {x}',
