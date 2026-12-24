@@ -12,7 +12,7 @@ import AffiliateCTA from '../components/AffiliateCTA';
 import SelaaRetkia from '../components/SelaaRetkia';
 import { KAUPPA_PAIKAT } from '../data/kauppa';
 import { gygSlugForDestination, hotelsQueryForDestination, carsIataForDestination } from '../data/affiliate';
-import { imageForDestination, assignActivityImages, focalFor } from '../data/images';
+import { imageForDestination, assignActivityImages, focalFor, muutKohteet } from '../data/images';
 import SplitHero from '../components/SplitHero';
 import PhotoCredit from '../components/PhotoCredit';
 import { LAATTA } from '../components/Kuvalaatta';
@@ -112,7 +112,8 @@ export default function DestinationPage() {
     const i = ordered.findIndex((a) => a.id === id);
     return i >= 0 ? orderedImgs[i] : undefined;
   };
-  const otherDestinations = destinations.filter((d) => d.slug !== slug).slice(0, 4).map((d) => localizeDestination(d, lang));
+  const otherDestinations = muutKohteet(slug || '', destinations.map((d) => d.slug), [heroImg, ...orderedImgs])
+    .map((s) => localizeDestination(getDestinationBySlug(s)!, lang));
 
   return (
     <>

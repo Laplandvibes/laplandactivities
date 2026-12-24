@@ -116,7 +116,7 @@ export default function Tanaan({ tieto, tila, nyt, t, locale, paikka: aloitus, k
           })}
         </ul>
       ) : tila === 'haetaan' ? (
-        <div className="tn-kortit" aria-hidden="true">{[0, 1, 2].map((i) => <div key={i} className="tn-tyhja" />)}</div>
+        <div className="tn-kortit" aria-hidden="true">{[0, 1, 2].map((i) => <div key={i} className="tn-skeleton" />)}</div>
       ) : (
         <div className="tn-ei"><p>{tila === 'virhe' ? t.virhe : t.eiMitaan}</p>{lista(paikka)}</div>
       )}

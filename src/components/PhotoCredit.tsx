@@ -133,7 +133,10 @@ export function PhotoCreditList() {
               <a href={c.pageUrl} target="_blank" rel="noopener" className="text-[#002F6C] hover:underline"><FileTitle title={c.title} /></a>,
               croppedLabel(c.title, lang),
               c.author,
-              <a href={c.licenseUrl} target="_blank" rel="license noopener" className="whitespace-nowrap hover:underline">{licenseLabel(c.license, lang)}</a>,
+              // "Tekijänoikeuksista vapaa" ei ole lisenssi, joten sillä ei ole osoitetta: tyhjä href avaisi saman sivun uudelleen.
+              c.licenseUrl
+                ? <a href={c.licenseUrl} target="_blank" rel="license noopener" className="whitespace-nowrap hover:underline">{licenseLabel(c.license, lang)}</a>
+                : licenseLabel(c.license, lang),
             ]} />
           </li>
         ))}

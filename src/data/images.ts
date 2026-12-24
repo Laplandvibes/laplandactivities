@@ -153,7 +153,8 @@ export const MKT = {
 // järjestys nimetty kohde → laji → paikkamaisema → yleinen, ja nimetyille kohteille omat
 // kuvat. Ruudukko ottaa toisen osuneen säännön kuvan ennen kuin toistaa saman kuvan.
 // Tarkistus: renderöidyt sivut, ei tämä lista (kortit + kuva samalla sivulla).
-const KEYWORD_IMAGE: Array<{ match: RegExp; img?: string; imgs?: string[] }> = [
+// `vara`: kuva, joka otetaan vasta, kun säännön kaikki muut kuvat ovat jo samalla sivulla.
+const KEYWORD_IMAGE: Array<{ match: RegExp; img?: string; imgs?: string[]; vara?: string }> = [
   // === A. Nimetyt kohteet ja paikat (tarkin ensin) ===
   { match: /little village|uitonniemi/i,                                img: local('activities/culture/santas-little-village.webp') },
   // SantaPark on maanalainen luola Syväsenvaarassa, ei Joulupukin Pajakylä (Commons, Timo Newton-Syms 2010).
@@ -175,7 +176,8 @@ const KEYWORD_IMAGE: Array<{ match: RegExp; img?: string; imgs?: string[] }> = [
   // SnowVillage ja Lainio Snow Village ovat SAMA kohde Levin ja Ylläksen listoilla ⇒ kaksi eri kuvaa paikasta (Estormiz, CC0).
   { match: /snow ?village|lainio/i,
         imgs: [local('activities/culture/snow-village.webp'), local('activities/culture/snow-village-2.webp')] },
-  { match: /snowcastle|snow castle|lumilinna/i,                         img: local('activities/culture/snowcastle-kemi.webp') },
+  // Tornion sivulla Lumilinna on jo sivun pääkuva, joten kortti saa paikattoman jäähotellin sisäkuvan.
+  { match: /snowcastle|snow castle|lumilinna/i,                         img: local('activities/culture/snowcastle-kemi.webp'), vara: local('activities/culture/ice-hotel.webp') },
   { match: /icebreaker|\bsampo\b/i,                                     img: local('activities/winter/icebreaker-sampo.webp') },
   // Ranua Zoo genuinely has a polar bear — that's the only correct use of polar-bears.webp (oma kuva 10.10.2026).
   { match: /polar bear|ranua/i,                                         img: local('activities/wildlife/polar-bears.webp') },
@@ -210,7 +212,8 @@ const KEYWORD_IMAGE: Array<{ match: RegExp; img?: string; imgs?: string[] }> = [
         imgs: [local('activities/northern-lights/aurora-enontekio-hetta.webp'), local('activities/northern-lights/aurora-inari-bands.webp'), local('activities/northern-lights/aurora-levi-bands.webp'), local('activities/northern-lights/aurora-kemijarvi-arc.webp'), local('activities/northern-lights/aurora-kemijarvi-cabin.webp'), local('activities/northern-lights/aurora-inari-juutuanvuono.webp'), local('activities/northern-lights/aurora-lake.webp')] },
   // imgs[0] EI ole slider-02/slider-01: ne ovat hero-sliderin kuvia.
   { match: /snowmobile|kelkka|skidoo/i,
-        imgs: [local('activities/winter/snowmobile-river.webp'), local('activities/winter/snowmobile-ruka-lake.webp'), local('activities/winter/snowmobile-kuntivaara.webp'), local('activities/winter/snowmobile-ruka-forest.webp'), local('activities/winter/snowmobile-saariselka.webp'), local('heroes/slider-02-snowmobile-fells.webp')] },
+        imgs: [local('activities/winter/snowmobile-river.webp'), local('activities/winter/snowmobile-ruka-lake.webp'), local('activities/winter/snowmobile-kuntivaara.webp'), local('activities/winter/snowmobile-ruka-forest.webp'), local('activities/winter/snowmobile-saariselka.webp'), local('heroes/slider-02-snowmobile-fells.webp')],
+        vara: local('retket/kelkka-ruka-metsa.webp') },
   // Kesän tarhavierailu: koira ja koirankoppi. Valjakko reen edessä lupaisi ajelun, jota kesällä ei ole.
   { match: /summer.*(husky|kennel)|kennel.*summer/i, imgs: [local('activities/winter/husky-kennel.webp')] },
   { match: /husky|huskies|sled dogs?|kennel/i,
@@ -282,11 +285,11 @@ function hay(act: ActivityImageInput): string {
 }
 
 /** Kaikki osuvat säännöt järjestyksessä: otsikon osumat; jos niitä ei ole, kuvauksen ja kategorian. */
-function matchAll(act: ActivityImageInput): { idx: number; imgs: string[] }[] {
+function matchAll(act: ActivityImageInput): { idx: number; imgs: string[]; vara?: string }[] {
   const pick = (text: string) => KEYWORD_IMAGE
     .map((e, i) => ({ e, i }))
     .filter(({ e }) => e.match.test(text))
-    .map(({ e, i }) => ({ idx: i, imgs: e.imgs ?? [e.img!] }));
+    .map(({ e, i }) => ({ idx: i, imgs: e.imgs ?? [e.img!], vara: e.vara }));
   const byTitle = pick(act.title || '');
   return byTitle.length ? byTitle : pick(`${act.category || ''} | ${act.description || ''}`);
 }
@@ -314,8 +317,9 @@ export function assignActivityImages(acts: ActivityImageInput[], heroImg?: strin
   //   1. kayttamaton kuva ensimmaisen osuneen saannon poolista
   //   2. kayttamaton kuva seuraavien osuneiden saantojen pooleista (esim. revontuli-
   //      lumikenkaretki: lumikenka kaytetty ⇒ revontuli)
-  //   3. vasta sitten VAHITEN kaytetty kuva (toisto), ei koskaan aiheeton kuva
-  //   4. jos mikaan saanto ei osu, kategorian oma kuva
+  //   3. ensimmaisen osuneen saannon varakuva
+  //   4. vasta sitten VAHITEN kaytetty kuva (toisto), ei koskaan aiheeton kuva
+  //   5. jos mikaan saanto ei osu, kategorian oma kuva
   // Sivun hero varataan yha ensin, joten hero ei paady kortiksi ellei muuta ole.
   const kaytto = new Map<string, number>();
   for (const varattu of typeof heroImg === 'string' ? [heroImg] : heroImg ?? []) kaytto.set(varattu, 1);
@@ -334,6 +338,10 @@ export function assignActivityImages(acts: ActivityImageInput[], heroImg?: strin
       m.imgs.forEach((_, i) => ehdokkaat.push({ img: m.imgs[(n + i) % m.imgs.length], idx: m.idx }));
     }
     let valittu = ehdokkaat.find((e) => !kaytto.get(e.img));
+    if (!valittu) {
+      const v = ms.find((m) => m.vara && !kaytto.get(m.vara));
+      if (v) valittu = { img: v.vara!, idx: v.idx };
+    }
     if (!valittu) {
       // Kaikki osuneet kuvat kaytossa: vahiten kaytetty ensimmaisen saannon poolista.
       const eka = ehdokkaat.filter((e) => e.idx === ms[0].idx);
@@ -434,6 +442,13 @@ const DEST_HERO: Record<string, string> = {
 
 export function imageForDestination(slug: string): string {
   return DEST_HERO[slug] ?? HERO.huskyAurora;
+}
+
+/** Paikkakuntasivun lopun muut kohteet: ensin ne, joiden kuva ei ole jo sivulla, jotta sama kuva ei näy kahdesti. */
+export function muutKohteet(oma: string, slugit: readonly string[], sivunKuvat: readonly string[], montako = 4): string[] {
+  const muut = slugit.filter((s) => s !== oma);
+  const vapaat = muut.filter((s) => !sivunKuvat.includes(imageForDestination(s)));
+  return [...vapaat, ...muut.filter((s) => !vapaat.includes(s))].slice(0, montako);
 }
 
 // === Focal point (object-position) — RELEASE GATE ===
