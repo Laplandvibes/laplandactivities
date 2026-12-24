@@ -16,30 +16,30 @@ export interface LuettuHinta {
 
 export const HINNAT: Record<string, LuettuHinta> = /*JSON*/{
   "rov-aurora-snowmobile": {
-    "luettu": "2026-12-17",
+    "luettu": "2026-12-24",
     "lahde": "bokun",
-    "min": 127,
+    "min": 135,
     "max": 159,
-    "alku": "2026-12-17",
+    "alku": "2026-12-25",
     "loppu": "2027-01-31",
-    "lahtoja": 46
+    "lahtoja": 38
   },
   "ruk-husky": {
-    "luettu": "2026-12-17",
+    "luettu": "2026-12-24",
     "lahde": "bokun",
     "min": 170,
     "max": 170,
-    "alku": "2026-12-24",
+    "alku": "2026-12-25",
     "loppu": "2027-01-30",
-    "lahtoja": 12
+    "lahtoja": 11
   },
   "yll-aurora-hunt": {
-    "luettu": "2026-12-17",
+    "luettu": "2026-12-24",
     "lahde": "sivu",
     "perus": 119
   },
   "yll-snowmobile": {
-    "luettu": "2026-12-17",
+    "luettu": "2026-12-24",
     "lahde": "sivu",
     "perus": 259,
     "lisa": 90
