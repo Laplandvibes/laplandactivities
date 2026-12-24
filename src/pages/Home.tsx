@@ -7,6 +7,8 @@ import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import { ArrowRight, ChevronDown } from 'lucide-react';
 import Hero from '../components/Hero';
+import KauppaEtusivu from '../components/kauppa/KauppaEtusivu';
+import { kauppaCopy } from '../locales/kauppa';
 import ActivityCard from '../components/ActivityCard';
 import BookingCTA from '../components/BookingCTA';
 import Newsletter from '../components/Newsletter';
@@ -39,9 +41,9 @@ import { RETKET } from '../locales/retket';
 // to COPY[lang].relatedSites.links. These are OUR OWN sites — plain in-content
 // links with rel="noopener" (NOT affiliate rel attributes).
 /** Neljä ensimmäistä ovat kuvakortteja (Vesa 18.12.2026: "on jäänyt vähän mietintä kesken että mitä ja miksi"), kuvaton linkki on niiden alla. */
-const RELATED_SITES: { host: string; url: string; kuva?: string }[] = [
+const RELATED_SITES: { host: string; url: string; kuva?: string; /** Kun sivulla on retkikauppa, jonka kortissa sama kuva jo on. */ kaupanKuva?: string }[] = [
   { host: 'laplandhuskysafaris', url: 'https://laplandhuskysafaris.com', kuva: '/images/heroes/slider-01-husky-aurora.webp' },
-  { host: 'laplandsnowmobile', url: 'https://laplandsnowmobile.com', kuva: '/images/activities/winter/snowmobile-ruka-lake.webp' },
+  { host: 'laplandsnowmobile', url: 'https://laplandsnowmobile.com', kuva: '/images/activities/winter/snowmobile-ruka-lake.webp', kaupanKuva: '/images/activities/winter/snowmobile-river.webp' },
   { host: 'laplandskiresorts', url: 'https://laplandskiresorts.com', kuva: '/images/heroes/ski-resort-winter.webp' },
   { host: 'laplandnature', url: 'https://laplandnature.com' },
   { host: 'laplandstays', url: 'https://laplandstays.com', kuva: '/images/hotels/winter-cabin.webp' },
@@ -140,6 +142,8 @@ type Osa = 'kategoriat' | 'omat' | 'gyg' | 'varusteet' | 'varaus' | 'poiminnat' 
  * sisällön perässä ja sovellusmainos sen jälkeen, ei sivun lopussa (Vesa 18.10.2026). Vain yksi GetYourGuide-upotus sivulla.
  */
 const JARJESTYS: readonly Osa[] = ['kategoriat', 'gyg', 'varusteet', 'varaus', 'poiminnat', 'kaudet', 'kohteet', 'kumppani', 'appi', 'hotellit', 'muut', 'faq'];
+/** Kun kielellä on retkikauppa, se on sivun alku: haku ja retket ensin, oppaat ja kohteet niiden alla, eikä retkiä listata toiseen kertaan. */
+const JARJESTYS_KAUPPA: readonly Osa[] = ['kategoriat', 'kohteet', 'varaus', 'varusteet', 'kaudet', 'kumppani', 'appi', 'hotellit', 'muut', 'faq'];
 const JARJESTYS_OMAT: readonly Osa[] = ['omat', 'kategoriat', 'varaus', 'varusteet', 'kaudet', 'kohteet', 'kumppani', 'appi', 'poiminnat', 'gyg', 'hotellit', 'muut', 'faq'];
 
 export default function Home() {
@@ -149,6 +153,9 @@ export default function Home() {
   const rs = COPY[lang].relatedSites;
   const faq = COPY[lang].faq;
   const own = useOwnTrips(lang).trips;
+  const kauppa = kauppaCopy(lang);
+  /** Kategorioiden otsikko on yläosan kääreessä vain vanhassa etusivussa ilman omia retkiä. */
+  const otsikkoOsiossa = kauppa !== null || own.length > 0;
   const featured = getFeaturedActivities();
   const featuredImgs = assignActivityImages(featured, MUUALLA_SIVULLA);  // list-aware: alternates multi-image themes, no adjacent repeats
   const [kaikkiPoiminnat, setKaikkiPoiminnat] = useState(false);
@@ -158,7 +165,7 @@ export default function Home() {
 
   /** Kategorioiden otsikko. Isolla näytöllä yläosan kuva jatkuu sen taakse (components/ylaosa.css, yo-kaari). */
   const kategoriaotsikko = (
-    <OsionOtsikko id="categories-h2" otsikko={c.categoriesH2} johdanto={c.categoriesLead}>
+    <OsionOtsikko id="categories-h2" otsikko={kauppa?.oppaat.otsikko ?? c.categoriesH2} johdanto={kauppa?.oppaat.johdanto ?? c.categoriesLead}>
       <Link to={to('/categories')} className="ev-linkki">{c.viewAllCategories}<Nuoli /></Link>
     </OsionOtsikko>
   );
@@ -166,10 +173,10 @@ export default function Home() {
   /** Sivun osat nimettyinä. Järjestys on alla JARJESTYS-luetteloissa. */
   const osat: Record<Osa, ReactNode> = {
     kategoriat: (
-      <section id={own.length > 0 ? 'categories' : undefined} aria-labelledby="categories-h2" className={own.length > 0 ? 'ev-osio' : 'ev-osio ak-jatko'}>
+      <section id={otsikkoOsiossa ? 'categories' : undefined} aria-labelledby="categories-h2" className={otsikkoOsiossa ? 'ev-osio' : 'ev-osio ak-jatko'}>
         <div className="ev-sisus">
           {/* Kun kategoriat ovat sivun ensimmäinen osio, otsikko on yläosan kääreessä (yo-kaari) eikä täällä. */}
-          {own.length > 0 && kategoriaotsikko}
+          {otsikkoOsiossa && kategoriaotsikko}
           <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
             {categories.map((rawCat, i) => {
               const cat = localizeCategory(rawCat, lang);
@@ -282,7 +289,8 @@ export default function Home() {
       </section>
     ),
     kaudet: (
-      <section id="seasons" className="ev-osio">
+      // Retkikaupassa kuukausi valitaan hausta, joten puhelimella kausiosio ei ole tarpeen ja sivu pysyy lyhyempänä.
+      <section id="seasons" className={kauppa ? 'ev-osio max-sm:hidden' : 'ev-osio'}>
         <div className="ev-sisus">
           <OsionOtsikko otsikko={c.seasonsH2} johdanto={c.seasonsLead} />
 
@@ -319,7 +327,7 @@ export default function Home() {
       <section id="destinations" className="ev-osio">
         <div className="ev-sisus">
           <OsionOtsikko otsikko={`${totalDestinations} ${c.destinationsH2}`}>
-            <Link to={to('/destinations')} className="ev-linkki max-lg:hidden">{c.viewAll}<Nuoli /></Link>
+            <Link to={to('/destinations')} className="ev-linkki max-lg:!hidden">{c.viewAll}<Nuoli /></Link>
           </OsionOtsikko>
 
           {/* Puhelimella kaikki kohteet ovat samanlaisia pieniä laattoja alla, joten kahta isoa ei näytetä siellä. */}
@@ -394,7 +402,7 @@ export default function Home() {
                     onClick={() => trackEvent('hub_click', { destination: site.host, placement: 'home_related_sites' })}
                     className={`${LAATTA} flex-col`}
                   >
-                    <Kuvalaatta kuva={site.kuva} alt="" nimi={isolla(link.anchor)}>
+                    <Kuvalaatta kuva={(kauppa && site.kaupanKuva) || site.kuva} alt="" nimi={isolla(link.anchor)}>
                       <span className="mt-auto pt-3"><span className="lvy-nappi lvy-nappi--sini w-full !min-h-[46px] !px-3 !py-2">{AVAA_OPAS[lang]}</span></span>
                     </Kuvalaatta>
                   </a>
@@ -508,7 +516,7 @@ export default function Home() {
         })}</script>
       </Helmet>
 
-      {own.length > 0 ? <Hero omiaRetkia /> : (
+      {kauppa ? <KauppaEtusivu t={kauppa} /> : own.length > 0 ? <Hero omiaRetkia /> : (
         <div className="yo-kaari">
           <Hero />
           <div id="categories" className="yo-jatko"><div className="ev-sisus">{kategoriaotsikko}</div></div>
@@ -517,7 +525,7 @@ export default function Home() {
 
       {/* Osiot ovat samassa säiliössä, jotta niiden taustat vuorottelevat (components/etusivu.css). */}
       <div className="ak-etusivu">
-        {(own.length > 0 ? JARJESTYS_OMAT : JARJESTYS).map((o) => <Fragment key={o}>{osat[o]}</Fragment>)}
+        {(kauppa ? JARJESTYS_KAUPPA : own.length > 0 ? JARJESTYS_OMAT : JARJESTYS).map((o) => <Fragment key={o}>{osat[o]}</Fragment>)}
 
         {/* Yksi myyntikyltti koko sivulla (verkostosääntö 4.9.2026), ja se on sivun lopussa, ei heron alla (Vesa 19.9.2026). */}
         <MainPartnerBanner config={AD_SLOTS} locale={lang} surface="light" houseAdTone="subtle" className="ev-osio ak-mainos" />

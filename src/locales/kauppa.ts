@@ -1,0 +1,71 @@
+import type { Lang } from '../i18n/useLang';
+import type { KauppaLaji, KauppaPaikka } from '../data/kauppa';
+import type { Jarjestys, KestoValinta, Luovuttu } from '../lib/kauppa';
+import { TANAAN_FI, type TanaanTekstit } from '../shared/tanaan/tekstit';
+
+/**
+ * Retkikaupan tekstit. Kieli, jolla niitä ei ole, näyttää entisen etusivun, joten puolikasta sivua ei synny: kun kielen tekstit
+ * lisätään tähän, sen etusivu ja /tours vaihtuvat itsestään. {n} on määrä, {x} luettelo, {pvm} päivä ja {nimi} retken nimi.
+ */
+export interface KauppaCopy {
+  lead: string;
+  mita: string; missa: string; milloin: string; hinta: string;
+  kaikkiLajit: string; kokoLappi: string; milloinVain: string; eiRajaa: string;
+  nayta: { yksi: string; monta: string };
+  retkia: { yksi: string; monta: string };
+  jarjestys: string; jarj: Record<Jarjestys, string>;
+  kesto: string; kestot: Record<KestoValinta | 'all', string>;
+  tyhjenna: string; poista: string; valitut: string; lajit: string;
+  /** Kun tarkkoja osumia ei ole. */
+  lahin: string; luovuttu: Record<Luovuttu, string>; ja: string;
+  hintarajasta: string;
+  lapset: string; aikuinen: string; alkaen: string; henkilo: string;
+  varaa: string; katsoHinta: string; varaaNimi: string; kumppanilinkki: string;
+  omatOtsikko: string; omatJohdanto: string; muutOtsikko: string;
+  lisaa: string; kaikki: string;
+  alaviite: string;
+  laji: Record<KauppaLaji, string>;
+  paikka: Record<KauppaPaikka, string>;
+  lista: { title: string; description: string; h1: string; lead: string; oppaat: string; oppaatJohdanto: string };
+  oppaat: { otsikko: string; johdanto: string };
+  tanaan: TanaanTekstit;
+}
+
+const fi: KauppaCopy = {
+  lead: 'Lapin retket samassa paikassa. Valitse, vertaa hintoja ja varaa heti.',
+  mita: 'Mitä', missa: 'Missä', milloin: 'Milloin', hinta: 'Hinta enintään',
+  kaikkiLajit: 'Kaikki retket', kokoLappi: 'Koko Lappi', milloinVain: 'Milloin vain', eiRajaa: 'Ei ylärajaa',
+  nayta: { yksi: 'Näytä {n} retki', monta: 'Näytä {n} retkeä' },
+  retkia: { yksi: '{n} retki', monta: '{n} retkeä' },
+  jarjestys: 'Järjestys', jarj: { best: 'Suositellut', popular: 'Suosituimmat', price: 'Halvin ensin', time: 'Lyhin ensin' },
+  kesto: 'Kesto', kestot: { all: 'Kaikki kestot', short: 'Enintään 2 h', half: '2–5 h', day: 'Yli 5 h' },
+  tyhjenna: 'Tyhjennä valinnat', poista: 'Poista valinta {nimi}', valitut: 'Valinnat', lajit: 'Valitse retken laji',
+  lahin: 'Näillä valinnoilla ei löytynyt retkeä. Tässä ovat lähimmät, kun {x} jätetään pois.',
+  luovuttu: { max: 'hintaraja', time: 'kesto', month: 'kuukausi', place: 'paikka', kind: 'laji' }, ja: 'ja',
+  hintarajasta: 'Mukana ovat vain retket, joiden hinnan olemme lukeneet.',
+  lapset: 'Lapset', aikuinen: 'Aikuiset', alkaen: 'alkaen', henkilo: '/ henkilö',
+  varaa: 'Varaa', katsoHinta: 'Katso hinta ja varaa', varaaNimi: 'Varaa GetYourGuidessa, {nimi}', kumppanilinkki: 'Kumppanilinkki',
+  omatOtsikko: 'Suoraan paikallisilta yrityksiltä', omatJohdanto: 'Varaat retken järjestävältä yritykseltä. LaplandVibes on tarkistanut jokaisen retken.', muutOtsikko: 'Kumppanien retket',
+  lisaa: 'Näytä lisää retkiä', kaikki: 'Näytä kaikki {n} retkeä',
+  alaviite: 'Hinnat on luettu {pvm} järjestäjien omilta sivuilta. Varaat retken GetYourGuidessa, jossa näet lopullisen hinnan ja vapaat ajat. Kuva näyttää retken lajin, ei aina samaa retkeä.',
+  laji: {
+    husky: 'Husky', reindeer: 'Porot', snowmobile: 'Moottorikelkka', aurora: 'Revontulet', snowshoe: 'Lumikengät', skiing: 'Hiihto', fishing: 'Kalastus',
+    sauna: 'Sauna', food: 'Ruoka', culture: 'Kulttuuri', ice: 'Jää ja lumi', nature: 'Luonto',
+  },
+  paikka: {
+    rovaniemi: 'Rovaniemi', levi: 'Levi', yllas: 'Ylläs', saariselka: 'Saariselkä', inari: 'Inari', ruka: 'Ruka', posio: 'Posio', tornio: 'Tornio ja Kemi',
+    'pyha-luosto': 'Pyhä ja Luosto', kilpisjarvi: 'Kilpisjärvi', kirkkoniemi: 'Kirkkoniemi',
+  },
+  lista: {
+    title: 'Retket Lapissa. Vertaa husky-, poro- ja revontuliretkiä',
+    description: 'Selaa Lapin retkiä ja rajaa ne lajin, paikan, kuukauden ja hinnan mukaan. Huskyt, porot, moottorikelkat, revontulet ja kalastus samassa listassa.',
+    h1: 'Retket Lapissa',
+    lead: 'Rajaa retket lajin, paikan, kuukauden ja hinnan mukaan.',
+    oppaat: 'Oppaat lajeittain', oppaatJohdanto: 'Lue ennen varausta, mitä retkellä tapahtuu ja milloin sinne kannattaa lähteä.',
+  },
+  oppaat: { otsikko: 'Oppaat lajeittain', johdanto: 'Lue ennen varausta, mitä retkellä tapahtuu ja milloin sinne kannattaa lähteä.' },
+  tanaan: TANAAN_FI,
+};
+
+const KAUPPA: Partial<Record<Lang, KauppaCopy>> = { fi };
+export const kauppaCopy = (lang: Lang): KauppaCopy | null => KAUPPA[lang] ?? null;

@@ -1,7 +1,7 @@
 import { useState, useEffect, useRef } from 'react';
 import { Link, useLocation} from 'react-router-dom';
 import { Menu, X, ChevronDown} from 'lucide-react';
-import AffiliateCTA from './AffiliateCTA';
+import SelaaRetkia from './SelaaRetkia';
 import { destinations } from '../data/destinations';
 import { categories } from '../data/categories';
 import { useLang, useLocalePath, pick } from '../i18n/useLang';
@@ -205,15 +205,14 @@ export default function Navigation() {
 
           <LanguageSwitcher tone="light" className={KIELET} />
 
-          <AffiliateCTA
-            partner="activities"
+          <SelaaRetkia
             sid="nav_browse"
             destination="lappi-suomi-l2652"
             className="whitespace-nowrap rounded-full border-[1.5px] border-[#002F6C] bg-white px-4 py-2 text-sm font-bold text-[#002F6C] transition-colors hover:bg-[#E4EDF8] xl:px-5"
           >
             <span className="xl:hidden">{c.bookCtaShort}</span>
             <span className="hidden xl:inline">{c.bookCta}</span>
-          </AffiliateCTA>
+          </SelaaRetkia>
         </nav>
 
         <div className="lg:hidden flex items-center gap-2">
@@ -271,14 +270,13 @@ export default function Navigation() {
 
           <Link to={to('/about')} className={puhelin('about')}>{c.about}</Link>
 
-          <AffiliateCTA
-            partner="activities"
+          <SelaaRetkia
             sid="mobile_nav_browse"
             destination="lappi-suomi-l2652"
             className="mt-4 block rounded-full bg-[#DB2777] px-5 py-3 text-center text-base font-bold text-white hover:bg-[#BE185D]"
           >
             {c.bookCta}
-          </AffiliateCTA>
+          </SelaaRetkia>
         </div>
       )}
     </header>

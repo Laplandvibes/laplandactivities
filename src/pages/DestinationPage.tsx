@@ -9,6 +9,8 @@ import { getActivitiesByDestination } from '../data/activities';
 import { categories } from '../data/categories';
 import ActivityCard from '../components/ActivityCard';
 import AffiliateCTA from '../components/AffiliateCTA';
+import SelaaRetkia from '../components/SelaaRetkia';
+import { KAUPPA_PAIKAT } from '../data/kauppa';
 import { gygSlugForDestination, hotelsQueryForDestination, carsIataForDestination } from '../data/affiliate';
 import { imageForDestination, assignActivityImages, focalFor } from '../data/images';
 import SplitHero from '../components/SplitHero';
@@ -151,14 +153,14 @@ export default function DestinationPage() {
           <MapPin className="h-4 w-4 shrink-0 text-vibe-pink" aria-hidden="true" /> {destination.access.split('(')[0].trim()}
         </p>
         <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-          <AffiliateCTA
-            partner="activities"
+          <SelaaRetkia
             sid={`hero_${slug}_browse`}
             destination={gygSlug}
+            valinnat={{ place: KAUPPA_PAIKAT.find((p) => p === slug) ?? null }}
             className="inline-flex items-center justify-center gap-2 bg-[#DB2777] hover:bg-[#BE185D] text-white px-6 py-3 rounded-full text-sm font-semibold transition-all shadow-lg shadow-vibe-pink/30"
           >
             {c.bookActivitiesIn.replace('{dest}', destination.name)}
-          </AffiliateCTA>
+          </SelaaRetkia>
           <AffiliateCTA
             partner="hotels"
             sid={`hero_${slug}_hotels`}

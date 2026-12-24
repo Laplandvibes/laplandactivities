@@ -1,7 +1,7 @@
 [
   {
     "path": "/",
-    "fallbackTitle": "LaplandActivities: Aurora, Husky & Snowmobile Tours in Lapland 2026",
+    "fallbackTitle": "LaplandActivities: Aurora, Husky & Snowmobile Tours in Lapland",
     "fallbackDescription": "Book the best Finnish Lapland activities: northern-lights hunts, husky and reindeer safaris, snowmobiling and ice experiences, by destination and category.",
     "appendSiteName": false,
     "copyKey": "home",
@@ -29,7 +29,8 @@
     "ogCard": {
       "heroKesa": "/images/heroes/levi-summer-fell.webp",
       "heroTalvi": "/images/heroes/yllas-winter-road.webp",
-      "line": "Pick a base, then the tours nearby"
+      "line": "Pick a base, then the tours nearby",
+      "lineFi": "Lapin matkakohteet"
     }
   },
   {
@@ -50,7 +51,8 @@
     "ogCard": {
       "heroKesa": "/images/heroes/reindeer-herd-sunset.webp",
       "heroTalvi": "/images/activities/adventure/korouoma-frozen.webp",
-      "line": "Tours sorted by what you want to do"
+      "line": "Tours sorted by what you want to do",
+      "lineFi": "Lapin aktiviteetit lajeittain"
     }
   },
   {
@@ -60,7 +62,8 @@
     "ogImage": "/og/about.jpg",
     "ogCard": {
       "hero": "/og/src/about-vesa-pesola.jpg",
-      "line": "Who picks the tours, and how we earn"
+      "line": "Who picks the tours, and how we earn",
+      "lineFi": "Kuka valitsee Lapin retket"
     }
   },
   {
@@ -69,20 +72,23 @@
     "copyKey": "trust.page",
     "ogImage": "/og/how-we-compare.jpg",
     "ogCard": {
-      "hero": "/images/heroes/husky-sled-day.webp",
-      "line": "Where every figure on a tour comes from"
+      "heroKesa": "/images/activities/summer/pallas-fells.webp",
+      "heroTalvi": "/images/activities/winter/reindeer-snowfall.webp",
+      "line": "Where every figure on a tour comes from",
+      "lineFi": "Mistä retkien tiedot tulevat"
     }
   },
   {
     "path": "/fishing",
     "fallbackTitle": "Fishing in Lapland & the Arctic Ocean",
-    "fallbackDescription": "Free ice fishing, licensed salmon rivers like the Tornio, and Norwegian king-crab safaris, with the 2026 rules, fees and official permit links you need before you cast.",
+    "fallbackDescription": "Free ice fishing, licensed salmon rivers like the Tornio, and Norwegian king-crab safaris, with this season’s rules, fees and official permit links you need before you cast.",
     "appendSiteName": false,
     "copyKey": "fishing",
     "ogImage": "/og/fishing.jpg",
     "ogCard": {
       "hero": "/images/activities/summer/salmon-fishing.webp",
-      "line": "Ice holes, salmon rivers, king crab"
+      "line": "Ice holes, salmon rivers, king crab",
+      "lineFi": "Kalastus Lapissa ja Jäämerellä"
     }
   },
   {
@@ -90,7 +96,13 @@
     "fallbackTitle": "Bear Kuusamo: Ethical Bear Watching in Finland",
     "fallbackDescription": "Bear Kuusamo runs guided hides for wild brown bears in the border forests east of Kuusamo, on the edge of Lapland. Evening and overnight tours, 1 May to 30 September.",
     "appendSiteName": false,
-    "copyKey": "bearKuusamo"
+    "copyKey": "bearKuusamo",
+    "ogImage": "/og/bear-kuusamo.jpg",
+    "ogCard": {
+      "hero": "/images/activities/wildlife/brown-bear-summer.webp",
+      "line": "Watch wild bears in Kuusamo",
+      "lineFi": "Karhuja katsomaan Kuusamoon"
+    }
   },
   {
     "path": "/privacy",
@@ -124,7 +136,14 @@
         "file": "src/data/guides.{lang}.ts",
         "key": "rovaniemi"
       }
-    ]
+    ],
+    "ogImage": "/og/destination-rovaniemi.jpg",
+    "ogCard": {
+      "heroKesa": "/images/heroes/rovaniemi-santa-village-summer.webp",
+      "heroTalvi": "/images/activities/culture/ice-hotel.webp",
+      "line": "Tours in Rovaniemi",
+      "lineFi": "Retket Rovaniemellä"
+    }
   },
   {
     "path": "/destinations/levi",
@@ -137,7 +156,14 @@
         "file": "src/data/guides.{lang}.ts",
         "key": "levi"
       }
-    ]
+    ],
+    "ogImage": "/og/destination-levi.jpg",
+    "ogCard": {
+      "heroKesa": "/images/heroes/levi-summer-fell.webp",
+      "heroTalvi": "/images/activities/winter/levi-piste1.webp",
+      "line": "Tours in Levi",
+      "lineFi": "Retket Levillä"
+    }
   },
   {
     "path": "/destinations/yllas",
@@ -150,7 +176,14 @@
         "file": "src/data/guides.{lang}.ts",
         "key": "yllas"
       }
-    ]
+    ],
+    "ogImage": "/og/destination-yllas.jpg",
+    "ogCard": {
+      "heroKesa": "/images/heroes/yllas-slopes-summer.webp",
+      "heroTalvi": "/images/heroes/yllas-winter-road.webp",
+      "line": "Tours in Ylläs",
+      "lineFi": "Retket Ylläksellä"
+    }
   },
   {
     "path": "/destinations/saariselka",
@@ -163,7 +196,14 @@
         "file": "src/data/guides.{lang}.ts",
         "key": "saariselka"
       }
-    ]
+    ],
+    "ogImage": "/og/destination-saariselka.jpg",
+    "ogCard": {
+      "heroKesa": "/images/activities/summer/kiilopaa-view-east.webp",
+      "heroTalvi": "/images/retket/saariselka-metsa.webp",
+      "line": "Tours in Saariselkä",
+      "lineFi": "Retket Saariselällä"
+    }
   },
   {
     "path": "/destinations/inari",
@@ -176,7 +216,14 @@
         "file": "src/data/guides.{lang}.ts",
         "key": "inari"
       }
-    ]
+    ],
+    "ogImage": "/og/destination-inari.jpg",
+    "ogCard": {
+      "heroKesa": "/images/activities/fishing/inarijarvi-shore.webp",
+      "heroTalvi": "/images/activities/culture/sami-heritage.webp",
+      "line": "Tours in Inari",
+      "lineFi": "Retket Inarissa"
+    }
   },
   {
     "path": "/destinations/ruka",
@@ -189,7 +236,14 @@
         "file": "src/data/guides.{lang}.ts",
         "key": "ruka"
       }
-    ]
+    ],
+    "ogImage": "/og/destination-ruka.jpg",
+    "ogCard": {
+      "heroKesa": "/images/heroes/ruka-fell.webp",
+      "heroTalvi": "/images/retket/iijarvi-tunturista.webp",
+      "line": "Tours in Ruka and Kuusamo",
+      "lineFi": "Retket Rukalla ja Kuusamossa"
+    }
   },
   {
     "path": "/destinations/posio",
@@ -202,7 +256,14 @@
         "file": "src/data/guides.{lang}.ts",
         "key": "posio"
       }
-    ]
+    ],
+    "ogImage": "/og/destination-posio.jpg",
+    "ogCard": {
+      "heroKesa": "/images/categories/summer.webp",
+      "heroTalvi": "/images/retket/riisitunturi-aamurusko.webp",
+      "line": "Tours in Posio",
+      "lineFi": "Retket Posiolla"
+    }
   },
   {
     "path": "/destinations/tornio",
@@ -215,7 +276,14 @@
         "file": "src/data/guides.{lang}.ts",
         "key": "tornio"
       }
-    ]
+    ],
+    "ogImage": "/og/destination-tornio.jpg",
+    "ogCard": {
+      "heroKesa": "/images/heroes/tornio-river-dusk.webp",
+      "heroTalvi": "/images/activities/winter/icebreaker-sampo.webp",
+      "line": "Tours in Tornio and Kemi",
+      "lineFi": "Retket Torniossa ja Kemissä"
+    }
   },
   {
     "path": "/destinations/pyha-luosto",
@@ -228,7 +296,14 @@
         "file": "src/data/guides.{lang}.ts",
         "key": "pyha-luosto"
       }
-    ]
+    ],
+    "ogImage": "/og/destination-pyha-luosto.jpg",
+    "ogCard": {
+      "heroKesa": "/images/heroes/pyha-luosto-fells.webp",
+      "heroTalvi": "/images/activities/culture/amethyst.webp",
+      "line": "Tours in Pyhä and Luosto",
+      "lineFi": "Retket Pyhällä ja Luostolla"
+    }
   },
   {
     "path": "/destinations/kemijarvi",
@@ -241,7 +316,14 @@
         "file": "src/data/guides.{lang}.ts",
         "key": "kemijarvi"
       }
-    ]
+    ],
+    "ogImage": "/og/destination-kemijarvi.jpg",
+    "ogCard": {
+      "heroKesa": "/images/heroes/kemijarvi-lake-town.webp",
+      "heroTalvi": "/images/activities/northern-lights/aurora-kemijarvi-cabin.webp",
+      "line": "Tours in Kemijärvi",
+      "lineFi": "Retket Kemijärvellä"
+    }
   },
   {
     "path": "/categories/adventure",
@@ -254,7 +336,14 @@
         "file": "src/data/guides.{lang}.ts",
         "key": "adventure"
       }
-    ]
+    ],
+    "ogImage": "/og/category-adventure.jpg",
+    "ogCard": {
+      "heroKesa": "/images/heroes/slider-03-summer-hike.webp",
+      "heroTalvi": "/images/retket/korouoma-portaat.webp",
+      "line": "Adventure tours in Lapland",
+      "lineFi": "Seikkailut Lapissa"
+    }
   },
   {
     "path": "/categories/animals",
@@ -267,7 +356,14 @@
         "file": "src/data/guides.{lang}.ts",
         "key": "animals"
       }
-    ]
+    ],
+    "ogImage": "/og/category-animals.jpg",
+    "ogCard": {
+      "heroKesa": "/images/activities/summer/reindeer-kilpisjarvi.webp",
+      "heroTalvi": "/images/heroes/reindeer-calf-winter.webp",
+      "line": "Huskies and reindeer up close",
+      "lineFi": "Huskyt ja porot Lapissa"
+    }
   },
   {
     "path": "/categories/northern-lights",
@@ -280,7 +376,13 @@
         "file": "src/data/guides.{lang}.ts",
         "key": "northern-lights"
       }
-    ]
+    ],
+    "ogImage": "/og/category-northern-lights.jpg",
+    "ogCard": {
+      "hero": "/images/activities/northern-lights/aurora-inari-bands.webp",
+      "line": "Northern lights tours",
+      "lineFi": "Revontuliretket Lapissa"
+    }
   },
   {
     "path": "/categories/winter-sports",
@@ -293,7 +395,13 @@
         "file": "src/data/guides.{lang}.ts",
         "key": "winter-sports"
       }
-    ]
+    ],
+    "ogImage": "/og/category-winter-sports.jpg",
+    "ogCard": {
+      "hero": "/images/activities/winter/skier-powder-carve.webp",
+      "line": "Skis, snowshoes and slopes",
+      "lineFi": "Talviurheilu Lapissa"
+    }
   },
   {
     "path": "/categories/wellness",
@@ -306,7 +414,13 @@
         "file": "src/data/guides.{lang}.ts",
         "key": "wellness"
       }
-    ]
+    ],
+    "ogImage": "/og/category-wellness.jpg",
+    "ogCard": {
+      "hero": "/images/activities/wellness/sauna-tornio.webp",
+      "line": "Saunas and ice swimming",
+      "lineFi": "Saunat ja avanto"
+    }
   },
   {
     "path": "/categories/culture",
@@ -319,7 +433,13 @@
         "file": "src/data/guides.{lang}.ts",
         "key": "culture"
       }
-    ]
+    ],
+    "ogImage": "/og/category-culture.jpg",
+    "ogCard": {
+      "hero": "/images/activities/culture/santa-village.webp",
+      "line": "Santa, museums and Sámi culture",
+      "lineFi": "Kulttuuri ja Joulupukki"
+    }
   },
   {
     "path": "/categories/summer",
@@ -332,7 +452,13 @@
         "file": "src/data/guides.{lang}.ts",
         "key": "summer"
       }
-    ]
+    ],
+    "ogImage": "/og/category-summer.jpg",
+    "ogCard": {
+      "hero": "/images/heroes/slider-09-hike-saana.webp",
+      "line": "Summer under the midnight sun",
+      "lineFi": "Kesäretket Lapissa"
+    }
   },
   {
     "path": "/categories/food",
@@ -345,7 +471,13 @@
         "file": "src/data/guides.{lang}.ts",
         "key": "food"
       }
-    ]
+    ],
+    "ogImage": "/og/category-food.jpg",
+    "ogCard": {
+      "hero": "/images/activities/food/salmon-plate.webp",
+      "line": "Taste Lapland",
+      "lineFi": "Lapin maut"
+    }
   },
   {
     "path": "/categories/fishing",
@@ -358,7 +490,37 @@
         "file": "src/data/guides.{lang}.ts",
         "key": "fishing"
       }
-    ]
+    ],
+    "ogImage": "/og/category-fishing.jpg",
+    "ogCard": {
+      "heroKesa": "/images/activities/fishing/fishing-river.webp",
+      "heroTalvi": "/images/retket/pilkkija-jaalla.webp",
+      "line": "Ice fishing and salmon rivers",
+      "lineFi": "Pilkkiminen ja lohijoet"
+    }
+  },
+  {
+    "path": "/tours",
+    "locales": [
+      "fi"
+    ],
+    "fallbackTitle": "Lapland tours in one list",
+    "fallbackTitleByLang": {
+      "fi": "Retket Lapissa. Vertaa husky-, poro- ja revontuliretkiä"
+    },
+    "fallbackDescriptionByLang": {
+      "fi": "Selaa Lapin retkiä ja rajaa ne lajin, paikan, kuukauden ja hinnan mukaan. Huskyt, porot, moottorikelkat, revontulet ja kalastus samassa listassa."
+    },
+    "appendSiteName": false,
+    "robots": "noindex, follow",
+    "noSitemap": true,
+    "ogImage": "/og/tours.jpg",
+    "ogCard": {
+      "heroKesa": "/images/activities/summer/oulanka-ruska-trail.webp",
+      "heroTalvi": "/images/retket/husky-reesta-katsottuna.webp",
+      "line": "All Lapland tours in one list",
+      "lineFi": "Lapin retket samassa listassa"
+    }
   },
   {
     "path": "/local-tours",

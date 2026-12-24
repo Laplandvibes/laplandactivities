@@ -5,6 +5,8 @@ import { categories } from '../data/categories';
 import { getActivitiesByCategory } from '../data/activities';
 import { imageForCategory } from '../data/images';
 import GetYourGuideWidget from '../components/GetYourGuideWidget';
+import KauppaPoiminta from '../components/kauppa/KauppaPoiminta';
+import { kauppaCopy } from '../locales/kauppa';
 import BookingCTA from '../components/BookingCTA';
 import PageBreadcrumb from '../components/PageBreadcrumb';
 import HakemistoKortti from '../components/HakemistoKortti';
@@ -16,6 +18,7 @@ import { indexGuide } from '../data/guideI18n';
 
 export default function CategoriesIndex() {
   const lang = useLang();
+  const kauppa = kauppaCopy(lang);
   const to = useLocalePath();
   const c = COPY[lang].categoriesIndex;
   const localized = categories.map((cat) => localizeCategory(cat, lang));
@@ -59,7 +62,9 @@ export default function CategoriesIndex() {
         </section>
       </main>
 
-      <GetYourGuideWidget locationId="2652" cmpTag="laplandactivities-categories-auto" title={c.gygTitle} />
+      {kauppa
+        ? <KauppaPoiminta t={kauppa} otsikko={c.gygTitle} sid="shop_categories" />
+        : <GetYourGuideWidget locationId="2652" cmpTag="laplandactivities-categories-auto" title={c.gygTitle} />}
       <BookingCTA sidTag="categories_index" />
     </>
   );

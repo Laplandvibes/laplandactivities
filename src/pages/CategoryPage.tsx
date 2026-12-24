@@ -10,7 +10,8 @@ import { ArrowLeft } from 'lucide-react';
 import { getCategoryBySlug, categories } from '../data/categories';
 import { getActivitiesByCategory } from '../data/activities';
 import ActivityCard from '../components/ActivityCard';
-import AffiliateCTA from '../components/AffiliateCTA';
+import SelaaRetkia from '../components/SelaaRetkia';
+import { KATEGORIAN_RETKET } from '../lib/kauppa';
 import AdUnit from '../shared/ads/AdUnit';
 import TuiskuMainos from '../components/HahmoMainos';
 import { AppPromoAurora } from '../components/AppPromo';
@@ -195,14 +196,14 @@ export default function CategoryPage() {
         {choices.length > 0 && <ChoiceList question={choiceCopy.q[slug || '']} items={choices} onPick={(key) => choose(key, true)} />}
         {/* Selausnappi: avaa kategorian listan GYG:ssä, ei tuotetta ⇒ "Selaa retkiä", ei "Varaa"
             (8.10.2026). Oma sid, koska nappityyppi vaihtui varauksesta selaukseen. */}
-        <AffiliateCTA
-          partner="activities"
+        <SelaaRetkia
           sid={`hero_cat_${slug}_browse`}
           destination={gygPath}
+          valinnat={KATEGORIAN_RETKET[slug ?? '']}
           className="mt-5 flex w-full items-center justify-center gap-2 rounded-full bg-[#DB2777] px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-vibe-pink/30 transition-all hover:bg-[#BE185D] sm:inline-flex sm:w-auto"
         >
           {COPY[lang].bookingCta.browseTours}
-        </AffiliateCTA>
+        </SelaaRetkia>
       </SplitHero>
 
       <section ref={list} className="scroll-mt-16 pt-8 pb-12 sm:pt-12 sm:pb-16 px-4 sm:px-6 xl:px-8 bg-deep-night lg:border-t lg:border-white/5">

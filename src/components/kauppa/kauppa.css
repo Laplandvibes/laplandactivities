@@ -1,0 +1,174 @@
+/* RETKIKAUPPA: matala kuva, haku, lajit kuvina ja retkiruudukko. Kortti on verkoston yhteinen (shared/retkikortti), täällä vain sen
+   tiivis muoto puhelimelle. Nimet alkavat kp-. Värit ja leveydet uuden ilmeen muuttujista (shared/uusiIlme/osat.css). */
+.kp { position: relative; background: var(--ev-lumi, #F4F8FD); color: #0F172A; font-family: var(--font-body); font-weight: 450; padding-bottom: calc(var(--ev-vali) / 2); }
+.kp :is(a, button, select):focus-visible { outline: 3px solid var(--ev-pinkki, #DB2777); outline-offset: 2px; }
+
+/* ── Yläosa: kuva yläpalkin alla, otsikko kuvan päällä ── */
+.kp-yla { position: relative; padding-top: 67px; background: #0B2A5B; }
+.kp-yla img { position: absolute; inset: 67px 0 0; width: 100%; height: calc(100% - 67px); object-fit: cover; object-position: 50% 46%; }
+.kp-yla::after { content: ""; position: absolute; inset: 67px 0 0; background: linear-gradient(90deg, rgb(4 20 48 / .84) 0%, rgb(4 20 48 / .62) 55%, rgb(4 20 48 / .3) 100%); }
+.kp-yla > div { position: relative; z-index: 1; padding-block: 16px 38px; color: #fff; }
+.kp-yla h1 { font-family: var(--font-body); font-size: clamp(25px, 7.3vw, 34px); font-weight: 780; line-height: 1.06; letter-spacing: -.034em; text-wrap: balance; text-shadow: 0 2px 14px rgb(4 20 48 / .55); }
+.kp-yla p { margin-top: 6px; max-width: 80ch; font-size: 16px; font-weight: 550; line-height: 1.35; text-wrap: pretty; text-shadow: 0 1px 10px rgb(4 20 48 / .7); }
+
+/* Listasivulla ei ole kuvaa: otsikko ja haku ovat heti yläpalkin alla. */
+.kp--lista { padding-top: 67px; }
+.kp-listaots { padding-top: 16px; }
+.kp-listaots h1 { font-family: var(--font-body); font-size: clamp(31px, 8.6vw, 40px); font-weight: 790; line-height: 1.05; letter-spacing: -.036em; color: #0F172A; }
+.kp-listaots p { margin-top: 5px; font-size: 16.5px; line-height: 1.45; text-wrap: pretty; }
+
+/* ── Haku ── */
+.kp-haku { position: relative; z-index: 2; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: -24px; padding: 10px; border: 1.5px solid #9DB4D2; border-radius: 20px; background: #fff; box-shadow: 0 2px 4px rgb(0 47 108 / .08), 0 24px 40px -24px rgb(0 47 108 / .6); }
+.kp-kentta { position: relative; min-width: 0; height: 56px; border: 1.5px solid #9DB4D2; border-radius: 13px; background: #F4F8FD; }
+.kp-kentta[data-valittu] { border-color: #002F6C; background: #E4EDF8; }
+.kp-kentta label { position: absolute; left: 13px; top: 7px; font-size: 13px; font-weight: 600; line-height: 1.2; color: #334155; pointer-events: none; }
+.kp-kentta select { width: 100%; height: 100%; padding: 22px 40px 5px 13px; border: 0; border-radius: 12px; background: transparent; appearance: none; font: 700 16px/1.25 var(--font-body); letter-spacing: -.01em; color: #0F172A; text-overflow: ellipsis; cursor: pointer; }
+.kp-kentta svg, .kp-jarjestys svg { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); width: 28px; height: 28px; padding: 6px; border-radius: 9px; background: #DCE9F7; color: #002F6C; stroke-width: 2.4; pointer-events: none; }
+.kp-hae.kp-hae { grid-column: 1 / -1; min-height: 50px; padding: 8px 18px; border-radius: 13px; font-size: 17px; white-space: nowrap; }
+
+.kp--lista .kp-haku { margin-top: 14px; }
+
+/* ── Lajit kuvina ── */
+.kp-lajit { display: flex; gap: 9px; margin: 14px calc(-1 * var(--ev-reuna)) 0; padding: 3px var(--ev-reuna) 6px; overflow-x: auto; scrollbar-width: none; scroll-snap-type: x proximity; scroll-padding-left: var(--ev-reuna); }
+.kp-lajit::-webkit-scrollbar { display: none; }
+.kp-lajit button { flex: none; width: 110px; scroll-snap-align: start; overflow: hidden; border: 1.5px solid #9DB4D2; border-radius: 14px; background: #fff; box-shadow: 0 10px 18px -14px rgb(0 47 108 / .6); text-align: center; cursor: pointer; transition: border-color .18s ease, box-shadow .18s ease; }
+.kp-lajit img { display: block; width: 100%; height: 54px; object-fit: cover; }
+.kp-lajit span { display: block; padding: 6px 2px 8px; font-size: 14px; font-weight: 700; line-height: 1.15; letter-spacing: -.015em; white-space: nowrap; color: #002F6C; }
+.kp-lajit button:hover { border-color: #002F6C; }
+.kp-lajit button[aria-pressed="true"] { border-color: #002F6C; background: #002F6C; box-shadow: 0 0 0 2px #002F6C; }
+.kp-lajit button[aria-pressed="true"] span { color: #fff; }
+
+/* ── Mitä tänään? -rivi: vie osaan samalla sivulla ── */
+.kp-tanaan { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 12px; min-height: 54px; margin-top: 10px; padding: 8px 15px; border: 1.5px solid #002F6C; border-radius: 15px; background: linear-gradient(90deg, #DCE9F7, #EFF5FC); font-size: 15.5px; line-height: 1.3; color: #0F172A; transition: background-color .18s ease; }
+.kp-tanaan:hover { background: #DCE9F7; }
+.kp-tanaan b { margin-right: 4px; font-weight: 780; color: #002F6C; }
+.kp-tanaan > svg { width: 22px; height: 22px; color: #002F6C; }
+.kp-tanaan > svg:first-child { color: #DB2777; }
+#tanaan { scroll-margin-top: 66px; }
+
+/* ── Tulosrivi ── */
+.kp-tulokset { scroll-margin-top: 84px; }
+.kp-palkki { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 10px 14px; margin-top: 14px; }
+.kp-palkki > :is(h2, .kp-jarjestys) { grid-row: 1; }
+.kp-palkki h2 { font-family: var(--font-body); font-size: 24px; font-weight: 780; line-height: 1.1; letter-spacing: -.03em; color: #0F172A; }
+.kp-jarjestys { position: relative; }
+.kp-jarjestys label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.kp-jarjestys select { height: 44px; padding: 0 46px 0 14px; border: 1.5px solid #9DB4D2; border-radius: 12px; background: #fff; appearance: none; font: 650 15.5px/1.2 var(--font-body); color: #0F172A; cursor: pointer; }
+.kp-kestot { grid-column: 1 / -1; display: flex; gap: 7px; margin-inline: calc(-1 * var(--ev-reuna)); padding: 2px var(--ev-reuna); overflow-x: auto; scrollbar-width: none; }
+.kp-kestot::-webkit-scrollbar { display: none; }
+.kp-kestot button, .kp-merkit button { display: inline-flex; flex: none; align-items: center; gap: 6px; min-height: 42px; padding: 0 14px; border: 1.5px solid #9DB4D2; border-radius: 999px; background: #fff; font: 650 15px/1.2 var(--font-body); white-space: nowrap; color: #0F172A; cursor: pointer; }
+.kp-kestot button:hover, .kp-merkit button:hover { border-color: #002F6C; }
+.kp-kestot button[aria-pressed="true"] { border-color: #002F6C; background: #002F6C; color: #fff; }
+.kp-merkit { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; }
+.kp-merkit button { border-color: #6485AE; background: #DCE9F7; color: #002F6C; }
+.kp-merkit svg { width: 16px; height: 16px; }
+.kp-merkit .kp-tyhjenna { border-color: transparent; background: transparent; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: #9DB4D2; }
+.kp-lahin { margin-top: 12px; padding: 12px 16px; border: 1.5px solid #9DB4D2; border-left: 5px solid #DB2777; border-radius: 12px; background: #fff; font-size: 16.5px; line-height: 1.45; text-wrap: pretty; }
+.kp-pieni { margin-top: 10px; font-size: 15px; line-height: 1.5; color: #334155; text-wrap: pretty; }
+.kp-alaviite { max-width: 92ch; margin-top: 18px; }
+
+/* ── Ruudukko ── */
+.kp-ruudukko { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+.kp-ruudukko .rk-nimi { margin: 0 0 auto; }
+.kp-ruudukko .rk-lisa { margin-top: 10px; font-size: 13.5px; }
+.kp-ruudukko .rk-tiedot > div { min-height: 44px; padding-block: 5px; }
+.kp-ruudukko .rk-tiedot > div > span { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: 0 6px; }
+.kp-ruudukko .rk-tiedot svg { display: block; width: 18px; height: 18px; }
+.kp-ruudukko .rk-tiedot > div:has(small) svg { display: none; }
+.kp-ruudukko .rk-tiedot small { font-size: 14px; }
+.kp-ruudukko .rk-tiedot b { font-size: 16px; }
+.kp-lisaa { margin-top: 22px; text-align: center; }
+.kp-lisaa .lvy-nappi { min-height: 54px; padding-inline: 30px; font-size: 17px; }
+
+/* Paikallisten yritysten omat retket ovat omassa kehyksessään, eivät kumppanien korttien seassa. */
+.kp-omat { margin-top: 16px; padding: 18px 12px 14px; border: 1.5px solid #9DB4D2; border-radius: 24px; background: #fff; box-shadow: var(--ev-varjo-iso); }
+.kp-omat > h3, .kp-muut { font-family: var(--font-body); font-size: 22px; font-weight: 760; line-height: 1.15; letter-spacing: -.028em; color: #0F172A; }
+.kp-omat > p { margin-top: 5px; max-width: 70ch; font-size: 16px; line-height: 1.5; }
+.kp-muut { margin-top: 26px; }
+
+/* Puhelin: kaksi korttia rinnakkain, hinta ja nappi allekkain. Sama järjestys kuin isolla kortilla. */
+@media (max-width: 639.98px) {
+  .kp-ruudukko .rk { border-radius: 16px; }
+  .kp-ruudukko .rk-laji { left: 7px; top: 7px; max-width: calc(100% - 14px); min-height: 25px; padding: 3px 9px; font-size: 13px; }
+  .kp-ruudukko .rk-levy { padding: 10px 10px 9px; }
+  .kp-ruudukko .rk-nimi { margin: 0; }
+  .kp-ruudukko .rk h3 { font-size: 16.5px; line-height: 1.2; letter-spacing: -.018em; hyphens: auto; hyphenate-limit-chars: 12 4 4; }
+  .kp-ruudukko .rk-kuka { margin-top: 3px !important; font-size: 14.5px; line-height: 1.3; }
+  .kp-ruudukko .rk-tiedot { gap: 5px; margin-top: auto; padding-top: 9px; }
+  .kp-ruudukko .rk-tiedot > div { min-height: 34px; padding: 3px 6px; border-radius: 10px; }
+  .kp-ruudukko .rk-tiedot b { font-size: 14.5px; }
+  .kp-ruudukko .rk-tiedot small { font-size: 13px; }
+  .kp-ruudukko .rk-tiedot svg { width: 16px; height: 16px; }
+  .kp-ruudukko .rk-lisa { margin-top: 7px; font-size: 13px; }
+  .kp-ruudukko .rk-hinta { flex-direction: column; align-items: stretch; gap: 7px; min-height: 0; padding: 9px 9px 9px; }
+  .kp-ruudukko .rk-hinta p { padding-inline: 2px; font-size: 13.5px; }
+  .kp-ruudukko .rk-hinta p b { font-size: 22px; }
+  .kp-ruudukko .rk-hinta p b > span { font-size: 13.5px; }
+  .kp-ruudukko .rk-nappi { min-height: 44px; padding: 0 6px; font-size: 15px; }
+}
+@media (min-width: 640px) {
+  .kp-ruudukko { gap: 16px; margin-top: 16px; }
+  .kp-omat { padding: 24px 22px 22px; }
+}
+@media (min-width: 768px) {
+  .kp-kentta svg, .kp-jarjestys svg { right: 11px; width: 32px; height: 32px; padding: 8px; border-radius: 10px; }
+  .kp-jarjestys svg { right: 7px; }
+  .kp-yla > div { padding-block: 24px 58px; }
+  .kp-yla h1 { font-size: 42px; }
+  .kp-yla p { font-size: 18px; }
+  .kp-haku { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: -40px; padding: 14px; }
+  .kp-lajit button { width: 116px; }
+}
+/* Tietokoneella kuva on otsikon vieressä oikealla ja häipyy palkin siniseen, joten koirat ja reki näkyvät matalassakin kaistassa. */
+@media (min-width: 1024px) {
+  .kp-yla { overflow: hidden; }
+  .kp-yla img { left: auto; right: max(0px, 50% - var(--ev-max) / 2 - 56px); width: min(66%, 1080px); object-position: 50% 68%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 34%, #000 82%, transparent); mask-image: linear-gradient(90deg, transparent, #000 34%, #000 82%, transparent); }
+  .kp-yla::after { background: linear-gradient(90deg, #0B2A5B 28%, rgb(11 42 91 / .55) 46%, rgb(11 42 91 / .12) 66%, transparent 80%); }
+  .kp-yla > div { padding-block: 26px 62px; }
+  .kp-yla h1 { font-size: 46px; }
+  .kp-haku { grid-template-columns: minmax(0, 1.12fr) repeat(3, minmax(0, 1fr)) auto; gap: 10px; margin-top: -44px; padding: 14px; }
+  .kp-kentta { height: 60px; }
+  .kp-kentta label { top: 9px; left: 15px; }
+  .kp-kentta select { padding: 24px 50px 6px 15px; font-size: 16.5px; }
+  .kp-hae.kp-hae { grid-column: auto; min-height: 60px; min-width: 218px; padding-inline: 24px; }
+  .kp-lajit { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); margin: 16px 0 0; padding: 0; overflow: visible; }
+  .kp-lajit button { width: auto; }
+  .kp-tanaan { min-height: 48px; margin-top: 12px; padding: 6px 18px; font-size: 17px; }
+  .kp-lajit img { height: 62px; }
+  .kp-palkki { display: flex; margin-top: 18px; gap: 20px; }
+  .kp-palkki h2 { font-size: 29px; }
+  .kp-kestot { flex: 1; margin: 0; padding: 0; overflow: visible; }
+  .kp-listaots { padding-top: 22px; }
+  .kp-listaots h1 { font-size: 50px; }
+  .kp-listaots p { font-size: 18px; }
+  .kp--lista .kp-haku { margin-top: 16px; }
+  .kp-alaviite { margin-top: 22px; }
+}
+/* Kaksi viimeistä lajia mahtuvat riville vasta leveämmällä. Hausta ne löytyvät kaikilla. */
+@media (min-width: 1024px) and (max-width: 1439.98px) { .kp-lajit button:nth-child(n + 11) { display: none; } }
+@media (min-width: 1440px) {
+  .kp-lajit { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 11px; }
+  .kp-lajit img { height: 68px; }
+  .kp-yla > div { padding-block: 34px 74px; }
+  .kp-yla h1 { font-size: 54px; }
+  .kp-yla p { font-size: 20px; }
+  .kp-haku { margin-top: -52px; padding: 16px; gap: 12px; }
+  .kp-listaots h1 { font-size: 58px; }
+  .kp-ruudukko { gap: 20px; }
+}
+@media (min-width: 1680px) {
+  .kp-yla > div { padding-block: 46px 92px; }
+  .kp-yla h1 { font-size: 64px; }
+  .kp-yla p { font-size: 22px; }
+  .kp-haku { margin-top: -62px; padding: 18px; }
+  .kp--lista .kp-haku { margin-top: 20px; }
+  .kp-listaots h1 { font-size: 66px; }
+  .kp-listaots p { font-size: 20px; }
+  .kp-kentta { height: 66px; }
+  .kp-kentta label { top: 11px; font-size: 14px; }
+  .kp-kentta select { padding-top: 27px; font-size: 18px; }
+  .kp-hae.kp-hae { min-height: 66px; min-width: 250px; font-size: 19px; }
+  .kp-lajit img { height: 78px; }
+  .kp-lajit span { padding: 8px 1px 10px; font-size: 15px; letter-spacing: -.025em; }
+  .kp-palkki h2 { font-size: 34px; }
+}

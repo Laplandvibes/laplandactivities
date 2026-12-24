@@ -1,0 +1,111 @@
+/**
+ * Retkikauppa: mitä haku löytää, missä järjestyksessä, ja mitä näytetään, kun osumia ei ole. Aja: npm test
+ */
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { existsSync, readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+
+const juuri = (p) => new URL(`../${p}`, import.meta.url).href;
+const polku = (p) => fileURLToPath(new URL(`../${p}`, import.meta.url));
+const { KAUPPA_LAJIT, KAUPPA_PAIKAT, KAUPPA_RETKET } = await import(juuri('src/data/kauppa.ts'));
+const { KAUPPA_SUOSIO } = await import(juuri('src/data/kauppaSuosio.ts'));
+const { EI_VALINTOJA, hae, hintaTuore, jarjesta, kaudella, kestoluokka, kirjoitaValinnat, lueValinnat, omaKortti, suodata, tuoteKortti } = await import(juuri('src/lib/kauppa.ts'));
+
+const HINNAT = { 462526: 63, 300556: 87, 404948: 35, 654057: 145, 495459: 95, 790865: 179, 195392: 89, 1120706: 135 };
+const kortit = KAUPPA_RETKET.map((r) => tuoteKortti(r, HINNAT[r.id] ?? null, KAUPPA_SUOSIO.indexOf(r.id)));
+const v = (yli) => ({ ...EI_VALINTOJA, ...yli });
+const oma = (yli = {}) => omaKortti({ id: 'aaaaaaaa-1', category: 'snowmobile', dest: 'Kilpisjärvi', title: 'Retki', summary: null, textLang: 'fi', durationMinutes: 180, minAge: null, seasonFrom: 11, seasonTo: 5, fromCents: 20500, per: 'person', image: 'x', company: 'Yritys Oy', booking: 'external', ...yli }, 0);
+
+test('jokainen rivi on yksi tuote, jolla on nimi, laji ja paikka', () => {
+  const ids = KAUPPA_RETKET.map((r) => r.id);
+  assert.equal(new Set(ids).size, ids.length, 'sama tuote kahdesti');
+  for (const r of KAUPPA_RETKET) {
+    assert.match(r.id, /^\d{4,8}$/);
+    assert.ok(r.nimi.length >= 8 && r.nimi.length <= 56, `nimi: ${r.nimi}`);
+    // Verkoston tekstisäännöt: ei kaksoispistettä, ajatusviivaa eikä välipistettä nimessä (luku 1–20 on luku).
+    assert.doesNotMatch(r.nimi.replace(/\d–\d/g, ''), /[:·–—|]/, r.nimi);
+    assert.ok(r.lajit.length > 0 && r.lajit.every((l) => KAUPPA_LAJIT.includes(l)));
+    assert.ok(r.paikat.length > 0 && r.paikat.every((p) => KAUPPA_PAIKAT.includes(p)));
+    if (r.kesto) assert.ok(r.kesto[0] > 0 && r.kesto[1] >= r.kesto[0]);
+    if (r.kk) assert.ok(r.kk.every((k) => k >= 1 && k <= 12));
+  }
+  const nimet = KAUPPA_RETKET.map((r) => `${r.nimi}|${r.paikat[0]}`);
+  assert.equal(new Set(nimet).size, nimet.length, 'kahdella saman paikan retkellä on sama nimi');
+});
+
+test('suosiojärjestyksessä on jokainen retki kerran', () => {
+  assert.deepEqual([...KAUPPA_SUOSIO].sort(), KAUPPA_RETKET.map((r) => r.id).sort());
+});
+
+test('jokaisella retkellä ja lajilla on oma kuva, joka on olemassa', async () => {
+  const s = readFileSync(polku('src/data/kauppaKuvat.ts'), 'utf8');
+  const kuvat = [...s.matchAll(/'(\d{4,8})': '([^']+)'/g)];
+  assert.deepEqual(kuvat.map((m) => m[1]).sort(), KAUPPA_RETKET.map((r) => r.id).sort());
+  const tiedostot = [...s.matchAll(/'([^']+\.webp)'/g)].map((m) => m[1]);
+  for (const t of tiedostot) assert.ok(existsSync(polku(`public${t}`)), `puuttuu: ${t}`);
+  assert.equal(new Set(tiedostot).size, tiedostot.length, 'sama kuva kahdessa paikassa');
+});
+
+test('valinnat kulkevat osoitteessa edestakaisin, ja tuntematon arvo on sama kuin ei valintaa', () => {
+  const a = v({ kind: 'husky', place: 'levi', month: 2, time: 'half', max: 150, sort: 'price' });
+  assert.deepEqual(lueValinnat(kirjoitaValinnat(a)), a);
+  assert.equal(kirjoitaValinnat(EI_VALINTOJA).toString(), '');
+  assert.equal(kirjoitaValinnat(v({ kind: 'aurora' }), new URLSearchParams('utm_source=x&kind=husky')).toString(), 'utm_source=x&kind=aurora');
+  assert.deepEqual(lueValinnat(new URLSearchParams('kind=norsu&place=helsinki&month=13&time=yo&max=7&sort=arpa')), EI_VALINTOJA);
+});
+
+test('kausi voi jatkua vuodenvaihteen yli', () => {
+  assert.ok(kaudella([12, 3], 1) && kaudella([12, 3], 12) && !kaudella([12, 3], 7));
+  assert.ok(kaudella([6, 9], 7) && !kaudella([6, 9], 12) && kaudella(null, 5));
+});
+
+test('kesto luokitellaan lyhimmän tarjolla olevan mukaan', () => {
+  assert.deepEqual([[30, 30], [120, 120], [135, 135], [300, 300], [360, 360], [120, 240], null].map(kestoluokka), ['short', 'short', 'half', 'half', 'day', 'short', null]);
+});
+
+test('hintarajalla ovat vain retket, joiden hinta tiedetään', () => {
+  const t = suodata(kortit, v({ max: 100 }));
+  assert.ok(t.length === 5 && t.every((k) => k.hinta !== null && k.hinta <= 100));
+});
+
+test('halvin ensin, ilman hintaa olevat lopussa', () => {
+  const h = jarjesta(kortit, 'price').map((k) => k.hinta);
+  assert.deepEqual(h.slice(0, 8), [35, 63, 87, 89, 95, 135, 145, 179]);
+  assert.ok(h.slice(8).every((x) => x === null));
+});
+
+test('suositelluissa hinnalliset ovat ensin ja lajit vaihtelevat', () => {
+  const j = jarjesta(kortit, 'best');
+  assert.ok(j.slice(0, 8).every((k) => k.hinta !== null));
+  const lajit = j.slice(8, 40).map((k) => k.lajit[0]);
+  for (let i = 1; i < lajit.length; i++) assert.notEqual(lajit[i], lajit[i - 1], `kaksi samaa peräkkäin: ${lajit[i]}`);
+  // Lajihaussa pelkät huskyretket ennen yhdistelmiä.
+  const hu = hae(kortit, v({ kind: 'husky' })).osumat;
+  const eka = hu.findIndex((k) => k.lajit[0] !== 'husky');
+  assert.ok(eka > 5 && hu.slice(eka).every((k) => k.lajit[0] !== 'husky'));
+});
+
+test('omat retket ovat aina ensin, järjestyksestä riippumatta', () => {
+  for (const sort of ['best', 'popular', 'price', 'time']) assert.equal(jarjesta([...kortit, oma()], sort)[0].avain, 'aaaaaaaa-1');
+  assert.equal(hae([...kortit, oma()], v({ place: 'kilpisjarvi' })).osumat[0].avain, 'aaaaaaaa-1');
+  assert.deepEqual(oma({ category: 'hiking', dest: 'Muonio' }).lajit, ['nature']);
+  assert.deepEqual(oma({ dest: 'Muonio' }).paikat, []);
+});
+
+test('tyhjää listaa ei näytetä, ja sivu tietää, mistä valinnasta luovuttiin', () => {
+  const a = hae(kortit, v({ kind: 'sauna', max: 50 }));
+  assert.ok(a.lahin && a.osumat.length > 0 && a.osumat.every((k) => k.lajit.includes('sauna')));
+  assert.deepEqual(a.luovuttu, ['max']);
+  const b = hae(kortit, v({ kind: 'skiing', place: 'posio' }));
+  assert.deepEqual([b.lahin, b.luovuttu], [true, ['place']]);
+  // Jokaisella mahdollisella lajin, paikan ja kuukauden yhdistelmällä on jotain näytettävää.
+  for (const kind of KAUPPA_LAJIT) for (const place of KAUPPA_PAIKAT) for (const month of [1, 4, 7, 10, 12]) assert.ok(hae(kortit, v({ kind, place, month })).osumat.length > 0, `${kind} ${place} ${month}`);
+  const c = hae(kortit, EI_VALINTOJA);
+  assert.deepEqual([c.lahin, c.osumat.length], [false, kortit.length]);
+});
+
+test('hinta vanhenee seitsemässä päivässä', () => {
+  const nyt = Date.parse('2026-12-31T12:00:00Z');
+  assert.ok(hintaTuore('2026-12-25', nyt) && !hintaTuore('2026-12-23', nyt));
+});

@@ -8,6 +8,9 @@ import type { Activity } from '../data/activities';
 import { isBookable, gygTargetForActivity, PARTNER_PAGE, PARTNER_SITE, OFFICIAL_SITE, HOTEL_SEARCH } from '../data/activities';
 import { imageForActivity } from '../data/images';
 import AffiliateCTA from './AffiliateCTA';
+import SelaaRetkia from './SelaaRetkia';
+import { KAUPPA_PAIKAT } from '../data/kauppa';
+import { KATEGORIAN_RETKET } from '../lib/kauppa';
 import { useLang, useLocalePath } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
 import { localizeActivity, localizeDestination } from '../locales/data';
@@ -93,6 +96,14 @@ export default function ActivityCard({ activity: rawActivity, image, levea, lyhy
     >
       {c.planVisit} <ExternalLink aria-hidden="true" />
     </a>
+  ) : bookable && gyg.kind === 'browse' ? (
+    // Ei omaa tuotetta: saman lajin ja paikkakunnan retket.
+    <SelaaRetkia
+      sid={gygSid} destination={gyg.path} className="rk-nappi"
+      valinnat={{ ...KATEGORIAN_RETKET[rawActivity.categorySlug], place: KAUPPA_PAIKAT.find((p) => p === rawActivity.destinationSlug) ?? null }}
+    >
+      {c.browseTours} <ArrowRight aria-hidden="true" />
+    </SelaaRetkia>
   ) : bookable ? (
     <AffiliateCTA
       partner="activities"
@@ -100,7 +111,7 @@ export default function ActivityCard({ activity: rawActivity, image, levea, lyhy
       destination={gyg.path}
       className="rk-nappi"
     >
-      {gyg.kind === 'product' ? c.findBook : c.browseTours} <ExternalLink aria-hidden="true" />
+      {c.findBook} <ExternalLink aria-hidden="true" />
     </AffiliateCTA>
   ) : hotelSearch ? (
     <AffiliateCTA
