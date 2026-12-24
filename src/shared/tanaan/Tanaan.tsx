@@ -27,13 +27,15 @@ function syyLause(e: Ehdotus, t: TanaanTekstit, locale: string): string {
  * tekstit, kortin osat ja linkit. Sijaintia kysytään vain, kun kävijä painaa Lähelläni, eikä sitä lähetetä minnekään.
  * `kysymys` on paikka vapaalle kysymykselle ("meitä on kaksi ja lapsi, mitä illalla"), jota ei ole vielä.
  */
-export default function Tanaan({ tieto, tila, nyt, t, locale, paikka: aloitus, kortti, lista, kysymys, paikkanapit = true }: {
+export default function Tanaan({ tieto, tila, nyt, t, locale, paikka: aloitus, kortti, lista, kysymys, jatko, paikkanapit = true }: {
   tieto: TanaanVastaus | null; tila: 'haetaan' | 'valmis' | 'virhe'; nyt: number; t: TanaanTekstit; locale: string;
   paikka: TanaanPaikka;
   kortti: (id: string) => TanaanKortti | null;
   /** Linkki koko listaan, kun vapaita lähtöjä ei ole. */
   lista: (p: TanaanPaikka) => ReactNode;
   kysymys?: ReactNode;
+  /** Osan jatko korttien alla samassa kehyksessä, esimerkiksi yritysten ilmoittamat viime hetken paikat. */
+  jatko?: ReactNode;
   /** Paikkakuntien napit. Pois, kun samalla näkymällä on jo paikan valinta, kuten sovelluksen rulla. Lähelläni jää. */
   paikkanapit?: boolean;
 }) {
@@ -118,6 +120,8 @@ export default function Tanaan({ tieto, tila, nyt, t, locale, paikka: aloitus, k
       ) : (
         <div className="tn-ei"><p>{tila === 'virhe' ? t.virhe : t.eiMitaan}</p>{lista(paikka)}</div>
       )}
+
+      {jatko}
 
       <details className="tn-saannot">
         <summary>{t.naotsikko}<i aria-hidden="true" /></summary>
