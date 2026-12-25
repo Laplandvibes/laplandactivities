@@ -4,7 +4,7 @@ const ko: SectionCopy = {
   fishing: {
     chooser: { kicker: '방법을 고르세요', ice: '얼음낚시', iceSub: '무료, 허가 불필요. 얼음 드릴과 짧은 낚싯대, 얼어붙은 호수면 충분합니다.', rivers: '연어와 그레일링 강', riversSub: '허가 필요. 토르니오강은 개방, 테노강은 2026년 금어.', norway: '바다와 킹크랩', norwaySub: '노르웨이 쪽: 바다낚시는 자유, 킹크랩은 가이드와 함께만.' },
     metaTitle: "라플란드와 북극해에서 즐기는 낚시",
-    metaDescription: "얼음낚시는 무료, 토르니오 같은 허가제 연어강, 노르웨이 킹크랩 사파리까지: 낚싯대를 던지기 전에 알아야 할 2026년 규정, 요금, 공식 허가 링크를 담았습니다.",
+    metaDescription: "얼음낚시는 무료, 토르니오강 같은 연어 강은 허가가 필요하고 킹크랩은 노르웨이에서 가이드와 함께 잡습니다. 규정, 요금, 공식 허가 링크를 정리했습니다.",
     verifyBanner: "규정은 해마다 바뀝니다. 낚시 전에 공식 허가 조건을 확인하세요. 아래 모든 수치는 출처를 명시하고 링크를 답니다.",
     readMore: "더 읽기",
     hero: {
@@ -328,7 +328,7 @@ const ko: SectionCopy = {
   },
   activityCard: { findBook: '찾아서 예약', browseTours: '투어 둘러보기', planVisit: '방문 계획하기' },
   home: {
-    metaTitle: "핀란드 라플란드 여행",
+    metaTitle: "핀란드 라플란드 액티비티와 투어",
     metaDescription: "로바니에미, 레비, 윌래스, 사리셀카 등 10개 지역에서 스노모빌 사파리, 허스키 썰매, 오로라 투어, 스모크 사우나를 예약하세요.",
     ogTitle: 'LaplandActivities: 엄선한 북극 체험',
     categoriesKicker: '무엇을 할까', categoriesH2: '어드벤처를 선택하세요',
@@ -385,9 +385,9 @@ const ko: SectionCopy = {
     ],
   },
   categoriesIndex: {
-    metaTitle: '액티비티 카테고리',
+    metaTitle: '라플란드 액티비티 종류별 보기',
     metaDescription: '카테고리별 북극 액티비티, 어드벤처, 동물 체험, 오로라, 겨울 스포츠, 웰니스, 문화, 여름 액티비티, 음식.',
-    kicker: '무엇을 할까', h1: '액티비티 카테고리',
+    kicker: '무엇을 할까', h1: '라플란드 액티비티 종류별 보기',
     lead: '북극을 체험하는 9가지 방법, 주제를 고르면 엄선한 운영자로 안내해드립니다.',
     activitiesLabel: '액티비티', exploreAdventures: '어드벤처 탐색', explore: '둘러보기',
     gygTitle: '라플란드 투어 둘러보기', gygEyebrow: '모든 카테고리에서',
@@ -402,7 +402,7 @@ const ko: SectionCopy = {
   },
   destinationsIndex: {
     metaTitle: '라플란드와 쿠사모 목적지',
-    metaDescription: '라플란드와 쿠사모의 10개 대표 목적지: 로바니에미, 레비, 윌래스, 사리셀카, 이나리, 루카, 퓌해-루오스토, 케미야르비, 포시오, 토르니오.',
+    metaDescription: '목적지별 투어와 액티비티. 로바니에미, 레비, 윌래스, 사리셀카, 이나리, 루카, 퓌해-루오스토, 케미야르비, 포시오, 토르니오 가운데 고르세요.',
     kicker: '어디로 갈까', h1: '목적지',
     lead: '라플란드와 이웃한 쿠사모의 10개 대표 목적지, 각각 고유한 개성과 운영자 네트워크를 갖추고 있습니다.',
     activitiesLabel: '액티비티', explore: '둘러보기',

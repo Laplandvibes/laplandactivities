@@ -18,11 +18,11 @@ const d: LangData = {
     },
     "winter-sports": {
       "name": "Deportes de invierno",
-      "description": "Esquí alpino, esquí de fondo, snowboard, fat bike, raquetas de nieve y patinaje en los mejores resorts de Laponia."
+      "description": "Esquí alpino, esquí de fondo, snowboard, fat bike, raquetas y patinaje. Hay remontes en Ounasvaara, Levi, Ylläs, Ruka, Pyhä y Suomu."
     },
     "wellness": {
       "name": "Bienestar y sauna",
-      "description": "Saunas de humo tradicionales, baños en el hielo, flotación ártica, tratamientos de spa y la máxima experiencia de bienestar nórdico."
+      "description": "Saunas de humo, baños en agua helada, flotación ártica y tratamientos de spa en Laponia. Dónde probar la sauna y el agua helada, y cómo reservar."
     },
     "culture": {
       "name": "Cultura y patrimonio",
@@ -34,7 +34,7 @@ const d: LangData = {
     },
     "food": {
       "name": "Comida y bebida",
-      "description": "Restaurantes kota, recolección de alimentos silvestres, bayas, cenas a base de reno bajo las estrellas y tours por las cervecerías locales."
+      "description": "Cena junto al fuego en una kota, recolección guiada de bayas y setas y corégono de los rápidos de Kukkolankoski. Experiencias de comida en Laponia."
     },
     "fishing": {
       "name": "Pesca y pesca en hielo",

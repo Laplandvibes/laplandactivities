@@ -4,7 +4,7 @@ const de: SectionCopy = {
   fishing: {
     chooser: { kicker: 'Wählen Sie Ihre Art', ice: 'Eisangeln', iceSub: 'Kostenlos, ohne Schein. Eisbohrer, kurze Rute, zugefrorener See.', rivers: 'Lachs- und Äschenflüsse', riversSub: 'Schein nötig. Tornio offen, Teno 2026 geschlossen.', norway: 'Meer und Königskrabbe', norwaySub: 'Drüben in Norwegen: Meeresangeln frei, Königskrabbe nur mit Guide.' },
     metaTitle: 'Angeln in Lappland & im Nordmeer',
-    metaDescription: 'Kostenloses Eisangeln, lizenzierte Lachsflüsse wie der Tornio und Königskrabben-Safaris: die Regeln, Gebühren und offiziellen Genehmigungslinks für 2026.',
+    metaDescription: 'Eisangeln ist kostenlos, Lachsflüsse wie der Tornio brauchen eine Genehmigung, Königskrabben fängt man in Norwegen mit Guide. Regeln, Gebühren und Links.',
     verifyBanner: 'Die Vorschriften ändern sich jedes Jahr. Prüfen Sie die offiziellen Genehmigungsbedingungen vor dem Angeln. Jede Zahl unten nennt und verlinkt ihre Quelle.',
     readMore: "Weiterlesen",
     hero: {
@@ -424,10 +424,10 @@ const de: SectionCopy = {
     ],
   },
   categoriesIndex: {
-    metaTitle: 'Aktivitätskategorien',
-    metaDescription: 'Arktische Aktivitäten nach Kategorie durchsuchen: Abenteuer, Tiererlebnisse, Nordlicht, Wintersport, Wellness, Kultur, Sommeraktivitäten und Kulinarik.',
+    metaTitle: 'Lappland-Aktivitäten nach Art',
+    metaDescription: 'Arktische Aktivitäten nach Kategorie durchsuchen. Abenteuer, Tiererlebnisse, Nordlicht, Wintersport, Wellness, Kultur, Sommeraktivitäten und Kulinarik.',
     kicker: 'Was zu tun ist',
-    h1: 'Aktivitätskategorien',
+    h1: 'Lappland-Aktivitäten nach Art',
     lead: 'Neun Wege, die Arktis zu erleben. Wählen Sie ein Thema, und Sie werden zu handverlesenen Anbietern geleitet.',
     activitiesLabel: 'Aktivitäten',
     exploreAdventures: 'Abenteuer entdecken',
@@ -448,7 +448,7 @@ const de: SectionCopy = {
   },
   destinationsIndex: {
     metaTitle: 'Reiseziele in Lappland & Kuusamo',
-    metaDescription: 'Zehn ikonische Reiseziele in Lappland und Kuusamo: Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio und Tornio.',
+    metaDescription: 'Touren und Aktivitäten nach Ort. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio und Tornio. Wählen Sie Ihr Reiseziel.',
     kicker: 'Wohin reisen',
     h1: 'Reiseziele',
     lead: 'Zehn ikonische Reiseziele in Lappland und im benachbarten Kuusamo, jedes mit eigenem Charakter und Anbieternetzwerk.',

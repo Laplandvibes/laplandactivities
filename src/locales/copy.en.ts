@@ -184,10 +184,10 @@ const en: SectionCopy = {
     ],
   },
   categoriesIndex: {
-    metaTitle: 'Activity Categories',
-    metaDescription: 'Browse Arctic activities by category: adventure, animal experiences, northern lights, winter sports, wellness, culture, summer adventures and food experiences.',
+    metaTitle: 'Lapland Activities by Type',
+    metaDescription: 'Browse Arctic activities by category. Adventure, animal experiences, northern lights, winter sports, wellness, culture, summer adventures and food experiences.',
     kicker: 'What to Do',
-    h1: 'Activity Categories',
+    h1: 'Lapland Activities by Type',
     lead: 'Nine ways to experience the Arctic. Pick a thread and we will route you to hand-picked operators.',
     activitiesLabel: 'activities',
     exploreAdventures: 'Explore adventures',
@@ -208,7 +208,7 @@ const en: SectionCopy = {
   },
   destinationsIndex: {
     metaTitle: 'Destinations in Lapland & Kuusamo',
-    metaDescription: 'Ten iconic destinations in Finnish Lapland and Kuusamo: Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio and Tornio.',
+    metaDescription: 'Tours and activities by destination. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio and Tornio. Pick where you are going.',
     kicker: 'Where to Go',
     h1: 'Destinations',
     lead: 'Ten iconic destinations across Lapland and neighbouring Kuusamo, each with its own character and its own set of operators.',
@@ -478,7 +478,7 @@ const en: SectionCopy = {
   fishing: {
     chooser: { kicker: 'Pick your way', ice: 'Ice fishing', iceSub: 'Free, no permit. An auger, a short rod and a frozen lake.', rivers: 'Salmon & grayling rivers', riversSub: 'Permit needed. Tornio open, Teno closed in 2026.', norway: 'Sea & king crab', norwaySub: 'Across in Norway: sea fishing is free, king crab only with a guide.' },
     metaTitle: 'Fishing in Lapland & the Arctic Ocean',
-    metaDescription: "Free ice fishing, licensed salmon rivers like the Tornio and Norwegian king-crab safaris, with the 2026 rules, fees and official permit links.",
+    metaDescription: "Ice fishing is free, salmon rivers like the Tornio need a permit, and king crab is caught in Norway with a guide. Rules, fees and official permit links.",
     verifyBanner: 'Regulations change every year. Check the official permit terms before you fish. Every figure below names and links its source.',
     readMore: 'Read more',
     hero: {

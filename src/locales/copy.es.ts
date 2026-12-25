@@ -4,7 +4,7 @@ const es: SectionCopy = {
   fishing: {
     chooser: { kicker: 'Elige tu modalidad', ice: 'Pesca en hielo', iceSub: 'Gratis y sin permiso. Un taladro, una caña corta y un lago helado.', rivers: 'Ríos de salmón y tímalo', riversSub: 'Se necesita permiso. Tornio abierto, Teno cerrado en 2026.', norway: 'Mar y cangrejo real', norwaySub: 'En Noruega: la pesca en el mar es libre; el cangrejo real, solo con guía.' },
     metaTitle: 'Pesca en Laponia y el océano Ártico',
-    metaDescription: "Pesca en hielo gratuita, ríos de salmón con licencia como el Tornio y safaris de cangrejo real en Noruega: normas, tasas 2026 y enlaces de permisos.",
+    metaDescription: "La pesca en hielo es gratuita, los ríos salmoneros como el Tornio exigen permiso y el cangrejo real se pesca en Noruega con guía. Normas, tasas y enlaces.",
     verifyBanner: 'Las normas cambian cada año: consulte las condiciones oficiales del permiso antes de pescar. Cada cifra de abajo cita y enlaza su fuente.',
     readMore: "Leer más",
     hero: {
@@ -424,10 +424,10 @@ const es: SectionCopy = {
     ],
   },
   categoriesIndex: {
-    metaTitle: 'Categorías de actividades',
-    metaDescription: "Explore actividades árticas por categoría: aventura, animales, aurora boreal, deportes de invierno, bienestar, cultura, verano y gastronomía.",
+    metaTitle: 'Actividades en Laponia por tipo',
+    metaDescription: "Explore actividades árticas por categoría. Aventura, animales, aurora boreal, deportes de invierno, bienestar, cultura, verano y gastronomía.",
     kicker: 'Qué hacer',
-    h1: 'Categorías de actividades',
+    h1: 'Actividades en Laponia por tipo',
     lead: 'Nueve formas de vivir el Ártico: elija un hilo y le derivamos a los operadores seleccionados.',
     activitiesLabel: 'actividades',
     exploreAdventures: 'Explorar aventuras',
@@ -448,7 +448,7 @@ const es: SectionCopy = {
   },
   destinationsIndex: {
     metaTitle: 'Destinos de Laponia y Kuusamo',
-    metaDescription: 'Diez destinos icónicos de la Laponia finlandesa y de Kuusamo: Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio y Tornio.',
+    metaDescription: 'Excursiones y actividades por destino. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio y Tornio. Elija adónde viaja.',
     kicker: 'Dónde ir',
     h1: 'Destinos',
     lead: 'Diez destinos icónicos en Laponia y la vecina Kuusamo, cada uno con su carácter y su red de operadores.',

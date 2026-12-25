@@ -4,7 +4,7 @@ const it: SectionCopy = {
   fishing: {
     chooser: { kicker: 'Scegli il tuo modo', ice: 'Pesca sul ghiaccio', iceSub: 'Gratis e senza permesso. Una trivella, una canna corta e un lago ghiacciato.', rivers: 'Fiumi di salmone e temolo', riversSub: 'Serve il permesso. Tornio aperto, Teno chiuso nel 2026.', norway: 'Mare e granchio reale', norwaySub: 'In Norvegia: pesca in mare libera, granchio reale solo con guida.' },
     metaTitle: 'Pesca in Lapponia e nell\'oceano Artico',
-    metaDescription: "Pesca sul ghiaccio gratuita, fiumi da salmone su licenza come il Tornio e safari al granchio reale in Norvegia: regole, tariffe e permessi 2026.",
+    metaDescription: "La pesca sul ghiaccio è gratuita, i fiumi da salmone come il Tornio richiedono un permesso e il granchio reale si pesca in Norvegia con guida. Regole e costi.",
     verifyBanner: 'Le regole cambiano ogni anno: verifichi le condizioni ufficiali del permesso prima di pescare. Ogni cifra qui sotto cita e collega la propria fonte.',
     readMore: "Continua a leggere",
     hero: {
@@ -385,9 +385,9 @@ const it: SectionCopy = {
     ],
   },
   categoriesIndex: {
-    metaTitle: 'Categorie di attività',
+    metaTitle: 'Attività in Lapponia per tipo',
     metaDescription: 'Sfogli le attività artiche per categoria, avventura, animali, aurora, sport invernali, benessere, cultura, estate e gastronomia.',
-    kicker: 'Cosa fare', h1: 'Categorie di attività',
+    kicker: 'Cosa fare', h1: 'Attività in Lapponia per tipo',
     lead: '9 modi per vivere l\'Artico, scelga un tema e La indirizzeremo verso gli operatori selezionati.',
     activitiesLabel: 'attività', exploreAdventures: 'Scopri le avventure', explore: 'Scopri',
     gygTitle: 'Scopra i tour in Lapponia', gygEyebrow: 'Tutte le categorie',
@@ -402,7 +402,7 @@ const it: SectionCopy = {
   },
   destinationsIndex: {
     metaTitle: 'Destinazioni di Lapponia e Kuusamo',
-    metaDescription: 'Dieci destinazioni iconiche tra Lapponia finlandese e Kuusamo: Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio e Tornio.',
+    metaDescription: 'Escursioni e attività per destinazione. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio e Tornio. Scelga dove andare.',
     kicker: 'Dove andare', h1: 'Destinazioni',
     lead: 'Dieci destinazioni iconiche tra Lapponia e la vicina Kuusamo, ciascuna con il proprio carattere e rete di operatori.',
     activitiesLabel: 'attività', explore: 'Scopri',

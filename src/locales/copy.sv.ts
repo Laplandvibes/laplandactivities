@@ -184,10 +184,10 @@ const sv: SectionCopy = {
     ],
   },
   categoriesIndex: {
-    metaTitle: 'Aktivitetskategorier',
-    metaDescription: 'Utforska arktiska aktiviteter efter kategori: äventyr, djurupplevelser, norrsken, vintersport, wellness, kultur, sommaräventyr och matupplevelser.',
+    metaTitle: 'Aktiviteter i Lappland efter typ',
+    metaDescription: 'Utforska arktiska aktiviteter efter kategori. Äventyr, djurupplevelser, norrsken, vintersport, wellness, kultur, sommaräventyr och matupplevelser.',
     kicker: 'Vad du kan göra',
-    h1: 'Aktivitetskategorier',
+    h1: 'Aktiviteter i Lappland efter typ',
     lead: 'Nio sätt att uppleva Arktis. Välj ett spår så guidar vi dig till noggrant utvalda researrangörer.',
     activitiesLabel: 'aktiviteter',
     exploreAdventures: 'Utforska äventyr',
@@ -208,7 +208,7 @@ const sv: SectionCopy = {
   },
   destinationsIndex: {
     metaTitle: 'Resmål i Lappland och Kuusamo',
-    metaDescription: 'Tio ikoniska resmål i finska Lappland och Kuusamo: Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio och Torneå.',
+    metaDescription: 'Turer och aktiviteter ort för ort. Rovaniemi, Levi, Ylläs, Saariselkä, Enare, Ruka, Pyhä-Luosto, Kemijärvi, Posio och Torneå. Välj vart du ska resa.',
     kicker: 'Vart du ska åka',
     h1: 'Resmål',
     lead: 'Tio ikoniska resmål i Lappland och grannstaden Kuusamo, var och en med sin egen karaktär och sitt eget nätverk av researrangörer.',
@@ -478,7 +478,7 @@ const sv: SectionCopy = {
   fishing: {
     chooser: { kicker: 'Välj ditt sätt', ice: 'Pimpelfiske', iceSub: 'Gratis, inget tillstånd. Isborr, kort spö och en frusen sjö.', rivers: 'Lax- och harrälvar', riversSub: 'Tillstånd krävs. Torne älv öppen, Tana stängd 2026.', norway: 'Hav och kungskrabba', norwaySub: 'På norska sidan: havsfiske är fritt, kungskrabba bara med guide.' },
     metaTitle: 'Fiske i Lappland och Norra ishavet',
-    metaDescription: 'Gratis pilkfiske, licensbelagda laxälvar som Torneälven och norska kungskrabbsafarier, med 2026 års regler, avgifter och officiella tillståndslänkar.',
+    metaDescription: 'Pimpelfiske är gratis, laxälvar som Torneälven kräver tillstånd och kungskrabba fångas i Norge med guide. Regler, avgifter och officiella tillståndslänkar.',
     verifyBanner: 'Reglerna ändras varje år. Kontrollera de officiella tillståndsvillkoren innan du fiskar. Varje uppgift nedan namnger och länkar till sin källa.',
     readMore: "Läs mer",
     hero: {

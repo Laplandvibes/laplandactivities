@@ -4,7 +4,7 @@ const fr: SectionCopy = {
   fishing: {
     chooser: { kicker: 'Choisissez votre pêche', ice: 'Pêche sur glace', iceSub: 'Gratuite, sans permis. Une tarière, une canne courte et un lac gelé.', rivers: 'Rivières à saumon et ombre', riversSub: 'Permis obligatoire. Tornio ouverte, Teno fermée en 2026.', norway: 'Mer et crabe royal', norwaySub: 'Côté norvégien : pêche en mer libre, crabe royal uniquement avec un guide.' },
     metaTitle: "Pêche en Laponie et en Arctique",
-    metaDescription: "Pêche blanche gratuite, rivières à saumon sous licence comme le Tornio et safaris au crabe royal en Norvège : règles 2026 et permis officiels.",
+    metaDescription: "La pêche blanche est gratuite, les rivières à saumon comme le Tornio exigent un permis et le crabe royal se pêche en Norvège avec un guide. Règles et tarifs.",
     verifyBanner: 'La réglementation change chaque année : vérifiez les conditions officielles du permis avant de pêcher. Chaque chiffre ci-dessous cite et relie sa source.',
     readMore: "Lire la suite",
     hero: {
@@ -385,9 +385,9 @@ const fr: SectionCopy = {
     ],
   },
   categoriesIndex: {
-    metaTitle: 'Catégories d\'activités',
+    metaTitle: 'Activités en Laponie par thème',
     metaDescription: 'Parcourez les activités arctiques par catégorie, aventure, animaux, aurores, sports d\'hiver, bien-être, culture, été et gastronomie.',
-    kicker: 'Que faire', h1: 'Catégories d\'activités',
+    kicker: 'Que faire', h1: 'Activités en Laponie par thème',
     lead: '9 façons de vivre l\'Arctique, choisissez un fil et nous vous orientons vers des opérateurs choisis avec soin.',
     activitiesLabel: 'activités', exploreAdventures: 'Découvrir les aventures', explore: 'Découvrir',
     gygTitle: 'Parcourez les excursions en Laponie', gygEyebrow: 'Toutes catégories',
@@ -402,7 +402,7 @@ const fr: SectionCopy = {
   },
   destinationsIndex: {
     metaTitle: 'Destinations Laponie & Kuusamo',
-    metaDescription: 'Dix destinations emblématiques en Laponie et à Kuusamo : Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio et Tornio.',
+    metaDescription: 'Excursions et activités par destination. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio et Tornio. Choisissez la vôtre.',
     kicker: 'Où aller', h1: 'Destinations',
     lead: 'Dix destinations emblématiques en Laponie et dans la voisine Kuusamo, chacune avec son caractère et son réseau d\'opérateurs.',
     activitiesLabel: 'activités', explore: 'Découvrir',

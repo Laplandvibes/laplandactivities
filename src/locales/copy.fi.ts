@@ -4,7 +4,7 @@ const fi: SectionCopy = {
   fishing: {
     chooser: { kicker: 'Valitse tapasi', ice: 'Pilkkiminen', iceSub: 'Ilmaista, ei lupaa. Kaira, lyhyt vapa ja jäätynyt järvi.', rivers: 'Lohi- ja harjusjoet', riversSub: 'Lupa tarvitaan. Tornionjoki auki, Teno kiinni 2026.', norway: 'Meri ja kuningasrapu', norwaySub: 'Norjan puolella: merikalastus on vapaata, rapu vain oppaan kanssa.' },
     metaTitle: 'Kalastus Lapissa ja Jäämerellä',
-    metaDescription: 'Ilmainen pilkkiminen, luvanvaraiset lohijoet kuten Tornionjoki ja Norjan kuningasrapusafarit: kauden 2026 säännöt, maksut ja viralliset lupalinkit.',
+    metaDescription: 'Pilkkiminen on ilmaista, lohijokiin kuten Tornionjokeen tarvitset luvan ja kuningasrapua pyydetään Norjassa oppaan kanssa. Säännöt, maksut ja lupalinkit.',
     verifyBanner: 'Säännöt muuttuvat vuosittain. Tarkista virallisen luvan ehdot ennen kalastusta. Jokainen alla oleva luku nimeää ja linkittää lähteensä.',
     readMore: "Lue lisää",
     hero: {
@@ -429,10 +429,10 @@ const fi: SectionCopy = {
     ],
   },
   categoriesIndex: {
-    metaTitle: 'Aktiviteettikategoriat',
-    metaDescription: 'Selaa arktisia aktiviteetteja kategorioittain: seikkailu, eläinkokemukset, revontulet, talviurheilu, hyvinvointi, kulttuuri, kesäaktiviteetit ja ruoka.',
+    metaTitle: 'Lapin aktiviteetit lajeittain',
+    metaDescription: 'Selaa arktisia aktiviteetteja kategorioittain. Seikkailu, eläinkokemukset, revontulet, talviurheilu, hyvinvointi, kulttuuri, kesäaktiviteetit ja ruoka.',
     kicker: 'Mitä tehdä',
-    h1: 'Aktiviteettikategoriat',
+    h1: 'Lapin aktiviteetit lajeittain',
     lead: 'Yhdeksän tapaa kokea arktinen Lappi. Valitse aihe, niin ohjataan luotettavien toimijoiden luokse.',
     activitiesLabel: 'aktiviteettia',
     exploreAdventures: 'Tutustu seikkailuihin',
@@ -453,7 +453,7 @@ const fi: SectionCopy = {
   },
   destinationsIndex: {
     metaTitle: 'Lapin ja Kuusamon matkakohteet',
-    metaDescription: 'Kymmenen ikonista matkakohdetta Suomen Lapissa ja Kuusamossa: Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio ja Tornio.',
+    metaDescription: 'Retket ja aktiviteetit kohteittain. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio ja Tornio. Valitse, mihin matkustat.',
     kicker: 'Minne mennä',
     h1: 'Matkakohteet',
     lead: 'Kymmenen ikonista matkakohdetta Lapissa ja Kuusamossa, jokaisella oma luonne ja toimijaverkosto.',

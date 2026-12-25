@@ -183,7 +183,7 @@
       ]
     },
     "ko": {
-      "title": "핀란드 라플란드 여행",
+      "title": "핀란드 라플란드 액티비티와 투어",
       "description": "로바니에미, 레비, 윌래스, 사리셀카 등 10개 지역에서 스노모빌 사파리, 허스키 썰매, 오로라 투어, 스모크 사우나를 예약하세요.",
       "faq": [
         {
@@ -366,51 +366,51 @@
   "/fishing": {
     "en": {
       "title": "Fishing in Lapland & the Arctic Ocean",
-      "description": "Free ice fishing, licensed salmon rivers like the Tornio and Norwegian king-crab safaris, with the 2026 rules, fees and official permit links."
+      "description": "Ice fishing is free, salmon rivers like the Tornio need a permit, and king crab is caught in Norway with a guide. Rules, fees and official permit links."
     },
     "fi": {
       "title": "Kalastus Lapissa ja Jäämerellä",
-      "description": "Ilmainen pilkkiminen, luvanvaraiset lohijoet kuten Tornionjoki ja Norjan kuningasrapusafarit: kauden 2026 säännöt, maksut ja viralliset lupalinkit."
+      "description": "Pilkkiminen on ilmaista, lohijokiin kuten Tornionjokeen tarvitset luvan ja kuningasrapua pyydetään Norjassa oppaan kanssa. Säännöt, maksut ja lupalinkit."
     },
     "de": {
       "title": "Angeln in Lappland & im Nordmeer",
-      "description": "Kostenloses Eisangeln, lizenzierte Lachsflüsse wie der Tornio und Königskrabben-Safaris: die Regeln, Gebühren und offiziellen Genehmigungslinks für 2026."
+      "description": "Eisangeln ist kostenlos, Lachsflüsse wie der Tornio brauchen eine Genehmigung, Königskrabben fängt man in Norwegen mit Guide. Regeln, Gebühren und Links."
     },
     "ja": {
       "title": "ラップランドと北極海の釣り",
-      "description": "無料のアイスフィッシング、トルニオ川などの許可制サーモンリバー、ノルウェーのタラバガニサファリ。2026年のルール・料金・公式許可リンクを、竿を出す前にまとめて。"
+      "description": "氷上の穴釣りは無料、トルニオ川などのサケの川は許可が必要、タラバガニはノルウェーでガイド同行です。規則、料金、公式の許可申請リンクをまとめました。"
     },
     "es": {
       "title": "Pesca en Laponia y el océano Ártico",
-      "description": "Pesca en hielo gratuita, ríos de salmón con licencia como el Tornio y safaris de cangrejo real en Noruega: normas, tasas 2026 y enlaces de permisos."
+      "description": "La pesca en hielo es gratuita, los ríos salmoneros como el Tornio exigen permiso y el cangrejo real se pesca en Noruega con guía. Normas, tasas y enlaces."
     },
     "pt-BR": {
       "title": "Pesca na Lapônia e no Oceano Ártico",
-      "description": "Pesca no gelo gratuita, rios de salmão licenciados como o Tornio e safáris de caranguejo-real na Noruega: regras, taxas e licenças de 2026 antes de pescar."
+      "description": "A pesca no gelo é gratuita, rios de salmão como o Tornio exigem licença e o caranguejo-real se pesca na Noruega com guia. Regras, taxas e links oficiais."
     },
     "zh-CN": {
       "title": "拉普兰与北冰洋钓鱼指南",
-      "description": "免费冰钓、托尔尼奥河等持证三文鱼河，以及挪威帝王蟹之旅，附上你下竿前需要的 2026 年规定、费用和官方许可链接。"
+      "description": "冰钓免费，托尔尼奥河等三文鱼河需要许可证，帝王蟹则要在挪威由向导带领捕捞。这里汇总相关规定、费用和官方许可链接，出发前请先查看。"
     },
     "ko": {
       "title": "라플란드와 북극해에서 즐기는 낚시",
-      "description": "얼음낚시는 무료, 토르니오 같은 허가제 연어강, 노르웨이 킹크랩 사파리까지: 낚싯대를 던지기 전에 알아야 할 2026년 규정, 요금, 공식 허가 링크를 담았습니다."
+      "description": "얼음낚시는 무료, 토르니오강 같은 연어 강은 허가가 필요하고 킹크랩은 노르웨이에서 가이드와 함께 잡습니다. 규정, 요금, 공식 허가 링크를 정리했습니다."
     },
     "fr": {
       "title": "Pêche en Laponie et en Arctique",
-      "description": "Pêche blanche gratuite, rivières à saumon sous licence comme le Tornio et safaris au crabe royal en Norvège : règles 2026 et permis officiels."
+      "description": "La pêche blanche est gratuite, les rivières à saumon comme le Tornio exigent un permis et le crabe royal se pêche en Norvège avec un guide. Règles et tarifs."
     },
     "it": {
       "title": "Pesca in Lapponia e nell'oceano Artico",
-      "description": "Pesca sul ghiaccio gratuita, fiumi da salmone su licenza come il Tornio e safari al granchio reale in Norvegia: regole, tariffe e permessi 2026."
+      "description": "La pesca sul ghiaccio è gratuita, i fiumi da salmone come il Tornio richiedono un permesso e il granchio reale si pesca in Norvegia con guida. Regole e costi."
     },
     "nl": {
       "title": "IJsvissen en zalmvissen in Fins Lapland",
-      "description": "Gratis ijsvissen, vergunningsplichtige zalmrivieren zoals de Tornio en Noorse koningskrab-safari's, met de regels, tarieven en vergunningslinks voor 2026."
+      "description": "IJsvissen is gratis, voor zalmrivieren zoals de Tornio is een vergunning nodig en koningskrab vangt u in Noorwegen met gids. Regels, tarieven en links."
     },
     "sv": {
       "title": "Fiske i Lappland och Norra ishavet",
-      "description": "Gratis pilkfiske, licensbelagda laxälvar som Torneälven och norska kungskrabbsafarier, med 2026 års regler, avgifter och officiella tillståndslänkar."
+      "description": "Pimpelfiske är gratis, laxälvar som Torneälven kräver tillstånd och kungskrabba fångas i Norge med guide. Regler, avgifter och officiella tillståndslänkar."
     }
   },
   "/bear-kuusamo": {
@@ -465,102 +465,102 @@
   },
   "/categories": {
     "en": {
-      "title": "Activity Categories",
-      "description": "Browse Arctic activities by category: adventure, animal experiences, northern lights, winter sports, wellness, culture, summer adventures and food experiences."
+      "title": "Lapland Activities by Type",
+      "description": "Browse Arctic activities by category. Adventure, animal experiences, northern lights, winter sports, wellness, culture, summer adventures and food experiences."
     },
     "fi": {
-      "title": "Aktiviteettikategoriat",
-      "description": "Selaa arktisia aktiviteetteja kategorioittain: seikkailu, eläinkokemukset, revontulet, talviurheilu, hyvinvointi, kulttuuri, kesäaktiviteetit ja ruoka."
+      "title": "Lapin aktiviteetit lajeittain",
+      "description": "Selaa arktisia aktiviteetteja kategorioittain. Seikkailu, eläinkokemukset, revontulet, talviurheilu, hyvinvointi, kulttuuri, kesäaktiviteetit ja ruoka."
     },
     "de": {
-      "title": "Aktivitätskategorien",
-      "description": "Arktische Aktivitäten nach Kategorie durchsuchen: Abenteuer, Tiererlebnisse, Nordlicht, Wintersport, Wellness, Kultur, Sommeraktivitäten und Kulinarik."
+      "title": "Lappland-Aktivitäten nach Art",
+      "description": "Arktische Aktivitäten nach Kategorie durchsuchen. Abenteuer, Tiererlebnisse, Nordlicht, Wintersport, Wellness, Kultur, Sommeraktivitäten und Kulinarik."
     },
     "ja": {
-      "title": "アクティビティのカテゴリー｜LaplandActivities",
+      "title": "ラップランドのアクティビティを種類から探す",
       "description": "カテゴリー別に北極アクティビティを閲覧。アドベンチャー、動物体験、オーロラ、ウィンタースポーツ、ウェルネス、文化、夏の冒険、食体験。"
     },
     "es": {
-      "title": "Categorías de actividades",
-      "description": "Explore actividades árticas por categoría: aventura, animales, aurora boreal, deportes de invierno, bienestar, cultura, verano y gastronomía."
+      "title": "Actividades en Laponia por tipo",
+      "description": "Explore actividades árticas por categoría. Aventura, animales, aurora boreal, deportes de invierno, bienestar, cultura, verano y gastronomía."
     },
     "pt-BR": {
-      "title": "Categorias de atividades",
+      "title": "Atividades na Lapônia por tipo",
       "description": "Veja atividades árticas por categoria, aventura, experiências com animais, aurora boreal, esportes de inverno, bem-estar, cultura, verão e gastronomia."
     },
     "zh-CN": {
-      "title": "活动分类",
-      "description": "按分类浏览北极活动：冒险、与动物互动、北极光、冬季运动、养生、文化、夏季冒险与美食体验。雪地摩托探险之旅、冰上卡丁车、攀冰、河流漂流和野外生存课程。"
+      "title": "拉普兰活动分类",
+      "description": "按分类浏览北极活动。冒险、与动物互动、北极光、冬季运动、养生、文化、夏季冒险与美食体验。雪地摩托探险之旅、冰上卡丁车、攀冰、河流漂流和野外生存课程。"
     },
     "ko": {
-      "title": "액티비티 카테고리",
+      "title": "라플란드 액티비티 종류별 보기",
       "description": "카테고리별 북극 액티비티, 어드벤처, 동물 체험, 오로라, 겨울 스포츠, 웰니스, 문화, 여름 액티비티, 음식."
     },
     "fr": {
-      "title": "Catégories d'activités",
+      "title": "Activités en Laponie par thème",
       "description": "Parcourez les activités arctiques par catégorie, aventure, animaux, aurores, sports d'hiver, bien-être, culture, été et gastronomie."
     },
     "it": {
-      "title": "Categorie di attività",
+      "title": "Attività in Lapponia per tipo",
       "description": "Sfogli le attività artiche per categoria, avventura, animali, aurora, sport invernali, benessere, cultura, estate e gastronomia."
     },
     "nl": {
-      "title": "Activiteitencategorieën",
+      "title": "Activiteiten in Lapland per soort",
       "description": "Blader door arctische activiteiten per categorie, avontuur, dieren, noorderlicht, wintersport, wellness, cultuur, zomer en eten en drinken."
     },
     "sv": {
-      "title": "Aktivitetskategorier",
-      "description": "Utforska arktiska aktiviteter efter kategori: äventyr, djurupplevelser, norrsken, vintersport, wellness, kultur, sommaräventyr och matupplevelser."
+      "title": "Aktiviteter i Lappland efter typ",
+      "description": "Utforska arktiska aktiviteter efter kategori. Äventyr, djurupplevelser, norrsken, vintersport, wellness, kultur, sommaräventyr och matupplevelser."
     }
   },
   "/destinations": {
     "en": {
       "title": "Destinations in Lapland & Kuusamo",
-      "description": "Ten iconic destinations in Finnish Lapland and Kuusamo: Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio and Tornio."
+      "description": "Tours and activities by destination. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio and Tornio. Pick where you are going."
     },
     "fi": {
       "title": "Lapin ja Kuusamon matkakohteet",
-      "description": "Kymmenen ikonista matkakohdetta Suomen Lapissa ja Kuusamossa: Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio ja Tornio."
+      "description": "Retket ja aktiviteetit kohteittain. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio ja Tornio. Valitse, mihin matkustat."
     },
     "de": {
       "title": "Reiseziele in Lappland & Kuusamo",
-      "description": "Zehn ikonische Reiseziele in Lappland und Kuusamo: Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio und Tornio."
+      "description": "Touren und Aktivitäten nach Ort. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio und Tornio. Wählen Sie Ihr Reiseziel."
     },
     "ja": {
       "title": "ラップランドとクーサモの目的地｜LaplandActivities",
-      "description": "フィンランド・ラップランドとクーサモの象徴的な10の目的地：ロヴァニエミ、レヴィ、ユッラス、サーリセルカ、イナリ、ルカ、ピュハ・ルオスト、ケミヤルヴィ、ポシオ、トルニオ。"
+      "description": "目的地ごとのツアーとアクティビティ。ロヴァニエミ、レヴィ、ユッラス、サーリセルカ、イナリ、ルカ、ピュハ・ルオスト、ケミヤルヴィ、ポシオ、トルニオから選べます。"
     },
     "es": {
       "title": "Destinos de Laponia y Kuusamo",
-      "description": "Diez destinos icónicos de la Laponia finlandesa y de Kuusamo: Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio y Tornio."
+      "description": "Excursiones y actividades por destino. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio y Tornio. Elija adónde viaja."
     },
     "pt-BR": {
       "title": "Destinos da Lapônia e Kuusamo",
-      "description": "Dez destinos icônicos entre a Lapônia e Kuusamo: Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio e Tornio."
+      "description": "Passeios e atividades por destino. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio e Tornio. Escolha para onde vai."
     },
     "zh-CN": {
       "title": "拉普兰与库萨莫目的地",
-      "description": "芬兰拉普兰与库萨莫的十个标志性目的地：罗瓦涅米、莱维、于拉斯、萨利色尔卡、伊纳里、鲁卡、皮哈-卢奥斯托、凯米耶尔维、波西奥与托尔尼奥。"
+      "description": "按目的地查看行程与活动。罗瓦涅米、莱维、于拉斯、萨利色尔卡、伊纳里、鲁卡、皮哈-卢奥斯托、凯米耶尔维、波西奥和托尔尼奥，选择您要去的地方。"
     },
     "ko": {
       "title": "라플란드와 쿠사모 목적지",
-      "description": "라플란드와 쿠사모의 10개 대표 목적지: 로바니에미, 레비, 윌래스, 사리셀카, 이나리, 루카, 퓌해-루오스토, 케미야르비, 포시오, 토르니오."
+      "description": "목적지별 투어와 액티비티. 로바니에미, 레비, 윌래스, 사리셀카, 이나리, 루카, 퓌해-루오스토, 케미야르비, 포시오, 토르니오 가운데 고르세요."
     },
     "fr": {
       "title": "Destinations Laponie & Kuusamo",
-      "description": "Dix destinations emblématiques en Laponie et à Kuusamo : Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio et Tornio."
+      "description": "Excursions et activités par destination. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio et Tornio. Choisissez la vôtre."
     },
     "it": {
       "title": "Destinazioni di Lapponia e Kuusamo",
-      "description": "Dieci destinazioni iconiche tra Lapponia finlandese e Kuusamo: Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio e Tornio."
+      "description": "Escursioni e attività per destinazione. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio e Tornio. Scelga dove andare."
     },
     "nl": {
       "title": "Bestemmingen in Lapland & Kuusamo",
-      "description": "Tien iconische bestemmingen in Lapland en Kuusamo: Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio en Tornio."
+      "description": "Tours en activiteiten per bestemming. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio en Tornio. Kies waar u naartoe gaat."
     },
     "sv": {
       "title": "Resmål i Lappland och Kuusamo",
-      "description": "Tio ikoniska resmål i finska Lappland och Kuusamo: Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio och Torneå."
+      "description": "Turer och aktiviteter ort för ort. Rovaniemi, Levi, Ylläs, Saariselkä, Enare, Ruka, Pyhä-Luosto, Kemijärvi, Posio och Torneå. Välj vart du ska resa."
     }
   },
   "/privacy": {
@@ -865,152 +865,152 @@
   },
   "/categories/northern-lights": {
     "en": {
-      "title": "Northern Lights in Lapland",
+      "title": "Northern Lights Tours in Lapland",
       "description": "Guided aurora hunts, photography tours, snowmobile aurora chases, and snowshoe expeditions under the dancing lights."
     },
     "fi": {
-      "title": "Revontulet Lapissa",
+      "title": "Revontuliretket Lapissa",
       "description": "Opastettuja revontuliretkiä, valokuvauskierroksia, moottorikelkka-ajoja ja lumikenkäretkiä tanssivien valojen alla."
     },
     "de": {
-      "title": "Nordlichter in Lappland",
+      "title": "Polarlicht-Touren in Lappland",
       "description": "Geführte Nordlichtjagden, Fototouren, Verfolgungsfahrten mit dem Schneemobil und Schneeschuhtouren unter den tanzenden Lichtern."
     },
     "ja": {
-      "title": "ラップランドのオーロラ",
+      "title": "ラップランドのオーロラツアー",
       "description": "ガイド付きオーロラハント、撮影ツアー、スノーモービルでのオーロラ追跡、舞い踊る光の下でのスノーシュー遠征。"
     },
     "es": {
-      "title": "Auroras boreales en Laponia",
+      "title": "Excursiones para ver auroras boreales en Laponia",
       "description": "Cacerías guiadas de auroras, tours fotográficos, persecuciones en motonieve y excursiones con raquetas de nieve bajo las luces danzantes."
     },
     "pt-BR": {
-      "title": "Aurora boreal na Lapônia",
+      "title": "Passeios para ver a aurora boreal na Lapônia",
       "description": "Caça guiada à aurora, tours fotográficos, perseguições de snowmobile e caminhadas com raquetes de neve sob as luzes dançantes."
     },
     "zh-CN": {
-      "title": "拉普兰北极光",
-      "description": "专人带领的极光追逐、摄影之旅、雪地摩托追光，以及在舞动光幕下的雪鞋探险。这里的极光行程是追，而不是找个观景台：向导盯着云量预报和活动指数，把车开向当晚看起来最有戏的那片天空缺口。"
+      "title": "拉普兰极光团",
+      "description": "专人带领的极光追逐、摄影之旅、雪地摩托追光，以及在舞动光幕下的雪鞋探险。这里的极光行程是追，而不是找个观景台。向导盯着云量预报和活动指数，把车开向当晚看起来最有戏的那片天空缺口。"
     },
     "ko": {
-      "title": "라플란드 오로라",
+      "title": "라플란드 오로라 투어",
       "description": "가이드 오로라 헌트, 사진 투어, 스노모빌 오로라 추적, 춤추는 빛 아래의 스노슈 원정. 이곳의 오로라 투어는 전망대가 아니라 사냥입니다."
     },
     "fr": {
-      "title": "Aurores boréales en Laponie",
+      "title": "Excursions aurores boréales en Laponie",
       "description": "Chasses guidées aux aurores, tours photo, sorties en motoneige et expéditions en raquettes sous les lumières dansantes."
     },
     "it": {
-      "title": "Aurora boreale in Lapponia",
+      "title": "Tour per l’aurora boreale in Lapponia",
       "description": "Caccia guidata all'aurora, tour fotografici, inseguimenti in motoslitta ed escursioni con le ciaspole sotto le luci danzanti."
     },
     "nl": {
-      "title": "Noorderlicht in Lapland",
+      "title": "Noorderlichttochten in Lapland",
       "description": "Begeleide noorderlichtjachten, fototours, sneeuwscootertochten en sneeuwschoen-expedities onder het dansende licht."
     },
     "sv": {
-      "title": "Norrsken i Lappland",
+      "title": "Norrskensturer i Lappland",
       "description": "Guidade norrskensjakter, fototurer, norrskensturer med snöskoter och snöskoexpeditioner under det dansande skenet."
     }
   },
   "/categories/winter-sports": {
     "en": {
       "title": "Winter Sports in Lapland",
-      "description": "Downhill skiing, cross-country, snowboarding, fat biking, snowshoeing, and ice skating across Lapland's top-tier resorts."
+      "description": "Downhill, cross-country, snowboarding, fat biking, snowshoeing and ice skating. Lifts run at Ounasvaara, Levi, Ylläs, Ruka, Pyhä and Suomu."
     },
     "fi": {
       "title": "Talviurheilu Lapissa",
-      "description": "Laskettelua, maastohiihtoa, lumilautailua, läskipyöräilyä, lumikenkäilyä ja luistelua Lapin parhailla hiihtokeskuksilla."
+      "description": "Laskettelua, maastohiihtoa, lumilautailua, läskipyöräilyä, lumikenkäilyä ja luistelua. Rinteet Ounasvaaralla, Levillä, Ylläksellä, Rukalla, Pyhällä ja Suomulla."
     },
     "de": {
       "title": "Wintersport in Lappland",
-      "description": "Alpinski, Langlauf, Snowboard, Fatbike, Schneeschuhwandern und Eislaufen in den besten Skigebieten Lapplands."
+      "description": "Alpinski, Langlauf, Snowboard, Fatbike, Schneeschuhwandern und Eislaufen. Lifte gibt es am Ounasvaara, in Levi, Ylläs, Ruka, Pyhä und Suomu."
     },
     "ja": {
       "title": "ラップランドのウィンタースポーツ",
-      "description": "アルペンスキー、クロスカントリー、スノーボード、ファットバイク、スノーシュー、アイススケート。ラップランド屈指のリゾートで。"
+      "description": "スキー、クロスカントリー、スノーボード、ファットバイク、スノーシュー、スケート。オウナスヴァーラ、レヴィ、ユッラス、ルカ、ピュハ、スオムにリフトがあります。"
     },
     "es": {
       "title": "Deportes de invierno en Laponia",
-      "description": "Esquí alpino, esquí de fondo, snowboard, fat bike, raquetas de nieve y patinaje en los mejores resorts de Laponia."
+      "description": "Esquí alpino, esquí de fondo, snowboard, fat bike, raquetas y patinaje. Hay remontes en Ounasvaara, Levi, Ylläs, Ruka, Pyhä y Suomu."
     },
     "pt-BR": {
       "title": "Esportes de inverno na Lapônia",
-      "description": "Esqui alpino, esqui cross-country, snowboard, fat bike, caminhadas com raquetes de neve e patinação nos melhores resorts da Lapônia."
+      "description": "Esqui alpino, esqui cross-country, snowboard, fat bike, raquetes de neve e patinação. Há teleféricos em Ounasvaara, Levi, Ylläs, Ruka, Pyhä e Suomu."
     },
     "zh-CN": {
       "title": "拉普兰冬季运动",
-      "description": "在拉普兰最好的度假胜地体验高山滑雪、越野滑雪、单板滑雪、胖胎自行车、雪鞋健行和滑冰。本指南里有六座山丘设有缆车：罗瓦涅米上方的 Ounasvaara，以及 Levi、Ylläs、Ruka、Pyhä 和 Suomu。"
+      "description": "高山滑雪、越野滑雪、单板滑雪、雪地胖胎车、雪鞋徒步和滑冰。Ounasvaara、莱维、于拉斯、鲁卡、皮哈和Suomu都有缆车运行。"
     },
     "ko": {
       "title": "라플란드 겨울 스포츠",
-      "description": "활강 스키, 크로스컨트리, 스노보드, 팻 바이크, 스노슈 트레킹, 아이스 스케이팅, 라플란드 최고의 리조트에서."
+      "description": "스키, 크로스컨트리, 스노보드, 팻바이크, 스노슈잉, 스케이트. 오우나스바라, 레비, 윌래스, 루카, 퓌해, 수오무에 리프트가 있습니다."
     },
     "fr": {
       "title": "Sports d'hiver en Laponie",
-      "description": "Ski alpin, ski de fond, snowboard, fat bike, raquettes et patin à glace dans les meilleures stations de Laponie."
+      "description": "Ski alpin, ski de fond, snowboard, fatbike, raquettes et patinage. Des remontées fonctionnent à Ounasvaara, Levi, Ylläs, Ruka, Pyhä et Suomu."
     },
     "it": {
       "title": "Sport invernali in Lapponia",
-      "description": "Sci alpino, sci di fondo, snowboard, fat bike, ciaspolate e pattinaggio nei migliori resort della Lapponia."
+      "description": "Sci alpino, sci di fondo, snowboard, fat bike, ciaspole e pattinaggio. Gli impianti sono a Ounasvaara, Levi, Ylläs, Ruka, Pyhä e Suomu."
     },
     "nl": {
       "title": "Wintersport in Lapland",
-      "description": "Alpineskiën, langlaufen, snowboarden, fatbiken, sneeuwschoenwandelen en schaatsen in de beste resorts van Lapland."
+      "description": "Skiën, langlaufen, snowboarden, fatbiken, sneeuwschoenwandelen en schaatsen. Liften vindt u op Ounasvaara, in Levi, Ylläs, Ruka, Pyhä en Suomu."
     },
     "sv": {
       "title": "Vintersport i Lappland",
-      "description": "Utförsåkning, längdskidåkning, snowboard, fatbike, snöskovandring och skridskoåkning i Lapplands bästa skidorter."
+      "description": "Utförsåkning, längdskidor, snowboard, fatbike, snöskor och skridskor. Liftar finns på Ounasvaara, Levi, Ylläs, Ruka, Pyhä och Suomu."
     }
   },
   "/categories/wellness": {
     "en": {
       "title": "Wellness & Sauna in Lapland",
-      "description": "Traditional smoke saunas, ice swimming, Arctic floating, spa treatments, and the ultimate Nordic wellness experiences."
+      "description": "Smoke saunas, ice swimming, Arctic floating and spa treatments in Lapland. See where you can take a sauna and an icy dip, and how to book."
     },
     "fi": {
       "title": "Hyvinvointi ja sauna Lapissa",
-      "description": "Perinteisiä savusaunoja, avantouintia, arktista kelluntaa, spa-hoitoja ja parasta pohjoismaista hyvinvointia."
+      "description": "Savusaunoja, avantouintia, arktista kelluntaa ja kylpylähoitoja Lapissa. Katso, missä pääset saunaan ja jääveteen ja miten varaat vuoron."
     },
     "de": {
       "title": "Wellness und Sauna in Lappland",
-      "description": "Traditionelle Rauchsaunen, Eisbaden, arktisches Floating, Spa-Behandlungen und das ultimative nordische Wellness-Erlebnis."
+      "description": "Rauchsaunen, Eisbaden, arktisches Floating und Spa-Behandlungen in Lappland. Wo Sie saunieren und ins Eiswasser steigen können und wie Sie buchen."
     },
     "ja": {
       "title": "ラップランドのウェルネスとサウナ",
-      "description": "伝統的なスモークサウナ、アイススイミング、北極圏フローティング、スパトリートメント、そして究極の北欧ウェルネス体験。"
+      "description": "ラップランドのスモークサウナ、アイススイミング、北極フローティング、スパ。サウナと氷水を体験できる場所と予約方法を紹介します。"
     },
     "es": {
       "title": "Bienestar y sauna en Laponia",
-      "description": "Saunas de humo tradicionales, baños en el hielo, flotación ártica, tratamientos de spa y la máxima experiencia de bienestar nórdico."
+      "description": "Saunas de humo, baños en agua helada, flotación ártica y tratamientos de spa en Laponia. Dónde probar la sauna y el agua helada, y cómo reservar."
     },
     "pt-BR": {
       "title": "Bem-estar e sauna na Lapônia",
-      "description": "Saunas de fumaça tradicionais, mergulho no gelo, flutuação ártica, tratamentos de spa e a melhor experiência de bem-estar nórdica."
+      "description": "Saunas a fumaça, banho no gelo, flutuação ártica e tratamentos de spa na Lapônia. Onde fazer sauna e entrar na água gelada, e como reservar."
     },
     "zh-CN": {
       "title": "拉普兰康养与桑拿",
-      "description": "传统烟熏桑拿、冰泳、北极漂浮、水疗护理，以及极致的北欧康养体验。在拉普兰，休养意味着冷热交替，而不是理疗室。"
+      "description": "拉普兰的烟熏桑拿、冰泳、北极漂浮和水疗护理。这里介绍在哪里可以蒸桑拿、下冰水，以及怎样提前预订时段。"
     },
     "ko": {
       "title": "라플란드 웰니스와 사우나",
-      "description": "전통 스모크 사우나, 얼음 수영, 북극 부유, 스파 트리트먼트, 그리고 궁극의 노르딕 웰니스 체험. 라플란드의 웰니스는 시술실이 아니라 뜨거움과 차가움을 번갈아 겪는 일입니다."
+      "description": "라플란드의 스모크 사우나, 얼음물 수영, 북극 플로팅, 스파 트리트먼트. 사우나와 얼음물을 체험할 수 있는 곳과 예약 방법을 안내합니다."
     },
     "fr": {
       "title": "Bien-être et sauna en Laponie",
-      "description": "Saunas à fumée traditionnels, bain glacé, flottaison arctique, soins spa et la quintessence du bien-être nordique."
+      "description": "Saunas à fumée, bain glacé, flottaison arctique et soins de spa en Laponie. Où essayer le sauna et l’eau glacée, et comment réserver."
     },
     "it": {
       "title": "Benessere e sauna in Lapponia",
-      "description": "Saune a fumo tradizionali, nuotata nel ghiaccio, galleggiamento artico, trattamenti spa e la massima esperienza di benessere nordica."
+      "description": "Saune a fumo, bagno nel ghiaccio, galleggiamento artico e trattamenti spa in Lapponia. Dove provare la sauna e l’acqua gelata, e come prenotare."
     },
     "nl": {
       "title": "Wellness en sauna in Lapland",
-      "description": "Traditionele rooksauna's, ijszwemmen, arctisch drijven, spa-behandelingen en de ultieme Noord-Europese wellnesservaring."
+      "description": "Rooksauna’s, ijszwemmen, drijven in ijswater en spabehandelingen in Lapland. Waar u naar de sauna en in het ijswater kunt en hoe u boekt."
     },
     "sv": {
       "title": "Wellness och bastu i Lappland",
-      "description": "Traditionella rökbastur, isbad, arktisk isflytning, spabehandlingar och den ultimata nordiska wellnessupplevelsen."
+      "description": "Rökbastu, vinterbad, arktisk floating och spabehandlingar i Lappland. Se var du kan basta och doppa dig i isvattnet och hur du bokar."
     }
   },
   "/categories/culture": {
@@ -1116,51 +1116,51 @@
   "/categories/food": {
     "en": {
       "title": "Food & Drink in Lapland",
-      "description": "Kota restaurants, wild food foraging, berry picking, reindeer dinners under the stars, and local brewery tours."
+      "description": "Dinner by an open fire in a kota, guided berry and mushroom foraging, and whitefish from the Kukkolankoski rapids. Food experiences in Lapland by season."
     },
     "fi": {
       "title": "Ruoka ja juoma Lapissa",
-      "description": "Kotaravintoloita, villiruoan keräilyä, marjastusta, poroillallisia tähtitaivaan alla ja paikallisia panimokierroksia."
+      "description": "Illallinen kodassa avotulen ääressä, marjojen ja sienten keruuta oppaan kanssa ja Kukkolankosken siikaa. Ruokaelämykset Lapissa vuodenajan mukaan."
     },
     "de": {
       "title": "Essen und Trinken in Lappland",
-      "description": "Kota-Restaurants, Sammeln wilder Zutaten, Beerenpflücken, Rentier-Dinner unter den Sternen und Touren durch lokale Brauereien."
+      "description": "Abendessen am offenen Feuer in der Kota, Beeren und Pilze sammeln mit Guide und Felchen von den Stromschnellen Kukkolankoski. Essen in Lappland nach Saison."
     },
     "ja": {
       "title": "ラップランドの食と飲み物",
-      "description": "コタレストラン、野生の食材採集、ベリー摘み、星空の下でのトナカイディナー、地元の醸造所めぐり。ここでの食事は火と季節に結びついています。"
+      "description": "コタの炉を囲む夕食、ガイドと行くベリーやキノコ摘み、クッコランコスキのホワイトフィッシュ。ラップランドの食の体験を季節ごとに紹介します。"
     },
     "es": {
       "title": "Comida y bebida en Laponia",
-      "description": "Restaurantes kota, recolección de alimentos silvestres, bayas, cenas a base de reno bajo las estrellas y tours por las cervecerías locales."
+      "description": "Cena junto al fuego en una kota, recolección guiada de bayas y setas y corégono de los rápidos de Kukkolankoski. Experiencias de comida en Laponia."
     },
     "pt-BR": {
       "title": "Comida e bebida na Lapônia",
-      "description": "Restaurantes kota, coleta de alimentos silvestres, frutas vermelhas, jantares de rena sob as estrelas e tours por cervejarias locais."
+      "description": "Jantar ao pé do fogo em uma kota, coleta guiada de frutas silvestres e cogumelos e coregono das corredeiras de Kukkolankoski. Comida da Lapônia por estação."
     },
     "zh-CN": {
       "title": "拉普兰美食与饮品",
-      "description": "kota 餐厅、野外采食、采摘浆果、星空下的驯鹿晚餐，以及当地酒厂之旅。这里的食物离不开火与季节。kota 或 kammi 是中央设有明火灶的锥形木屋，饭菜就在你面前做出来：驯鹿肉、鱼、薄饼和云莓。"
+      "description": "在kota小屋的炉火旁用晚餐，跟随向导采摘浆果和蘑菇，品尝Kukkolankoski激流的白鲑。按季节介绍拉普兰的美食体验。"
     },
     "ko": {
       "title": "라플란드 음식과 음료",
-      "description": "코타 레스토랑, 야생 식재료 채집, 베리 따기, 별 아래의 순록 디너, 현지 양조장 투어. 이곳의 음식은 불과 계절에 묶여 있습니다."
+      "description": "코타의 모닥불 옆 저녁 식사, 가이드와 함께하는 베리와 버섯 채집, 쿠콜란코스키의 화이트피시. 라플란드의 음식 체험을 계절별로 소개합니다."
     },
     "fr": {
       "title": "Gastronomie en Laponie",
-      "description": "Restaurants kota, cueillette en forêt, baies sauvages, dîners au renne sous les étoiles et tours des brasseries locales."
+      "description": "Dîner au coin du feu dans une kota, cueillette guidée de baies et de champignons, et corégone des rapides de Kukkolankoski. Saveurs de Laponie par saison."
     },
     "it": {
       "title": "Cibo e bevande in Lapponia",
-      "description": "Ristoranti kota, raccolta di cibo selvatico, bacche, cene a base di renna sotto le stelle e tour dei birrifici locali."
+      "description": "Cena davanti al fuoco in una kota, raccolta guidata di bacche e funghi e coregone delle rapide di Kukkolankoski. Esperienze di cibo in Lapponia per stagione."
     },
     "nl": {
       "title": "Eten en drinken in Lapland",
-      "description": "Kota-restaurants, foerageren in de natuur, bessen plukken, rendierdiners onder de sterren en lokale brouwerijtours."
+      "description": "Dineren bij open vuur in een kota, met gids bessen en paddenstoelen plukken en marene uit de stroomversnelling Kukkolankoski. Eten in Lapland per seizoen."
     },
     "sv": {
       "title": "Mat och dryck i Lappland",
-      "description": "Kåtarestauranger, insamling av vildmat, bärplockning, renmiddagar under stjärnorna och lokala bryggeriturer."
+      "description": "Middag vid öppen eld i en kåta, bär- och svampplockning med guide och sik från Kukkolaforsen. Matupplevelser i Lappland efter säsong."
     }
   },
   "/categories/fishing": {
@@ -1178,7 +1178,7 @@
     },
     "ja": {
       "title": "ラップランドの釣りとアイスフィッシング",
-      "description": "凍った湖での無料アイスフィッシング、トルニオ川などの許可制サーモンリバー、ノルウェー国境を越えるタラバガニサファリ。まず魚の資源：ルールを知り、川が必要とする分は戻しましょう。"
+      "description": "凍った湖での無料アイスフィッシング、トルニオ川などの許可制サーモンリバー、ノルウェー国境を越えるタラバガニサファリ。まず魚の資源。ルールを知り、川が必要とする分は戻しましょう。"
     },
     "es": {
       "title": "Pesca y pesca en hielo en Laponia",
@@ -1190,11 +1190,11 @@
     },
     "zh-CN": {
       "title": "拉普兰钓鱼与冰钓",
-      "description": "冰封湖面上的免费冰钓、托尔尼奥河等持证三文鱼河，以及跨越挪威边境的帝王蟹之旅。鱼群优先：了解规定，把河流需要的放流回去。"
+      "description": "冰封湖面上的免费冰钓、托尔尼奥河等持证三文鱼河，以及跨越挪威边境的帝王蟹之旅。鱼群优先。了解规定，把河流需要的放流回去。"
     },
     "ko": {
       "title": "라플란드 낚시와 얼음낚시",
-      "description": "얼어붙은 호수에서의 무료 얼음낚시, 토르니오 같은 허가제 연어강, 그리고 노르웨이 국경 너머의 킹크랩 사파리. 물고기 자원이 먼저입니다: 규정을 알고, 강이 필요로 하는 만큼 방류하세요."
+      "description": "얼어붙은 호수에서의 무료 얼음낚시, 토르니오 같은 허가제 연어강, 그리고 노르웨이 국경 너머의 킹크랩 사파리. 물고기 자원이 먼저입니다. 규정을 알고, 강이 필요로 하는 만큼 방류하세요."
     },
     "fr": {
       "title": "Pêche et pêche blanche en Laponie",
@@ -1316,101 +1316,101 @@
   "/destinations/yllas": {
     "en": {
       "title": "Ylläs, activities and tours",
-      "description": "Two ski resorts on either side of Ylläs fell offer the longest runs in Finland at 3 km."
+      "description": "Ylläs has 63 slopes on two sides of the fell, and the longest run is 3 km. Pallas-Yllästunturi National Park is next door. Tours and activities in one place."
     },
     "fi": {
       "title": "Ylläs, aktiviteetit ja retket",
-      "description": "Kaksi hiihtokeskusta Yllästunturin molemmin puolin tarjoaa Suomen pisimmät laskut, jopa 3 km."
+      "description": "Ylläksellä on 63 rinnettä tunturin kahdella puolella, ja pisin lasku on 3 km. Vieressä on Pallas-Yllästunturin kansallispuisto. Retket ja aktiviteetit."
     },
     "de": {
       "title": "Ylläs, Aktivitäten und Touren",
-      "description": "Zwei Skigebiete auf beiden Seiten des Fjälls Ylläs bieten die längsten Abfahrten Finnlands, bis zu 3 km."
+      "description": "Ylläs hat 63 Pisten auf zwei Seiten des Fjälls, die längste Abfahrt misst 3 km. Daneben liegt der Nationalpark Pallas-Yllästunturi. Touren und Aktivitäten."
     },
     "ja": {
       "title": "ユッラスのアクティビティとツアー",
-      "description": "ユッラス・フェルの両側に位置する2つのスキーリゾートが、最長3kmというフィンランド屈指の滑走を提供します。Pallas-Yllästunturi国立公園とともに、より静かで本物のラップランド体験を。"
+      "description": "ユッラスには山の両側に63本のコースがあり、最長の滑走は3kmです。隣にはパッラス・ユッラストゥントゥリ国立公園。ツアーとアクティビティを紹介します。"
     },
     "es": {
       "title": "Ylläs, actividades y excursiones",
-      "description": "Dos estaciones de esquí a ambos lados del monte Ylläs ofrecen las bajadas más largas de Finlandia, hasta 3 km."
+      "description": "Ylläs tiene 63 pistas en los dos lados del monte, y la bajada más larga mide 3 km. Al lado está el parque nacional Pallas-Yllästunturi. Excursiones y más."
     },
     "pt-BR": {
       "title": "Ylläs, atividades e passeios",
-      "description": "Duas estações de esqui nos dois lados do monte Ylläs oferecem as descidas mais longas da Finlândia, de até 3 km."
+      "description": "Ylläs tem 63 pistas nos dois lados do monte, e a descida mais longa tem 3 km. Ao lado fica o Parque Nacional Pallas-Yllästunturi. Passeios e atividades."
     },
     "zh-CN": {
       "title": "Ylläs活动与旅行团",
-      "description": "于拉斯山两侧的两座滑雪度假村提供芬兰最长的滑降雪道，长达 3.2 公里。搭配 Pallas-Yllästunturi 国家公园，是更宁静、更纯正的拉普兰体验。"
+      "description": "于拉斯在山的两侧共有63条雪道，最长滑降3公里，旁边就是帕拉斯-于拉斯山国家公园。这里介绍当地的行程与活动。"
     },
     "ko": {
       "title": "윌래스 액티비티와 투어",
-      "description": "윌래스 산 양쪽 두 개의 스키 리조트가 3km로 핀란드 최장 슬로프를 제공합니다. 팔라스-윌래스툰투리 국립공원과 함께 더 조용하고 진정한 라플란드 경험."
+      "description": "윌래스에는 산 양쪽에 슬로프 63개가 있고 가장 긴 활강은 3km입니다. 바로 옆에 팔라스-윌래스툰투리 국립공원이 있습니다. 투어와 액티비티를 소개합니다."
     },
     "fr": {
       "title": "Ylläs, activités et excursions",
-      "description": "Deux stations de ski de part et d'autre du fjäll Ylläs offrent les plus longues descentes de Finlande, jusqu'à 3 km."
+      "description": "Ylläs compte 63 pistes sur les deux versants du mont, et la plus longue descente fait 3 km. Le parc national Pallas-Yllästunturi est à côté. Excursions."
     },
     "it": {
       "title": "Ylläs, attività ed escursioni",
-      "description": "Due stazioni sciistiche sui due lati del fjell Ylläs offrono le discese più lunghe della Finlandia, fino a 3 km."
+      "description": "Ylläs ha 63 piste sui due versanti del monte, e la discesa più lunga misura 3 km. Accanto c’è il parco nazionale Pallas-Yllästunturi. Escursioni e attività."
     },
     "nl": {
       "title": "Ylläs, activiteiten en tours",
-      "description": "Twee skigebieden aan beide zijden van de Ylläs-fjäll met de langste afdalingen van Finland (3 km)."
+      "description": "Ylläs heeft 63 pistes aan twee kanten van de berg, en de langste afdaling is 3 km. Ernaast ligt het nationale park Pallas-Yllästunturi. Tours en activiteiten."
     },
     "sv": {
       "title": "Ylläs, aktiviteter och turer",
-      "description": "Två skidorter på var sin sida om Ylläsfjället erbjuder Finlands längsta nedfarter på 3 km."
+      "description": "Ylläs har 63 pister på två sidor av fjället, och den längsta nedfarten är 3 km. Intill ligger Pallas-Yllästunturi nationalpark. Turer och aktiviteter."
     }
   },
   "/destinations/saariselka": {
     "en": {
       "title": "Saariselkä, activities and tours",
-      "description": "The northernmost ski resort in Finland, bordering one of Europe's largest wilderness areas."
+      "description": "Finland’s northernmost ski resort, on the edge of Urho Kekkonen National Park. Snowmobile safaris, aurora tours, the Kiilopää smoke sauna and gold panning."
     },
     "fi": {
       "title": "Saariselkä, aktiviteetit ja retket",
-      "description": "Suomen pohjoisin hiihtokeskus yhden Euroopan suurimman erämaa-alueen reunalla."
+      "description": "Suomen pohjoisin hiihtokeskus Urho Kekkosen kansallispuiston reunalla. Moottorikelkkasafarit, revontuliretket, Kiilopään savusauna ja kullanhuuhdonta."
     },
     "de": {
       "title": "Saariselkä, Aktivitäten und Touren",
-      "description": "Das nördlichste Skigebiet Finnlands, am Rand eines der größten Wildnisgebiete Europas."
+      "description": "Finnlands nördlichstes Skigebiet am Rand des Urho-Kekkonen-Nationalparks. Schneemobil-Safaris, Polarlicht-Touren, die Rauchsauna Kiilopää und Goldwaschen."
     },
     "ja": {
       "title": "サーリセルカのアクティビティとツアー",
-      "description": "フィンランド最北のスキーリゾートで、ヨーロッパ最大級の原生自然に隣接しています。オーロラ観察、砂金採り、そして伝説的なキーロパーのスモークサウナで知られています。"
+      "description": "フィンランド最北のスキーリゾートで、ウルホ・ケッコネン国立公園のすぐそばです。スノーモービル、オーロラツアー、キーロパーのスモークサウナ、砂金採りを楽しめます。"
     },
     "es": {
       "title": "Saariselkä, actividades y excursiones",
-      "description": "La estación de esquí más septentrional de Finlandia, al borde de una de las mayores áreas salvajes de Europa."
+      "description": "La estación de esquí más al norte de Finlandia, junto al parque nacional Urho Kekkonen. Motos de nieve, auroras boreales, sauna de humo y búsqueda de oro."
     },
     "pt-BR": {
       "title": "Saariselkä, atividades e passeios",
-      "description": "A estação de esqui mais ao norte da Finlândia, na borda de uma das maiores áreas selvagens da Europa."
+      "description": "A estação de esqui mais ao norte da Finlândia, junto ao Parque Nacional Urho Kekkonen. Motos de neve, aurora boreal, sauna a fumaça e garimpo de ouro."
     },
     "zh-CN": {
       "title": "Saariselkä活动与旅行团",
-      "description": "芬兰最北的滑雪度假胜地，毗邻欧洲最大的荒野地区之一。以观赏极光、淘金和传奇的 Kiilopää 烟熏桑拿闻名。"
+      "description": "芬兰最北的滑雪场，紧邻乌尔霍·凯科宁国家公园。这里可以体验雪地摩托、极光团、Kiilopää的烟熏桑拿和淘金。"
     },
     "ko": {
       "title": "사리셀카 액티비티와 투어",
-      "description": "핀란드 최북단 스키 리조트로, 유럽 최대의 황야 지역 중 하나에 인접해 있습니다. 오로라 관찰, 사금 채취, 그리고 전설적인 킬로패 스모크 사우나로 유명합니다."
+      "description": "핀란드 최북단 스키 리조트로 우르호 케코넨 국립공원 가장자리에 있습니다. 스노모빌 사파리, 오로라 투어, 킬로패 스모크 사우나와 사금 채취를 소개합니다."
     },
     "fr": {
       "title": "Saariselkä, activités et excursions",
-      "description": "La station de ski la plus au nord de Finlande, à la lisière d'une des plus vastes zones sauvages d'Europe."
+      "description": "La station de ski la plus au nord de Finlande, au bord du parc national Urho Kekkonen. Motoneige, aurores boréales, sauna à fumée de Kiilopää et orpaillage."
     },
     "it": {
       "title": "Saariselkä, attività ed escursioni",
-      "description": "La stazione sciistica più a nord della Finlandia, ai margini di una delle aree selvagge più grandi d'Europa."
+      "description": "La stazione sciistica più a nord della Finlandia, vicino al parco nazionale Urho Kekkonen. Motoslitte, aurora boreale, sauna a fumo e ricerca dell’oro."
     },
     "nl": {
       "title": "Saariselkä, activiteiten en tours",
-      "description": "Het noordelijkste skigebied van Finland, grenzend aan een van de grootste wildernisgebieden van Europa."
+      "description": "Het noordelijkste skigebied van Finland, aan de rand van nationaal park Urho Kekkonen. Sneeuwscooters, noorderlicht, de rooksauna van Kiilopää en goudpannen."
     },
     "sv": {
       "title": "Saariselkä, aktiviteter och turer",
-      "description": "Finlands nordligaste skidort, gränsande till ett av Europas största vildmarksområden."
+      "description": "Finlands nordligaste skidort vid kanten av Urho Kekkonens nationalpark. Skotersafari, norrskensturer, rökbastun i Kiilopää och guldvaskning."
     }
   },
   "/destinations/inari": {
@@ -1466,51 +1466,51 @@
   "/destinations/ruka": {
     "en": {
       "title": "Ruka & Kuusamo, activities and tours",
-      "description": "Home to the legendary Karhunkierros Bear Trail, Oulanka National Park, and one of Finland's best ski resorts."
+      "description": "Ruka has 41 slopes, with Oulanka National Park and the Karhunkierros trail next door. Snowmobile safaris, husky trips, bear watching and rafting in Kuusamo."
     },
     "fi": {
       "title": "Ruka ja Kuusamo, aktiviteetit ja retket",
-      "description": "Täältä löytyvät legendaarinen Karhunkierros, Oulangan kansallispuisto ja yksi Suomen parhaista hiihtokeskuksista."
+      "description": "Rukalla on 41 rinnettä, ja vieressä ovat Oulangan kansallispuisto ja Karhunkierros. Moottorikelkkasafarit, huskyretket, karhunkatselu ja koskenlasku Kuusamossa."
     },
     "de": {
       "title": "Ruka und Kuusamo, Aktivitäten und Touren",
-      "description": "Heimat des legendären Bärenpfads Karhunkierros, des Nationalparks Oulanka und eines der besten Skigebiete Finnlands."
+      "description": "Ruka hat 41 Pisten, daneben liegen der Nationalpark Oulanka und der Wanderweg Karhunkierros. Schneemobil, Huskys, Bärenbeobachtung und Rafting in Kuusamo."
     },
     "ja": {
       "title": "ルカ・クーサモのアクティビティとツアー",
-      "description": "伝説的なクマの道カルフンキエッロス、オウランカ国立公園、そしてフィンランド屈指のスキーリゾートの拠点。クマ観察、ラフティング、そして最も長いスキーシーズンで知られています。"
+      "description": "ルカには41本のコースがあり、すぐそばにオウランカ国立公園とカルフンキエッロスの道があります。クーサモのスノーモービル、ハスキー、クマ観察、ラフティングを紹介します。"
     },
     "es": {
       "title": "Ruka y Kuusamo, actividades y excursiones",
-      "description": "Sede del legendario sendero del oso Karhunkierros, del Parque nacional de Oulanka y de una de las mejores estaciones de esquí de Finlandia."
+      "description": "Ruka tiene 41 pistas, junto al parque nacional de Oulanka y el sendero Karhunkierros. Motos de nieve, huskies, observación de osos y rafting en Kuusamo."
     },
     "pt-BR": {
       "title": "Ruka e Kuusamo, atividades e passeios",
-      "description": "Abriga a lendária trilha do urso Karhunkierros, do Parque Nacional de Oulanka e de uma das melhores estações de esqui da Finlândia."
+      "description": "Ruka tem 41 pistas, ao lado do Parque Nacional de Oulanka e da trilha Karhunkierros. Motos de neve, huskies, observação de ursos e rafting em Kuusamo."
     },
     "zh-CN": {
       "title": "Ruka 与 Kuusamo活动与旅行团",
-      "description": "传奇的卡尔胡恩基耶罗斯（熊径）、奥兰卡国家公园以及芬兰最好的滑雪度假村之一都坐落于此。以观熊、漂流和最长的滑雪季而闻名。Ruka 位于 Kuusamo，在拉普兰以南不远，同样的雪，同样的北国冬季。"
+      "description": "鲁卡有41条雪道，旁边就是奥兰卡国家公园和Karhunkierros徒步路线。在库萨莫可以体验雪地摩托、哈士奇雪橇、观熊和漂流。"
     },
     "ko": {
       "title": "루카와 쿠사모 액티비티와 투어",
-      "description": "전설적인 카르훈키에로스 곰의 길, 오울란카 국립공원, 그리고 핀란드 최고의 스키 리조트 중 하나의 본거지. 곰 관찰, 강 래프팅, 가장 긴 스키 시즌으로 유명합니다."
+      "description": "루카에는 슬로프 41개가 있고 바로 옆에 오울란카 국립공원과 카르훈키에로스 트레일이 있습니다. 쿠사모의 스노모빌, 허스키, 곰 관찰, 래프팅을 소개합니다."
     },
     "fr": {
       "title": "Ruka et Kuusamo, activités et excursions",
-      "description": "Le sentier mythique du Karhunkierros, le parc national d'Oulanka et l'une des meilleures stations de ski de Finlande."
+      "description": "Ruka compte 41 pistes, à côté du parc national d’Oulanka et du sentier Karhunkierros. Motoneige, huskies, observation des ours et rafting à Kuusamo."
     },
     "it": {
       "title": "Ruka e Kuusamo, attività ed escursioni",
-      "description": "Sede del leggendario sentiero dell'orso Karhunkierros, del Parco nazionale di Oulanka e di una delle migliori stazioni sciistiche della Finlandia."
+      "description": "Ruka ha 41 piste, accanto al parco nazionale di Oulanka e al sentiero Karhunkierros. Motoslitte, husky, osservazione degli orsi e rafting a Kuusamo."
     },
     "nl": {
       "title": "Ruka en Kuusamo, activiteiten en tours",
-      "description": "Hier vindt u het legendarische Karhunkierros-berenpad, het Nationaal Park Oulanka en een van de beste skigebieden van Finland."
+      "description": "Ruka heeft 41 pistes, met het nationale park Oulanka en de Karhunkierros-route ernaast. Sneeuwscooters, huskytochten, beren kijken en raften in Kuusamo."
     },
     "sv": {
       "title": "Ruka och Kuusamo, aktiviteter och turer",
-      "description": "Här finns den legendariska vandringsleden Björnrundan (Karhunkierros), Oulanka nationalpark och en av Finlands bästa skidorter."
+      "description": "Ruka har 41 pister, och intill ligger Oulanka nationalpark och leden Karhunkierros. Skotersafari, huskyturer, björnskådning och forsränning i Kuusamo."
     }
   },
   "/destinations/posio": {
@@ -1566,51 +1566,51 @@
   "/destinations/tornio": {
     "en": {
       "title": "Activities and tours in Tornio, Haparanda & Kemi",
-      "description": "The Finland-Sweden twin town and gateway to unique Arctic experiences."
+      "description": "The icebreaker Sampo and the SnowCastle area in Kemi in winter, Tornio River salmon and the Kukkolankoski rapids in summer. Tours on the Swedish border."
     },
     "fi": {
       "title": "Tornion, Haaparannan ja Kemin aktiviteetit ja retket",
-      "description": "Suomen ja Ruotsin rajakaupunki ja portti ainutlaatuisiin arktisiin elämyksiin."
+      "description": "Jäänmurtaja Sampo ja SnowCastle-alue Kemissä talvella, Tornionjoen lohi ja Kukkolankoski kesällä. Retket ja aktiviteetit Suomen ja Ruotsin rajalla."
     },
     "de": {
       "title": "Aktivitäten und Touren in Tornio, Haparanda und Kemi",
-      "description": "Die Grenzstadt zwischen Finnland und Schweden, das Tor zu einzigartigen arktischen Erlebnissen."
+      "description": "Der Eisbrecher Sampo und das SnowCastle-Gelände in Kemi im Winter, Lachs im Tornio und die Stromschnellen Kukkolankoski im Sommer. Touren an der Grenze."
     },
     "ja": {
       "title": "トルニオ・ハパランダ・ケミのアクティビティとツアー",
-      "description": "フィンランドとスウェーデンの国境の街で、唯一無二の北極圏体験への入口。伝説的な砕氷船Sampoでのクルーズ、SnowCastleウィンターパーク、そしてヨーロッパ最大の自然のまま流れるサーモンの川があります。"
+      "description": "冬はケミの砕氷船サンポとSnowCastleエリア、夏はトルニオ川のサケとクッコランコスキの急流。フィンランドとスウェーデンの国境のツアーを紹介します。"
     },
     "es": {
       "title": "Actividades y excursiones en Tornio, Haparanda y Kemi",
-      "description": "Ciudad fronteriza entre Finlandia y Suecia, puerta de entrada a experiencias árticas únicas."
+      "description": "El rompehielos Sampo y la zona SnowCastle de Kemi en invierno, el salmón del río Tornio y los rápidos de Kukkolankoski en verano. Excursiones en la frontera."
     },
     "pt-BR": {
       "title": "Atividades e passeios em Tornio, Haparanda e Kemi",
-      "description": "A cidade fronteiriça entre Finlândia e Suécia, porta de entrada para experiências árticas únicas."
+      "description": "O quebra-gelo Sampo e a área SnowCastle em Kemi no inverno, o salmão do rio Tornio e as corredeiras de Kukkolankoski no verão. Passeios na fronteira."
     },
     "zh-CN": {
       "title": "Tornio、Haparanda 与 Kemi活动与旅行团",
-      "description": "芬兰与瑞典之间的边境城市，是通往独特北极体验的门户。可乘坐传奇的桑普号破冰船巡航、参观 SnowCastle 冬季公园，并垂钓欧洲最大的自由流淌的鲑鱼河。"
+      "description": "冬季有凯米的桑普号破冰船和SnowCastle园区，夏季有托尔尼奥河的三文鱼和Kukkolankoski激流。这里介绍芬兰与瑞典边境的行程与活动。"
     },
     "ko": {
       "title": "토르니오·하파란다·케미 액티비티와 투어",
-      "description": "핀란드-스웨덴 국경 마을이자 독특한 북극 체험의 관문. 전설적인 쇄빙선 삼포 크루즈, SnowCastle 윈터 파크, 유럽에서 가장 큰 자연 그대로 흐르는 연어 강이 있습니다."
+      "description": "겨울에는 케미의 쇄빙선 삼포와 SnowCastle 구역, 여름에는 토르니오강 연어와 쿠콜란코스키 급류. 핀란드와 스웨덴 국경의 투어를 소개합니다."
     },
     "fr": {
       "title": "Activités et excursions à Tornio, Haparanda et Kemi",
-      "description": "La ville frontière entre la Finlande et la Suède, point d'accès à des expériences arctiques uniques."
+      "description": "Le brise-glace Sampo et le site SnowCastle à Kemi en hiver, le saumon du Tornio et les rapides de Kukkolankoski en été. Excursions à la frontière suédoise."
     },
     "it": {
       "title": "Attività ed escursioni a Tornio, Haparanda e Kemi",
-      "description": "Città di confine tra Finlandia e Svezia, porta d'ingresso a esperienze artiche uniche."
+      "description": "Il rompighiaccio Sampo e l’area SnowCastle a Kemi in inverno, il salmone del Tornio e le rapide di Kukkolankoski in estate. Escursioni al confine svedese."
     },
     "nl": {
       "title": "Activiteiten en tours in Tornio, Haparanda en Kemi",
-      "description": "De grensstad tussen Finland en Zweden, toegangspoort tot unieke arctische ervaringen."
+      "description": "De ijsbreker Sampo en het SnowCastle-gebied in Kemi in de winter, zalm in de Tornio en de stroomversnelling Kukkolankoski in de zomer. Tours aan de grens."
     },
     "sv": {
       "title": "Aktiviteter och turer i Torneå, Haparanda och Kemi",
-      "description": "Gränsstaden mellan Finland och Sverige och porten till unika arktiska upplevelser."
+      "description": "Isbrytaren Sampo och SnowCastle-området i Kemi på vintern, Torneälvens lax och Kukkolaforsen på sommaren. Turer och aktiviteter vid gränsen."
     }
   },
   "/destinations/pyha-luosto": {
