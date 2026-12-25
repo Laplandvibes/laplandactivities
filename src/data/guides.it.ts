@@ -49,7 +49,7 @@ const guides: Guides = {
     },
     ruka: {
       seasonsTitle: 'Ruka stagione per stagione',
-      seasonWinter: 'A Ruka di solito si può sciare da ottobre a maggio, perché la neve viene conservata durante l’estate. Le piste sono 41 e gli impianti di risalita 22, e il paese è accanto alle piste. Può anche andare in motoslitta e in slitta con gli husky. A Korouoma ci si arrampica sulle cascate ghiacciate.',
+      seasonWinter: 'A Ruka si può sciare da ottobre a maggio, perché la neve viene conservata durante l’estate. Le piste sono 41 e gli impianti di risalita 22, e il paese è accanto alle piste. Può anche andare in motoslitta e in slitta con gli husky. A Korouoma ci si arrampica sulle cascate ghiacciate.',
       seasonSummer: 'In estate può osservare gli orsi da un capanno e fare rafting sul fiume Kitkajoki. Il Karhunkierros è un sentiero di 81 chilometri nel parco nazionale di Oulanka. Sulle piste si può andare in mountain bike.',
       planTitle: 'Organizzare un viaggio a Ruka',
       planGetting: 'Dall’aeroporto di Kuusamo a Ruka ci sono 27 chilometri, circa mezz’ora in auto. Ruka si trova a Kuusamo, appena a sud del confine della Lapponia. Noleggi un’auto se vuole visitare Oulanka, Korouoma o i capanni di osservazione degli orsi.',
@@ -117,7 +117,7 @@ const guides: Guides = {
     'winter-sports': {
       coversTitle: 'Sci e sport sulla neve in Lapponia',
       covers: "Può fare sci alpino a Levi, Ylläs, Saariselkä, Ruka, Pyhä, Luosto e Suomu e sull’Ounasvaara, a Rovaniemi. Può anche fare sci di fondo, camminare con le ciaspole e andare in fatbike.",
-      whenToGo: 'Ruka e Levi di solito aprono alcune piste già a ottobre. Nella maggior parte delle località si può sciare da novembre o dicembre ad aprile. A marzo e ad aprile c’è molta neve e le giornate sono luminose.',
+      whenToGo: 'Ruka e Levi aprono alcune piste già a ottobre. Nella maggior parte delle località si può sciare da novembre o dicembre ad aprile. A marzo e ad aprile c’è molta neve e le giornate sono luminose.',
       chooseTitle: 'Scegliere la stazione',
       choosing: "Levi è a un quarto d’ora dall’aeroporto ed è la stazione con più vita notturna. Ylläs ha discese lunghe e molte piste di fondo. A Ruka si alloggia accanto alle piste. Pyhä è adatta alle famiglie. Ounasvaara si raggiunge dal centro di Rovaniemi, e Suomu è tranquilla.",
       bring: "In ogni stazione può noleggiare gli sci o la tavola. Porti la maschera da sci e una protezione per il viso, perché sul fjell c’è vento. Controlli lo stato delle piste di fondo prima di partire.",

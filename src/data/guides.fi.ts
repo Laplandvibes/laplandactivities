@@ -50,7 +50,7 @@ const guides: Guides = {
     },
     ruka: {
       seasonsTitle: 'Ruka kausi kerrallaan',
-      seasonWinter: 'Rukalla voi yleensä lasketella lokakuusta toukokuuhun, sillä lunta säilötään kesän yli. Rinteitä on 41 ja hissejä 22, ja kylä on rinteiden vieressä. Voit myös ajaa kelkalla ja huskyilla. Korouomassa kiivetään jäätyneillä putouksilla.',
+      seasonWinter: 'Rukalla voi lasketella lokakuusta toukokuuhun, sillä lunta säilötään kesän yli. Rinteitä on 41 ja hissejä 22, ja kylä on rinteiden vieressä. Voit myös ajaa kelkalla ja huskyilla. Korouomassa kiivetään jäätyneillä putouksilla.',
       seasonSummer: 'Kesällä voit katsella karhuja kojusta ja laskea koskea Kitkajoella. Karhunkierros on 81 kilometrin vaellusreitti Oulangan kansallispuistossa. Rinteissä voi ajaa maastopyörällä.',
       planTitle: 'Suunnittele matka Rukalle',
       planGetting: 'Kuusamon lentoasemalta on Rukalle 27 kilometriä, autolla noin puoli tuntia. Ruka on Kuusamossa, aivan Lapin rajan eteläpuolella. Vuokraa auto, jos haluat käydä Oulangassa, Korouomassa tai karhukojuilla.',
@@ -118,7 +118,7 @@ const guides: Guides = {
     'winter-sports': {
       coversTitle: 'Laskettelu ja lumilajit Lapissa',
       covers: "Voit lasketella Levillä, Ylläksellä, Saariselällä, Rukalla, Pyhällä, Luostolla, Suomulla ja Rovaniemen Ounasvaaralla. Voit myös hiihtää, kävellä lumikengillä ja ajaa läskipyörällä.",
-      whenToGo: 'Ruka ja Levi avaavat rinteitä yleensä jo lokakuussa. Useimmissa paikoissa voi lasketella marras- tai joulukuusta huhtikuuhun. Maaliskuussa ja huhtikuussa on paljon lunta ja valoisa päivä.',
+      whenToGo: 'Ruka ja Levi avaavat rinteitä jo lokakuussa. Useimmissa paikoissa voi lasketella marras- tai joulukuusta huhtikuuhun. Maaliskuussa ja huhtikuussa on paljon lunta ja valoisa päivä.',
       chooseTitle: 'Hiihtokeskuksen valinta',
       choosing: 'Levi on vartin päässä lentoasemalta, ja siellä on eniten iltaelämää. Ylläksellä on pitkät rinteet ja paljon latuja. Rukalla majoitut rinteiden vieressä. Pyhä sopii perheille. Ounasvaaralle pääset Rovaniemen keskustasta, ja Suomulla on hiljaista.',
       bring: "Sukset ja laudan voit vuokrata jokaisesta keskuksesta. Ota laskettelulasit ja kasvosuoja, sillä tunturissa tuulee. Katso latujen kunto ennen lähtöä.",

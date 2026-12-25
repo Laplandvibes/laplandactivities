@@ -49,7 +49,7 @@ const guides: Guides = {
     },
     ruka: {
       seasonsTitle: 'Ruka Saison für Saison',
-      seasonWinter: 'In Ruka kann man meist von Oktober bis Mai Ski fahren, denn Schnee wird über den Sommer gelagert. Es gibt 41 Pisten und 22 Lifte, und das Dorf liegt direkt an den Pisten. Sie können auch Schneemobil und Huskyschlitten fahren. In Korouoma klettert man an gefrorenen Wasserfällen.',
+      seasonWinter: 'In Ruka kann man von Oktober bis Mai Ski fahren, denn Schnee wird über den Sommer gelagert. Es gibt 41 Pisten und 22 Lifte, und das Dorf liegt direkt an den Pisten. Sie können auch Schneemobil und Huskyschlitten fahren. In Korouoma klettert man an gefrorenen Wasserfällen.',
       seasonSummer: 'Im Sommer können Sie aus einer Beobachtungshütte Bären beobachten und auf dem Kitkajoki raften. Der Karhunkierros ist ein 81 Kilometer langer Wanderweg im Nationalpark Oulanka. An den Hängen kann man Mountainbike fahren.',
       planTitle: 'Eine Reise nach Ruka planen',
       planGetting: 'Vom Flughafen Kuusamo sind es 27 Kilometer nach Ruka, mit dem Auto etwa eine halbe Stunde. Ruka liegt in Kuusamo, knapp südlich der Grenze Lapplands. Mieten Sie ein Auto, wenn Sie Oulanka, Korouoma oder die Bärenbeobachtungshütten besuchen möchten.',
@@ -117,7 +117,7 @@ const guides: Guides = {
     'winter-sports': {
       coversTitle: 'Ski und Schneesport in Lappland',
       covers: "Ski fahren können Sie in Levi, Ylläs, Saariselkä, Ruka, Pyhä, Luosto und Suomu und am Ounasvaara in Rovaniemi. Sie können auch langlaufen, auf Schneeschuhen gehen und Fatbike fahren.",
-      whenToGo: 'Ruka und Levi öffnen meist schon im Oktober Pisten. An den meisten Orten kann man von November oder Dezember bis April Ski fahren. Im März und April liegt viel Schnee, und die Tage sind hell.',
+      whenToGo: 'Ruka und Levi öffnen schon im Oktober Pisten. An den meisten Orten kann man von November oder Dezember bis April Ski fahren. Im März und April liegt viel Schnee, und die Tage sind hell.',
       chooseTitle: 'Das passende Skigebiet wählen',
       choosing: 'Levi liegt eine Viertelstunde vom Flughafen entfernt und hat das meiste Nachtleben. Ylläs hat lange Pisten und viele Loipen. In Ruka wohnen Sie direkt an den Pisten. Pyhä eignet sich für Familien. Den Ounasvaara erreichen Sie vom Zentrum Rovaniemis aus, und in Suomu ist es ruhig.',
       bring: "Ski und Snowboard können Sie in jedem Skigebiet leihen. Nehmen Sie Skibrille und Gesichtsschutz mit, denn auf dem Fjäll ist es windig. Prüfen Sie den Zustand der Loipen, bevor Sie losfahren.",
@@ -133,7 +133,7 @@ const guides: Guides = {
     culture: {
       coversTitle: 'Samisches Erbe, der Weihnachtsmann und die Geschichte der Arktis',
       covers: "In Inari können Sie das Sámi-Museum Siida besuchen und in Levi Samiland. In Rovaniemi gibt es das Weihnachtsmanndorf, den SantaPark und das Arktikum. Im Winter können Sie ein Schneedorf besuchen.",
-      whenToGo: 'Museen sind ganzjährig geöffnet, aber Siida ist von Oktober bis Mai sonntags geschlossen. Der SantaPark ist bis zum 23. Januar 2027 und wieder vom 2. Juli bis 14. August 2027 geöffnet. Schneedörfer sind von Dezember bis April geöffnet. In Tankavaara können Sie Gold waschen. Die Amethystmine Lampivaara können Sie im Sommer und im Winter besuchen.',
+      whenToGo: 'Museen sind ganzjährig geöffnet, aber Siida ist von Oktober bis Mai sonntags geschlossen. Der SantaPark ist bis zum 23. Januar 2027 und wieder vom 2. Juli bis 14. August 2027 geöffnet. Schneedörfer sind von Dezember bis April geöffnet. In Tankavaara können Sie Gold waschen. Die Amethystmine Lampivaara können Sie im Sommer und im Winter besuchen.',
       chooseTitle: 'Den passenden Kulturbesuch wählen',
       choosing: 'Wenn Sie etwas über die Sámi lernen möchten, besuchen Sie Siida und eine Rentierzüchterfamilie in Inari. Mit Kindern gehen Sie ins Weihnachtsmanndorf oder in den SantaPark. Im Arktikum erfahren Sie etwas über Polarlichter und das Leben im Norden.',
       bring: 'Planen Sie für Siida mindestens einen halben Tag ein. Im Schneedorf herrscht auch drinnen Frost, behalten Sie also Ihre Winterkleidung an. In Tankavaara dürfen Sie das gefundene Gold behalten. In Lampivaara dürfen Sie einen Amethyst behalten.',

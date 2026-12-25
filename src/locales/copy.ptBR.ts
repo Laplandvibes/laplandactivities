@@ -41,7 +41,7 @@ const ptBR: SectionCopy = {
         },
         {
           title: "O caranguejo-real se espalhou até a Noruega",
-          body: "O caranguejo-real foi levado do Pacífico para o mar de Barents e se espalhou pela costa da Noruega. No leste, a captura é limitada por uma cota. No oeste, a captura é livre para os pescadores noruegueses, para que ele não se espalhe mais.",
+          body: "O caranguejo-real foi levado do Pacífico para o mar de Barents e se espalhou pela costa da Noruega. No leste, a captura é limitada por uma cota. No oeste, a captura é livre, para que ele não se espalhe mais.",
         },
         {
           title: "O salmão voltou ao Tornio",
@@ -511,7 +511,7 @@ const ptBR: SectionCopy = {
       ruka: [
         { tip: 'Reserve o esconderijo de observação de ursos com meses de antecedência.', icon: '🐻' },
         { tip: 'A trilha Pequeno Karhunkierros tem 12 km. Você faz a pé em um dia.', icon: '🥾' },
-        { tip: 'Em Ruka geralmente dá para esquiar já em outubro.', icon: '⛷️' },
+        { tip: 'Em Ruka dá para esquiar já em outubro.', icon: '⛷️' },
       ],
       posio: [
         { tip: 'As árvores de Riisitunturi ficam cobertas por uma camada grossa de neve de janeiro a março.', icon: '🌲' },

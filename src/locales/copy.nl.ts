@@ -41,7 +41,7 @@ const nl: SectionCopy = {
         },
         {
           title: "Koningskrab verspreidde zich naar Noorwegen",
-          body: "De koningskrab is vanuit de Stille Oceaan naar de Barentszzee gebracht en verspreidde zich langs de Noorse kust. In het oosten beperkt een quotum de vangst. In het westen mogen Noorse vissers de krab vrij vangen, zodat hij zich niet verder verspreidt.",
+          body: "De koningskrab is vanuit de Stille Oceaan naar de Barentszzee gebracht en verspreidde zich langs de Noorse kust. In het oosten beperkt een quotum de vangst. In het westen mag de krab vrij worden gevangen, zodat hij zich niet verder verspreidt.",
         },
         {
           title: "De zalm is terug in de Tornio",
@@ -450,7 +450,7 @@ const nl: SectionCopy = {
       ruka: [
         { tip: 'Boek een berenkijkhut maanden van tevoren.', icon: '🐻' },
         { tip: 'De Pieni Karhunkierros is 12 km lang. U loopt die route in één dag.', icon: '🥾' },
-        { tip: 'In Ruka kunt u meestal al in oktober skiën.', icon: '⛷️' },
+        { tip: 'In Ruka kunt u al in oktober skiën.', icon: '⛷️' },
       ],
       posio: [
         { tip: 'De bomen op de Riisitunturi zijn van januari tot en met maart bedekt met een dikke laag sneeuw.', icon: '🌲' },

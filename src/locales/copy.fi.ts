@@ -41,7 +41,7 @@ const fi: SectionCopy = {
         },
         {
           title: 'Kuningasrapu levisi Norjaan',
-          body: 'Kuningasrapu tuotiin Barentsinmereen Tyyneltämereltä, ja se levisi Norjan rannikolle. Idässä sen pyyntiä rajoitetaan kiintiöllä. Lännessä norjalaiset kalastajat saavat pyytää sitä vapaasti, jotta se ei leviä lisää.',
+          body: 'Kuningasrapu tuotiin Barentsinmereen Tyyneltämereltä, ja se levisi Norjan rannikolle. Idässä sen pyyntiä rajoitetaan kiintiöllä. Lännessä sitä saa pyytää vapaasti, jotta se ei leviä lisää.',
         },
         {
           title: 'Tornionjoessa lohta on taas',
@@ -530,7 +530,7 @@ const fi: SectionCopy = {
       ruka: [
         { tip: 'Varaa karhukoju kuukausia ennen.', icon: '🐻' },
         { tip: 'Pieni Karhunkierros on 12 km pitkä. Kävelet sen yhdessä päivässä.', icon: '🥾' },
-        { tip: 'Rukalla voi yleensä lasketella jo lokakuussa.', icon: '⛷️' },
+        { tip: 'Rukalla voi lasketella jo lokakuussa.', icon: '⛷️' },
       ],
       posio: [
         { tip: 'Riisitunturin puut ovat paksun lumen peitossa tammikuusta maaliskuuhun.', icon: '🌲' },

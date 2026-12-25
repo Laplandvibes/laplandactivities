@@ -41,7 +41,7 @@ const es: SectionCopy = {
         },
         {
           title: 'El cangrejo real se extendió a Noruega',
-          body: 'El cangrejo real se llevó del Pacífico al mar de Barents y se extendió por la costa de Noruega. En el este su captura está limitada por una cuota. En el oeste, los pescadores noruegos pueden capturarlo libremente para que no se extienda más.',
+          body: 'El cangrejo real se llevó del Pacífico al mar de Barents y se extendió por la costa de Noruega. En el este su captura está limitada por una cuota. En el oeste se puede capturar libremente para que no se extienda más.',
         },
         {
           title: 'El salmón ha vuelto al Tornio',
@@ -511,7 +511,7 @@ const es: SectionCopy = {
       ruka: [
         { tip: 'Reserve el puesto de observación de osos con meses de antelación.', icon: '🐻' },
         { tip: 'La ruta Pequeño Karhunkierros mide 12 km. Se hace a pie en un día.', icon: '🥾' },
-        { tip: 'En Ruka se suele poder esquiar ya en octubre.', icon: '⛷️' },
+        { tip: 'En Ruka se puede esquiar ya en octubre.', icon: '⛷️' },
       ],
       posio: [
         { tip: 'Los árboles de Riisitunturi están cubiertos de una gruesa capa de nieve de enero a marzo.', icon: '🌲' },

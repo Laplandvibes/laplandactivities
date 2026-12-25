@@ -49,7 +49,7 @@ const guides: Guides = {
     },
     ruka: {
       seasonsTitle: 'Ruka saison par saison',
-      seasonWinter: "À Ruka, on peut en général skier d’octobre à mai, car la neige est conservée pendant l’été. Il y a 41 pistes et 22 remontées mécaniques, et le village est juste à côté des pistes. Vous pouvez aussi faire de la motoneige et du traîneau à chiens. À Korouoma, on grimpe sur des cascades gelées.",
+      seasonWinter: "À Ruka, on peut skier d’octobre à mai, car la neige est conservée pendant l’été. Il y a 41 pistes et 22 remontées mécaniques, et le village est juste à côté des pistes. Vous pouvez aussi faire de la motoneige et du traîneau à chiens. À Korouoma, on grimpe sur des cascades gelées.",
       seasonSummer: 'En été, vous pouvez observer des ours depuis un affût et descendre les rapides de la rivière Kitkajoki en raft. Le Karhunkierros est un sentier de randonnée de 81 kilomètres dans le parc national d’Oulanka. On peut faire du VTT sur les pistes.',
       planTitle: 'Préparer un séjour à Ruka',
       planGetting: 'Depuis l’aéroport de Kuusamo, Ruka est à 27 kilomètres, soit environ une demi-heure en voiture. Ruka se trouve à Kuusamo, juste au sud de la limite de la Laponie. Louez une voiture si vous voulez aller à Oulanka, à Korouoma ou aux affûts à ours.',
@@ -117,7 +117,7 @@ const guides: Guides = {
     'winter-sports': {
       coversTitle: 'Ski et sports de neige en Laponie',
       covers: "Vous pouvez faire du ski alpin à Levi, Ylläs, Saariselkä, Ruka, Pyhä, Luosto et Suomu, ainsi qu’à Ounasvaara, à Rovaniemi. Vous pouvez aussi faire du ski de fond, marcher en raquettes et rouler en fatbike.",
-      whenToGo: 'Ruka et Levi ouvrent en général des pistes dès octobre. Dans la plupart des stations, on peut skier de novembre ou décembre à avril. En mars et en avril, il y a beaucoup de neige et les journées sont lumineuses.',
+      whenToGo: 'Ruka et Levi ouvrent des pistes dès octobre. Dans la plupart des stations, on peut skier de novembre ou décembre à avril. En mars et en avril, il y a beaucoup de neige et les journées sont lumineuses.',
       chooseTitle: 'Choisir sa station',
       choosing: "Levi est à un quart d’heure de l’aéroport, et c’est là qu’il y a le plus de vie nocturne. Ylläs a de longues descentes et beaucoup de pistes de ski de fond. À Ruka, vous logez au pied des pistes. Pyhä convient aux familles. Ounasvaara est facile d’accès depuis le centre de Rovaniemi, et Suomu est calme.",
       bring: "Vous pouvez louer des skis ou une planche dans chaque station. Prenez un masque de ski et une protection pour le visage, car il y a du vent sur le fjäll. Vérifiez l’état des pistes de ski de fond avant de partir.",

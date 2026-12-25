@@ -41,7 +41,7 @@ const fr: SectionCopy = {
         },
         {
           title: 'Le crabe royal a gagné la Norvège',
-          body: 'Le crabe royal a été introduit du Pacifique dans la mer de Barents, puis il s’est répandu le long de la côte norvégienne. À l’est, un quota limite sa pêche. À l’ouest, les pêcheurs norvégiens peuvent le pêcher librement pour qu’il ne se répande pas davantage.',
+          body: 'Le crabe royal a été introduit du Pacifique dans la mer de Barents, puis il s’est répandu le long de la côte norvégienne. À l’est, un quota limite sa pêche. À l’ouest, on peut le pêcher librement pour qu’il ne se répande pas davantage.',
         },
         {
           title: 'Le saumon est de retour dans le Tornio',
@@ -450,7 +450,7 @@ const fr: SectionCopy = {
       ruka: [
         { tip: 'Réservez un affût à ours des mois à l’avance.', icon: '🐻' },
         { tip: 'Le petit Karhunkierros fait 12 km. Vous le parcourez à pied en une journée.', icon: '🥾' },
-        { tip: 'À Ruka, on peut en général skier dès octobre.', icon: '⛷️' },
+        { tip: 'À Ruka, on peut skier dès octobre.', icon: '⛷️' },
       ],
       posio: [
         { tip: 'Les arbres de Riisitunturi sont couverts d’une épaisse couche de neige de janvier à mars.', icon: '🌲' },

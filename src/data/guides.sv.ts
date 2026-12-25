@@ -49,7 +49,7 @@ const guides: Guides = {
     },
     ruka: {
       seasonsTitle: 'Ruka säsong för säsong',
-      seasonWinter: 'I Ruka kan man oftast åka utför från oktober till maj, eftersom snö sparas över sommaren. Det finns 41 nedfarter och 22 liftar, och byn ligger intill backarna. Du kan också köra snöskoter och hundspann. I Korouoma klättrar man på frusna vattenfall.',
+      seasonWinter: 'I Ruka kan man åka utför från oktober till maj, eftersom snö sparas över sommaren. Det finns 41 nedfarter och 22 liftar, och byn ligger intill backarna. Du kan också köra snöskoter och hundspann. I Korouoma klättrar man på frusna vattenfall.',
       seasonSummer: 'På sommaren kan du skåda björn från ett gömsle och åka forsränning på Kitkajoki. Karhunkierros är en 81 kilometer lång vandringsled i Oulanka nationalpark. I backarna kan man cykla mountainbike.',
       planTitle: 'Planera en resa till Ruka',
       planGetting: 'Från Kuusamo flygplats är det 27 kilometer till Ruka, ungefär en halvtimme med bil. Ruka ligger i Kuusamo, precis söder om gränsen till Lappland. Hyr bil om du vill besöka Oulanka, Korouoma eller björngömslena.',
@@ -117,7 +117,7 @@ const guides: Guides = {
     'winter-sports': {
       coversTitle: 'Skidåkning och snösport i Lappland',
       covers: "Du kan åka utför i Levi, Ylläs, Saariselkä, Ruka, Pyhä, Luosto och Suomu och på Ounasvaara i Rovaniemi. Du kan också åka längdskidor, gå på snöskor och cykla fatbike.",
-      whenToGo: 'Ruka och Levi öppnar oftast backar redan i oktober. På de flesta orter kan man åka utför från november eller december till april. I mars och april är det mycket snö och dagarna är ljusa.',
+      whenToGo: 'Ruka och Levi öppnar backar redan i oktober. På de flesta orter kan man åka utför från november eller december till april. I mars och april är det mycket snö och dagarna är ljusa.',
       chooseTitle: 'Att välja skidort',
       choosing: 'Levi ligger en kvart från flygplatsen och har mest kvällsliv. Ylläs har långa nedfarter och många skidspår. I Ruka bor du intill backarna. Pyhä passar familjer. Ounasvaara når du från centrum av Rovaniemi, och i Suomu är det lugnt.',
       bring: "Skidor och bräda kan du hyra på alla skidorter. Ta med skidglasögon och ansiktsskydd, för det blåser på fjället. Kontrollera skidspårens skick innan du ger dig av.",
