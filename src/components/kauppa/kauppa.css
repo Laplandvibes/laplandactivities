@@ -116,7 +116,8 @@
   .kp-mitat b { font-size: 14.5px; }
   .kp-mitat + p { margin-top: 7px; }
   .kp-ruudukko .rk-hinta { flex-direction: column; align-items: stretch; gap: 7px; min-height: 0; padding: 9px 9px 9px; }
-  .kp-ruudukko .rk-hinta p { padding-inline: 2px; font-size: 13.5px; }
+  /* Kortit, joissa ei lue "alkaen", varaavat rivin silti: hintapalkki alkaa vierekkäin samalta korkeudelta. */
+  .kp-ruudukko .rk-hinta p { display: flex; flex-direction: column; justify-content: flex-end; min-height: 40px; padding-inline: 2px; font-size: 13.5px; }
   .kp-ruudukko .rk-hinta p b { font-size: 22px; }
   .kp-ruudukko .rk-hinta p b > span { font-size: 13.5px; }
   .kp-ruudukko .rk-nappi { min-height: 44px; padding: 0 6px; font-size: 15px; text-wrap: balance; }
