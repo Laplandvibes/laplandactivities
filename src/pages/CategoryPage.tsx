@@ -159,10 +159,10 @@ export default function CategoryPage() {
   return (
     <>
       <Helmet>
-        <title>{categoryTitle(category.name, lang)}</title>
+        <title>{categoryTitle(category.name, lang, category.slug)}</title>
         <meta name="description" content={metaDescription} />
         <link rel="canonical" href={pageUrl} />
-        <meta property="og:title" content={categoryTitle(category.name, lang)} />
+        <meta property="og:title" content={categoryTitle(category.name, lang, category.slug)} />
         <meta property="og:description" content={metaDescription} />
         <script type="application/ld+json">{JSON.stringify({
           '@context': 'https://schema.org',

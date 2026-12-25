@@ -60,8 +60,28 @@ export function destinationTitle(name: string, lang: string): string {
   return `${name}, ${tail}`;
 }
 
+/** Kategoria, joka myy retkiä: hakusana on retki, ei ilmiö (SEO-asiantuntija 25.12.2026). Näkyvä nimi pysyy ennallaan. */
+const CATEGORY_TITLE: Record<string, Record<string, string>> = {
+  'northern-lights': {
+    fi: "Revontuliretket Lapissa",
+    en: "Northern Lights Tours in Lapland",
+    sv: "Norrskensturer i Lappland",
+    de: "Polarlicht-Touren in Lappland",
+    es: "Excursiones para ver auroras boreales en Laponia",
+    fr: "Excursions aurores boréales en Laponie",
+    it: "Tour per l’aurora boreale in Lapponia",
+    nl: "Noorderlichttochten in Lapland",
+    'pt-BR': "Passeios para ver a aurora boreal na Lapônia",
+    ja: "ラップランドのオーロラツアー",
+    ko: "라플란드 오로라 투어",
+    'zh-CN': "拉普兰极光团",
+  },
+};
+
 /** "Seikkailu Lapissa" */
-export function categoryTitle(name: string, lang: string): string {
+export function categoryTitle(name: string, lang: string, slug = ''): string {
+  const oma = CATEGORY_TITLE[slug]?.[lang];
+  if (oma) return oma;
   if (lang === 'ja') return `ラップランドの${name}`;
   if (lang === 'zh-CN') return `拉普兰${name}`;
   if (lang === 'ko') return `라플란드 ${name}`;

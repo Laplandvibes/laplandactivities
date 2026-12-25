@@ -358,7 +358,7 @@ const zhCN: SectionCopy = {
   },
   home: {
     metaTitle: "拉普兰旅游活动与行程",
-    metaDescription: "在罗瓦涅米、莱维、于拉斯、萨里塞尔卡等10个目的地预订雪地摩托、哈士奇雪橇、极光追寻与烟熏桑拿。",
+    metaDescription: "在罗瓦涅米、莱维、于拉斯、萨利色尔卡等10个目的地预订雪地摩托、哈士奇雪橇、极光团与烟熏桑拿，还能按季节查看活动。",
     ogTitle: 'LaplandActivities: 精选北极体验',
     categoriesKicker: '可以做什么',
     categoriesH2: '选择您的冒险',
