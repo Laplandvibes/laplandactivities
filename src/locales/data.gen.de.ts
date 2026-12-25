@@ -69,7 +69,7 @@ const d: LangData = {
     "saariselka": {
       "name": "Saariselkä",
       "tagline": "Tor zum Nationalpark Urho Kekkonen",
-      "description": "Das nördlichste Skigebiet Finnlands, am Rand eines der größten Wildnisgebiete Europas. Berühmt für die Nordlichtbeobachtung, das Goldwaschen und die legendäre Rauchsauna von Kiilopää.",
+      "description": "Das nördlichste Skigebiet Finnlands, am Rand des Urho-Kekkonen-Nationalparks. Bekannt für die Nordlichtbeobachtung, das Goldwaschen und die Rauchsauna von Kiilopää.",
       "access": "Flug nach Ivalo (30 Min. mit dem Auto)",
       "bestFor": "Wildnissuchende und Nordlichtjäger",
       "why": "Saariselkä liegt am Rand des Urho-Kekkonen-Nationalparks; markierte Wege und offene Wildnishütten beginnen direkt im Dorf. So weit im Norden stehen die Polarlicht-Chancen von September bis April gut, dazu kommen Goldwaschen in Tankavaara, wo jeder Fund Ihnen gehört, und die Rauchsauna von Kiilopää mit anschließendem Bad im Schnee. Am besten für Reisende, denen Wildnis vor Service geht."
@@ -85,7 +85,7 @@ const d: LangData = {
     "ruka": {
       "name": "Ruka und Kuusamo",
       "tagline": "Saison meist von Oktober bis Mai",
-      "description": "Heimat des legendären Bärenpfads Karhunkierros, des Nationalparks Oulanka und eines der besten Skigebiete Finnlands. Berühmt für Bärenbeobachtung, Rafting und eine Skisaison, die meist von Oktober bis in den Mai dauert. Ruka liegt in Kuusamo, knapp südlich der Grenze Lapplands, mit demselben Schnee und demselben nordischen Winter.",
+      "description": "Heimat des Fernwanderwegs Karhunkierros, des Nationalparks Oulanka und eines Skigebiets mit 41 Pisten. Berühmt für Bärenbeobachtung, Rafting und eine Skisaison, die meist von Oktober bis in den Mai dauert. Ruka liegt in Kuusamo, knapp südlich der Grenze Lapplands, mit demselben Schnee und demselben nordischen Winter.",
       "access": "Flug nach Kuusamo (30 Min. mit dem Auto)",
       "bestFor": "Wanderer, Skifahrer und Tierliebhaber",
       "why": "Ruka ist ein kompaktes Skidorf mit 41 Pisten und 22 Liften mitten in Kuusamos Outdoor-Land. In der Nähe liegen der Oulanka-Nationalpark, der 81 km lange Karhunkierros und Stromschnellen mit Rafting von Frühjahr bis Herbst. Dank Schneedepot öffnet das Gebiet meist im Oktober, und der Betrieb läuft bis in den Mai. Im Sommer sind die Beobachtungshütten für Braunbären und der prämierte Bikepark an der Reihe."

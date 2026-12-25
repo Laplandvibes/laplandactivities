@@ -100,7 +100,7 @@ const guides: Guides = {
     },
     animals: {
       coversTitle: 'Encontrar os animais do Ártico',
-      covers: 'Entram aqui os trenós de huskies e as visitas a canis, as fazendas de renas e os passeios de trenó, a observação de ursos-pardos selvagens a partir de esconderijos nas florestas a leste de Kuusamo, e o parque de fauna de Ranua, onde ursos-polares vivem no zoológico mais ao norte do mundo. As visitas a criadores de renas sámi em Inari e o Samiland em Levi ficam na fronteira com a categoria de cultura.',
+      covers: 'Entram aqui os trenós de huskies e as visitas a canis, as fazendas de renas e os passeios de trenó, a observação de ursos-pardos selvagens a partir de esconderijos nas florestas a leste de Kuusamo, e o parque de fauna de Ranua, onde vivem ursos-polares e outros animais do Ártico. As visitas a criadores de renas sámi em Inari e o Samiland em Levi ficam na fronteira com a categoria de cultura.',
       whenToGo: "Trenó precisa de neve, então as saídas com huskies e renas vão mais ou menos de novembro a abril. Os canis seguem abertos no verão para visitas e encontros com filhotes, só que sem trenó. Com os ursos é o contrário, os esconderijos funcionam nos meses de luz, da primavera ao começo do outono, quando os ursos estão ativos e as noites são claras o bastante.",
       chooseTitle: 'Escolhendo uma experiência com animais',
       choosing: 'Decida primeiro se quer conduzir ou ir de passageiro. Nos safáris que você mesmo conduz, fica em pé nos patins com a sua própria matilha, normalmente em dupla revezando; os passeios como passageiro e as visitas a fazendas combinam com crianças pequenas e com quem prefere tempo com os cães a quilômetros rodados. O trenó de renas é lento por natureza, e é exatamente esse o ponto.',

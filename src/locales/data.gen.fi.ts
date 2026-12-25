@@ -69,7 +69,7 @@ const d: LangData = {
     "saariselka": {
       "name": "Saariselkä",
       "tagline": "Portti Urho Kekkosen kansallispuistoon",
-      "description": "Suomen pohjoisin hiihtokeskus yhden Euroopan suurimman erämaa-alueen reunalla. Tunnettu revontulien tarkkailusta, kullanhuuhdonnasta ja legendaarisesta Kiilopään savusaunasta.",
+      "description": "Suomen pohjoisin hiihtokeskus Urho Kekkosen kansallispuiston reunalla. Tunnettu revontulien tarkkailusta, kullanhuuhdonnasta ja Kiilopään savusaunasta.",
       "access": "Lento Ivaloon (30 min ajomatka)",
       "bestFor": "Erämaan ja revontulien etsijät",
       "why": "Saariselkä on Urho Kekkosen kansallispuiston reunalla, ja merkityt reitit ja autiotuvat alkavat suoraan kylästä. Näin pohjoisessa revontulia näkee syyskuusta huhtikuuhun, ja lisäksi täällä on asioita, joita ei etelämpää löydy: Tankavaaran kullanhuuhdonta, jossa jokainen hippu jää omaan taskuun, ja Kiilopään savusauna lumihankikasteineen. Sopii parhaiten matkailijalle, jolle erämaa tulee ensin ja palvelut vasta sitten."
@@ -85,7 +85,7 @@ const d: LangData = {
     "ruka": {
       "name": "Ruka ja Kuusamo",
       "tagline": "Kausi yleensä lokakuusta toukokuuhun",
-      "description": "Täältä löytyvät legendaarinen Karhunkierros, Oulangan kansallispuisto ja yksi Suomen parhaista hiihtokeskuksista. Tunnettu karhujen tarkkailusta, koskenlaskusta ja hiihtokaudesta, joka alkaa yleensä lokakuussa ja jatkuu toukokuulle. Ruka on Kuusamossa, heti Lapin maakuntarajan eteläpuolella, samaa lunta ja samaa pohjoista talvea.",
+      "description": "Täältä löytyvät Karhunkierros, Oulangan kansallispuisto ja hiihtokeskus, jossa on 41 rinnettä. Tunnettu karhujen tarkkailusta, koskenlaskusta ja hiihtokaudesta, joka alkaa yleensä lokakuussa ja jatkuu toukokuulle. Ruka on Kuusamossa, heti Lapin maakuntarajan eteläpuolella, samaa lunta ja samaa pohjoista talvea.",
       "access": "Lento Kuusamoon (30 min ajomatka)",
       "bestFor": "Vaeltajat, hiihtäjät ja luonnonystävät",
       "why": "Ruka on tiivis rinnekylä, jossa on 41 rinnettä ja 22 hissiä keskellä Kuusamon retkeilymaastoja. Lähellä ovat Oulangan kansallispuisto, 81 kilometrin Karhunkierros ja kosket, joilla lasketaan keväästä syksyyn. Säilölumi avaa kauden yleensä jo lokakuussa, ja hiihto jatkuu toukokuulle. Kesällä ohjelma kääntyy karhunkatselukojuihin ja palkittuun bike parkiin, joten vaeltajat saavat täältä yhtä paljon kuin laskijat."

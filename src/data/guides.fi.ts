@@ -101,7 +101,7 @@ const guides: Guides = {
     },
     animals: {
       coversTitle: 'Arktisten eläinten kohtaaminen',
-      covers: 'Tähän kuuluvat huskyajelut ja tarhavierailut, porotilat ja rekiajelut, villien ruskeakarhujen katselu kojuista Kuusamon itäpuolisissa metsissä sekä Ranuan eläinpuisto, jossa asuu jääkarhuja maailman pohjoisimmassa eläintarhassa. Inarin saamelaiset poronhoitovierailut ja Levin Samiland ovat tämän ja kulttuurikategorian rajalla.',
+      covers: 'Tähän kuuluvat huskyajelut ja tarhavierailut, porotilat ja rekiajelut, villien ruskeakarhujen katselu kojuista Kuusamon itäpuolisissa metsissä sekä Ranuan eläinpuisto, jossa asuu jääkarhuja ja muita arktisia eläimiä. Inarin saamelaiset poronhoitovierailut ja Levin Samiland ovat tämän ja kulttuurikategorian rajalla.',
       whenToGo: "Rekiajelu vaatii lunta, joten husky- ja pororetket kulkevat suunnilleen marraskuusta huhtikuuhun. Tarhat ovat auki kesälläkin vierailuille ja pentutapaamisille, ilman rekeä. Karhunkatselu on päinvastainen, kojut toimivat valoisat kuukaudet keväästä alkusyksyyn, kun karhut liikkuvat ja yöt ovat riittävän vaaleita.",
       chooseTitle: 'Eläinelämyksen valinta',
       choosing: 'Päätä ensin, haluatko ajaa vai olla kyydissä. Itseohjattavassa huskysafarissa seisot jalaksilla oman valjakon kanssa, yleensä kaksi vuorotellen; kyytiajelut ja tilavierailut sopivat pienille lapsille ja kaikille, jotka haluavat aikaa koirien kanssa reitin sijaan. Porokyyti on hidas luonteeltaan, ja juuri se on pointti.',

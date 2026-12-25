@@ -167,7 +167,7 @@ async function main() {
       const lc = localizeCategory(cat, lang);
       if (!lc || !lc.name) continue;
       byLang[lang] = {
-        title: categoryTitle(lc.name, lang),
+        title: categoryTitle(lc.name, lang, cat.slug),
         description: categoryMetaDescription(cat.slug, lc.description, lang),
       };
     }

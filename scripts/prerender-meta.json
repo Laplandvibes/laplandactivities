@@ -158,7 +158,7 @@
     },
     "zh-CN": {
       "title": "拉普兰旅游活动与行程",
-      "description": "在罗瓦涅米、莱维、于拉斯、萨利色尔卡等10个目的地预订雪地摩托、哈士奇雪橇、极光追寻与烟熏桑拿，行程均由当地公司带领。",
+      "description": "在罗瓦涅米、莱维、于拉斯、萨利色尔卡等10个目的地预订雪地摩托、哈士奇雪橇、极光团与烟熏桑拿，还能按季节查看活动。",
       "faq": [
         {
           "q": "在拉普兰可以做哪些活动？",
@@ -366,51 +366,51 @@
   "/fishing": {
     "en": {
       "title": "Fishing in Lapland & the Arctic Ocean",
-      "description": "Free ice fishing, licensed salmon rivers like the Tornio and Norwegian king-crab safaris, with this season’s rules, fees and official permit links."
+      "description": "Ice fishing is free, salmon rivers like the Tornio need a permit, and king crab is caught in Norway with a guide. Rules, fees and official permit links."
     },
     "fi": {
       "title": "Kalastus Lapissa ja Jäämerellä",
-      "description": "Ilmainen pilkkiminen, luvanvaraiset lohijoet kuten Tornionjoki ja Norjan kuningasrapusafarit: kauden säännöt, maksut ja viralliset lupalinkit."
+      "description": "Pilkkiminen on ilmaista, lohijokiin kuten Tornionjokeen tarvitset luvan ja kuningasrapua pyydetään Norjassa oppaan kanssa. Säännöt, maksut ja lupalinkit."
     },
     "de": {
       "title": "Angeln in Lappland & im Nordmeer",
-      "description": "Kostenloses Eisangeln, lizenzierte Lachsflüsse wie der Tornio und Königskrabben-Safaris: die Regeln, Gebühren und offiziellen Genehmigungslinks der Saison."
+      "description": "Eisangeln ist kostenlos, Lachsflüsse wie der Tornio brauchen eine Genehmigung, Königskrabben fängt man in Norwegen mit Guide. Regeln, Gebühren und Links."
     },
     "ja": {
       "title": "ラップランドと北極海の釣り",
-      "description": "無料のアイスフィッシング、トルニオ川などの許可制サーモンリバー、ノルウェーのタラバガニサファリ。今シーズンのルール・料金・公式許可リンクを、竿を出す前にまとめて。"
+      "description": "氷上の穴釣りは無料、トルニオ川などのサケの川は許可が必要、タラバガニはノルウェーでガイド同行です。規則、料金、公式の許可申請リンクをまとめました。"
     },
     "es": {
       "title": "Pesca en Laponia y el océano Ártico",
-      "description": "Pesca en hielo gratuita, ríos de salmón con licencia como el Tornio y safaris de cangrejo real en Noruega: normas y tasas de la temporada y enlaces de permisos."
+      "description": "La pesca en hielo es gratuita, los ríos salmoneros como el Tornio exigen permiso y el cangrejo real se pesca en Noruega con guía. Normas, tasas y enlaces."
     },
     "pt-BR": {
       "title": "Pesca na Lapônia e no Oceano Ártico",
-      "description": "Pesca no gelo gratuita, rios de salmão licenciados como o Tornio e safáris de caranguejo-real na Noruega: regras, taxas e licenças da temporada antes de pescar."
+      "description": "A pesca no gelo é gratuita, rios de salmão como o Tornio exigem licença e o caranguejo-real se pesca na Noruega com guia. Regras, taxas e links oficiais."
     },
     "zh-CN": {
       "title": "拉普兰与北冰洋钓鱼指南",
-      "description": "免费冰钓、托尔尼奥河等持证三文鱼河，以及挪威帝王蟹之旅，附上你下竿前需要的本季规定、费用和官方许可链接。"
+      "description": "冰钓免费，托尔尼奥河等三文鱼河需要许可证，帝王蟹则要在挪威由向导带领捕捞。这里汇总相关规定、费用和官方许可链接，出发前请先查看。"
     },
     "ko": {
       "title": "라플란드와 북극해에서 즐기는 낚시",
-      "description": "얼음낚시는 무료, 토르니오 같은 허가제 연어강, 노르웨이 킹크랩 사파리까지: 낚싯대를 던지기 전에 알아야 할 이번 시즌 규정, 요금, 공식 허가 링크를 담았습니다."
+      "description": "얼음낚시는 무료, 토르니오강 같은 연어 강은 허가가 필요하고 킹크랩은 노르웨이에서 가이드와 함께 잡습니다. 규정, 요금, 공식 허가 링크를 정리했습니다."
     },
     "fr": {
       "title": "Pêche en Laponie et en Arctique",
-      "description": "Pêche blanche gratuite, rivières à saumon sous licence comme le Tornio et safaris au crabe royal en Norvège : règles de la saison et permis officiels."
+      "description": "La pêche blanche est gratuite, les rivières à saumon comme le Tornio exigent un permis et le crabe royal se pêche en Norvège avec un guide. Règles et tarifs."
     },
     "it": {
       "title": "Pesca in Lapponia e nell'oceano Artico",
-      "description": "Pesca sul ghiaccio gratuita, fiumi da salmone su licenza come il Tornio e safari al granchio reale in Norvegia: regole, tariffe e permessi della stagione."
+      "description": "La pesca sul ghiaccio è gratuita, i fiumi da salmone come il Tornio richiedono un permesso e il granchio reale si pesca in Norvegia con guida. Regole e costi."
     },
     "nl": {
       "title": "IJsvissen en zalmvissen in Fins Lapland",
-      "description": "Gratis ijsvissen, vergunningsplichtige zalmrivieren zoals de Tornio en Noorse koningskrab-safari's, met de regels, tarieven en vergunningslinks van dit seizoen."
+      "description": "IJsvissen is gratis, voor zalmrivieren zoals de Tornio is een vergunning nodig en koningskrab vangt u in Noorwegen met gids. Regels, tarieven en links."
     },
     "sv": {
       "title": "Fiske i Lappland och Norra ishavet",
-      "description": "Gratis pilkfiske, licensbelagda laxälvar som Torneälven och norska kungskrabbsafarier, med säsongens regler, avgifter och officiella tillståndslänkar."
+      "description": "Pimpelfiske är gratis, laxälvar som Torneälven kräver tillstånd och kungskrabba fångas i Norge med guide. Regler, avgifter och officiella tillståndslänkar."
     }
   },
   "/bear-kuusamo": {
@@ -516,51 +516,51 @@
   "/destinations": {
     "en": {
       "title": "Destinations in Lapland & Kuusamo",
-      "description": "Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio and Tornio. Ten destinations in Finnish Lapland and Kuusamo."
+      "description": "Tours and activities by destination. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio and Tornio. Pick where you are going."
     },
     "fi": {
       "title": "Lapin ja Kuusamon matkakohteet",
-      "description": "Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio ja Tornio. Kymmenen matkakohdetta Suomen Lapissa ja Kuusamossa."
+      "description": "Retket ja aktiviteetit kohteittain. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio ja Tornio. Valitse, mihin matkustat."
     },
     "de": {
       "title": "Reiseziele in Lappland & Kuusamo",
-      "description": "Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio und Tornio. Zehn Reiseziele in Lappland und Kuusamo."
+      "description": "Touren und Aktivitäten nach Ort. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio und Tornio. Wählen Sie Ihr Reiseziel."
     },
     "ja": {
       "title": "ラップランドとクーサモの目的地｜LaplandActivities",
-      "description": "ロヴァニエミ、レヴィ、ユッラス、サーリセルカ、イナリ、ルカ、ピュハ・ルオスト、ケミヤルヴィ、ポシオ、トルニオ。フィンランド・ラップランドとクーサモの10の目的地です。"
+      "description": "目的地ごとのツアーとアクティビティ。ロヴァニエミ、レヴィ、ユッラス、サーリセルカ、イナリ、ルカ、ピュハ・ルオスト、ケミヤルヴィ、ポシオ、トルニオから選べます。"
     },
     "es": {
       "title": "Destinos de Laponia y Kuusamo",
-      "description": "Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio y Tornio. Diez destinos de la Laponia finlandesa y de Kuusamo."
+      "description": "Excursiones y actividades por destino. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio y Tornio. Elija adónde viaja."
     },
     "pt-BR": {
       "title": "Destinos da Lapônia e Kuusamo",
-      "description": "Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio e Tornio. Dez destinos na Lapônia e em Kuusamo."
+      "description": "Passeios e atividades por destino. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio e Tornio. Escolha para onde vai."
     },
     "zh-CN": {
       "title": "拉普兰与库萨莫目的地",
-      "description": "罗瓦涅米、莱维、于拉斯、萨利色尔卡、伊纳里、鲁卡、皮哈-卢奥斯托、凯米耶尔维、波西奥与托尔尼奥。芬兰拉普兰与库萨莫的十个目的地。"
+      "description": "按目的地查看行程与活动。罗瓦涅米、莱维、于拉斯、萨利色尔卡、伊纳里、鲁卡、皮哈-卢奥斯托、凯米耶尔维、波西奥和托尔尼奥，选择您要去的地方。"
     },
     "ko": {
       "title": "라플란드와 쿠사모 목적지",
-      "description": "로바니에미, 레비, 윌래스, 사리셀카, 이나리, 루카, 퓌해-루오스토, 케미야르비, 포시오, 토르니오. 라플란드와 쿠사모의 10개 목적지입니다."
+      "description": "목적지별 투어와 액티비티. 로바니에미, 레비, 윌래스, 사리셀카, 이나리, 루카, 퓌해-루오스토, 케미야르비, 포시오, 토르니오 가운데 고르세요."
     },
     "fr": {
       "title": "Destinations Laponie & Kuusamo",
-      "description": "Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio et Tornio. Dix destinations en Laponie et à Kuusamo."
+      "description": "Excursions et activités par destination. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio et Tornio. Choisissez la vôtre."
     },
     "it": {
       "title": "Destinazioni di Lapponia e Kuusamo",
-      "description": "Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio e Tornio. Dieci destinazioni tra la Lapponia finlandese e Kuusamo."
+      "description": "Escursioni e attività per destinazione. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio e Tornio. Scelga dove andare."
     },
     "nl": {
       "title": "Bestemmingen in Lapland & Kuusamo",
-      "description": "Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio en Tornio. Tien bestemmingen in Lapland en Kuusamo."
+      "description": "Tours en activiteiten per bestemming. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio en Tornio. Kies waar u naartoe gaat."
     },
     "sv": {
       "title": "Resmål i Lappland och Kuusamo",
-      "description": "Rovaniemi, Levi, Ylläs, Saariselkä, Enare, Ruka, Pyhä-Luosto, Kemijärvi, Posio och Torneå. Tio resmål i finska Lappland och Kuusamo."
+      "description": "Turer och aktiviteter ort för ort. Rovaniemi, Levi, Ylläs, Saariselkä, Enare, Ruka, Pyhä-Luosto, Kemijärvi, Posio och Torneå. Välj vart du ska resa."
     }
   },
   "/privacy": {
@@ -940,7 +940,7 @@
     },
     "zh-CN": {
       "title": "拉普兰冬季运动",
-      "description": "在拉普兰最好的度假胜地体验高山滑雪、越野滑雪、单板滑雪、胖胎自行车、雪鞋健行和滑冰。本指南里有六座山丘设有缆车：罗瓦涅米上方的 Ounasvaara，以及莱维、于拉斯、鲁卡、皮哈和 Suomu。"
+      "description": "高山滑雪、越野滑雪、单板滑雪、雪地胖胎车、雪鞋徒步和滑冰。Ounasvaara、莱维、于拉斯、鲁卡、皮哈和Suomu都有缆车运行。"
     },
     "ko": {
       "title": "라플란드 겨울 스포츠",
@@ -1328,7 +1328,7 @@
     },
     "ja": {
       "title": "ユッラスのアクティビティとツアー",
-      "description": "ユッラス・フェルの両側に位置する2つのスキーリゾートが、最長3kmというフィンランド屈指の滑走を提供します。パッラス・ユッラストゥントゥリ国立公園とともに、より静かで本物のラップランド体験を。"
+      "description": "ユッラスには山の両側に63本のコースがあり、最長の滑走は3kmです。隣にはパッラス・ユッラストゥントゥリ国立公園。ツアーとアクティビティを紹介します。"
     },
     "es": {
       "title": "Ylläs, actividades y excursiones",
@@ -1340,7 +1340,7 @@
     },
     "zh-CN": {
       "title": "于拉斯活动与旅行团",
-      "description": "于拉斯山两侧的两座滑雪度假村提供芬兰最长的滑降雪道，长达 3 公里。搭配帕拉斯-于拉斯通图里国家公园，是更宁静、更纯正的拉普兰体验。"
+      "description": "于拉斯在山的两侧共有63条雪道，最长滑降3公里，旁边就是帕拉斯-于拉斯通图里国家公园。这里介绍当地的行程与活动。"
     },
     "ko": {
       "title": "윌래스 액티비티와 투어",
@@ -1478,7 +1478,7 @@
     },
     "ja": {
       "title": "ルカ・クーサモのアクティビティとツアー",
-      "description": "伝説的なクマの道カルフンキエッロス、オウランカ国立公園、そしてフィンランド屈指のスキーリゾートの拠点。クマ観察、ラフティング、そして例年10月から5月まで続くスキーシーズンで知られています。"
+      "description": "ルカには41本のコースがあり、すぐそばにオウランカ国立公園とカルフンキエッロスの道があります。クーサモのスノーモービル、ハスキー、クマ観察、ラフティングを紹介します。"
     },
     "es": {
       "title": "Ruka y Kuusamo, actividades y excursiones",
@@ -1486,15 +1486,15 @@
     },
     "pt-BR": {
       "title": "Ruka e Kuusamo, atividades e passeios",
-      "description": "Abriga a lendária trilha do urso Karhunkierros, o Parque Nacional de Oulanka e uma das melhores estações de esqui da Finlândia."
+      "description": "Ruka tem 41 pistas, ao lado do Parque Nacional de Oulanka e da trilha Karhunkierros. Motos de neve, huskies, observação de ursos e rafting em Kuusamo."
     },
     "zh-CN": {
       "title": "鲁卡与库萨莫活动与旅行团",
-      "description": "传奇的卡尔胡恩基耶罗斯（熊径）、奥兰卡国家公园以及芬兰最好的滑雪度假村之一都坐落于此。这里以观熊、漂流和通常从10月持续到次年5月的滑雪季而闻名。"
+      "description": "鲁卡有41条雪道，旁边就是奥兰卡国家公园和Karhunkierros徒步路线。在库萨莫可以体验雪地摩托、哈士奇雪橇、观熊和漂流。"
     },
     "ko": {
       "title": "루카와 쿠사모 액티비티와 투어",
-      "description": "전설적인 카르훈키에로스 곰의 길, 오울란카 국립공원, 그리고 핀란드 최고의 스키 리조트 중 하나의 본거지. 곰 관찰, 강 래프팅, 그리고 보통 10월부터 5월까지 이어지는 스키 시즌으로 유명합니다."
+      "description": "루카에는 슬로프 41개가 있고 바로 옆에 오울란카 국립공원과 카르훈키에로스 트레일이 있습니다. 쿠사모의 스노모빌, 허스키, 곰 관찰, 래프팅을 소개합니다."
     },
     "fr": {
       "title": "Ruka et Kuusamo, activités et excursions",

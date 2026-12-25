@@ -69,7 +69,7 @@ const d: LangData = {
     "saariselka": {
       "name": "Saariselkä",
       "tagline": "Porten till Urho Kekkonens nationalpark",
-      "description": "Finlands nordligaste skidort, gränsande till ett av Europas största vildmarksområden. Känd för norrskensskådning, guldvaskning och den legendariska rökbastun i Kiilopää.",
+      "description": "Finlands nordligaste skidort, vid kanten av Urho Kekkonens nationalpark. Känd för norrskensskådning, guldvaskning och rökbastun i Kiilopää.",
       "access": "Flyg till Ivalo (30 minuters bilfärd)",
       "bestFor": "Vildmarkssökare och norrskensjägare",
       "why": "Saariselkä ligger i utkanten av Urho Kekkonens nationalpark: markerade leder och öppna ödestugor börjar direkt i byn. Så här långt norrut syns norrskenet från september till april, och här finns sådant som saknas längre söderut: guldvaskning i Tankavaara, där varje korn du hittar är ditt, och Kiilopääs rökbastu följd av en rullning i snön. Bäst för resenärer som sätter vildmarken före servicen."
@@ -85,7 +85,7 @@ const d: LangData = {
     "ruka": {
       "name": "Ruka och Kuusamo",
       "tagline": "Säsong oftast från oktober till maj",
-      "description": "Här finns den legendariska vandringsleden Björnrundan (Karhunkierros), Oulanka nationalpark och en av Finlands bästa skidorter. Känd för björnskådning, forsränning och en skidsäsong som oftast varar från oktober in i maj. Ruka ligger i Kuusamo, strax söder om Lapplands gräns, med samma snö och samma nordliga vinter.",
+      "description": "Här finns vandringsleden Björnrundan (Karhunkierros), Oulanka nationalpark och en skidort med 41 nedfarter. Känd för björnskådning, forsränning och en skidsäsong som oftast varar från oktober in i maj. Ruka ligger i Kuusamo, strax söder om Lapplands gräns, med samma snö och samma nordliga vinter.",
       "access": "Flyg till Kuusamo (30 minuters bilfärd)",
       "bestFor": "Vandrare, skidåkare och naturintresserade",
       "why": "Ruka är en kompakt skidby med 41 pister och 22 liftar mitt i Kuusamos friluftsområden. I närheten finns Oulanka nationalpark, den 81 km långa Karhunkierros-leden och forsar med forsränning från vår till höst. Tack vare lagrad snö öppnar orten oftast i oktober och håller öppet ända in i maj. På sommaren tar björnskådningsgömslen och den prisade cykelparken över."

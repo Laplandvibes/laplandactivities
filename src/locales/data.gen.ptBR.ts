@@ -69,7 +69,7 @@ const d: LangData = {
     "saariselka": {
       "name": "Saariselkä",
       "tagline": "Porta de entrada do Parque Nacional Urho Kekkonen",
-      "description": "A estação de esqui mais ao norte da Finlândia, na borda de uma das maiores áreas selvagens da Europa. Famosa pela observação da aurora, pelo garimpo de ouro e pela lendária sauna de fumaça de Kiilopää.",
+      "description": "A estação de esqui mais ao norte da Finlândia, junto ao Parque Nacional Urho Kekkonen. Conhecida pela observação da aurora, pelo garimpo de ouro e pela sauna de fumaça de Kiilopää.",
       "access": "Voo para Ivalo (30 min de carro)",
       "bestFor": "Amantes da natureza selvagem e caçadores de auroras",
       "why": "Saariselkä fica na borda do parque nacional Urho Kekkonen: as trilhas marcadas saem do próprio vilarejo, com cabanas abertas pelo caminho. Tão ao norte, as auroras aparecem de setembro a abril, e ainda há coisas que não existem mais ao sul: a garimpagem de ouro em Tankavaara, onde tudo o que achar é seu, e a sauna de fumaça de Kiilopää seguida de um mergulho na neve. Para viajantes que põem a natureza selvagem antes dos serviços."
@@ -85,7 +85,7 @@ const d: LangData = {
     "ruka": {
       "name": "Ruka e Kuusamo",
       "tagline": "Temporada geralmente de outubro a maio",
-      "description": "Abriga a lendária trilha do urso Karhunkierros, o Parque Nacional de Oulanka e uma das melhores estações de esqui da Finlândia. É famosa pela observação de ursos, pelo rafting e por uma temporada de esqui que costuma ir de outubro a maio. Ruka fica em Kuusamo, logo ao sul da Lapônia, com a mesma neve e o mesmo inverno nórdico.",
+      "description": "Abriga a trilha Karhunkierros, o Parque Nacional de Oulanka e uma estação de esqui com 41 pistas. É famosa pela observação de ursos, pelo rafting e por uma temporada de esqui que costuma ir de outubro a maio. Ruka fica em Kuusamo, logo ao sul da Lapônia, com a mesma neve e o mesmo inverno nórdico.",
       "access": "Voo para Kuusamo (30 min de carro)",
       "bestFor": "Caminhantes, esquiadores e amantes da fauna",
       "why": "Ruka é uma vila-estação compacta, com 41 pistas e 22 teleféricos no coração do território outdoor de Kuusamo. Perto dela ficam o parque nacional de Oulanka, os 81 km da trilha Karhunkierros e corredeiras com rafting da primavera ao outono. Graças à neve armazenada, a temporada costuma começar em outubro, e se esquia até maio. No verão entram em cena os abrigos de observação de ursos-pardos e o premiado bike park."

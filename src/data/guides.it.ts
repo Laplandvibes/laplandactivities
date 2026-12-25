@@ -100,7 +100,7 @@ const guides: Guides = {
     },
     animals: {
       coversTitle: 'Incontrare gli animali dell\'Artico',
-      covers: 'Qui rientrano le slitte con gli husky e le visite ai canili, gli allevamenti di renne e i giri in slitta, l\'osservazione degli orsi bruni selvatici dai capanni nei boschi a est di Kuusamo, e il parco faunistico di Ranua, dove vivono orsi polari nello zoo più settentrionale del mondo. Le visite agli allevatori sami a Inari e Samiland a Levi stanno al confine con la categoria cultura.',
+      covers: 'Qui rientrano le slitte con gli husky e le visite ai canili, gli allevamenti di renne e i giri in slitta, l\'osservazione degli orsi bruni selvatici dai capanni nei boschi a est di Kuusamo, e il parco faunistico di Ranua, dove vivono orsi polari e altri animali dell\'Artico. Le visite agli allevatori sami a Inari e Samiland a Levi stanno al confine con la categoria cultura.',
       whenToGo: "La slitta richiede neve, quindi le uscite con husky e renne vanno grosso modo da novembre ad aprile. I canili restano aperti d'estate per visite e incontri con i cuccioli, solo senza slitta. Con gli orsi vale il contrario, i capanni lavorano nei mesi di luce, dalla primavera all'inizio dell'autunno, quando gli orsi si muovono e le notti sono abbastanza chiare.",
       chooseTitle: 'Scegliere l\'esperienza con gli animali',
       choosing: 'Decida prima se vuole guidare o essere trasportato. Nei safari che guida lei sta in piedi sui pattini con un proprio tiro, di solito in due che si alternano; i giri da passeggero e le visite agli allevamenti si adattano ai bambini piccoli e a chi preferisce il tempo con i cani ai chilometri. La slitta a renne è lenta per natura, ed è proprio quello il punto.',

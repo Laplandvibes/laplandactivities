@@ -208,7 +208,7 @@ const en: SectionCopy = {
   },
   destinationsIndex: {
     metaTitle: 'Destinations in Lapland & Kuusamo',
-    metaDescription: 'Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio and Tornio. Ten destinations in Finnish Lapland and Kuusamo.',
+    metaDescription: 'Tours and activities by destination. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio and Tornio. Pick where you are going.',
     kicker: 'Where to Go',
     h1: 'Destinations',
     lead: 'Ten destinations across Lapland and neighbouring Kuusamo, each with its own character and its own tours.',
@@ -478,7 +478,7 @@ const en: SectionCopy = {
   fishing: {
     chooser: { kicker: 'Pick your way', ice: 'Ice fishing', iceSub: 'Free, no permit. An auger, a short rod and a frozen lake.', rivers: 'Salmon & grayling rivers', riversSub: 'Permit needed. Tornio open, Teno closed in 2026.', norway: 'Sea & king crab', norwaySub: 'Across in Norway: sea fishing is free, king crab only with a guide.' },
     metaTitle: 'Fishing in Lapland & the Arctic Ocean',
-    metaDescription: "Free ice fishing, licensed salmon rivers like the Tornio and Norwegian king-crab safaris, with this season’s rules, fees and official permit links.",
+    metaDescription: "Ice fishing is free, salmon rivers like the Tornio need a permit, and king crab is caught in Norway with a guide. Rules, fees and official permit links.",
     verifyBanner: 'Regulations change every year. Check the official permit terms before you fish. Every figure below names and links its source.',
     readMore: 'Read more',
     hero: {
@@ -728,7 +728,7 @@ const en: SectionCopy = {
       title: 'Bear Kuusamo, bear watching in Finland on the edge of Lapland',
     },
     intro: {
-      para1: 'In the border forests east of Kuusamo, where the boreal forest runs unbroken toward the frontier, brown bears step out of the treeline in the long northern dusk. Bear Kuusamo has guided travellers into that quiet for more than twenty years. It is the oldest bear-watching operation in the Ruka–Kuusamo region, and the northernmost in the country.',
+      para1: 'In the border forests east of Kuusamo, where the boreal forest runs unbroken toward the frontier, brown bears step out of the treeline in the long northern dusk. Bear Kuusamo has guided travellers into that quiet for more than twenty years. By its own account it is the oldest bear-watching operation in the Ruka–Kuusamo region and the northernmost in the country.',
       para2Pre: 'This is real ',
       para2Post: ', not a zoo or a show. The hides stand in a protected stretch of forest that joins Paanajärvi National Park just across the Russian border. Founder Pekka Veteläinen and his guides work with Metsähallitus and researchers, and hide the food in changing spots so the bears forage and search the way they naturally would. The bears stay wild and unhabituated; you simply get a still, well-placed seat to watch them.',
     },

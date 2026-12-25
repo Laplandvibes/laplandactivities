@@ -100,7 +100,7 @@ const guides: Guides = {
     },
     animals: {
       coversTitle: 'Att möta Arktis djur',
-      covers: 'Hit hör hundspann och gårdsbesök, rengårdar och släpturer, skådning av vilda brunbjörnar från gömslen i skogarna öster om Kuusamo, och djurparken i Ranua, där isbjörnar bor i världens nordligaste djurpark. Besöken hos samiska renskötare i Enare och Samiland i Levi ligger på gränsen till kulturkategorin.',
+      covers: 'Hit hör hundspann och gårdsbesök, rengårdar och släpturer, skådning av vilda brunbjörnar från gömslen i skogarna öster om Kuusamo, och djurparken i Ranua, där isbjörnar och andra arktiska djur bor. Besöken hos samiska renskötare i Enare och Samiland i Levi ligger på gränsen till kulturkategorin.',
       whenToGo: "Släpturer kräver snö, så hund- och renturer går ungefär från november till april. Hundgårdarna håller öppet på sommaren för besök och valpmöten, fast utan släde. För björnarna är det tvärtom, gömslena är i drift under de ljusa månaderna, från våren till tidig höst, när björnarna rör sig och nätterna är ljusa nog.",
       chooseTitle: 'Att välja djurupplevelse',
       choosing: 'Bestäm först om du vill köra själv eller åka med. På safarier där du kör själv står du på medarna med ett eget spann, oftast två som byter av varandra; passagerarturer och gårdsbesök passar små barn och alla som hellre vill ha tid med hundarna än mil i benen. Renslädar är långsamma till sin natur, och det är hela poängen.',

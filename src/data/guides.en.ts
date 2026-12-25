@@ -103,7 +103,7 @@ const guides: Guides = {
     },
     animals: {
       coversTitle: 'Meeting the animals of the Arctic',
-      covers: 'This covers husky sledding and kennel visits, reindeer farms and sleigh rides, wild brown-bear watching from hides in the forests east of Kuusamo, and Ranua Wildlife Park, where polar bears live in the northernmost zoo in the world. Sámi reindeer herding visits at Inari and Samiland at Levi sit at the edge of this category and the culture one.',
+      covers: 'This covers husky sledding and kennel visits, reindeer farms and sleigh rides, wild brown-bear watching from hides in the forests east of Kuusamo, and Ranua Wildlife Park, home to polar bears and other Arctic animals. Sámi reindeer herding visits at Inari and Samiland at Levi sit at the edge of this category and the culture one.',
       whenToGo: "Sledding needs snow, so husky and reindeer rides run from roughly November to April. Kennels stay open in summer for visits and puppy meets, without the sled. Bear watching is the opposite, hides operate through the light months, from spring to early autumn, when the bears are active and the nights are bright enough to see them.",
       chooseTitle: 'Choosing an animal experience',
       choosing: 'Decide first whether you want to drive or ride. Self-drive husky safaris put you on the runners with a team of your own, usually two people alternating; passenger rides and farm visits suit small children and anyone who wants time with the dogs rather than the trail. Reindeer sleigh rides are slow by nature, which is the point.',

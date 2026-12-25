@@ -69,7 +69,7 @@ const d: LangData = {
     "saariselka": {
       "name": "Saariselkä",
       "tagline": "Puerta de acceso al Parque nacional Urho Kekkonen",
-      "description": "La estación de esquí más septentrional de Finlandia, al borde de una de las mayores áreas salvajes de Europa. Famosa por la observación de auroras, la búsqueda de oro y la legendaria sauna de humo de Kiilopää.",
+      "description": "La estación de esquí más septentrional de Finlandia, junto al parque nacional Urho Kekkonen. Conocida por la observación de auroras, la búsqueda de oro y la sauna de humo de Kiilopää.",
       "access": "Vuelo a Ivalo (30 min en coche)",
       "bestFor": "Buscadores de naturaleza salvaje y cazadores de auroras",
       "why": "Saariselkä está al borde del parque nacional Urho Kekkonen: los senderos marcados y los refugios abiertos empiezan en el propio pueblo. Tan al norte hay auroras de septiembre a abril, y además cosas que no existen más al sur: el bateo de oro de Tankavaara, donde todo lo que encuentre es suyo, y la sauna de humo de Kiilopää con baño en la nieve. Para viajeros que ponen la naturaleza salvaje por delante de los servicios."
@@ -85,7 +85,7 @@ const d: LangData = {
     "ruka": {
       "name": "Ruka y Kuusamo",
       "tagline": "Temporada normalmente de octubre a mayo",
-      "description": "Sede del legendario sendero del oso Karhunkierros, del Parque nacional de Oulanka y de una de las mejores estaciones de esquí de Finlandia. Famosa por la observación de osos, el rafting y una temporada de esquí que suele ir de octubre a mayo. Ruka está en Kuusamo, justo al sur de Laponia, con la misma nieve y el mismo invierno nórdico.",
+      "description": "Sede del sendero Karhunkierros, del Parque nacional de Oulanka y de una estación de esquí con 41 pistas. Famosa por la observación de osos, el rafting y una temporada de esquí que suele ir de octubre a mayo. Ruka está en Kuusamo, justo al sur de Laponia, con la misma nieve y el mismo invierno nórdico.",
       "access": "Vuelo a Kuusamo (30 min en coche)",
       "bestFor": "Senderistas, esquiadores y amantes de la fauna",
       "why": "Ruka es un pueblo de esquí compacto con 41 pistas y 22 remontes en plena zona de actividades al aire libre de Kuusamo. Cerca están el parque nacional de Oulanka, los 81 km del sendero Karhunkierros y rápidos con rafting de primavera a otoño. Gracias a la nieve almacenada, la temporada suele empezar en octubre y se esquía hasta mayo. En verano toman el relevo los observatorios para ver osos pardos y el premiado bike park."

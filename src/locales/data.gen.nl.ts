@@ -69,7 +69,7 @@ const d: LangData = {
     "saariselka": {
       "name": "Saariselkä",
       "tagline": "Toegangspoort tot Nationaal Park Urho Kekkonen",
-      "description": "Het noordelijkste skigebied van Finland, grenzend aan een van de grootste wildernisgebieden van Europa. Beroemd om het noorderlicht, het goudwassen en de legendarische rooksauna van Kiilopää.",
+      "description": "Het noordelijkste skigebied van Finland, aan de rand van nationaal park Urho Kekkonen. Bekend om het noorderlicht, het goudwassen en de rooksauna van Kiilopää.",
       "access": "Vlieg naar Ivalo (30 min met de auto)",
       "bestFor": "Wildernisliefhebbers en noorderlichtjagers",
       "why": "Saariselkä ligt aan de rand van het nationale park Urho Kekkonen: gemarkeerde routes en open wildernishutten beginnen in het dorp zelf. Zo noordelijk zijn de noorderlichtkansen goed van september tot april, en er is wat verder zuidelijk ontbreekt: goudwassen in Tankavaara, waar alles wat u vindt van u is, en de rooksauna van Kiilopää met een rol door de sneeuw erna. Voor reizigers die wildernis boven voorzieningen stellen."
@@ -85,7 +85,7 @@ const d: LangData = {
     "ruka": {
       "name": "Ruka en Kuusamo",
       "tagline": "Seizoen meestal van oktober tot in mei",
-      "description": "Hier vindt u het legendarische Karhunkierros-berenpad, het Nationaal Park Oulanka en een van de beste skigebieden van Finland. Beroemd om berenobservatie, raften en een skiseizoen dat meestal van oktober tot in mei loopt. Ruka ligt in Kuusamo, net ten zuiden van Lapland, met dezelfde sneeuw en dezelfde noordelijke winter.",
+      "description": "Hier vindt u het wandelpad Karhunkierros, het Nationaal Park Oulanka en een skigebied met 41 pistes. Beroemd om berenobservatie, raften en een skiseizoen dat meestal van oktober tot in mei loopt. Ruka ligt in Kuusamo, net ten zuiden van Lapland, met dezelfde sneeuw en dezelfde noordelijke winter.",
       "access": "Vlieg naar Kuusamo (30 min met de auto)",
       "bestFor": "Wandelaars, skiërs en natuurliefhebbers",
       "why": "Ruka is een compact skidorp met 41 pistes en 22 liften midden in de natuur van Kuusamo. Vlakbij liggen nationaal park Oulanka, de 81 km lange Karhunkierros en stroomversnellingen waar van lente tot herfst wordt geraft. Dankzij opgeslagen sneeuw opent het gebied meestal in oktober en wordt er tot in mei geskied. In de zomer zijn de kijkhutten voor bruine beren en het bekroonde bikepark aan de beurt."

@@ -4,7 +4,7 @@ const fr: SectionCopy = {
   fishing: {
     chooser: { kicker: 'Choisissez votre pêche', ice: 'Pêche sur glace', iceSub: 'Gratuite, sans permis. Une tarière, une canne courte et un lac gelé.', rivers: 'Rivières à saumon et ombre', riversSub: 'Permis obligatoire. Tornio ouverte, Teno fermée en 2026.', norway: 'Mer et crabe royal', norwaySub: 'Côté norvégien : pêche en mer libre, crabe royal uniquement avec un guide.' },
     metaTitle: "Pêche en Laponie et en Arctique",
-    metaDescription: "Pêche blanche gratuite, rivières à saumon sous licence comme le Tornio et safaris au crabe royal en Norvège : règles de la saison et permis officiels.",
+    metaDescription: "La pêche blanche est gratuite, les rivières à saumon comme le Tornio exigent un permis et le crabe royal se pêche en Norvège avec un guide. Règles et tarifs.",
     verifyBanner: 'La réglementation change chaque année : vérifiez les conditions officielles du permis avant de pêcher. Chaque chiffre ci-dessous cite et relie sa source.',
     readMore: "Lire la suite",
     hero: {
@@ -402,7 +402,7 @@ const fr: SectionCopy = {
   },
   destinationsIndex: {
     metaTitle: 'Destinations Laponie & Kuusamo',
-    metaDescription: 'Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio et Tornio. Dix destinations en Laponie et à Kuusamo.',
+    metaDescription: 'Excursions et activités par destination. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio et Tornio. Choisissez la vôtre.',
     kicker: 'Où aller', h1: 'Destinations',
     lead: 'Dix destinations en Laponie et à Kuusamo, juste à côté, chacune avec son caractère et ses propres excursions.',
     activitiesLabel: 'activités', explore: 'Découvrir',
@@ -666,7 +666,7 @@ const fr: SectionCopy = {
       title: "Bear Kuusamo, observation des ours en Finlande aux portes de la Laponie",
     },
     intro: {
-      para1: "Dans les forêts frontalières à l'est de Kuusamo, où la forêt boréale se déroule sans interruption vers la frontière, les ours bruns sortent de la lisière dans le long crépuscule du nord. Bear Kuusamo guide des voyageurs dans ce calme depuis plus de vingt ans. C'est le plus ancien exploitant d'observation des ours de la région de Ruka–Kuusamo, et le plus septentrional du pays.",
+      para1: "Dans les forêts frontalières à l'est de Kuusamo, où la forêt boréale se déroule sans interruption vers la frontière, les ours bruns sortent de la lisière dans le long crépuscule du nord. Bear Kuusamo guide des voyageurs dans ce calme depuis plus de vingt ans. D'après l'entreprise, c'est le plus ancien exploitant d'observation des ours de la région de Ruka–Kuusamo, et le plus septentrional du pays.",
       para2Pre: "C'est de la vraie ",
       para2Post: ", pas un zoo ni un spectacle. Les affûts se dressent dans une bande de forêt protégée qui jouxte le parc national de Paanajärvi, juste de l'autre côté de la frontière russe. Le fondateur Pekka Veteläinen et ses guides travaillent avec Metsähallitus et des chercheurs, et cachent la nourriture à des endroits changeants pour que les ours cherchent et se nourrissent comme ils le feraient naturellement. Les ours restent sauvages et non habitués ; vous obtenez simplement un siège calme et bien placé pour les observer.",
     },

@@ -4,7 +4,7 @@ const es: SectionCopy = {
   fishing: {
     chooser: { kicker: 'Elige tu modalidad', ice: 'Pesca en hielo', iceSub: 'Gratis y sin permiso. Un taladro, una caña corta y un lago helado.', rivers: 'Ríos de salmón y tímalo', riversSub: 'Se necesita permiso. Tornio abierto, Teno cerrado en 2026.', norway: 'Mar y cangrejo real', norwaySub: 'En Noruega: la pesca en el mar es libre; el cangrejo real, solo con guía.' },
     metaTitle: 'Pesca en Laponia y el océano Ártico',
-    metaDescription: "Pesca en hielo gratuita, ríos de salmón con licencia como el Tornio y safaris de cangrejo real en Noruega: normas y tasas de la temporada y enlaces de permisos.",
+    metaDescription: "La pesca en hielo es gratuita, los ríos salmoneros como el Tornio exigen permiso y el cangrejo real se pesca en Noruega con guía. Normas, tasas y enlaces.",
     verifyBanner: 'Las normas cambian cada año: consulte las condiciones oficiales del permiso antes de pescar. Cada cifra de abajo cita y enlaza su fuente.',
     readMore: "Leer más",
     hero: {
@@ -448,7 +448,7 @@ const es: SectionCopy = {
   },
   destinationsIndex: {
     metaTitle: 'Destinos de Laponia y Kuusamo',
-    metaDescription: 'Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio y Tornio. Diez destinos de la Laponia finlandesa y de Kuusamo.',
+    metaDescription: 'Excursiones y actividades por destino. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio y Tornio. Elija adónde viaja.',
     kicker: 'Dónde ir',
     h1: 'Destinos',
     lead: 'Diez destinos en Laponia y la vecina Kuusamo, cada uno con su propio carácter y sus propias excursiones.',
@@ -727,7 +727,7 @@ const es: SectionCopy = {
       title: "Bear Kuusamo, observación de osos en Finlandia al borde de Laponia",
     },
     intro: {
-      para1: "En los bosques fronterizos al este de Kuusamo, donde el bosque boreal se extiende sin cortes hacia la frontera, los osos pardos salen del límite del arbolado en el largo crepúsculo del norte. Bear Kuusamo lleva más de veinte años guiando a viajeros hacia esa quietud. Es la operación de observación de osos más antigua de la región de Ruka–Kuusamo y la más septentrional del país.",
+      para1: "En los bosques fronterizos al este de Kuusamo, donde el bosque boreal se extiende sin cortes hacia la frontera, los osos pardos salen del límite del arbolado en el largo crepúsculo del norte. Bear Kuusamo lleva más de veinte años guiando a viajeros hacia esa quietud. Según la propia empresa, es la operación de observación de osos más antigua de la región de Ruka–Kuusamo y la más septentrional del país.",
       para2Pre: "Esto es auténtica ",
       para2Post: ", no un zoológico ni un espectáculo. Los escondites se encuentran en una franja protegida de bosque que linda con el Parque Nacional de Paanajärvi, justo al otro lado de la frontera rusa. El fundador Pekka Veteläinen y sus guías trabajan con Metsähallitus y con investigadores, y esconden la comida en lugares cambiantes para que los osos busquen y se alimenten como lo harían de forma natural. Los osos siguen siendo salvajes y no se habitúan; usted solo consigue un asiento tranquilo y bien situado para observarlos.",
     },

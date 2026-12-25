@@ -208,7 +208,7 @@ const sv: SectionCopy = {
   },
   destinationsIndex: {
     metaTitle: 'Resmål i Lappland och Kuusamo',
-    metaDescription: 'Rovaniemi, Levi, Ylläs, Saariselkä, Enare, Ruka, Pyhä-Luosto, Kemijärvi, Posio och Torneå. Tio resmål i finska Lappland och Kuusamo.',
+    metaDescription: 'Turer och aktiviteter ort för ort. Rovaniemi, Levi, Ylläs, Saariselkä, Enare, Ruka, Pyhä-Luosto, Kemijärvi, Posio och Torneå. Välj vart du ska resa.',
     kicker: 'Vart du ska åka',
     h1: 'Resmål',
     lead: 'Tio resmål i Lappland och grannstaden Kuusamo, vart och ett med sin egen karaktär och sina egna turer.',
@@ -478,7 +478,7 @@ const sv: SectionCopy = {
   fishing: {
     chooser: { kicker: 'Välj ditt sätt', ice: 'Pimpelfiske', iceSub: 'Gratis, inget tillstånd. Isborr, kort spö och en frusen sjö.', rivers: 'Lax- och harrälvar', riversSub: 'Tillstånd krävs. Torne älv öppen, Tana stängd 2026.', norway: 'Hav och kungskrabba', norwaySub: 'På norska sidan: havsfiske är fritt, kungskrabba bara med guide.' },
     metaTitle: 'Fiske i Lappland och Norra ishavet',
-    metaDescription: 'Gratis pilkfiske, licensbelagda laxälvar som Torneälven och norska kungskrabbsafarier, med säsongens regler, avgifter och officiella tillståndslänkar.',
+    metaDescription: 'Pimpelfiske är gratis, laxälvar som Torneälven kräver tillstånd och kungskrabba fångas i Norge med guide. Regler, avgifter och officiella tillståndslänkar.',
     verifyBanner: 'Reglerna ändras varje år. Kontrollera de officiella tillståndsvillkoren innan du fiskar. Varje uppgift nedan namnger och länkar till sin källa.',
     readMore: "Läs mer",
     hero: {
@@ -728,7 +728,7 @@ const sv: SectionCopy = {
       title: "Bear Kuusamo, björnskådning i Finland vid kanten av Lappland",
     },
     intro: {
-      para1: "I gränsskogarna öster om Kuusamo, där den boreala skogen löper obruten mot gränsen, kliver brunbjörnar ut ur trädlinjen i den långa nordliga skymningen. Bear Kuusamo har guidat resenärer in i den stillheten i mer än tjugo år. Det är den äldsta björnskådningsverksamheten i Ruka–Kuusamo-regionen och den nordligaste i landet.",
+      para1: "I gränsskogarna öster om Kuusamo, där den boreala skogen löper obruten mot gränsen, kliver brunbjörnar ut ur trädlinjen i den långa nordliga skymningen. Bear Kuusamo har guidat resenärer in i den stillheten i mer än tjugo år. Enligt företaget självt är det den äldsta björnskådningsverksamheten i Ruka–Kuusamo-regionen och den nordligaste i landet.",
       para2Pre: "Det här är riktig ",
       para2Post: ", ingen djurpark och ingen show. Gömslena ligger i ett skyddat skogsparti som gränsar till Paanajärvi nationalpark, alldeles på andra sidan den ryska gränsen. Grundaren Pekka Veteläinen och hans guider samarbetar med Metsähallitus och forskare och gömmer maten på växlande platser, så att björnarna letar och födosöker som de naturligt skulle göra. Björnarna förblir vilda och ovana vid människor; du får helt enkelt en lugn, välplacerad plats att se dem från.",
     },

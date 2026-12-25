@@ -4,7 +4,7 @@ const nl: SectionCopy = {
   fishing: {
     chooser: { kicker: 'Kies uw manier', ice: 'IJsvissen', iceSub: 'Gratis, geen vergunning. Een boor, een korte hengel en een bevroren meer.', rivers: 'Zalm- en vlagzalmrivieren', riversSub: 'Vergunning nodig. Tornio open, Teno gesloten in 2026.', norway: 'Zee en koningskrab', norwaySub: 'In Noorwegen: zeevissen is vrij, koningskrab alleen met gids.' },
     metaTitle: "IJsvissen en zalmvissen in Fins Lapland",
-    metaDescription: "Gratis ijsvissen, vergunningsplichtige zalmrivieren zoals de Tornio en Noorse koningskrab-safari's, met de regels, tarieven en vergunningslinks van dit seizoen.",
+    metaDescription: "IJsvissen is gratis, voor zalmrivieren zoals de Tornio is een vergunning nodig en koningskrab vangt u in Noorwegen met gids. Regels, tarieven en links.",
     verifyBanner: "De regels veranderen elk jaar. Controleer de officiële vergunningsvoorwaarden voordat u gaat vissen. Elk cijfer hieronder noemt en linkt naar zijn bron.",
     readMore: "Lees verder",
     hero: {
@@ -402,7 +402,7 @@ const nl: SectionCopy = {
   },
   destinationsIndex: {
     metaTitle: 'Bestemmingen in Lapland & Kuusamo',
-    metaDescription: 'Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio en Tornio. Tien bestemmingen in Lapland en Kuusamo.',
+    metaDescription: 'Tours en activiteiten per bestemming. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio en Tornio. Kies waar u naartoe gaat.',
     kicker: 'Waarheen', h1: 'Bestemmingen',
     lead: 'Tien bestemmingen in Lapland en het naburige Kuusamo, elk met een eigen karakter en eigen tours.',
     activitiesLabel: 'activiteiten', explore: 'Ontdek',
@@ -666,7 +666,7 @@ const nl: SectionCopy = {
       title: "Bear Kuusamo, ethisch beren kijken in Finland aan de rand van Lapland",
     },
     intro: {
-      para1: "In de grensbossen ten oosten van Kuusamo, waar het boreale bos ononderbroken naar de grens loopt, stappen bruine beren in de lange noordelijke schemering uit de bosrand. Bear Kuusamo begeleidt reizigers al meer dan twintig jaar naar die stilte. Het is het oudste berenkijkbedrijf in de regio Ruka–Kuusamo en het noordelijkste van het land.",
+      para1: "In de grensbossen ten oosten van Kuusamo, waar het boreale bos ononderbroken naar de grens loopt, stappen bruine beren in de lange noordelijke schemering uit de bosrand. Bear Kuusamo begeleidt reizigers al meer dan twintig jaar naar die stilte. Naar eigen zeggen is het het oudste berenkijkbedrijf in de regio Ruka–Kuusamo en het noordelijkste van het land.",
       para2Pre: "Dit is echt ",
       para2Post: ", geen dierentuin en geen show. De hutten staan in een beschermd stuk bos dat grenst aan Nationaal Park Paanajärvi, net over de Russische grens. Oprichter Pekka Veteläinen en zijn gidsen werken samen met Metsähallitus en onderzoekers en verstoppen het voer op steeds wisselende plekken, zodat de beren op hun natuurlijke manier zoeken en foerageren. De beren blijven wild en raken niet gewend aan mensen; u krijgt gewoon een rustige, goed geplaatste plek om ze te bekijken.",
     },

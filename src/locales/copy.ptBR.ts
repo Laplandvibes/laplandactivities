@@ -4,7 +4,7 @@ const ptBR: SectionCopy = {
   fishing: {
     chooser: { kicker: 'Escolha o seu jeito', ice: 'Pesca no gelo', iceSub: 'Grátis e sem licença. Uma broca, uma vara curta e um lago congelado.', rivers: 'Rios de salmão e tímalo', riversSub: 'Licença necessária. Tornio aberto, Teno fechado em 2026.', norway: 'Mar e caranguejo-real', norwaySub: 'Do lado norueguês: pesca no mar é livre; caranguejo-real só com guia.' },
     metaTitle: "Pesca na Lapônia e no Oceano Ártico",
-    metaDescription: "Pesca no gelo gratuita, rios de salmão licenciados como o Tornio e safáris de caranguejo-real na Noruega: regras, taxas e licenças da temporada antes de pescar.",
+    metaDescription: "A pesca no gelo é gratuita, rios de salmão como o Tornio exigem licença e o caranguejo-real se pesca na Noruega com guia. Regras, taxas e links oficiais.",
     verifyBanner: "As regras mudam todo ano. Confira os termos oficiais da licença antes de pescar. Cada número abaixo cita e faz link para sua fonte.",
     readMore: "Ler mais",
     hero: {
@@ -448,7 +448,7 @@ const ptBR: SectionCopy = {
   },
   destinationsIndex: {
     metaTitle: 'Destinos da Lapônia e Kuusamo',
-    metaDescription: 'Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio e Tornio. Dez destinos na Lapônia e em Kuusamo.',
+    metaDescription: 'Passeios e atividades por destino. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio e Tornio. Escolha para onde vai.',
     kicker: 'Para onde ir',
     h1: 'Destinos',
     lead: 'Dez destinos na Lapônia e na vizinha Kuusamo, cada um com seu próprio caráter e seus próprios passeios.',
@@ -727,7 +727,7 @@ const ptBR: SectionCopy = {
       title: "Bear Kuusamo, observação de ursos na Finlândia na borda da Lapônia",
     },
     intro: {
-      para1: "Nas florestas de fronteira a leste de Kuusamo, onde a floresta boreal segue ininterrupta rumo à fronteira, os ursos-pardos saem da linha das árvores no longo crepúsculo do norte. A Bear Kuusamo guia viajantes para essa quietude há mais de vinte anos. É a operação de observação de ursos mais antiga da região de Ruka–Kuusamo e a mais setentrional do país.",
+      para1: "Nas florestas de fronteira a leste de Kuusamo, onde a floresta boreal segue ininterrupta rumo à fronteira, os ursos-pardos saem da linha das árvores no longo crepúsculo do norte. A Bear Kuusamo guia viajantes para essa quietude há mais de vinte anos. Segundo a própria empresa, é a operação de observação de ursos mais antiga da região de Ruka–Kuusamo e a mais setentrional do país.",
       para2Pre: "Isto é ",
       para2Post: " de verdade, não um zoológico nem um show. Os esconderijos ficam num trecho protegido de floresta que faz fronteira com o Parque Nacional de Paanajärvi, logo do outro lado da fronteira russa. O fundador Pekka Veteläinen e seus guias trabalham com a Metsähallitus e com pesquisadores, e escondem a comida em pontos que mudam, para que os ursos procurem e se alimentem como fariam naturalmente. Os ursos continuam selvagens e não se habituam; você apenas ganha um lugar tranquilo e bem posicionado para observá-los.",
     },

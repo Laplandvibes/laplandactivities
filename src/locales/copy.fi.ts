@@ -4,7 +4,7 @@ const fi: SectionCopy = {
   fishing: {
     chooser: { kicker: 'Valitse tapasi', ice: 'Pilkkiminen', iceSub: 'Ilmaista, ei lupaa. Kaira, lyhyt vapa ja jäätynyt järvi.', rivers: 'Lohi- ja harjusjoet', riversSub: 'Lupa tarvitaan. Tornionjoki auki, Teno kiinni 2026.', norway: 'Meri ja kuningasrapu', norwaySub: 'Norjan puolella: merikalastus on vapaata, rapu vain oppaan kanssa.' },
     metaTitle: 'Kalastus Lapissa ja Jäämerellä',
-    metaDescription: 'Ilmainen pilkkiminen, luvanvaraiset lohijoet kuten Tornionjoki ja Norjan kuningasrapusafarit: kauden säännöt, maksut ja viralliset lupalinkit.',
+    metaDescription: 'Pilkkiminen on ilmaista, lohijokiin kuten Tornionjokeen tarvitset luvan ja kuningasrapua pyydetään Norjassa oppaan kanssa. Säännöt, maksut ja lupalinkit.',
     verifyBanner: 'Säännöt muuttuvat vuosittain. Tarkista virallisen luvan ehdot ennen kalastusta. Jokainen alla oleva luku nimeää ja linkittää lähteensä.',
     readMore: "Lue lisää",
     hero: {
@@ -453,7 +453,7 @@ const fi: SectionCopy = {
   },
   destinationsIndex: {
     metaTitle: 'Lapin ja Kuusamon matkakohteet',
-    metaDescription: 'Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio ja Tornio. Kymmenen matkakohdetta Suomen Lapissa ja Kuusamossa.',
+    metaDescription: 'Retket ja aktiviteetit kohteittain. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio ja Tornio. Valitse, mihin matkustat.',
     kicker: 'Minne mennä',
     h1: 'Matkakohteet',
     lead: 'Kymmenen matkakohdetta Lapissa ja Kuusamossa. Jokaisella on oma luonteensa ja omat retkensä.',
@@ -748,7 +748,7 @@ const fi: SectionCopy = {
       title: "Bear Kuusamo, karhunkatselua Suomessa aivan Lapin rajalla",
     },
     intro: {
-      para1: "Kuusamon itäpuolisissa rajametsissä, missä havumetsä jatkuu katkeamattomana kohti rajaa, ruskeakarhut astuvat esiin puurajalta pohjoisen pitkässä hämärässä. Bear Kuusamo on opastanut matkaajia tähän hiljaisuuteen yli kahdenkymmenen vuoden ajan. Se on Ruka–Kuusamon alueen vanhin karhunkatselutoimija ja koko maan pohjoisin.",
+      para1: "Kuusamon itäpuolisissa rajametsissä, missä havumetsä jatkuu katkeamattomana kohti rajaa, ruskeakarhut astuvat esiin puurajalta pohjoisen pitkässä hämärässä. Bear Kuusamo on opastanut matkaajia tähän hiljaisuuteen yli kahdenkymmenen vuoden ajan. Yritys kertoo olevansa Ruka–Kuusamon alueen vanhin karhunkatselupaikka ja koko maan pohjoisin.",
       para2Pre: "Tämä on aitoa ",
       para2Post: ", ei eläintarha eikä esitys. Kojut sijaitsevat suojellulla metsäalueella, joka rajautuu Paanajärven kansallispuistoon aivan Venäjän rajan takana. Perustaja Pekka Veteläinen ja hänen oppaansa tekevät yhteistyötä Metsähallituksen ja tutkijoiden kanssa ja kätkevät ruoan vaihtuviin paikkoihin, jotta karhut etsivät ravintonsa luontaiseen tapaan. Karhut pysyvät villeinä eivätkä kesynny; sinä saat vain rauhallisen, hyvin sijoitetun paikan katsella niitä.",
     },

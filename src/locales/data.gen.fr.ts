@@ -69,7 +69,7 @@ const d: LangData = {
     "saariselka": {
       "name": "Saariselkä",
       "tagline": "Porte d'entrée du parc national d'Urho Kekkonen",
-      "description": "La station de ski la plus au nord de Finlande, à la lisière d'une des plus vastes zones sauvages d'Europe. Réputée pour l'observation des aurores, l'orpaillage et le mythique sauna à fumée de Kiilopää.",
+      "description": "La station de ski la plus au nord de Finlande, au bord du parc national Urho Kekkonen. Connue pour l'observation des aurores, l'orpaillage et le sauna à fumée de Kiilopää.",
       "access": "Vol vers Ivalo (30 min en voiture)",
       "bestFor": "Chercheurs de nature sauvage et aurores",
       "why": "Saariselkä est posée en lisière du parc national d’Urho Kekkonen : sentiers balisés et refuges ouverts commencent au village même. À cette latitude, les aurores se montrent de septembre à avril, et s’y ajoutent des choses introuvables plus au sud : l’orpaillage de Tankavaara, où chaque paillette trouvée vous appartient, et le sauna à fumée de Kiilopää suivi d’une roulade dans la neige. Pour les voyageurs qui placent la nature sauvage avant les services."
@@ -85,7 +85,7 @@ const d: LangData = {
     "ruka": {
       "name": "Ruka et Kuusamo",
       "tagline": "Saison en général d’octobre à mai",
-      "description": "Le sentier mythique du Karhunkierros, le parc national d'Oulanka et l'une des meilleures stations de ski de Finlande. Connue pour l'observation des ours, le rafting et une saison de ski qui dure en général d’octobre à mai. Ruka se trouve à Kuusamo, juste au sud de la Laponie, avec la même neige et le même hiver nordique.",
+      "description": "Le sentier du Karhunkierros, le parc national d'Oulanka et une station de ski de 41 pistes. Connue pour l'observation des ours, le rafting et une saison de ski qui dure en général d’octobre à mai. Ruka se trouve à Kuusamo, juste au sud de la Laponie, avec la même neige et le même hiver nordique.",
       "access": "Vol vers Kuusamo (30 min en voiture)",
       "bestFor": "Randonneurs, skieurs et passionnés de faune",
       "why": "Ruka est un village-station compact, 41 pistes et 22 remontées, au cœur du terrain de jeu de Kuusamo. Tout près se trouvent le parc national d’Oulanka, le sentier Karhunkierros de 81 km et des rapides où l’on pratique le rafting du printemps à l’automne. Grâce à la neige stockée, la station ouvre en général en octobre et reste skiable jusqu’en mai. L’été, place aux affûts d’observation des ours bruns et au bike park primé."

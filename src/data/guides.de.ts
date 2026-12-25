@@ -100,7 +100,7 @@ const guides: Guides = {
     },
     animals: {
       coversTitle: 'Den Tieren der Arktis begegnen',
-      covers: 'Dazu gehören Huskyschlitten und Zwingerbesuche, Rentierfarmen und Schlittenfahrten, die Beobachtung wilder Braunbären aus Verstecken in den Wäldern östlich von Kuusamo und der Tierpark Ranua, in dem Eisbären im nördlichsten Zoo der Welt leben. Die samischen Rentierhalterbesuche in Inari und Samiland in Levi liegen an der Grenze zur Kulturkategorie.',
+      covers: 'Dazu gehören Huskyschlitten und Zwingerbesuche, Rentierfarmen und Schlittenfahrten, die Beobachtung wilder Braunbären aus Verstecken in den Wäldern östlich von Kuusamo und der Tierpark Ranua, in dem Eisbären und andere arktische Tiere leben. Die samischen Rentierhalterbesuche in Inari und Samiland in Levi liegen an der Grenze zur Kulturkategorie.',
       whenToGo: "Schlittenfahrten brauchen Schnee, Husky- und Rentiertouren laufen also etwa von November bis April. Die Zwinger bleiben im Sommer für Besuche und Welpentreffen geöffnet, nur ohne Schlitten. Bei den Bären ist es umgekehrt. Die Verstecke arbeiten in den hellen Monaten, vom Frühjahr bis in den Frühherbst, wenn die Bären aktiv und die Nächte hell genug sind.",
       chooseTitle: 'Die passende Tierbegegnung wählen',
       choosing: 'Entscheiden Sie zuerst, ob Sie fahren oder mitfahren wollen. Bei Selbstfahrersafaris stehen Sie mit eigenem Gespann auf den Kufen, meist zu zweit im Wechsel; Mitfahrten und Farmbesuche passen für kleine Kinder und alle, denen Zeit mit den Hunden wichtiger ist als die Strecke. Rentierschlitten sind von Natur aus langsam, und genau das ist der Punkt.',

@@ -69,7 +69,7 @@ const d: LangData = {
     "saariselka": {
       "name": "Saariselkä",
       "tagline": "Porta d'accesso al Parco nazionale Urho Kekkonen",
-      "description": "La stazione sciistica più a nord della Finlandia, ai margini di una delle aree selvagge più grandi d'Europa. Famosa per l'osservazione dell'aurora, la ricerca dell'oro e la leggendaria sauna a fumo di Kiilopää.",
+      "description": "La stazione sciistica più a nord della Finlandia, accanto al parco nazionale Urho Kekkonen. Conosciuta per l'osservazione dell'aurora, la ricerca dell'oro e la sauna a fumo di Kiilopää.",
       "access": "Volo a Ivalo (30 min in auto)",
       "bestFor": "Cercatori di natura selvaggia e cacciatori di aurore",
       "why": "Saariselkä sta sul bordo del parco nazionale Urho Kekkonen: sentieri segnati e rifugi aperti partono dal paese stesso. Così a nord le aurore si vedono da settembre ad aprile, e in più ci sono cose introvabili più a sud: la ricerca dell’oro a Tankavaara, dove ogni pagliuzza trovata è Sua, e la sauna a fumo di Kiilopää seguita da un tuffo nella neve. Il posto giusto per chi mette la natura selvaggia prima dei servizi."
@@ -85,7 +85,7 @@ const d: LangData = {
     "ruka": {
       "name": "Ruka e Kuusamo",
       "tagline": "Stagione di solito da ottobre a maggio",
-      "description": "Sede del leggendario sentiero dell'orso Karhunkierros, del Parco nazionale di Oulanka e di una delle migliori stazioni sciistiche della Finlandia. Famosa per l'osservazione degli orsi, il rafting e una stagione sciistica che di solito va da ottobre a maggio. Ruka si trova a Kuusamo, appena a sud della Lapponia, con la stessa neve e lo stesso inverno nordico.",
+      "description": "Sede del sentiero Karhunkierros, del Parco nazionale di Oulanka e di una stazione sciistica con 41 piste. Famosa per l'osservazione degli orsi, il rafting e una stagione sciistica che di solito va da ottobre a maggio. Ruka si trova a Kuusamo, appena a sud della Lapponia, con la stessa neve e lo stesso inverno nordico.",
       "access": "Volo a Kuusamo (30 min in auto)",
       "bestFor": "Escursionisti, sciatori e amanti della fauna",
       "why": "Ruka è un paese-stazione compatto con 41 piste e 22 impianti nel cuore del territorio outdoor di Kuusamo. Vicino ci sono il parco nazionale di Oulanka, gli 81 km del sentiero Karhunkierros e rapide dove si fa rafting da primavera ad autunno. Grazie alla neve conservata la stagione comincia di solito a ottobre e si scia fino a maggio. D’estate tocca ai capanni per osservare gli orsi bruni e al premiato bike park."

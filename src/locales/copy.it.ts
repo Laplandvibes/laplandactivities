@@ -4,7 +4,7 @@ const it: SectionCopy = {
   fishing: {
     chooser: { kicker: 'Scegli il tuo modo', ice: 'Pesca sul ghiaccio', iceSub: 'Gratis e senza permesso. Una trivella, una canna corta e un lago ghiacciato.', rivers: 'Fiumi di salmone e temolo', riversSub: 'Serve il permesso. Tornio aperto, Teno chiuso nel 2026.', norway: 'Mare e granchio reale', norwaySub: 'In Norvegia: pesca in mare libera, granchio reale solo con guida.' },
     metaTitle: 'Pesca in Lapponia e nell\'oceano Artico',
-    metaDescription: "Pesca sul ghiaccio gratuita, fiumi da salmone su licenza come il Tornio e safari al granchio reale in Norvegia: regole, tariffe e permessi della stagione.",
+    metaDescription: "La pesca sul ghiaccio è gratuita, i fiumi da salmone come il Tornio richiedono un permesso e il granchio reale si pesca in Norvegia con guida. Regole e costi.",
     verifyBanner: 'Le regole cambiano ogni anno: verifichi le condizioni ufficiali del permesso prima di pescare. Ogni cifra qui sotto cita e collega la propria fonte.',
     readMore: "Continua a leggere",
     hero: {
@@ -402,7 +402,7 @@ const it: SectionCopy = {
   },
   destinationsIndex: {
     metaTitle: 'Destinazioni di Lapponia e Kuusamo',
-    metaDescription: 'Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio e Tornio. Dieci destinazioni tra la Lapponia finlandese e Kuusamo.',
+    metaDescription: 'Escursioni e attività per destinazione. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio e Tornio. Scelga dove andare.',
     kicker: 'Dove andare', h1: 'Destinazioni',
     lead: 'Dieci destinazioni tra la Lapponia e la vicina Kuusamo, ciascuna con il proprio carattere e i propri tour.',
     activitiesLabel: 'attività', explore: 'Scopri',
@@ -666,7 +666,7 @@ const it: SectionCopy = {
       title: "Bear Kuusamo, osservazione degli orsi in Finlandia ai margini della Lapponia",
     },
     intro: {
-      para1: "Nelle foreste di confine a est di Kuusamo, dove la foresta boreale prosegue ininterrotta verso il confine, gli orsi bruni escono dal limitare del bosco nel lungo crepuscolo del nord. Bear Kuusamo guida i viaggiatori in quella quiete da più di vent'anni. È il più antico operatore di osservazione degli orsi della regione di Ruka–Kuusamo e il più settentrionale del Paese.",
+      para1: "Nelle foreste di confine a est di Kuusamo, dove la foresta boreale prosegue ininterrotta verso il confine, gli orsi bruni escono dal limitare del bosco nel lungo crepuscolo del nord. Bear Kuusamo guida i viaggiatori in quella quiete da più di vent'anni. Secondo l'azienda stessa, è il più antico operatore di osservazione degli orsi della regione di Ruka–Kuusamo e il più settentrionale del Paese.",
       para2Pre: "Questa è vera ",
       para2Post: ", non uno zoo né uno spettacolo. I capanni sorgono in un tratto di foresta protetta che confina con il Parco nazionale di Paanajärvi, appena oltre il confine russo. Il fondatore Pekka Veteläinen e le sue guide collaborano con Metsähallitus e con i ricercatori e nascondono il cibo in punti sempre diversi, così che gli orsi cerchino e si nutrano come farebbero in natura. Gli orsi restano selvatici e non si abituano all'uomo; Lei ottiene semplicemente un posto tranquillo e ben collocato per osservarli.",
     },

@@ -100,7 +100,7 @@ const guides: Guides = {
     },
     animals: {
       coversTitle: 'De dieren van het Noordpoolgebied ontmoeten',
-      covers: 'Hieronder vallen huskysleeën en kennelbezoeken, rendierboerderijen en slederitten, het spotten van wilde bruine beren vanuit hutten in de bossen ten oosten van Kuusamo, en dierenpark Ranua, waar ijsberen leven in de noordelijkste dierentuin ter wereld. De bezoeken aan Samische rendierhouders in Inari en Samiland in Levi liggen op de grens met de categorie cultuur.',
+      covers: 'Hieronder vallen huskysleeën en kennelbezoeken, rendierboerderijen en slederitten, het spotten van wilde bruine beren vanuit hutten in de bossen ten oosten van Kuusamo, en dierenpark Ranua, waar ijsberen en andere arctische dieren leven. De bezoeken aan Samische rendierhouders in Inari en Samiland in Levi liggen op de grens met de categorie cultuur.',
       whenToGo: "Sleeën vraagt sneeuw, dus husky- en rendiertochten lopen ruwweg van november tot april. De kennels blijven in de zomer open voor bezoek en puppy-ontmoetingen, alleen zonder slee. Bij beren is het omgekeerd, de hutten draaien in de lichte maanden, van het voorjaar tot de vroege herfst, wanneer de beren actief zijn en de nachten licht genoeg.",
       chooseTitle: 'De juiste dierenbeleving kiezen',
       choosing: 'Bepaal eerst of u wilt mennen of meerijden. Bij safari\'s die u zelf ment staat u op de sleeplank met een eigen span, meestal met twee personen om beurten; meerijden en boerderijbezoeken passen bij jonge kinderen en bij iedereen die liever tijd met de honden heeft dan kilometers maakt. Een rendierslee is van nature traag, en dat is precies de bedoeling.',

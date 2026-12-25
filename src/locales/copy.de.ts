@@ -4,7 +4,7 @@ const de: SectionCopy = {
   fishing: {
     chooser: { kicker: 'Wählen Sie Ihre Art', ice: 'Eisangeln', iceSub: 'Kostenlos, ohne Schein. Eisbohrer, kurze Rute, zugefrorener See.', rivers: 'Lachs- und Äschenflüsse', riversSub: 'Schein nötig. Tornio offen, Teno 2026 geschlossen.', norway: 'Meer und Königskrabbe', norwaySub: 'Drüben in Norwegen: Meeresangeln frei, Königskrabbe nur mit Guide.' },
     metaTitle: 'Angeln in Lappland & im Nordmeer',
-    metaDescription: 'Kostenloses Eisangeln, lizenzierte Lachsflüsse wie der Tornio und Königskrabben-Safaris: die Regeln, Gebühren und offiziellen Genehmigungslinks der Saison.',
+    metaDescription: 'Eisangeln ist kostenlos, Lachsflüsse wie der Tornio brauchen eine Genehmigung, Königskrabben fängt man in Norwegen mit Guide. Regeln, Gebühren und Links.',
     verifyBanner: 'Die Vorschriften ändern sich jedes Jahr. Prüfen Sie die offiziellen Genehmigungsbedingungen vor dem Angeln. Jede Zahl unten nennt und verlinkt ihre Quelle.',
     readMore: "Weiterlesen",
     hero: {
@@ -448,7 +448,7 @@ const de: SectionCopy = {
   },
   destinationsIndex: {
     metaTitle: 'Reiseziele in Lappland & Kuusamo',
-    metaDescription: 'Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio und Tornio. Zehn Reiseziele in Lappland und Kuusamo.',
+    metaDescription: 'Touren und Aktivitäten nach Ort. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio und Tornio. Wählen Sie Ihr Reiseziel.',
     kicker: 'Wohin reisen',
     h1: 'Reiseziele',
     lead: 'Zehn Reiseziele in Lappland und im benachbarten Kuusamo, jedes mit eigenem Charakter und eigenen Touren.',
@@ -727,7 +727,7 @@ const de: SectionCopy = {
       title: "Bear Kuusamo, Bärenbeobachtung in Finnland am Rand Lapplands",
     },
     intro: {
-      para1: "In den Grenzwäldern östlich von Kuusamo, wo der boreale Wald ununterbrochen zur Grenze hin verläuft, treten Braunbären in der langen nördlichen Dämmerung aus dem Waldrand hervor. Bear Kuusamo führt Reisende seit mehr als zwanzig Jahren in diese Stille. Es ist der älteste Bärenbeobachtungsbetrieb in der Region Ruka–Kuusamo und der nördlichste des Landes.",
+      para1: "In den Grenzwäldern östlich von Kuusamo, wo der boreale Wald ununterbrochen zur Grenze hin verläuft, treten Braunbären in der langen nördlichen Dämmerung aus dem Waldrand hervor. Bear Kuusamo führt Reisende seit mehr als zwanzig Jahren in diese Stille. Nach eigenen Angaben ist es der älteste Bärenbeobachtungsbetrieb in der Region Ruka–Kuusamo und der nördlichste des Landes.",
       para2Pre: "Das ist echte ",
       para2Post: ", kein Zoo und keine Show. Die Verstecke stehen in einem geschützten Waldstück, das jenseits der russischen Grenze an den Paanajärvi-Nationalpark grenzt. Gründer Pekka Veteläinen und seine Guides arbeiten mit Metsähallitus und Forschenden zusammen und verstecken das Futter an wechselnden Stellen, damit die Bären auf natürliche Weise suchen und fressen. Die Bären bleiben wild und ungewöhnt an Menschen; Sie bekommen einfach einen ruhigen, gut platzierten Platz, um sie zu beobachten.",
     },
