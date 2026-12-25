@@ -3,6 +3,7 @@
  * Pelkkiä funktioita, joten sama testi (scripts/kauppa.test.mjs) lukee tiedoston sellaisenaan. Valinnat ovat osoitteessa
  * (?kind=husky&place=levi&month=2&time=short&max=150&sort=price), joten takaisin-nappi, linkki ja kirjanmerkki säilyttävät ne.
  */
+import { GYG_TARKISTETTU } from '../shared/tanaan/gygHinnat.ts';
 import { KAUPPA_LAJIT, KAUPPA_PAIKAT, type KauppaLaji, type KauppaPaikka, type KauppaRetki } from '../data/kauppa.ts';
 import type { OwnTrip } from './ownTrips.ts';
 import { samatRetket } from './samaRetki.ts';
@@ -196,4 +197,11 @@ export function tuoteKortti(r: KauppaRetki, hinta: number | null, sija: number):
 export const KATEGORIAN_RETKET: Record<string, Partial<Valinnat>> = {
   adventure: { kind: 'snowmobile' }, animals: { kind: 'husky' }, 'northern-lights': { kind: 'aurora' }, 'winter-sports': { kind: 'snowshoe' }, wellness: { kind: 'sauna' },
   culture: { kind: 'culture' }, summer: { month: 7 }, food: { kind: 'food' }, fishing: { kind: 'fishing' },
+};
+
+/** Varaussivulta katsottu hinta näkyy vain näin monta päivää (shared/tanaan/gygHinnat.ts). */
+export const HINTA_VOIMASSA_PV = 8;
+export const hinnatVoimassa = (nyt: number): boolean => {
+  const ika = (nyt - Date.parse(`${GYG_TARKISTETTU}T00:00:00Z`)) / 86_400_000;
+  return ika >= -1 && ika < HINTA_VOIMASSA_PV;
 };

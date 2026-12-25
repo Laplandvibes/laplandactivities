@@ -5,7 +5,7 @@
  * - nimi, paikka, kesto ja kuka (järjestäjä) ovat tuotteen omat, katsottu tuotesivulta 25.12.2026. Tieto, jota ei ole,
  *   puuttuu myös kortista.
  * - kk on kausi kuukausina, jolloin retkeä voi tavallisesti ostaa. Tarkat päivät ovat varauskalenterissa.
- * - hinta on data/kauppaHinnat.ts:ssä päivän kanssa, ja kuva data/kauppaKuvat.ts:ssä.
+ * - hinta on shared/tanaan/gygHinnat.ts:ssä päivän kanssa, ja kuva data/kauppaKuvat.ts:ssä.
  *
  * Tiedostossa ei ole tuonteja, joten testi lukee sen sellaisenaan (scripts/kauppa.test.mjs).
  */

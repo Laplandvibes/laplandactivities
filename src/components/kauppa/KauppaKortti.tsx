@@ -15,7 +15,7 @@ import { kestoTeksti, kestotTeksti } from './apu';
 
 /**
  * Yksi kumppanin retki. Koko kortti on linkki juuri tähän retkeen, ei koskaan listaan. Hinta on aikuisen hinta sillä sivulla,
- * jolle nappi vie, ja se näkyy vain, kun se on katsottu viimeisten kahdeksan päivän aikana (data/kauppaHinnat.ts).
+ * jolle nappi vie, ja se näkyy vain, kun se on katsottu viimeisten kahdeksan päivän aikana (shared/tanaan/gygHinnat.ts).
  * Kun sama retki on eri mittaisina, jokainen kesto on linkki omaan varaukseensa ja kortin nappi vie halvimpaan.
  */
 export default function KauppaKortti({ retki, t, sid, laji, iso }: {

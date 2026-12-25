@@ -10,12 +10,11 @@ const juuri = (p) => new URL(`../${p}`, import.meta.url).href;
 const polku = (p) => fileURLToPath(new URL(`../${p}`, import.meta.url));
 const { KAUPPA_LAJIT, KAUPPA_PAIKAT, KAUPPA_RETKET } = await import(juuri('src/data/kauppa.ts'));
 const { KAUPPA_SUOSIO } = await import(juuri('src/data/kauppaSuosio.ts'));
-const { KATSOTTU, KAUPPAHINNAT, VAIHTELEE, VOIMASSA_PV, hinnatVoimassa } = await import(juuri('src/data/kauppaHinnat.ts'));
 const { KAUPPA_KUVAT } = await import(juuri('src/data/kauppaKuvat.ts'));
 const { TOINEN_KUVA } = await import(juuri('src/data/tanaanKuvat.ts'));
 const { TANAAN_RETKET } = await import(juuri('src/shared/tanaan/retket.ts'));
-const { GYG_AIKUINEN } = await import(juuri('src/shared/tanaan/gygHinnat.ts'));
-const { EI_VALINTOJA, hae, jarjesta, kaudella, kestoluokka, kirjoitaValinnat, lueValinnat, omaKortti, suodata, tuoteKortti, omatKortit } = await import(juuri('src/lib/kauppa.ts'));
+const { GYG_AIKUINEN, GYG_KORTTI, GYG_TARKISTETTU, GYG_VAIHTELEE } = await import(juuri('src/shared/tanaan/gygHinnat.ts'));
+const { EI_VALINTOJA, HINTA_VOIMASSA_PV, hae, hinnatVoimassa, jarjesta, kaudella, kestoluokka, kirjoitaValinnat, lueValinnat, omaKortti, suodata, tuoteKortti, omatKortit } = await import(juuri('src/lib/kauppa.ts'));
 const { nimiIlmanMittaa, samatRetket } = await import(juuri('src/lib/samaRetki.ts'));
 
 const HINNAT = { 462526: 63, 300556: 87, 404948: 35, 654057: 145, 495459: 95, 790865: 179, 195392: 89, 1120706: 135 };
@@ -125,15 +124,14 @@ test('tyhjää listaa ei näytetä, ja sivu tietää, mistä valinnasta luovutti
 
 test('hinta on varaussivulta, jokainen kaupan tuotteesta, ja se vanhenee itsestään', () => {
   const tuotteet = new Set(KAUPPA_RETKET.flatMap((r) => (r.kestot ? r.kestot.map((k) => k.id) : [r.id])));
-  for (const [id, euroa] of Object.entries(KAUPPAHINNAT)) assert.ok(tuotteet.has(id) && Number.isInteger(euroa) && euroa >= 10 && euroa <= 3000, `${id}: ${euroa}`);
-  for (const id of VAIHTELEE) assert.ok(KAUPPAHINNAT[id], id);
-  assert.ok(Object.keys(KAUPPAHINNAT).length >= tuotteet.size * 0.9, 'hinta puuttuu yli kymmenesosasta retkiä');
-  const alku = Date.parse(`${KATSOTTU}T00:00:00Z`);
-  assert.deepEqual([0, VOIMASSA_PV - 0.1, VOIMASSA_PV + 0.1].map((pv) => hinnatVoimassa(alku + pv * 86_400_000)), [true, true, false]);
+  for (const [id, euroa] of Object.entries(GYG_KORTTI)) assert.ok(tuotteet.has(id) && Number.isInteger(euroa) && euroa >= 10 && euroa <= 3000, `${id}: ${euroa}`);
+  assert.ok(Object.keys(GYG_KORTTI).length >= tuotteet.size * 0.9, 'hinta puuttuu yli kymmenesosasta retkiä');
+  const alku = Date.parse(`${GYG_TARKISTETTU}T00:00:00Z`);
+  assert.deepEqual([0, HINTA_VOIMASSA_PV - 0.1, HINTA_VOIMASSA_PV + 0.1].map((pv) => hinnatVoimassa(alku + pv * 86_400_000)), [true, true, false]);
 });
 
 test('Mitä tänään -osan varaussivun hinta on sama kuin kaupassa, kun hinta ei vaihtele päivittäin', () => {
-  for (const [id, euroa] of Object.entries(GYG_AIKUINEN)) if (!VAIHTELEE.has(id)) assert.equal(KAUPPAHINNAT[id], euroa, id);
+  for (const [id, euroa] of Object.entries(GYG_AIKUINEN)) if (!GYG_VAIHTELEE.has(id)) assert.equal(GYG_KORTTI[id], euroa, id);
 });
 
 test('nimi ilman mittaa on sama retki', () => {
@@ -166,7 +164,7 @@ test('kumppanin sama retki eri mittaisina löytyy kummallakin kestolla', () => {
 });
 
 test('Mitä tänään -osan kuvat eivät ole etusivun korteissa', () => {
-  const lyhin = (r) => KAUPPAHINNAT[r.kestot ? r.kestot[0].id : r.id] ?? null;
+  const lyhin = (r) => GYG_KORTTI[r.kestot ? r.kestot[0].id : r.id] ?? null;
   const etusivu = jarjesta(KAUPPA_RETKET.map((r) => tuoteKortti(r, lyhin(r), KAUPPA_SUOSIO.indexOf(r.id))), 'best').slice(0, 12).map((k) => KAUPPA_KUVAT[k.tuote.id]);
   for (const r of TANAAN_RETKET) {
     const kuva = KAUPPA_KUVAT[TOINEN_KUVA[r.id]];

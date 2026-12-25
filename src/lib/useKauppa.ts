@@ -1,19 +1,19 @@
 import { useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { KAUPPA_RETKET, type KauppaRetki } from '../data/kauppa';
-import { KATSOTTU, KAUPPAHINNAT, VAIHTELEE, hinnatVoimassa } from '../data/kauppaHinnat';
 import { KAUPPA_SUOSIO } from '../data/kauppaSuosio';
 import { useLang } from '../i18n/useLang';
 import { gygAvailable } from '../shared/gyg/picks';
-import { hae, kirjoitaValinnat, lueValinnat, omatKortit, suodata, tuoteKortti, type Kauppakortti, type Valinnat } from './kauppa';
+import { GYG_KORTTI, GYG_TARKISTETTU, GYG_VAIHTELEE } from '../shared/tanaan/gygHinnat';
+import { hae, hinnatVoimassa, kirjoitaValinnat, lueValinnat, omatKortit, suodata, tuoteKortti, type Kauppakortti, type Valinnat } from './kauppa';
 import { useOwnTrips } from './useOwnTrips';
 
 export interface RetkenHinta { euroa: number; /** Hinta riippuu päivästä tai valinnasta. */ alkaen: boolean }
 
 /** Aikuisen hinta varaussivulla. Vanha hinta ei näy, vaikka sivua ei olisi rakennettu uudelleen. */
 export function retkenHinta(id: string, nyt: number = Date.now()): RetkenHinta | null {
-  const euroa = Object.prototype.hasOwnProperty.call(KAUPPAHINNAT, id) ? KAUPPAHINNAT[id] : null;
-  return euroa !== null && hinnatVoimassa(nyt) ? { euroa, alkaen: VAIHTELEE.has(id) } : null;
+  const euroa = Object.prototype.hasOwnProperty.call(GYG_KORTTI, id) ? GYG_KORTTI[id] : null;
+  return euroa !== null && hinnatVoimassa(nyt) ? { euroa, alkaen: GYG_VAIHTELEE.has(id) } : null;
 }
 
 /** Alin hinta, kun sama retki on eri mittaisina. Alkaen-hintaa ei sanota, jos lyhimmän hintaa ei tiedetä. */
@@ -63,7 +63,7 @@ export function useKauppa(): Kauppa {
       aseta: (muutos) => setParams(kirjoitaValinnat({ ...valinnat, ...muutos }, p), { replace: true, preventScrollReset: true }),
       maara: (muutos) => suodata(kortit, { ...valinnat, ...muutos }).length,
       kysely: omat ? `?${omat}` : '',
-      hinnatLuettu: osumat.some((k) => k.tuote && k.hinta !== null) ? KATSOTTU : null,
+      hinnatLuettu: osumat.some((k) => k.tuote && k.hinta !== null) ? GYG_TARKISTETTU : null,
     };
   }, [kortit, osoite, setParams]);
 }
