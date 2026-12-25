@@ -80,11 +80,12 @@
 
 /* Ehdot, tietosuoja ja evästeet (shared/Legal) tietokoneella: sama leveys kuin yläpalkilla ja teksti kahdessa palstassa, jotta rivit
    pysyvät luettavina eikä sivu ole kapea saareke. */
+.ak-ehdot :is(p, li, td) { color: #0F172A; }
 @media (min-width: 1024px) {
   .ak-ehdot > * > div { max-width: calc(var(--ev-max) + 2 * var(--ev-reuna)); padding-inline: var(--ev-reuna); }
   .ak-ehdot [class*="space-y-"]:has(> section) { columns: 2; column-gap: 64px; }
   .ak-ehdot [class*="space-y-"] > section { margin: 0 0 34px; }
   .ak-ehdot section :is(h2, h3) { break-after: avoid; }
   .ak-ehdot section :is(p, li, [class*="rounded-xl"]) { break-inside: avoid; }
-  .ak-ehdot section:has(table) { column-span: all; }
+  .ak-ehdot [class*="space-y-"] > section:has(table) { column-span: all; margin-block: 34px; }
 }
