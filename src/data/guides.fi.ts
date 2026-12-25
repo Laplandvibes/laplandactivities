@@ -66,11 +66,11 @@ const guides: Guides = {
     },
     tornio: {
       seasonsTitle: 'Tornio, Haaparanta ja Kemi kausi kerrallaan',
-      seasonWinter: 'Täällä talvi rakentaa eikä vain peitä. Kemin LumiLinnan alueen lumipuisto rakennetaan alusta joka talvi, ja jäänmurtaja Sampo ajaa jäätyneelle Perämerelle ja päästää vähintään 140 cm pitkät matkustajat kelluntapukuihin jäälauttojen väliin. Kumpaakaan ei ole kesällä, mikä tekee tästä ainoan Lapin kohteen, jonka päänähtävyydet ovat tiukasti kausiluonteisia.',
+      seasonWinter: 'Talven kohokohta on jäänmurtaja. Sampo ajaa jäätyneelle Perämerelle ja päästää vähintään 140 cm pitkät matkustajat kelluntapukuihin jäälauttojen väliin. Lähtöselvitys on Kemin LumiLinnan alueella, jossa on ympäri vuoden auki oleva lumihalli ja talvella talvipuisto. Itse lumilinnaa ei enää rakenneta.',
       seasonSummer: 'Kesä kuuluu joelle. Tornionjoki on Euroopan suurin vapaana virtaava lohijoki, ja Kukkolankoskella perinteinen lippoaminen jatkuu joka kesä. Green Zone Golf heittelee pelaajaa rajan yli niin, että maa ja aikavyöhyke vaihtuvat kierroksen aikana neljästi, se onnistuu vain sulan maan aikaan.',
       planTitle: 'Tornion matkan suunnittelu',
       planGetting: "Kemin lentoasemalta on Kemiin itseensä noin kymmenen minuuttia, ja Tornioon noin kaksikymmentäviisi, joten kaupungit toimivat yhtenä matkana. Tornio ja Haaparanta ovat yksi kaupunki kahdessa maassa, raja kulkee keskellä kauppakatua ja sen ylittää jalan.",
-      planStay: "Tämä on helpoin Lapin kohde yhdistää ostospäivään. IKEA Haaparanta on aivan rajanylityksen vieressä ja hinnat kannattaa vertailla molemmin puolin. Yksi tai kaksi yötä riittää talvella jäänmurtajaan ja LumiLinnaan, kesällä jokeen ja golfkierrokseen.",
+      planStay: "Tämä on helpoin Lapin kohde yhdistää ostospäivään. IKEA Haaparanta on aivan rajanylityksen vieressä ja hinnat kannattaa vertailla molemmin puolin. Yksi tai kaksi yötä riittää talvella jäänmurtajaan ja LumiLinnan alueeseen, kesällä jokeen ja golfkierrokseen.",
     },
     'pyha-luosto': {
       seasonsTitle: 'Pyhä-Luosto kausi kerrallaan',

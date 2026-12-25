@@ -520,7 +520,7 @@ const es: SectionCopy = {
       ],
       tornio: [
         { tip: 'El rompehielos Sampo solo navega de dic a abr, reserve en cuanto abran las fechas.', icon: '🚢' },
-        { tip: 'El parque de nieve del área del SnowCastle se construye cada invierno; SnowExperience365 abre todo el año.', icon: '🏰' },
+        { tip: 'SnowExperience, en la zona del SnowCastle, abre todo el año. El parque de invierno abre de enero a principios de abril.', icon: '❄️' },
         { tip: 'El Green Zone Golf cruza la frontera Finlandia-Suecia a mitad de recorrido.', icon: '⛳' },
         { tip: 'Suecia va una hora por detrás de Finlandia: las tiendas de Haparanda abren y cierran "tarde".', icon: '🕐' },
       ],

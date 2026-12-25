@@ -459,7 +459,7 @@ const fr: SectionCopy = {
       ],
       tornio: [
         { tip: 'Le brise-glace Sampo ne navigue que de décembre à avril, réservez dès l\'ouverture.', icon: '🚢' },
-        { tip: 'Le parc de neige du SnowCastle est reconstruit chaque hiver ; SnowExperience365 est ouvert toute l’année.', icon: '🏰' },
+        { tip: 'SnowExperience, dans la zone du SnowCastle, est ouvert toute l’année. Le parc d’hiver ouvre de janvier à début avril.', icon: '❄️' },
         { tip: 'Le Green Zone Golf traverse la frontière Finlande-Suède en plein parcours.', icon: '⛳' },
         { tip: 'La Suède a une heure de retard sur la Finlande : à Haparanda, les boutiques ouvrent et ferment « tard ».', icon: '🕐' },
       ],

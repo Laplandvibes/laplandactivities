@@ -921,12 +921,12 @@ const d: LangData = {
       "category": "Abenteuer"
     },
     "tor-snowcastle": {
-      "title": "LumiLinna SnowCastle Kemi",
-      "description": "Kemis berühmte Schneeschloss-Tradition lebt als SnowCastle Winter Park und als ganzjährig geöffnete Indoor-Schneewelt SnowExperience365 weiter, mit Eisskulpturen und einem Eisrestaurant. Das vollständige Schloss wird nicht mehr jedes Jahr neu errichtet.",
+      "title": "SnowCastle-Gelände in Kemi",
+      "description": "SnowExperience ist eine ganzjährig geöffnete Halle mit echtem Schnee und Eis auf dem SnowCastle-Gelände, mit Eisskulpturen, Eisrutsche, Eisbar und Eistischen. Die Edelsteinausstellung ist im selben Gebäude. Das Schneeschloss selbst wird seit Jahren nicht mehr gebaut, aber im Winter gibt es dort einen Winterpark.",
       "highlights": [
-        "Ganzjährig drinnen",
-        "Eisrestaurant",
-        "Eiskapelle"
+        "Ganzjährig geöffnet",
+        "Eisrutsche und Eisbar",
+        "Edelsteinausstellung"
       ],
       "duration": "1-2 Std.",
       "difficulty": "Easy",

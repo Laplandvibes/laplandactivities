@@ -65,11 +65,11 @@ const guides: Guides = {
     },
     tornio: {
       seasonsTitle: 'Tornio, Haparanda y Kemi temporada a temporada',
-      seasonWinter: 'Aquí el invierno construye en vez de limitarse a cubrir. El parque de nieve del recinto SnowCastle de Kemi se levanta desde cero cada invierno, y el rompehielos Sampo sale al golfo de Botnia helado y deja a sus pasajeros de al menos 140 cm de estatura flotar con traje de supervivencia entre las placas de hielo. Ninguno de los dos existe en verano, lo que convierte a este destino en el único de Laponia cuyas atracciones principales son estrictamente estacionales.',
+      seasonWinter: 'Lo mejor del invierno es el rompehielos. El Sampo sale al golfo de Botnia helado y deja que los pasajeros de al menos 140 cm de estatura floten con traje de supervivencia entre las placas de hielo. El registro se hace en la zona del SnowCastle de Kemi, donde hay una sala cubierta con nieve y hielo de verdad abierta todo el año y, en invierno, un parque de invierno. El castillo de nieve en sí ya no se construye.',
       seasonSummer: "El verano es del río. El Tornionjoki es el mayor río salmonero de curso libre de Europa, y en los rápidos de Kukkolankoski la pesca tradicional con salabre sigue practicándose cada verano. El Green Zone Golf le hace cruzar la frontera de un lado a otro, cuatro cambios de país y de huso horario en una vuelta, algo que solo funciona con el suelo despejado.",
       planTitle: 'Planificar un viaje a Tornio',
       planGetting: "El aeropuerto de Kemi está a unos diez minutos de la propia Kemi, y Tornio a unos veinticinco minutos, así que las dos ciudades funcionan como un solo viaje. Tornio y Haparanda son una ciudad en dos países, la frontera pasa por el medio de la calle comercial y se cruza a pie.",
-      planStay: 'Es el destino de Laponia más fácil de combinar con un día de compras, con IKEA Haparanda justo al lado del paso fronterizo y precios que merece la pena comparar en ambos lados. Una o dos noches bastan para el rompehielos y el SnowCastle en invierno, o para el río y el campo de golf en verano.',
+      planStay: 'Es el destino de Laponia más fácil de combinar con un día de compras, con IKEA Haparanda justo al lado del paso fronterizo y precios que merece la pena comparar en ambos lados. Una o dos noches bastan para el rompehielos y SnowExperience en invierno, o para el río y el campo de golf en verano.',
     },
     'pyha-luosto': {
       seasonsTitle: 'Pyhä-Luosto temporada a temporada',

@@ -539,7 +539,7 @@ const fi: SectionCopy = {
       ],
       tornio: [
         { tip: 'Jäänmurtaja Sampo kulkee vain joulu–huhtikuussa. Varaa heti kun varauskausi aukeaa.', icon: '🚢' },
-        { tip: 'LumiLinnan talvipuisto rakennetaan joka talvi; SnowExperience365 on auki ympäri vuoden.', icon: '🏰' },
+        { tip: 'LumiLinnan alueen SnowExperience on auki ympäri vuoden. Talvipuisto on auki tammikuusta huhtikuun alkuun.', icon: '❄️' },
         { tip: 'Green Zone Golf ylittää Suomi-Ruotsi -rajan kierroksen aikana.', icon: '⛳' },
         { tip: 'Ruotsi on tunnin Suomea jäljessä: Haaparannan kaupat aukeavat ja sulkevat "myöhään".', icon: '🕐' },
       ],

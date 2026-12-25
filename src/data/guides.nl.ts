@@ -65,11 +65,11 @@ const guides: Guides = {
     },
     tornio: {
       seasonsTitle: 'Tornio, Haparanda en Kemi per seizoen',
-      seasonWinter: 'Hier bouwt de winter in plaats van alleen te bedekken. Het sneeuwpark van het SnowCastle-terrein in Kemi wordt elke winter opnieuw opgetrokken, en de ijsbreker Sampo vaart de bevroren Botnische Golf op en laat passagiers van minimaal 140 cm lang in overlevingspakken tussen de ijsschotsen drijven. Geen van beide bestaat in de zomer, waardoor dit de enige Laplandse bestemming is waarvan de hoofdattracties strikt seizoensgebonden zijn.',
+      seasonWinter: 'Het hoogtepunt van de winter is de ijsbreker. De Sampo vaart de bevroren Botnische Golf op en laat passagiers van minimaal 140 cm lang in overlevingspakken tussen de ijsschotsen drijven. U checkt in op het SnowCastle-terrein in Kemi. Daar is het hele jaar een overdekte hal met echte sneeuw en echt ijs open, en in de winter ook een winterpark. Het sneeuwkasteel zelf wordt niet meer gebouwd.',
       seasonSummer: "De zomer is van de rivier. De Tornionjoki is de grootste vrij stromende zalmrivier van Europa, en bij de stroomversnellingen van Kukkolankoski wordt elke zomer nog traditioneel met het schepnet gevist. Green Zone Golf stuurt u heen en weer over de grens, vier keer van land en tijdzone wisselen in één ronde, wat alleen lukt op sneeuwvrije grond.",
       planTitle: 'Een reis naar Tornio plannen',
       planGetting: "De luchthaven Kemi ligt een minuut of tien van Kemi zelf, en Tornio ongeveer vijfentwintig minuten, dus de twee steden werken als één reis. Tornio en Haparanda zijn één stad in twee landen, de grens loopt midden door de winkelstraat en u steekt hem te voet over.",
-      planStay: 'Dit is de Laplandse bestemming die zich het makkelijkst laat combineren met een winkeldag, met IKEA Haparanda pal bij de grensovergang en prijzen die aan beide kanten het vergelijken waard zijn. Eén of twee nachten volstaan in de winter voor de ijsbreker en het SnowCastle, in de zomer voor de rivier en de golfbaan.',
+      planStay: 'Dit is de Laplandse bestemming die zich het makkelijkst laat combineren met een winkeldag, met IKEA Haparanda pal bij de grensovergang en prijzen die aan beide kanten het vergelijken waard zijn. Eén of twee nachten volstaan in de winter voor de ijsbreker en SnowExperience, in de zomer voor de rivier en de golfbaan.',
     },
     'pyha-luosto': {
       seasonsTitle: 'Pyhä-Luosto per seizoen',

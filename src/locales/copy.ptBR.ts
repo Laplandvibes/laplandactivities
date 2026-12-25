@@ -520,7 +520,7 @@ const ptBR: SectionCopy = {
       ],
       tornio: [
         { tip: 'O quebra-gelo Sampo navega só de dez a abr, reserve assim que as datas abrirem.', icon: '🚢' },
-        { tip: 'O parque de neve da área do SnowCastle é reconstruído a cada inverno; o SnowExperience365 funciona o ano todo.', icon: '🏰' },
+        { tip: 'O SnowExperience, na área do SnowCastle, abre o ano todo. O parque de inverno abre de janeiro ao início de abril.', icon: '❄️' },
         { tip: 'O Green Zone Golf cruza a fronteira Finlândia-Suécia no meio da partida.', icon: '⛳' },
         { tip: 'A Suécia está uma hora atrás da Finlândia: as lojas de Haparanda abrem e fecham "tarde".', icon: '🕐' },
       ],

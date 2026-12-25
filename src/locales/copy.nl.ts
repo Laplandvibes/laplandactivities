@@ -459,7 +459,7 @@ const nl: SectionCopy = {
       ],
       tornio: [
         { tip: 'De ijsbreker Sampo vaart alleen van december tot april, boek zodra de data openen.', icon: '🚢' },
-        { tip: 'Het sneeuwpark van het SnowCastle-gebied wordt elke winter opnieuw gebouwd; SnowExperience365 is het hele jaar open.', icon: '🏰' },
+        { tip: 'SnowExperience in het SnowCastle-gebied is het hele jaar open. Het winterpark is open van januari tot begin april.', icon: '❄️' },
         { tip: 'De Green Zone Golf kruist de Finland-Zweden-grens midden in de ronde.', icon: '⛳' },
         { tip: 'Zweden loopt een uur achter op Finland: winkels in Haparanda openen en sluiten "laat".', icon: '🕐' },
       ],

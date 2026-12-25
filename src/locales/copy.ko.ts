@@ -462,7 +462,7 @@ const ko: SectionCopy = {
       ],
       tornio: [
         { tip: '쇄빙선 Sampo는 12-4월에만 운영, 예약 시작 즉시 예약하세요.', icon: '🚢' },
-        { tip: 'SnowCastle 구역의 스노우 파크는 매년 겨울 새로 지어지며, SnowExperience365는 연중 운영됩니다.', icon: '🏰' },
+        { tip: '스노캐슬 구역의 SnowExperience는 연중 문을 엽니다. 윈터 파크는 1월부터 4월 초까지 엽니다.', icon: '❄️' },
         { tip: 'Green Zone Golf는 라운드 중 핀란드-스웨덴 국경을 넘습니다.', icon: '⛳' },
         { tip: '스웨덴은 핀란드보다 1시간 늦습니다. 하파란다 상점은 "늦게" 열고 "늦게" 닫습니다.', icon: '🕐' },
       ],

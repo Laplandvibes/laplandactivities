@@ -520,7 +520,7 @@ const de: SectionCopy = {
       ],
       tornio: [
         { tip: 'Der Eisbrecher Sampo fährt nur von Dezember bis April, buchen Sie, sobald die Termine geöffnet sind.', icon: '🚢' },
-        { tip: 'Der Schneepark des SnowCastle-Areals wird jeden Winter neu gebaut; SnowExperience365 läuft ganzjährig.', icon: '🏰' },
+        { tip: 'SnowExperience auf dem SnowCastle-Gelände ist ganzjährig geöffnet. Der Winterpark ist von Januar bis Anfang April offen.', icon: '❄️' },
         { tip: 'Der Green Zone Golf führt mitten in der Runde über die finnisch-schwedische Grenze.', icon: '⛳' },
         { tip: 'Schweden ist Finnland eine Stunde hinterher: Läden in Haparanda öffnen und schließen „später“.', icon: '🕐' },
       ],

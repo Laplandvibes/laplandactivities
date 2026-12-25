@@ -861,12 +861,12 @@ const d: LangData = {
       "category": "Avontuur"
     },
     "tor-snowcastle": {
-      "title": "LumiLinna SnowCastle Kemi",
-      "description": "De beroemde sneeuwkasteeltraditie van Kemi leeft voort als het SnowCastle Winter Park en de het hele jaar geopende indoorsneeuwwereld SnowExperience365, met ijssculpturen en een ijsrestaurant. Het volledige kasteel wordt niet meer elk jaar gebouwd.",
+      "title": "SnowCastle-gebied in Kemi",
+      "description": "SnowExperience is een overdekte hal met echte sneeuw en echt ijs in het SnowCastle-gebied, het hele jaar open, met ijssculpturen, een ijsglijbaan, een ijsbar en ijstafels. De edelsteententoonstelling is in hetzelfde gebouw. Het sneeuwkasteel zelf wordt al jaren niet meer gebouwd, maar in de winter is er een winterpark.",
       "highlights": [
-        "Het hele jaar binnen",
-        "IJsrestaurant",
-        "IJskapel"
+        "Het hele jaar open",
+        "IJsglijbaan en ijsbar",
+        "Edelsteententoonstelling"
       ],
       "duration": "1-2 uur",
       "difficulty": "Makkelijk",

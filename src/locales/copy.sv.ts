@@ -280,7 +280,7 @@ const sv: SectionCopy = {
       ],
       tornio: [
         { tip: 'Isbrytaren Sampo går bara dec–apr. Boka så fort datumen släpps.', icon: '🚢' },
-        { tip: 'Snöslottet byggs om varje år med ett nytt tema.', icon: '🏰' },
+        { tip: 'SnowExperience i SnowCastle-området är öppet året runt. Vinterparken är öppen från januari till början av april.', icon: '❄️' },
         { tip: 'Green Zone Golf korsar gränsen mellan Finland och Sverige mitt i rundan.', icon: '⛳' },
         { tip: 'Sverige ligger en timme efter Finland: butikerna i Haparanda öppnar och stänger "sent".', icon: '🕐' },
       ],

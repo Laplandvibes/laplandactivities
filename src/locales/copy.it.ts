@@ -459,7 +459,7 @@ const it: SectionCopy = {
       ],
       tornio: [
         { tip: 'Il rompighiaccio Sampo naviga solo da dicembre ad aprile, prenoti appena aprono le date.', icon: '🚢' },
-        { tip: 'Il parco di neve dello SnowCastle viene ricostruito ogni inverno; SnowExperience365 è aperto tutto l’anno.', icon: '🏰' },
+        { tip: 'SnowExperience, nell’area dello SnowCastle, è aperto tutto l’anno. Il parco invernale è aperto da gennaio a inizio aprile.', icon: '❄️' },
         { tip: 'Il Green Zone Golf attraversa il confine Finlandia-Svezia durante il giro.', icon: '⛳' },
         { tip: 'La Svezia è un’ora indietro rispetto alla Finlandia: a Haparanda i negozi aprono e chiudono "tardi".', icon: '🕐' },
       ],

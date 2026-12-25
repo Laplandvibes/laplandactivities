@@ -65,11 +65,11 @@ const guides: Guides = {
     },
     tornio: {
       seasonsTitle: 'Tornio, Haparanda e Kemi stagione per stagione',
-      seasonWinter: 'Qui l\'inverno costruisce invece di limitarsi a coprire. Il parco di neve dell\'area SnowCastle di Kemi viene rifatto da zero ogni inverno, e il rompighiaccio Sampo esce nel golfo di Botnia ghiacciato e lascia i passeggeri alti almeno 140 cm galleggiare in tuta di sopravvivenza fra le lastre. Nessuno dei due esiste d\'estate, il che fa di questa la sola destinazione della Lapponia le cui attrazioni principali siano rigorosamente stagionali.',
+      seasonWinter: 'Il momento forte dell\'inverno è il rompighiaccio. Il Sampo esce nel golfo di Botnia ghiacciato e lascia i passeggeri alti almeno 140 cm galleggiare in tuta di sopravvivenza fra le lastre. Il check-in è nell\'area dello SnowCastle di Kemi, dove c\'è una sala al coperto con neve e ghiaccio veri aperta tutto l\'anno e, d\'inverno, un parco invernale. Il castello di neve vero e proprio non viene più costruito.',
       seasonSummer: "L'estate appartiene al fiume. Il Tornionjoki è il più grande fiume da salmone a corso libero d'Europa, e alle rapide di Kukkolankoski la pesca tradizionale con il guadino si pratica ancora ogni estate. Il Green Zone Golf le fa attraversare il confine avanti e indietro, quattro cambi di Paese e di fuso in un giro, cosa che funziona solo con il terreno libero dalla neve.",
       planTitle: 'Organizzare un viaggio a Tornio',
       planGetting: "L'aeroporto di Kemi dista una decina di minuti da Kemi stessa, e Tornio circa venticinque minuti, quindi le due città funzionano come un viaggio solo. Tornio e Haparanda sono una città in due Paesi, il confine passa in mezzo alla via dello shopping e si attraversa a piedi.",
-      planStay: 'È la destinazione della Lapponia più facile da unire a una giornata di acquisti, con IKEA Haparanda proprio accanto al valico e prezzi che vale la pena confrontare su entrambi i lati. Una o due notti bastano d\'inverno per il rompighiaccio e lo SnowCastle, d\'estate per il fiume e il campo da golf.',
+      planStay: 'È la destinazione della Lapponia più facile da unire a una giornata di acquisti, con IKEA Haparanda proprio accanto al valico e prezzi che vale la pena confrontare su entrambi i lati. Una o due notti bastano d\'inverno per il rompighiaccio e SnowExperience, d\'estate per il fiume e il campo da golf.',
     },
     'pyha-luosto': {
       seasonsTitle: 'Pyhä-Luosto stagione per stagione',

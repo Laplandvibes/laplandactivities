@@ -104,7 +104,7 @@ const d: LangData = {
       "description": "Gränsstaden mellan Finland och Sverige och porten till unika arktiska upplevelser. Här finns den legendariska isbrytarkryssningen med Sampo, SnowCastle Winter Park och Europas största fritt strömmande laxälv.",
       "access": "Flyg till Kemi (15 minuters bilfärd)",
       "bestFor": "Unika upplevelser och familjenöje",
-      "why": "Torneå och Haparanda är en stad i två länder: du korsar gränsen till fots mitt på affärsgatan, IKEA Haparanda ligger alldeles vid övergången och en golfrunda byter land och tidszon fyra gånger. Kemi, 25 minuter bort, bjuder på isbrytaren Sampos kryssning och SnowCastle som byggs upp på nytt varje vinter. I Torne älv, Europas största fritt strömmande laxälv, lever det traditionella håvfisket vid Kukkolaforsen vidare varje sommar."
+      "why": "Torneå och Haparanda är en stad i två länder: du korsar gränsen till fots mitt på affärsgatan, IKEA Haparanda ligger alldeles vid övergången och en golfrunda byter land och tidszon fyra gånger. Kemi, 25 minuter bort, bjuder på isbrytaren Sampos kryssning och SnowCastle-området, där det finns snö och is inomhus året runt. I Torne älv, Europas största fritt strömmande laxälv, lever det traditionella håvfisket vid Kukkolaforsen vidare varje sommar."
     },
     "pyha-luosto": {
       "name": "Pyhä-Luosto",
@@ -861,12 +861,12 @@ const d: LangData = {
       "category": "Äventyr"
     },
     "tor-snowcastle": {
-      "title": "LumiLinna SnowCastle Kemi",
-      "description": "Kemis berömda snöslottstradition lever vidare som SnowCastle Winter Park och den åretruntöppna inomhussnövärlden SnowExperience365, med isskulpturer och isrestaurang. Det fulla slottet byggs inte längre varje år.",
+      "title": "SnowCastle-området i Kemi",
+      "description": "SnowExperience är en hall med riktig snö och is inomhus i SnowCastle-området, öppen året runt, med isskulpturer, isrutschbana, isbar och isbord. Ädelstensutställningen ligger i samma byggnad. Själva snöslottet har inte byggts på flera år, men på vintern finns en vinterpark i området.",
       "highlights": [
         "Öppet året runt",
-        "Isrestaurang",
-        "Iskapell"
+        "Isrutschbana och isbar",
+        "Ädelstensutställning"
       ],
       "duration": "1-2 timmar",
       "difficulty": "Lätt",

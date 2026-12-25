@@ -520,7 +520,7 @@ const zhCN: SectionCopy = {
       ],
       tornio: [
         { tip: '破冰船Sampo仅在12至4月航行，一开放预订就尽快下单。', icon: '🚢' },
-        { tip: 'SnowCastle 园区的雪公园每年冬天重建；SnowExperience365 全年开放。', icon: '🏰' },
+        { tip: 'SnowCastle 雪堡区的 SnowExperience 全年开放。冬季公园 1 月至 4 月初开放。', icon: '❄️' },
         { tip: 'Green Zone Golf球场会在一轮中跨越芬兰-瑞典边境。', icon: '⛳' },
         { tip: '瑞典比芬兰晚一小时：哈帕兰达的商店"晚"开门也"晚"关门。', icon: '🕐' },
       ],
