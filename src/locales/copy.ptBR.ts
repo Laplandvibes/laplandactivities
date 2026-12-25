@@ -618,11 +618,11 @@ const ptBR: SectionCopy = {
       },
       "ruk-husky": {
         "duration": "2 horas, das quais cerca de 1 hora no trenó",
-        "age": "Quem conduz precisa ter mais de 15 anos. Os mais novos vão sentados no trenó. O ingresso infantil é para crianças de 1 a 14 anos",
+        "age": "Quem conduz é um adulto. Crianças e adolescentes vão sentados no trenó. O ingresso infantil é para crianças de 1 a 14 anos",
         "group": "4–10 pessoas",
         "notFor": [
           "Quem não tem força para conduzir os cães",
-          "Menores de 15 anos que querem conduzir",
+          "Crianças e adolescentes que querem conduzir",
           "Quem precisa ter certeza de que o passeio vai acontecer. Se houver menos de 4 participantes, o passeio é cancelado e você recebe o dinheiro de volta",
           "Quem não tem roupa de inverno. As roupas não estão incluídas no preço"
         ]

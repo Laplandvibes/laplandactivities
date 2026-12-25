@@ -52,7 +52,7 @@ const guides: Guides = {
       seasonWinter: "À Ruka, on peut en général skier d’octobre à mai, car la neige est conservée pendant l’été. Il y a 41 pistes et 22 remontées mécaniques, et le village est juste à côté des pistes. Vous pouvez aussi faire de la motoneige et du traîneau à chiens. À Korouoma, on grimpe sur des cascades gelées.",
       seasonSummer: 'En été, vous pouvez observer des ours depuis un affût et descendre les rapides de la rivière Kitkajoki en raft. Le Karhunkierros est un sentier de randonnée de 81 kilomètres dans le parc national d’Oulanka. On peut faire du VTT sur les pistes.',
       planTitle: 'Préparer un séjour à Ruka',
-      planGetting: 'Depuis l’aéroport de Kuusamo, comptez environ 30 minutes. Ruka se trouve à Kuusamo, juste au sud de la limite de la Laponie. Louez une voiture si vous voulez aller à Oulanka, à Korouoma ou aux affûts à ours.',
+      planGetting: 'Depuis l’aéroport de Kuusamo, Ruka est à 27 kilomètres, soit environ une demi-heure en voiture. Ruka se trouve à Kuusamo, juste au sud de la limite de la Laponie. Louez une voiture si vous voulez aller à Oulanka, à Korouoma ou aux affûts à ours.',
       planStay: "Si vous skiez, logez au pied des pistes. Vous n’avez alors pas besoin de voiture. Réservez un affût à ours des mois à l’avance. Le Karhunkierros a aussi un parcours de 12 kilomètres, que vous faites à pied en une journée.",
     },
     posio: {

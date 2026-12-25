@@ -52,7 +52,7 @@ const guides: Guides = {
       seasonWinter: 'In Ruka kunt u meestal van oktober tot en met mei skiën, want sneeuw wordt hier de hele zomer bewaard. Er zijn 41 pistes en 22 liften, en het dorp ligt naast de pistes. U kunt ook met een sneeuwscooter of met husky’s op pad. In Korouoma worden bevroren watervallen beklommen.',
       seasonSummer: 'In de zomer kunt u beren kijken vanuit een hut en raften op de Kitkajoki. De Karhunkierros is een wandelroute van 81 kilometer in Nationaal Park Oulanka. Op de pistes kunt u mountainbiken.',
       planTitle: 'Een reis naar Ruka plannen',
-      planGetting: 'Van luchthaven Kuusamo is het ongeveer 30 minuten. Ruka ligt in Kuusamo, net ten zuiden van de grens van Lapland. Huur een auto als u naar Oulanka, Korouoma of de berenkijkhutten wilt.',
+      planGetting: 'Van luchthaven Kuusamo naar Ruka is het 27 kilometer, ongeveer een half uur met de auto. Ruka ligt in Kuusamo, net ten zuiden van de grens van Lapland. Huur een auto als u naar Oulanka, Korouoma of de berenkijkhutten wilt.',
       planStay: 'Gaat u skiën, verblijf dan naast de piste. Dan hebt u geen auto nodig. Boek een berenkijkhut maanden van tevoren. De Karhunkierros heeft ook een route van 12 kilometer, die u in één dag loopt.',
     },
     posio: {

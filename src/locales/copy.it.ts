@@ -557,11 +557,11 @@ const it: SectionCopy = {
       },
       "ruk-husky": {
         "duration": "2 ore, di cui circa 1 ora in slitta",
-        "age": "Per guidare bisogna avere più di 15 anni. I più giovani viaggiano come passeggeri. Il biglietto bambini è per chi ha da 1 a 14 anni",
+        "age": "Guida un adulto. Bambini e ragazzi viaggiano come passeggeri. Il biglietto bambini è per chi ha da 1 a 14 anni",
         "group": "4–10 persone",
         "notFor": [
           "Chi non ha la forza di guidare i cani",
-          "Chi ha meno di 15 anni e vuole guidare",
+          "Bambini e ragazzi che vogliono guidare",
           "Chi vuole la certezza che l’escursione si faccia. Con meno di 4 partecipanti viene annullata e Lei riceve il rimborso",
           "Chi non ha abiti invernali. Gli abiti non sono inclusi nel prezzo"
         ]

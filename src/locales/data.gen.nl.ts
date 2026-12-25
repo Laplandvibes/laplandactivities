@@ -778,7 +778,7 @@ const d: LangData = {
     },
     "ruk-husky": {
       "title": "Huskysafari in Ruka",
-      "description": "Een huskytocht van 10 km in Ruka. Wie ouder is dan 15 bestuurt de slee, de anderen rijden mee. Daarna maakt u kennis met uw hondenspan en krijgt u kampvuurkoffie en worstjes.",
+      "description": "Een huskytocht van 10 km in Ruka. Een volwassene ment het span, kinderen en jongeren zitten in de slee. Daarna maakt u kennis met uw hondenspan en krijgt u kampvuurkoffie en worstjes.",
       "highlights": [
         "Bestuur uw eigen slee",
         "Kennelbezoek",

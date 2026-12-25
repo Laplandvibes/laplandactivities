@@ -618,11 +618,11 @@ const es: SectionCopy = {
       },
       "ruk-husky": {
         "duration": "2 horas, con cerca de 1 hora en el trineo",
-        "age": "Quien conduce debe tener más de 15 años. Los más jóvenes van sentados en el trineo. El billete infantil es para niños de 1 a 14 años",
+        "age": "Conduce un adulto. Los niños y adolescentes van sentados en el trineo. El billete infantil es para niños de 1 a 14 años",
         "group": "4–10 personas",
         "notFor": [
           "Quien no tenga fuerzas para dirigir a los perros",
-          "Menores de 15 años que quieran conducir",
+          "Niños y adolescentes que quieran conducir",
           "Quien necesite tener la certeza de que la excursión se hará. Si hay menos de 4 participantes, la excursión se cancela y se le devuelve el dinero",
           "Quien no tenga ropa de invierno. La ropa no está incluida en el precio"
         ]

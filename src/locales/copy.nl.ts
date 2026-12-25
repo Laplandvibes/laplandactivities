@@ -557,11 +557,11 @@ const nl: SectionCopy = {
       },
       "ruk-husky": {
         "duration": "2 uur, waarvan ongeveer 1 uur op de slee",
-        "age": "De bestuurder moet ouder zijn dan 15 jaar. Wie jonger is, zit in de slee. Het kinderticket is voor 1 tot en met 14 jaar",
+        "age": "Een volwassene bestuurt het span. Kinderen en jongeren zitten in de slee. Het kinderticket is voor 1 tot en met 14 jaar",
         "group": "4–10 personen",
         "notFor": [
           "Wie niet fit genoeg is om de honden te sturen",
-          "Kinderen onder 15 jaar die zelf willen sturen",
+          "Kinderen en jongeren die zelf willen sturen",
           "Wie zeker wil zijn dat de tour doorgaat. Bij minder dan 4 deelnemers wordt de tour geannuleerd en krijgt u uw geld terug",
           "Wie geen winterkleding heeft. Kleding is niet bij de prijs inbegrepen"
         ]

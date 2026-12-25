@@ -557,11 +557,11 @@ const fr: SectionCopy = {
       },
       "ruk-husky": {
         "duration": "2 heures, dont environ 1 heure en traîneau",
-        "age": "Pour conduire, il faut avoir plus de 15 ans. Les plus jeunes sont passagers. Le billet enfant est pour les enfants de 1 à 14 ans",
+        "age": "Un adulte conduit l’attelage. Les enfants et les adolescents sont passagers. Le billet enfant est pour les enfants de 1 à 14 ans",
         "group": "4–10 personnes",
         "notFor": [
           "Personnes qui n’ont pas la force de diriger les chiens",
-          "Enfants de moins de 15 ans qui veulent conduire",
+          "Enfants et adolescents qui veulent conduire",
           "Si l’excursion doit avoir lieu à coup sûr. S’il y a moins de 4 participants, elle est annulée et on vous rembourse",
           "Personnes sans vêtements d’hiver. Les vêtements ne sont pas compris dans le prix"
         ]
