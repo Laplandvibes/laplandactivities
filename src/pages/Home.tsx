@@ -97,13 +97,13 @@ const HOME_DESC: Record<Lang, string> = {
   fi: 'Huskyajelut, porokyydit, moottorikelkkasafarit, revontuliretket ja kesävaellukset Suomen Lapissa.',
   de: 'Huskyfahrten, Rentierschlitten, Schneemobil-Safaris, Polarlichtjagden und Sommerwanderungen in Finnisch-Lappland.',
   ja: 'フィンランド・ラップランドのハスキー犬ぞり、トナカイそり、スノーモービル、オーロラハント、夏のハイキング。',
-  es: 'Paseos en husky, trineos de renos, safaris en moto de nieve, cazas de auroras y excursiones de verano en la Laponia finlandesa.',
-  'pt-BR': 'Passeios de husky, trenós de renas, safáris de moto de neve, caça à aurora e trilhas de verão na Lapônia finlandesa.',
+  es: 'Paseos en trineo de huskies, trineos de renos, safaris en moto de nieve, salidas para ver auroras boreales y excursiones de verano en la Laponia finlandesa.',
+  'pt-BR': 'Passeios com huskies, trenós de renas, safáris de moto de neve, caça à aurora boreal e trilhas de verão na Lapônia finlandesa.',
   'zh-CN': '芬兰拉普兰的哈士奇雪橇、驯鹿雪橇、雪地摩托、极光之旅与夏季徒步。',
   ko: '핀란드 라플란드의 허스키 라이드, 순록 썰매, 스노모빌 사파리, 오로라 헌팅, 여름 하이킹.',
-  fr: 'Safaris en traîneau de huskies, balades en traîneau de rennes, safaris en motoneige, chasses aux aurores et randonnées d\'été en Laponie finlandaise.',
-  it: 'Giri in husky, slitte trainate da renne, safari in motoslitta, caccia all\'aurora ed escursioni estive nella Lapponia finlandese.',
-  nl: 'Husky-tochten, rendiersleeën, sneeuwscootersafari\'s, noorderlichtjachten en zomerwandelingen in Fins Lapland.',
+  fr: 'Safaris en traîneau à huskies, balades en traîneau à rennes, safaris en motoneige, chasses aux aurores et randonnées d\'été en Laponie finlandaise.',
+  it: 'Giri in slitta con gli husky, slitte trainate da renne, safari in motoslitta, caccia all\'aurora boreale ed escursioni estive nella Lapponia finlandese.',
+  nl: 'Huskytochten, rendiersledetochten, sneeuwscootersafari\'s, noorderlichttochten en zomerwandelingen in Fins Lapland.',
   sv: 'Huskyturer, renslädar, snöskotersafarier, norrskensjakter och sommarvandringar i finska Lappland.',
 };
 

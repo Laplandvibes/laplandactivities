@@ -2,23 +2,23 @@ import type { SectionCopy } from './types'
 
 const it: SectionCopy = {
   fishing: {
-    chooser: { kicker: 'Scegli il tuo modo', ice: 'Pesca sul ghiaccio', iceSub: 'Gratis e senza permesso. Una trivella, una canna corta e un lago ghiacciato.', rivers: 'Fiumi di salmone e temolo', riversSub: 'Serve il permesso. Tornio aperto, Teno chiuso nel 2026.', norway: 'Mare e granchio reale', norwaySub: 'In Norvegia: pesca in mare libera, granchio reale solo con guida.' },
+    chooser: { kicker: 'Scelga come pescare', ice: 'Pesca sul ghiaccio', iceSub: 'Gratis e senza permesso. Una trivella, una canna corta e un lago ghiacciato.', rivers: 'Fiumi di salmone e temolo', riversSub: 'Serve il permesso. Tornio aperto, Teno chiuso nel 2026.', norway: 'Mare e granchio reale', norwaySub: 'In Norvegia la pesca in mare è libera, il granchio reale solo con guida.' },
     metaTitle: 'Pesca in Lapponia e nell\'oceano Artico',
     metaDescription: "La pesca sul ghiaccio è gratuita, i fiumi da salmone come il Tornio richiedono un permesso e il granchio reale si pesca in Norvegia con guida. Regole e costi.",
-    verifyBanner: 'Le regole cambiano ogni anno: verifichi le condizioni ufficiali del permesso prima di pescare. Ogni cifra qui sotto cita e collega la propria fonte.',
+    verifyBanner: 'I dati su fiumi e salmone valgono per la stagione 2026. Le regole 2027 per il Tornio e il Teno si decidono nella primavera del 2027, quindi verifichi le condizioni ufficiali del permesso prima di pescare. Per ogni cifra qui sotto sono indicati la fonte e il link.',
     readMore: "Continua a leggere",
     hero: {
       eyebrow: 'Lapponia finlandese, Norvegia artica',
       title: 'Pesca in Lapponia e nell\'oceano Artico',
-      sub: 'Tre aree di pesca, un solo viaggio: pesca sul ghiaccio gratuita sui laghi gelati, fiumi da salmone con permesso di pesca in estate e safari al granchio reale oltre il confine norvegese. Ecco cosa è aperto nel 2026, e le regole che fanno tornare il pesce.',
+      sub: 'Tre tipi di pesca in un solo viaggio, con pesca sul ghiaccio gratuita sui laghi gelati, fiumi da salmone con permesso di pesca in estate e safari al granchio reale oltre il confine norvegese. Ecco cosa è aperto nel 2026, e le regole che fanno tornare il pesce.',
       ctaBook: 'Prenota un\'uscita guidata di pesca sul ghiaccio',
       ctaRules: 'Licenze e regole →',
-      trustLine: 'Verificato con fonti ufficiali finlandesi (eräluvat.fi, MMM) e norvegesi (fiskeridir.no). Le regole cambiano ogni anno: verifichi il Suo specchio d\'acqua prima di pescare.',
+      trustLine: 'Verificato con fonti ufficiali finlandesi (eräluvat.fi, MMM) e norvegesi (fiskeridir.no). Le regole cambiano ogni anno. Verifichi quelle delle acque in cui vuole pescare.',
     },
     eyebrows: {
       eco: 'Prima il pesce',
       freshwater: 'Acqua dolce',
-      legal: 'Il nucleo legale',
+      legal: 'Le regole essenziali',
       liability: "Regole 2026",
       explore: 'Continua a esplorare',
     },
@@ -29,7 +29,7 @@ const it: SectionCopy = {
     },
     eco: {
       title: 'Il pesce viene prima',
-      lead: 'Le acque della Lapponia sono sotto reale pressione, e le regole lo rispecchiano. Quattro brevi storie spiegano perché alcuni fiumi sono del tutto aperti e altri chiusi, e perché la cattura e rilascio compare su quasi tutte le schede qui sotto.',
+      lead: 'Le acque della Lapponia sono sotto forte pressione, e le regole lo rispecchiano. Quattro brevi storie spiegano perché alcuni fiumi sono del tutto aperti e altri chiusi, e perché la regola di cattura e rilascio compare su quasi tutte le schede qui sotto.',
       stories: [
         {
           title: 'Il collasso del salmone del Teno',
@@ -41,51 +41,51 @@ const it: SectionCopy = {
         },
         {
           title: 'Il granchio reale, pregiato e invasivo',
-          body: 'Il granchio reale rosso è stato trasferito nel mare di Barents dal Pacifico e si è diffuso verso ovest lungo la costa del Finnmark. È abbastanza pregiato da sostenere un\'intera industria di safari, e tuttavia abbastanza invasivo da spingere la Norvegia a un sistema a due zone: un\'area di pesca regolata da quote a est e una zona libera di contenimento a ovest per rallentarne la diffusione.',
+          body: 'Il granchio reale rosso è stato trasferito nel mare di Barents dal Pacifico e si è diffuso verso ovest lungo la costa del Finnmark. È abbastanza pregiato da sostenere un\'intera industria di safari, e tuttavia abbastanza invasivo da spingere la Norvegia ad adottare un sistema a due zone, con un\'area di pesca regolata da quote a est e una zona di contenimento a pesca libera a ovest per rallentarne la diffusione.',
         },
         {
           title: 'Il silenzioso ritorno del Tornio',
-          body: 'Il sistema Torne–Muonio è, insieme al Kalix svedese, uno dei due soli grandi sistemi fluviali non regolati rimasti in Finlandia e nell\'UE, secondo l\'autorità ambientale finlandese (ymparisto.fi). Il suo salmone selvatico si è ripreso abbastanza da tenere aperta nel 2026 un\'area di pesca con tetti rigorosi: due salmoni a pescatore per l\'intera stagione. È l\'immagine speculare del Teno, e la prova che le regole possono funzionare.',
+          body: 'Il sistema Torne–Muonio è, insieme al Kalix svedese, uno dei due soli grandi sistemi fluviali non regolati rimasti in Finlandia e nell\'UE, secondo l\'autorità ambientale finlandese (ymparisto.fi). Il suo salmone selvatico si è ripreso abbastanza da tenere aperta nel 2026 la pesca con limiti rigorosi, due salmoni a pescatore per l\'intera stagione. È l\'immagine speculare del Teno, e la prova che le regole possono funzionare.',
         },
       ],
     },
     firstThings: {
       title: 'Due cose da sistemare prima',
-      body1: 'La Finlandia applica un sistema a due livelli. Il primo è la tariffa nazionale di gestione ittica (kalastonhoitomaksu), dovuta da chiunque abbia tra 18 e 69 anni e peschi con esca artificiale, cucchiaino o traina: 47 € per l\'anno solare, 16 € per sette giorni o 6 € per un giorno nel 2026, secondo eräluvat.fi. Gli under 18 e tutti i 70enni e oltre ne sono esenti. Il secondo livello è un permesso specifico dello specchio d\'acqua, per il lago o il fiume esatto in cui pesca.',
-      body2: 'La grande eccezione: la semplice pesca a galleggiante e la pesca sul ghiaccio (pilkki) sono un diritto generale gratuito per tutti, a qualsiasi età, senza tariffa né permesso, sulle acque ordinarie. Conta anche la latitudine: gran parte della Lapponia si trova a nord della linea dei 67°N, dove diverse misure minime sono più basse. Controlli sempre il suo punto esatto sulla mappa ufficiale delle restrizioni prima di partire.',
+      body1: "La Finlandia applica un sistema a due livelli. Il primo è la tariffa nazionale di gestione ittica (kalastonhoitomaksu), dovuta da chiunque abbia tra 18 e 69 anni e peschi con esca artificiale, cucchiaino o traina. Nel 2026 e nel 2027 costa 47 € per l'anno solare, 16 € per sette giorni o 6 € per un giorno, secondo eräluvat.fi. Gli under 18 e chi ha 70 anni o più ne sono esenti. Il secondo livello è un permesso specifico per ogni lago o fiume. Serve nelle rapide e nei tratti di corrente dei fiumi da salmone e da trota, nei siti speciali e ogni volta che pesca con più canne.",
+      body2: 'C\'è una grande eccezione. La semplice pesca a galleggiante e la pesca sul ghiaccio (pilkki) sono un diritto generale gratuito per tutti, a qualsiasi età, senza tariffa né permesso, sulle acque ordinarie. Conta anche la latitudine, perché gran parte della Lapponia si trova a nord della linea dei 67°N, dove diverse misure minime sono più basse. Controlli sempre il suo punto esatto sulla mappa ufficiale delle restrizioni prima di partire.',
       feeLink: 'Tariffa nazionale: eräluvat.fi',
       mapLink: 'Mappa delle restrizioni: kalastusrajoitus.fi',
     },
     rivers: {
       title: 'I fiumi',
-      lead: 'Sei acque che valgono il viaggio, con lo stato 2026 in evidenza. Le cifre di stagione, misura e quota cambiano ogni anno: ogni scheda cita la propria fonte ufficiale, quindi verifichi prima di pescare.',
+      lead: 'Sei corsi d\'acqua che valgono il viaggio, con lo stato 2026 in evidenza. Le cifre di stagione, misura e quota cambiano ogni anno. Ogni scheda cita la propria fonte ufficiale, quindi verifichi prima di pescare.',
       cards: [
         {
           name: 'Tornio–Muonio–Könkämäeno',
           badge: 'Salmone aperto 2026',
-          body: 'Il fiume da salmone atlantico realistico su cui pianificare un viaggio finché il Teno è chiuso. Un sistema di confine a corso libero condiviso con la Svezia, con tratti classici a Pello, Kolari, Muonio ed Enontekiö. La stagione del salmone 2026 va dall\'8 giugno al 15 agosto con tetti rigorosi. Tutti i dettagli nel riquadro qui sotto. Cifre di stagione e misura secondo l\'area 2502 di eräluvat.fi e valtioneuvosto.fi.',
+          body: 'Il fiume da salmone atlantico su cui ha senso pianificare un viaggio finché il Teno è chiuso. Un sistema di confine a corso libero condiviso con la Svezia, con tratti classici a Pello, Kolari, Muonio ed Enontekiö. La stagione del salmone 2026 va dall\'8 giugno al 15 agosto con limiti rigorosi. Tutti i dettagli nel riquadro qui sotto. Cifre di stagione e misura secondo l\'area 2502 di eräluvat.fi e valtioneuvosto.fi.',
           crNote: 'Cattura e rilascio: tutte le trote vanno rilasciate (la trota di mare è protetta) e, una volta trattenuti due salmoni, la stagione è finita.',
           officialLabel: 'Permesso: eräluvat.fi area 2502',
         },
         {
           name: 'Teno / Tana',
           badge: 'Salmone chiuso 2026',
-          body: 'La pesca al salmone atlantico sul canale principale del Teno è vietata per il 2026, in vigore fino al 31 dicembre in base all\'accordo Teno tra Finlandia e Norvegia. Non pianifichi un viaggio di pesca al salmone qui. Può comunque pescare altre specie (temolo, coregone, trota) con il permesso «altre specie» da 20 €/giorno, solo attrezzatura leggera a mosca, in vendita esclusivamente nel negozio ufficiale tenonkalaluvat.fi. Stato secondo valtioneuvosto.fi e tenonkalatalousalue.fi.',
+          body: 'La pesca al salmone atlantico sul corso principale del Teno è vietata per il 2026, con divieto in vigore fino al 31 dicembre in base all\'accordo sul Teno tra Finlandia e Norvegia. Non pianifichi un viaggio di pesca al salmone qui. Può comunque pescare altre specie (temolo, coregone, trota) con il permesso «altre specie» da 20 €/giorno, solo attrezzatura leggera a mosca, in vendita esclusivamente nel negozio ufficiale tenonkalaluvat.fi. Stato secondo valtioneuvosto.fi e tenonkalatalousalue.fi.',
           crNote: 'Il salmone e il salmerino di mare sono esclusi dal permesso altre specie. Rilasciare un salmone preso per caso è obbligatorio, non una scelta.',
           officialLabel: 'Permesso: tenonkalaluvat.fi',
         },
         {
           name: 'Ounasjoki',
           badge: 'Temolo e trota',
-          body: 'Un affluente protetto a corso libero di circa 300 km del Kemijoki, che scende da Enontekiö fino a Rovaniemi. Non c\'è risalita di salmone. È un fiume da temolo e trota. La pesca a lancio e a jig è libera in acqua ferma ma vietata nei tratti a corrente (una regola delle acque migratorie), perciò serve il permesso a canna di Metsähallitus più la tariffa nazionale. Permessi tramite eräluvat.fi e l\'area ittica dell\'Ounasjoki.',
+          body: 'Un affluente protetto a corso libero di circa 300 km del Kemijoki, che scende da Enontekiö fino a Rovaniemi. Non c\'è risalita di salmone. È un fiume da temolo e trota. La pesca con il galleggiante e a jig è libera in acqua ferma ma vietata nei tratti a corrente (una regola per le acque con pesci migratori), perciò serve il permesso di pesca con la canna di Metsähallitus più la tariffa nazionale. Permessi tramite eräluvat.fi e l\'area ittica dell\'Ounasjoki.',
           crNote: 'La trota di fiume è protetta dal 1º settembre al 30 novembre; la chiusura primaverile del temolo (1 apr–31 mag) vale a sud dei 67°N. Controlli il suo tratto.',
           officialLabel: 'Permesso: eräluvat.fi (Ounasjoki)',
         },
         {
           name: 'Ivalojoki',
           badge: 'Temolo e trota, lunedì chiuso',
-          body: 'Terra di ricerca dell\'oro che sfocia nel lago Inari, e il fiume di frega chiave per la trota lacustre selvatica di Inari. La stagione 2026 sul tratto Toloskoski–Appisjokisuu va dal 17 giugno al 31 agosto, con ogni pesca chiusa ogni lunedì (00:00–23:59) dal 15 giugno. Date secondo l\'area 1581 di eräluvat.fi.',
-          crNote: 'La trota lacustre del ceppo di Inari è protetta: le trote con pinna adiposa intatta sotto i 50 cm (a nord dei 67°N) tornano subito in acqua, e il fiume chiude alla trota dal 1º set al 30 nov.',
+          body: 'Un fiume di cercatori d\'oro che sfocia nel lago Inari, e il principale fiume di riproduzione della trota lacustre selvatica di Inari. La stagione 2026 sul tratto Toloskoski–Appisjokisuu va dal 17 giugno al 31 agosto, con divieto totale di pesca ogni lunedì (00:00–23:59) dal 15 giugno. Date secondo l\'area 1581 di eräluvat.fi.',
+          crNote: 'La trota lacustre del ceppo di Inari è protetta. Le trote con pinna adiposa intatta sotto i 50 cm (a nord dei 67°N) vanno rimesse subito in acqua, e il fiume chiude alla trota dal 1º set al 30 nov.',
           officialLabel: 'Permesso: eräluvat.fi area 1581',
         },
         {
@@ -96,17 +96,17 @@ const it: SectionCopy = {
           officialLabel: 'Regole: simojoki.com',
         },
         {
-          name: 'Acque selvagge a mosca',
-          badge: 'Temolo e trota remoti',
-          body: 'Per chi è disposto a camminare: il Lutto e il Suomujoki nell\'area del parco di Urho Kekkonen, e il Käkkälö e il Pöyris nell\'alto sistema dell\'Ounasjoki. Temolo e trota solo a mosca in aree a permesso Metsähallitus, remote, poco pescate, e dove conviene confermare l\'area di permesso esatta su eräluvat.fi prima di partire.',
-          crNote: 'Gli stock selvatici sono esigui e a crescita lenta; un tocco leggero e per lo più il rilascio li mantengono pescabili.',
+          name: 'Acque remote per la pesca a mosca',
+          badge: 'Temolo e trota in zone remote',
+          body: 'Per chi è disposto a camminare ci sono il Lutto e il Suomujoki nell\'area del parco Urho Kekkonen, e il Käkkälö e il Pöyris nell\'alto bacino dell\'Ounasjoki. Temolo e trota si pescano solo a mosca, nelle aree a permesso di Metsähallitus. Sono acque remote e poco pescate, e conviene confermare l\'area esatta del permesso su eräluvat.fi prima di partire.',
+          crNote: 'Gli stock di queste acque remote sono esigui e crescono lentamente. Se si pesca poco e si rilascia quasi tutto, restano pescabili.',
           officialLabel: 'Permessi: eräluvat.fi',
         },
       ],
     },
     lakes: {
       title: 'I laghi',
-      body: 'Il lago Inari, il terzo più grande della Finlandia con circa 1.040 km², è il protagonista: temolo, persico e coregone a portata, più il pregiato salmerino artico (minimo di 45 cm a Inari, e cattura rara). È un\'acqua ampia ed esposta, quindi vada con un locale o una guida. Acque minori come l\'Ounasjärvi e i laghi dell\'area di Levi offrono persico, coregone e temolo con facilità. La pesca sul ghiaccio di base su tutti è gratuita; le uscite guidate si vendono ovunque. Misure minime e permessi secondo eräluvat.fi.',
+      body: 'Il lago Inari, il terzo più grande della Finlandia con circa 1.040 km², è il protagonista, con temolo, persico e coregone a portata di mano e il pregiato salmerino artico (misura minima di 45 cm a Inari, e cattura rara). È un lago grande ed esposto, quindi vada con una persona del posto o una guida. Laghi minori come l\'Ounasjärvi e quelli dell\'area di Levi offrono persico, coregone e temolo con facilità. Su tutti la semplice pesca sul ghiaccio è gratuita; le uscite guidate si vendono ovunque. Misure minime e permessi secondo eräluvat.fi.',
     },
     tornioBox: {
       title: 'Salmone del Tornio, prima di lanciare',
@@ -122,70 +122,70 @@ const it: SectionCopy = {
         { label: "16–25 ago", text: "Solo mosca o esca artificiale, ami senza ardiglione. Ogni salmone oltre i 65 cm va rilasciato subito." },
         { label: "Trota", text: "Ogni trota va rilasciata, viva o morta. La trota di mare è protetta." },
         { label: "Temolo", text: "Misura minima 30 cm a nord dei 67°N, 35 cm a sud." },
-        { label: "Dalla barca", text: "Al massimo 4 canne o mosche alla volta. Niente raffio né amo di sbarco con ardiglione." },
+        { label: "Dalla barca", text: "Al massimo 4 canne o mosche alla volta. Niente raffio né gancio con ardiglione per salpare il pesce." },
         { label: "Segnalazione di cattura", text: "Entro 14 giorni, compresi i pesci rilasciati." },
         { label: "Permessi", text: "Il permesso area 2502 di Eräluvat e la tariffa nazionale di gestione ittica. Servono entrambi." },
       ],
-      verifyLine: 'Cifre verificate con l\'area 2502 di eräluvat.fi e valtioneuvosto.fi per il 2026, ma le regole del salmone del Tornio vengono ridecise ogni primavera. Ricontrolli entrambe prima di partire.',
+      verifyLine: 'Cifre verificate con l\'area 2502 di eräluvat.fi e valtioneuvosto.fi per il 2026, ma le regole del salmone del Tornio vengono ridecise ogni primavera. Ricontrolli entrambe le fonti prima di partire.',
       ctaStay: 'Confronta gli alloggi a Pello',
     },
     iceFishing: {
       title: 'Pesca sul ghiaccio, la via d\'ingresso facile',
-      body: 'La pilkki, una corta canna e un\'esca a jig, è la pesca più adatta ai principianti in Lapponia: gratuita, senza permesso, a qualsiasi età, sui laghi ordinari nell\'ambito dei diritti generali di pesca della Finlandia (secondo eräluvat.fi). Le eccezioni sono le rapide dei fiumi da salmone, le zone vietate e certi siti speciali, oltre a tutto ciò che va oltre la singola canna (bilance, reti, palamiti) che richiede la tariffa e un permesso. Acque migliori: il lago Inari, l\'Ounasjärvi e i laghi dell\'area di Levi per persico, coregone e temolo.',
+      body: 'La pilkki, una canna corta e un\'esca a jig, è la pesca più adatta ai principianti in Lapponia. È gratuita, senza permesso, a qualsiasi età, sui laghi ordinari nell\'ambito dei diritti generali di pesca della Finlandia (secondo eräluvat.fi). Le eccezioni sono le rapide dei fiumi da salmone, le zone vietate e certi siti speciali, oltre a tutto ciò che va oltre la singola canna (tip-up, reti, palamiti), che richiede la tariffa e un permesso. Le acque migliori sono il lago Inari, l\'Ounasjärvi e i laghi dell\'area di Levi, per persico, coregone e temolo.',
       safetyTitle: 'Sicurezza sul ghiaccio',
-      safetyBody: 'Il ghiaccio del lago è inaffidabile vicino a immissari, emissari, rapide e zone di abbassamento dei bacini. Controlli lo spessore, resti lontano dall\'acqua corrente e porti una guida locale sulle grandi acque aperte come Inari. Questo è un consiglio di sicurezza, non una regola, ma i laghi non fanno sconti.',
+      safetyBody: 'Il ghiaccio del lago è inaffidabile vicino a immissari, emissari e rapide, e nei bacini artificiali dove il livello scende. Controlli lo spessore, resti lontano dall\'acqua corrente e vada con una guida locale sulle grandi acque aperte come Inari. Questo è un consiglio di sicurezza, non una regola, ma i laghi non fanno sconti.',
       cta: 'Prenota un\'uscita guidata di pesca sul ghiaccio',
     },
     licenses: {
       title: 'Licenze e permessi',
-      fee: 'Tariffa nazionale di gestione ittica (2026): 47 € per l\'anno solare, 16 € per sette giorni o 6 € per un giorno, secondo eräluvat.fi. Obbligatoria per chi pesca con esca artificiale, spinning e traina dai 18 ai 69 anni; gratuita per gli under 18 e per chiunque abbia 70 anni o più (e per chi ha compiuto 65 anni entro il 31 dicembre 2023). Conservi la ricevuta.',
-      freeRights: 'Diritti generali gratuiti: la pesca a galleggiante, la pesca sul ghiaccio (pilkki) e il montaggio per l\'aringa del Baltico sono gratuiti per tutti, senza tariffa né permesso. Anche la pesca con esca artificiale a singola canna è un diritto generale, ma la fascia 18–69 anni deve comunque pagare la tariffa nazionale per praticarla. Nulla di tutto ciò vale nelle rapide a pesci migratori né sui siti vietati o speciali.',
-      waterPermits: 'Permessi specifici dello specchio d\'acqua: oltre alla tariffa, la pesca con esca artificiale o a più canne richiede un permesso per l\'acqua esatta, permessi per acque demaniali di Metsähallitus tramite eräluvat.fi, permessi locali di osakaskunta / area ittica sulle acque condivise, o gli speciali permessi dei fiumi di confine per il Teno e il Tornio. Le condizioni di ogni permesso sono spesso più severe dei minimi nazionali.',
-      sizesTitle: 'Misure minime nazionali (minimi; le regole locali possono essere più severe)',
+      fee: "Tariffa nazionale di gestione ittica (2026 e 2027): 47 € per l'anno solare, 16 € per sette giorni o 6 € per un giorno, secondo eräluvat.fi. Obbligatoria per chi pesca con esca artificiale, spinning e traina dai 18 ai 69 anni; gratuita per gli under 18 e per chiunque abbia 70 anni o più (e per chi ha compiuto 65 anni entro il 31 dicembre 2023). Conservi la ricevuta.",
+      freeRights: 'Diritti generali gratuiti: la pesca a galleggiante, la pesca sul ghiaccio (pilkki) e la lenza per l\'aringa del Baltico sono gratuiti per tutti, senza tariffa né permesso. Anche la pesca con esca artificiale a singola canna è un diritto generale, ma la fascia 18–69 anni deve comunque pagare la tariffa nazionale per praticarla. Nulla di tutto ciò vale nelle rapide con pesci migratori né sui siti vietati o speciali.',
+      waterPermits: 'Oltre alla tariffa serve un permesso per quelle acque se pesca nelle rapide o nei tratti di corrente di un fiume da salmone o da trota, in un sito speciale o con più canne. Sono i permessi per le acque demaniali di Metsähallitus tramite eräluvat.fi, i permessi locali di osakaskunta / area ittica sulle acque condivise, o i permessi speciali dei fiumi di confine per il Teno e il Tornio. Le condizioni di ogni permesso sono spesso più severe dei minimi nazionali.',
+      sizesTitle: 'Misure minime nazionali, che le regole locali possono rendere più severe',
       sizes: [
         'Salmone: 60 cm in generale, 50 cm nel golfo di Botnia a nord dei 63°30′N. Chiusura del fiume dal 1º set al 30 nov.',
         'Trota (pinna adiposa intatta): 50 cm a nord dei 67°N, 60 cm tra i 64° e i 67°N. Totalmente protetta in tutte le aree marine dal 2019.',
         'Temolo: 30 cm a nord dei 67°N, 35 cm a sud; chiusura primaverile dal 1º apr al 31 mag nelle acque interne a sud dei 67°N.',
         'Lucioperca (kuha): 42 cm. Luccio e persico: nessuna misura minima nazionale.',
         'Salmerino artico: 45 cm nel lago Inari. Coregone: nessuna misura minima nazionale.',
-        'Questi sono minimi nazionali del Decreto sulla pesca (1360/2015); i centri ELY possono adeguarli del ±20 % e le regole specifiche di ciascun fiume prevalgono, secondo eräluvat.fi e mmm.fi.',
+        'Questi sono minimi nazionali del Decreto sulla pesca (1360/2015); le autorità regionali (elinvoimakeskus) possono adeguarli del ±20 % e le regole specifiche di ciascun fiume prevalgono, secondo eräluvat.fi e mmm.fi.',
       ],
-      alwaysCheck: 'Controlli sempre kalastusrajoitus.fi per la sua acqua esatta prima di pescare: mostra ogni restrizione ai sensi della legge sulla pesca, le decisioni ELY e le aree protette.',
+      alwaysCheck: 'Controlli sempre kalastusrajoitus.fi per le acque in cui vuole pescare, perché mostra ogni restrizione ai sensi della legge sulla pesca, le decisioni delle autorità regionali e le aree protette.',
     },
     teno: {
       title: 'Il Teno, in dettaglio',
-      body: 'Il Teno (Tenojoki / Tana) è un fiume di confine Finlandia–Norvegia con un proprio sistema bilaterale di quote. La pesca al salmone atlantico è vietata per la stagione 2026, in vigore fino al 31 dicembre in base al protocollo dell\'accordo di pesca del Teno, un divieto che regge dal 2021 e viene rideciso ogni anno. (Un decreto 2026 sugli affluenti, 367/2026, disciplina le acque laterali dal 1º giugno.) Stato secondo valtioneuvosto.fi e tenonkalatalousalue.fi.',
+      body: 'Il Teno (Tenojoki / Tana) è un fiume di confine Finlandia–Norvegia con un proprio sistema bilaterale di quote. La pesca al salmone atlantico è vietata per la stagione 2026. Il divieto, in vigore fino al 31 dicembre in base al protocollo dell\'accordo di pesca del Teno, esiste dal 2021 e viene rideciso ogni anno. (Un decreto del 2026, il 367/2026, disciplina gli affluenti dal 1º giugno.) Stato secondo valtioneuvosto.fi e tenonkalatalousalue.fi.',
       whatYouCan: 'Cosa può fare: acquistare la «licenza di pesca per altre specie», 20 €/giorno per gli adulti, 10 €/giorno per gli under 18, per temolo, coregone e trota, solo attrezzatura leggera a mosca, valida dal 10 giugno al 20 agosto 2026, oltre alla tariffa nazionale. Salmone e salmerino di mare sono esclusi.',
-      warnThirdParty: 'La acquisti solo nel negozio ufficiale, tenonkalaluvat.fi. Non prenoti il permesso legale tramite siti terzi: un permesso errato o non valido su un fiume di confine significa pescare illegalmente.',
+      warnThirdParty: 'La acquisti solo nel negozio ufficiale, tenonkalaluvat.fi. Non prenoti il permesso di pesca tramite siti terzi, perché un permesso errato o non valido su un fiume di confine significa pescare illegalmente.',
     },
     norway: {
       title: 'Pesca in mare e granchio reale in Norvegia',
-      seaBody: 'La pesca in mare in Norvegia è gratuita per tutti, ma gli stranieri possono usare solo attrezzi tenuti in mano: canna, lenza a mano o jig; reti, nasse e palamiti sono vietati (ed è proprio per questo che non può autocatturare il granchio reale). Vendere il pescato è illegale. Il merluzzo invernale al largo del Finnmark è il richiamo, con anche l\'ippoglosso e il merluzzo carbonaro. La Norvegia pubblica le sue misure minime su lovdata.no (Høstingsforskriften §47): merluzzo 44 cm al largo a nord dei 62°N (55 cm sottocosta), eglefino 40 cm, ippoglosso 84 cm e 7,2 kg, merluzzo carbonaro 45 cm a canna. Una regola dura a parte: rilasci ogni ippoglosso oltre i 2 metri. Resti a 100 m dagli allevamenti ittici, indossi il giubbotto salvagente, e tenga presente che è richiesta una patente nautica per chiunque sia nato nel 1980 o dopo su imbarcazioni più grandi.',
+      seaBody: 'La pesca in mare in Norvegia è gratuita per tutti, ma gli stranieri possono usare solo attrezzi a mano, cioè canna, lenza a mano o jig. Reti, nasse e palamiti sono vietati (ed è proprio per questo che non può catturare da sé il granchio reale). Vendere il pescato è illegale. Il richiamo è il merluzzo invernale al largo del Finnmark, ma ci sono anche l\'ippoglosso e il merluzzo carbonaro. La Norvegia pubblica le sue misure minime su lovdata.no (Høstingsforskriften §47). Sono 44 cm per il merluzzo al largo a nord dei 62°N (55 cm sottocosta), 40 cm per l\'eglefino, 84 cm e 7,2 kg per l\'ippoglosso e 45 cm per il merluzzo carbonaro pescato a canna. C\'è poi una regola severa a parte, che impone di rilasciare ogni ippoglosso oltre i 2 metri. Resti a 100 m dagli allevamenti ittici, indossi il giubbotto salvagente e tenga presente che per le imbarcazioni più grandi chi è nato nel 1980 o dopo deve avere la patente nautica.',
       exportTitle: 'Regola di esportazione per portare il pesce a casa',
-      exportBody: 'Mangiare sul posto, o una giornata di pesca gratuita, va bene. Per portare pesce oltre il confine è limitato a 15 kg a persona, due volte per anno solare nel 2026, che scendono a 10 kg dal 1º gennaio 2027, e solo se il pescato proviene da un\'impresa di pesca turistica registrata presso la Direzione della Pesca, che deve presentare segnalazioni di cattura giornaliere ed emettere il suo documento di esportazione. Età minima 12 anni; i pesci trofeo non contano ai fini del limite. Portare oltre confine un frigo di merluzzo pescato da uno scoglio qualsiasi non è consentito. Secondo fiskeridir.no e toll.no.',
+      exportBody: "Mangiare il pesce sul posto, o una giornata di pesca gratuita, va bene. Per portare pesce oltre il confine il limite è di 10 kg a persona, due volte per anno solare (15 kg fino alla fine del 2026). È permesso solo se il pescato proviene da un'impresa di pesca turistica registrata presso la Direzione della Pesca, che deve presentare segnalazioni di cattura giornaliere ed emettere il suo documento di esportazione. Età minima 12 anni. Un pesce trofeo non si può portare via in aggiunta al limite. Portare oltre confine una borsa frigo di merluzzo pescato da uno scoglio qualsiasi non è consentito. Secondo fiskeridir.no e toll.no.",
       crabTitle: 'Granchio reale solo con un operatore autorizzato',
-      crabBody: 'I turisti non possono catturare il granchio reale da soli: è legale unicamente tramite un operatore autorizzato che detenga una quota turistica assegnata, concentrata intorno a Kirkenes e al Varanger. L\'area regolata da quote della Norvegia si trova a est dei 26°E (grosso modo Capo Nord), dove il carapace minimo è di 13 cm e la quota turistica 2026 è di 10 tonnellate di granchi maschi; a ovest di quella linea c\'è una zona libera di contenimento. Chieda al suo operatore le regole vigenti di misura e sesso. Sono loro a detenere le condizioni del permesso. Secondo fiskeridir.no.',
+      crabBody: 'I turisti non possono catturare il granchio reale da soli. È legale unicamente tramite un operatore autorizzato con una quota turistica assegnata, e questi operatori si trovano soprattutto intorno a Kirkenes e nel Varanger. L\'area regolata da quote della Norvegia si trova a est dei 26°E (grosso modo Capo Nord), dove il carapace minimo è di 13 cm e la quota turistica 2026 è di 10 tonnellate di granchi maschi; a ovest di quella linea c\'è una zona di contenimento a pesca libera. Chieda al suo operatore le regole in vigore su misura e sesso dei granchi, perché è lui ad avere le condizioni del permesso. Secondo fiskeridir.no.',
       cta: 'Prenota un safari al granchio reale',
       ribLabel: 'Safari estivo in gommone RIB',
-      carNote: 'Arrivarci significa guidare in Norvegia. Veda la nota sul noleggio auto qui sotto, perché la maggior parte delle auto da broker richiede una preautorizzazione e una tariffa transfrontaliera prima di lasciarla passare.',
+      carNote: 'Arrivarci significa entrare in Norvegia in auto. Veda la nota sul noleggio qui sotto, perché la maggior parte delle auto noleggiate tramite intermediari richiede una preautorizzazione e un supplemento per il passaggio del confine.',
     },
     gettingThere: {
       title: 'Come arrivare e noleggiare un\'auto',
-      body: 'I fiumi sono lontani dagli aeroporti, quindi un\'auto è praticamente indispensabile. Rovaniemi (RVN) apre i fiumi occidentali; Kittilä (KTT) è comoda per Ylläs, Kolari e Muonio; Ivalo (IVL) raggiunge Inari, Utsjoki, Nuorgam e il tragitto verso Kirkenes. Un avvertimento che vale la pena ripetere: molte auto da broker richiedono una preautorizzazione e una tariffa transfrontaliera (visti circa 60 €) per entrare in Norvegia. Dichiari il passaggio al ritiro, altrimenti il contratto è nullo. Alcuni fornitori locali includono di serie la copertura transfrontaliera nordica.',
-      cta: 'Noleggia un\'auto da Rovaniemi',
+      body: 'I fiumi sono lontani dagli aeroporti, quindi un\'auto è praticamente indispensabile. Rovaniemi (RVN) è comoda per i fiumi occidentali, Kittilä (KTT) per Ylläs, Kolari e Muonio, Ivalo (IVL) per Inari, Utsjoki, Nuorgam e il tragitto verso Kirkenes. Attenzione, per entrare in Norvegia molte auto noleggiate tramite intermediari richiedono una preautorizzazione e un supplemento per il passaggio del confine (circa 60 € nei casi visti). Dichiari il passaggio al ritiro dell\'auto, altrimenti il contratto è nullo. Alcuni noleggi locali includono già la copertura per i Paesi nordici.',
+      cta: 'Noleggi un\'auto a Rovaniemi',
     },
     gear: {
       title: 'Cosa mettere in valigia',
-      body: 'I fiumi estivi richiedono waders traspiranti, strati e protezione dai moscerini; l\'acqua resta fredda anche sotto il sole di mezzanotte. La pilkki invernale richiede attrezzatura davvero isolante, una trivella da ghiaccio e qualcosa di caldo su cui sedersi. Non serve molto per iniziare: una corta canna, una manciata di jig e un thermos caldo bastano per un primo giorno sul ghiaccio. Compri o noleggi sul posto se viaggia leggero.',
+      body: 'I fiumi estivi richiedono waders traspiranti, abbigliamento a strati e protezione dai moscerini; l\'acqua resta fredda anche sotto il sole di mezzanotte. La pilkki invernale richiede abbigliamento ben isolante, una trivella da ghiaccio e qualcosa di caldo su cui sedersi. Non serve molto per iniziare. Una canna corta, qualche jig e un thermos caldo bastano per un primo giorno sul ghiaccio. Compri o noleggi sul posto se viaggia leggero.',
     },
     season: {
       title: 'La stagione in breve',
       rows: [
-        { period: 'gen–apr', what: 'Pesca sul ghiaccio al top sui laghi gelati: gratuita, adatta alle famiglie, a qualsiasi età.' },
+        { period: 'gen–apr', what: 'Il periodo migliore per la pesca sul ghiaccio sui laghi gelati, gratuita, adatta alle famiglie, a qualsiasi età.' },
         { period: 'apr–mag', what: 'Chiusura primaverile del temolo nelle acque interne a sud dei 67°N (1 apr–31 mag).' },
         { period: 'giugno', what: 'Aprono i fiumi; il salmone del Tornio apre l\'8 giugno; il Teno resta chiuso al salmone; l\'Ivalojoki chiude ogni lunedì dal 15 giugno.' },
         { period: 'lug–metà ago', what: 'Picco del salmone estivo sul Tornio e sul Simojoki.' },
-        { period: '16–25 ago', what: 'Coda con restrizioni del Tornio: mosca o esca artificiale, ami senza ardiglione, rilasci ogni salmone oltre i 65 cm.' },
+        { period: '16–25 ago', what: 'Fine stagione con restrizioni sul Tornio, solo mosca o esca artificiale e ami senza ardiglione, con rilascio di ogni salmone oltre i 65 cm.' },
         { period: '1 set–30 nov', what: 'Chiusura autunnale dei fiumi per trota e salmone in fiumi e torrenti.' },
         { period: 'Fonti', what: 'Date secondo eräluvat.fi, valtioneuvosto.fi e simojoki.com. Riverifichi ogni stagione.' },
       ],
@@ -195,11 +195,11 @@ const it: SectionCopy = {
       items: [
         {
           q: 'Serve una licenza per la pesca sul ghiaccio?',
-          a: 'No. La pesca sul ghiaccio di base (pilkki) con una singola canna da pilkki rientra nel diritto di libero accesso alla natura, gratuito per tutti e a qualsiasi età, senza tariffa né permesso, sui laghi ordinari. Cambia solo alle rapide dei fiumi da salmone, nelle zone vietate e sui siti speciali, o se usa bilance, reti o palamiti, che richiedono la tariffa nazionale e un permesso dello specchio d\'acqua (eräluvat.fi).',
+          a: 'No. La pesca sul ghiaccio di base (pilkki) con una singola canna da pilkki rientra nel diritto di libero accesso alla natura, gratuito per tutti e a qualsiasi età, senza tariffa né permesso, sui laghi ordinari. Cambia solo alle rapide dei fiumi da salmone, nelle zone vietate e sui siti speciali, o se usa tip-up, reti o palamiti, che richiedono la tariffa nazionale e un permesso per quelle acque (eräluvat.fi).',
         },
         {
           q: 'Posso pescare il salmone nel Teno nel 2026?',
-          a: 'No. La pesca al salmone atlantico sul canale principale del Teno è vietata per il 2026, in vigore fino al 31 dicembre in base all\'accordo Teno tra Finlandia e Norvegia. Può pescare altre specie (temolo, coregone, trota) con il permesso «altre specie» da 20 €/giorno di tenonkalaluvat.fi, con il salmone escluso.',
+          a: 'No. La pesca al salmone atlantico sul corso principale del Teno è vietata per il 2026, con divieto in vigore fino al 31 dicembre in base all\'accordo sul Teno tra Finlandia e Norvegia. Può pescare altre specie (temolo, coregone, trota) con il permesso «altre specie» da 20 €/giorno di tenonkalaluvat.fi, con il salmone escluso.',
         },
         {
           q: 'Quanti salmoni posso trattenere sul Tornio?',
@@ -207,34 +207,34 @@ const it: SectionCopy = {
         },
         {
           q: 'Posso portare a casa il mio pescato dalla Norvegia?',
-          a: 'Solo tramite un campo di pesca turistica registrato. Il limite di esportazione è di 15 kg a persona, due volte per anno solare nel 2026 (che scendono a 10 kg dal 1º gennaio 2027), il pescato deve provenire da un\'impresa registrata presso la Direzione della Pesca, e l\'età minima è di 12 anni. Una giornata di pesca gratuita per mangiare sul posto va bene; esportare pesce catturato per conto proprio no (fiskeridir.no).',
+          a: "Solo tramite un campo di pesca turistica registrato. Il limite di esportazione è di 10 kg a persona, due volte per anno solare (15 kg fino alla fine del 2026), il pescato deve provenire da un'impresa registrata presso la Direzione della Pesca, e l'età minima è di 12 anni. Una giornata di pesca gratuita per mangiare sul posto va bene; esportare pesce catturato per conto proprio no (fiskeridir.no).",
         },
         {
           q: 'Posso catturare il granchio reale da solo?',
-          a: 'No. I turisti non possono catturare il granchio reale direttamente: è legale unicamente tramite un operatore autorizzato che detenga una quota turistica assegnata, concentrata intorno a Kirkenes e al Varanger. Calare la propria nassa da granchio come visitatore è illegale (fiskeridir.no).',
+          a: 'No. I turisti non possono catturare il granchio reale direttamente. È legale unicamente tramite un operatore autorizzato con una quota turistica assegnata, e questi operatori si trovano soprattutto intorno a Kirkenes e nel Varanger. Calare la propria nassa da granchio come visitatore è illegale (fiskeridir.no).',
         },
         {
           q: 'Qual è la tariffa di pesca e chi è esente?',
-          a: 'La tariffa nazionale di gestione ittica per il 2026 è di 47 € per l\'anno solare, 16 € per sette giorni o 6 € per un giorno (eräluvat.fi). È richiesta per chi pesca con esca artificiale, spinning e traina dai 18 ai 69 anni; gli under 18 e chiunque abbia 70 anni o più ne sono esenti, così come chi ha compiuto 65 anni entro il 31 dicembre 2023.',
+          a: "La tariffa nazionale di gestione ittica per il 2026 e il 2027 è di 47 € per l'anno solare, 16 € per sette giorni o 6 € per un giorno (eräluvat.fi). È richiesta per chi pesca con esca artificiale, spinning e traina dai 18 ai 69 anni; gli under 18 e chiunque abbia 70 anni o più ne sono esenti, così come chi ha compiuto 65 anni entro il 31 dicembre 2023.",
         },
         {
           q: 'Quale fiume della Lapponia è il migliore per il salmone nel 2026?',
-          a: 'Il sistema Tornio–Muonio è l\'area di pesca al salmone atlantico aperta realistica finché il Teno è chiuso, con una stagione 2026 dall\'8 giugno al 15 agosto. Anche il Simojoki, nel sud della Lapponia, è aperto. Entrambi hanno tetti e regolamentazione stretta, quindi controlli eräluvat.fi prima di andare.',
+          a: 'Il sistema Tornio–Muonio è la scelta concreta per il salmone atlantico finché il Teno è chiuso, con una stagione 2026 dall\'8 giugno al 15 agosto. Anche il Simojoki, nel sud della Lapponia, è aperto. Entrambi hanno limiti e regole severe, quindi controlli eräluvat.fi prima di andare.',
         },
         {
-          q: 'Le misure minime cambiano davvero con la latitudine?',
-          a: 'Sì. Gran parte della Lapponia è a nord dei 67°N, dove diversi minimi sono più bassi: il temolo è di 30 cm a nord della linea contro i 35 cm a sud, e la trota con pinna adiposa intatta è di 50 cm a nord dei 67°N. Confermi sempre il suo tratto esatto, perché le regole di ciascun permesso possono essere più severe (eräluvat.fi).',
+          q: 'Le misure minime cambiano con la latitudine?',
+          a: 'Sì. Gran parte della Lapponia è a nord dei 67°N, dove diversi minimi sono più bassi. Per il temolo sono 30 cm a nord della linea contro i 35 cm a sud, e per la trota con pinna adiposa intatta 50 cm a nord dei 67°N. Verifichi sempre il suo tratto esatto, perché le regole di ciascun permesso possono essere più severe (eräluvat.fi).',
         },
       ],
     },
     crossLinks: [
       {
         title: 'Tutti i tour di pesca',
-        blurb: 'Pesca sul ghiaccio guidata, salmone ed esperienze di granchio reale da prenotare.',
+        blurb: 'Pesca sul ghiaccio guidata, salmone e safari al granchio reale da prenotare.',
       },
       {
         title: 'La natura d\'acqua dolce della Lapponia',
-        blurb: 'I fiumi e i laghi dietro la pesca, su LaplandNature.',
+        blurb: 'I fiumi e i laghi dove si pesca, su LaplandNature.',
       },
       {
         title: 'La Norvegia artica',
@@ -244,19 +244,19 @@ const it: SectionCopy = {
   },
   nav: {
     home: 'Home', destinations: 'Destinazioni', categories: 'Categorie', about: 'Chi siamo', fishing: 'Guida di pesca',
-    bookCta: 'Sfoglia i tour', bookCtaShort: 'Sfoglia i tour', allDestinations: 'Tutte le destinazioni →', allCategories: 'Tutte le categorie →',
+    bookCta: 'Sfogli i tour', bookCtaShort: 'Sfogli i tour', allDestinations: 'Tutte le destinazioni →', allCategories: 'Tutte le categorie →',
   },
   hero: {
     h1: "Prenota escursioni e attività in Lapponia.",
     sledLine: "Salga sulla slitta, guida Lei.",
-    eyebrowWinter: "Lapponia finlandese, aurora e avventure invernali",
+    eyebrowWinter: "Lapponia finlandese, aurora boreale e avventure invernali",
     leadWinter: "Husky, motoslitte, aurore boreali e saune. Ogni escursione è organizzata da un’azienda locale.",
-    eyebrow: 'Lapponia finlandese, dall\'aurora al sole di mezzanotte',
+    eyebrow: 'Lapponia finlandese, dall\'aurora boreale al sole di mezzanotte',
     lead: "Husky, saune a fumo e rafting sotto il sole di mezzanotte. Ogni escursione è organizzata da un’azienda locale.",
-    primaryCta: 'Sfoglia i tour', secondaryCta: 'Scelga la destinazione',
-    stayNearby: 'Alloggio vicino', stayNearbyDesc: 'Trip.com, tariffe migliori',
-    rentCar: 'Noleggia un\'auto', rentCarDesc: 'Dall\'aeroporto di Rovaniemi',
-    auroraTours: 'Tour aurora', auroraToursDesc: 'Operatori scelti con cura',
+    primaryCta: 'Sfogli i tour', secondaryCta: 'Scelga la destinazione',
+    stayNearby: 'Alloggio vicino', stayNearbyDesc: 'Tariffe su Sembo o Trip.com',
+    rentCar: 'Noleggi un\'auto', rentCarDesc: 'Dall\'aeroporto di Rovaniemi',
+    auroraTours: 'Tour aurora boreale', auroraToursDesc: 'Operatori scelti con cura',
     allCategories: 'Tutte le categorie', allCategoriesDesc: '9 modi per vivere l\'Artico',
     huskyReindeer: "Husky e renne",
     huskyReindeerDesc: "Giri in slitta e visite alle fattorie",
@@ -264,84 +264,84 @@ const it: SectionCopy = {
     snowmobileToursDesc: "Safari guidati",
     summerAdventures: "Avventure estive",
     summerAdventuresDesc: "Escursioni, fiumi, sole di mezzanotte",
-    scrollAria: 'Scorri verso le categorie',
+    scrollAria: 'Scorri fino alle categorie',
 
 
   },
   summerBand: {
-    eyebrow: "Stagione estiva, prenota ora",
+    eyebrow: "Stagione estiva, prenoti ora",
     h2: "L'estate in Lapponia è il segreto meglio custodito.",
-    lead: "Il sole di mezzanotte non tramonta mai. Le foreste si aprono. Risalgono i salmoni e i fjell virano al rosso del ruska da agosto. La maggior parte degli operatori ha ampia disponibilità fino a giugno, a luglio i posti migliori sono già andati.",
-    bookCta: 'Sfoglia i tour', browseCta: 'Sfoglia la guida estiva',
-    imageKicker: 'Categoria estate', imageH3: '8 modi per sentire il sole di mezzanotte',
+    lead: "Il sole di mezzanotte non tramonta mai. Le foreste si aprono. Risalgono i salmoni, e a settembre i fjell virano al rosso della ruska. La maggior parte degli operatori ha ampia disponibilità fino a giugno. A luglio i posti migliori sono già andati.",
+    bookCta: 'Sfogli i tour', browseCta: 'Sfogli la guida estiva',
+    imageKicker: 'Categoria estate', imageH3: 'Vivere il sole di mezzanotte',
     highlights: [
-      { title: 'Escursioni in fjell', body: 'Pallas-Yllästunturi, Karhunkierros, Hetta-Pallas, giornate lunghe, nessuna folla.' },
+      { title: 'Escursioni in fjell', body: 'Pallas-Yllästunturi, Karhunkierros, Hetta-Pallas. Giornate lunghe, nessuna folla.' },
       { title: 'Kayak e SUP', body: 'Isole del lago Inari, laghi del sole di mezzanotte, acque a specchio fino all\'una di notte.' },
       { title: 'Pesca al salmone con la mosca', body: 'Le risalite del salmone nel Tornionjoki raggiungono il picco a giugno-luglio.' },
-      { title: 'Tour al sole di mezzanotte', body: 'Fotografia, raccolta, mountain bike in fjell, luce 24 ore su 24.' },
+      { title: 'Tour al sole di mezzanotte', body: 'Fotografia, raccolta nel bosco, mountain bike in fjell, con luce 24 ore su 24.' },
     ],
-    gygTitle: 'I tour più prenotati della Lapponia in questo momento', gygEyebrow: 'Prenotabile ora · Cancellazione gratuita',
+    gygTitle: 'I tour più prenotati della Lapponia in questo momento', gygEyebrow: 'Prenotabili ora · Cancellazione gratuita',
   },
   destPicks: {
     kicker: "La nostra selezione",
     h2: (n, place) => `${['', '', '', 'Tre', 'Quattro', 'Cinque', 'Sei'][n] || n} escursioni verificate a ${place}`,
-    lede: (date) => `Le abbiamo aperte una per una il ${date} per controllare che siano ancora in vendita. Prezzo e date libere sono sulla pagina del partner, perciò non li riportiamo qui.`,
-    cta: "Vedi disponibilità",
-    disclosure: "Link di affiliazione: una prenotazione ci frutta una commissione, per te il prezzo è lo stesso.",
+    lede: (date) => `Il ${date} abbiamo aperto la pagina di ogni escursione per controllare che sia ancora in vendita. Prezzo e date libere sono sulla pagina del partner, perciò non li riportiamo qui.`,
+    cta: "Vedi la disponibilità",
+    disclosure: "Link di affiliazione. Se prenota da qui riceviamo una commissione, e per Lei il prezzo è lo stesso.",
   },
   hotelsStrip: {
     kicker: 'Dove soggiornare', h2: "Alloggio in Lapponia",
-    lead: "Iglù di vetro, baite e hotel in tutta la Lapponia. Confronta le strutture e scegli dove dormire.",
-    compareCta: 'Confronta hotel in Lapponia',
+    lead: "Iglù di vetro, baite e hotel in tutta la Lapponia. Confronti le strutture e scelga dove dormire.",
+    compareCta: 'Confronta gli hotel in Lapponia',
     lodging: [
-      { name: 'Iglù di vetro', blurb: 'Dorma sotto l\'aurora attraverso un tetto di vetro curvo.' },
+      { name: 'Iglù di vetro', blurb: 'Dorma sotto l\'aurora boreale, con un tetto di vetro curvo.' },
       { name: 'Baite in legno sul lago', blurb: 'Sauna a fumo, vasca riscaldata a legna, pontile privato. Tutto l\'anno.' },
       { name: 'Resort in fjell', blurb: 'Levi, Ylläs, Saariselkä e Ruka (Kuusamo, appena a sud della Lapponia), ski-in/ski-out più attività estive.' },
-      { name: 'Boutique in città', blurb: 'Rovaniemi, Kemi, Ivalo, hotel di design con cucina e accesso al centro.' },
-      { name: 'Cabine sauna a fumo', blurb: 'La vera esperienza savusauna, piccola, buia, incredibilmente calda.' },
+      { name: 'Boutique in città', blurb: 'Rovaniemi, Kemi, Ivalo. Hotel di design con cucina, comodi per il centro.' },
+      { name: 'Baite con sauna a fumo', blurb: 'La savusauna, piccola, buia, incredibilmente calda.' },
     ],
     comparePrices: 'Confronta i prezzi',
   },
   bookingCta: {
     eyebrow: "Servizi di aziende diverse", heading: "Alloggio e auto a noleggio in Lapponia",
-    blurb: "La baita la prenota con Lomarengas e l’auto con DiscoverCars. LaplandVibes non organizza viaggi: il contratto lo conclude direttamente con l’azienda.",
-    activities: 'Attività', activitiesDesc: 'Safari husky, motoslitte, tour aurora, pesca sul ghiaccio, conferma immediata via GetYourGuide.',
-    browseTours: 'Sfoglia i tour',
+    blurb: "La baita la prenota con Lomarengas e l’auto con DiscoverCars. LaplandVibes non organizza viaggi. Il contratto lo conclude direttamente con l’azienda.",
+    activities: 'Attività', activitiesDesc: 'Safari con gli husky, motoslitte, tour per l\'aurora boreale e pesca sul ghiaccio, con conferma immediata via GetYourGuide.',
+    browseTours: 'Sfogli i tour',
     stayNearby: 'Alloggio vicino', stayNearbyDesc: "Iglù di vetro, baite, hotel ski-in.",
     compareHotels: "Confronta gli alloggi",
-    rentCar: 'Noleggia un\'auto', rentCarDesc: 'Confronti gli autonoleggi negli aeroporti di Rovaniemi, Kittilä, Ivalo e Kemi. Pneumatici invernali inclusi.',
+    rentCar: 'Noleggi un\'auto', rentCarDesc: 'Confronti gli autonoleggi negli aeroporti di Rovaniemi, Kittilä, Ivalo e Kemi. Pneumatici invernali inclusi.',
     findBestPrice: 'Trova il miglior prezzo',
     disclaimer: 'ⓘ Questa pagina contiene link di affiliazione. LaplandVibes può ricevere una commissione sulle Sue prenotazioni, senza alcun costo aggiuntivo per Lei.',
   },
   newsletter: {
-    eyebrow: 'La newsletter #LaplandVibes', h2: 'Riceva le finestre di prenotazione che si esauriscono sempre.',
-    lead: "Un'e-mail breve quando c'è qualcosa che vale la pena segnalare: come si preannuncia la stagione dell'aurora, quali operatori restano aperti nella stagione del fango e quali tour si esauriscono per primi.",
+    eyebrow: 'La newsletter #LaplandVibes', h2: 'Sappia in tempo quando aprono le prenotazioni che vanno sempre esaurite.',
+    lead: "Un'e-mail breve quando c'è qualcosa che vale la pena segnalare, come l'andamento della stagione dell'aurora boreale, gli operatori aperti durante il disgelo e i tour che si esauriscono per primi.",
     benefits: [
-      { title: "Capire l'aurora", body: "Quando la stagione è al culmine, come leggere l'indice Kp e quali mesi hanno i cieli più bui." },
-      { title: 'Cosa è aperto ora', body: 'Vere finestre stagionali per husky, motoslitte e saune.' },
-      { title: 'Consigli da insider', body: 'I tour di stagione e quando aprono le prenotazioni.' },
+      { title: "Capire l'aurora boreale", body: "Quando la stagione è al culmine, come leggere l'indice Kp e quali mesi hanno i cieli più bui." },
+      { title: 'Cosa è aperto ora', body: 'I periodi giusti per husky, motoslitte e saune.' },
+      { title: 'Consigli locali', body: 'I tour di stagione e quando aprono le prenotazioni.' },
     ],
     emailPlaceholder: 'Il Suo indirizzo e-mail', subscribeBtn: 'Iscriviti', subscribingBtn: 'Iscrizione…',
-    successTitle: 'Ci siamo quasi.', successBody: 'Conferma l\'iscrizione dall\'e-mail che Le abbiamo appena inviato.',
-    alreadyTitle: 'Già nella lista!', alreadyBody: 'Sembra che Lei sia già iscritto, a presto.',
+    successTitle: 'Ci siamo quasi.', successBody: 'Confermi l\'iscrizione dall\'e-mail che Le abbiamo appena inviato.',
+    alreadyTitle: 'Già nella lista!', alreadyBody: 'L\'iscrizione risulta già attiva. A presto.',
     footnote: 'Disiscrizione in qualsiasi momento.', errorFallback: 'Iscrizione non riuscita. Per favore riprovi.',
   },
-  activityCard: { findBook: 'Trova e prenota', browseTours: 'Sfoglia i tour', planVisit: 'Pianifica la visita' },
+  activityCard: { findBook: 'Trova e prenota', browseTours: 'Sfogli i tour', planVisit: 'Pianifica la visita' },
   home: {
     metaTitle: "Escursioni e attività in Lapponia",
     metaDescription: "Safari in motoslitta, slitte trainate dai husky, cacce all'aurora e saune a fumo a Rovaniemi, Levi, Ylläs, Saariselkä e altre sei destinazioni.",
-    ogTitle: 'LaplandActivities: esperienze artiche scelte con cura',
+    ogTitle: 'LaplandActivities · Esperienze artiche scelte con cura',
     categoriesKicker: 'Cosa fare', categoriesH2: 'Scelga la sua avventura',
     categoriesLead: "Nove modi di vivere l'Artico. Scelga una categoria per vedere come sono le escursioni e dove prenotarle.",
     activitiesLabel: 'attività', viewAllCategories: 'Vedi tutte le categorie',
-    gygTitle: 'I tour della Lapponia più apprezzati della settimana', gygEyebrow: 'Prenotabile ora',
+    gygTitle: 'I tour della Lapponia più apprezzati della settimana', gygEyebrow: 'Prenotabili ora',
     featuredKicker: 'Selezionati', featuredH2: 'Esperienze top', seeAllTours: 'Vedi tutti i tour prenotabili',
     seasonsKicker: 'Tutto l\'anno', seasonsH2: 'Quattro stagioni di avventura', seasonsLead: 'Ogni stagione trasforma la Lapponia in un mondo diverso.',
     seasons: [
-      { name: 'Inverno', months: 'nov – mar', blurb: 'Neve profonda, notti polari, picco di aurora. Motoslitte, husky, saune a fumo.', temp: '-15 a -5 °C' },
-      { name: 'Primavera', months: 'apr – mag', blurb: 'Neve con luce. Sci di fine stagione, nascita dei piccoli di renna, aurora fino a metà aprile.', temp: '-5 a +5 °C' },
+      { name: 'Inverno', months: 'nov – mar', blurb: 'Neve profonda, notte polare, culmine dell\'aurora boreale. Motoslitte, husky, saune a fumo.', temp: '-15 a -5 °C' },
+      { name: 'Primavera', months: 'apr – mag', blurb: 'Neve e luce. Sci di fine stagione, nascita dei piccoli di renna, aurora boreale fino a metà aprile.', temp: '-5 a +5 °C' },
       { name: 'Estate', months: 'giu – ago', blurb: 'Il sole di mezzanotte non tramonta. Trekking, kayak, pesca al salmone, mountain bike.', temp: '+10 a +25 °C' },
-      { name: 'Autunno', months: 'set – ott', blurb: 'La ruska colora i fjäll. Tornano le prime aurore. Stagione di funghi e bacche.', temp: '+5 a -5 °C' },
+      { name: 'Autunno', months: 'set – ott', blurb: 'La ruska colora i fjell. Tornano le prime aurore boreali. Stagione di funghi e bacche.', temp: '+5 a -5 °C' },
     ],
     destinationsKicker: 'Dove andare', destinationsH2: 'Destinazioni', viewAll: 'Vedi tutto', activitiesShort: 'attività',
   },
@@ -350,11 +350,11 @@ const it: SectionCopy = {
     h2: 'Pianifichi il resto del Suo viaggio artico',
     lead: 'Le attività sono solo metà del viaggio. Queste guide sorelle della nostra rete dedicata alla Lapponia approfondiscono il resto.',
     links: [
-      { pre: 'Voglia di slitta trainata dai cani? La nostra', anchor: "guida ai safari in husky", post: 'confronta canili, distanze e prezzi.' },
+      { pre: 'Voglia di slitta trainata dai cani? La nostra', anchor: "guida ai safari con gli husky", post: 'confronta canili, distanze e prezzi.' },
       { pre: 'Preferisce l’acceleratore? Guardi i migliori', anchor: 'itinerari e prezzi dei safari in motoslitta', post: 'in tutta la Lapponia.' },
       { pre: 'In cerca di neve fresca? Scopra', anchor: 'dove sciare in Lapponia', post: 'con confronti località per località.' },
       { pre: 'Per il lato tranquillo dell\'Artico, legga', anchor: 'aurora boreale e parchi nazionali', post: 'e i cieli migliori per l\'aurora.' },
-      { pre: 'E prima di prenotare i tour, decida', anchor: 'dove alloggiare in Lapponia', post: ': igloo, baite e resort di montagna.' },
+      { pre: 'E prima di prenotare i tour, decida', anchor: 'dove alloggiare in Lapponia', post: 'tra iglù, baite e resort sui fjell.' },
     ],
   },
   faq: {
@@ -364,23 +364,23 @@ const it: SectionCopy = {
     items: [
       {
         q: 'Quali attività si possono fare in Lapponia?',
-        a: 'In inverno i classici sono le slitte trainate da husky e renne, i safari in motoslitta, la caccia all’aurora, le ciaspolate, lo sci di fondo e alpino, la pesca sul ghiaccio e il galleggiamento in tuta termica (ice floating). In estate la stessa natura diventa trekking, kayak e canoa, rafting, mountain bike, pesca al salmone e ricerca dell’oro. Tutto l’anno, la sauna a fumo e le esperienze di cultura sami mostrano un lato più tranquillo dell’Artico.',
+        a: 'In inverno i classici sono le slitte trainate da husky e renne, i safari in motoslitta, la caccia all’aurora boreale, le ciaspolate, lo sci di fondo e alpino, la pesca sul ghiaccio e il galleggiamento in tuta termica (ice floating). In estate la stessa natura diventa trekking, kayak e canoa, rafting, mountain bike, pesca al salmone e ricerca dell’oro. Tutto l’anno, la sauna a fumo e le esperienze di cultura sami mostrano un lato più tranquillo dell’Artico.',
       },
       {
         q: 'Quali sono le migliori attività invernali ed estive?',
-        a: 'L’inverno (da novembre a marzo) è la stagione della neve e del buio: motoslitte, slitte trainate dai cani e tour dell’aurora ne hanno bisogno. L’estate (da giugno ad agosto) scambia la neve con il sole di mezzanotte, quando la luce non svanisce mai del tutto e trekking, pagaiate e pesca sono possibili quasi a ogni ora. La primavera ha ancora neve con molta più luce, e l’autunno porta i colori della ruska e le prime aurore, entrambe stagioni intermedie più tranquille.',
+        a: 'L’inverno (da novembre a marzo) è la stagione della neve e del buio, e motoslitte, slitte trainate dai cani e tour dell’aurora boreale ne hanno bisogno. L’estate (da giugno ad agosto) scambia la neve con la luce. Il sole di mezzanotte splende a giugno e luglio, quando trekking, canoa e pesca sono possibili quasi a ogni ora. La primavera ha ancora neve con molta più luce, e l’autunno porta i colori della ruska e le prime aurore. Entrambe sono stagioni intermedie più tranquille.',
       },
       {
         q: 'Quanto costano le attività in Lapponia?',
-        a: 'Dipende molto dall’attività, dalla durata e dalla dimensione del gruppo. Una breve sessione condivisa, come un giro in renna o un tour dell’aurora in bus, è nella fascia più bassa; le uscite di più ore o private, come un lungo safari con gli husky o una spedizione guidata in motoslitta, costano di più, anche perché includono tute termiche, stivali, attrezzatura di sicurezza e una guida. Per prezzi attuali e precisi, apri una qualsiasi escursione tramite il nostro partner di prenotazione, il prezzo in tempo reale appare prima di confermare.',
+        a: 'Dipende molto dall’attività, dalla durata e dalla dimensione del gruppo. Una breve uscita di gruppo, come un giro in slitta con le renne o un tour in autobus per l’aurora boreale, è nella fascia più bassa; le uscite di più ore o private, come un lungo safari con gli husky o una spedizione guidata in motoslitta, costano di più, anche perché includono tute termiche, stivali, attrezzatura di sicurezza e una guida. Per prezzi attuali e precisi, apra una qualsiasi escursione tramite il nostro partner di prenotazione. Il prezzo in tempo reale appare prima di confermare.',
       },
       {
         q: 'Le attività in Lapponia sono adatte ai bambini piccoli?',
-        a: 'Molte lo sono, con la scelta giusta. I giri in slitta trainata dalle renne, le visite alle fattorie degli husky, le tranquille passeggiate con le ciaspole, lo slittino e l’incontro con Babbo Natale funzionano bene per i più piccoli. La motoslitta ha di solito un’età minima per guidare (i bambini viaggiano in una slitta o in un rimorchio), e le cacce all’aurora a tarda notte possono essere lunghe e fredde per i piccolissimi. La maggior parte degli operatori indica i limiti di età e le opzioni per famiglie sulla pagina dell’attività, quindi controlli prima di prenotare.',
+        a: 'Molte lo sono, con la scelta giusta. I giri in slitta trainata dalle renne, le visite alle fattorie degli husky, le tranquille passeggiate con le ciaspole, lo slittino e l’incontro con Babbo Natale funzionano bene per i più piccoli. La motoslitta ha di solito un’età minima per guidare (i bambini viaggiano in una slitta o in un rimorchio), e le cacce all’aurora boreale a tarda notte possono essere lunghe e fredde per i piccolissimi. La maggior parte degli operatori indica i limiti di età e le opzioni per famiglie sulla pagina dell’attività, quindi controlli prima di prenotare.',
       },
       {
         q: 'È necessario prenotare in anticipo le attività in Lapponia?',
-        a: 'Per le settimane più affollate, Natale e Capodanno, e il picco di aurore e sci da febbraio a marzo, sì, prenoti con largo anticipo, perché i tour più richiesti con gli husky e in motoslitta si riempiono. Nei periodi più tranquilli c’è più flessibilità, ma gli operatori più apprezzati e le partenze in piccoli gruppi si esauriscono comunque per primi. Prenotare in anticipo Le permette anche di tenere qualche serata di riserva in attesa del cielo sereno invece di contendersi gli ultimi posti.',
+        a: 'Sì. Per le settimane più affollate, cioè Natale, Capodanno e il picco di aurora boreale e sci da febbraio a marzo, prenoti con largo anticipo, perché i tour più richiesti con gli husky e in motoslitta si riempiono. Nei periodi più tranquilli c’è più flessibilità, ma gli operatori più apprezzati e le partenze in piccoli gruppi si esauriscono comunque per primi. Prenotare in anticipo Le permette anche di tenere qualche serata di riserva in attesa del cielo sereno invece di contendersi gli ultimi posti.',
       },
     ],
   },
@@ -393,12 +393,12 @@ const it: SectionCopy = {
     gygTitle: 'Scopra i tour in Lapponia', gygEyebrow: 'Tutte le categorie',
   },
   categoryPage: {
-    notFoundH1: 'Categoria non trovata', backCategories: '← Torna alle categorie',
+    notFoundH1: 'Categoria non trovata', backCategories: '← Torni alle categorie',
     allCategoriesNav: 'Tutte le categorie',
     activitiesCount: (n) => `${n} attività`,
     comingSoon: 'Le attività di questa categoria arriveranno presto.',
-    gygTitlePrefix: 'Più prenotate', gygEyebrow: 'Operatori scelti con cura',
-    browseOthers: 'Sfoglia altre categorie', allCategoriesLink: 'Tutte le categorie →',
+    gygTitlePrefix: 'I tour più prenotati nella categoria', gygEyebrow: 'Operatori scelti con cura',
+    browseOthers: 'Sfogli altre categorie', allCategoriesLink: 'Tutte le categorie →',
   },
   destinationsIndex: {
     metaTitle: 'Destinazioni di Lapponia e Kuusamo',
@@ -409,23 +409,23 @@ const it: SectionCopy = {
     gygTitle: 'Tour prenotabili in tutta la Lapponia', gygEyebrow: 'Tutte le destinazioni',
   },
   destinationPage: {
-    notFoundH1: 'Destinazione non trovata', backDestinations: '← Torna alle destinazioni',
-    allDestinationsNav: 'Tutte le destinazioni', bookActivitiesIn: 'Sfoglia i tour a {dest}',
+    notFoundH1: 'Destinazione non trovata', backDestinations: '← Torni alle destinazioni',
+    allDestinationsNav: 'Tutte le destinazioni', bookActivitiesIn: 'Sfogli i tour a {dest}',
     stayIn: 'Soggiorni a', activitiesShort: 'attività',
     mustDoKicker: 'Da non perdere', mustDoH2: "La nostra scelta in zona",
-    localKicker: 'Info locali', localH2: 'Consigli da insider',
+    localKicker: 'Info locali', localH2: 'Consigli locali',
     operatorsLabel: 'Operatori di fiducia a',
-    gygTitlePrefix: 'Tour', gygTitleSuffix: 'selezionati', gygEyebrow: 'Prenotabile ora',
+    gygTitlePrefix: 'Tour', gygTitleSuffix: 'selezionati', gygEyebrow: 'Prenotabili ora',
     allActivitiesKicker: 'Tutte le attività',
     thingsToDoIn: 'cose da fare a', moreSoon: 'Altre attività in arrivo per',
-    sleepInPrefix: 'Dormi a', sleepInBlurb: 'Iglù di vetro, baite, hotel ski-in, Trip.com raccoglie le tariffe migliori.',
+    sleepInPrefix: 'Dormire a', sleepInBlurb: 'Iglù di vetro, baite, hotel ski-in. Confronti le tariffe su Sembo o Trip.com.',
     compareHotels: "Confronta gli alloggi",
-    driveYourself: 'Guidi Lei', driveYourselfBlurb: 'La Lapponia è vasta e i noleggi sono già con pneumatici invernali. Confronti gli autonoleggi dell’aeroporto più vicino.',
+    driveYourself: 'Guidi Lei', driveYourselfBlurb: 'La Lapponia è vasta e le auto a noleggio hanno già gli pneumatici invernali. Confronti gli autonoleggi dell’aeroporto più vicino.',
     findBestPrice: 'Trova il miglior prezzo',
     keepExploringKicker: 'Continui a esplorare', otherDestinationsH2: 'Altre destinazioni', allDestinations: 'Tutte le destinazioni',
     tipsByDestination: {
       rovaniemi: [
-        { tip: 'Visiti il Villaggio di Babbo Natale al mattino presto per evitare la folla dei bus crocieristici.', icon: '🎅' },
+        { tip: 'Visiti il Villaggio di Babbo Natale al mattino presto per evitare la folla dei pullman delle crociere.', icon: '🎅' },
         { tip: 'Attraversare la linea del Circolo Polare è gratis, ma il certificato è un souvenir a pagamento in vendita all\'ufficio turistico del Circolo Polare.', icon: '📜' },
       ],
       levi: [
@@ -433,27 +433,27 @@ const it: SectionCopy = {
         { tip: 'La maggior parte delle piste di Levi è illuminata, quindi può sciare dalla mattina alla sera anche nel buio del pieno inverno.', icon: '⛷️' },
       ],
       yllas: [
-        { tip: 'Ylläs ha alcuni dei cieli aurora più bui e limpidi della Finlandia.', icon: '✨' },
+        { tip: 'Ylläs ha alcuni dei cieli più bui e limpidi della Finlandia per l\'aurora boreale.', icon: '✨' },
         { tip: 'Il lato di Äkäslompolo è più tranquillo; i bar sono a Ylläsjärvi.', icon: '🏔️' },
         { tip: 'La rete di 300 km di sci di fondo è tra le migliori della Finlandia; metà marzo è ideale.', icon: '🎿' },
       ],
       saariselka: [
         { tip: 'La sauna a fumo di Kiilopää è aperta tutto l\'anno, prenoti il pomeriggio.', icon: '🧖' },
         { tip: 'Ricerca dell\'oro a Tankavaara, tutto ciò che trova è Suo.', icon: '🥇' },
-        { tip: 'Le baite del parco UKK sono gratuite, chi prima arriva.', icon: '🏕️' },
+        { tip: 'I rifugi del parco nazionale UKK sono gratuiti e vanno a chi arriva prima.', icon: '🏕️' },
       ],
       inari: [
-        { tip: 'Il museo Siida richiede almeno tre ore, legga anche l\'ala in lingua sami.', icon: '🏛️' },
-        { tip: 'Le crociere sul lago Inari operano solo giugno-settembre.', icon: '⛵' },
+        { tip: 'Il museo Siida richiede almeno tre ore. Da ottobre a maggio è chiuso la domenica.', icon: '🏛️' },
+        { tip: 'Le crociere sul lago Inari si fanno solo da giugno a settembre.', icon: '⛵' },
         { tip: 'La stagione delle more artiche culmina a fine luglio lungo il sentiero Pielpajärvi.', icon: '🫐' },
       ],
       ruka: [
         { tip: 'I capanni per l\'osservazione degli orsi si esauriscono con mesi di anticipo.', icon: '🐻' },
-        { tip: 'Karhunkierros ha un anello "Piccolo Orso" di 12 km per chi non fa il multi-giorno.', icon: '🥾' },
-        { tip: 'Ruka apre per lo sci già a ottobre, la più precoce di Finlandia.', icon: '⛷️' },
+        { tip: 'Il Karhunkierros ha un anello "Piccolo Orso" di 12 km per chi non vuole camminare più giorni.', icon: '🥾' },
+        { tip: 'Ruka apre agli sciatori già a ottobre, prima di ogni altra stazione finlandese.', icon: '⛷️' },
       ],
       posio: [
-        { tip: 'Gli alberi tykky del Riisitunturi danno il meglio da gennaio a marzo.', icon: '🌲' },
+        { tip: 'Gli alberi carichi di neve (tykky) del Riisitunturi danno il meglio da gennaio a marzo.', icon: '🌲' },
         { tip: 'Alle cascate gelate di Korouoma si arriva dopo 3 km di cammino nel bosco.', icon: '🧊' },
         { tip: 'L\'outlet Pentik fa sconti del 30-50% tutto l\'anno.', icon: '🏺' },
       ],
@@ -461,17 +461,17 @@ const it: SectionCopy = {
         { tip: 'Il rompighiaccio Sampo naviga solo da dicembre ad aprile, prenoti appena aprono le date.', icon: '🚢' },
         { tip: 'Il parco di neve dello SnowCastle viene ricostruito ogni inverno; SnowExperience365 è aperto tutto l’anno.', icon: '🏰' },
         { tip: 'Il Green Zone Golf attraversa il confine Finlandia-Svezia durante il giro.', icon: '⛳' },
-        { tip: 'La Svezia è un’ora indietro rispetto alla Finlandia: a Haparanda i negozi aprono e chiudono "tardi".', icon: '🕐' },
+        { tip: 'La Svezia è un’ora indietro rispetto alla Finlandia, quindi a Haparanda i negozi aprono e chiudono "tardi".', icon: '🕐' },
       ],
       'pyha-luosto': [
-        { tip: 'Il treno della neve per la miniera va d’inverno; d’estate si sale al Lampivaara a piedi.', icon: '💎' },
-        { tip: 'Le scale di Isokuru aprono solo senza neve; d’inverno si aggira per Uhriharju.', icon: '🥾' },
+        { tip: 'Il treno della neve per la miniera di ametista circola d’inverno; d’estate si sale al Lampivaara a piedi.', icon: '💎' },
+        { tip: 'Le scale di Isokuru aprono solo senza neve; d’inverno si passa da Uhriharju.', icon: '🥾' },
         { tip: 'Luosto è il paese più tranquillo; Pyhä ha piste più grandi e più ristoranti.', icon: '🏔️' },
       ],
       kemijarvi: [
         { tip: 'Una partenza al giorno del Santa Claus Express prosegue da Rovaniemi fino a Kemijärvi.', icon: '🚂' },
         { tip: 'Le grandi sculture in legno della settimana annuale restano in città tutto l’anno.', icon: '🪵' },
-        { tip: 'Pyhä è a 50 km: gita in giornata sui fjell partendo da una base sul lago.', icon: '⛷️' },
+        { tip: 'Pyhä è a 50 km, quindi può fare una gita in giornata sui fjell partendo da una base sul lago.', icon: '⛷️' },
       ],
     },
   },
@@ -485,7 +485,7 @@ const it: SectionCopy = {
     whoBody: "Sono Vesa Pesola. La Lapponia merita di essere venduta al mondo tanto bene quanto merita di essere visitata, e per questo faccio questo sito. Vado al nord per vedere i luoghi con i miei occhi, le ultime volte a luglio e a ottobre. Il sito è pubblicato da LaPeso Oy, un'azienda che ho fondato io.",
     howH2: "Come un'escursione arriva sul sito",
     howItems: [
-      "Ogni escursione ha un organizzatore indicato per nome e si può davvero prenotare. Mostro anche luoghi pubblici gratuiti, come i parchi nazionali.",
+      "Ogni escursione ha un organizzatore indicato per nome e si può prenotare. Mostro anche luoghi pubblici gratuiti, come i parchi nazionali.",
       "Controllo stagione, durata e contenuto di ogni escursione sulla pagina dell'organizzatore o di GetYourGuide prima di aggiungerla qui.",
     ],
     earnH2: "Come guadagno",
@@ -536,13 +536,13 @@ const it: SectionCopy = {
       "rov-aurora-snowmobile": {
         "duration": "4–5 ore in tutto, di cui circa 2 ore in motoslitta",
         "age": "Dai 6 anni. Per guidare servono almeno 18 anni e la patente B (auto). Sotto i 15 anni si viaggia su una slitta trainata dalla guida; dai 15 anni e con almeno 140 cm di altezza, sulla motoslitta come passeggeri.",
-        "group": "Fino a 8 partecipanti: 4 motoslitte per guida, 2 persone per motoslitta",
+        "group": "Fino a 8 partecipanti, con 4 motoslitte per guida e 2 persone per motoslitta",
         "notFor": [
           "Bambini sotto i 6 anni",
           "Donne in gravidanza o chi ha problemi alla schiena, al collo o altri disturbi muscoloscheletrici",
-          "Guidare senza patente B o prima dei 18 anni",
-          "Vedere di sicuro l'aurora boreale: l'operatore non la garantisce",
-          "Chi non vuole rispondere dei danni: chi guida ne risponde fino a 950 € per motoslitta (0 € con l'azzeramento franchigia facoltativo)"
+          "Chi vuole guidare senza patente B o prima dei 18 anni",
+          "Chi vuole la certezza di vedere l'aurora boreale, perché l'operatore non la garantisce",
+          "Chi non vuole rispondere dei danni, che sono a carico di chi guida fino a 950 € per motoslitta (0 € con l'azzeramento facoltativo della franchigia)"
         ]
       },
       "lev-husky-safari": {
@@ -551,8 +551,8 @@ const it: SectionCopy = {
         "group": null,
         "notFor": [
           "Bambini sotto i 4 anni",
-          "Una muta tutta per sé al prezzo condiviso: due persone condividono la muta e si danno il cambio alla guida a metà percorso, e guidare da soli costa di più",
-          "Prenotare in giornata: di norma le prenotazioni vanno fatte e confermate entro le 18:00 del giorno prima"
+          "Chi vuole una muta tutta per sé al prezzo condiviso. Due persone condividono la muta e si danno il cambio alla guida a metà percorso, mentre guidare da soli costa di più",
+          "Chi vuole prenotare in giornata, perché di norma le prenotazioni vanno fatte e confermate entro le 18:00 del giorno prima"
         ]
       },
       "ruk-husky": {
@@ -561,9 +561,9 @@ const it: SectionCopy = {
         "group": "4–10 persone",
         "notFor": [
           "Chi non è fisicamente in grado di guidare e controllare una slitta trainata dai cani secondo le istruzioni",
-          "Guidare la slitta se non ha più di 15 anni",
-          "Avere la partenza garantita: se entro le 16:00 del giorno prima hanno prenotato meno di 4 persone in tutto, l'uscita viene annullata e Le viene rimborsato l'importo",
-          "Chi non ha abbigliamento invernale: i vestiti caldi non sono inclusi"
+          "Chi vuole guidare la slitta e non ha più di 15 anni",
+          "Chi vuole una partenza garantita. Se entro le 16:00 del giorno prima hanno prenotato meno di 4 persone in tutto, l'uscita viene annullata e Le viene rimborsato l'importo",
+          "Chi non ha abbigliamento invernale, perché i vestiti caldi non sono inclusi"
         ]
       },
       "yll-snowmobile": {
@@ -573,8 +573,8 @@ const it: SectionCopy = {
         "notFor": [
           "Bambini sotto i 13 anni",
           "Donne in gravidanza o chi ha un apparato muscoloscheletrico fragile (l'operatore lo sconsiglia)",
-          "Guidare senza patente B o prima dei 18 anni",
-          "Chi non vuole rispondere dei danni: fino a 990 € a persona per motoslitta, oppure 150 € con un'assicurazione da 20 €"
+          "Chi vuole guidare senza patente B o prima dei 18 anni",
+          "Chi non vuole rispondere dei danni, fino a 990 € a persona per motoslitta, oppure 150 € con un'assicurazione da 20 €"
         ]
       },
       "yll-aurora-hunt": {
@@ -582,8 +582,8 @@ const it: SectionCopy = {
         "age": null,
         "group": null,
         "notFor": [
-          "Vedere di sicuro l'aurora boreale: l'operatore non può garantirla",
-          "Bambini piccoli, a giudizio dei genitori: si sta all'aperto e si rientra tardi"
+          "Chi vuole la certezza di vedere l'aurora boreale, perché l'operatore non può garantirla",
+          "Bambini piccoli, a giudizio dei genitori, perché si sta all'aperto e si rientra tardi"
         ]
       }
     },
@@ -599,7 +599,7 @@ const it: SectionCopy = {
           "q": "Da dove vengono i dati?",
           "a": "Dal sito dell'operatore stesso, consultato nella data indicata.",
           "body": [
-            "Apriamo l'escursione a cui rimanda il pulsante di prenotazione e verifichiamo chi la organizza davvero. Poi consultiamo la stessa escursione sul sito di quell'operatore: prezzo, durata, limiti di età, dimensione del gruppo e le condizioni che stabilisce.",
+            "Apriamo l'escursione a cui rimanda il pulsante di prenotazione e verifichiamo chi la organizza. Poi cerchiamo la stessa escursione sul sito di quell'operatore e leggiamo prezzo, durata, limiti di età, dimensione del gruppo e le condizioni che stabilisce.",
             "Il sito e la data compaiono accanto ai dati. Non colmiamo le lacune con piattaforme di prenotazione, recensioni o ricordi."
           ]
         },
@@ -667,12 +667,12 @@ const it: SectionCopy = {
     },
     intro: {
       para1: "Nelle foreste di confine a est di Kuusamo, dove la foresta boreale prosegue ininterrotta verso il confine, gli orsi bruni escono dal limitare del bosco nel lungo crepuscolo del nord. Bear Kuusamo guida i viaggiatori in quella quiete da più di vent'anni. Secondo l'azienda stessa, è il più antico operatore di osservazione degli orsi della regione di Ruka–Kuusamo e il più settentrionale del Paese.",
-      para2Pre: "Questa è vera ",
+      para2Pre: "Questa è ",
       para2Post: ", non uno zoo né uno spettacolo. I capanni sorgono in un tratto di foresta protetta che confina con il Parco nazionale di Paanajärvi, appena oltre il confine russo. Il fondatore Pekka Veteläinen e le sue guide collaborano con Metsähallitus e con i ricercatori e nascondono il cibo in punti sempre diversi, così che gli orsi cerchino e si nutrano come farebbero in natura. Gli orsi restano selvatici e non si abituano all'uomo; Lei ottiene semplicemente un posto tranquillo e ben collocato per osservarli.",
     },
     hide: {
       title: "Una notte in un capanno",
-      body: "Sette capanni di legno sorgono al limitare del bosco, costruiti per trattenere all'interno suoni e odori umani. Le vetrate panoramiche offrono a chi osserva una vista libera sulla radura, e i fotografi hanno aperture dedicate con bean bag e teste video, così nessuno scatta attraverso il vetro. Il capanno principale è accessibile in sedia a rotelle e i bagni si trovano in stanze separate. Dalle finestre puoi vedere orsi bruni e, in primavera, un ghiottone che passa di sfuggita, aquile di mare codabianca in alto e i corvi imperiali i cui richiami avvertono le guide che un orso è vicino.",
+      body: "Sette capanni di legno sorgono al limitare del bosco, costruiti per trattenere all'interno suoni e odori umani. Le vetrate panoramiche offrono a chi osserva una vista libera sulla radura, e i fotografi hanno aperture dedicate con bean bag e teste video, così nessuno scatta attraverso il vetro. Il capanno principale è accessibile in sedia a rotelle e i bagni si trovano in stanze separate. Dalle finestre può vedere orsi bruni e, in primavera, un ghiottone che passa di sfuggita, aquile di mare codabianca in alto e i corvi imperiali i cui richiami avvertono le guide che un orso è vicino.",
     },
     treeCaption: "Un giovane orso bruno si arrampica su un pino vicino ai capanni.",
     ways: {
@@ -680,7 +680,7 @@ const it: SectionCopy = {
       eveningLabel: "Uscita serale (circa 4 ore, dalle 18 alle 22)",
       eveningBody: "Una camminata guidata fino al capanno e le ore meglio illuminate della sera nordica.",
       overnightLabel: "Uscita notturna",
-      overnightBody: "La sera prolungata fino al mattino e, spesso, lo spettacolo più ricco. Nelle ore notturne di solito escono molti più orsi, dai grandi maschi fino a, anche in piena estate, una madre con i suoi cuccioli, e nelle notti d'estate gli orsi vanno a nuotare.",
+      overnightBody: "La sera prolungata fino al mattino e, spesso, lo spettacolo più ricco. Nelle ore notturne di solito escono molti più orsi, dai grandi maschi a una madre con i suoi cuccioli, anche in piena estate, e nelle notti d'estate gli orsi vanno a nuotare.",
       season: "Guida e assicurazione sono incluse e la stagione va dal 1° maggio al 30 settembre. La primavera porta madri con i cuccioli e, in piena estate, qui il sole non tramonta affatto, così può osservare e fotografare gli orsi per tutta la notte chiara. Se il bosco resta vuoto, la Garanzia Originale Bear Kuusamo La riporta gratis per un'altra sera.",
       bookingPre: "Prezzi aggiornati, date e disponibilità sono su ",
       bookingLink: "la pagina di prenotazione di Bear Kuusamo",
@@ -689,7 +689,7 @@ const it: SectionCopy = {
     where: {
       title: "Dove si trova",
       pre: "Kuusamo si trova nel nord-est della Finlandia, proprio a ridosso del confine della Lapponia, tra le alture e le foreste vetuste attorno al Parco nazionale di Oulanka. È la base naturale quando pianifica il Suo ",
-      post: ": vola a Kuusamo, oppure arriva in auto da Ruka, e in meno di un'ora sei ai capanni.",
+      post: ". Voli a Kuusamo, oppure arrivi in auto da Ruka, e in meno di un'ora sarà ai capanni.",
     },
     cta: "Prenota direttamente con Bear Kuusamo",
     imageAlts: {
@@ -720,7 +720,7 @@ const it: SectionCopy = {
   },
   notFound: {
     metaTitle: '404', h2: 'Perso nell\'Artico?',
-    body: 'Questa pagina non esiste. Forse l\'aurora l\'ha spostata.',
+    body: 'Questa pagina non esiste. Forse l\'aurora boreale l\'ha spostata.',
     backCta: 'Torna alla home',
   },
 };

@@ -6,7 +6,7 @@ const d: LangData = {
   "categories": {
     "fishing": {
       "name": "Kalastus ja pilkkiminen",
-      "description": "Ilmaista pilkkimistä jäätyneillä järvillä, luvanvaraisia lohijoita kuten Tornionjoki ja kuningasrapusafareja Norjan rajan yli. Tunne säännöt ja vapauta se, minkä joki tarvitsee takaisin."
+      "description": "Ilmaista pilkkimistä jäätyneillä järvillä, luvanvaraisia lohijokia kuten Tornionjoki ja kuningasrapusafareja Norjan rajan yli. Opettele säännöt ja vapauta kalat, joita joki tarvitsee."
     },
     "adventure": {
       "name": "Seikkailu",
@@ -18,7 +18,7 @@ const d: LangData = {
     },
     "northern-lights": {
       "name": "Revontulet",
-      "description": "Opastettuja revontuliretkiä, valokuvauskierroksia, moottorikelkka-ajoja ja lumikenkäretkiä tanssivien valojen alla."
+      "description": "Opastettuja revontuliretkiä, valokuvauskierroksia, moottorikelkka-ajoja ja lumikenkäretkiä pimeän taivaan alla."
     },
     "winter-sports": {
       "name": "Talviurheilu",
@@ -47,8 +47,8 @@ const d: LangData = {
       "tagline": "Joulupukin virallinen kotikaupunki",
       "description": "Lapin pääkaupunki ja portti arktisiin seikkailuihin. Täältä löytyvät Joulupukin Pajakylä, erinomaiset kulkuyhteydet ja runsaasti talvi- ja kesäaktiviteetteja.",
       "access": "Suorat lennot Helsingistä (1 h 20 min)",
-      "bestFor": "Ensimmäiset matkat ja perheet",
-      "why": "Rovaniemellä on Lapin infrastruktuuri: kansainvälinen lentokenttä, yöjunan pääteasema ja alueen laajin retkivalikoima. Joulupukin Pajakylän lisäksi täältä löytyvät Arktikum joen rannalta, Ounasvaaran rinteet suoraan kaupungin yllä ja kymmenet husky-, poro- ja revontulitoimijat 20 minuutin säteellä. Se sopii ensikertalaisille ja perheille, joille varaamisen helppous ratkaisee. Napapiirin viivan ylitys on ilmainen, mutta ylitystodistus on maksullinen matkamuisto: sen saa Napapiirin matkailuneuvonnasta, Napapiirin tornista tai Joulutalon myymälästä, ei postista."
+      "bestFor": "Ensikertalaiset ja perheet",
+      "why": "Rovaniemellä on kansainvälinen lentokenttä, yöjunayhteys Helsingistä ja Lapin laajin retkivalikoima. Joulupukin Pajakylän lisäksi täältä löytyvät Arktikum joen rannalta, Ounasvaaran rinteet suoraan kaupungin yllä ja kymmenet husky-, poro- ja revontulitoimijat 20 minuutin säteellä. Se sopii ensikertalaisille ja perheille, joille varaamisen helppous ratkaisee. Napapiirin viivan ylitys on ilmainen, mutta ylitystodistus on maksullinen matkamuisto. Sen saa Napapiirin matkailuneuvonnasta, Napapiirin tornista tai Joulutalon myymälästä, ei postista."
     },
     "levi": {
       "name": "Levi",
@@ -56,31 +56,31 @@ const d: LangData = {
       "description": "Hiihtokeskus, jossa on 44 rinnettä ja 230 km hiihtolatuja. Vilkas afterski Hullussa Porossa ja ulkoaktiviteetteja ympäri vuoden.",
       "access": "Lento Kittilään (15 min ajomatka)",
       "bestFor": "Hiihtäjät ja aktiiviset matkailijat",
-      "why": "Levi kokoaa 44 rinnettä ja 26 hissiä, kaksi gondolia mukaan lukien, yhteen kylään, jonka kävelee päästä päähän Levitunturin juurelle. Alppihiihdon maailmancupin pujottelukausi avataan täällä joka marraskuu, ja kun hissit sulkeutuvat, väki siirtyy Hullu Poron after skiihin. Sopii laskijoille, porukoille ja kaikille, jotka haluavat ravintolat ja menon kävelymatkan päähän rinteistä; kesällä gondoli palvelee Levi Bike Parkia."
+      "why": "Levillä on 44 rinnettä ja 26 hissiä, kaksi gondolia mukaan lukien, ja Levitunturin juurella oleva kylä, jonka kävelee päästä päähän. Alppihiihdon maailmancupin pujottelukausi avataan täällä joka marraskuu, ja kun hissit sulkeutuvat, väki siirtyy after skihin Hulluun Poroon. Sopii laskijoille, porukoille ja kaikille, jotka haluavat ravintolat ja menon kävelymatkan päähän rinteistä; kesällä gondoli palvelee Levi Bike Parkia."
     },
     "yllas": {
       "name": "Ylläs",
       "tagline": "Kaksi kylää, yksi tunturi, yksi kansallispuisto",
-      "description": "Kaksi hiihtokeskusta Yllästunturin molemmin puolin tarjoaa Suomen pisimmät laskut, jopa 3 km. Rauhallisempi ja aidompi Lapin kokemus Pallas-Yllästunturin kansallispuiston kupeessa.",
+      "description": "Kaksi hiihtokeskusta Yllästunturin molemmin puolin tarjoaa Suomen pisimmät laskut, jopa 3 km. Rauhallisempaa Lappia Pallas-Yllästunturin kansallispuiston kupeessa.",
       "access": "Lento Kittilään (35 min ajomatka)",
       "bestFor": "Luonnonystävät ja kokeneet hiihtäjät",
-      "why": "Ylläs on kaksi rauhallista kylää, Äkäslompolo ja Ylläsjärvi, saman ison tunturin kahta puolta: yhteensä 63 rinnettä ja Suomen pisimmät, yli kolmen kilometrin laskut. Ympärillä levittäytyy noin 300 km hoidettua latua Pallas-Yllästunturin kansallispuistoon asti. Valitse Ylläs Levin sijaan, jos haluat yöelämän sijaan pimeän revontulitaivaan, kansallispuiston hiljaisuuden ja pitkät hiihtopäivät."
+      "why": "Ylläs on kaksi rauhallista kylää, Äkäslompolo ja Ylläsjärvi, saman ison tunturin kahta puolta. Rinteitä on yhteensä 63, ja mukana ovat Suomen pisimmät, kolmen kilometrin laskut. Ympärillä levittäytyy noin 300 km hoidettua latua Pallas-Yllästunturin kansallispuistoon asti. Valitse Ylläs, jos haluat Levin yöelämän sijaan pimeän revontulitaivaan, kansallispuiston hiljaisuuden ja pitkät hiihtopäivät."
     },
     "saariselka": {
       "name": "Saariselkä",
       "tagline": "Portti Urho Kekkosen kansallispuistoon",
-      "description": "Suomen pohjoisin hiihtokeskus Urho Kekkosen kansallispuiston reunalla. Tunnettu revontulien tarkkailusta, kullanhuuhdonnasta ja Kiilopään savusaunasta.",
+      "description": "Suomen pohjoisin hiihtokeskus, Urho Kekkosen kansallispuiston reunalla. Tunnettu revontulista, kullanhuuhdonnasta ja Kiilopään savusaunasta.",
       "access": "Lento Ivaloon (30 min ajomatka)",
       "bestFor": "Erämaan ja revontulien etsijät",
-      "why": "Saariselkä on Urho Kekkosen kansallispuiston reunalla, ja merkityt reitit ja autiotuvat alkavat suoraan kylästä. Näin pohjoisessa revontulia näkee syyskuusta huhtikuuhun, ja lisäksi täällä on asioita, joita ei etelämpää löydy: Tankavaaran kullanhuuhdonta, jossa jokainen hippu jää omaan taskuun, ja Kiilopään savusauna lumihankikasteineen. Sopii parhaiten matkailijalle, jolle erämaa tulee ensin ja palvelut vasta sitten."
+      "why": "Saariselkä on Urho Kekkosen kansallispuiston reunalla, ja merkityt reitit ja autiotuvat alkavat suoraan kylästä. Näin pohjoisessa revontulia näkee syyskuusta huhtikuuhun. Etelämpää et löydä Tankavaaran kullanhuuhdontaa, jossa jokainen hippu jää omaan taskuun, etkä Kiilopään savusaunaa ja sen lumihankikasteita. Sopii parhaiten matkailijalle, jolle erämaa tulee ensin ja palvelut vasta sitten."
     },
     "inari": {
       "name": "Inari",
       "tagline": "Saamelaismuseo Siida ja Inarijärvi",
       "description": "Yli 3 000 saaren Inarijärven rannalla sijaitseva Suomen saamelaisten kulttuuripääkaupunki. Täällä ovat Siida-museo ja koskematon erämaa.",
       "access": "Lento Ivaloon (45 min ajomatka)",
-      "bestFor": "Kulttuurin tutkijat ja valokuvaajat",
-      "why": "Inari on Saamelaiskäräjien kotipaikka ja paras paikka kohdata elävää saamelaiskulttuuria: aloita Siida-museosta ja jatka kesällä järviristeilylle Inarijärven pyhän Ukonsaaren ohi. Kylä on pieni ja erämaa sen ympärillä valtava; Pielpajärven erämaakirkolle kävellään vanhan mäntymetsän halki. Inari palkitsee kulkijan, joka tulee kulttuurin, valokuvauksen ja hiljaisuuden takia."
+      "bestFor": "Kulttuurista kiinnostuneet ja valokuvaajat",
+      "why": "Inari on Saamelaiskäräjien kotipaikka ja paras paikka tutustua elävään saamelaiskulttuuriin. Aloita Siida-museosta ja jatka kesällä järviristeilylle Inarijärven pyhän Ukonsaaren ohi. Kylä on pieni ja erämaa sen ympärillä valtava. Pielpajärven erämaakirkolle kävellään vanhan mäntymetsän halki. Tänne kannattaa tulla kulttuurin, valokuvauksen ja hiljaisuuden takia."
     },
     "ruka": {
       "name": "Ruka ja Kuusamo",
@@ -96,15 +96,15 @@ const d: LangData = {
       "description": "Tunnettu Riisitunturin kansallispuiston upeista tykkypuista ja Korouoman rotkon jäätyneistä vesiputouksista. Poissa valtareiteiltä, puhdasta erämaata.",
       "access": "Autolla Rovaniemeltä (2 h) tai Rukalta (1 h)",
       "bestFor": "Vähemmän tunnettujen paikkojen löytäjät",
-      "why": "Posion valtit ovat luonnon omia: Riisitunturin tykkypuut, jotka pakkanen taivuttaa veistoksiksi keskitalvella, ja Korouoman jääputoukset, jotka riippuvat jopa 40-metrisinä rotkon seinämällä. Kun lisäät Pentikin, maailman pohjoisimman keramiikkatehtaan gallerioineen ja tehtaanmyymälöineen, päivä täyttyy kaukana valtareiteistä. Oma auto tarvitaan; Posio sopii Rukan tai Rovaniemen matkan jatkoksi, ja tykky on parhaimmillaan tammi–maaliskuussa."
+      "why": "Posion valtit ovat luonnossa. Pakkanen taivuttaa Riisitunturin tykkypuut veistoksiksi keskitalvella, ja Korouoman jääputoukset riippuvat jopa 40-metrisinä rotkon seinämällä. Kun lisäät Pentikin, maailman pohjoisimman keramiikkatehtaan, gallerioineen ja tehtaanmyymälöineen, päivä täyttyy kaukana valtareiteistä. Oma auto tarvitaan. Posio sopii Rukan- tai Rovaniemen-matkan jatkoksi, ja tykky on parhaimmillaan tammi–maaliskuussa."
     },
     "tornio": {
       "name": "Tornio, Haaparanta ja Kemi",
       "tagline": "Arktisia rajaseikkailuja",
-      "description": "Suomen ja Ruotsin rajakaupunki ja portti ainutlaatuisiin arktisiin elämyksiin. Legendaarinen Sampo-jäänmurtajaristeily, LumiLinnan talvipuisto ja Euroopan suurin vapaana virtaava lohijoki.",
+      "description": "Suomen ja Ruotsin rajakaupunki ja portti arktisiin elämyksiin. Legendaarinen Sampo-jäänmurtajaristeily, LumiLinnan talvipuisto ja Euroopan suurin vapaana virtaava lohijoki.",
       "access": "Lento Kemiin (10–25 min ajomatka)",
-      "bestFor": "Ainutlaatuiset elämykset ja perhematkat",
-      "why": "Tornio ja Haaparanta ovat yksi kaupunki kahdessa maassa: rajan ylittää kävellen keskellä kauppakatua, IKEA Haaparanta on heti ylityksen vieressä, ja golfkierros vaihtaa maata ja aikavyöhykettä neljästi. Kemistä, 25 minuutin päässä, löytyvät Sampo-jäänmurtajan risteilyt ja LumiLinnan talvipuisto. Tornionjoella, Euroopan suurimmalla vapaana virtaavalla lohijoella, Kukkolankosken lippousperinne elää yhä joka kesä."
+      "bestFor": "Elämysten etsijät ja perheet",
+      "why": "Tornio ja Haaparanta ovat yksi kaupunki kahdessa maassa. Rajan ylittää kävellen keskellä kauppakatua, IKEA Haaparanta on heti ylityksen vieressä, ja golfkierros vaihtaa maata ja aikavyöhykettä neljästi. Kemistä, 25 minuutin päässä, löytyvät Sampo-jäänmurtajan risteilyt ja LumiLinnan talvipuisto. Tornionjoella, Euroopan suurimmalla vapaana virtaavalla lohijoella, Kukkolankosken lippousperinne elää yhä joka kesä."
     },
     "pyha-luosto": {
       "name": "Pyhä-Luosto",
@@ -112,7 +112,7 @@ const d: LangData = {
       "description": "Kaksi tunturikylää, Pyhä ja Luosto, joita yhdistävät ikivanha tunturijono ja niiden välissä levittäytyvä Pyhä-Luoston kansallispuisto. Laskettele, lumikenkäile ja kaiva oma ametistisi Lampivaarasta.",
       "access": "Lento Rovaniemelle (1 h 30 min ajomatka)",
       "bestFor": "Kansallispuistohiihtäjät ja perheet",
-      "why": "Kylien välissä oleva kansallispuisto on koko jutun ydin: Isokuru, Suomen syvin kuru noin 220 metrin syvyydellään, pitkospuut ikimetsässä ja avarat näkymät Lapin vanhimmalta tunturijonolta. Luoston Lampivaarassa kaivat oman ametistin Euroopan ainoalla toiminnassa olevalla ametistikaivoksella, ja talvella ylös pääsee lämmitetyllä lumijunalla. Pyhän rinteisiin kuuluu maailmancup-taustainen kumparerinne Huttu-Ukko, ja perheille löytyy loivaa maastoa ilman hissijonoja."
+      "why": "Kylien välissä oleva kansallispuisto on koko jutun ydin. Siellä ovat Isokuru, Suomen syvin kuru noin 220 metrin syvyydellään, pitkospuut ikimetsässä ja avarat näkymät Lapin vanhimmalta tunturijonolta. Luoston Lampivaarassa kaivat oman ametistin Euroopan ainoalla toiminnassa olevalla ametistikaivoksella, ja talvella ylös pääsee lämmitetyllä lumijunalla. Pyhän rinteisiin kuuluu maailmancupin kisoja isännöinyt kumparerinne Huttu-Ukko, ja perheille löytyy loivaa maastoa ilman hissijonoja."
     },
     "kemijarvi": {
       "name": "Kemijärvi",
@@ -120,7 +120,7 @@ const d: LangData = {
       "description": "Suomen pohjoisin kaupunki oman järvensä rannalla, jonne Santa Claus Express -yöjuna päättyy. Rauhallinen tukikohta itäiseen Lappiin, Pyhä 50 km päässä.",
       "access": "Yöjuna Helsingistä tai autolla Rovaniemeltä (1 h)",
       "bestFor": "Junamatkaajat ja hiljaisen Lapin etsijät",
-      "why": "Kemijärvi on kaupunki, johon Santa Claus Express päättyy: yksi yöjuna päivässä jatkaa Rovaniemeltä perille asti, joten voit nukkua junassa ja herätä järven rannalla. Kaupunki on isännöinyt kansainvälistä puunveistoviikkoa vuodesta 1985, ja isot puuveistokset seisovat kaduilla ympäri vuoden. Uitonniemen rannassa Santa’s Little Village yhdistää pienen hirsihotellin Joulupukin tapaamisiin ja revontuliretkiin, Suomun rinteet ovat 40 minuutin ajomatkan päässä, ja tästä alkaa Lapin hiljaisempi itäinen reitti."
+      "why": "Santa Claus Express päättyy Kemijärvelle. Yksi yöjuna päivässä jatkaa Rovaniemeltä perille asti, joten voit nukkua junassa ja herätä järven rannalla. Kaupunki on isännöinyt kansainvälistä puunveistoviikkoa vuodesta 1985, ja isot puuveistokset seisovat kaduilla ympäri vuoden. Uitonniemen rannassa Santa’s Little Village yhdistää pienen hirsihotellin Joulupukin tapaamisiin ja revontuliretkiin, Suomun rinteet ovat 40 minuutin ajomatkan päässä, ja tästä alkaa Lapin hiljaisempi itäinen reitti."
     }
   },
   "difficulty": {
@@ -131,9 +131,9 @@ const d: LangData = {
   "activities": {
     "act-ice-fishing-great": {
       "title": "Mahtava pilkkielämys",
-      "description": "Poraa oma reikäsi jäätyneeseen järveen Rovaniemen lähellä ja pilkitä ahventa ja siikaa kokeneen oppaan kanssa. Peruspilkkiminen ei vaadi Suomessa lupaa eikä alaikärajaa. Se on helpoin tapa kokeilla arktista kalastusta ennen kuin päätät, kannattaako muualla viehekalastukseen tarvittava vuosilupa. Päättyy nuotiolla grillattuun lounaaseen.",
+      "description": "Kairaa oma reikäsi jäätyneeseen järveen Rovaniemen lähellä ja pilki ahventa ja siikaa kokeneen oppaan kanssa. Peruspilkkiminen ei vaadi Suomessa lupaa, eikä siinä ole alaikärajaa. Se on helpoin tapa kokeilla arktista kalastusta ennen kuin päätät, kannattaako muualla viehekalastukseen tarvittava vuosilupa. Päättyy nuotiolla grillattuun lounaaseen.",
       "highlights": [
-        "Poraa-oma-reikäsi -tekniikka",
+        "Kairaat oman reiän",
         "Peruspilkkiminen ei vaadi lupaa",
         "Nuotiolla grillattu lounas mukana"
       ],
@@ -143,10 +143,10 @@ const d: LangData = {
     },
     "act-ice-fishing-rovaniemi": {
       "title": "Rovaniemen pilkkiretki",
-      "description": "Opastettu pilkkiretki Rovaniemen kupeessa olevalla järvellä, mitoitettu puolen päivän varaukseen. Peruspilkkiminen ei vaadi lupaa eikä alaikärajaa, joten lapset pilkkivät aikuisten rinnalla. Oppaat käyvät läpi pilkkitekniikan ja jääturvallisuuden ennen kuin kukaan astuu jäälle.",
+      "description": "Opastettu puolen päivän pilkkiretki Rovaniemen kupeessa olevalla järvellä. Peruspilkkimiseen ei tarvita lupaa, eikä siinä ole alaikärajaa, joten lapset pilkkivät aikuisten rinnalla. Oppaat käyvät läpi pilkkitekniikan ja jääturvallisuuden ennen kuin kukaan astuu jäälle.",
       "highlights": [
         "Puoli päivää, lähellä Rovaniemeä",
-        "Perheystävällinen, minkä ikäisenä tahansa",
+        "Perheystävällinen, sopii kaikenikäisille",
         "Jääturvallisuusopastus mukana"
       ],
       "duration": "3 h",
@@ -155,10 +155,10 @@ const d: LangData = {
     },
     "act-ice-fishing-smallgroup": {
       "title": "Pienryhmän arktinen pilkkiretki",
-      "description": "Rajatun ryhmän versio pilkkiretkestä, jossa tekniikkaa opastetaan henkilökohtaisemmin kuin suuremmilla retkillä. Pilkitä ahventa ja siikaa jään läpi rauhallisella järvellä ja ota mukaan vain se, minkä aiot syödä. Pilkkiminen on aina ollut pienimuotoista, ja juuri siksi Lapin järvet pysyvät terveinä.",
+      "description": "Pilkkiretki pienessä ryhmässä, jossa tekniikkaa opastetaan henkilökohtaisemmin kuin suuremmilla retkillä. Pilki ahventa ja siikaa jään läpi rauhallisella järvellä ja ota mukaan vain se, minkä aiot syödä. Pilkkiminen on aina ollut pienimuotoista, ja juuri siksi Lapin järvet pysyvät terveinä.",
       "highlights": [
         "Rajattu pieni ryhmäkoko",
-        "Enemmän oppaan henkilökohtaista huomiota",
+        "Oppaalla on enemmän aikaa sinulle",
         "Ahventa ja siikaa jään läpi"
       ],
       "duration": "3 h",
@@ -167,7 +167,7 @@ const d: LangData = {
     },
     "act-kingcrab-kirkenes-saariselka": {
       "title": "Kuningasrapusafari Saariselältä Kirkenesiin",
-      "description": "Ylitä raja Saariselältä Norjan Kirkenesiin punakuningasrapusafarille Barentsinmerelle. Kuningasrapu ei ole täällä alkuperäislaji. Se tuotiin Ohotanmereltä 1960-luvulla, eikä sillä ole Norjan vesillä luontaisia saalistajia, joten luvanvarainen, kiintiösäädelty pyynti estää kannan valtaamasta alkuperäisiä turska- ja äyriäiskantoja. Oppaat nostavat merrat; päivä päättyy kuningasrapuateriaan.",
+      "description": "Ylitä raja Saariselältä Norjan Kirkenesiin punakuningasrapusafarille Barentsinmerelle. Kuningasrapu ei ole täällä alkuperäislaji. Se tuotiin Ohotanmereltä 1960-luvulla, eikä sillä ole Norjan vesillä luontaisia saalistajia, joten luvanvarainen, kiintiöillä säädelty pyynti suojaa alkuperäisiä turska- ja äyriäiskantoja. Oppaat nostavat merrat, ja päivä päättyy kuningasrapuateriaan.",
       "highlights": [
         "Ylittää rajan Norjan Kirkenesiin",
         "Vieraslajin luvanvarainen pyynti",
@@ -178,8 +178,8 @@ const d: LangData = {
       "category": "Kalastus ja pilkkiminen"
     },
     "act-kingcrab-rib-kirkenes": {
-      "title": "Kirkenesin kesäinen kuningasrapu-RIB-safari",
-      "description": "Kesäinen RIB-venesafari, joka lähtee suoraan Kirkenesistä ulos Barentsinmerelle nostamaan kuningasrapumertoja. Punakuningasrapu on täällä vieraslaji, ja luvanvaraisten toimijoiden säädelty pyynti on osa sitä, miten Norja hallitsee sitä. Pyytämättä jäävät ravut leviävät yhä länteen rannikkoa pitkin. Retki päättyy tuoreeseen rapuateriaan veneessä tai maissa.",
+      "title": "Kesäinen kuningasrapusafari RIB-veneellä Kirkenesissä",
+      "description": "Kesäinen safari RIB-veneellä, joka lähtee suoraan Kirkenesistä Barentsinmerelle nostamaan kuningasrapumertoja. Punakuningasrapu on täällä vieraslaji, ja Norja hillitsee sitä säädellyllä pyynnillä, johon yritykset tarvitsevat luvan. Pyytämättä jäävät ravut leviävät yhä länteen rannikkoa pitkin. Retki päättyy tuoreeseen rapuateriaan veneessä tai maissa.",
       "highlights": [
         "RIB-venesafari Barentsinmerellä",
         "Vieraslajin kiintiösäädelty pyynti",
@@ -197,25 +197,25 @@ const d: LangData = {
         "Nuotiotauko",
         "Lämmin varustus mukana"
       ],
-      "duration": "3 h",
+      "duration": "4 h",
       "difficulty": "Keskitaso",
       "category": "Revontulet"
     },
     "rov-santa-village": {
       "title": "Joulupukin Pajakylän elämys",
-      "description": "Vieraile Joulupukin virallisessa kodissa aivan napapiirillä. Tapaa Joulupukki, lähetä postikortteja Arktisesta postitoimistosta ja ylitä ikimuistoinen napapiirin raja.",
+      "description": "Vieraile Joulupukin virallisessa kodissa aivan napapiirillä. Tapaa Joulupukki, lähetä postikortteja Joulupukin postitoimistosta ja ylitä napapiiri.",
       "highlights": [
         "Joulupukin tapaaminen",
         "Napapiirin ylitys",
         "Joulupukin postitoimisto"
       ],
-      "duration": "2-4 h",
+      "duration": "2–4 h",
       "difficulty": "Helppo",
       "category": "Kulttuuri ja perintö"
     },
     "rov-husky-safari": {
       "title": "Huskysafari ja kennelvierailu",
-      "description": "Ohjaa omaa huskyvaljakkoasi jopa 18 km lumisten metsien halki, ja vieraile sitten kennelillä tapaamassa pennut ja oppimassa arktisesta koiravaljakkoajosta.",
+      "description": "Ohjaa omaa huskyvaljakkoasi jopa 18 km lumisten metsien halki. Sen jälkeen tapaat kennelillä pennut ja kuulet, miten koiravaljakolla ajetaan.",
       "highlights": [
         "Ohjaat omaa rekeäsi",
         "Pentujen tapaaminen",
@@ -227,13 +227,13 @@ const d: LangData = {
     },
     "rov-reindeer-farm": {
       "title": "Porotila ja rekiajelu",
-      "description": "Vieraile perinteisellä porotilalla, nauti rauhallisesta rekiajelusta talvimaisemassa ja opi paikallisesta poronhoitokulttuurista.",
+      "description": "Vieraile perinteisellä porotilalla, nauti rauhallisesta rekiajelusta talvimaisemassa ja tutustu paikalliseen poronhoitokulttuuriin.",
       "highlights": [
         "Poronhoitokulttuurin esittely",
         "2 km:n rekiajelu",
         "Porojen ruokinta"
       ],
-      "duration": "2 h",
+      "duration": "2,5 h",
       "difficulty": "Helppo",
       "category": "Eläinkokemukset"
     },
@@ -245,40 +245,40 @@ const d: LangData = {
         "Lounas erämaakämpällä",
         "Jokiylityksiä"
       ],
-      "duration": "6 h",
+      "duration": "8 h",
       "difficulty": "Vaativa",
       "category": "Seikkailu"
     },
     "rov-ice-karting": {
-      "title": "Perheen moottorikelkka- ja jääkartingyhdistelmä",
-      "description": "Aloita lasten minimoottorikelkoilla ja kilpaile sitten jääradalla mönkijöillä. Lämmittele lopuksi kuumalla kaakaolla.",
+      "title": "Moottorikelkkoja ja jääkartingia koko perheelle",
+      "description": "Aloita lasten minimoottorikelkoilla ja kilpaile sitten jääradalla karting-autoilla. Lämmittele lopuksi kuumalla kaakaolla.",
       "highlights": [
         "Lasten moottorikelkat",
         "Jääkartingrata",
         "Sopii perheille"
       ],
-      "duration": "3 h",
+      "duration": "1,5 h",
       "difficulty": "Helppo",
       "category": "Seikkailu"
     },
     "rov-arktikum": {
-      "title": "Arktikum-tiedemuseo ja arktinen keskus",
-      "description": "Tutustu arktisen alueen kiehtovaan historiaan ja kulttuuriin tässä huipputason museossa, jonka näyttävä lasitunneliarkkitehtuuri avautuu Ounasjoelle.",
+      "title": "Arktikum, museo ja Arktinen keskus",
+      "description": "Tutustu arktisen alueen kiehtovaan historiaan ja kulttuuriin tässä huipputason museossa, jonka näyttävä lasitunneli avautuu Ounasjoelle.",
       "highlights": [
         "Interaktiiviset näyttelyt",
         "Revontuliteatteri",
         "Arktinen historia"
       ],
-      "duration": "2-3 h",
+      "duration": "2–3 h",
       "difficulty": "Helppo",
       "category": "Kulttuuri ja perintö"
     },
     "rov-husky-summer": {
       "title": "Kesäinen huskykennelvierailu ja pennut",
-      "description": "Katso mitä rekikoirat tekevät lomallaan: kierrä toimiva kennel kesällä, tapaa tämän vuoden pennut ja opi, miten huskyt treenaavat ja lepäävät kausien välillä. Rauhallinen, perheystävällinen vierailu, jonka kiistaton kohokohta on pentutarha.",
+      "description": "Katso, mitä rekikoirat tekevät lomallaan. Kierrä toimiva kennel kesällä, tapaa tämän vuoden pennut ja opi, miten huskyt treenaavat ja lepäävät kausien välillä. Rauhallinen, perheystävällinen vierailu, jonka kiistaton kohokohta on pentutarha.",
       "highlights": [
         "Tapaa tämän vuoden pennut",
-        "Toimivan kennelin kierros",
+        "Kierros kennelissä",
         "Perheystävällinen"
       ],
       "duration": "2 h",
@@ -293,17 +293,17 @@ const d: LangData = {
         "50 arktista lajia",
         "Kävelypolut"
       ],
-      "duration": "3-4 h",
+      "duration": "5 h",
       "difficulty": "Helppo",
       "category": "Eläinkokemukset"
     },
     "rov-ice-floating": {
       "title": "Arktinen jääkelluntaelämys",
-      "description": "Kellu jäätyneellä joella kuivapuvussa arktisen taivaan alla. Surrealistinen ja rauhallinen kokemus, jota seuraavat lämpimät juomat avotulen äärellä.",
+      "description": "Kellu kuivapuvussa jäätyneessä joessa arktisen taivaan alla. Epätodellinen ja rauhallinen kokemus, jonka jälkeen juodaan lämmintä avotulen äärellä.",
       "highlights": [
         "Kuivapuku mukana",
         "Lämpimät juomat sisältyvät",
-        "Ainutlaatuinen kokemus"
+        "Kelluntaa jäiden keskellä"
       ],
       "duration": "3 h",
       "difficulty": "Helppo",
@@ -311,13 +311,13 @@ const d: LangData = {
     },
     "rov-santapark": {
       "title": "SantaParkin maanalainen luola",
-      "description": "Maanalainen joulun teemapuisto aidossa luolassa. Tonttukoulu, jäägalleria, piparkakkujen leivontaa ja ikimuistoisia esityksiä arktisen maan uumenissa.",
+      "description": "Maanalainen joulun teemapuisto luolassa. Ohjelmassa on tonttukoulu, jäägalleria, piparkakkujen leivontaa ja esityksiä.",
       "highlights": [
         "Maanalainen luola",
         "Tonttukoulu",
         "Jäägalleria"
       ],
-      "duration": "2-3 h",
+      "duration": "2–3 h",
       "difficulty": "Helppo",
       "category": "Kulttuuri ja perintö"
     },
@@ -335,11 +335,11 @@ const d: LangData = {
     },
     "rov-ounasvaara-ski": {
       "title": "Laskettelu ja lumilautailu Ounasvaaralla",
-      "description": "Laske Rovaniemen kaupunkirinteissä. 10 rinnettä ja hiihtolatuja keskustassa, täydellisiä nopeaan käyntiin muiden aktiviteettien lomassa.",
+      "description": "Laske Rovaniemen kaupunkirinteissä. 10 rinnettä ja hiihtolatuja keskustassa, sopii nopeaan käyntiin muiden aktiviteettien lomassa.",
       "highlights": [
         "Kaupungissa",
         "Iltalaskettelu",
-        "Vuokraus saatavilla"
+        "Välinevuokraus"
       ],
       "duration": "Päivälippu",
       "difficulty": "Keskitaso",
@@ -359,7 +359,7 @@ const d: LangData = {
     },
     "lev-ski-resort": {
       "title": "Levin hiihtokeskus, 44 rinnettä",
-      "description": "Hiihtokeskus, jossa on 44 rinnettä, 230 km hiihtolatuja ja huipputason lumilautapuisto. Iltalaskettelua revontulien alla.",
+      "description": "Hiihtokeskus, jossa on 44 rinnettä, 230 km hiihtolatuja ja huipputason lumilautapuisto. Iltalaskettelua, joskus revontulien alla.",
       "highlights": [
         "44 rinnettä",
         "Lumilautapuisto",
@@ -371,10 +371,10 @@ const d: LangData = {
     },
     "lev-ice-karting": {
       "title": "Jääkarting jäätyneellä järvellä",
-      "description": "Kilpaile tehokkailla mönkijöillä ammattimaisesti hoidetulla jääradalla jäätyneen järven päällä. Pujottele kaarteissa täydellä vauhdilla sykähdyttävässä arktisessa elämyksessä.",
+      "description": "Kilpaile tehokkailla karting-autoilla ammattimaisesti hoidetulla jääradalla jäätyneen järven päällä. Luisuta kaarteissa täydellä vauhdilla.",
       "highlights": [
         "Rata jäätyneellä järvellä",
-        "Nopeaa luistelua",
+        "Vauhdikasta luisuttelua",
         "Ajoaikojen mittaus"
       ],
       "duration": "1 h 30 min",
@@ -382,8 +382,8 @@ const d: LangData = {
       "category": "Seikkailu"
     },
     "lev-snowvillage": {
-      "title": "SnowVillage-jäähotelli, 30 min Levistä",
-      "description": "Kierrä kokonainen jäästä ja lumesta tehty kylä Lainiossa, 30 minuutin päässä Levistä, jossa on hienosti veistettyjä huoneita, jääbaari ja kappeli. Uusi teema joka vuosi.",
+      "title": "SnowVillage-jäähotelli, 30 min Leviltä",
+      "description": "Kierrä kokonainen jäästä ja lumesta tehty kylä Lainiossa, 30 minuutin päässä Leviltä. Kylässä on hienosti veistettyjä huoneita, jääbaari ja kappeli. Uusi teema joka vuosi.",
       "highlights": [
         "Jääveistokset",
         "Jääbaari",
@@ -395,10 +395,10 @@ const d: LangData = {
     },
     "lev-samiland": {
       "title": "Porot ja kulttuuri Samilandissa",
-      "description": "Tapaa porot ja opi saamelaiskulttuurista tällä aidolla perintökohteella. Ruoki poroja kädestä talviaitauksessa, tutustu näyttelyihin ja kuuntele alkuperäiskansan tarinoita.",
+      "description": "Tapaa porot ja tutustu saamelaiskulttuuriin. Ruoki poroja kädestä talviaitauksessa, katso näyttelyt ja kuuntele saamelaisten tarinoita.",
       "highlights": [
         "Porojen ruokinta",
-        "Saamelaistarinointia",
+        "Saamelaisten tarinoita",
         "Ulkonäyttely"
       ],
       "duration": "2 h",
@@ -431,13 +431,13 @@ const d: LangData = {
     },
     "lev-aurora-photo": {
       "title": "Revontulien valokuvauskierros",
-      "description": "Valokuvaukseen keskittyvä revontuliretki ammattioppaan johdolla. Opi vangitsemaan valot kameralla nauttien lämmintä marjamehua.",
+      "description": "Valokuvaukseen keskittyvä revontuliretki ammattioppaan johdolla. Opi kuvaamaan revontulia ja nauti samalla lämmintä marjamehua.",
       "highlights": [
         "Valokuvausvinkit ja jalustat",
         "Parhaat revontulipaikat",
         "Lämpimät juomat ja välipala"
       ],
-      "duration": "4 h",
+      "duration": "8 h",
       "difficulty": "Helppo",
       "category": "Revontulet"
     },
@@ -449,29 +449,29 @@ const d: LangData = {
         "18 reiän kenttä",
         "Arktinen maisema"
       ],
-      "duration": "4-5 h",
+      "duration": "4–5 h",
       "difficulty": "Helppo",
       "category": "Kesäseikkailut"
     },
     "lev-ice-fishing": {
       "title": "Pilkkiminen jäätyneellä järvellä",
-      "description": "Poraa jäätyneen järven jää ja pyydä ahventa ja siikaa perinteisin lappilaisin menetelmin. Saalis valmistetaan avotulella.",
+      "description": "Kairaa reikä jäätyneen järven jäähän ja pyydä ahventa ja siikaa perinteisin lappilaisin menetelmin. Saalis valmistetaan avotulella.",
       "highlights": [
-        "Kalasta ja kypsennä",
+        "Saalis valmiiksi avotulella",
         "Perinteiset tekniikat",
         "Nuotio järvellä"
       ],
-      "duration": "3 h",
+      "duration": "3,5 h",
       "difficulty": "Helppo",
       "category": "Seikkailu"
     },
     "lev-fatbike": {
       "title": "Läskipyöräretki lumisessa metsässä",
-      "description": "Polje läskipyörällä lumisia polkuja ja jäisiä maisemia. Leveät renkaat pitävät lumessa, kun ajat ikiaikaisten boreaalisten metsien halki.",
+      "description": "Polje läskipyörällä lumisia polkuja jäisissä maisemissa. Leveät renkaat pitävät lumessa, kun ajat vanhojen havumetsien halki.",
       "highlights": [
         "Läskipyörä mukana",
         "Metsäpolut",
-        "Lämpimät juomat jälkeen"
+        "Lopuksi lämpimät juomat"
       ],
       "duration": "2 h 30 min",
       "difficulty": "Keskitaso",
@@ -479,11 +479,11 @@ const d: LangData = {
     },
     "lev-bike-park": {
       "title": "Levi Bike Park",
-      "description": "Laske alamäkeä Levi Bike Parkissa hissillä palveltavilla reiteillä, aloittelijoiden flow-radoista asiantuntijoiden mustiin laskuihin.",
+      "description": "Laske alamäkeä Levi Bike Parkissa, jossa pyörä nousee ylös hissillä. Reittejä on aloittelijoiden flow-radoista asiantuntijoiden mustiin laskuihin.",
       "highlights": [
-        "Hissillä palveltava",
-        "Kaikki tasot",
-        "Vuokraus saatavilla"
+        "Ylös pääsee hissillä",
+        "Kaikentasoisille",
+        "Välinevuokraus"
       ],
       "duration": "Päivälippu",
       "difficulty": "Vaativa",
@@ -491,10 +491,10 @@ const d: LangData = {
     },
     "lev-kota-dinner": {
       "title": "Kammi-illallinen avotulen äärellä",
-      "description": "Ruokaile perinteisessä turvekammissa keskellä olevan tulen ympärillä. Grillattua lohta, poroa ja kauden villimarjoja avotulen liekeissä.",
+      "description": "Ruokaile perinteisessä turvekammissa, jonka keskellä palaa tuli. Avotulella grillattua lohta ja poroa sekä kauden villimarjoja.",
       "highlights": [
         "Perinteinen kammimiljöö",
-        "Tulella kypsentäminen",
+        "Ruoka valmistetaan tulella",
         "Riistamenu"
       ],
       "duration": "2 h",
@@ -503,7 +503,7 @@ const d: LangData = {
     },
     "yll-ski-resort": {
       "title": "Ylläksen hiihtokeskus, pisimmät rinteet",
-      "description": "Suomen pisimmät rinteet, 3 km Ylläs-tunturin molemmin puolin. 63 rinnettä, gondolihissi ja 300 km kunnostettuja hiihtolatuja kansallispuiston halki.",
+      "description": "Suomen pisimmät rinteet, 3 km, Yllästunturin molemmin puolin. 63 rinnettä, gondolihissi ja 300 km kunnostettuja hiihtolatuja kansallispuiston halki.",
       "highlights": [
         "Pisin rinne 3 km",
         "63 rinnettä",
@@ -517,23 +517,23 @@ const d: LangData = {
       "title": "Revontulten kuvausretki Ylläkseltä",
       "description": "Bussi vie useaan revontulipaikkaan Ylläksen ympäristössä, ja opas ottaa ryhmästä valokuvia. Revontulia ei voida luvata.",
       "highlights": [
-        "Dark Sky -alue",
+        "Pimeä taivas",
         "Kokeneet oppaat",
         "Näkymät tunturilta"
       ],
-      "duration": "3 h",
+      "duration": "4 h",
       "difficulty": "Helppo",
       "category": "Revontulet"
     },
     "yll-snowmobile": {
       "title": "Moottorikelkkasafari erämaassa",
-      "description": "Koko päivä moottorikelkoilla syrjäisillä urilla Ylläksen ympäristössä: rinteitä ylös, jokien yli, järvien ja soiden ohi, keittolounas metsässä.",
+      "description": "Koko päivä moottorikelkoilla syrjäisillä urilla Ylläksen ympäristössä. Reitti kulkee rinteitä ylös, jokien yli ja järvien ja soiden ohi, ja keittolounas syödään metsässä.",
       "highlights": [
         "Erämaareitti",
         "Tunturimaisemat",
         "Lämmin varustus sisältyy"
       ],
-      "duration": "3 h",
+      "duration": "6 h",
       "difficulty": "Keskitaso",
       "category": "Seikkailu"
     },
@@ -545,7 +545,7 @@ const d: LangData = {
         "Näkymät tunturilta",
         "Opas sisältyy"
       ],
-      "duration": "5-7 h",
+      "duration": "5–7 h",
       "difficulty": "Keskitaso",
       "category": "Kesäseikkailut"
     },
@@ -557,37 +557,37 @@ const d: LangData = {
         "Kansallispuiston polut",
         "Huskyjen tapaaminen"
       ],
-      "duration": "5-6 h",
+      "duration": "5–6 h",
       "difficulty": "Keskitaso",
       "category": "Eläinkokemukset"
     },
     "yll-snowshoe": {
       "title": "Lumikenkäily ikimetsässä",
-      "description": "Kävele koskemattomalla puuterilumella ikimetsissä. Opas jakaa metsän tarinoita, kun nautit arktisen luonnon täydellisestä hiljaisuudesta.",
+      "description": "Kävele koskemattomalla puuterilumella ikimetsissä. Opas kertoo metsän tarinoita, ja saat nauttia arktisen luonnon hiljaisuudesta.",
       "highlights": [
         "Lumikengät mukana",
         "Ikimetsä",
-        "Rauhallinen hiljaisuus"
+        "Rauhaa ja hiljaisuutta"
       ],
-      "duration": "3 h",
+      "duration": "2,5 h",
       "difficulty": "Helppo",
       "category": "Talviurheilu"
     },
     "yll-lainio-snow": {
       "title": "Lainio Snow Village",
-      "description": "Tutustu jäähotelliin, jääravintolaan ja jääkappeliin Lainiossa. Rakennetaan vuosittain uudelleen uudella teemalla, hämmästyttävää jääarkkitehtuuria läpikuljettavaksi.",
+      "description": "Tutustu jäähotelliin, jääravintolaan ja jääkappeliin Lainiossa. Kylä rakennetaan joka vuosi uudelleen uudella teemalla, ja sen jääsaleissa voi kävellä.",
       "highlights": [
         "Jäähotelli",
         "Jääravintola",
         "Uusi teema joka vuosi"
       ],
-      "duration": "1-2 h",
+      "duration": "1–2 h",
       "difficulty": "Helppo",
       "category": "Kulttuuri ja perintö"
     },
     "yll-reindeer": {
       "title": "Poroajelu Ylläksellä",
-      "description": "Liu'u lumisten maisemien halki perinteisessä poron vetämässä reessä. Hidas tahti antaa sinun imeä arktista hiljaisuutta ja tavoittaa jäisen kauneuden.",
+      "description": "Liu’u lumisten maisemien halki perinteisessä poron vetämässä reessä. Hitaassa kyydissä ehdit kuunnella hiljaisuutta ja katsella jäistä maisemaa.",
       "highlights": [
         "Perinteinen reki",
         "Talvimaisema",
@@ -599,34 +599,34 @@ const d: LangData = {
     },
     "yll-cross-country": {
       "title": "Maastohiihto Pallaksella",
-      "description": "Hiihdä 300 km kunnostettuja latuja Pallas-Yllästunturin kansallispuiston halki. Reittejä kaikille tasoille, loivista järvilenkeistä tunturin haasteisiin.",
+      "description": "300 km kunnostettuja latuja Pallas-Yllästunturin kansallispuiston halki. Reittejä kaikille tasoille, loivista järvilenkeistä vaativiin tunturilatuihin.",
       "highlights": [
         "300 km:n latuverkosto",
         "Puiston maisemat",
         "Välinevuokraus"
       ],
-      "duration": "3-5 h",
+      "duration": "3–5 h",
       "difficulty": "Keskitaso",
       "category": "Talviurheilu"
     },
     "saa-gold-panning": {
       "title": "Kullanhuuhdonta Tankavaarassa",
-      "description": "Etsi aitoa kultaa Suomen kultamuseolla. Opi vuoden 1868 Lapin kultaryntäyksen tekniikat ja pidä löytämäsi kulta.",
+      "description": "Etsi kultaa Suomen kultamuseolla. Opi vuoden 1868 Lapin kultaryntäyksen tekniikat ja pidä löytämäsi kulta.",
       "highlights": [
-        "Pidä oma kultasi",
+        "Löytämäsi kulta on sinun",
         "Museo sisältyy",
-        "Aktiivista huuhdontaa"
+        "Huuhdot itse"
       ],
-      "duration": "1-2 h",
+      "duration": "1–2 h",
       "difficulty": "Helppo",
       "category": "Kulttuuri ja perintö"
     },
     "saa-amethyst-mine": {
       "title": "Vierailu ametistikaivoksella",
-      "description": "Kaiva oma ametistisi Euroopan ainoalla toiminnassa olevalla kaivoksella Lampivaaran huipulla. Kuljetus moottorikelkalla tai bussilla kohteeseen.",
+      "description": "Kaiva oma ametistisi Euroopan ainoalla toiminnassa olevalla ametistikaivoksella Lampivaaran huipulla. Kuljetus moottorikelkalla tai bussilla kohteeseen.",
       "highlights": [
         "Kaiva oma jalokivesi",
-        "Pidä ametisti",
+        "Saat pitää ametistin",
         "Sijainti tunturilla"
       ],
       "duration": "3 h",
@@ -641,19 +641,19 @@ const d: LangData = {
         "Erämaakämpät",
         "2 550 km²:n alue"
       ],
-      "duration": "1 pv - useita päiviä",
+      "duration": "1 pv tai useita päiviä",
       "difficulty": "Keskitaso",
       "category": "Kesäseikkailut"
     },
     "saa-kiilopaa-sauna": {
       "title": "Kiilopään savusauna ja avantouinti",
-      "description": "Koe Suomen kuuluisin savusauna Kiilopään tunturikeskuksessa. Lämmittele perinteisessä savusaunassa ja sukella sitten avantoon joessa.",
+      "description": "Koe Suomen kuuluisin savusauna Kiilopään tunturikeskuksessa. Lämmittele perinteisessä savusaunassa ja pulahda sitten joen avantoon.",
       "highlights": [
         "Kuuluisa savusauna",
         "Avantouinti",
         "Avoinna ympäri vuoden"
       ],
-      "duration": "2-3 h",
+      "duration": "2–3 h",
       "difficulty": "Keskitaso",
       "category": "Hyvinvointi ja sauna"
     },
@@ -661,19 +661,19 @@ const d: LangData = {
       "title": "Moottorikelkkasafari Saariselän erämaassa",
       "description": "Aja villien tunturien halki, jotka rajautuvat Urho Kekkosen kansallispuistoon. Maisema on täällä karumpi ja syrjäisempi kuin missään muualla Suomen Lapissa.",
       "highlights": [
-        "Erämaaraja",
+        "Erämaan reunalla",
         "Tunturimaisemat",
         "Lämmin varustus sisältyy"
       ],
-      "duration": "3 h",
+      "duration": "3,5 h",
       "difficulty": "Keskitaso",
       "category": "Seikkailu"
     },
     "saa-aurora-hunt": {
       "title": "Revontulikierros bussilla Saariselältä",
-      "description": "Jahtaa revontulia bussilla Saariselän alueen pimeimpiin kohtiin. Valosaasteen puuttuminen takaa joitakin koko Suomen kirkkaimmista havainnoista.",
+      "description": "Bussi vie etsimään revontulia Saariselän alueen pimeimmistä paikoista. Valosaastetta on hyvin vähän, joten revontulet erottuvat kirkkaina, kun niitä näkyy.",
       "highlights": [
-        "Minimaalinen valosaaste",
+        "Vähän valosaastetta",
         "Lämpimät juomat",
         "Useita tarkkailupaikkoja"
       ],
@@ -683,31 +683,31 @@ const d: LangData = {
     },
     "saa-ice-fishing": {
       "title": "Arktinen pilkkielämys",
-      "description": "Poraa jäätyneen järven paksu jää ja pyydä ahventa ja siikaa perinteisin menetelmin, ja lämmittele sitten nuotiolounaalla laavussa. Saalis valmistetaan tulella lounaaksi.",
+      "description": "Kairaa reikä jäätyneen järven paksuun jäähän ja pyydä ahventa ja siikaa perinteisin menetelmin. Lopuksi lämmitellään laavulla nuotion ääressä, ja saalis valmistetaan tulella lounaaksi.",
       "highlights": [
-        "Kalasta-ja-kypsennä-lounas",
+        "Lounas omasta saaliista",
         "Perinteiset menetelmät",
         "Nuotio järvellä"
       ],
-      "duration": "3 h",
+      "duration": "4 h",
       "difficulty": "Helppo",
       "category": "Seikkailu"
     },
     "ina-siida-museum": {
       "title": "Siida, saamelaismuseo ja luontokeskus",
-      "description": "Suomen tärkein saamelaismuseo esittelee pohjoisimman alueen kulttuuria, historiaa ja luontoa. Upea ulkonäyttely vuodenaikojen halki.",
+      "description": "Suomen tärkein saamelaismuseo esittelee pohjoisimman alueen kulttuuria, historiaa ja luontoa. Näyttävä ulkonäyttely, joka vaihtaa ilmettä vuodenaikojen mukaan.",
       "highlights": [
         "Saamelaiskulttuuri",
         "Luontonäyttelyt",
         "Ulkopolut"
       ],
-      "duration": "2-3 h",
+      "duration": "2–3 h",
       "difficulty": "Helppo",
       "category": "Kulttuuri ja perintö"
     },
     "ina-lake-cruise": {
       "title": "Veneristeily Inarijärvellä",
-      "description": "Purjehdi Suomen kolmanneksi suurimmalla järvellä, jossa on yli 3 000 saarta. Risteile pyhän Ukonsaaren ohi ja nauti upeista arktisista maisemista.",
+      "description": "Risteile Suomen kolmanneksi suurimmalla järvellä, jossa on yli 3 000 saarta. Reitti kulkee pyhän Ukonsaaren ohi upeissa arktisissa maisemissa.",
       "highlights": [
         "3 000 saarta",
         "Ukonsaaren näkymät",
@@ -719,7 +719,7 @@ const d: LangData = {
     },
     "ina-midnight-kayak": {
       "title": "Melonta keskiyön auringossa Inarijärvellä",
-      "description": "Melo Inarijärvellä keskiyön auringossa ja tutki saaria ja rantoja. Tyynelle vedelle heijastuva kultainen valo luo ainutlaatuisen tunnelman.",
+      "description": "Melo Inarijärvellä keskiyön auringossa ja tutki saaria ja rantoja. Kultainen valo heijastuu tyyneen veteen.",
       "highlights": [
         "Keskiyön aurinko",
         "Saarten tutkimista",
@@ -730,14 +730,14 @@ const d: LangData = {
       "category": "Kesäseikkailut"
     },
     "ina-sami-experience": {
-      "title": "Aitoa saamelaista poronhoitoa",
-      "description": "Liity aidon saamelaisen poronhoitajan seuraan intiimissä kulttuurielämyksessä. Opi ikiaikaisista poronhoidon perinteistä, jotka jatkuvat tänäkin päivänä Inarissa.",
+      "title": "Saamelaista poronhoitoa Inarissa",
+      "description": "Vieraile saamelaisen poronhoitajan luona. Kuulet poronhoidon perinteistä, jotka jatkuvat tänäkin päivänä Inarissa.",
       "highlights": [
-        "Aito saamelainen poronhoitaja",
-        "Kulttuuriin uppoutuminen",
-        "Vuorovaikutus porojen kanssa"
+        "Oppaana saamelainen poronhoitaja",
+        "Saamelaiskulttuuria",
+        "Porojen tapaaminen"
       ],
-      "duration": "3 h",
+      "duration": "4 h",
       "difficulty": "Helppo",
       "category": "Eläinkokemukset"
     },
@@ -749,15 +749,15 @@ const d: LangData = {
         "4,5 km:n reitti",
         "Erämaamiljöö"
       ],
-      "duration": "4-5 h",
+      "duration": "4–5 h",
       "difficulty": "Keskitaso",
       "category": "Kesäseikkailut"
     },
     "ina-aurora": {
       "title": "Revontulijahti Inarista",
-      "description": "Inari tarjoaa joitakin Suomen pimeimmistä taivaista. Opas käyttää reaaliaikaista revontulidataa parhaiden tarkkailupaikkojen löytämiseen järven ympäriltä.",
+      "description": "Inarin taivas on Suomen pimeimpiä. Opas etsii parhaat tarkkailupaikat järven ympäriltä reaaliaikaisen revontulidatan avulla.",
       "highlights": [
-        "Pimeimmät taivaat",
+        "Pimeä taivas",
         "Reaaliaikainen seuranta",
         "Lämpimät juomat ja välipala"
       ],
@@ -791,19 +791,19 @@ const d: LangData = {
     },
     "ruk-karhunkierros": {
       "title": "Vaellus Karhunkierroksella",
-      "description": "Suomen kuuluisin vaellusreitti, 81 km Oulangan kansallispuiston halki. Riippusiltoja, koskia, vesiputouksia ja koskematonta boreaalista metsää.",
+      "description": "Suomen kuuluisin vaellusreitti, 81 km Oulangan kansallispuiston halki. Riippusiltoja, koskia, vesiputouksia ja koskematonta havumetsää.",
       "highlights": [
         "81 km:n reitti",
         "Riippusillat",
         "Oulangan kansallispuisto"
       ],
-      "duration": "2-5 pv",
+      "duration": "2–5 pv",
       "difficulty": "Vaativa",
       "category": "Kesäseikkailut"
     },
     "ruk-bear-watching": {
       "title": "Villien karhujen tarkkailu kojusta",
-      "description": "Vietä yö valokuvauskojussa lähellä Venäjän rajaa tarkkaillaksesi villejä ruskeakarhuja niiden luonnollisessa elinympäristössä.",
+      "description": "Vietä yö valokuvauskojussa lähellä Venäjän rajaa ja katsele villejä ruskeakarhuja niiden luonnollisessa elinympäristössä.",
       "highlights": [
         "Valokuvauskoju",
         "Villit karhut"
@@ -814,9 +814,9 @@ const d: LangData = {
     },
     "ruk-river-rafting": {
       "title": "Koskenlasku Kitkajoella",
-      "description": "Laske luokan II-III koskia kristallinkirkkaalla Kitkajoella Oulangan kansallispuiston halki. Täydellinen sekoitus adrenaliinia ja upeaa luontoa.",
+      "description": "Laske luokan II–III koskia kristallinkirkkaalla Kitkajoella Oulangan kansallispuiston halki. Adrenaliinia ja upeaa luontoa samalla retkellä.",
       "highlights": [
-        "Luokan II-III koskia",
+        "Luokan II–III koskia",
         "Oulangan maisemat",
         "Kaikki varusteet mukana"
       ],
@@ -838,13 +838,13 @@ const d: LangData = {
     },
     "ruk-husky": {
       "title": "Rukan huskysafari",
-      "description": "10 km:n huskyajelu Rukalla: yli 15-vuotiaat ohjastavat, muut matkustavat kyydissä. Lopuksi tapaat valjakkosi koirat, ja nuotiolla on nokipannukahvia ja makkaraa.",
+      "description": "10 km:n huskyajelu Rukalla. Yli 15-vuotiaat ohjastavat, muut matkustavat kyydissä. Lopuksi tapaat valjakkosi koirat, ja nuotiolla on nokipannukahvia ja makkaraa.",
       "highlights": [
         "Ohjaat omaa rekeäsi",
         "Kennelvierailu",
         "Metsäpolut"
       ],
-      "duration": "3 h",
+      "duration": "1,5–2 h",
       "difficulty": "Helppo",
       "category": "Eläinkokemukset"
     },
@@ -862,7 +862,7 @@ const d: LangData = {
     },
     "ruk-aurora": {
       "title": "Lumikenkäily revontulien alla",
-      "description": "Kävele lumikengillä hiljaisen metsän halki näköalapaikalle kukkulalle, ja odota sitten revontulia lämpimien juomien ja nuotion kanssa.",
+      "description": "Kävele lumikengillä hiljaisen metsän halki näköalapaikalle kukkulalle ja odota sitten revontulia nuotion ääressä lämpimän juoman kanssa.",
       "highlights": [
         "Lumikenkäily",
         "Näköalapaikka kukkulalla",
@@ -878,21 +878,21 @@ const d: LangData = {
       "highlights": [
         "Tykkypuut",
         "Ilmainen sisäänpääsy",
-        "Ikoninen maisema"
+        "Kuvauksellinen maisema"
       ],
-      "duration": "3-6 h",
+      "duration": "3–6 h",
       "difficulty": "Keskitaso",
       "category": "Kesäseikkailut"
     },
     "pos-korouoma": {
       "title": "Korouoman rotko ja jäätyneet vesiputoukset",
-      "description": "Kävele dramaattisen Korouoman rotkon halki nähdäksesi massiivisia, jopa 40 metriä korkeita jäätyneitä vesiputouksia. Valinnainen jääkiipeily seikkailunhaluisille.",
+      "description": "Kävele Korouoman rotkossa jopa 40 metriä korkeiden jäätyneiden vesiputousten ohi. Seikkailunhaluiset voivat kokeilla myös jääkiipeilyä.",
       "highlights": [
         "Jäätyneet vesiputoukset 40 m",
         "Vaellus rotkossa",
-        "Jääkiipeilyvaihtoehto"
+        "Mahdollisuus jääkiipeilyyn"
       ],
-      "duration": "5 h",
+      "duration": "7 h",
       "difficulty": "Keskitaso",
       "category": "Seikkailu"
     },
@@ -904,31 +904,31 @@ const d: LangData = {
         "Keramiikkamuseo",
         "Tehtaanmyymälä"
       ],
-      "duration": "1-2 h",
+      "duration": "1–2 h",
       "difficulty": "Helppo",
       "category": "Kulttuuri ja perintö"
     },
     "tor-icebreaker": {
       "title": "Sampo-jäänmurtajaristeily",
-      "description": "Purjehdi jäätyneen Itämeren halki aidolla jäänmurtajalla ja kellu sitten jäätyneessä meressä pelastuspuvussa. Kerran elämässä koettava arktinen elämys. Kellumaan pääsevät vähintään 140 cm pitkät.",
+      "description": "Risteile jäänmurtajalla jäätyneellä Itämerellä ja kellu sitten jäätyneessä meressä pelastuspuvussa. Kellumaan pääsevät vähintään 140 cm pitkät.",
       "highlights": [
-        "Aito jäänmurtaja",
-        "Kellunta: väh. 140 cm",
-        "Kerran elämässä"
+        "Jäänmurtaja Sampo",
+        "Kellunta vähintään 140 cm pitkille",
+        "Risteily jäätyneellä merellä"
       ],
-      "duration": "4 h",
+      "duration": "6,5–7 h",
       "difficulty": "Helppo",
       "category": "Seikkailu"
     },
     "tor-snowcastle": {
       "title": "Kemin LumiLinna",
-      "description": "Kemin kuuluisa lumilinnaperinne jatkuu LumiLinnan talvipuistona ja ympärivuotisena SnowExperience365-sisälumimaailmana: jääveistoksia ja jääravintola. Täyttä linnaa ei enää rakenneta vuosittain.",
+      "description": "Kemin kuuluisa lumilinnaperinne jatkuu LumiLinnan talvipuistona ja ympärivuotisena SnowExperience365-sisälumimaailmana, joissa on jääveistoksia ja jääravintola. Täyttä linnaa ei enää rakenneta vuosittain.",
       "highlights": [
         "Ympärivuotinen sisätila",
         "Jääravintola",
         "Jääkappeli"
       ],
-      "duration": "1-2 h",
+      "duration": "1–2 h",
       "difficulty": "Helppo",
       "category": "Kulttuuri ja perintö"
     },
@@ -940,13 +940,13 @@ const d: LangData = {
         "Kaksi aikavyöhykettä",
         "Golfia keskiyön auringossa"
       ],
-      "duration": "3-4 h",
+      "duration": "3–4 h",
       "difficulty": "Helppo",
       "category": "Kesäseikkailut"
     },
     "tor-salmon-fishing": {
       "title": "Lohenkalastus Tornionjoella",
-      "description": "Kalasta atlantinlohta Euroopan suurimmalla vapaana virtaavalla lohijoella. Tornionjoki virtaa Suomen ja Ruotsin rajaa pitkin ja on kuuluisa massiivisista saaliista.",
+      "description": "Kalasta atlantinlohta Euroopan suurimmalla vapaana virtaavalla lohijoella. Tornionjoki virtaa Suomen ja Ruotsin rajaa pitkin ja on kuuluisa suurista lohista.",
       "highlights": [
         "Euroopan suurin vapaana virtaava lohijoki",
         "Opas sisältyy",
@@ -964,7 +964,7 @@ const d: LangData = {
         "Avotulella grillattu siika",
         "Historialliset kosket"
       ],
-      "duration": "2-3 h",
+      "duration": "2–3 h",
       "difficulty": "Helppo",
       "category": "Ruoka ja juoma"
     },
@@ -976,23 +976,23 @@ const d: LangData = {
         "Lämmitetty lumijuna talvella",
         "Näkymät kansallispuiston yli"
       ],
-      "duration": "2-3 h",
+      "duration": "2–3 h",
       "category": "Kulttuuri ja perintö"
     },
     "pyh-national-park": {
       "title": "Pyhä-Luoston kansallispuisto ja Isokuru",
-      "description": "Vaella tunturikylien välillä Suomen syvimmän kurun kautta: Isokuru putoaa noin 220 metriä tunturien väliin, ja portaat ja pitkospuut vievät Uhriharjun ohi ikimetsään. Vapaa pääsy, hyvin merkityt reitit ja päiväreittejä sekä Pyhältä että Luostolta.",
+      "description": "Vaella tunturikylien välillä Suomen syvimmän kurun kautta. Isokuru putoaa noin 220 metriä tunturien väliin, ja portaat ja pitkospuut vievät Uhriharjun ohi ikimetsään. Vapaa pääsy, hyvin merkityt reitit ja päiväreittejä sekä Pyhältä että Luostolta.",
       "highlights": [
         "Isokuru, Suomen syvin kuru",
         "Vapaa pääsy",
         "Reittejä molemmista kylistä"
       ],
-      "duration": "3-6 h",
+      "duration": "3–6 h",
       "category": "Kesäseikkailut"
     },
     "pyh-ski-resort": {
       "title": "Pyhän hiihtokeskus",
-      "description": "Kansallispuiston kupeessa oleva hiihtokeskus, 280 metrin korkeusero ja rinteitä molempiin ääripäihin: loivaa perhemaastoa yhtäällä ja maailmancupin kumparekisoja isännöinyt Huttu-Ukko toisaalla. Hissiliput ja välinevuokraus paikan päällä.",
+      "description": "Kansallispuiston kupeessa oleva hiihtokeskus, jonka korkeusero on 280 metriä. Perheille on loivaa maastoa, kokeneille maailmancupin kumparekisoja isännöinyt Huttu-Ukko. Hissiliput ja välinevuokraus paikan päällä.",
       "highlights": [
         "280 m korkeusero",
         "Maailmancupin kumparerinne",
@@ -1003,7 +1003,7 @@ const d: LangData = {
     },
     "pyh-aurora-snowshoe": {
       "title": "Revontuli-lumikenkäretki Luostolla",
-      "description": "Lumikenkäile kylän valoista hiljaiseen metsään tunturien alle ja jää odottamaan revontulia nuotiolla kuumien juomien kera. Luosto on niin pieni, että todellinen pimeys alkaa minuuttien päässä hotellin ovelta.",
+      "description": "Lumikenkäile kylän valoista hiljaiseen metsään tunturien alle ja jää odottamaan revontulia nuotiolla kuumien juomien kera. Luosto on niin pieni, että pimeys alkaa muutaman minuutin päässä hotellin ovelta.",
       "highlights": [
         "Pimeä taivas kylän vieressä",
         "Lumikengät ja varusteet mukana",
@@ -1025,7 +1025,7 @@ const d: LangData = {
     },
     "kem-husky-safari": {
       "title": "Aja itse -huskysafari",
-      "description": "Aja omaa valjakkoa 5 kilometrin metsälenkki pienessä ryhmässä ja tapaa koirat ja niiden hoitajat tilalla. Lähtöjä ajetaan vain muutaman reen voimin kerrallaan, joten opastus on aitoa eikä jonottamista.",
+      "description": "Aja omaa valjakkoa 5 kilometrin metsälenkki pienessä ryhmässä ja tapaa koirat ja niiden hoitajat tilalla. Lähdöissä on vain muutama reki kerrallaan, joten oppaalla on aikaa sinulle eikä tarvitse jonottaa.",
       "highlights": [
         "Aja omaa valjakkoa",
         "Vain pienet ryhmät",
@@ -1036,7 +1036,7 @@ const d: LangData = {
     },
     "kem-suomu-ski": {
       "title": "Suomun hiihtokeskus (Suomutunturi)",
-      "description": "Rauhallinen tunturikeskus napapiirillä noin 40 minuutin päässä Kemijärveltä: 10 pitkää, hyväprofiilista rinnettä, pisin lasku 1,7 km, sekä 75 km latuja, joista 25 km valaistuja. Täällä on laskettu vuodesta 1965, ja hissijonot ovat kuuluisan lyhyet.",
+      "description": "Rauhallinen tunturikeskus napapiirillä noin 40 minuutin päässä Kemijärveltä. 10 pitkää rinnettä, pisin lasku 1,7 km, sekä 75 km latuja, joista 25 km valaistuja. Täällä on laskettu vuodesta 1965, ja hissijonot ovat tunnetusti lyhyet.",
       "highlights": [
         "10 pitkää rinnettä, pisin 1,7 km",
         "75 km latuja",
@@ -1053,18 +1053,18 @@ const d: LangData = {
         "Revontuliretket talvella",
         "Soutua ja SUPia kesällä"
       ],
-      "duration": "1-2 h",
+      "duration": "1–2 h",
       "category": "Kulttuuri ja perintö"
     },
     "tor-haparanda-shopping": {
       "title": "Haaparannan ostospäivä rajan yli",
-      "description": "Kävele Suomen ja Ruotsin rajan yli keskellä kaupunkia ja tee ostospäivä yhden kadun kahdella puolella. IKEA Haaparanta on heti rajanylityksen vieressä, ja Ruotsin puoli lisää siihen markettinsa ja outlet-myymälänsä; hinnat ja valikoimat eroavat maiden välillä, ja juuri se on koko jutun suola. Muista tunnin aikaero aukioloaikoja katsoessasi.",
+      "description": "Kävele Suomen ja Ruotsin rajan yli keskellä kaupunkia ja tee ostospäivä saman kadun molemmin puolin. IKEA Haaparanta on heti rajanylityksen vieressä, ja Ruotsin puolella on lisäksi marketteja ja outlet-myymälöitä. Hinnat ja valikoimat eroavat maiden välillä, ja juuri se on koko jutun suola. Muista tunnin aikaero aukioloaikoja katsoessasi.",
       "highlights": [
         "Ylitä raja kävellen",
         "IKEA Haaparanta",
         "Kaksi maata, yksi kaupunki"
       ],
-      "duration": "2-4 h",
+      "duration": "2–4 h",
       "category": "Kulttuuri ja perintö"
     }
   }

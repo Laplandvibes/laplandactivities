@@ -2,15 +2,15 @@ import type { SectionCopy } from './types'
 
 const nl: SectionCopy = {
   fishing: {
-    chooser: { kicker: 'Kies uw manier', ice: 'IJsvissen', iceSub: 'Gratis, geen vergunning. Een boor, een korte hengel en een bevroren meer.', rivers: 'Zalm- en vlagzalmrivieren', riversSub: 'Vergunning nodig. Tornio open, Teno gesloten in 2026.', norway: 'Zee en koningskrab', norwaySub: 'In Noorwegen: zeevissen is vrij, koningskrab alleen met gids.' },
+    chooser: { kicker: 'Kies uw manier', ice: 'IJsvissen', iceSub: 'Gratis, geen vergunning. Een boor, een korte hengel en een bevroren meer.', rivers: 'Zalm- en vlagzalmrivieren', riversSub: 'Vergunning nodig. Tornio open, Teno gesloten in 2026.', norway: 'Zee en koningskrab', norwaySub: 'In Noorwegen is zeevissen vrij, maar koningskrab vangen kan alleen met gids.' },
     metaTitle: "IJsvissen en zalmvissen in Fins Lapland",
     metaDescription: "IJsvissen is gratis, voor zalmrivieren zoals de Tornio is een vergunning nodig en koningskrab vangt u in Noorwegen met gids. Regels, tarieven en links.",
-    verifyBanner: "De regels veranderen elk jaar. Controleer de officiële vergunningsvoorwaarden voordat u gaat vissen. Elk cijfer hieronder noemt en linkt naar zijn bron.",
+    verifyBanner: "De gegevens over rivieren en zalm gelden voor het seizoen 2026. De regels voor de Tornio en de Teno in 2027 worden in het voorjaar van 2027 vastgesteld, dus controleer de officiële vergunningsvoorwaarden voordat u gaat vissen. Bij elk cijfer hieronder staat de bron met een link.",
     readMore: "Lees verder",
     hero: {
       eyebrow: "Fins Lapland, Arctisch Noorwegen",
       title: "Vissen in Lapland en de Noordelijke IJszee",
-      sub: "Drie visgronden, één reis: gratis ijsvissen op bevroren meren, vergunningsplichtige zalmrivieren in de zomer en koningskrab-safari's over de Noorse grens. Wat er in 2026 open is – en de regels die de vis laten terugkeren.",
+      sub: "Drie soorten vissen in één reis. Gratis ijsvissen op bevroren meren, vergunningsplichtige zalmrivieren in de zomer en koningskrabsafari's over de Noorse grens. Hier leest u wat er in 2026 open is en welke regels de vis laten terugkeren.",
       ctaBook: "Boek een begeleide ijsvistocht",
       ctaRules: 'Vergunningen en regels →',
       trustLine: "Gecontroleerd aan de hand van officiële Finse (eräluvat.fi, MMM) en Noorse (fiskeridir.no) bronnen. De regels veranderen elk jaar. Controleer de regels voor uw viswater voordat u gaat vissen.",
@@ -18,7 +18,7 @@ const nl: SectionCopy = {
     eyebrows: {
       eco: "Ecologie voorop",
       freshwater: "Zoet water",
-      legal: "De juridische kern",
+      legal: "Wat de wet zegt",
       liability: "Regels 2026",
       explore: "Blijf ontdekken",
     },
@@ -29,7 +29,7 @@ const nl: SectionCopy = {
     },
     eco: {
       title: "De vis gaat voor",
-      lead: "De wateren van Lapland staan onder echte druk, en de regels weerspiegelen dat. Vier korte verhalen leggen uit waarom sommige rivieren wijd open staan en andere gesloten zijn, en waarom vangen-en-terugzetten op vrijwel elke kaart hieronder terugkomt.",
+      lead: "De wateren van Lapland staan onder druk, en de regels weerspiegelen dat. Vier korte verhalen leggen uit waarom sommige rivieren volop open zijn en andere gesloten zijn, en waarom vangen-en-terugzetten op vrijwel elke kaart hieronder terugkomt.",
       stories: [
         {
           title: "De ineenstorting van de Teno-zalm",
@@ -41,72 +41,72 @@ const nl: SectionCopy = {
         },
         {
           title: "Koningskrab, gewild en invasief",
-          body: "De rode koningskrab werd vanuit de Stille Oceaan naar de Barentszzee overgebracht en verspreidde zich westwaarts langs de kust van Finnmark. Hij is waardevol genoeg om een hele safari-industrie te dragen, en toch invasief genoeg dat Noorwegen een tweezonesysteem hanteert: een quotagereguleerde visserij in het oosten en een vrije bestrijdingszone in het westen om de verspreiding af te remmen.",
+          body: "De rode koningskrab werd vanuit de Stille Oceaan naar de Barentszzee overgebracht en verspreidde zich westwaarts langs de kust van Finnmark. Hij is waardevol genoeg om een hele safari-industrie te dragen, maar ook zo invasief dat Noorwegen een tweezonesysteem hanteert, met een quotagereguleerde visserij in het oosten en een vrije bestrijdingszone in het westen om de verspreiding af te remmen.",
         },
         {
           title: "De stille terugkeer van de Tornio",
-          body: "Het Torne-Muonio-systeem is, samen met de Zweedse Kalix, een van slechts twee grote ongereguleerde riviersystemen die in Finland en de EU over zijn, aldus de Finse milieuautoriteit (ymparisto.fi). De wilde zalm is voldoende hersteld dat een streng begrensde visserij, twee zalmen per hengelaar voor het hele seizoen, in 2026 open blijft. Het is het spiegelbeeld van de Teno, en het bewijs dat de regels kunnen werken.",
+          body: "Het Torne-Muonio-systeem is, samen met de Zweedse Kalix, een van slechts twee grote ongereguleerde riviersystemen die in Finland en de EU over zijn, aldus de Finse milieuautoriteit (ymparisto.fi). De wilde zalm is zo ver hersteld dat een streng begrensde visserij, twee zalmen per hengelaar voor het hele seizoen, in 2026 open blijft. Het is het spiegelbeeld van de Teno, en het bewijs dat de regels kunnen werken.",
         },
       ],
     },
     firstThings: {
       title: "Twee dingen om eerst te regelen",
-      body1: "Finland hanteert een tweelaags systeem. Laag één is de nationale visbeheerheffing (kalastonhoitomaksu), verschuldigd door iedereen van 18 tot 69 jaar die vist met een kunstaas, spinner of sleeplijn: 47 € voor het kalenderjaar, 16 € voor zeven dagen of 6 € voor één dag in 2026, volgens eräluvat.fi. Wie jonger is dan 18 of 70 jaar of ouder, hoeft de heffing niet te betalen. Laag twee is een watergebonden vergunning voor het exacte meer of de rivier waar u vist.",
-      body2: "De grote uitzondering: eenvoudig vissen met de dobber en ijsvissen (pilkki) zijn een gratis algemeen recht voor iedereen, van elke leeftijd, zonder heffing en zonder vergunning, op gewone wateren. Ook de breedtegraad telt: het grootste deel van Lapland ligt ten noorden van de 67°N-lijn, waar diverse minimummaten lager liggen. Controleer uw exacte stek altijd op de officiële beperkingenkaart voordat u vertrekt.",
+      body1: "Finland hanteert een systeem met twee lagen. Laag één is de nationale visbeheerheffing (kalastonhoitomaksu), verschuldigd door iedereen van 18 tot 69 jaar die vist met kunstaas, spinner of sleeplijn. In 2026 en 2027 kost die 47 € voor het kalenderjaar, 16 € voor zeven dagen of 6 € voor één dag, volgens eräluvat.fi. Wie jonger is dan 18 of 70 jaar of ouder, hoeft de heffing niet te betalen. Laag twee is een watergebonden vergunning. Die hebt u nodig in stroomversnellingen en stromende delen van zalm- en forelrivieren, op speciale locaties en altijd wanneer u met meer dan één hengel vist.",
+      body2: "Er is één grote uitzondering. Eenvoudig vissen met de dobber en ijsvissen (pilkki) zijn een gratis algemeen recht voor iedereen, van elke leeftijd, zonder heffing en zonder vergunning, op gewone wateren. Ook de breedtegraad telt. Het grootste deel van Lapland ligt ten noorden van de 67°N-lijn, waar diverse minimummaten lager liggen. Controleer uw exacte stek altijd op de officiële beperkingenkaart voordat u vertrekt.",
       feeLink: "Nationale heffing: eräluvat.fi",
       mapLink: "Beperkingenkaart: kalastusrajoitus.fi",
     },
     rivers: {
       title: "De rivieren",
-      lead: "Zes wateren die de rit waard zijn, met hun status voor 2026 voorop. Cijfers voor seizoen, maat en quota veranderen elk jaar. Elke kaart noemt zijn officiële bron, dus verifieer voordat u gaat vissen.",
+      lead: "Zes wateren die de rit waard zijn, met hun status voor 2026 voorop. Cijfers voor seizoen, maat en quota veranderen elk jaar. Elke kaart noemt zijn officiële bron, dus controleer ze voordat u gaat vissen.",
       cards: [
         {
           name: "Tornio–Muonio–Könkämäeno",
           badge: "Zalm open 2026",
-          body: "De realistische Atlantische-zalmrivier om een reis omheen te plannen zolang de Teno gesloten is. Een vrij stromend grenssysteem gedeeld met Zweden, met klassieke visstekken bij Pello, Kolari, Muonio en Enontekiö. Het zalmseizoen van 2026 loopt van 8 juni tot 15 augustus onder strenge limieten. Alle details in het kader hieronder. Cijfers voor seizoen en maat volgens eräluvat.fi-gebied 2502 en valtioneuvosto.fi.",
-          crNote: "Vangen en terugzetten: alle forel moet worden teruggezet (zeeforel is beschermd), en zodra u twee zalmen hebt gehouden, zit uw seizoen erop.",
+          body: "De realistische Atlantische-zalmrivier om een reis omheen te plannen zolang de Teno gesloten is. Een vrij stromend riviersysteem op de grens met Zweden, met klassieke visstekken bij Pello, Kolari, Muonio en Enontekiö. Het zalmseizoen van 2026 loopt van 8 juni tot 15 augustus onder strenge limieten. Alle details in het kader hieronder. Cijfers voor seizoen en maat volgens eräluvat.fi-gebied 2502 en valtioneuvosto.fi.",
+          crNote: "Alle forel moet worden teruggezet (zeeforel is beschermd). Zodra u twee zalmen hebt gehouden, zit uw seizoen erop.",
           officialLabel: "Vergunning: eräluvat.fi gebied 2502",
         },
         {
           name: "Teno / Tana",
           badge: "Zalm gesloten 2026",
-          body: "Het vissen op Atlantische zalm in de hoofdgeul van de Teno is voor 2026 verboden, van kracht tot en met 31 december onder de Fins-Noorse Teno-overeenkomst. Plan hier geen zalmreis. U kunt nog wel op andere soorten vissen (vlagzalm, marene, forel) met de vergunning voor 'andere soorten' van 20 €/dag, uitsluitend lichte vlieguitrusting, alleen verkocht via de officiële shop tenonkalaluvat.fi. Status volgens valtioneuvosto.fi en tenonkalatalousalue.fi.",
+          body: "Het vissen op Atlantische zalm in de hoofdgeul van de Teno is voor 2026 verboden. Het verbod geldt tot en met 31 december volgens de Fins-Noorse Teno-overeenkomst. Plan hier geen zalmreis. U kunt nog wel op andere soorten vissen (vlagzalm, marene, forel) met de vergunning voor 'andere soorten' van 20 €/dag, uitsluitend lichte vlieguitrusting, alleen verkocht via de officiële webshop tenonkalaluvat.fi. Status volgens valtioneuvosto.fi en tenonkalatalousalue.fi.",
           crNote: "Zalm en zeeriddervis vallen buiten de vergunning voor andere soorten. Een per ongeluk gevangen zalm terugzetten is verplicht, geen keuze.",
           officialLabel: "Vergunning: tenonkalaluvat.fi",
         },
         {
           name: "Ounasjoki",
           badge: "Vlagzalm en forel",
-          body: "Een ruwweg 300 km lange beschermde, vrij stromende zijrivier van de Kemijoki, van Enontekiö tot Rovaniemi. Er is geen zalmtrek. Dit is een vlagzalm- en forelrivier. Hengelen en jiggen zijn gratis in stilstaand water maar verboden in de stromende trajecten (een regel voor trekvis-water), dus u hebt de Metsähallitus-hengelvergunning plus de nationale heffing nodig. Vergunningen via eräluvat.fi en het visserijgebied Ounasjoki.",
+          body: "Een ruwweg 300 km lange beschermde, vrij stromende zijrivier van de Kemijoki, van Enontekiö tot Rovaniemi. Er is geen zalmtrek. Dit is een vlagzalm- en forelrivier. Hengelen en jiggen zijn gratis in stilstaand water maar verboden in de stromende trajecten (een regel voor water met trekvis), dus u hebt de Metsähallitus-hengelvergunning plus de nationale heffing nodig. Vergunningen via eräluvat.fi en het visserijgebied Ounasjoki.",
           crNote: "Rivierforel is beschermd van 1 september tot 30 november; de voorjaarssluiting voor vlagzalm (1 apr–31 mei) geldt ten zuiden van 67°N. Controleer uw traject.",
           officialLabel: "Vergunning: eräluvat.fi (Ounasjoki)",
         },
         {
           name: "Ivalojoki",
-          badge: "Vlagzalm en forel, maandags gesloten",
-          body: "Goudzoekgebied dat uitmondt in het Inari-meer, en de belangrijkste paairivier voor de wilde meerforel van Inari. Het seizoen van 2026 op het traject Toloskoski–Appisjokisuu loopt van 17 juni tot 31 augustus, met alle visserij gesloten op elke maandag (00:00–23:59) vanaf 15 juni. Data volgens eräluvat.fi-gebied 1581.",
-          crNote: "De meerforel van de Inari-stam is beschermd: forel met intacte vetvin onder 50 cm (ten noorden van 67°N) gaat meteen terug, en de rivier sluit voor forel van 1 sept–30 nov.",
+          badge: "Vlagzalm en forel, 's maandags gesloten",
+          body: "Goudzoekersgebied. De rivier mondt uit in het Inarimeer en is de belangrijkste paairivier voor de wilde meerforel van Inari. Het seizoen van 2026 op het traject Toloskoski–Appisjokisuu loopt van 17 juni tot 31 augustus. Vanaf 15 juni is alle visserij elke maandag gesloten (00:00–23:59). Data volgens eräluvat.fi-gebied 1581.",
+          crNote: "De meerforel van de Inari-stam is beschermd. Forel met intacte vetvin onder 50 cm (ten noorden van 67°N) gaat meteen terug, en de rivier is voor forel gesloten van 1 sept tot 30 nov.",
           officialLabel: "Vergunning: eräluvat.fi gebied 1581",
         },
         {
           name: "Simojoki",
           badge: "Zalm open 2026",
-          body: "Een wilde Atlantische-zalmrivier aan de zuidrand van Lapland, uitmondend in de Botnische Golf. De officiële regels staan één zalm per dag toe als deel van een dagvangst van drie zalmachtigen, met een wekelijkse sluiting van maandag 19:00 tot dinsdag 19:00 (15 juni–31 augustus) en een najaarssluiting van de rivier van 1 sept–30 nov. Controleer de actuele vergunning op een eventueel seizoenstotaal. Regels volgens simojoki.com.",
-          crNote: "Vis de dagvangst en niet meer. Dit is een herstellende wilde-zalmrivier, dus zet alles terug wat u niet van plan bent te eten.",
+          body: "Een wilde Atlantische-zalmrivier aan de zuidrand van Lapland, uitmondend in de Botnische Golf. De officiële regels staan één zalm per dag toe als deel van een dagvangst van drie zalmachtigen, met een wekelijkse sluiting van maandag 19:00 tot dinsdag 19:00 (15 juni–31 augustus) en een najaarssluiting van de rivier van 1 sept tot 30 nov. Controleer de actuele vergunning op een eventueel seizoenstotaal. Regels volgens simojoki.com.",
+          crNote: "Houd het bij de toegestane dagvangst. Dit is een herstellende wilde-zalmrivier, dus zet alles terug wat u niet van plan bent te eten.",
           officialLabel: "Regels: simojoki.com",
         },
         {
-          name: "Wildernis-vliegwateren",
+          name: "Vliegviswater in de wildernis",
           badge: "Afgelegen vlagzalm en forel",
-          body: "Voor hengelaars die bereid zijn te lopen: de Lutto en Suomujoki in het gebied van het Urho Kekkonen-park, en de Käkkälö en Pöyris in het bovenloopsysteem van de Ounasjoki. Uitsluitend vliegvissen op vlagzalm en forel in Metsähallitus-vergunningsgebieden: afgelegen, weinig bevist, en de moeite waard om het exacte vergunningsgebied op eräluvat.fi te bevestigen voordat u vertrekt.",
-          crNote: "Wildernisbestanden zijn dun en groeien langzaam; een lichte hand en meestal terugzetten houdt ze bevisbaar.",
+          body: "Voor hengelaars die een eind willen lopen, zijn er de Lutto en Suomujoki in het gebied van het Urho Kekkonen-park, en de Käkkälö en Pöyris in de bovenloop van de Ounasjoki. U vist er uitsluitend met de vlieg op vlagzalm en forel in vergunningsgebieden van Metsähallitus. Ze zijn afgelegen en weinig bevist. Controleer het exacte vergunningsgebied op eräluvat.fi voordat u vertrekt.",
+          crNote: "De visstand in de wildernis is klein en groeit langzaam. Vis met mate en zet het meeste terug, dan blijft er vis om op te vissen.",
           officialLabel: "Vergunningen: eräluvat.fi",
         },
       ],
     },
     lakes: {
       title: "De meren",
-      body: "Het Inari-meer, met circa 1.040 km² het op twee na grootste van Finland, is de blikvanger: vlagzalm, baars en marene binnen bereik, plus de gewilde riddervis (minimaal 45 cm in Inari, en een zeldzame vangst). Het is groot, open water, dus ga met een local of een gids. Kleinere wateren zoals de Ounasjärvi en de meren rond Levi geven gemakkelijk baars, marene en vlagzalm. Basis-ijsvissen is er overal gratis; begeleide tochten worden ruim aangeboden. Minimummaten en vergunningen volgens eräluvat.fi.",
+      body: "Het Inarimeer, met circa 1.040 km² het op twee na grootste van Finland, is de blikvanger. Vlagzalm, baars en marene zijn er binnen bereik, net als de gewilde riddervis (minimaal 45 cm in Inari, en een zeldzame vangst). Het is groot, open water, dus ga met iemand uit de streek of een gids. Kleinere wateren zoals de Ounasjärvi en de meren rond Levi geven gemakkelijk baars, marene en vlagzalm. Eenvoudig ijsvissen is er overal gratis; begeleide tochten worden ruim aangeboden. Minimummaten en vergunningen volgens eräluvat.fi.",
     },
     tornioBox: {
       title: "Tornio-zalm, voordat u uitwerpt",
@@ -131,63 +131,63 @@ const nl: SectionCopy = {
     },
     iceFishing: {
       title: "IJsvissen, de makkelijkste manier om te beginnen",
-      body: "Pilkki, één korte hengel met een jig, is het meest beginnervriendelijke vissen in Lapland: gratis, geen vergunning, elke leeftijd, op gewone meren onder het Finse algemene visrecht (volgens eräluvat.fi). De uitzonderingen zijn de stroomversnellingen van zalmrivieren, verboden gebieden en bepaalde bijzondere plekken, plus alles wat verder gaat dan één hengel (tip-ups, netten, zetlijnen), waarvoor de heffing en een vergunning nodig zijn. Beste wateren: het Inari-meer, de Ounasjärvi en de meren rond Levi voor baars, marene en vlagzalm.",
+      body: "Pilkki, één korte hengel met een jig, is het meest beginnervriendelijke vissen in Lapland. Het is gratis en mag zonder vergunning, op elke leeftijd, op gewone meren onder het Finse algemene visrecht (volgens eräluvat.fi). De uitzonderingen zijn de stroomversnellingen van zalmrivieren, verboden gebieden en bepaalde bijzondere plekken, plus alles wat verder gaat dan één hengel (automatische hengels, netten, zetlijnen), waarvoor de heffing en een vergunning nodig zijn. De beste wateren voor baars, marene en vlagzalm zijn het Inarimeer, de Ounasjärvi en de meren rond Levi.",
       safetyTitle: "IJsveiligheid",
-      safetyBody: "Meerijs is onbetrouwbaar bij in- en uitstromen, stroomversnellingen en zones waar het waterpeil van reservoirs wordt afgelaten. Controleer de dikte, blijf van stromend water af, en neem een lokale gids mee op grote open wateren zoals Inari. Dit is veiligheidsadvies, geen regelgeving, maar de meren geven geen tweede kans.",
+      safetyBody: "Meerijs is onbetrouwbaar bij in- en uitstromen, stroomversnellingen en zones waar het waterpeil van stuwmeren wordt verlaagd. Controleer de dikte, blijf van stromend water af, en neem een lokale gids mee op grote open wateren zoals Inari. Dit is veiligheidsadvies, geen regelgeving, maar de meren geven geen tweede kans.",
       cta: "Boek een begeleide ijsvistocht",
     },
     licenses: {
       title: "Vergunningen en heffingen",
-      fee: "Nationale visbeheerheffing (2026): 47 € voor het kalenderjaar, 16 € voor zeven dagen of 6 € voor één dag, volgens eräluvat.fi. Verplicht voor hengelaars met kunstaas, spinner en sleeplijn van 18 tot 69 jaar; gratis voor wie jonger is dan 18 of 70 jaar of ouder (en voor wie op 31 december 2023 65 was geworden). Bewaar het bewijs.",
-      freeRights: "Gratis algemene rechten: vissen met de dobber, ijsvissen (pilkki) en het haringtuig zijn gratis voor iedereen: geen heffing, geen vergunning. Ook vissen met kunstaas aan één hengel is een algemeen recht, maar de groep van 18–69 heeft daarvoor toch de betaalde nationale heffing nodig. Niets hiervan geldt in de stroomversnellingen met trekvis of op verboden / bijzondere plekken.",
-      waterPermits: "Watergebonden vergunningen: bovenop de heffing heeft vissen met kunstaas of meerdere hengels een vergunning nodig voor het exacte water: Metsähallitus-vergunningen voor staatswater via eräluvat.fi, lokale osakaskunta- / visserijgebiedvergunningen op gedeelde wateren, of de speciale grensriviervergunningen voor de Teno en de Tornio. De voorwaarden per vergunning zijn vaak strenger dan de nationale ondergrenzen.",
+      fee: "Nationale visbeheerheffing (2026 en 2027): 47 € voor het kalenderjaar, 16 € voor zeven dagen of 6 € voor één dag, volgens eräluvat.fi. Verplicht voor hengelaars met kunstaas, spinner en sleeplijn van 18 tot 69 jaar; gratis voor wie jonger is dan 18 of 70 jaar of ouder (en voor wie uiterlijk op 31 december 2023 de leeftijd van 65 jaar had bereikt). Bewaar het bewijs.",
+      freeRights: "Vissen met de dobber, ijsvissen (pilkki) en vissen met het haringtuig zijn algemene rechten. Ze zijn gratis voor iedereen, zonder heffing en zonder vergunning. Ook vissen met kunstaas aan één hengel is een algemeen recht, maar de groep van 18–69 heeft daarvoor toch de betaalde nationale heffing nodig. Niets hiervan geldt in de stroomversnellingen met trekvis of op verboden / bijzondere plekken.",
+      waterPermits: "Naast de heffing hebt u een vergunning voor het exacte water nodig als u vist in stroomversnellingen of stromende delen van een zalm- of forelrivier, op een speciale locatie of met meerdere hengels. Dat zijn Metsähallitus-vergunningen voor staatswater via eräluvat.fi, lokale osakaskunta- / visserijgebiedvergunningen op gedeelde wateren of de speciale grensriviervergunningen voor de Teno en de Tornio. De voorwaarden per vergunning zijn vaak strenger dan de nationale ondergrenzen.",
       sizesTitle: "Nationale minimummaten, die lokaal strenger kunnen zijn",
       sizes: [
         "Zalm: 60 cm in het algemeen, 50 cm in de Botnische Golf ten noorden van 63°30′N. Riviersluiting 1 sept–30 nov.",
         "Forel (vetvin intact): 50 cm ten noorden van 67°N, 60 cm tussen 64° en 67°N. Volledig beschermd in alle zeegebieden sinds 2019.",
         "Vlagzalm: 30 cm ten noorden van 67°N, 35 cm ten zuiden ervan; voorjaarssluiting 1 apr–31 mei in het binnenland ten zuiden van 67°N.",
         "Snoekbaars (kuha): 42 cm. Snoek en baars: geen nationale minimummaat.",
-        "Riddervis: 45 cm in het Inari-meer. Marene: geen nationale minimummaat.",
-        "Dit zijn nationale ondergrenzen uit het Visserijbesluit (1360/2015); ELY-centra kunnen ze met ±20 % aanpassen en riviergebonden regels gaan voor, volgens eräluvat.fi en mmm.fi.",
+        "Riddervis: 45 cm in het Inarimeer. Marene: geen nationale minimummaat.",
+        "Dit zijn nationale ondergrenzen uit het Visserijbesluit (1360/2015); de regionale autoriteiten (elinvoimakeskus) kunnen ze met ±20 % aanpassen en riviergebonden regels gaan voor, volgens eräluvat.fi en mmm.fi.",
       ],
-      alwaysCheck: "Controleer altijd kalastusrajoitus.fi voor uw exacte water voordat u gaat vissen. Het toont elke beperking onder de Visserijwet, ELY-besluiten en beschermde gebieden.",
+      alwaysCheck: "Controleer altijd kalastusrajoitus.fi voor uw exacte water voordat u gaat vissen. Het toont elke beperking onder de Visserijwet, besluiten van de regionale autoriteiten en beschermde gebieden.",
     },
     teno: {
       title: "De Teno, in detail",
-      body: "De Teno (Tenojoki / Tana) is een Fins-Noorse grensrivier met een eigen bilateraal quotasysteem. Het vissen op Atlantische zalm is voor het seizoen 2026 verboden, van kracht tot en met 31 december onder het protocol van de Teno-visserijovereenkomst, een verbod dat sinds 2021 standhoudt en elk jaar opnieuw wordt vastgesteld. (Een verordening voor de zijrivieren van 2026, 367/2026, regelt de zijwateren vanaf 1 juni.) Status volgens valtioneuvosto.fi en tenonkalatalousalue.fi.",
-      whatYouCan: "Wat u wél kunt doen: koop de 'visvergunning voor andere soorten', 20 €/dag voor volwassenen, 10 €/dag voor onder-18, voor vlagzalm, marene en forel, uitsluitend lichte vlieguitrusting, geldig van 10 juni tot 20 augustus 2026, plus de nationale heffing. Zalm en zeeriddervis zijn uitgesloten.",
+      body: "De Teno (Tenojoki / Tana) is een Fins-Noorse grensrivier met een eigen bilateraal quotasysteem. Het vissen op Atlantische zalm is voor het seizoen 2026 verboden. Het verbod geldt tot en met 31 december volgens het protocol van de Teno-visserijovereenkomst, bestaat sinds 2021 en wordt elk jaar opnieuw vastgesteld. (Voor de zijrivieren geldt vanaf 1 juni een aparte verordening van 2026, 367/2026.) Status volgens valtioneuvosto.fi en tenonkalatalousalue.fi.",
+      whatYouCan: "Wat u wél kunt doen, is de 'visvergunning voor andere soorten' kopen, naast de nationale heffing. Die vergunning kost 20 €/dag voor volwassenen en 10 €/dag voor jongeren onder 18 jaar, is bedoeld voor vlagzalm, marene en forel met uitsluitend lichte vlieguitrusting en geldt van 10 juni tot 20 augustus 2026. Zalm en zeeriddervis zijn uitgesloten.",
       warnThirdParty: "Koop hem alleen bij de officiële shop, tenonkalaluvat.fi. Boek de wettelijke vergunning niet via websites van derden. Een verkeerde of ongeldige vergunning op een grensrivier betekent illegaal vissen.",
     },
     norway: {
       title: "Zeevissen en koningskrab in Noorwegen",
-      seaBody: "Zeevissen in Noorwegen is gratis voor iedereen, maar buitenlanders mogen alleen handgereedschap gebruiken: hengel, handlijn of jig; netten, korven en beuglijnen zijn verboden (precies daarom kunt u zelf geen koningskrab vangen). Uw vangst verkopen is illegaal. Winterkabeljauw voor de kust van Finnmark is de trekpleister, met ook heilbot en koolvis. Noorwegen publiceert zijn minimummaten op lovdata.no (Høstingsforskriften §47): kabeljauw 44 cm op open zee ten noorden van 62°N (55 cm dicht onder de kust), schelvis 40 cm, heilbot 84 cm en 7,2 kg, koolvis 45 cm met hengel en lijn. Eén aparte harde regel: zet elke heilbot boven 2 meter terug. Houd 100 m afstand van viskwekerijen, draag een reddingsvest, en let erop dat een vaarbewijs verplicht is voor iedereen geboren in 1980 of later op grotere vaartuigen.",
+      seaBody: "Zeevissen in Noorwegen is gratis voor iedereen, maar buitenlanders mogen alleen vistuig gebruiken dat ze in de hand houden, zoals een hengel, handlijn of jig. Netten, korven en beuglijnen zijn verboden (precies daarom kunt u zelf geen koningskrab vangen). Uw vangst verkopen is illegaal. Winterkabeljauw voor de kust van Finnmark is de trekpleister, met ook heilbot en koolvis. Noorwegen publiceert zijn minimummaten op lovdata.no (Høstingsforskriften §47). Voor kabeljauw is dat 44 cm op open zee ten noorden van 62°N (55 cm dicht onder de kust), voor schelvis 40 cm, voor heilbot 84 cm en 7,2 kg en voor koolvis 45 cm met hengel en lijn. Daarnaast geldt de harde regel dat u elke heilbot boven 2 meter terugzet. Houd 100 m afstand van viskwekerijen, draag een reddingsvest, en let erop dat een vaarbewijs verplicht is voor iedereen geboren in 1980 of later op grotere vaartuigen.",
       exportTitle: "Exportregel voor vis die u mee naar huis neemt",
-      exportBody: "Ter plaatse eten, of een dag gratis vissen, is prima. Om vis over de grens mee te nemen bent u beperkt tot 15 kg per persoon, twee keer per kalenderjaar in 2026, dalend naar 10 kg vanaf 1 januari 2027, en alleen als de vangst afkomstig is van een toeristische visserij-onderneming die is geregistreerd bij het Directoraat voor Visserij, dat dagelijkse vangstrapporten moet indienen en uw exportdocument moet afgeven. Minimumleeftijd 12; trofeevis telt niet mee voor de limiet. Een koelbox vol kabeljauw van een willekeurige rots de grens over rijden is niet toegestaan. Volgens fiskeridir.no en toll.no.",
-      crabTitle: "Koningskrab alleen met een vergunde aanbieder",
-      crabBody: "Toeristen mogen zelf geen koningskrab vangen. Het is alleen legaal via een vergunde aanbieder met een toegewezen toeristenquotum, geconcentreerd rond Kirkenes en Varanger. Het quotagereguleerde gebied van Noorwegen ligt ten oosten van 26°O (ruwweg de Noordkaap), waar het minimale rugschild 13 cm is en het toeristenquotum voor 2026 10 ton mannelijke krabben bedraagt; ten westen van die lijn ligt een vrije bestrijdingszone. Vraag uw aanbieder naar de actuele regels voor maat en geslacht. De vergunningsvoorwaarden liggen bij hen. Volgens fiskeridir.no.",
-      cta: "Boek een koningskrab-safari",
+      exportBody: "Ter plaatse eten, of een dag gratis vissen, is prima. Om vis over de grens mee te nemen bent u beperkt tot 10 kg per persoon, twee keer per kalenderjaar (15 kg tot eind 2026), en alleen als de vangst afkomstig is van een toeristisch visbedrijf dat bij het Directoraat voor Visserij is geregistreerd. Dat bedrijf moet dagelijks vangstrapporten indienen en uw exportdocument afgeven. Minimumleeftijd 12. Een trofeevis mag niet boven op de limiet mee. Een koelbox vol kabeljauw die u op eigen houtje hebt gevangen, mag niet mee de grens over. Volgens fiskeridir.no en toll.no.",
+      crabTitle: "Koningskrab alleen via een aanbieder met vergunning",
+      crabBody: "Toeristen mogen zelf geen koningskrab vangen. Het is alleen legaal via een aanbieder met een vergunning en een toegewezen toeristenquotum, geconcentreerd rond Kirkenes en Varanger. Het quotagereguleerde gebied van Noorwegen ligt ten oosten van 26°O (ruwweg de Noordkaap), waar het minimale rugschild 13 cm is en het toeristenquotum voor 2026 10 ton mannelijke krabben bedraagt; ten westen van die lijn ligt een vrije bestrijdingszone. Vraag uw aanbieder naar de actuele regels voor maat en geslacht, want die kent de vergunningsvoorwaarden. Volgens fiskeridir.no.",
+      cta: "Boek een koningskrabsafari",
       ribLabel: "Zomerse RIB-safari",
-      carNote: "Erheen gaan betekent Noorwegen inrijden. Zie de opmerking over autohuur hieronder, want de meeste huurauto's van brokers vereisen een voorafgaande autorisatie en een grensoverschrijdingstoeslag voordat ze u laten oversteken.",
+      carNote: "Daarvoor rijdt u Noorwegen in. Zie de opmerking over autohuur hieronder, want bij de meeste huurauto's via bemiddelaars hebt u vooraf toestemming nodig en betaalt u een toeslag voordat u de grens over mag.",
     },
     gettingThere: {
       title: "Erheen reizen en een auto huren",
-      body: "De rivieren liggen ver van de luchthavens, dus een auto is feitelijk noodzakelijk. Rovaniemi (RVN) ontsluit de westelijke rivieren; Kittilä (KTT) past bij Ylläs, Kolari en Muonio; Ivalo (IVL) bereikt Inari, Utsjoki, Nuorgam en de verdere rit naar Kirkenes. Eén waarschuwing die het herhalen waard is: veel brokerauto's vereisen een voorafgaande autorisatie en een grensoverschrijdingstoeslag (bedragen rond de 60 € zijn gezien) om Noorwegen in te rijden. Meld de oversteek bij het ophalen, anders is het contract ongeldig. Sommige lokale aanbieders bieden standaard Noord-Europese grensdekking.",
+      body: "De rivieren liggen ver van de luchthavens, dus een auto is feitelijk noodzakelijk. Rovaniemi (RVN) is handig voor de westelijke rivieren, Kittilä (KTT) voor Ylläs, Kolari en Muonio, en Ivalo (IVL) voor Inari, Utsjoki, Nuorgam en de verdere rit naar Kirkenes. Let goed op, want bij veel huurauto's via bemiddelaars hebt u vooraf toestemming nodig en betaalt u een grenstoeslag (bedragen rond de 60 € zijn gezien) om Noorwegen in te rijden. Meld de oversteek bij het ophalen, anders is het contract ongeldig. Bij sommige lokale verhuurders is de dekking in andere Noordse landen standaard inbegrepen.",
       cta: "Huur een auto vanaf Rovaniemi",
     },
     gear: {
       title: "Wat mee te nemen",
-      body: "Zomerrivieren vragen om ademende waadpakken, laagjes en muggenbescherming; het water blijft koud, zelfs onder de middernachtzon. Winter-pilkki vraagt om echt geïsoleerde kleding, een ijsboor en iets warms om op te zitten. U hebt niet veel nodig om te beginnen: een korte hengel, een handvol jigs en een warme thermosfles volstaan voor een eerste dag op het ijs. Koop of huur ter plaatse als u met weinig bagage komt vliegen.",
+      body: "Zomerrivieren vragen om ademende waadpakken, laagjes en muggenbescherming; het water blijft koud, zelfs onder de middernachtzon. Winter-pilkki vraagt om goed geïsoleerde kleding, een ijsboor en iets warms om op te zitten. U hebt niet veel nodig om te beginnen. Een korte hengel, een handvol jigs en een warme thermosfles volstaan voor een eerste dag op het ijs. Koop of huur ter plaatse als u met weinig bagage komt vliegen.",
     },
     season: {
       title: "Het seizoen in één oogopslag",
       rows: [
-        { period: "jan–apr", what: "Ideaal ijsvissen op bevroren meren: gratis, gezinsvriendelijk, elke leeftijd." },
+        { period: "jan–apr", what: "De beste tijd om te ijsvissen op bevroren meren. Gratis, gezinsvriendelijk en voor elke leeftijd." },
         { period: "apr–mei", what: "Voorjaarssluiting vlagzalm in het binnenland ten zuiden van 67°N (1 apr–31 mei)." },
-        { period: "juni", what: "Rivieren gaan open; de Tornio-zalm opent 8 juni; de Teno blijft gesloten voor zalm; de Ivalojoki sluit elke maandag vanaf 15 juni." },
+        { period: "juni", what: "Rivieren gaan open; zalmvissen op de Tornio begint op 8 juni; de Teno blijft gesloten voor zalm; de Ivalojoki sluit elke maandag vanaf 15 juni." },
         { period: "jul–half aug", what: "Piek van de zomerzalm op de Tornio en de Simojoki." },
-        { period: "16–25 aug", what: "Beperkt Tornio-naseizoen: vlieg of kunstaas, weerhaakloze haken, zet elke zalm boven 65 cm terug." },
+        { period: "16–25 aug", what: "Beperkt naseizoen op de Tornio. Alleen vlieg of kunstaas, weerhaakloze haken, en elke zalm boven 65 cm gaat terug." },
         { period: "1 sep–30 nov", what: "Najaarssluiting voor forel en zalm in rivieren en beken." },
-        { period: "Bronnen", what: "Data volgens eräluvat.fi, valtioneuvosto.fi en simojoki.com. Verifieer elk seizoen opnieuw." },
+        { period: "Bronnen", what: "Data volgens eräluvat.fi, valtioneuvosto.fi en simojoki.com. Controleer ze elk seizoen opnieuw." },
       ],
     },
     faq: {
@@ -195,11 +195,11 @@ const nl: SectionCopy = {
       items: [
         {
           q: "Heb ik een vergunning nodig om te ijsvissen?",
-          a: "Nee. Eenvoudig ijsvissen (pilkki) met één hengel en een jig is in Finland een gratis algemeen recht voor iedereen, van elke leeftijd, geen heffing en geen vergunning, op gewone meren. Het is alleen anders bij de stroomversnellingen van zalmrivieren, verboden gebieden en bijzondere plekken, of als u automatische hengels, netten of zetlijnen gebruikt, waarvoor de landelijke visserijheffing en een visvergunning voor dat water nodig zijn (eräluvat.fi).",
+          a: "Nee. Eenvoudig ijsvissen (pilkki) met één hengel en een jig is in Finland een gratis algemeen recht voor iedereen, van elke leeftijd, zonder heffing en zonder vergunning, op gewone meren. Het is alleen anders bij de stroomversnellingen van zalmrivieren, verboden gebieden en bijzondere plekken, of als u automatische hengels, netten of zetlijnen gebruikt, waarvoor de nationale visbeheerheffing en een visvergunning voor dat water nodig zijn (eräluvat.fi).",
         },
         {
           q: "Mag ik in 2026 op zalm vissen in de Teno?",
-          a: "Nee. Het vissen op Atlantische zalm in de hoofdgeul van de Teno is voor 2026 verboden, van kracht tot en met 31 december onder de Fins-Noorse Teno-overeenkomst. U kunt op andere soorten vissen (vlagzalm, marene, forel) met de vergunning voor 'andere soorten' van 20 €/dag via tenonkalaluvat.fi, met uitsluiting van zalm.",
+          a: "Nee. Het vissen op Atlantische zalm in de hoofdgeul van de Teno is voor 2026 verboden. Het verbod geldt tot en met 31 december volgens de Fins-Noorse Teno-overeenkomst. U kunt op andere soorten vissen (vlagzalm, marene, forel) met de vergunning voor 'andere soorten' van 20 €/dag via tenonkalaluvat.fi, maar niet op zalm.",
         },
         {
           q: "Hoeveel zalm mag ik meenemen uit de Tornio?",
@@ -207,23 +207,23 @@ const nl: SectionCopy = {
         },
         {
           q: "Mag ik mijn vangst meenemen naar huis vanuit Noorwegen?",
-          a: "Alleen via een geregistreerd toeristisch viskamp. De exportlimiet is 15 kg per persoon, twee keer per kalenderjaar in 2026 (dalend naar 10 kg vanaf 1 januari 2027), de vangst moet afkomstig zijn van een onderneming die is geregistreerd bij het Directoraat voor Visserij, en de minimumleeftijd is 12. Een dag gratis vissen om ter plaatse te eten mag; vis exporteren die u op eigen houtje hebt gevangen niet (fiskeridir.no).",
+          a: "Alleen via een geregistreerd toeristisch viskamp. De exportlimiet is 10 kg per persoon, twee keer per kalenderjaar (15 kg tot eind 2026), de vangst moet afkomstig zijn van een onderneming die is geregistreerd bij het Directoraat voor Visserij, en de minimumleeftijd is 12. Een dag gratis vissen om ter plaatse te eten mag; vis exporteren die u op eigen houtje hebt gevangen niet (fiskeridir.no).",
         },
         {
           q: "Mag ik zelf koningskrab vangen?",
-          a: "Nee. Toeristen mogen niet zelf koningskrab vangen. Het is alleen legaal via een vergunde aanbieder met een toegewezen toeristenquotum, geconcentreerd rond Kirkenes en Varanger. Als bezoeker zelf een krabbenkorf uitzetten is illegaal (fiskeridir.no).",
+          a: "Nee. Toeristen mogen niet zelf koningskrab vangen. Het is alleen legaal via een aanbieder met een vergunning en een toegewezen toeristenquotum, geconcentreerd rond Kirkenes en Varanger. Als bezoeker zelf een krabbenkorf uitzetten is illegaal (fiskeridir.no).",
         },
         {
           q: "Wat is de visheffing en wie is vrijgesteld?",
-          a: "De nationale visbeheerheffing voor 2026 is 47 € voor het kalenderjaar, 16 € voor zeven dagen of 6 € voor één dag (eräluvat.fi). Ze is verplicht voor hengelaars met kunstaas, spinner en sleeplijn van 18 tot 69 jaar; wie jonger is dan 18 of 70 jaar of ouder, is vrijgesteld, evenals wie op 31 december 2023 65 was geworden.",
+          a: "De nationale visbeheerheffing voor 2026 en 2027 is 47 € voor het kalenderjaar, 16 € voor zeven dagen of 6 € voor één dag (eräluvat.fi). Ze is verplicht voor hengelaars met kunstaas, spinner en sleeplijn van 18 tot 69 jaar; wie jonger is dan 18 of 70 jaar of ouder, is vrijgesteld, net als wie uiterlijk op 31 december 2023 de leeftijd van 65 jaar had bereikt.",
         },
         {
-          q: "Welke Lapland-rivier is in 2026 het beste voor zalm?",
-          a: "Het Tornio-Muonio-systeem: het is de realistische open Atlantische-zalmvisserij zolang de Teno gesloten is, met een seizoen 2026 van 8 juni tot 15 augustus. Ook de Simojoki in zuidelijk Lapland is open. Beide zijn begrensd en streng gereguleerd, dus controleer eräluvat.fi voordat u gaat.",
+          q: "Welke rivier in Lapland is in 2026 het beste voor zalm?",
+          a: "Het Tornio-Muonio-systeem. Daar is vissen op Atlantische zalm wel mogelijk zolang de Teno gesloten is, met een seizoen in 2026 van 8 juni tot 15 augustus. Ook de Simojoki in zuidelijk Lapland is open. Beide zijn begrensd en streng gereguleerd, dus controleer eräluvat.fi voordat u gaat.",
         },
         {
-          q: "Veranderen de minimummaten echt met de breedtegraad?",
-          a: "Ja. Het grootste deel van Lapland ligt ten noorden van 67°N, waar verschillende ondergrenzen lager liggen: vlagzalm is 30 cm ten noorden van de lijn tegenover 35 cm ten zuiden ervan, en forel met een intacte vetvin is 50 cm ten noorden van 67°N. Bevestig altijd uw exacte traject, want de regels per vergunning kunnen strenger zijn (eräluvat.fi).",
+          q: "Verschillen de minimummaten per breedtegraad?",
+          a: "Ja. Het grootste deel van Lapland ligt ten noorden van 67°N, waar verschillende ondergrenzen lager liggen. Voor vlagzalm geldt 30 cm ten noorden van de lijn en 35 cm ten zuiden ervan, en voor forel met een intacte vetvin 50 cm ten noorden van 67°N. Controleer altijd de regels voor uw exacte traject, want de regels per vergunning kunnen strenger zijn (eräluvat.fi).",
         },
       ],
     },
@@ -254,9 +254,9 @@ const nl: SectionCopy = {
     eyebrow: 'Fins Lapland, van noorderlicht tot middernachtzon',
     lead: "Husky’s, rooksauna’s en rafting onder de middernachtzon. Elke tocht wordt georganiseerd door een lokaal bedrijf.",
     primaryCta: 'Bekijk tours', secondaryCta: 'Kies een bestemming',
-    stayNearby: 'Overnachten in de buurt', stayNearbyDesc: 'Trip.com, beste tarieven',
+    stayNearby: 'Overnachten in de buurt', stayNearbyDesc: 'Tarieven op Trip.com',
     rentCar: 'Auto huren', rentCarDesc: 'Vanaf luchthaven Rovaniemi',
-    auroraTours: 'Noorderlicht-tours', auroraToursDesc: 'Zorgvuldig gekozen aanbieders',
+    auroraTours: 'Noorderlichttours', auroraToursDesc: 'Zorgvuldig gekozen aanbieders',
     allCategories: 'Alle categorieën', allCategoriesDesc: '9 manieren om het Noordpoolgebied te beleven',
     huskyReindeer: "Husky en rendier",
     huskyReindeerDesc: "Sleetochten en boerderijbezoek",
@@ -271,108 +271,108 @@ const nl: SectionCopy = {
   summerBand: {
     eyebrow: "Zomerseizoen, nu te boeken",
     h2: 'De zomer in Lapland is het best bewaarde geheim.',
-    lead: 'De middernachtzon gaat nooit onder. Bossen openen zich. Zalm zwemt stroomopwaarts en vanaf augustus kleuren de fjälls rood door de ruska. De meeste aanbieders hebben tot juni ruime beschikbaarheid, in juli zijn de beste tijdslots al weg.',
+    lead: 'De middernachtzon gaat nooit onder. Bossen openen zich. Zalm zwemt stroomopwaarts, en in september kleuren de fjälls rood door de ruska. De meeste aanbieders hebben tot en met juni nog ruim plek. In juli zijn de beste tijden al weg.',
     bookCta: 'Bekijk tours', browseCta: 'Bekijk zomergids',
-    imageKicker: 'Zomercategorie', imageH3: '8 manieren om de middernachtzon te voelen',
+    imageKicker: 'Zomercategorie', imageH3: 'Beleef de middernachtzon',
     highlights: [
-      { title: 'Fjäll-wandeling', body: 'Pallas-Yllästunturi, Karhunkierros, Hetta-Pallas, lange dagen, geen drukte.' },
-      { title: 'Kajak en SUP', body: 'Eilanden van het Inari-meer, meren onder de middernachtzon, spiegelglad water tot 1 uur \'s nachts.' },
-      { title: 'Zalmvliegvissen', body: 'De zalmtrek op de Tornionjoki piekt in juni-juli.' },
-      { title: 'Middernachtzon-tours', body: 'Fotografie, foerageren, fjäll-mountainbiken, 24 uur daglicht.' },
+      { title: 'Fjällwandelen', body: 'Pallas-Yllästunturi, Karhunkierros, Hetta-Pallas. Lange dagen, geen drukte.' },
+      { title: 'Kajak en SUP', body: 'Eilanden in het Inarimeer en meren onder de middernachtzon, spiegelglad water tot 1 uur \'s nachts.' },
+      { title: 'Zalmvliegvissen', body: 'De zalmtrek op de Tornionjoki piekt in juni en juli.' },
+      { title: 'Tours onder de middernachtzon', body: 'Fotograferen, wildplukken en mountainbiken op de fjäll, bij 24 uur daglicht.' },
     ],
     gygTitle: 'De meest geboekte Lapland-tours van dit moment', gygEyebrow: 'Nu boekbaar · Gratis annuleren',
   },
   destPicks: {
     kicker: "Onze keuze",
     h2: (n, place) => `${['', '', '', 'Drie', 'Vier', 'Vijf', 'Zes'][n] || n} gecontroleerde excursies in ${place}`,
-    lede: (date) => `We hebben ze op ${date} stuk voor stuk geopend om te controleren of ze nog worden aangeboden. Prijs en vrije data staan op de pagina van de partner, dus noemen we ze hier niet.`,
+    lede: (date) => `Op ${date} hebben we de pagina van elke tour geopend om te controleren of die nog wordt aangeboten. Prijs en vrije data staan op de pagina van de partner, dus noemen we ze hier niet.`,
     cta: "Bekijk beschikbaarheid",
-    disclosure: "Affiliate links: een boeking levert ons commissie op, voor u blijft de prijs gelijk.",
+    disclosure: "Dit zijn affiliatelinks. Een boeking levert ons commissie op, voor u blijft de prijs gelijk.",
   },
   hotelsStrip: {
-    kicker: 'Waar te verblijven', h2: "Overnachten in Lapland",
+    kicker: 'Waar overnachten', h2: "Overnachten in Lapland",
     lead: "Glazen iglo's, houten hutten en hotels in heel Lapland. Vergelijk accommodaties en kies waar u slaapt.",
-    compareCta: 'Vergelijk Lapland-hotels',
+    compareCta: 'Vergelijk hotels in Lapland',
     lodging: [
-      { name: 'Glazen iglo\'s', blurb: 'Slaap onder het noorderlicht door een gewelfd glazen dak.' },
+      { name: 'Glazen iglo\'s', blurb: 'Slaap onder een gewelfd glazen dak en kijk uit naar het noorderlicht.' },
       { name: 'Houten hutten aan het meer', blurb: 'Rooksauna, houtgestookte hot tub, eigen steiger. Het hele jaar door.' },
-      { name: 'Fjäll-resorts', blurb: 'Levi, Ylläs, Saariselkä en Ruka (Kuusamo, net ten zuiden van Lapland), ski-in/ski-out plus zomeractiviteiten.' },
-      { name: 'Boutique in de stad', blurb: 'Rovaniemi, Kemi, Ivalo, designhotels met keuken en toegang tot het centrum.' },
-      { name: 'Rooksauna-hutten', blurb: 'De echte savusauna-ervaring, klein, donker, belachelijk heet.' },
+      { name: 'Fjällresorts', blurb: 'Levi, Ylläs, Saariselkä en Ruka (Kuusamo, net ten zuiden van Lapland), ski-in/ski-out plus zomeractiviteiten.' },
+      { name: 'Boetiekhotels in de stad', blurb: 'Rovaniemi, Kemi, Ivalo. Designhotels met keuken, dicht bij het centrum.' },
+      { name: 'Hutten met rooksauna', blurb: 'De savusauna (rooksauna) is klein, donker en bloedheet.' },
     ],
     comparePrices: 'Prijzen vergelijken',
   },
   bookingCta: {
     eyebrow: "Diensten van aparte bedrijven", heading: "Verblijf en huurauto in Lapland",
-    blurb: "De hut boekt u bij Lomarengas en de auto bij DiscoverCars. LaplandVibes organiseert geen reizen: u sluit de overeenkomst rechtstreeks met het bedrijf.",
-    activities: 'Activiteiten', activitiesDesc: 'Husky-safari\'s, sneeuwscooters, noorderlicht-tours, ijsvissen, directe bevestiging via GetYourGuide.',
+    blurb: "De hut boekt u bij Lomarengas en de auto bij DiscoverCars. LaplandVibes organiseert geen reizen. U sluit de overeenkomst rechtstreeks met het bedrijf.",
+    activities: 'Activiteiten', activitiesDesc: 'Huskysafari\'s, sneeuwscooters, noorderlichttours en ijsvissen, met directe bevestiging via GetYourGuide.',
     browseTours: 'Bekijk tours',
-    stayNearby: 'Overnachten in de buurt', stayNearbyDesc: "Glazen iglo's, houten hutten, ski-in-hotels.",
+    stayNearby: 'Overnachten in de buurt', stayNearbyDesc: "Glazen iglo's, houten hutten en hotels aan de piste.",
     compareHotels: "Accommodaties vergelijken",
     rentCar: 'Auto huren', rentCarDesc: 'Vergelijk verhuurbedrijven op de luchthavens Rovaniemi, Kittilä, Ivalo en Kemi. Winterbanden inbegrepen.',
     findBestPrice: 'Beste prijs vinden',
-    disclaimer: 'ⓘ Deze pagina bevat affiliate-links. LaplandVibes kan een commissie ontvangen bij uw boeking, zonder extra kosten voor u.',
+    disclaimer: 'ⓘ Deze pagina bevat affiliatelinks. LaplandVibes kan een commissie ontvangen bij uw boeking, zonder extra kosten voor u.',
   },
   newsletter: {
-    eyebrow: 'De #LaplandVibes-nieuwsbrief', h2: 'Ontvang de boekingsvensters die altijd uitverkocht raken.',
-    lead: 'Een korte e-mail als er iets te melden valt: hoe het noorderlichtseizoen zich aftekent, welke aanbieders ook in het modderseizoen open zijn en welke tours het eerst uitverkocht zijn.',
+    eyebrow: 'De #LaplandVibes-nieuwsbrief', h2: 'Weet op tijd wanneer u de tours kunt boeken die altijd uitverkocht raken.',
+    lead: 'Een korte e-mail als er iets te melden valt, zoals hoe het noorderlichtseizoen zich aftekent, welke aanbieders ook tijdens de dooi in het voorjaar open zijn en welke tours het eerst uitverkocht zijn.',
     benefits: [
-      { title: 'Noorderlicht-kennis', body: 'Wanneer het seizoen piekt, hoe u de Kp-index leest en welke maanden de donkerste hemel hebben.' },
-      { title: 'Wat is nu open', body: 'Echte seizoensvensters voor husky\'s, sneeuwscooters en sauna\'s.' },
+      { title: 'Kennis over het noorderlicht', body: 'Wanneer het seizoen piekt, hoe u de Kp-index leest en welke maanden de donkerste hemel hebben.' },
+      { title: 'Wat nu open is', body: 'De actuele seizoenen voor husky\'s, sneeuwscooters en sauna\'s.' },
       { title: 'Tips van insiders', body: 'Seizoenstours en vanaf wanneer u ze kunt boeken.' },
     ],
     emailPlaceholder: 'Uw e-mailadres', subscribeBtn: 'Abonneren', subscribingBtn: 'Aanmelden…',
     successTitle: 'Bijna klaar.', successBody: 'Bevestig uw aanmelding via de e-mail die we net hebben gestuurd.',
-    alreadyTitle: 'Al op de lijst!', alreadyBody: 'Het lijkt erop dat u al geabonneerd bent, tot snel.',
+    alreadyTitle: 'Al op de lijst!', alreadyBody: 'Het lijkt erop dat u al geabonneerd bent. Tot snel.',
     footnote: 'Op elk moment opzegbaar.', errorFallback: 'Aanmelden mislukt. Probeer het opnieuw.',
   },
   activityCard: { findBook: 'Zoek en boek', browseTours: 'Bekijk tours', planVisit: 'Plan uw bezoek' },
   home: {
     metaTitle: "Lapland activiteiten en excursies",
     metaDescription: "Sneeuwscootersafari's, huskysledentochten, noorderlichtexcursies en rooksauna's in Rovaniemi, Levi, Ylläs, Saariselkä en zes andere bestemmingen.",
-    ogTitle: 'LaplandActivities: zorgvuldig gekozen arctische ervaringen',
+    ogTitle: 'LaplandActivities · Zorgvuldig gekozen arctische ervaringen',
     categoriesKicker: 'Wat te doen', categoriesH2: 'Kies uw avontuur',
     categoriesLead: "Negen manieren om het Noordpoolgebied te beleven. Kies een categorie en zie hoe de tours zijn en waar u ze boekt.",
     activitiesLabel: 'activiteiten', viewAllCategories: 'Bekijk alle categorieën',
     gygTitle: 'Best beoordeelde Lapland-tours deze week', gygEyebrow: 'Nu boekbaar',
-    featuredKicker: 'Met de hand gekozen', featuredH2: 'Top-ervaringen', seeAllTours: 'Bekijk alle boekbare tours',
+    featuredKicker: 'Zorgvuldig gekozen', featuredH2: 'Topervaringen', seeAllTours: 'Bekijk alle boekbare tours',
     seasonsKicker: 'Het hele jaar', seasonsH2: 'Vier seizoenen avontuur', seasonsLead: 'Elk seizoen maakt van Lapland een ander land.',
     seasons: [
       { name: 'Winter', months: 'nov – mrt', blurb: 'Diepe sneeuw, poolnachten, piek van het noorderlicht. Sneeuwscooters, husky\'s, rooksauna\'s.', temp: '-15 tot -5 °C' },
       { name: 'Lente', months: 'apr – mei', blurb: 'Sneeuw met daglicht. Skiën in het naseizoen, rendierkalfjes, noorderlicht tot half april.', temp: '-5 tot +5 °C' },
       { name: 'Zomer', months: 'jun – aug', blurb: 'De middernachtzon gaat niet onder. Wandelen, kajakken, zalmvissen, mountainbiken.', temp: '+10 tot +25 °C' },
-      { name: 'Herfst', months: 'sep – okt', blurb: 'De ruska kleurt de fjälls (heuvels). Eerste noorderlicht keert terug. Paddenstoel- en bessenseizoen.', temp: '+5 tot -5 °C' },
+      { name: 'Herfst', months: 'sep – okt', blurb: 'De ruska kleurt de fjälls (heuvels). Het eerste noorderlicht keert terug. Paddenstoelen- en bessenseizoen.', temp: '+5 tot -5 °C' },
     ],
-    destinationsKicker: 'Waarheen', destinationsH2: 'Bestemmingen', viewAll: 'Bekijk alle', activitiesShort: 'activiteiten',
+    destinationsKicker: 'Waarheen', destinationsH2: 'Bestemmingen', viewAll: 'Alles bekijken', activitiesShort: 'activiteiten',
   },
   relatedSites: {
     kicker: 'Meer van #LaplandVibes',
     h2: 'Plan de rest van uw arctische reis',
     lead: 'Activiteiten zijn maar de helft van de reis. Deze zustergidsen uit ons Lapland-netwerk gaan dieper op de rest in.',
     links: [
-      { pre: 'Zin in een hondenslee? Onze', anchor: "gids voor husky-safari's", post: 'vergelijkt kennels, afstanden en prijzen.' },
-      { pre: 'Liever zelf gas geven? Bekijk de beste', anchor: 'sneeuwscooter-routes & prijzen', post: 'in heel Lapland.' },
+      { pre: 'Zin in een hondenslee? Onze', anchor: "gids voor huskysafari's", post: 'vergelijkt kennels, afstanden en prijzen.' },
+      { pre: 'Liever zelf gas geven? Bekijk de beste', anchor: 'sneeuwscooterroutes en prijzen', post: 'in heel Lapland.' },
       { pre: 'Op zoek naar verse poedersneeuw? Ontdek', anchor: 'waar u kunt skiën in Lapland', post: 'met vergelijkingen per skigebied.' },
-      { pre: 'Voor de rustige kant van het noordpoolgebied, lees over', anchor: 'noorderlicht & nationale parken', post: 'en de beste noorderlichthemels.' },
-      { pre: 'En voordat u de tours boekt, bepaal', anchor: 'waar u kunt verblijven in Lapland', post: ': iglo\'s, hutten en fjäll-resorts.' },
+      { pre: 'Lees voor de rustige kant van het Noordpoolgebied over', anchor: 'noorderlicht en nationale parken', post: 'en de beste plekken voor het noorderlicht.' },
+      { pre: 'En bepaal, voordat u de tours boekt,', anchor: 'waar u in Lapland verblijft', post: ', in een iglo, een hut of een fjällresort.' },
     ],
   },
   faq: {
     kicker: 'Goed om te weten',
-    h2: 'Lapland-activiteiten, beantwoord',
+    h2: 'Vragen over activiteiten in Lapland',
     lead: 'De vragen die reizigers het vaakst stellen voordat ze een arctische ervaring boeken.',
     items: [
       {
         q: 'Welke activiteiten kunt u in Lapland doen?',
-        a: 'In de winter zijn de klassiekers husky- en rendiersleeën, sneeuwscootersafari’s, noorderlichttochten, sneeuwschoenwandelen, langlaufen en alpineskiën, ijsvissen en ijsdrijven. In de zomer leent dezelfde wildernis zich voor wandelen, kajakken en kanoën, wildwaterraften, mountainbiken, zalmvissen en goudzoeken. Het hele jaar door tonen de rooksauna en de ervaringen rond de Sami-cultuur een rustigere kant van het Noordpoolgebied.',
+        a: 'In de winter zijn de klassiekers husky- en rendiersledetochten, sneeuwscootersafari’s, noorderlichttochten, sneeuwschoenwandelen, langlaufen en alpineskiën, ijsvissen en ijsdrijven. In de zomer leent dezelfde wildernis zich voor wandelen, kajakken en kanoën, wildwaterraften, mountainbiken, zalmvissen en goudzoeken. Het hele jaar door tonen de rooksauna en de ervaringen rond de Sami-cultuur een rustigere kant van het Noordpoolgebied.',
       },
       {
         q: 'Wat zijn de beste winter- en zomeractiviteiten?',
-        a: 'De winter (november tot maart) is het seizoen van sneeuw en duisternis: sneeuwscooters, hondensleeën en noorderlichttochten hebben dat nodig. De zomer (juni tot augustus) ruilt de sneeuw in voor de middernachtzon, wanneer het licht nooit helemaal verdwijnt en wandelen, peddelen en vissen bijna de klok rond mogelijk zijn. In de lente ligt er nog sneeuw, maar met veel meer daglicht, en de herfst brengt de ruska-kleuren en het eerste noorderlicht, beide rustigere tussenseizoenen.',
+        a: 'De winter (november tot maart) is het seizoen van sneeuw en duisternis, en die zijn nodig voor sneeuwscooters, hondensleeën en noorderlichttochten. De zomer (juni tot augustus) ruilt de sneeuw in voor licht. In juni en juli schijnt de middernachtzon, en dan zijn wandelen, peddelen en vissen bijna de klok rond mogelijk. In de lente ligt er nog sneeuw, maar met veel meer daglicht, en de herfst brengt de ruska-kleuren en het eerste noorderlicht. Beide zijn rustigere tussenseizoenen.',
       },
       {
         q: 'Hoeveel kosten activiteiten in Lapland?',
-        a: 'Dat verschilt sterk per activiteit, duur en groepsgrootte. Een korte groepsactiviteit zoals een rendiersleerit of een noorderlichtbustocht zit aan de onderkant van de prijsschaal; tochten van meerdere uren of privétochten zoals een lange husky-safari of een begeleide sneeuwscooterexpeditie kosten meer, deels omdat warme overalls, laarzen, veiligheidsuitrusting en een gids inbegrepen zijn. Voor actuele, exacte prijzen opent u een tocht via onze boekingspartner; de live prijs verschijnt voordat u bevestigt.',
+        a: 'Dat verschilt sterk per activiteit, duur en groepsgrootte. Een korte groepsactiviteit zoals een rendiersleerit of een noorderlichtbustocht zit aan de onderkant van de prijsschaal; tochten van meerdere uren of privétochten zoals een lange huskysafari of een begeleide sneeuwscooterexpeditie kosten meer, deels omdat warme overalls, laarzen, veiligheidsuitrusting en een gids inbegrepen zijn. Voor actuele, exacte prijzen opent u een tocht via onze boekingspartner; de live prijs verschijnt voordat u bevestigt.',
       },
       {
         q: 'Zijn activiteiten in Lapland geschikt voor jonge kinderen?',
@@ -380,7 +380,7 @@ const nl: SectionCopy = {
       },
       {
         q: 'Moet u activiteiten in Lapland vooraf boeken?',
-        a: 'Voor de drukste weken, Kerst en Nieuwjaar, en de noorderlicht- en skipiek van februari tot maart geldt: boek ruim van tevoren, want populaire husky- en sneeuwscootertochten raken vol. In rustigere periodes hebt u meer flexibiliteit, maar de best beoordeelde aanbieders en tochten in kleine groepen zijn toch het eerst uitverkocht. Wie vroeg boekt, kan bovendien speling voor heldere nachten inbouwen in de noorderlichtplannen in plaats van te strijden om de laatste plekken.',
+        a: 'Voor de drukste weken wel. Boek voor Kerst en Nieuwjaar en voor de noorderlicht- en skipiek van februari tot maart ruim van tevoren, want populaire husky- en sneeuwscootertochten raken vol. In rustigere periodes hebt u meer flexibiliteit, maar de best beoordeelde aanbieders en tochten in kleine groepen zijn toch het eerst uitverkocht. Wie vroeg boekt, kan bovendien speling voor heldere nachten inbouwen in de noorderlichtplannen in plaats van te strijden om de laatste plekken.',
       },
     ],
   },
@@ -413,12 +413,12 @@ const nl: SectionCopy = {
     allDestinationsNav: 'Alle bestemmingen', bookActivitiesIn: 'Bekijk tours',
     stayIn: 'Verblijf in', activitiesShort: 'activiteiten',
     mustDoKicker: 'Niet missen', mustDoH2: "Onze keuze ter plaatse",
-    localKicker: 'Lokale info', localH2: 'Insider-tips',
+    localKicker: 'Lokale info', localH2: 'Insidertips',
     operatorsLabel: 'Vertrouwde aanbieders in',
     gygTitlePrefix: 'Zorgvuldig gekozen', gygTitleSuffix: 'tours', gygEyebrow: 'Nu boekbaar',
     allActivitiesKicker: 'Alle activiteiten',
-    thingsToDoIn: 'dingen om te doen in', moreSoon: 'Meer activiteiten binnenkort voor',
-    sleepInPrefix: 'Slaap in', sleepInBlurb: 'Glazen iglo\'s, houten hutten, ski-in-hotels, Trip.com bundelt de beste tarieven.',
+    thingsToDoIn: 'activiteiten in', moreSoon: 'Binnenkort meer activiteiten in',
+    sleepInPrefix: 'Slaap in', sleepInBlurb: 'Glazen iglo\'s, houten hutten en hotels aan de piste. Vergelijk de tarieven op Trip.com.',
     compareHotels: "Accommodaties vergelijken",
     driveYourself: 'Zelf rijden', driveYourselfBlurb: 'Lapland is uitgestrekt en huurauto\'s zijn al voorzien van winterbanden. Vergelijk verhuurbedrijven op de dichtstbijzijnde luchthaven.',
     findBestPrice: 'Beste prijs vinden',
@@ -429,49 +429,49 @@ const nl: SectionCopy = {
         { tip: 'De poolcirkellijn oversteken is gratis, maar het certificaat is een betaald souvenir bij de toeristeninformatie op de poolcirkel.', icon: '📜' },
       ],
       levi: [
-        { tip: 'Hullu Poro is de luidruchtigste après-ski van Lapland, ga op een vrijdag.', icon: '🍺' },
+        { tip: 'Hullu Poro is de luidruchtigste après-ski van Lapland. Ga op een vrijdag.', icon: '🍺' },
         { tip: 'De meeste pistes in Levi zijn verlicht, dus u kunt ook in de donkere wintermaanden van ochtend tot avond skiën.', icon: '⛷️' },
       ],
       yllas: [
-        { tip: 'Ylläs heeft een van de donkerste, helderste noorderlichthemels van Finland.', icon: '✨' },
+        { tip: 'Voor het noorderlicht heeft Ylläs een van de donkerste, helderste hemels van Finland.', icon: '✨' },
         { tip: 'De kant van Äkäslompolo is rustiger; in Ylläsjärvi vindt u de bars.', icon: '🏔️' },
         { tip: 'Het 300 km lange langlaufnetwerk behoort tot de beste van Finland; half maart is ideaal.', icon: '🎿' },
       ],
       saariselka: [
-        { tip: 'De Kiilopää-rooksauna draait het hele jaar, boek het middagblok.', icon: '🧖' },
-        { tip: 'Goudwassen in Tankavaara, alles wat u vindt, mag u houden.', icon: '🥇' },
-        { tip: 'De wildernishutten van het UKK Nationaal Park zijn gratis: wie het eerst komt, het eerst maalt.', icon: '🏕️' },
+        { tip: 'De rooksauna van Kiilopää is het hele jaar open. Boek het middagblok.', icon: '🧖' },
+        { tip: 'Alles wat u bij het goudwassen in Tankavaara vindt, mag u houden.', icon: '🥇' },
+        { tip: 'De wildernishutten van het UKK Nationaal Park zijn gratis. Wie het eerst komt, het eerst maalt.', icon: '🏕️' },
       ],
       inari: [
-        { tip: 'Reken minstens drie uur voor het Siida-museum, lees ook de Sami-talige vleugel.', icon: '🏛️' },
-        { tip: 'Boottochten op het Inari-meer varen alleen juni-september.', icon: '⛵' },
-        { tip: 'Het kruipbramen-seizoen piekt eind juli langs het Pielpajärvi-pad.', icon: '🫐' },
+        { tip: 'Reken minstens drie uur voor het Siida-museum. Van oktober tot en met mei is het op zondag gesloten.', icon: '🏛️' },
+        { tip: 'Boottochten op het Inarimeer varen alleen van juni tot september.', icon: '⛵' },
+        { tip: 'Het kruipbramenseizoen langs het pad naar Pielpajärvi piekt eind juli.', icon: '🫐' },
       ],
       ruka: [
-        { tip: 'Berenobservatie-schuilhutten zijn maanden van tevoren volgeboekt.', icon: '🐻' },
-        { tip: 'Karhunkierros heeft een 12 km "Kleine Beer"-lus voor wie geen meerdaagse tocht doet.', icon: '🥾' },
-        { tip: 'Ruka opent al in oktober voor skiërs, het vroegste van Finland.', icon: '⛷️' },
+        { tip: 'Kijkhutten voor beren zijn maanden van tevoren volgeboekt.', icon: '🐻' },
+        { tip: 'De Karhunkierros heeft een lus van 12 km, "Kleine Beer", voor wie geen meerdaagse tocht doet.', icon: '🥾' },
+        { tip: 'Ruka opent al in oktober voor skiërs, als vroegste van Finland.', icon: '⛷️' },
       ],
       posio: [
-        { tip: 'De tykky-besneeuwde bomen van Riisitunturi zijn het mooist van jan-mrt.', icon: '🌲' },
+        { tip: 'De bomen van Riisitunturi met tykky, een dikke laag sneeuw en rijp, zijn het mooist van januari tot maart.', icon: '🌲' },
         { tip: 'De bevroren watervallen van Korouoma bereikt u na een wandeling van 3 km door het bos.', icon: '🧊' },
         { tip: 'De Pentik-outletwinkel heeft het hele jaar 30-50% korting.', icon: '🏺' },
       ],
       tornio: [
-        { tip: 'De ijsbreker Sampo vaart alleen van december tot april, boek zodra de data openen.', icon: '🚢' },
+        { tip: 'De ijsbreker Sampo vaart alleen van december tot april. Boek zodra de data bekend zijn.', icon: '🚢' },
         { tip: 'Het sneeuwpark van het SnowCastle-gebied wordt elke winter opnieuw gebouwd; SnowExperience365 is het hele jaar open.', icon: '🏰' },
-        { tip: 'De Green Zone Golf kruist de Finland-Zweden-grens midden in de ronde.', icon: '⛳' },
-        { tip: 'Zweden loopt een uur achter op Finland: winkels in Haparanda openen en sluiten "laat".', icon: '🕐' },
+        { tip: 'Bij Green Zone Golf steekt u midden in de ronde de Fins-Zweedse grens over.', icon: '⛳' },
+        { tip: 'Zweden loopt een uur achter op Finland, dus winkels in Haparanda openen en sluiten "laat".', icon: '🕐' },
       ],
       'pyha-luosto': [
         { tip: 'De sneeuwtrein naar de amethistmijn rijdt in de winter; in de zomer wandelt u de Lampivaara op.', icon: '💎' },
-        { tip: 'De trappen van Isokuru zijn alleen in het sneeuwvrije seizoen open; in de winter omlopen via Uhriharju.', icon: '🥾' },
+        { tip: 'De trappen van Isokuru zijn alleen in het sneeuwvrije seizoen open; loop in de winter om via Uhriharju.', icon: '🥾' },
         { tip: 'Luosto is het rustigere dorp; Pyhä heeft de grotere pistes en meer restaurants.', icon: '🏔️' },
       ],
       kemijarvi: [
         { tip: 'Eén vertrek per dag van de Santa Claus Express rijdt voorbij Rovaniemi door naar Kemijärvi.', icon: '🚂' },
         { tip: 'De grote houten beelden van de jaarlijkse beeldhouwweek staan het hele jaar in de stad.', icon: '🪵' },
-        { tip: 'Pyhä ligt op 50 km: dagtochten naar de fjälls vanaf een basis aan het meer.', icon: '⛷️' },
+        { tip: 'Pyhä ligt op 50 km, dus u kunt vanaf een basis aan het meer dagtochten naar de fjälls maken.', icon: '⛷️' },
       ],
     },
   },
@@ -485,7 +485,7 @@ const nl: SectionCopy = {
     whoBody: "Ik ben Vesa Pesola. Lapland verdient het om net zo goed aan de wereld verkocht te worden als het een bezoek waard is, en daarom maak ik deze site. Ik reis naar het noorden om de plekken met eigen ogen te zien, het laatst in juli en in oktober. De website wordt uitgegeven door LaPeso Oy, een bedrijf dat ik zelf heb opgericht.",
     howH2: "Hoe een tour op de site komt",
     howItems: [
-      "Elke tour heeft een bij naam genoemde organisator en is echt te boeken. Daarnaast toon ik gratis openbare plekken, zoals nationale parken.",
+      "Elke tour heeft een bij naam genoemde organisator en is te boeken. Daarnaast toon ik gratis openbare plekken, zoals nationale parken.",
       "Ik controleer van elke tour het seizoen, de duur en de inhoud op de pagina van de organisator of van GetYourGuide voordat ik die hier plaats.",
     ],
     earnH2: "Waar ik aan verdien",
@@ -536,13 +536,13 @@ const nl: SectionCopy = {
       "rov-aurora-snowmobile": {
         "duration": "4–5 uur in totaal, waarvan ongeveer 2 uur op de sneeuwscooter",
         "age": "Vanaf 6 jaar. Bestuurders moeten minstens 18 zijn en een autorijbewijs (rijbewijs B) hebben. Kinderen onder 15 zitten in een slee die de gids trekt; vanaf 15 jaar en minstens 140 cm lang rijden ze als passagier mee op de sneeuwscooter.",
-        "group": "Maximaal 8 gasten: 4 sneeuwscooters per gids, 2 personen per sneeuwscooter",
+        "group": "Maximaal 8 gasten, met 4 sneeuwscooters per gids en 2 personen per sneeuwscooter",
         "notFor": [
           "Kinderen onder 6 jaar",
           "Zwangere reizigers en mensen met rug-, nek- of andere klachten aan het bewegingsapparaat",
           "Zelf rijden zonder rijbewijs B of onder 18 jaar",
-          "Het noorderlicht zeker zien: de aanbieder garandeert het niet",
-          "Wie niet voor schade wil opdraaien: de bestuurder is aansprakelijk voor maximaal € 950 per sneeuwscooter (met de optionele afkoop van het eigen risico wordt dat € 0)"
+          "Wie het noorderlicht zeker wil zien, want de aanbieder garandeert het niet",
+          "Wie niet voor schade wil opdraaien, want de bestuurder is aansprakelijk voor maximaal € 950 per sneeuwscooter (met de optionele afkoop van het eigen risico wordt dat € 0)"
         ]
       },
       "lev-husky-safari": {
@@ -551,8 +551,8 @@ const nl: SectionCopy = {
         "group": null,
         "notFor": [
           "Kinderen onder 4 jaar",
-          "Een eigen team voor de gedeelde prijs: twee personen delen een team en wisselen halverwege van bestuurder, en wie alleen rijdt, betaalt meer",
-          "Boeken op dezelfde dag: een boeking moet in de regel uiterlijk om 18.00 uur de dag ervoor gemaakt en bevestigd zijn"
+          "Wie een eigen team wil voor de gedeelde prijs. Twee personen delen een team en wisselen halverwege van bestuurder, en wie alleen rijdt, betaalt meer",
+          "Wie op dezelfde dag wil boeken, want een boeking moet in de regel uiterlijk om 18.00 uur de dag ervoor gemaakt en bevestigd zijn"
         ]
       },
       "ruk-husky": {
@@ -562,8 +562,8 @@ const nl: SectionCopy = {
         "notFor": [
           "Wie lichamelijk niet in staat is een hondenslee volgens de instructies te besturen en onder controle te houden",
           "Zelf de slee besturen als u niet ouder bent dan 15",
-          "Een gegarandeerd vertrek: als er om 16.00 uur de dag ervoor in totaal minder dan 4 personen hebben geboekt, wordt de tocht geannuleerd en krijgt u uw geld terug",
-          "Wie geen winterkleding heeft: warme winterkleding is niet inbegrepen"
+          "Wie een gegarandeerd vertrek wil. Als er om 16.00 uur de dag ervoor in totaal minder dan 4 personen hebben geboekt, wordt de tocht geannuleerd en krijgt u uw geld terug",
+          "Wie geen winterkleding heeft, want warme winterkleding is niet inbegrepen"
         ]
       },
       "yll-snowmobile": {
@@ -574,7 +574,7 @@ const nl: SectionCopy = {
           "Kinderen onder 13 jaar",
           "Zwangere reizigers en mensen met een kwetsbaar bewegingsapparaat (de aanbieder raadt het niet aan)",
           "Zelf rijden zonder rijbewijs B of onder 18 jaar",
-          "Wie niet voor schade wil opdraaien: maximaal € 990 per persoon per sneeuwscooter, of € 150 met een verzekering van € 20"
+          "Wie niet voor schade wil opdraaien, want u bent aansprakelijk voor maximaal € 990 per persoon per sneeuwscooter, of € 150 met een verzekering van € 20"
         ]
       },
       "yll-aurora-hunt": {
@@ -582,8 +582,8 @@ const nl: SectionCopy = {
         "age": null,
         "group": null,
         "notFor": [
-          "Het noorderlicht zeker zien: de aanbieder kan het niet garanderen",
-          "Kleine kinderen, ter beoordeling van de ouders: u brengt tijd buiten door en de tocht eindigt laat"
+          "Wie het noorderlicht zeker wil zien, want de aanbieder kan het niet garanderen",
+          "Kleine kinderen, ter beoordeling van de ouders, want u bent lang buiten en de tocht eindigt laat"
         ]
       }
     },
@@ -599,7 +599,7 @@ const nl: SectionCopy = {
           "q": "Waar komen de gegevens vandaan?",
           "a": "Van de eigen website van de aanbieder, gelezen op de vermelde datum.",
           "body": [
-            "Wij openen de tour achter de boekingsknop en kijken wie hem echt organiseert. Daarna lezen wij dezelfde tour op de eigen website van die aanbieder: prijs, duur, leeftijdsgrenzen, groepsgrootte en de voorwaarden die de aanbieder stelt.",
+            "Wij openen de tour achter de boekingsknop en kijken wie hem organiseert. Daarna zoeken wij dezelfde tour op de eigen website van die aanbieder op en lezen daar de prijs, duur, leeftijdsgrenzen, groepsgrootte en de voorwaarden die de aanbieder stelt.",
             "De website en de datum staan naast de gegevens. Ontbrekende gegevens vullen wij niet aan vanuit boekingsplatforms, reviews of ons geheugen."
           ]
         },
@@ -666,13 +666,13 @@ const nl: SectionCopy = {
       title: "Bear Kuusamo, ethisch beren kijken in Finland aan de rand van Lapland",
     },
     intro: {
-      para1: "In de grensbossen ten oosten van Kuusamo, waar het boreale bos ononderbroken naar de grens loopt, stappen bruine beren in de lange noordelijke schemering uit de bosrand. Bear Kuusamo begeleidt reizigers al meer dan twintig jaar naar die stilte. Naar eigen zeggen is het het oudste berenkijkbedrijf in de regio Ruka–Kuusamo en het noordelijkste van het land.",
-      para2Pre: "Dit is echt ",
+      para1: "In de grensbossen ten oosten van Kuusamo, waar het boreale bos ononderbroken naar de grens loopt, stappen bruine beren in de lange noordelijke schemering uit de bosrand. Bear Kuusamo begeleidt reizigers al meer dan twintig jaar naar die stilte. Naar eigen zeggen is het het oudste bedrijf voor berenobservatie in de regio Ruka–Kuusamo en de noordelijkste van het land.",
+      para2Pre: "Dit is de vrije natuur ",
       para2Post: ", geen dierentuin en geen show. De hutten staan in een beschermd stuk bos dat grenst aan Nationaal Park Paanajärvi, net over de Russische grens. Oprichter Pekka Veteläinen en zijn gidsen werken samen met Metsähallitus en onderzoekers en verstoppen het voer op steeds wisselende plekken, zodat de beren op hun natuurlijke manier zoeken en foerageren. De beren blijven wild en raken niet gewend aan mensen; u krijgt gewoon een rustige, goed geplaatste plek om ze te bekijken.",
     },
     hide: {
       title: "Een nacht in een hut",
-      body: "Zeven houten hutten staan aan de bosrand, gebouwd om menselijk geluid en geur binnen te houden. Panoramaramen geven kijkers een vrij zicht op de open plek, en fotografen hebben eigen camera-openingen met bean bags en videokoppen, zodat niemand door glas hoeft te fotograferen. De hoofdhut is rolstoeltoegankelijk en de toiletten zitten in eigen, aparte ruimtes. Vanuit de ramen ziet u misschien bruine beren en, in de lente, een veelvraat die voorbijglipt, zeearenden boven u en de raven wier geroep de gidsen vertelt dat een beer dichtbij is.",
+      body: "Zeven houten hutten staan aan de bosrand, gebouwd om menselijk geluid en geur binnen te houden. Panoramaramen geven kijkers een vrij zicht op de open plek, en fotografen hebben eigen cameraopeningen met beanbags en videokoppen, zodat niemand door glas hoeft te fotograferen. De hoofdhut is rolstoeltoegankelijk en de toiletten zitten in eigen, aparte ruimtes. Vanuit de ramen ziet u misschien bruine beren en, in de lente, een veelvraat die voorbijglipt, zeearenden boven u en de raven wier geroep de gidsen vertelt dat een beer dichtbij is.",
     },
     treeCaption: "Een jonge bruine beer klimt in een den bij de hutten.",
     ways: {
@@ -680,8 +680,8 @@ const nl: SectionCopy = {
       eveningLabel: "Avondtocht (ongeveer 4 uur, 18–22 uur)",
       eveningBody: "Een begeleide wandeling naar de hut en de best verlichte uren van de noordelijke avond.",
       overnightLabel: "Nachttocht",
-      overnightBody: "De avond verlengd tot de ochtend, en vaak het rijkere schouwspel. In de nachtelijke uren komen er doorgaans veel meer beren, van grote mannetjes tot, zelfs midzomer, een moeder met haar jongen, en in zomernachten gaan de beren zwemmen.",
-      season: "Begeleiding en verzekering zijn inbegrepen, en het seizoen loopt van 1 mei tot 30 september. De lente brengt moeders met jongen, en midzomer gaat de zon hier helemaal niet onder, zodat u de hele lichte nacht door beren kunt bekijken en fotograferen. Blijft het bos leeg, dan brengt de Originele Berengarantie u gratis terug voor nog een avond.",
+      overnightBody: "De avond verlengd tot de ochtend, en vaak het rijkere schouwspel. In de nachtelijke uren komen er doorgaans veel meer beren, van grote mannetjes tot, zelfs rond midzomer, een moeder met haar jongen, en in zomernachten gaan de beren zwemmen.",
+      season: "Begeleiding en verzekering zijn inbegrepen, en het seizoen loopt van 1 mei tot 30 september. De lente brengt moeders met jongen, en rond midzomer gaat de zon hier helemaal niet onder, zodat u de hele lichte nacht door beren kunt bekijken en fotograferen. Blijft het bos leeg, dan brengt de Originele Berengarantie u gratis terug voor nog een avond.",
       bookingPre: "Actuele prijzen, data en beschikbaarheid staan op ",
       bookingLink: "de eigen boekingspagina van Bear Kuusamo",
       bookingPost: ".",
@@ -689,7 +689,7 @@ const nl: SectionCopy = {
     where: {
       title: "Waar het ligt",
       pre: "Kuusamo ligt in het noordoosten van Finland, pal tegen de grens van Lapland, tussen de heuvels en oerbossen rond Nationaal Park Oulanka. Het is de natuurlijke uitvalsbasis wanneer u uw eigen ",
-      post: " plant: vlieg naar Kuusamo of rijd erheen vanuit Ruka, en u bent binnen een uur bij de hutten.",
+      post: " plant. Vlieg naar Kuusamo of rijd erheen vanuit Ruka, en u bent binnen een uur bij de hutten.",
     },
     cta: "Boek rechtstreeks bij Bear Kuusamo",
     imageAlts: {

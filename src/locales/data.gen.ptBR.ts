@@ -6,15 +6,15 @@ const d: LangData = {
   "categories": {
     "adventure": {
       "name": "Aventura",
-      "description": "Safáris de snowmobile, kart no gelo, escalada no gelo, rafting em rios e cursos de sobrevivência. Para subir a adrenalina na natureza ártica."
+      "description": "Safáris de moto de neve, kart no gelo, escalada no gelo, rafting em rios e cursos de sobrevivência. Para subir a adrenalina na natureza ártica."
     },
     "animals": {
       "name": "Experiências com animais",
-      "description": "Trenó puxado por huskies, visitas a fazendas de renas, observação de ursos selvagens e ursos polares no zoológico de Ranua. Para conhecer os incríveis animais do Ártico."
+      "description": "Trenó puxado por huskies, visitas a fazendas de renas, observação de ursos selvagens e ursos-polares no zoológico de Ranua. Para conhecer os incríveis animais do Ártico."
     },
     "northern-lights": {
       "name": "Aurora boreal",
-      "description": "Caça guiada à aurora, tours fotográficos, perseguições de snowmobile e caminhadas com raquetes de neve sob as luzes dançantes."
+      "description": "Caça guiada à aurora boreal, tours fotográficos, passeios de moto de neve e caminhadas com raquetes de neve sob as luzes dançantes."
     },
     "winter-sports": {
       "name": "Esportes de inverno",
@@ -38,17 +38,17 @@ const d: LangData = {
     },
     "fishing": {
       "name": "Pesca e pesca no gelo",
-      "description": "Pesca no gelo gratuita em lagos congelados, rios de salmão licenciados como o Tornio e safáris de caranguejo-real do outro lado da fronteira norueguesa. Os estoques de peixe em primeiro lugar: conheça as regras, solte o que o rio precisa de volta."
+      "description": "Pesca no gelo gratuita em lagos congelados, rios de salmão com licença, como o Tornio, e safáris de caranguejo-real do outro lado da fronteira norueguesa. Os peixes vêm primeiro. Conheça as regras e solte o que o rio precisa de volta."
     }
   },
   "destinations": {
     "rovaniemi": {
       "name": "Rovaniemi",
       "tagline": "A cidade oficial do Papai Noel",
-      "description": "A capital da Lapônia e porta de entrada para as aventuras árticas. Abriga a Vila do Papai Noel, ótimas conexões de transporte e uma vasta gama de atividades de inverno e verão.",
+      "description": "A capital da Lapônia e porta de entrada para as aventuras árticas. Tem a Vila do Papai Noel, ótimas conexões de transporte e muitas atividades de inverno e verão.",
       "access": "Voos diretos de Helsinque (1h20)",
       "bestFor": "Primeiras viagens e famílias",
-      "why": "Rovaniemi concentra a infraestrutura da Lapônia: aeroporto internacional, terminal do trem noturno e a maior oferta de passeios da região. Além da Vila do Papai Noel, há o museu Arktikum à beira do rio, as pistas de Ounasvaara logo acima da cidade e dezenas de operadoras de huskies, renas e auroras num raio de 20 minutos. Ideal para quem visita pela primeira vez e famílias. Cruzar a linha do Círculo Polar é grátis, mas o certificado é uma lembrança paga, vendida no posto de informações turísticas do Círculo Polar, na torre do Círculo Polar ou na loja da Casa do Natal, e não no correio."
+      "why": "Rovaniemi concentra a infraestrutura da Lapônia, com aeroporto internacional, trem noturno desde Helsinque e a maior oferta de passeios da região. Além da Vila do Papai Noel, há o museu Arktikum à beira do rio, as pistas de Ounasvaara logo acima da cidade e dezenas de operadoras de passeios com huskies, renas e aurora boreal num raio de 20 minutos. Ideal para quem visita pela primeira vez e famílias. Cruzar a linha do Círculo Polar é grátis, mas o certificado é uma lembrança paga, vendida no posto de informações turísticas do Círculo Polar, na torre do Círculo Polar ou na loja da Casa do Natal, e não no correio."
     },
     "levi": {
       "name": "Levi",
@@ -56,31 +56,31 @@ const d: LangData = {
       "description": "Estação de esqui com 44 pistas e 230 km de trilhas de cross-country. Animado après-ski no Hullu Poro e atividades ao ar livre o ano todo.",
       "access": "Voo para Kittilä (15 min de carro)",
       "bestFor": "Esquiadores e viajantes ativos",
-      "why": "Levi reúne 44 pistas e 26 teleféricos, incluindo duas gôndolas, num único vilarejo que dá para percorrer a pé, ao pé do Levitunturi. A Copa do Mundo de esqui alpino abre aqui sua temporada de slalom todo novembro, e quando os teleféricos fecham a multidão migra para o après-ski do Hullu Poro. Perfeito para esquiadores e grupos que querem restaurantes e vida noturna a poucos passos das pistas; no verão a gôndola serve o Levi Bike Park."
+      "why": "Levi reúne 44 pistas e 26 teleféricos, incluindo duas gôndolas, num único vilarejo que dá para percorrer a pé, ao pé do Levitunturi. A Copa do Mundo de esqui alpino abre aqui sua temporada de slalom todo novembro, e quando os teleféricos fecham a multidão migra para o après-ski do Hullu Poro. Ideal para esquiadores e grupos que querem restaurantes e vida noturna a poucos passos das pistas; no verão a gôndola atende o Levi Bike Park."
     },
     "yllas": {
       "name": "Ylläs",
-      "tagline": "Duas vilas, uma montanha, um parque nacional",
-      "description": "Duas estações de esqui nos dois lados do monte Ylläs oferecem as descidas mais longas da Finlândia, de até 3 km. Uma experiência mais tranquila e autêntica da Lapônia com o Parque Nacional de Pallas-Yllästunturi.",
+      "tagline": "Duas vilas, um monte, um parque nacional",
+      "description": "Duas estações de esqui nos dois lados do monte Ylläs oferecem as descidas mais longas da Finlândia, de até 3 km. Uma Lapônia mais tranquila, ao lado do Parque Nacional de Pallas-Yllästunturi.",
       "access": "Voo para Kittilä (35 min de carro)",
       "bestFor": "Amantes da natureza e esquiadores experientes",
-      "why": "Ylläs é formada por dois vilarejos tranquilos, Äkäslompolo e Ylläsjärvi, em lados opostos de um grande monte: 63 pistas no total e as descidas mais longas da Finlândia, com mais de três quilômetros. Ao redor há cerca de 300 km de trilhas de cross-country preparadas que chegam ao parque nacional Pallas-Yllästunturi. Prefira Ylläs a Levi se você busca céus escuros para ver a aurora, silêncio de parque nacional e longos dias de esqui."
+      "why": "Ylläs é formada por dois vilarejos tranquilos, Äkäslompolo e Ylläsjärvi, em lados opostos de um grande monte. São 63 pistas no total e as descidas mais longas da Finlândia, com três quilômetros. Ao redor há cerca de 300 km de trilhas de cross-country preparadas que chegam ao parque nacional Pallas-Yllästunturi. Prefira Ylläs a Levi se você busca céus escuros para ver a aurora boreal, silêncio de parque nacional e longos dias de esqui."
     },
     "saariselka": {
       "name": "Saariselkä",
       "tagline": "Porta de entrada do Parque Nacional Urho Kekkonen",
-      "description": "A estação de esqui mais ao norte da Finlândia, junto ao Parque Nacional Urho Kekkonen. Conhecida pela observação da aurora, pelo garimpo de ouro e pela sauna de fumaça de Kiilopää.",
+      "description": "A estação de esqui mais ao norte da Finlândia, junto ao Parque Nacional Urho Kekkonen. Conhecida pela observação da aurora boreal, pelo garimpo de ouro e pela sauna de fumaça de Kiilopää.",
       "access": "Voo para Ivalo (30 min de carro)",
-      "bestFor": "Amantes da natureza selvagem e caçadores de auroras",
-      "why": "Saariselkä fica na borda do parque nacional Urho Kekkonen: as trilhas marcadas saem do próprio vilarejo, com cabanas abertas pelo caminho. Tão ao norte, as auroras aparecem de setembro a abril, e ainda há coisas que não existem mais ao sul: a garimpagem de ouro em Tankavaara, onde tudo o que achar é seu, e a sauna de fumaça de Kiilopää seguida de um mergulho na neve. Para viajantes que põem a natureza selvagem antes dos serviços."
+      "bestFor": "Amantes da natureza selvagem e quem busca a aurora boreal",
+      "why": "Saariselkä fica na borda do parque nacional Urho Kekkonen. As trilhas marcadas saem do próprio vilarejo, com cabanas abertas pelo caminho. Tão ao norte, a aurora boreal aparece de setembro a abril, e ainda há coisas que o sul não tem, como o garimpo de ouro em Tankavaara, onde tudo o que você achar é seu, e a sauna de fumaça de Kiilopää seguida de um mergulho na neve. Para viajantes que põem a natureza selvagem antes dos serviços."
     },
     "inari": {
       "name": "Inari",
       "tagline": "Museu sámi Siida e lago Inari",
       "description": "Às margens do lago Inari, com mais de 3.000 ilhas, é a capital cultural do povo sámi finlandês. Abriga o museu Siida e uma natureza intocada.",
       "access": "Voo para Ivalo (45 min de carro)",
-      "bestFor": "Exploradores culturais e fotógrafos",
-      "why": "Inari é a sede do Parlamento Sámi da Finlândia e o melhor lugar para conhecer a cultura sámi viva: comece no museu Siida e, no verão, navegue pelo lago Inari passando pela ilha sagrada de Ukonsaari. O vilarejo é pequeno e a natureza ao redor, imensa; à igreja do ermo de Pielpajärvi se chega a pé por pinheirais antigos. Recompensa quem vem pela cultura, pela fotografia e pelo silêncio."
+      "bestFor": "Quem gosta de cultura e fotografia",
+      "why": "Inari é a sede do Parlamento Sámi da Finlândia e o melhor lugar para conhecer a cultura sámi viva. Comece no museu Siida e, no verão, navegue pelo lago Inari passando pela ilha sagrada de Ukonsaari. O vilarejo é pequeno e a natureza ao redor, imensa; à igreja isolada de Pielpajärvi se chega a pé por pinheirais antigos. Recompensa quem vem pela cultura, pela fotografia e pelo silêncio."
     },
     "ruka": {
       "name": "Ruka e Kuusamo",
@@ -96,23 +96,23 @@ const d: LangData = {
       "description": "Famosa pelas espetaculares árvores coroadas de neve do Parque Nacional Riisitunturi e pelas cachoeiras congeladas do cânion de Korouoma. Fora das rotas turísticas, natureza pura.",
       "access": "De carro de Rovaniemi (2h) ou Ruka (1h)",
       "bestFor": "Exploradores fora das rotas turísticas",
-      "why": "Os trunfos de Posio são naturais: as árvores tykky de Riisitunturi, curvadas em esculturas pela geada no auge do inverno, e as cascatas congeladas de Korouoma, penduradas a até 40 metros na parede do cânion. Some a Pentik, a fábrica de cerâmica mais setentrional do mundo com galerias e outlet, e o dia fica completo, longe das rotas turísticas. É preciso carro; combina bem com uma viagem a Ruka ou Rovaniemi."
+      "why": "Os trunfos de Posio são naturais, com as árvores carregadas de neve (tykky) de Riisitunturi, curvadas em esculturas pela geada no auge do inverno, e as cascatas congeladas de Korouoma, que descem até 40 metros pela parede do cânion. Acrescente a Pentik, a fábrica de cerâmica mais setentrional do mundo, com galerias e outlet, e o dia fica completo, longe das rotas turísticas. É preciso carro; combina bem com uma viagem a Ruka ou Rovaniemi."
     },
     "tornio": {
       "name": "Tornio, Haparanda e Kemi",
       "tagline": "Aventuras árticas na fronteira",
-      "description": "A cidade fronteiriça entre Finlândia e Suécia, porta de entrada para experiências árticas únicas. Cruzeiro no lendário quebra-gelo Sampo, o SnowCastle Winter Park e o maior rio de salmão de fluxo livre da Europa.",
+      "description": "A cidade na fronteira entre Finlândia e Suécia é porta de entrada para o cruzeiro no lendário quebra-gelo Sampo, o SnowCastle Winter Park e o maior rio de salmão de fluxo livre da Europa.",
       "access": "Voo para Kemi (10–25 min de carro)",
-      "bestFor": "Experiências únicas e diversão em família",
-      "why": "Tornio e Haparanda são uma cidade em dois países: atravessa-se a fronteira a pé no meio da rua comercial, a IKEA Haparanda fica junto à travessia e uma rodada de golfe muda de país e de fuso quatro vezes. Kemi, a 25 minutos, soma o cruzeiro do quebra-gelo Sampo e o parque de neve de inverno da área do SnowCastle. No Tornionjoki, o maior rio de salmão de curso livre da Europa, as corredeiras de Kukkolankoski mantêm viva a pesca tradicional com puçá todo verão."
+      "bestFor": "Passeios diferentes e diversão em família",
+      "why": "Tornio e Haparanda são uma cidade em dois países. Atravessa-se a fronteira a pé no meio da rua comercial, a IKEA Haparanda fica junto à travessia e uma rodada de golfe muda de país e de fuso quatro vezes. Kemi, a 25 minutos, soma o cruzeiro do quebra-gelo Sampo e o parque de neve de inverno da área do SnowCastle. No Tornionjoki, o maior rio de salmão de curso livre da Europa, as corredeiras de Kukkolankoski mantêm viva a pesca tradicional com puçá todo verão."
     },
     "pyha-luosto": {
       "name": "Pyhä-Luosto",
       "tagline": "Montes gêmeos do parque nacional mais antigo",
-      "description": "Dois vilarejos de monte, Pyhä e Luosto, unidos por uma cadeia montanhosa antiquíssima com o parque nacional Pyhä-Luosto no meio. Esquie, caminhe de raquetes e escave sua própria ametista no Lampivaara.",
+      "description": "Dois vilarejos, Pyhä e Luosto, unidos por uma cadeia de montes antiquíssima com o parque nacional Pyhä-Luosto no meio. Esquie, caminhe com raquetes de neve e escave sua própria ametista no Lampivaara.",
       "access": "Voo para Rovaniemi (1 h 30 min de carro)",
-      "bestFor": "Esquiadores de parque nacional e famílias",
-      "why": "O parque nacional entre os dois vilarejos é o ponto central: Isokuru, a garganta mais profunda da Finlândia com cerca de 220 metros, passarelas por floresta antiga e vistas abertas da cadeia de montes mais antiga da Lapônia. No Lampivaara, em Luosto, você escava na única mina de ametista ativa da Europa e fica com uma pedra; no inverno um trem da neve aquecido sobe o monte. Entre as pistas de Pyhä está Huttu-Ukko, pista de moguls com passado de Copa do Mundo, e as famílias têm terreno suave sem filas."
+      "bestFor": "Famílias e quem gosta de esquiar em parque nacional",
+      "why": "O parque nacional entre os dois vilarejos é o ponto central, com o Isokuru, a garganta mais profunda da Finlândia com cerca de 220 metros, passarelas por floresta antiga e vistas abertas da cadeia de montes mais antiga da Lapônia. No Lampivaara, em Luosto, você escava na única mina de ametista ativa da Europa e fica com uma pedra; no inverno um trem da neve aquecido sobe o monte. Entre as pistas de Pyhä está Huttu-Ukko, pista de moguls com passado de Copa do Mundo, e as famílias têm terreno suave sem filas."
     },
     "kemijarvi": {
       "name": "Kemijärvi",
@@ -120,7 +120,7 @@ const d: LangData = {
       "description": "A cidade mais setentrional da Finlândia fica à beira do seu próprio lago, onde termina o trem noturno Santa Claus Express. Uma base tranquila para a Lapônia oriental, com Pyhä a 50 km.",
       "access": "Trem noturno de Helsinque ou carro de Rovaniemi (1 h)",
       "bestFor": "Viajantes de trem e quem busca sossego",
-      "why": "Kemijärvi é a cidade onde o Santa Claus Express termina: uma partida por dia segue além de Rovaniemi, então você dorme no trem e acorda à beira do lago. Desde 1985 a cidade sedia uma semana internacional de escultura em madeira, e as grandes obras ficam pelas ruas o ano todo. Na margem de Uitonniemi, o Santa’s Little Village une um pequeno hotel de troncos a visitas ao Papai Noel e saídas de aurora; a estação de esqui de Suomu fica a 40 minutos de carro."
+      "why": "Kemijärvi é a cidade onde o Santa Claus Express termina. Uma partida por dia segue além de Rovaniemi, então você dorme no trem e acorda à beira do lago. Desde 1985 a cidade sedia uma semana internacional de escultura em madeira, e as grandes obras ficam pelas ruas o ano todo. Na margem de Uitonniemi, o Santa’s Little Village une um pequeno hotel de troncos a visitas ao Papai Noel e saídas para ver a aurora boreal; a estação de esqui de Suomu fica a 40 minutos de carro."
     }
   },
   "difficulty": {
@@ -130,10 +130,10 @@ const d: LangData = {
   },
   "activities": {
     "rov-aurora-snowmobile": {
-      "title": "Safári de snowmobile sob a aurora boreal",
-      "description": "Um passeio de snowmobile à noite por trilhas de floresta e tundra, duas pessoas por snowmobile. A aurora boreal é possível, mas nunca é prometida.",
+      "title": "Safári de moto de neve em busca da aurora boreal",
+      "description": "Um passeio de moto de neve à noite por trilhas de floresta e tundra, duas pessoas por moto. A aurora boreal é possível, mas nunca é prometida.",
       "highlights": [
-        "Observação da aurora",
+        "Observação da aurora boreal",
         "Pausa na fogueira",
         "Roupa quente fornecida"
       ],
@@ -154,8 +154,8 @@ const d: LangData = {
       "category": "Cultura e patrimônio"
     },
     "rov-husky-safari": {
-      "title": "Safári de husky e visita ao canil",
-      "description": "Conduza sua própria matilha de huskies pelas florestas nevadas por até 18 km, depois visite o canil para conhecer os filhotes e aprender sobre o mushing ártico.",
+      "title": "Safári com huskies e visita ao canil",
+      "description": "Conduza sua própria matilha de huskies pelas florestas nevadas por até 18 km, depois visite o canil para conhecer os filhotes e aprender como se conduz um trenó de cães no Ártico.",
       "highlights": [
         "Conduza seu trenó",
         "Visita aos filhotes",
@@ -169,35 +169,35 @@ const d: LangData = {
       "title": "Fazenda de renas e passeio de trenó",
       "description": "Visite uma fazenda de renas tradicional, aproveite um tranquilo passeio de trenó pela paisagem de inverno e aprenda sobre a cultura local de criação de renas.",
       "highlights": [
-        "Conversa sobre a cultura de criação",
+        "Conversa sobre a criação de renas",
         "Trenó de 2 km",
         "Alimentação das renas"
       ],
-      "duration": "2 h",
+      "duration": "2,5 h",
       "difficulty": "Fácil",
       "category": "Experiências com animais"
     },
     "rov-snowmobile-full": {
-      "title": "Expedição de snowmobile na natureza selvagem (dia inteiro)",
-      "description": "Uma jornada de snowmobile de dia inteiro no coração da natureza lapônia. Atravesse rios congelados, percorra trilhas florestais e pare em uma cabana para o almoço.",
+      "title": "Expedição de moto de neve na natureza selvagem (dia inteiro)",
+      "description": "Uma jornada de moto de neve de dia inteiro no coração da natureza da Lapônia. Atravesse rios congelados, percorra trilhas florestais e pare em uma cabana para o almoço.",
       "highlights": [
         "Expedição de dia inteiro",
         "Almoço na cabana",
         "Travessias de rios"
       ],
-      "duration": "6 h",
+      "duration": "8 h",
       "difficulty": "Desafiador",
       "category": "Aventura"
     },
     "rov-ice-karting": {
-      "title": "Combo de snowmobile e kart no gelo para famílias",
-      "description": "Comece com mini-snowmobiles para crianças, depois corra na pista de gelo em kart. Aqueça-se em seguida com chocolate quente.",
+      "title": "Combo de moto de neve e kart no gelo para famílias",
+      "description": "Comece com minimotos de neve para crianças, depois corra de kart na pista de gelo. Aqueça-se em seguida com chocolate quente.",
       "highlights": [
-        "Snowmobiles para crianças",
+        "Motos de neve para crianças",
         "Pista de kart no gelo",
         "Ideal para famílias"
       ],
-      "duration": "3 h",
+      "duration": "1,5 h",
       "difficulty": "Fácil",
       "category": "Aventura"
     },
@@ -215,7 +215,7 @@ const d: LangData = {
     },
     "rov-husky-summer": {
       "title": "Visita de verão a um canil de huskies",
-      "description": "Veja o que os cães de trenó fazem nas férias: conheça um canil em atividade no verão, encontre os filhotes do ano e aprenda como os huskies treinam e descansam entre as temporadas. Uma visita tranquila e familiar, cujo ponto alto é o cercado dos filhotes.",
+      "description": "Veja o que os cães de trenó fazem nas férias. Conheça um canil em atividade no verão, encontre os filhotes do ano e aprenda como os huskies treinam e descansam entre as temporadas. Uma visita tranquila e familiar, cujo ponto alto é o cercado dos filhotes.",
       "highlights": [
         "Conheça os filhotes do ano",
         "Tour pelo canil em atividade",
@@ -226,14 +226,14 @@ const d: LangData = {
       "category": "Experiências com animais"
     },
     "rov-ranua-zoo": {
-      "title": "Parque de vida selvagem de Ranua, ursos polares",
-      "description": "Conheça os animais árticos, incluindo os únicos ursos polares da Finlândia. Caminhe por trilhas nevadas entre carcajus, linces, lobos e cerca de 50 espécies árticas.",
+      "title": "Parque de vida selvagem de Ranua, ursos-polares",
+      "description": "Conheça os animais árticos, incluindo os únicos ursos-polares da Finlândia. Caminhe por trilhas nevadas entre carcajus, linces, lobos e cerca de 50 espécies árticas.",
       "highlights": [
-        "Ursos polares",
+        "Ursos-polares",
         "50 espécies árticas",
         "Trilhas"
       ],
-      "duration": "3-4 h",
+      "duration": "5 h",
       "difficulty": "Fácil",
       "category": "Experiências com animais"
     },
@@ -243,7 +243,7 @@ const d: LangData = {
       "highlights": [
         "Roupa estanque fornecida",
         "Bebidas quentes incluídas",
-        "Experiência única"
+        "Experiência fora do comum"
       ],
       "duration": "3 h",
       "difficulty": "Fácil",
@@ -251,7 +251,7 @@ const d: LangData = {
     },
     "rov-santapark": {
       "title": "Caverna subterrânea SantaPark",
-      "description": "Um parque temático de Natal subterrâneo dentro de uma caverna de verdade. Escola de elfos, galeria de gelo, confeitaria de pão de mel e espetáculos memoráveis no subsolo ártico.",
+      "description": "Um parque temático de Natal subterrâneo dentro de uma caverna. Escola de elfos, galeria de gelo, preparo de biscoitos de gengibre e espetáculos memoráveis no subsolo ártico.",
       "highlights": [
         "Caverna subterrânea",
         "Escola de elfos",
@@ -263,10 +263,10 @@ const d: LangData = {
     },
     "rov-arctic-snow-hotel": {
       "title": "Pernoite no Arctic Snow Hotel",
-      "description": "Durma em um quarto inteiramente feito de gelo e neve a -5 °C dentro de um saco de dormir térmico. Sauna, jantar e despertar com aurora boreal incluídos.",
+      "description": "Durma em um quarto inteiramente feito de gelo e neve a -5 °C dentro de um saco de dormir térmico. Sauna, jantar e aviso de aurora boreal à noite incluídos.",
       "highlights": [
         "Pernoite em quarto de gelo",
-        "Despertar com aurora boreal",
+        "Aviso de aurora boreal à noite",
         "Sauna e jantar incluídos"
       ],
       "duration": "Pernoite",
@@ -275,23 +275,23 @@ const d: LangData = {
     },
     "rov-ounasvaara-ski": {
       "title": "Esqui e snowboard em Ounasvaara",
-      "description": "Esquie nas pistas urbanas de Rovaniemi. 10 pistas e trilhas de cross-country no centro, perfeitas para uma sessão rápida entre as outras atividades.",
+      "description": "Esquie nas pistas urbanas de Rovaniemi. 10 pistas e trilhas de cross-country no centro, boas para uma sessão rápida entre as outras atividades.",
       "highlights": [
         "Na cidade",
         "Esqui noturno",
         "Aluguel disponível"
       ],
-      "duration": "Diário",
+      "duration": "Passe de um dia",
       "difficulty": "Moderado",
       "category": "Esportes de inverno"
     },
     "rov-campfire-dinner": {
       "title": "Jantar na fogueira em meio à natureza selvagem",
-      "description": "Aproveite um jantar lapônio tradicional preparado em fogo aberto na natureza. Salmão grelhado, salsicha de rena e sobremesa de frutas vermelhas sob o céu ártico.",
+      "description": "Aproveite um jantar tradicional da Lapônia preparado em fogo aberto na natureza. Salmão grelhado, salsicha de rena e sobremesa de frutas silvestres sob o céu ártico.",
       "highlights": [
         "Cozimento em fogo aberto",
-        "Cardápio lapônio",
-        "Ambiente selvagem"
+        "Cardápio da Lapônia",
+        "Em plena natureza"
       ],
       "duration": "3 h",
       "difficulty": "Fácil",
@@ -305,7 +305,7 @@ const d: LangData = {
         "Snowpark",
         "Esqui noturno"
       ],
-      "duration": "Diário",
+      "duration": "Passe de um dia",
       "difficulty": "Moderado",
       "category": "Esportes de inverno"
     },
@@ -335,7 +335,7 @@ const d: LangData = {
     },
     "lev-samiland": {
       "title": "Renas e cultura em Samiland",
-      "description": "Conheça as renas e aprenda sobre a cultura sámi neste autêntico sítio patrimonial. Alimente as renas à mão no cercado de inverno, explore as exposições interna e externa e ouça os relatos do povo indígena.",
+      "description": "Conheça as renas e aprenda sobre a cultura sámi neste centro cultural. Alimente as renas à mão no cercado de inverno, explore as exposições interna e externa e ouça os relatos do povo indígena.",
       "highlights": [
         "Alimentação das renas",
         "Relatos sámi",
@@ -346,7 +346,7 @@ const d: LangData = {
       "category": "Experiências com animais"
     },
     "lev-husky-safari": {
-      "title": "Safári de husky de Levi",
+      "title": "Safári com huskies em Levi",
       "description": "Cerca de 15 km atrás de uma matilha de huskies perto de Levi, duas pessoas por trenó se revezando na condução. Depois você conhece os cães e se aquece perto do fogo.",
       "highlights": [
         "Conduza seu trenó",
@@ -358,10 +358,10 @@ const d: LangData = {
       "category": "Experiências com animais"
     },
     "lev-snowmobile": {
-      "title": "Safári de snowmobile até a fazenda de renas",
-      "description": "Cavalgue de snowmobile pela floresta até uma fazenda de renas tradicional. Dois clássicos da Lapônia em um único passeio empolgante.",
+      "title": "Safári de moto de neve até a fazenda de renas",
+      "description": "Pilote uma moto de neve pela floresta até uma fazenda de renas tradicional. Dois clássicos da Lapônia em um único passeio empolgante.",
       "highlights": [
-        "Passeio de snowmobile",
+        "Passeio de moto de neve",
         "Visita à fazenda de renas",
         "Bebidas quentes"
       ],
@@ -371,21 +371,21 @@ const d: LangData = {
     },
     "lev-aurora-photo": {
       "title": "Tour fotográfico da aurora boreal",
-      "description": "Um tour da aurora focado em fotografia conduzido por um guia profissional. Aprenda a capturar as luzes com a câmera enquanto saboreia um suco quente de frutas vermelhas.",
+      "description": "Um tour da aurora boreal focado em fotografia, conduzido por um guia profissional. Aprenda a capturar as luzes com a câmera enquanto saboreia um suco quente de frutas silvestres.",
       "highlights": [
         "Dicas de fotografia e tripés",
-        "Melhores pontos de aurora",
+        "Melhores pontos da aurora boreal",
         "Bebidas quentes e lanche"
       ],
-      "duration": "4 h",
+      "duration": "8 h",
       "difficulty": "Fácil",
       "category": "Aurora boreal"
     },
     "lev-midnight-sun-golf": {
       "title": "Golfe ao sol da meia-noite",
-      "description": "Jogue golfe sob o sol da meia-noite em um dos campos mais ao norte do mundo. Tee à meia-noite em plena luz do dia durante o verão ártico.",
+      "description": "Jogue golfe sob o sol da meia-noite em um dos campos mais ao norte do mundo. Primeira tacada à meia-noite em plena luz do dia durante o verão ártico.",
       "highlights": [
-        "Tee à meia-noite",
+        "Primeira tacada à meia-noite",
         "Campo de 18 buracos",
         "Paisagem ártica"
       ],
@@ -395,13 +395,13 @@ const d: LangData = {
     },
     "lev-ice-fishing": {
       "title": "Pesca no gelo em lago congelado",
-      "description": "Perfure o gelo de um lago congelado e pesque perca e coregono com as técnicas tradicionais lapônias. A pesca é preparada em fogo aberto.",
+      "description": "Perfure o gelo de um lago congelado e pesque perca e coregono com as técnicas tradicionais da Lapônia. O peixe é preparado em fogo aberto.",
       "highlights": [
-        "Pesca e cozimento",
+        "Pesque e prepare o peixe",
         "Técnicas tradicionais",
         "Fogueira no lago"
       ],
-      "duration": "3 h",
+      "duration": "3,5 h",
       "difficulty": "Fácil",
       "category": "Aventura"
     },
@@ -419,19 +419,19 @@ const d: LangData = {
     },
     "lev-bike-park": {
       "title": "Levi Bike Park",
-      "description": "Desça em descidas no Levi Bike Park com trilhas servidas por teleféricos, das flow trails para iniciantes às descidas pretas para experts.",
+      "description": "Desça as trilhas do Levi Bike Park com acesso por teleférico, das flow trails para iniciantes às descidas pretas para experts.",
       "highlights": [
-        "Servido por teleférico",
+        "Acesso por teleférico",
         "Todos os níveis",
         "Aluguel disponível"
       ],
-      "duration": "Diário",
+      "duration": "Passe de um dia",
       "difficulty": "Desafiador",
       "category": "Aventuras de verão"
     },
     "lev-kota-dinner": {
-      "title": "Jantar lapônio em kammi junto ao fogo",
-      "description": "Jante em uma cabana de turfa tradicional de estilo sámi (kammi) ao redor de um fogo aberto central. Salmão, rena e frutas silvestres da estação grelhados na chama.",
+      "title": "Jantar em kammi junto ao fogo",
+      "description": "Jante em uma cabana de turfa tradicional de estilo sámi (kammi) ao redor de um fogo aberto central. Salmão e rena grelhados na chama, com frutas silvestres da estação.",
       "highlights": [
         "Ambiente kammi tradicional",
         "Cozimento no fogo",
@@ -449,37 +449,37 @@ const d: LangData = {
         "63 pistas",
         "300 km de cross-country"
       ],
-      "duration": "Diário",
+      "duration": "Passe de um dia",
       "difficulty": "Moderado",
       "category": "Esportes de inverno"
     },
     "yll-aurora-hunt": {
       "title": "Tour fotográfico da aurora boreal a partir de Ylläs",
-      "description": "Um ônibus leva você a vários pontos de observação da aurora ao redor de Ylläs enquanto o guia fotografa o seu grupo. A aurora boreal não pode ser garantida.",
+      "description": "Um ônibus leva você a vários pontos de observação da aurora boreal ao redor de Ylläs enquanto o guia fotografa o seu grupo. A aurora boreal não pode ser garantida.",
       "highlights": [
         "Zona Dark Sky",
         "Guias experientes",
         "Vista do monte"
       ],
-      "duration": "3 h",
+      "duration": "4 h",
       "difficulty": "Fácil",
       "category": "Aurora boreal"
     },
     "yll-snowmobile": {
-      "title": "Safári de snowmobile na natureza selvagem",
-      "description": "Um dia inteiro em trilhas remotas de snowmobile ao redor de Ylläs: subindo morros, cruzando rios, passando por lagos e pântanos, com almoço de sopa na floresta.",
+      "title": "Safári de moto de neve na natureza selvagem",
+      "description": "Um dia inteiro em trilhas remotas de moto de neve ao redor de Ylläs, subindo morros, cruzando rios, passando por lagos e pântanos, com almoço de sopa na floresta.",
       "highlights": [
-        "Percurso selvagem",
-        "Paisagens de montanha",
+        "Percurso em plena natureza",
+        "Paisagens dos montes",
         "Roupa quente incluída"
       ],
-      "duration": "3 h",
+      "duration": "6 h",
       "difficulty": "Moderado",
       "category": "Aventura"
     },
     "yll-pallas-hike": {
       "title": "Caminhada no Parque Nacional Pallas-Yllästunturi",
-      "description": "Caminhe pelo parque nacional mais visitado da Finlândia por trilhas de montanha sinalizadas a partir de Ylläs. Vistas notáveis de monte a monte, florestas antigas e riachos cristalinos.",
+      "description": "Caminhe pelo parque nacional mais visitado da Finlândia por trilhas sinalizadas nos montes a partir de Ylläs. Vistas notáveis de monte a monte, florestas antigas e riachos cristalinos.",
       "highlights": [
         "Trilhas do parque nacional",
         "Panoramas do monte",
@@ -490,7 +490,7 @@ const d: LangData = {
       "category": "Aventuras de verão"
     },
     "yll-husky": {
-      "title": "Safári de husky de dia inteiro no Parque Nacional Pallas-Yllästunturi",
+      "title": "Safári com huskies de dia inteiro no Parque Nacional Pallas-Yllästunturi",
       "description": "Conduza sua própria matilha de huskies pelo Parque Nacional Pallas-Yllästunturi com uma pequena fazenda familiar de Rauhala, ao norte de Ylläs. Máximo de seis participantes por passeio.",
       "highlights": [
         "Grupo pequeno",
@@ -509,7 +509,7 @@ const d: LangData = {
         "Floresta antiga",
         "Silêncio sereno"
       ],
-      "duration": "3 h",
+      "duration": "2,5 h",
       "difficulty": "Fácil",
       "category": "Esportes de inverno"
     },
@@ -539,7 +539,7 @@ const d: LangData = {
     },
     "yll-cross-country": {
       "title": "Esqui cross-country em Pallas",
-      "description": "Esquie por 300 km de trilhas preparadas pelo Parque Nacional Pallas-Yllästunturi. Percursos para todos os níveis, de suaves voltas no lago a desafios na montanha.",
+      "description": "Esquie por 300 km de trilhas preparadas pelo Parque Nacional Pallas-Yllästunturi. Percursos para todos os níveis, de voltas suaves em torno do lago a desafios nos montes.",
       "highlights": [
         "Rede de 300 km",
         "Paisagens do parque",
@@ -551,7 +551,7 @@ const d: LangData = {
     },
     "saa-gold-panning": {
       "title": "Garimpo de ouro em Tankavaara",
-      "description": "Procure ouro de verdade no museu do ouro da Finlândia. Aprenda as técnicas da corrida do ouro lapônia de 1868 e fique com o ouro que encontrar.",
+      "description": "Procure ouro no museu do ouro da Finlândia. Aprenda as técnicas da corrida do ouro da Lapônia de 1868 e fique com o ouro que encontrar.",
       "highlights": [
         "Fique com seu ouro",
         "Museu incluído",
@@ -563,7 +563,7 @@ const d: LangData = {
     },
     "saa-amethyst-mine": {
       "title": "Visita à mina de ametista",
-      "description": "Escave sua própria ametista na única mina ativa da Europa, no topo do monte Lampivaara. No inverno, suba a montanha no trenó aquecido Amethyst Pendolino; no verão, é uma curta caminhada panorâmica a partir do café.",
+      "description": "Escave sua própria ametista na única mina de ametista ativa da Europa, no topo do monte Lampivaara. No inverno, suba o monte no trenó aquecido Amethyst Pendolino; no verão, é uma curta caminhada panorâmica a partir do café.",
       "highlights": [
         "Escave sua gema",
         "Fique com uma ametista",
@@ -575,10 +575,10 @@ const d: LangData = {
     },
     "saa-uk-national-park": {
       "title": "Trekking no Parque Nacional Urho Kekkonen",
-      "description": "Explore uma das maiores áreas selvagens da Europa. Caminhadas de um dia a partir de Kiilopää, ou treks de vários dias por paisagens intocadas de montanha, com cabanas ao longo do caminho.",
+      "description": "Explore uma das maiores áreas selvagens da Europa. Caminhadas de um dia a partir de Kiilopää, ou caminhadas de vários dias por paisagens intocadas de montes, com cabanas ao longo do caminho.",
       "highlights": [
         "Entrada gratuita",
-        "Cabanas selvagens",
+        "Cabanas abertas",
         "Área de 2.550 km²"
       ],
       "duration": "1 d - vários dias",
@@ -586,8 +586,8 @@ const d: LangData = {
       "category": "Aventuras de verão"
     },
     "saa-kiilopaa-sauna": {
-      "title": "Sauna de fumaça Kiilopää e mergulho no gelo",
-      "description": "Experimente a mais famosa sauna de fumaça da Finlândia no centro de montanha de Kiilopää. Aqueça-se na savusauna tradicional, depois mergulhe no gélido riacho de montanha Kiilopuro.",
+      "title": "Sauna de fumaça de Kiilopää e mergulho no gelo",
+      "description": "Experimente a mais famosa sauna de fumaça da Finlândia no centro turístico de Kiilopää. Aqueça-se na savusauna tradicional, depois mergulhe no gélido riacho Kiilopuro.",
       "highlights": [
         "Famosa sauna de fumaça",
         "Mergulho no gelo",
@@ -598,20 +598,20 @@ const d: LangData = {
       "category": "Bem-estar e sauna"
     },
     "saa-snowmobile": {
-      "title": "Safári de snowmobile na natureza de Saariselkä",
-      "description": "Cavalgue pelos montes selvagens que fazem fronteira com o Parque Nacional Urho Kekkonen. A paisagem aqui é mais áspera e remota do que em qualquer outra parte da Lapônia finlandesa.",
+      "title": "Safári de moto de neve na natureza de Saariselkä",
+      "description": "Pilote pelos montes selvagens que fazem fronteira com o Parque Nacional Urho Kekkonen. A paisagem aqui é mais áspera e remota do que em qualquer outra parte da Lapônia finlandesa.",
       "highlights": [
-        "Fronteira selvagem",
-        "Paisagens de montanha",
+        "À beira da natureza selvagem",
+        "Paisagens dos montes",
         "Roupa quente incluída"
       ],
-      "duration": "3 h",
+      "duration": "3,5 h",
       "difficulty": "Moderado",
       "category": "Aventura"
     },
     "saa-aurora-hunt": {
-      "title": "Tour da aurora de ônibus a partir de Saariselkä",
-      "description": "Persiga a aurora de ônibus até os pontos mais escuros da região de Saariselkä. Sem poluição luminosa, garantindo algumas das observações mais nítidas de toda a Finlândia.",
+      "title": "Tour da aurora boreal de ônibus a partir de Saariselkä",
+      "description": "Siga de ônibus em busca da aurora boreal até os pontos mais escuros da região de Saariselkä. Sem poluição luminosa, aqui se veem algumas das auroras mais nítidas de toda a Finlândia.",
       "highlights": [
         "Poluição luminosa mínima",
         "Bebidas quentes",
@@ -625,11 +625,11 @@ const d: LangData = {
       "title": "Experiência de pesca no gelo ártico",
       "description": "Perfure o gelo espesso de um lago congelado e pesque perca e coregono com métodos tradicionais; depois, aqueça-se com um almoço de fogueira em uma lavvu.",
       "highlights": [
-        "Almoço de pesca e cozimento",
+        "Almoço com o peixe pescado na hora",
         "Métodos tradicionais",
         "Fogueira no lago"
       ],
-      "duration": "3 h",
+      "duration": "4 h",
       "difficulty": "Fácil",
       "category": "Aventura"
     },
@@ -659,7 +659,7 @@ const d: LangData = {
     },
     "ina-midnight-kayak": {
       "title": "Caiaque ao sol da meia-noite no lago Inari",
-      "description": "Reme no lago Inari sob o sol da meia-noite, explorando ilhas e margens. A luz dourada refletida na água calma cria uma atmosfera única.",
+      "description": "Reme no lago Inari sob o sol da meia-noite, explorando ilhas e margens. A luz dourada refletida na água calma cria uma atmosfera especial.",
       "highlights": [
         "Sol da meia-noite",
         "Exploração de ilhas",
@@ -670,24 +670,24 @@ const d: LangData = {
       "category": "Aventuras de verão"
     },
     "ina-sami-experience": {
-      "title": "Autêntica criação sámi de renas",
-      "description": "Junte-se a um verdadeiro pastor sámi de renas para uma experiência cultural intimista. Aprenda as antigas tradições de criação que continuam hoje em Inari.",
+      "title": "Criação sámi de renas",
+      "description": "Junte-se a um criador de renas sámi para uma experiência cultural intimista. Aprenda as antigas tradições de criação que continuam hoje em Inari.",
       "highlights": [
-        "Verdadeiro pastor sámi",
+        "Criador de renas sámi",
         "Imersão cultural",
         "Interação com as renas"
       ],
-      "duration": "3 h",
+      "duration": "4 h",
       "difficulty": "Fácil",
       "category": "Experiências com animais"
     },
     "ina-pielpajärvi": {
-      "title": "Trekking até a igreja selvagem de Pielpajärvi",
+      "title": "Caminhada até a igreja isolada de Pielpajärvi",
       "description": "Caminhe (ou esquie no inverno) até uma das igrejas mais remotas da Finlândia, construída em 1760 em meio à natureza. Uma bela trilha de 4,5 km por florestas seculares.",
       "highlights": [
         "Igreja histórica",
         "Trilha de 4,5 km",
-        "Ambiente selvagem"
+        "Em plena natureza"
       ],
       "duration": "4-5 h",
       "difficulty": "Moderado",
@@ -695,7 +695,7 @@ const d: LangData = {
     },
     "ina-aurora": {
       "title": "Caça à aurora boreal a partir de Inari",
-      "description": "Inari oferece alguns dos céus mais escuros da Finlândia. O guia usa dados de aurora em tempo real para encontrar os melhores pontos de observação ao redor do lago.",
+      "description": "Inari oferece alguns dos céus mais escuros da Finlândia. O guia usa dados da aurora boreal em tempo real para encontrar os melhores pontos de observação ao redor do lago.",
       "highlights": [
         "Céus mais escuros",
         "Rastreamento em tempo real",
@@ -707,7 +707,7 @@ const d: LangData = {
     },
     "ina-berry-foraging": {
       "title": "Coleta de frutas silvestres e cogumelos",
-      "description": "Colha amoras-árticas, oxicocos e cogumelos na floresta ártica com um guia local. Aprenda os métodos tradicionais de conservação e preparo.",
+      "description": "Colha amoras-árticas, mirtilos-vermelhos e cogumelos na floresta ártica com um guia local. Aprenda os métodos tradicionais de conservação e preparo.",
       "highlights": [
         "Amoras-árticas",
         "Guia experiente",
@@ -725,12 +725,12 @@ const d: LangData = {
         "De outubro a maio",
         "Esqui noturno"
       ],
-      "duration": "Diário",
+      "duration": "Passe de um dia",
       "difficulty": "Moderado",
       "category": "Esportes de inverno"
     },
     "ruk-karhunkierros": {
-      "title": "Trekking na trilha do urso Karhunkierros",
+      "title": "Trekking na trilha Karhunkierros",
       "description": "A trilha de caminhada mais famosa da Finlândia, 81 km pelo Parque Nacional de Oulanka. Pontes suspensas, corredeiras, cachoeiras e floresta boreal intocada.",
       "highlights": [
         "Trilha de 81 km",
@@ -753,8 +753,8 @@ const d: LangData = {
       "category": "Experiências com animais"
     },
     "ruk-river-rafting": {
-      "title": "Rafting em águas brancas no rio Kitka",
-      "description": "Enfrente corredeiras de classe II-III no rio Kitka de águas cristalinas pelo Parque Nacional de Oulanka. Perfeita combinação de adrenalina e natureza notável.",
+      "title": "Rafting nas corredeiras do rio Kitka",
+      "description": "Enfrente corredeiras de classe II-III nas águas cristalinas do rio Kitka, no Parque Nacional de Oulanka. Adrenalina e bela natureza no mesmo passeio.",
       "highlights": [
         "Corredeiras classe II-III",
         "Paisagens de Oulanka",
@@ -765,8 +765,8 @@ const d: LangData = {
       "category": "Aventura"
     },
     "ruk-snowmobile": {
-      "title": "Safári de snowmobile na natureza de Ruka",
-      "description": "Cavalgue por algumas das áreas selvagens mais remotas de Kuusamo, logo ao sul da Lapônia. Neve profunda, rios congelados e o silêncio do interior.",
+      "title": "Safári de moto de neve na natureza de Ruka",
+      "description": "Pilote por algumas das áreas selvagens mais remotas de Kuusamo, logo ao sul da Lapônia. Neve profunda, rios congelados e o silêncio do interior.",
       "highlights": [
         "Natureza remota",
         "Rios congelados",
@@ -777,14 +777,14 @@ const d: LangData = {
       "category": "Aventura"
     },
     "ruk-husky": {
-      "title": "Safári de husky de Ruka",
-      "description": "Um passeio de 10 km com huskies em Ruka: quem tem mais de 15 anos conduz o trenó, os outros vão como passageiros. Depois você conhece sua matilha e toma um café feito na fogueira, com salsichas.",
+      "title": "Safári com huskies em Ruka",
+      "description": "Um passeio de 10 km com huskies em Ruka. Quem tem mais de 15 anos conduz o trenó, os outros vão como passageiros. Depois você conhece sua matilha e toma um café feito na fogueira, com salsichas.",
       "highlights": [
         "Conduza seu trenó",
         "Visita ao canil",
         "Trilhas florestais"
       ],
-      "duration": "3 h",
+      "duration": "1,5–2 h",
       "difficulty": "Fácil",
       "category": "Experiências com animais"
     },
@@ -802,7 +802,7 @@ const d: LangData = {
     },
     "ruk-aurora": {
       "title": "Caminhada com raquetes de neve sob a aurora boreal",
-      "description": "Caminhe com raquetes de neve pela floresta silenciosa até um ponto panorâmico na colina, depois aguarde a aurora com bebidas quentes e uma fogueira.",
+      "description": "Caminhe com raquetes de neve pela floresta silenciosa até um ponto panorâmico na colina, depois aguarde a aurora boreal com bebidas quentes e uma fogueira.",
       "highlights": [
         "Caminhada com raquetes de neve",
         "Ponto panorâmico na colina",
@@ -818,7 +818,7 @@ const d: LangData = {
       "highlights": [
         "Árvores tykky",
         "Entrada gratuita",
-        "Paisagem icônica"
+        "Paisagem de cartão-postal"
       ],
       "duration": "3-6 h",
       "difficulty": "Moderado",
@@ -832,7 +832,7 @@ const d: LangData = {
         "Caminhada no cânion",
         "Opção de escalada no gelo"
       ],
-      "duration": "5 h",
+      "duration": "7 h",
       "difficulty": "Moderado",
       "category": "Aventura"
     },
@@ -850,13 +850,13 @@ const d: LangData = {
     },
     "tor-icebreaker": {
       "title": "Cruzeiro no quebra-gelo Sampo",
-      "description": "Navegue pelo mar Báltico congelado em um verdadeiro navio quebra-gelo, depois flutue no mar congelado vestindo uma roupa de sobrevivência. Uma experiência ártica imperdível. Para flutuar no mar congelado, é preciso ter pelo menos 140 cm de altura.",
+      "description": "Navegue pelo mar Báltico congelado em um navio quebra-gelo, depois flutue no mar congelado vestindo uma roupa de sobrevivência. Uma experiência ártica imperdível. Para flutuar no mar congelado, é preciso ter pelo menos 140 cm de altura.",
       "highlights": [
-        "Verdadeiro quebra-gelo",
+        "Navio quebra-gelo",
         "Flutuação: 140 cm+",
-        "Lista de desejos"
+        "Uma vez na vida"
       ],
-      "duration": "4 h",
+      "duration": "6,5–7 h",
       "difficulty": "Fácil",
       "category": "Aventura"
     },
@@ -922,7 +922,7 @@ const d: LangData = {
     },
     "act-ice-fishing-rovaniemi": {
       "title": "Pesca no gelo em Rovaniemi",
-      "description": "Uma saída de pesca no gelo com guia em um lago logo fora de Rovaniemi, pensada para caber em uma reserva de meio dia. A pesca no gelo básica não exige licença nem idade mínima, então as crianças pescam ao lado dos adultos. Os guias explicam a técnica do jig e a segurança no gelo antes de qualquer um pisar no gelo aberto.",
+      "description": "Uma saída de pesca no gelo com guia em um lago nos arredores de Rovaniemi, pensada para caber em uma reserva de meio dia. A pesca no gelo básica não exige licença nem idade mínima, então as crianças pescam ao lado dos adultos. Os guias explicam a técnica do jig e a segurança no gelo antes de qualquer um pisar no gelo.",
       "highlights": [
         "Meio dia, perto de Rovaniemi",
         "Para toda a família, qualquer idade",
@@ -958,7 +958,7 @@ const d: LangData = {
     },
     "act-kingcrab-rib-kirkenes": {
       "title": "Safári de verão de caranguejo-real em bote RIB em Kirkenes",
-      "description": "Um safári de verão em bote RIB partindo da própria Kirkenes, mar adentro no Mar de Barents para recolher armadilhas de caranguejo-real. O caranguejo-real-vermelho é uma espécie invasora aqui, e a captura regulada por operadores licenciados faz parte de como a Noruega o administra. O caranguejo não capturado continua se espalhando para oeste ao longo da costa. O passeio termina com uma refeição de caranguejo fresco a bordo ou em terra.",
+      "description": "Um safári de verão em bote RIB que sai de Kirkenes para o Mar de Barents e recolhe armadilhas de caranguejo-real. O caranguejo-real-vermelho é uma espécie invasora aqui, e a captura regulada por operadores licenciados é parte do controle da espécie pela Noruega. O caranguejo não capturado continua se espalhando para oeste ao longo da costa. O passeio termina com uma refeição de caranguejo fresco a bordo ou em terra.",
       "highlights": [
         "Safári em bote RIB no Mar de Barents",
         "Captura controlada por cota de uma espécie invasora",
@@ -981,7 +981,7 @@ const d: LangData = {
     },
     "pyh-national-park": {
       "title": "Parque nacional Pyhä-Luosto e garganta de Isokuru",
-      "description": "Caminhe entre os dois vilarejos pela garganta mais profunda da Finlândia: Isokuru despenca cerca de 220 metros entre os montes, com escadas e passarelas que passam pela crista de Uhriharju e pela floresta antiga. Entrada gratuita, trilhas bem marcadas e rotas de um dia tanto de Pyhä quanto de Luosto.",
+      "description": "Caminhe entre os dois vilarejos pela garganta mais profunda da Finlândia. O Isokuru despenca cerca de 220 metros entre os montes, com escadas e passarelas que passam pela crista de Uhriharju e pela floresta antiga. Entrada gratuita, trilhas bem marcadas e rotas de um dia tanto de Pyhä quanto de Luosto.",
       "highlights": [
         "Isokuru, a garganta mais profunda da Finlândia",
         "Entrada gratuita",
@@ -992,18 +992,18 @@ const d: LangData = {
     },
     "pyh-ski-resort": {
       "title": "Estação de esqui de Pyhä",
-      "description": "Uma estação encostada no parque nacional com 280 metros de desnível e pistas para os dois extremos: terreno familiar suave de um lado e, do outro, Huttu-Ukko, pista de moguls que já recebeu Copa do Mundo de freestyle. Passes e aluguel no local.",
+      "description": "Uma estação encostada no parque nacional com 280 metros de desnível e pistas para os dois extremos. De um lado há terreno familiar suave e, do outro, a Huttu-Ukko, pista de moguls que já recebeu Copa do Mundo de freestyle. Passes e aluguel no local.",
       "highlights": [
         "280 m de desnível",
         "Pista de moguls de Copa do Mundo",
         "Terreno para famílias"
       ],
-      "duration": "Diário",
+      "duration": "Passe de um dia",
       "category": "Esportes de inverno"
     },
     "pyh-aurora-snowshoe": {
-      "title": "Caminhada de raquetes sob a aurora em Luosto",
-      "description": "Afaste-se das luzes do vilarejo com raquetes de neve até a floresta silenciosa sob os montes e espere a aurora junto ao fogo, com bebidas quentes. Luosto é tão pequena que a escuridão de verdade começa a minutos da porta do hotel.",
+      "title": "Com raquetes de neve em busca da aurora boreal em Luosto",
+      "description": "Afaste-se das luzes do vilarejo com raquetes de neve até a floresta silenciosa sob os montes e espere a aurora boreal junto ao fogo, com bebidas quentes. Luosto é tão pequena que a escuridão começa a minutos da porta do hotel.",
       "highlights": [
         "Céu escuro perto do vilarejo",
         "Raquetes e equipamento inclusos",
@@ -1014,7 +1014,7 @@ const d: LangData = {
     },
     "kem-ice-fishing": {
       "title": "Pesca no gelo no lago Kemijärvi",
-      "description": "Fure o gelo do lago da cidade e pesque percas com um guia local, bebidas quentes incluídas. A pesca no gelo básica não exige licença na Finlândia, e o lago começa nas ruas da margem: pesca lapônica sem tempo de traslado.",
+      "description": "Fure o gelo do lago da cidade e pesque percas com um guia local, bebidas quentes incluídas. A pesca no gelo básica não exige licença na Finlândia, e o lago começa nas ruas da margem. É pesca no gelo na Lapônia sem deslocamento.",
       "highlights": [
         "O lago começa na margem da cidade",
         "Sem licença",
@@ -1024,8 +1024,8 @@ const d: LangData = {
       "category": "Pesca e pesca no gelo"
     },
     "kem-husky-safari": {
-      "title": "Safári de huskies dirigindo você mesmo",
-      "description": "Conduza seu próprio trenó num circuito florestal de 5 km em grupo pequeno e depois conheça os cães e seus tratadores na fazenda. Saem poucos trenós por vez, então há instrução de verdade em vez de fila.",
+      "title": "Safári com huskies em que você conduz",
+      "description": "Conduza seu próprio trenó num circuito florestal de 5 km em grupo pequeno e depois conheça os cães e seus tratadores na fazenda. Saem poucos trenós por vez, então sobra tempo para a instrução e não há fila.",
       "highlights": [
         "Conduza seu próprio trenó",
         "Só grupos pequenos",
@@ -1036,21 +1036,21 @@ const d: LangData = {
     },
     "kem-suomu-ski": {
       "title": "Estação de esqui de Suomu (Suomutunturi)",
-      "description": "Uma estação tranquila sobre o Círculo Polar, a uns 40 minutos de Kemijärvi: 10 pistas longas e de bom perfil, a maior com 1,7 km, mais 75 km de trilhas de cross-country, 25 deles iluminados. Esquia-se aqui desde 1965 e as filas são famosas por serem curtas.",
+      "description": "Uma estação tranquila sobre o Círculo Polar, a uns 40 minutos de Kemijärvi. São 10 pistas longas e de bom perfil, a maior com 1,7 km, mais 75 km de trilhas de cross-country, 25 deles iluminados. Esquia-se aqui desde 1965 e as filas são famosas por serem curtas.",
       "highlights": [
         "10 pistas longas, maior com 1,7 km",
         "75 km de cross-country",
         "No Círculo Polar"
       ],
-      "duration": "Diário",
+      "duration": "Passe de um dia",
       "category": "Esportes de inverno"
     },
     "kem-santas-village": {
       "title": "Santa’s Little Village à beira do lago Kemijärvi",
-      "description": "Um pequeno vilarejo-hotel de troncos na margem de Uitonniemi, onde se conhece o Papai Noel sem multidões de parque temático. No inverno há saídas de aurora em trenó aquecido e aluguel de raquetes; no verão, barcos a remo e pranchas de SUP no lago. Reserva direta com o vilarejo.",
+      "description": "Um pequeno vilarejo-hotel de troncos na margem de Uitonniemi, onde se conhece o Papai Noel sem multidões de parque temático. No inverno há saídas para ver a aurora boreal em trenó aquecido e aluguel de raquetes; no verão, barcos a remo e pranchas de SUP no lago. Reserva direta com o vilarejo.",
       "highlights": [
         "Papai Noel à beira do lago",
-        "Saídas de aurora no inverno",
+        "Aurora boreal no inverno",
         "Remo e SUP no verão"
       ],
       "duration": "1-2 h",
@@ -1058,7 +1058,7 @@ const d: LangData = {
     },
     "tor-haparanda-shopping": {
       "title": "Dia de compras na fronteira em Haparanda",
-      "description": "Atravesse a pé a fronteira entre Finlândia e Suécia no meio da cidade e passe o dia comprando dos dois lados de uma mesma rua. A IKEA Haparanda fica junto à travessia, e o lado sueco soma supermercados e outlets; preços e sortimentos variam entre os países, e é esse o verdadeiro atrativo. Lembre da hora de diferença ao conferir horários.",
+      "description": "Atravesse a pé a fronteira entre Finlândia e Suécia no meio da cidade e passe o dia comprando dos dois lados de uma mesma rua. A IKEA Haparanda fica junto à travessia, e o lado sueco soma supermercados e outlets; preços e sortimentos variam entre os países, e é essa a graça do passeio. Lembre da hora de diferença ao conferir horários.",
       "highlights": [
         "Atravesse a fronteira a pé",
         "IKEA Haparanda",

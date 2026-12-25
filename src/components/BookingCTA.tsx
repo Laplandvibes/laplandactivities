@@ -74,7 +74,7 @@ const TRIP: Record<Lang, TripCopy> = {
   },
   en: {
     heading: "Stays and car rental in Lapland",
-    blurb: "You book a cabin from Lomarengas and a car from DiscoverCars. LaplandVibes does not organise trips: you make the contract directly with the company.",
+    blurb: "You book a cabin from Lomarengas and a car from DiscoverCars. LaplandVibes does not organise trips. Your contract is directly with the company.",
     cabinsFrom: (d) => `Cabins from Lomarengas, details updated ${d}`,
     sleeps: 'Guests', bedrooms: 'Bedrooms', pickup: 'Pick up your car at the airport',
     car: {
@@ -98,7 +98,7 @@ const TRIP: Record<Lang, TripCopy> = {
   },
   de: {
     heading: "Unterkunft und Mietwagen in Lappland",
-    blurb: "Die Hütte buchen Sie bei Lomarengas, das Auto bei DiscoverCars. LaplandVibes veranstaltet keine Reisen: Sie schließen den Vertrag direkt mit dem jeweiligen Unternehmen.",
+    blurb: "Die Hütte buchen Sie bei Lomarengas, das Auto bei DiscoverCars. LaplandVibes veranstaltet keine Reisen, den Vertrag schließen Sie direkt mit dem jeweiligen Unternehmen.",
     cabinsFrom: (d) => `Hütten von Lomarengas, Angaben aktualisiert am ${d}`,
     sleeps: 'Gäste', bedrooms: 'Schlafzimmer', pickup: 'Auto am Flughafen abholen',
     car: {
@@ -110,7 +110,7 @@ const TRIP: Record<Lang, TripCopy> = {
   },
   nl: {
     heading: "Verblijf en huurauto in Lapland",
-    blurb: "De hut boekt u bij Lomarengas en de auto bij DiscoverCars. LaplandVibes organiseert geen reizen: u sluit de overeenkomst rechtstreeks met het bedrijf.",
+    blurb: "De hut boekt u bij Lomarengas en de auto bij DiscoverCars. LaplandVibes organiseert geen reizen. U sluit de overeenkomst rechtstreeks met het bedrijf.",
     cabinsFrom: (d) => `Hutten van Lomarengas, gegevens bijgewerkt op ${d}`,
     sleeps: 'Gasten', bedrooms: 'Slaapkamers', pickup: 'Auto ophalen op de luchthaven',
     car: {
@@ -122,7 +122,7 @@ const TRIP: Record<Lang, TripCopy> = {
   },
   fr: {
     heading: "Hébergement et voiture de location en Laponie",
-    blurb: "Vous réservez le chalet auprès de Lomarengas et la voiture auprès de DiscoverCars. LaplandVibes n’organise pas de voyages : vous concluez le contrat directement avec l’entreprise.",
+    blurb: "Vous réservez le chalet auprès de Lomarengas et la voiture auprès de DiscoverCars. LaplandVibes n’organise pas de voyages. Vous concluez le contrat directement avec l’entreprise.",
     cabinsFrom: (d) => `Chalets proposés par Lomarengas, informations mises à jour le ${d}`,
     sleeps: 'Voyageurs', bedrooms: 'Chambres', pickup: 'Retrait à l’aéroport',
     car: {
@@ -134,11 +134,11 @@ const TRIP: Record<Lang, TripCopy> = {
   },
   it: {
     heading: "Alloggio e auto a noleggio in Lapponia",
-    blurb: "La baita la prenota con Lomarengas e l’auto con DiscoverCars. LaplandVibes non organizza viaggi: il contratto lo conclude direttamente con l’azienda.",
+    blurb: "La baita la prenota con Lomarengas e l’auto con DiscoverCars. LaplandVibes non organizza viaggi. Il contratto lo conclude direttamente con l’azienda.",
     cabinsFrom: (d) => `Baite di Lomarengas, dati aggiornati il ${d}`,
     sleeps: 'Ospiti', bedrooms: 'Camere', pickup: 'Ritiro in aeroporto',
     car: {
-      suv: { title: '4×4 / SUV', desc: 'Strade di fjäll e punti di ritrovo dei safari fuori dal villaggio' },
+      suv: { title: '4×4 / SUV', desc: 'Strade sui fjell e punti di ritrovo dei safari fuori dal villaggio' },
       wagon: { title: 'Station wagon', desc: 'C’è posto per abbigliamento invernale, sci e valigie' },
       small: { title: 'Auto piccola', desc: 'Dall’aeroporto all’alloggio e in paese' },
     },
@@ -146,7 +146,7 @@ const TRIP: Record<Lang, TripCopy> = {
   },
   es: {
     heading: "Alojamiento y coche de alquiler en Laponia",
-    blurb: "La cabaña la reserva con Lomarengas y el coche con DiscoverCars. LaplandVibes no organiza viajes: usted firma el contrato directamente con la empresa.",
+    blurb: "La cabaña la reserva con Lomarengas y el coche con DiscoverCars. LaplandVibes no organiza viajes. Usted firma el contrato directamente con la empresa.",
     cabinsFrom: (d) => `Cabañas de Lomarengas, datos actualizados el ${d}`,
     sleeps: 'Huéspedes', bedrooms: 'Dormitorios', pickup: 'Recogida en el aeropuerto',
     car: {
@@ -158,11 +158,11 @@ const TRIP: Record<Lang, TripCopy> = {
   },
   'pt-BR': {
     heading: "Hospedagem e carro alugado na Lapônia",
-    blurb: "A cabana você reserva com a Lomarengas e o carro com a DiscoverCars. A LaplandVibes não organiza viagens: o contrato é feito diretamente com a empresa.",
+    blurb: "A cabana você reserva com a Lomarengas e o carro com a DiscoverCars. O LaplandVibes não organiza viagens, e o contrato é feito diretamente com a empresa.",
     cabinsFrom: (d) => `Cabanas da Lomarengas, dados atualizados em ${d}`,
     sleeps: 'Hóspedes', bedrooms: 'Quartos', pickup: 'Retirada no aeroporto',
     car: {
-      suv: { title: '4×4 / SUV', desc: 'Estradas de montanha e pontos de encontro de safáris fora da vila' },
+      suv: { title: '4×4 / SUV', desc: 'Estradas nos montes e pontos de encontro de safáris fora da vila' },
       wagon: { title: 'Perua', desc: 'Roupas de inverno, esquis e malas cabem no porta-malas' },
       small: { title: 'Carro pequeno', desc: 'Do aeroporto à hospedagem e pela vila' },
     },

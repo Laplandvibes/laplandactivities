@@ -23,8 +23,8 @@ const BROWSE_CTA: Record<Lang, string> = {
   'pt-BR': 'Ver passeios no GetYourGuide',
   'zh-CN': '在 GetYourGuide 浏览行程',
   ko: 'GetYourGuide에서 투어 보기',
-  fr: 'Voir les tours sur GetYourGuide',
-  it: 'Sfoglia i tour su GetYourGuide',
+  fr: 'Voir les excursions sur GetYourGuide',
+  it: 'Sfogli i tour su GetYourGuide',
   nl: 'Tours bekijken op GetYourGuide',
   sv: 'Bläddra bland turer på GetYourGuide',
 };
@@ -64,7 +64,7 @@ const DEFAULTS: Record<Lang, { title: string; subtitle: string; pricesNote: stri
   },
   de: {
     title: 'Handverlesene Touren buchen',
-    subtitle: 'Bei den meisten Touren bis zu 24h kostenlose Stornierung. Sofortige Bestätigung.',
+    subtitle: 'Bei den meisten Touren kostenlose Stornierung bis 24h vorher. Sofortige Bestätigung.',
     pricesNote: 'Preise & Verfügbarkeit ändern sich täglich. Buchen Sie früh für die Hauptsaison.',
   },
   ja: {
@@ -79,12 +79,12 @@ const DEFAULTS: Record<Lang, { title: string; subtitle: string; pricesNote: stri
   },
   'pt-BR': {
     title: 'Reserve tours selecionados',
-    subtitle: 'Cancelamento grátis até 24h na maioria dos tours. Confirmação imediata.',
+    subtitle: 'Cancelamento grátis até 24h antes na maioria dos tours. Confirmação imediata.',
     pricesNote: 'Preços e disponibilidade mudam diariamente. Reserve antes na alta temporada.',
   },
   'zh-CN': {
     title: '预订精选行程',
-    subtitle: '大多数行程在24小时前可免费取消。即时确认。',
+    subtitle: '大多数行程最晚可在出发前24小时免费取消。即时确认。',
     pricesNote: '价格与可订情况每日变化。旺季请提前预订。',
   },
   ko: {
@@ -93,8 +93,8 @@ const DEFAULTS: Record<Lang, { title: string; subtitle: string; pricesNote: stri
     pricesNote: '가격과 가능 여부는 매일 변동됩니다. 성수기에는 미리 예약하세요.',
   },
   fr: {
-    title: 'Réservez des tours sélectionnés',
-    subtitle: "Annulation gratuite jusqu'à 24 h sur la plupart des tours. Confirmation immédiate.",
+    title: 'Réservez une excursion de notre sélection',
+    subtitle: "Annulation gratuite jusqu'à 24 h avant pour la plupart des excursions. Confirmation immédiate.",
     pricesNote: "Prix et disponibilité changent chaque jour. Réservez à l'avance pour la haute saison.",
   },
   it: {
@@ -104,12 +104,12 @@ const DEFAULTS: Record<Lang, { title: string; subtitle: string; pricesNote: stri
   },
   nl: {
     title: 'Boek zorgvuldig gekozen tours',
-    subtitle: 'Gratis annulering tot 24 u op de meeste tours. Directe bevestiging.',
+    subtitle: 'Gratis annuleren tot 24 uur van tevoren bij de meeste tours. Directe bevestiging.',
     pricesNote: 'Prijzen en beschikbaarheid wijzigen dagelijks. Boek vooraf voor het hoogseizoen.',
   },
   sv: {
     title: 'Boka handplockade turer',
-    subtitle: 'Gratis avbokning upp till 24 timmar på de flesta turer. Bekräftelse direkt.',
+    subtitle: 'Gratis avbokning fram till 24 timmar före på de flesta turer. Bekräftelse direkt.',
     pricesNote: 'Priser och tillgänglighet ändras dagligen. Boka i god tid inför högsäsong.',
   },
 };

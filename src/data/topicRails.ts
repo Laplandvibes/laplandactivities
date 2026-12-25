@@ -54,10 +54,10 @@ const RAILS: Record<string, () => TopicRail> = {
       scandinavianoutdoorRail,
       {
         headline: 'Pallakselle tai Karhunkierrokselle omin jaloin?',
-        sub: 'Vaelluskengät, vedenpitävät kuoret ja reput samasta kaupasta, toimitus Suomeen.',
+        sub: 'Vaelluskengät, vedenpitävät kuorivaatteet ja reput samasta kaupasta, toimitus Suomeen.',
       },
       {
-        headline: 'Walking Pallas or the Karhunkierros on your own feet?',
+        headline: 'Hiking in Pallas or along the Karhunkierros?',
         sub: 'Hiking shoes, waterproof shells and packs from one shop, delivery within Finland.',
       },
     ),
@@ -102,7 +102,7 @@ const RAILS: Record<string, () => TopicRail> = {
       haltiRail,
       {
         headline: 'Kelkan selässä tai jääseinällä tuuli puree ensin',
-        sub: 'Tuulenpitävät kuoret ja kerrastot safaripäivän alle, haalarin lainaa operaattori.',
+        sub: 'Tuulenpitävät kuorivaatteet ja kerrastot safaripäivään. Haalarin saat järjestäjältä.',
       },
       {
         headline: 'On a snowmobile or an ice wall the wind bites first',

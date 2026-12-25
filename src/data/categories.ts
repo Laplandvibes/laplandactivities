@@ -82,7 +82,7 @@ export const categories: Category[] = [
   {
     slug: 'fishing',
     name: 'Fishing & Ice Fishing',
-    description: 'Free ice fishing on frozen lakes, licensed salmon rivers like the Tornio, and king crab safaris across the Norwegian border. Fish stocks first: know the rules, release what the river needs back.',
+    description: 'Free ice fishing on frozen lakes, licensed salmon rivers like the Tornio, and king crab safaris across the Norwegian border. Fish stocks come first, so know the rules and release the fish the river needs.',
     icon: Fish,
     color: 'bg-cyan/10 text-cyan border-cyan/20',
     image: HERO.salmonFishing,
