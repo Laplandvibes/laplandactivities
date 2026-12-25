@@ -63,7 +63,7 @@ const fi: SectionCopy = {
         {
           name: 'Tornio–Muonio–Könkämäeno',
           badge: 'Lohi auki 2026',
-          body: 'Tämä on paras paikka lohelle, kun Teno on kiinni. Joki on Suomen ja Ruotsin rajalla. Hyviä paikkoja on Pellossa, Kolarissa, Muoniossa ja Enontekiöllä. Kesällä 2026 lohta sai kalastaa 8.6.–15.8.',
+          body: 'Täällä saat kalastaa lohta, kun Tenolla se on kielletty. Joki on Suomen ja Ruotsin rajalla. Hyviä paikkoja on Pellossa, Kolarissa, Muoniossa ja Enontekiöllä. Kesällä 2026 lohta sai kalastaa 8.6.–15.8.',
           crNote: 'Päästä jokainen taimen takaisin. Kun olet saanut kaksi lohta, lopeta lohen kalastus.',
           officialLabel: 'Osta lupa, eräluvat.fi alue 2502',
         },
@@ -219,7 +219,7 @@ const fi: SectionCopy = {
         },
         {
           q: 'Missä voin kalastaa lohta Lapissa?',
-          a: 'Tornionjoella ja Simojoella. Kesällä 2026 Tornionjoella sai kalastaa 8.6.–15.8. Teno on kiinni. Tarkista uudet säännöt ennen matkaa.',
+          a: 'Tornionjoella ja Simojoella. Kesällä 2026 Tornionjoella sai kalastaa 8.6.–15.8. Tenolla lohta ei saa kalastaa. Tarkista uudet säännöt ennen matkaa.',
         },
         {
           q: 'Miksi alamitta on eri paikoissa eri?',

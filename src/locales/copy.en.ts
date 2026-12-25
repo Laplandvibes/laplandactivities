@@ -476,7 +476,7 @@ const en: SectionCopy = {
     }
   },
   fishing: {
-    chooser: { kicker: 'Pick your way', ice: 'Ice fishing', iceSub: 'Free, no permit. An auger, a short rod and a frozen lake.', rivers: 'Salmon & grayling rivers', riversSub: 'Permit needed. Tornio open, Teno closed in 2026.', norway: 'Sea & king crab', norwaySub: 'Across in Norway: sea fishing is free, king crab only with a guide.' },
+    chooser: { kicker: 'Pick your way', ice: 'Ice fishing', iceSub: 'Free, no permit. An auger, a short rod and a frozen lake.', rivers: 'Salmon & grayling rivers', riversSub: 'Permit needed. No salmon fishing on the Teno in 2026.', norway: 'Sea & king crab', norwaySub: 'Across in Norway: sea fishing is free, king crab only with a guide.' },
     metaTitle: 'Fishing in Lapland & the Arctic Ocean',
     metaDescription: "Free ice fishing, licensed salmon rivers like the Tornio and Norwegian king-crab safaris, with the 2026 rules, fees and official permit links.",
     verifyBanner: 'Regulations change every year. Check the official permit terms before you fish. Every figure below names and links its source.',
@@ -537,7 +537,7 @@ const en: SectionCopy = {
         {
           name: 'Tornio–Muonio–Könkämäeno',
           badge: 'Salmon open 2026',
-          body: 'This is the best place for salmon while the Teno is closed. The river is on the border between Finland and Sweden. Pello, Kolari, Muonio and Enontekiö have good spots. In summer 2026 salmon fishing was open from 8 June to 15 August.',
+          body: 'You can fish for salmon here while it is banned on the Teno. The river is on the border between Finland and Sweden. Pello, Kolari, Muonio and Enontekiö have good spots. In summer 2026 salmon fishing was open from 8 June to 15 August.',
           crNote: 'Release every trout. When you have caught two salmon, stop fishing for salmon.',
           officialLabel: 'Buy a permit, eräluvat.fi area 2502',
         },
@@ -693,7 +693,7 @@ const en: SectionCopy = {
         },
         {
           q: 'Where can I fish for salmon in Lapland?',
-          a: 'On the Tornionjoki and the Simojoki. In summer 2026 the Tornionjoki was open from 8 June to 15 August. The Teno is closed. Check the new rules before your trip.',
+          a: 'On the Tornionjoki and the Simojoki. In summer 2026 the Tornionjoki was open from 8 June to 15 August. Salmon fishing is banned on the Teno. Check the new rules before your trip.',
         },
         {
           q: 'Why does the minimum size vary?',
