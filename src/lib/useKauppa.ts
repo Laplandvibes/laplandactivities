@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { KAUPPA_RETKET, type KauppaRetki } from '../data/kauppa';
 import { KAUPPA_SUOSIO } from '../data/kauppaSuosio';
@@ -44,6 +44,22 @@ export function useKauppa(): Kauppa {
   const lang = useLang();
   const { trips } = useOwnTrips(lang);
   const [params, setParams] = useSearchParams();
+  // Valinta näkyy heti omasta tilasta, ja osoite vaihtuu sen perään. Muuten valikon arvo palasi hetkeksi vanhaan, ja nopeista
+  // nuolinäppäimen painalluksista osa katosi. Sekunnin kuluttua osoite on taas ainoa lähde.
+  const [kesken, setKesken] = useState<string | null>(null);
+  const osoite = kesken ?? params.toString();
+  const viimeisin = useRef(osoite);
+  const kello = useRef(0);
+  useEffect(() => { viimeisin.current = osoite; }, [osoite]);
+  const aseta = useCallback((muutos: Partial<Valinnat>) => {
+    const p = new URLSearchParams(viimeisin.current);
+    const uusi = kirjoitaValinnat({ ...lueValinnat(p), ...muutos }, p);
+    viimeisin.current = uusi.toString();
+    setKesken(viimeisin.current);
+    setParams(uusi, { replace: true, preventScrollReset: true });
+    window.clearTimeout(kello.current);
+    kello.current = window.setTimeout(() => setKesken(null), 1000);
+  }, [setParams]);
   const [nyt] = useState(() => Date.now());
   const kortit = useMemo(() => {
     const sija = new Map(KAUPPA_SUOSIO.map((id, i) => [id, i]));
@@ -52,7 +68,6 @@ export function useKauppa(): Kauppa {
       ...KAUPPA_RETKET.filter((r) => gygAvailable(`-t${r.id}`, lang)).map((r) => tuoteKortti(r, alinHinta(r, nyt)?.euroa ?? null, sija.get(r.id) ?? KAUPPA_SUOSIO.length)),
     ];
   }, [trips, lang, nyt]);
-  const osoite = params.toString();
   return useMemo(() => {
     const p = new URLSearchParams(osoite);
     const valinnat = lueValinnat(p);
@@ -60,10 +75,10 @@ export function useKauppa(): Kauppa {
     const omat = kirjoitaValinnat(valinnat).toString();
     return {
       valinnat, osumat, lahin, luovuttu, yhteensa: kortit.length,
-      aseta: (muutos) => setParams(kirjoitaValinnat({ ...valinnat, ...muutos }, p), { replace: true, preventScrollReset: true }),
+      aseta,
       maara: (muutos) => suodata(kortit, { ...valinnat, ...muutos }).length,
       kysely: omat ? `?${omat}` : '',
       hinnatLuettu: osumat.some((k) => k.tuote && k.hinta !== null) ? GYG_TARKISTETTU : null,
     };
-  }, [kortit, osoite, setParams]);
+  }, [kortit, osoite, aseta]);
 }

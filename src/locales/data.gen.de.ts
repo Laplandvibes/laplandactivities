@@ -76,7 +76,7 @@ const d: LangData = {
     },
     "inari": {
       "name": "Inari",
-      "tagline": "Herz der Sami-Kultur",
+      "tagline": "Samisches Museum Siida und Inarisee",
       "description": "Am Ufer des Inarisees mit über 3.000 Inseln gelegen, ist Inari die kulturelle Hauptstadt der finnischen Sami. Hier finden Sie das Siida-Museum und unberührte Natur.",
       "access": "Flug nach Ivalo (40 Min. mit dem Auto)",
       "bestFor": "Kulturentdecker und Fotografen",
@@ -84,15 +84,15 @@ const d: LangData = {
     },
     "ruka": {
       "name": "Ruka und Kuusamo",
-      "tagline": "Finnlands Hauptstadt der Wildnis",
-      "description": "Heimat des legendären Bärenpfads Karhunkierros, des Nationalparks Oulanka und eines der besten Skigebiete Finnlands. Berühmt für Bärenbeobachtung, Rafting und die längste Skisaison. Ruka liegt in Kuusamo, knapp südlich der Grenze Lapplands, mit demselben Schnee und demselben nordischen Winter.",
-      "access": "Flug nach Kuusamo (25 Min. mit dem Auto)",
+      "tagline": "Saison meist von Oktober bis Mai",
+      "description": "Heimat des legendären Bärenpfads Karhunkierros, des Nationalparks Oulanka und eines der besten Skigebiete Finnlands. Berühmt für Bärenbeobachtung, Rafting und eine Skisaison, die meist von Oktober bis in den Mai dauert. Ruka liegt in Kuusamo, knapp südlich der Grenze Lapplands, mit demselben Schnee und demselben nordischen Winter.",
+      "access": "Flug nach Kuusamo (30 Min. mit dem Auto)",
       "bestFor": "Wanderer, Skifahrer und Tierliebhaber",
-      "why": "Ruka ist ein kompaktes Skidorf mit 41 Pisten und 22 Liften mitten in Kuusamos Outdoor-Land: Oulanka-Nationalpark, der 81 km lange Karhunkierros und Stromschnellen mit Rafting von Frühjahr bis Herbst. Dank Schneedepot öffnet das Gebiet im Oktober, und der Betrieb läuft bis in den Mai, die längste Saison Finnlands. Im Sommer treten Braunbär-Verstecke und der prämierte Bikepark an ihre Stelle."
+      "why": "Ruka ist ein kompaktes Skidorf mit 41 Pisten und 22 Liften mitten in Kuusamos Outdoor-Land: Oulanka-Nationalpark, der 81 km lange Karhunkierros und Stromschnellen mit Rafting von Frühjahr bis Herbst. Dank Schneedepot öffnet das Gebiet meist im Oktober, und der Betrieb läuft bis in den Mai. Im Sommer treten Braunbär-Verstecke und der prämierte Bikepark an ihre Stelle."
     },
     "posio": {
       "name": "Posio",
-      "tagline": "Verborgenes Juwel Ostlapplands",
+      "tagline": "Riisitunturi und die Eisfälle von Korouoma",
       "description": "Berühmt für die spektakulären schneegekrönten Bäume des Nationalparks Riisitunturi und die gefrorenen Wasserfälle des Korouoma-Canyons. Abseits der ausgetretenen Pfade, pure Wildnis.",
       "access": "Mit dem Auto ab Rovaniemi (2 Std.) oder Ruka (1 Std.)",
       "bestFor": "Entdecker abseits der ausgetretenen Pfade",

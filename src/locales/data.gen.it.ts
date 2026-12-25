@@ -76,7 +76,7 @@ const d: LangData = {
     },
     "inari": {
       "name": "Inari",
-      "tagline": "Cuore della cultura sami",
+      "tagline": "Museo sami Siida e lago Inari",
       "description": "Sulle sponde del lago Inari, con oltre 3.000 isole, è la capitale culturale del popolo sami finlandese. Sede del museo Siida e di una natura incontaminata.",
       "access": "Volo a Ivalo (40 min in auto)",
       "bestFor": "Esploratori culturali e fotografi",
@@ -84,15 +84,15 @@ const d: LangData = {
     },
     "ruka": {
       "name": "Ruka e Kuusamo",
-      "tagline": "Capitale finlandese della natura selvaggia",
-      "description": "Sede del leggendario sentiero dell'orso Karhunkierros, del Parco nazionale di Oulanka e di una delle migliori stazioni sciistiche della Finlandia. Famosa per l'osservazione degli orsi, il rafting e la stagione sciistica più lunga. Ruka si trova a Kuusamo, appena a sud della Lapponia, con la stessa neve e lo stesso inverno nordico.",
-      "access": "Volo a Kuusamo (25 min in auto)",
+      "tagline": "Stagione di solito da ottobre a maggio",
+      "description": "Sede del leggendario sentiero dell'orso Karhunkierros, del Parco nazionale di Oulanka e di una delle migliori stazioni sciistiche della Finlandia. Famosa per l'osservazione degli orsi, il rafting e una stagione sciistica che di solito va da ottobre a maggio. Ruka si trova a Kuusamo, appena a sud della Lapponia, con la stessa neve e lo stesso inverno nordico.",
+      "access": "Volo a Kuusamo (30 min in auto)",
       "bestFor": "Escursionisti, sciatori e amanti della fauna",
-      "why": "Ruka è un paese-stazione compatto con 41 piste e 22 impianti nel cuore del territorio outdoor di Kuusamo: il parco nazionale di Oulanka, gli 81 km del sentiero Karhunkierros e rapide dove si fa rafting da primavera ad autunno. La neve conservata apre la stagione a ottobre e si scia fino a maggio, il periodo più lungo della Finlandia. D’estate tocca ai capanni per osservare gli orsi bruni e al premiato bike park."
+      "why": "Ruka è un paese-stazione compatto con 41 piste e 22 impianti nel cuore del territorio outdoor di Kuusamo: il parco nazionale di Oulanka, gli 81 km del sentiero Karhunkierros e rapide dove si fa rafting da primavera ad autunno. La neve conservata apre di solito la stagione a ottobre e si scia fino a maggio. D’estate tocca ai capanni per osservare gli orsi bruni e al premiato bike park."
     },
     "posio": {
       "name": "Posio",
-      "tagline": "Gemma nascosta della Lapponia orientale",
+      "tagline": "Riisitunturi e le cascate di ghiaccio di Korouoma",
       "description": "Famosa per gli spettacolari alberi carichi di neve del Parco nazionale Riisitunturi e per le cascate ghiacciate del canyon di Korouoma. Fuori dai sentieri battuti, natura pura.",
       "access": "In auto da Rovaniemi (2 h) o Ruka (1 h)",
       "bestFor": "Esploratori fuori dai sentieri battuti",

@@ -44,15 +44,15 @@ const guides: Guides = {
       seasonWinter: "De winter is hier stil en donker, wat zowel het noorderlicht dient als de reden waarom de meesten komen, de Samische cultuur. Siida, het Samische museum en natuurcentrum, vult een hele dag binnen, en bezoeken aan rendierhouders laten echt werk zien in plaats van een opgevoerde show. Het meer bevriest volledig en de wildernis rond het dorp loopt leeg.",
       seasonSummer: "Vanaf juni gaat het meer weer open, boottochten varen langs Ukonsaari, het heilige eiland, en kajakken onder de middernachtzon rekt een gewone avond op tot een hele nacht. De wilderniskerk van Pielpajärvi bereikt u te voet door oud dennenbos, en eind juli rijpen de kruipbramen in de venen langs het pad.",
       planTitle: 'Een reis naar Inari plannen',
-      planGetting: 'De luchthaven Ivalo ligt ongeveer veertig minuten rijden. Het dorp zelf is klein en te belopen, maar al het andere ligt verspreid langs het meer en de hoofdweg naar het noorden, dus een auto helpt. Veel reizigers combineren Inari met Saariselkä in plaats van er hun enige uitvalsbasis van te maken.',
+      planGetting: 'De luchthaven Ivalo ligt ongeveer 45 minuten rijden. Het dorp zelf is klein en te belopen, maar al het andere ligt verspreid langs het meer en de hoofdweg naar het noorden, dus een auto helpt. Veel reizigers combineren Inari met Saariselkä in plaats van er hun enige uitvalsbasis van te maken.',
       planStay: 'Trek voor Siida minstens een halve dag uit, inclusief de Samischtalige vleugel. Boottochten op het Inarimeer varen alleen van juni tot september, dus zomer en winter zijn hier echt twee verschillende reizen. Dit is een bestemming voor cultuur, fotografie en rust, niet voor skigebiedvoorzieningen.',
     },
     ruka: {
       seasonsTitle: 'Ruka per seizoen',
-      seasonWinter: 'Dankzij opgeslagen sneeuw opent Ruka al in oktober en wordt er tot in mei geskied, het langste seizoen van Finland, op 41 pistes met 22 liften. Het dorp ligt pal boven de hellingen, dus de weg van bed naar lift is kort. Naast het skiën zijn er sneeuwscootersafari\'s, huskytochten en ijsklimmen op de bevroren watervallen van de Korouoma-kloof.',
+      seasonWinter: 'Dankzij opgeslagen sneeuw opent Ruka al in oktober en wordt er tot in mei geskied, op 41 pistes met 22 liften. Het dorp ligt pal boven de hellingen, dus de weg van bed naar lift is kort. Naast het skiën zijn er sneeuwscootersafari\'s, huskytochten en ijsklimmen op de bevroren watervallen van de Korouoma-kloof.',
       seasonSummer: 'De zomer draait de bestemming volledig om. Bruine beren spotten vanuit hutten loopt door de lichte maanden, de rivier de Kitka draagt raftingtochten van het voorjaar tot in de herfst, en de 81 kilometer lange Karhunkierros door nationaal park Oulanka is een van de bekendste wandelingen van het land. Het bikepark bedient wie de afdaling wil zonder sneeuw.',
       planTitle: 'Een reis naar Ruka plannen',
-      planGetting: 'De luchthaven Kuusamo ligt ongeveer vijfentwintig minuten verderop. Ruka hoort bij Kuusamo, net ten zuiden van de officiële grens van Lapland, met dezelfde sneeuw en dezelfde noordelijke winter. Voor Oulanka, Korouoma en de berenhutten is een auto de moeite waard, want die liggen allemaal buiten het dorp.',
+      planGetting: 'De luchthaven Kuusamo ligt ongeveer dertig minuten verderop. Ruka hoort bij Kuusamo, net ten zuiden van de officiële grens van Lapland, met dezelfde sneeuw en dezelfde noordelijke winter. Voor Oulanka, Korouoma en de berenhutten is een auto de moeite waard, want die liggen allemaal buiten het dorp.',
       planStay: 'Skiërs kunnen aan de piste slapen en de motor nooit starten; wandelaars en natuurfotografen moeten op rijtijd rekenen. Berenhutten zijn maanden vooruit volgeboekt, dus maak er het vaste punt van een zomerreis van. De Karhunkierros heeft een lus van 12 kilometer voor wie het landschap wil zonder de meerdaagse versie.',
     },
     posio: {
@@ -117,9 +117,9 @@ const guides: Guides = {
     'winter-sports': {
       coversTitle: 'Skiën en sneeuwsport in Lapland',
       covers: "Zes fjälls (heuvels) in deze gids hebben liften. Ounasvaara boven Rovaniemi, Levi, Ylläs, Ruka, Pyhä en Suomu. Samen dekken ze alles, van een beginnershelling in de stad tot de langste afdalingen van Finland op Ylläs. Naast de liften vallen langlaufen, sneeuwschoenwandelen door oud bos, fatbiken en schaatsen onder deze categorie.",
-      whenToGo: 'Opgeslagen sneeuw laat Ruka in oktober openen en tot in mei skiën, het langste seizoen van het land. De meeste gebieden draaien van november of december tot april. Het hart van de winter heeft de sfeer maar zeer korte dagen; maart en april combineren volle sneeuw met echt daglicht, en dan is het loipenetwerk op zijn best.',
+      whenToGo: 'Opgeslagen sneeuw laat Ruka in oktober openen en tot in mei skiën. De meeste gebieden draaien van november of december tot april. Het hart van de winter heeft de sfeer maar zeer korte dagen; maart en april combineren volle sneeuw met echt daglicht, en dan is het loipenetwerk op zijn best.',
       chooseTitle: 'Het juiste skigebied kiezen',
-      choosing: 'Levi heeft de kortste transfer en de meeste après-ski. Ylläs heeft de langste afdalingen en het grootste loipenetwerk met veel minder drukte. Ruka heeft het langste seizoen en logies aan de piste. Pyhä past bij gezinnen én bultenskiërs, Ounasvaara bij een avond na een dag in Rovaniemi, en Suomu is de stille optie.',
+      choosing: 'Levi heeft de kortste transfer en de meeste après-ski. Ylläs heeft de langste afdalingen en het grootste loipenetwerk met veel minder drukte. Ruka opent meestal al in oktober en heeft logies aan de piste. Pyhä past bij gezinnen én bultenskiërs, Ounasvaara bij een avond na een dag in Rovaniemi, en Suomu is de stille optie.',
       bring: "Verhuur is er in elk gebied en regelt u ter plaatse makkelijker dan excursies. Neem een skibril en gezichtsbedekking mee, wind op een open fjäll richt meer aan dan de thermometer doet vermoeden. Langlaufers checken beter het loiperapport voordat ze een kant van de fjäll kiezen, want het prepareren verschilt per dorp.",
     },
     wellness: {

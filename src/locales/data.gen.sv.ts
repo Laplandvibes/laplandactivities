@@ -76,7 +76,7 @@ const d: LangData = {
     },
     "inari": {
       "name": "Inari",
-      "tagline": "Hjärtat av den samiska kulturen",
+      "tagline": "Samemuseet Siida och Enare träsk",
       "description": "Vid stränderna av Enare träsk med över 3 000 öar ligger den finska samekulturens huvudstad. Här finns Siida-museet och orörd vildmark.",
       "access": "Flyg till Ivalo (40 minuters bilfärd)",
       "bestFor": "Kulturintresserade och fotografer",
@@ -84,15 +84,15 @@ const d: LangData = {
     },
     "ruka": {
       "name": "Ruka och Kuusamo",
-      "tagline": "Hemvist för Finlands längsta skidsäsong",
-      "description": "Här finns den legendariska vandringsleden Björnrundan (Karhunkierros), Oulanka nationalpark och en av Finlands bästa skidorter. Känd för björnskådning, forsränning och den längsta skidsäsongen. Ruka ligger i Kuusamo, strax söder om Lapplands gräns, med samma snö och samma nordliga vinter.",
-      "access": "Flyg till Kuusamo (25 minuters bilfärd)",
+      "tagline": "Säsong oftast från oktober till maj",
+      "description": "Här finns den legendariska vandringsleden Björnrundan (Karhunkierros), Oulanka nationalpark och en av Finlands bästa skidorter. Känd för björnskådning, forsränning och en skidsäsong som oftast varar från oktober in i maj. Ruka ligger i Kuusamo, strax söder om Lapplands gräns, med samma snö och samma nordliga vinter.",
+      "access": "Flyg till Kuusamo (30 minuters bilfärd)",
       "bestFor": "Vandrare, skidåkare och naturintresserade",
-      "why": "Ruka är en kompakt skidby med 41 pister och 22 liftar mitt i Kuusamos friluftsområden: Oulanka nationalpark, den 81 km långa Karhunkierros-leden och forsar med forsränning från vår till höst. Tack vare lagrad snö öppnar orten i oktober och håller öppet ända in i maj, Finlands längsta säsong. På sommaren tar björnskådningsgömslen och den prisade cykelparken över."
+      "why": "Ruka är en kompakt skidby med 41 pister och 22 liftar mitt i Kuusamos friluftsområden: Oulanka nationalpark, den 81 km långa Karhunkierros-leden och forsar med forsränning från vår till höst. Tack vare lagrad snö öppnar orten oftast i oktober och håller öppet ända in i maj. På sommaren tar björnskådningsgömslen och den prisade cykelparken över."
     },
     "posio": {
       "name": "Posio",
-      "tagline": "Östra Lapplands dolda pärla",
+      "tagline": "Riisitunturi och isfallen i Korouoma",
       "description": "Känd för de spektakulära snötyngda träden i Riisitunturi nationalpark och de tillfrusna vattenfallen i Korouoma-kanjonen. Bortom de vanliga turiststråken, ren vildmark.",
       "access": "Med bil från Rovaniemi (2 tim) eller Ruka (1 tim)",
       "bestFor": "Upptäckare av det mindre kända",

@@ -76,7 +76,7 @@ const d: LangData = {
     },
     "inari": {
       "name": "Inari",
-      "tagline": "Cœur de la culture sami",
+      "tagline": "Musée sami Siida et lac Inari",
       "description": "Au bord du lac Inari et de ses 3 000 îles, c'est la capitale culturelle du peuple sami finlandais. On y trouve le musée Siida et une nature préservée.",
       "access": "Vol vers Ivalo (40 min en voiture)",
       "bestFor": "Explorateurs culturels et photographes",
@@ -84,15 +84,15 @@ const d: LangData = {
     },
     "ruka": {
       "name": "Ruka et Kuusamo",
-      "tagline": "Capitale finlandaise de la nature sauvage",
-      "description": "Le sentier mythique du Karhunkierros, le parc national d'Oulanka et l'une des meilleures stations de ski de Finlande. Connue pour l'observation des ours, le rafting et la plus longue saison de ski. Ruka se trouve à Kuusamo, juste au sud de la Laponie, avec la même neige et le même hiver nordique.",
-      "access": "Vol vers Kuusamo (25 min en voiture)",
+      "tagline": "Saison en général d’octobre à mai",
+      "description": "Le sentier mythique du Karhunkierros, le parc national d'Oulanka et l'une des meilleures stations de ski de Finlande. Connue pour l'observation des ours, le rafting et une saison de ski qui dure en général d’octobre à mai. Ruka se trouve à Kuusamo, juste au sud de la Laponie, avec la même neige et le même hiver nordique.",
+      "access": "Vol vers Kuusamo (30 min en voiture)",
       "bestFor": "Randonneurs, skieurs et passionnés de faune",
-      "why": "Ruka est un village-station compact, 41 pistes et 22 remontées, au cœur du terrain de jeu de Kuusamo : parc national d’Oulanka, sentier Karhunkierros de 81 km et rapides où l’on pratique le rafting du printemps à l’automne. Grâce à la neige stockée, la station ouvre en octobre et reste skiable jusqu’en mai, la plus longue saison de Finlande. L’été, place aux affûts d’observation des ours bruns et au bike park primé."
+      "why": "Ruka est un village-station compact, 41 pistes et 22 remontées, au cœur du terrain de jeu de Kuusamo : parc national d’Oulanka, sentier Karhunkierros de 81 km et rapides où l’on pratique le rafting du printemps à l’automne. Grâce à la neige stockée, la station ouvre en général en octobre et reste skiable jusqu’en mai. L’été, place aux affûts d’observation des ours bruns et au bike park primé."
     },
     "posio": {
       "name": "Posio",
-      "tagline": "Joyau caché de la Laponie orientale",
+      "tagline": "Riisitunturi et les cascades de glace de Korouoma",
       "description": "Réputée pour les arbres couronnés de neige du parc national de Riisitunturi et les cascades gelées du canyon de Korouoma. Loin des sentiers battus, nature à l'état pur.",
       "access": "En voiture depuis Rovaniemi (2 h) ou Ruka (1 h)",
       "bestFor": "Explorateurs hors des sentiers battus",

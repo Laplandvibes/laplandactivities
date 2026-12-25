@@ -76,7 +76,7 @@ const d: LangData = {
     },
     "inari": {
       "name": "Inari",
-      "tagline": "Hart van de Sami-cultuur",
+      "tagline": "Samisch museum Siida en het Inarimeer",
       "description": "Aan de oevers van het Inarimeer met meer dan 3.000 eilanden ligt de culturele hoofdstad van het Finse Sami-volk. Hier vindt u het Siida-museum en ongerepte wildernis.",
       "access": "Vlieg naar Ivalo (40 min met de auto)",
       "bestFor": "Cultuurliefhebbers en fotografen",
@@ -84,15 +84,15 @@ const d: LangData = {
     },
     "ruka": {
       "name": "Ruka en Kuusamo",
-      "tagline": "Wildernis-hoofdstad van Finland",
-      "description": "Hier vindt u het legendarische Karhunkierros-berenpad, het Nationaal Park Oulanka en een van de beste skigebieden van Finland. Beroemd om berenobservatie, raften en het langste skiseizoen. Ruka ligt in Kuusamo, net ten zuiden van Lapland, met dezelfde sneeuw en dezelfde noordelijke winter.",
-      "access": "Vlieg naar Kuusamo (25 min met de auto)",
+      "tagline": "Seizoen meestal van oktober tot in mei",
+      "description": "Hier vindt u het legendarische Karhunkierros-berenpad, het Nationaal Park Oulanka en een van de beste skigebieden van Finland. Beroemd om berenobservatie, raften en een skiseizoen dat meestal van oktober tot in mei loopt. Ruka ligt in Kuusamo, net ten zuiden van Lapland, met dezelfde sneeuw en dezelfde noordelijke winter.",
+      "access": "Vlieg naar Kuusamo (30 min met de auto)",
       "bestFor": "Wandelaars, skiërs en natuurliefhebbers",
-      "why": "Ruka is een compact skidorp met 41 pistes en 22 liften midden in de natuur van Kuusamo: nationaal park Oulanka, de 81 km lange Karhunkierros en stroomversnellingen waar van lente tot herfst wordt geraft. Dankzij opgeslagen sneeuw opent het gebied in oktober en wordt er tot in mei geskied, het langste seizoen van Finland. In de zomer nemen de kijkhutten voor bruine beren en het bekroonde bikepark de plaats in."
+      "why": "Ruka is een compact skidorp met 41 pistes en 22 liften midden in de natuur van Kuusamo: nationaal park Oulanka, de 81 km lange Karhunkierros en stroomversnellingen waar van lente tot herfst wordt geraft. Dankzij opgeslagen sneeuw opent het gebied meestal in oktober en wordt er tot in mei geskied. In de zomer nemen de kijkhutten voor bruine beren en het bekroonde bikepark de plaats in."
     },
     "posio": {
       "name": "Posio",
-      "tagline": "Verborgen parel van Oost-Lapland",
+      "tagline": "Riisitunturi en de ijswatervallen van Korouoma",
       "description": "Beroemd om de spectaculaire sneeuwbeladen bomen van Nationaal Park Riisitunturi en de bevroren watervallen van de Korouoma-canyon. Buiten de gebaande paden, pure wildernis.",
       "access": "Met de auto vanuit Rovaniemi (2 u) of Ruka (1 u)",
       "bestFor": "Ontdekkers van het minder bekende",

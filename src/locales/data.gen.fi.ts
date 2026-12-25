@@ -76,7 +76,7 @@ const d: LangData = {
     },
     "inari": {
       "name": "Inari",
-      "tagline": "Saamelaiskulttuurin sydän",
+      "tagline": "Saamelaismuseo Siida ja Inarijärvi",
       "description": "Yli 3 000 saaren Inarijärven rannalla sijaitseva Suomen saamelaisten kulttuuripääkaupunki. Täällä ovat Siida-museo ja koskematon erämaa.",
       "access": "Lento Ivaloon (40 min ajomatka)",
       "bestFor": "Kulttuurin tutkijat ja valokuvaajat",
@@ -84,15 +84,15 @@ const d: LangData = {
     },
     "ruka": {
       "name": "Ruka ja Kuusamo",
-      "tagline": "Suomen pisimmän hiihtokauden koti",
-      "description": "Täältä löytyvät legendaarinen Karhunkierros, Oulangan kansallispuisto ja yksi Suomen parhaista hiihtokeskuksista. Tunnettu karhujen tarkkailusta, koskenlaskusta ja pisimmästä hiihtokaudesta. Ruka on Kuusamossa, heti Lapin maakuntarajan eteläpuolella, samaa lunta ja samaa pohjoista talvea.",
-      "access": "Lento Kuusamoon (25 min ajomatka)",
+      "tagline": "Kausi yleensä lokakuusta toukokuuhun",
+      "description": "Täältä löytyvät legendaarinen Karhunkierros, Oulangan kansallispuisto ja yksi Suomen parhaista hiihtokeskuksista. Tunnettu karhujen tarkkailusta, koskenlaskusta ja hiihtokaudesta, joka alkaa yleensä lokakuussa ja jatkuu toukokuulle. Ruka on Kuusamossa, heti Lapin maakuntarajan eteläpuolella, samaa lunta ja samaa pohjoista talvea.",
+      "access": "Lento Kuusamoon (30 min ajomatka)",
       "bestFor": "Vaeltajat, hiihtäjät ja luonnonystävät",
-      "why": "Ruka on tiivis rinnekylä, jossa on 41 rinnettä ja 22 hissiä keskellä Kuusamon retkeilymaastoja: Oulangan kansallispuisto, 81 kilometrin Karhunkierros ja kosket, joilla lasketaan keväästä syksyyn. Säilölumi avaa kauden jo lokakuussa ja hiihto jatkuu toukokuulle, pisimpään koko maassa. Kesällä ohjelma kääntyy karhunkatselukojuihin ja palkittuun bike parkiin, joten vaeltajat saavat täältä yhtä paljon kuin laskijat."
+      "why": "Ruka on tiivis rinnekylä, jossa on 41 rinnettä ja 22 hissiä keskellä Kuusamon retkeilymaastoja: Oulangan kansallispuisto, 81 kilometrin Karhunkierros ja kosket, joilla lasketaan keväästä syksyyn. Säilölumi avaa kauden yleensä jo lokakuussa, ja hiihto jatkuu toukokuulle. Kesällä ohjelma kääntyy karhunkatselukojuihin ja palkittuun bike parkiin, joten vaeltajat saavat täältä yhtä paljon kuin laskijat."
     },
     "posio": {
       "name": "Posio",
-      "tagline": "Itä-Lapin kätketty helmi",
+      "tagline": "Riisitunturi ja Korouoman jääputoukset",
       "description": "Tunnettu Riisitunturin kansallispuiston upeista tykkypuista ja Korouoman rotkon jäätyneistä vesiputouksista. Poissa valtareiteiltä, puhdasta erämaata.",
       "access": "Autolla Rovaniemeltä (2 h) tai Rukalta (1 h)",
       "bestFor": "Vähemmän tunnettujen paikkojen löytäjät",

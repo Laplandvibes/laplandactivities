@@ -76,7 +76,7 @@ const d: LangData = {
     },
     "inari": {
       "name": "Inari",
-      "tagline": "Coração da cultura sámi",
+      "tagline": "Museu sámi Siida e lago Inari",
       "description": "Às margens do lago Inari, com mais de 3.000 ilhas, é a capital cultural do povo sámi finlandês. Abriga o museu Siida e uma natureza intocada.",
       "access": "Voo para Ivalo (40 min de carro)",
       "bestFor": "Exploradores culturais e fotógrafos",
@@ -84,15 +84,15 @@ const d: LangData = {
     },
     "ruka": {
       "name": "Ruka e Kuusamo",
-      "tagline": "Capital finlandesa da natureza selvagem",
-      "description": "Abriga a lendária trilha do urso Karhunkierros, do Parque Nacional de Oulanka e de uma das melhores estações de esqui da Finlândia. Famosa pela observação de ursos, pelo rafting e pela temporada de esqui mais longa. Ruka fica em Kuusamo, logo ao sul da Lapônia, com a mesma neve e o mesmo inverno nórdico.",
-      "access": "Voo para Kuusamo (25 min de carro)",
+      "tagline": "Temporada geralmente de outubro a maio",
+      "description": "Abriga a lendária trilha do urso Karhunkierros, do Parque Nacional de Oulanka e de uma das melhores estações de esqui da Finlândia. Famosa pela observação de ursos, pelo rafting e por uma temporada de esqui que costuma ir de outubro a maio. Ruka fica em Kuusamo, logo ao sul da Lapônia, com a mesma neve e o mesmo inverno nórdico.",
+      "access": "Voo para Kuusamo (30 min de carro)",
       "bestFor": "Caminhantes, esquiadores e amantes da fauna",
-      "why": "Ruka é uma vila-estação compacta, com 41 pistas e 22 teleféricos no coração do território outdoor de Kuusamo: o parque nacional de Oulanka, os 81 km da trilha Karhunkierros e corredeiras com rafting da primavera ao outono. A neve armazenada abre a temporada em outubro e se esquia até maio, a mais longa da Finlândia. No verão entram em cena os abrigos de observação de ursos-pardos e o premiado bike park."
+      "why": "Ruka é uma vila-estação compacta, com 41 pistas e 22 teleféricos no coração do território outdoor de Kuusamo: o parque nacional de Oulanka, os 81 km da trilha Karhunkierros e corredeiras com rafting da primavera ao outono. A neve armazenada costuma abrir a temporada em outubro, e se esquia até maio. No verão entram em cena os abrigos de observação de ursos-pardos e o premiado bike park."
     },
     "posio": {
       "name": "Posio",
-      "tagline": "Joia escondida da Lapônia oriental",
+      "tagline": "Riisitunturi e as cascatas de gelo de Korouoma",
       "description": "Famosa pelas espetaculares árvores coroadas de neve do Parque Nacional Riisitunturi e pelas cachoeiras congeladas do cânion de Korouoma. Fora das rotas turísticas, natureza pura.",
       "access": "De carro de Rovaniemi (2h) ou Ruka (1h)",
       "bestFor": "Exploradores fora das rotas turísticas",

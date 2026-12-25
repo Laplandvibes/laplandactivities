@@ -76,7 +76,7 @@ const d: LangData = {
     },
     "inari": {
       "name": "Inari",
-      "tagline": "Corazón de la cultura sami",
+      "tagline": "Museo sami Siida y lago Inari",
       "description": "A orillas del lago Inari, con más de 3000 islas, es la capital cultural del pueblo sami finlandés. Alberga el museo Siida y una naturaleza intacta.",
       "access": "Vuelo a Ivalo (40 min en coche)",
       "bestFor": "Exploradores culturales y fotógrafos",
@@ -84,15 +84,15 @@ const d: LangData = {
     },
     "ruka": {
       "name": "Ruka y Kuusamo",
-      "tagline": "Capital finlandesa de la naturaleza salvaje",
-      "description": "Sede del legendario sendero del oso Karhunkierros, del Parque nacional de Oulanka y de una de las mejores estaciones de esquí de Finlandia. Famosa por la observación de osos, el rafting y la temporada de esquí más larga. Ruka está en Kuusamo, justo al sur de Laponia, con la misma nieve y el mismo invierno nórdico.",
-      "access": "Vuelo a Kuusamo (25 min en coche)",
+      "tagline": "Temporada normalmente de octubre a mayo",
+      "description": "Sede del legendario sendero del oso Karhunkierros, del Parque nacional de Oulanka y de una de las mejores estaciones de esquí de Finlandia. Famosa por la observación de osos, el rafting y una temporada de esquí que suele ir de octubre a mayo. Ruka está en Kuusamo, justo al sur de Laponia, con la misma nieve y el mismo invierno nórdico.",
+      "access": "Vuelo a Kuusamo (30 min en coche)",
       "bestFor": "Senderistas, esquiadores y amantes de la fauna",
-      "why": "Ruka es un pueblo de esquí compacto con 41 pistas y 22 remontes en plena zona de actividades al aire libre de Kuusamo: el parque nacional de Oulanka, los 81 km del sendero Karhunkierros y rápidos con rafting de primavera a otoño. La nieve almacenada abre la temporada en octubre y se esquía hasta mayo, la más larga de Finlandia. En verano toman el relevo los observatorios para ver osos pardos y el premiado bike park."
+      "why": "Ruka es un pueblo de esquí compacto con 41 pistas y 22 remontes en plena zona de actividades al aire libre de Kuusamo: el parque nacional de Oulanka, los 81 km del sendero Karhunkierros y rápidos con rafting de primavera a otoño. La nieve almacenada suele abrir la temporada en octubre y se esquía hasta mayo. En verano toman el relevo los observatorios para ver osos pardos y el premiado bike park."
     },
     "posio": {
       "name": "Posio",
-      "tagline": "Joya escondida de la Laponia oriental",
+      "tagline": "Riisitunturi y las cascadas de hielo de Korouoma",
       "description": "Famosa por los espectaculares árboles coronados de nieve del Parque nacional Riisitunturi y por las cascadas heladas del cañón de Korouoma. Fuera de las rutas habituales, naturaleza pura.",
       "access": "En coche desde Rovaniemi (2 h) o Ruka (1 h)",
       "bestFor": "Exploradores fuera de las rutas habituales",

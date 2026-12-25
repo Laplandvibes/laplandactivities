@@ -45,15 +45,15 @@ const guides: Guides = {
       seasonWinter: "Talvi on täällä hiljainen ja pimeä, mikä sopii sekä revontulille että syylle, jonka takia useimmat tulevat, saamelaiskulttuurille. Siida, saamelaismuseo ja luontokeskus, on oma sisäpäivänsä, ja poronhoitovierailut näyttävät työtä eivätkä lavastettua esitystä. Järvi jäätyy umpeen ja kylän ympärillä oleva erämaa tyhjenee.",
       seasonSummer: "Kesäkuusta järvi aukeaa uudelleen, veneretket kulkevat pyhän Ukonsaaren ohi, ja melonta keskiyön auringossa venyttää tavallisen illan koko yöksi. Pielpajärven erämaakirkolle pääsee jalan vanhan männikön läpi, ja heinäkuun lopussa polun varren soilla kypsyvät hillat.",
       planTitle: 'Inarin matkan suunnittelu',
-      planGetting: 'Ivalon lentoasemalta on maanteitse noin neljäkymmentä minuuttia. Kylä itsessään on pieni ja kävellen kuljettava, mutta muu on levittäytynyt järven rannalle ja pohjoiseen vievän päätien varteen, joten autosta on apua. Moni yhdistää Inarin Saariselkään sen sijaan, että pitäisi sitä ainoana tukikohtana.',
+      planGetting: 'Ivalon lentoasemalta on maanteitse noin 45 minuuttia. Kylä itsessään on pieni ja kävellen kuljettava, mutta muu on levittäytynyt järven rannalle ja pohjoiseen vievän päätien varteen, joten autosta on apua. Moni yhdistää Inarin Saariselkään sen sijaan, että pitäisi sitä ainoana tukikohtana.',
       planStay: 'Varaa Siidalle vähintään puoli päivää, saamenkielinen osasto mukaan lukien. Inarijärven veneretket kulkevat vain kesäkuusta syyskuuhun, joten kesä ja talvi ovat täällä aidosti eri matkoja eivätkä saman matkan muunnelmia. Tämä on kohde kulttuurille, valokuvaukselle ja hiljaisuudelle, ei hiihtokeskuspalveluille.',
     },
     ruka: {
       seasonsTitle: 'Ruka kausi kerrallaan',
-      seasonWinter: 'Säilölumi antaa Rukan aueta lokakuussa ja pysyä auki toukokuulle, Suomen pisin hiihtokausi, 41 rinteellä ja 22 hissillä. Kylä on suoraan rinteiden päällä, joten matka sängystä hissille on lyhyt. Rinteiden ulkopuolella on kelkkasafareita, huskyretkiä ja jääkiipeilyä Korouoman jäätyneillä putouksilla.',
+      seasonWinter: 'Säilölumen ansiosta Ruka avaa yleensä lokakuussa ja on auki toukokuulle. Rinteitä on 41 ja hissejä 22. Kylä on suoraan rinteiden päällä, joten matka sängystä hissille on lyhyt. Rinteiden ulkopuolella on kelkkasafareita, huskyretkiä ja jääkiipeilyä Korouoman jäätyneillä putouksilla.',
       seasonSummer: 'Kesä kääntää kohteen täysin. Karhunkatselu kojuista pyörii valoisat kuukaudet, Kitkajoki kantaa koskenlaskuretkiä keväästä syksyyn, ja 81 kilometrin Karhunkierros Oulangan kansallispuistossa on maan tunnetuimpia vaelluksia. Bike park palvelee niitä, jotka haluavat laskun ilman lunta.',
       planTitle: 'Rukan matkan suunnittelu',
-      planGetting: 'Kuusamon lentoasemalta on noin 25 minuuttia. Ruka sijaitsee Kuusamossa aivan virallisen Lapin rajan eteläpuolella, samassa lumessa ja samassa pohjoisessa talvessa. Auto kannattaa olla Oulankaa, Korouomaa ja karhukojuja varten, sillä ne kaikki ovat kylän ulkopuolella.',
+      planGetting: 'Kuusamon lentoasemalta on noin puoli tuntia. Ruka sijaitsee Kuusamossa aivan virallisen Lapin rajan eteläpuolella, samassa lumessa ja samassa pohjoisessa talvessa. Auto kannattaa olla Oulankaa, Korouomaa ja karhukojuja varten, sillä ne kaikki ovat kylän ulkopuolella.',
       planStay: 'Laskettelija voi majoittua rinteen viereen eikä käynnistä autoa kertaakaan; vaeltajan ja luontokuvaajan kannattaa varautua ajamaan. Karhukojut varataan kuukausia etukäteen, joten tee niistä kesämatkan kiintopiste. Karhunkierroksesta on 12 kilometrin lenkki niille, jotka haluavat maisemat ilman monen päivän versiota.',
     },
     posio: {
@@ -118,9 +118,9 @@ const guides: Guides = {
     'winter-sports': {
       coversTitle: 'Laskettelu ja lumilajit Lapissa',
       covers: "Tässä oppaassa kuusi tunturia pyörittää hissejä. Ounasvaara Rovaniemen yllä, Levi, Ylläs, Ruka, Pyhä ja Suomu. Yhdessä ne kattavat kaiken kaupungin alkeisrinteestä Suomen pisimpiin laskuihin Ylläksellä. Hissien ulkopuolella kategoriaan kuuluvat hiihto, lumikenkäily vanhassa metsässä, läskipyöräily ja luistelu.",
-      whenToGo: 'Säilölumi antaa Rukan avata lokakuussa ja hiihtää toukokuulle, maan pisin kausi. Useimmat keskukset pyörivät marras- tai joulukuusta huhtikuuhun. Keskitalvessa on tunnelma mutta hyvin lyhyet päivät; maaliskuussa ja huhtikuussa on täysi lumipeite ja oikea päivänvalo, minkä takia latuverkosto on silloin parhaimmillaan.',
+      whenToGo: 'Säilölumen ansiosta Ruka avaa yleensä lokakuussa, ja kausi jatkuu toukokuulle. Useimmat keskukset pyörivät marras- tai joulukuusta huhtikuuhun. Keskitalvessa on tunnelma mutta hyvin lyhyet päivät; maaliskuussa ja huhtikuussa on täysi lumipeite ja oikea päivänvalo, minkä takia latuverkosto on silloin parhaimmillaan.',
       chooseTitle: 'Hiihtokeskuksen valinta',
-      choosing: 'Levillä on lyhyin lentokenttäsiirtymä ja eniten after skitä. Ylläksellä on pisimmät laskut ja laajin latuverkosto huomattavasti vähemmällä melulla. Rukalla on pisin kausi ja majoitus rinteen vieressä. Pyhä sopii sekä perheille että kumpparilaskijoille, Ounasvaara illaksi Rovaniemen päivän jälkeen ja Suomu on hiljainen vaihtoehto.',
+      choosing: 'Levillä on lyhyin lentokenttäsiirtymä ja eniten after skitä. Ylläksellä on pisimmät laskut ja laajin latuverkosto huomattavasti vähemmällä melulla. Rukalla kausi alkaa yleensä jo lokakuussa, ja majoitus on rinteen vieressä. Pyhä sopii sekä perheille että kumpparilaskijoille, Ounasvaara illaksi Rovaniemen päivän jälkeen ja Suomu on hiljainen vaihtoehto.',
       bring: "Välinevuokraus löytyy jokaisesta keskuksesta ja järjestyy helpommin paikan päällä kuin retket. Ota lasit ja kasvosuoja, avotunturin tuuli tekee enemmän vahinkoa kuin lämpömittarin lukema antaa ymmärtää. Hiihtäjän kannattaa katsoa latutilanne ennen tunturin puolen valintaa, sillä kunnossapito vaihtelee kylien välillä.",
     },
     wellness: {

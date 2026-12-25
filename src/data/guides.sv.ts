@@ -44,15 +44,15 @@ const guides: Guides = {
       seasonWinter: "Vintern är tyst och mörk här, vilket passar både norrskenet och skälet till att de flesta kommer, den samiska kulturen. Siida, samiskt museum och naturum, fyller en hel dag inomhus, och besöken hos renskötare visar riktigt arbete i stället för en uppspelad show. Sjön fryser till och vildmarken runt byn töms.",
       seasonSummer: "Från juni öppnar sjön igen, båtturerna går förbi Ukonsaari, den heliga ön, och paddling under midnattssol drar ut en vanlig kväll till en hel natt. Ödemarkskyrkan i Pielpajärvi når du till fots genom gammal tallskog, och i slutet av juli mognar hjortronen på myrarna längs leden.",
       planTitle: 'Planera en resa till Enare',
-      planGetting: 'Ivalo flygplats ligger ungefär fyrtio minuters bilväg bort. Byn i sig är liten och går att gå runt i, men allt annat är utspritt längs sjön och huvudvägen norrut, så bil hjälper. Många kombinerar Enare med Saariselkä i stället för att göra det till sin enda bas.',
+      planGetting: 'Ivalo flygplats ligger ungefär 45 minuters bilväg bort. Byn i sig är liten och går att gå runt i, men allt annat är utspritt längs sjön och huvudvägen norrut, så bil hjälper. Många kombinerar Enare med Saariselkä i stället för att göra det till sin enda bas.',
       planStay: 'Avsätt minst en halvdag för Siida, inklusive den samiskspråkiga delen. Båtturerna på Enare träsk går bara från juni till september, så sommar och vinter är två olika resor här, inte varianter av samma. Det här är ett resmål för kultur, fotografering och tystnad, inte för skidortsservice.',
     },
     ruka: {
       seasonsTitle: 'Ruka säsong för säsong',
-      seasonWinter: 'Lagrad snö låter Ruka öppna redan i oktober och åka in i maj, Finlands längsta skidsäsong, på 41 nedfarter med 22 liftar. Byn ligger rakt ovanför backarna, så vägen från säng till lift är kort. Vid sidan av pisterna finns skotersafarier, hundspannsturer och isklättring på de frusna fallen i Korouoma.',
+      seasonWinter: 'Lagrad snö låter Ruka öppna redan i oktober och åka in i maj, på 41 nedfarter med 22 liftar. Byn ligger rakt ovanför backarna, så vägen från säng till lift är kort. Vid sidan av pisterna finns skotersafarier, hundspannsturer och isklättring på de frusna fallen i Korouoma.',
       seasonSummer: 'Sommaren vänder på hela resmålet. Björnskådning från gömslen pågår under de ljusa månaderna, Kitkajoki bär forsränningsturer från våren in på hösten, och 81 kilometer långa Karhunkierros genom Oulanka nationalpark är en av landets mest kända vandringar. Cykelparken tar hand om dem som vill ha utförsåkningen utan snö.',
       planTitle: 'Planera en resa till Ruka',
-      planGetting: 'Kuusamo flygplats ligger ungefär tjugofem minuter bort. Ruka ligger i Kuusamo, strax söder om Lapplands officiella gräns, med samma snö och samma nordliga vinter. Bil är värd besväret för Oulanka, Korouoma och björngömslena, som alla ligger utanför byn.',
+      planGetting: 'Kuusamo flygplats ligger ungefär trettio minuter bort. Ruka ligger i Kuusamo, strax söder om Lapplands officiella gräns, med samma snö och samma nordliga vinter. Bil är värd besväret för Oulanka, Korouoma och björngömslena, som alla ligger utanför byn.',
       planStay: 'Skidåkare kan bo vid backen och aldrig starta motorn; vandrare och naturskådare bör räkna med körsträckor. Björngömslena är fullbokade månader i förväg, så gör dem till sommarresans fasta punkt. Karhunkierros har en slinga på 12 kilometer för den som vill ha landskapet utan flerdagsversionen.',
     },
     posio: {
@@ -117,9 +117,9 @@ const guides: Guides = {
     'winter-sports': {
       coversTitle: 'Skidåkning och snösport i Lappland',
       covers: "Sex fjäll i den här guiden har liftar. Ounasvaara ovanför Rovaniemi, Levi, Ylläs, Ruka, Pyhä och Suomu. Tillsammans täcker de allt från en nybörjarbacke i staden till Finlands längsta nedfarter på Ylläs. Vid sidan av liftarna rymmer kategorin längdskidor, snöskovandring i gammelskog, fatbike och skridskor.",
-      whenToGo: 'Lagrad snö låter Ruka öppna i oktober och åka in i maj, landets längsta säsong. De flesta orter går från november eller december till april. Midvintern har stämningen men mycket korta dagar; mars och april kombinerar fullt snötäcke med riktigt dagsljus, och då är spårnätet som bäst.',
+      whenToGo: 'Lagrad snö låter Ruka öppna i oktober och åka in i maj. De flesta orter går från november eller december till april. Midvintern har stämningen men mycket korta dagar; mars och april kombinerar fullt snötäcke med riktigt dagsljus, och då är spårnätet som bäst.',
       chooseTitle: 'Att välja skidort',
-      choosing: 'Levi har kortast flygplatstransfer och mest afterski. Ylläs har de längsta nedfarterna och det största spårnätet med betydligt mindre liv och rörelse. Ruka har längst säsong och boende vid backen. Pyhä passar både familjer och puckelåkare, Ounasvaara en kväll efter en dag i Rovaniemi, och Suomu är det tysta alternativet.',
+      choosing: 'Levi har kortast flygplatstransfer och mest afterski. Ylläs har de längsta nedfarterna och det största spårnätet med betydligt mindre liv och rörelse. Ruka öppnar oftast redan i oktober och har boende vid backen. Pyhä passar både familjer och puckelåkare, Ounasvaara en kväll efter en dag i Rovaniemi, och Suomu är det tysta alternativet.',
       bring: "Uthyrning finns på varje ort och ordnas lättare på plats än turerna. Ta med goggles och ansiktsskydd, vinden på kalfjäll gör mer skada än termometern antyder. Längdåkare bör kolla spårrapporten innan de väljer sida av fjället, eftersom prepareringen skiljer sig mellan byarna.",
     },
     wellness: {

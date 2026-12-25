@@ -47,15 +47,15 @@ const guides: Guides = {
       seasonWinter: "Winter here is quiet and dark, which suits both aurora watching and the reason most people come. Sámi culture. Siida, the Sámi museum and nature centre, is an indoor day in its own right, and reindeer herding visits show working practice rather than a staged show. The lake freezes solid and the wilderness around the village empties out.",
       seasonSummer: "From June the lake reopens, boat trips run out past Ukonsaari, the sacred island, and kayaking under the midnight sun turns a normal evening into an all-night one. The Pielpajärvi wilderness church is reachable on foot through old pine forest, and late July brings cloudberries to the mires along the trail.",
       planTitle: 'Planning an Inari trip',
-      planGetting: 'Ivalo airport is about forty minutes away by road. The village itself is small and walkable, but everything else is spread along the lake and the main road north, so a car helps. Many visitors pair Inari with Saariselkä rather than treating it as a single base.',
+      planGetting: 'Ivalo airport is about forty-five minutes away by road. The village itself is small and walkable, but everything else is spread along the lake and the main road north, so a car helps. Many visitors pair Inari with Saariselkä rather than treating it as a single base.',
       planStay: 'Give Siida at least half a day, including the Sámi-language wing. Lake Inari boat trips run only from June to September, so summer and winter here are genuinely different trips rather than variations on one. This is a destination for culture, photography and quiet, not for resort services.',
     },
     ruka: {
       seasonsTitle: 'Ruka season by season',
-      seasonWinter: 'Stored snow lets Ruka open in October and stay open into May, the longest ski season in Finland, on 41 slopes served by 22 lifts. The village sits right on top of the slopes, so the walk from bed to lift is short. Away from the runs there are snowmobile safaris, husky trips and ice climbing on the frozen falls of Korouoma.',
+      seasonWinter: 'Stored snow lets Ruka open in October and stay open into May, on 41 slopes served by 22 lifts. The village sits right on top of the slopes, so the walk from bed to lift is short. Away from the runs there are snowmobile safaris, husky trips and ice climbing on the frozen falls of Korouoma.',
       seasonSummer: 'Summer flips the destination completely. Brown-bear watching from hides runs through the light months, the Kitka river carries rafting trips from spring into autumn, and the 81 km Karhunkierros trail through Oulanka National Park is one of the best-known hikes in the country. The bike park handles those who want the descent without the snow.',
       planTitle: 'Planning a Ruka trip',
-      planGetting: 'Kuusamo airport is about twenty-five minutes away. Ruka sits in Kuusamo just south of the official Lapland border, with the same snow and the same northern winter. A car is worth having for Oulanka, Korouoma and the bear hides, all of which are outside the village.',
+      planGetting: 'Kuusamo airport is about thirty minutes away. Ruka sits in Kuusamo just south of the official Lapland border, with the same snow and the same northern winter. A car is worth having for Oulanka, Korouoma and the bear hides, all of which are outside the village.',
       planStay: 'Skiers can stay slope-side and never start the engine; hikers and wildlife watchers should plan for driving. Bear-watching hides book out months ahead, so treat them as the fixed point of a summer trip. Karhunkierros has a 12 km loop for anyone who wants the scenery without the multi-day version.',
     },
     posio: {
@@ -120,9 +120,9 @@ const guides: Guides = {
     'winter-sports': {
       coversTitle: 'Skiing and snow sports in Lapland',
       covers: "Six fells in this guide run lifts. Ounasvaara above Rovaniemi, Levi, Ylläs, Ruka, Pyhä and Suomu. Between them they cover everything from a beginner slope in the city to the longest runs in Finland at Ylläs. Off the lifts the category takes in cross-country skiing, snowshoeing through old forest, fat biking and skating.",
-      whenToGo: 'Stored snow lets Ruka open in October and ski into May, the longest season in the country. Most resorts run from November or December to April. Midwinter has the atmosphere but very short days; March and April combine full snow cover with real daylight, which is why the cross-country network is at its best then.',
+      whenToGo: 'Stored snow lets Ruka open in October and ski into May. Most resorts run from November or December to April. Midwinter has the atmosphere but very short days; March and April combine full snow cover with real daylight, which is why the cross-country network is at its best then.',
       chooseTitle: 'Choosing a resort',
-      choosing: 'Levi has the shortest airport transfer and the most après-ski. Ylläs has the longest runs and the biggest cross-country network with far less noise. Ruka has the longest season and slope-side lodging. Pyhä suits families and mogul skiers alike, Ounasvaara suits an evening after a day in Rovaniemi, and Suomu is the quiet option.',
+      choosing: 'Levi has the shortest airport transfer and the most après-ski. Ylläs has the longest runs and the biggest cross-country network with far less noise. Ruka usually opens in October and has slope-side lodging. Pyhä suits families and mogul skiers alike, Ounasvaara suits an evening after a day in Rovaniemi, and Suomu is the quiet option.',
       bring: "Rental gear is available at every resort and is easier to arrange on arrival than tours are. Bring goggles and a face covering, wind on an open fell does more damage than the temperature reading suggests. Cross-country skiers should check the track report before choosing a side of the fell, as grooming varies between villages.",
     },
     wellness: {
