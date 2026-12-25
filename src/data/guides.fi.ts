@@ -66,11 +66,11 @@ const guides: Guides = {
     },
     tornio: {
       seasonsTitle: 'Tornio, Haaparanta ja Kemi kausi kerrallaan',
-      seasonWinter: 'Täällä talvi näkyy lumirakennuksissa ja meren jäällä. Kemin LumiLinnan alueen lumipuisto rakennetaan alusta joka talvi. Jäänmurtaja Sampo ajaa jäätyneelle Perämerelle, ja vähintään 140 cm pitkät matkustajat pääsevät kellumaan pelastuspuvussa jäälauttojen väliin. Kumpaakaan ei ole kesällä, joten tämä on ainoa Lapin kohde, jonka päänähtävyydet ovat tiukasti kausiluonteisia.',
+      seasonWinter: 'Talven kohokohta on jäänmurtaja. Sampo ajaa jäätyneelle Perämerelle ja päästää vähintään 140 cm pitkät matkustajat kelluntapukuihin jäälauttojen väliin. Lähtöselvitys on Kemin LumiLinnan alueella, jossa on ympäri vuoden auki oleva lumihalli ja talvella talvipuisto. Itse lumilinnaa ei enää rakenneta.',
       seasonSummer: 'Kesä kuuluu joelle. Tornionjoki on Euroopan suurin vapaana virtaava lohijoki, ja Kukkolankoskella perinteinen lippoaminen jatkuu joka kesä. Green Zone Golfin kentällä maa ja aikavyöhyke vaihtuvat kierroksen aikana neljästi. Pelaamaan pääsee vain sulan maan aikaan.',
       planTitle: 'Suunnittele matka Tornioon',
       planGetting: "Kemin lentoasemalta on Kemin keskustaan noin kymmenen minuuttia ja Tornioon noin kaksikymmentäviisi, joten molemmat kaupungit mahtuvat samaan matkaan. Tornio ja Haaparanta ovat yksi kaupunki kahdessa maassa. Raja kulkee keskellä kauppakatua, ja sen ylittää jalan.",
-      planStay: "Tähän Lapin kohteeseen on helpoin yhdistää ostospäivä. IKEA Haaparanta on aivan rajanylityksen vieressä, ja hintoja kannattaa vertailla molemmin puolin rajaa. Yksi tai kaksi yötä riittää talvella jäänmurtajaan ja LumiLinnaan, kesällä jokeen ja golfkierrokseen.",
+      planStay: "Yksi tai kaksi yötä riittää. Talvella ehdit jäänmurtajalle ja lumipuistoon. Kesällä ehdit joelle ja pelaamaan golfia. Haaparannan IKEA on aivan rajan vieressä.",
     },
     'pyha-luosto': {
       seasonsTitle: 'Pyhä-Luosto kausi kerrallaan',

@@ -23,7 +23,7 @@ import { ChoiceBar, ChoiceList } from '../components/CategoryChoice';
 import { CATEGORY_CHOICES } from '../data/categoryChoices';
 import { CHOICES, TOUR_CATEGORIES, countWord } from '../locales/categoryChoices';
 import { useLang, useLocalePath } from '../i18n/useLang';
-import { categoryTitle } from '../lib/pageTitles';
+import { categoryH1, categoryTitle } from '../lib/pageTitles';
 import { categoryMetaDescription } from '../lib/pageMeta';
 import { COPY } from '../locales/copy';
 import { localizeCategory } from '../locales/data';
@@ -184,7 +184,7 @@ export default function CategoryPage() {
         image={heroImg}
         alt={category.name}
         video={video}
-        title={tavuta(category.name, lang)}
+        title={tavuta(categoryH1(category.name, lang, category.slug), lang)}
         above={
           <Link to={to('/categories')} className="lv-tap mb-3 inline-flex items-center gap-1 text-sm text-snow/70 transition-colors hover:text-snow">
             <ArrowLeft className="h-4 w-4 text-vibe-pink" /> {c.allCategoriesNav}

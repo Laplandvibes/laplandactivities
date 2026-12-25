@@ -63,7 +63,7 @@ export interface VaraaCopy {
 
 export const VARAA: Record<Lang, VaraaCopy> = {
   en: {
-    metaTitle: 'Book: {title}',
+    metaTitle: 'Book {title}',
     eyebrow: 'Booking',
     sellerLabel: 'Seller and organiser',
     businessId: 'Business ID {id}',
@@ -109,7 +109,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     allTrips: "All tours",
   },
   fi: {
-    metaTitle: 'Varaa: {title}',
+    metaTitle: 'Varaa {title}',
     eyebrow: 'Varaus',
     sellerLabel: 'Myyjä ja järjestäjä',
     businessId: 'Y-tunnus {id}',
@@ -155,7 +155,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     allTrips: "Kaikki retket",
   },
   de: {
-    metaTitle: 'Buchen: {title}',
+    metaTitle: '{title} buchen',
     eyebrow: 'Buchung',
     sellerLabel: 'Verkäufer und Veranstalter',
     businessId: 'Unternehmens-ID {id}',
@@ -201,7 +201,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     allTrips: "Alle Touren",
   },
   ja: {
-    metaTitle: '予約：{title}',
+    metaTitle: '{title}の予約',
     eyebrow: '予約',
     sellerLabel: '販売・催行',
     businessId: '事業者番号 {id}',
@@ -247,7 +247,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     allTrips: "すべてのツアー",
   },
   es: {
-    metaTitle: 'Reservar: {title}',
+    metaTitle: 'Reservar {title}',
     eyebrow: 'Reserva',
     sellerLabel: 'Vendedor y organizador',
     businessId: 'N.º de empresa {id}',
@@ -293,7 +293,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     allTrips: "Todas las excursiones",
   },
   'pt-BR': {
-    metaTitle: 'Reservar: {title}',
+    metaTitle: 'Reservar {title}',
     eyebrow: 'Reserva',
     sellerLabel: 'Vendedor e organizador',
     businessId: 'Registro da empresa {id}',
@@ -339,7 +339,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     allTrips: "Todos os passeios",
   },
   'zh-CN': {
-    metaTitle: '预订：{title}',
+    metaTitle: '预订{title}',
     eyebrow: '预订',
     sellerLabel: '销售与组织方',
     businessId: '企业编号 {id}',
@@ -385,7 +385,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     allTrips: "全部行程",
   },
   ko: {
-    metaTitle: '예약: {title}',
+    metaTitle: '{title} 예약',
     eyebrow: '예약',
     sellerLabel: '판매·운영',
     businessId: '사업자 번호 {id}',
@@ -431,7 +431,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     allTrips: "모든 투어",
   },
   fr: {
-    metaTitle: 'Réserver : {title}',
+    metaTitle: 'Réserver {title}',
     eyebrow: 'Réservation',
     sellerLabel: 'Vendeur et organisateur',
     businessId: 'Numéro d’entreprise {id}',
@@ -523,7 +523,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     allTrips: "Tutte le escursioni",
   },
   nl: {
-    metaTitle: 'Boeken: {title}',
+    metaTitle: '{title} boeken',
     eyebrow: 'Boeking',
     sellerLabel: 'Verkoper en organisator',
     businessId: 'Ondernemingsnummer {id}',
@@ -569,7 +569,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     allTrips: "Alle excursies",
   },
   sv: {
-    metaTitle: 'Boka: {title}',
+    metaTitle: 'Boka {title}',
     eyebrow: 'Bokning',
     sellerLabel: 'Säljare och arrangör',
     businessId: 'FO-nummer {id}',

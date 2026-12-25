@@ -65,11 +65,11 @@ const guides: Guides = {
     },
     tornio: {
       seasonsTitle: 'Tornio, Haparanda und Kemi Saison für Saison',
-      seasonWinter: 'Der Winter deckt hier nicht nur zu, er baut auch. Der Schneepark des SnowCastle-Areals in Kemi wird jeden Winter neu errichtet, und der Eisbrecher Sampo fährt hinaus in den zugefrorenen Bottnischen Meerbusen und lässt seine Gäste ab einer Körpergröße von 140 cm im Überlebensanzug zwischen den Eisschollen treiben. Beides gibt es im Sommer nicht, damit ist dies das einzige Ziel Lapplands, dessen Hauptattraktionen streng saisonal sind.',
+      seasonWinter: 'Der Höhepunkt des Winters ist der Eisbrecher. Die Sampo fährt hinaus in den zugefrorenen Bottnischen Meerbusen und lässt Gäste ab einer Körpergröße von 140 cm im Überlebensanzug zwischen den Eisschollen treiben. Der Check-in ist auf dem SnowCastle-Gelände in Kemi. Dort gibt es eine ganzjährig geöffnete Halle mit echtem Schnee und Eis und im Winter einen Winterpark. Das Schneeschloss selbst wird nicht mehr gebaut.',
       seasonSummer: 'Der Sommer gehört dem Fluss. Der Tornionjoki ist der größte frei fließende Lachsfluss Europas, und an den Stromschnellen von Kukkolankoski wird jeden Sommer noch traditionell mit dem Kescher gefischt. Green Zone Golf schickt Sie über die Grenze hin und her, viermal Land- und Zeitzonenwechsel pro Runde, was nur bei schneefreiem Boden funktioniert.',
       planTitle: 'Eine Reise nach Tornio planen',
       planGetting: "Vom Flughafen Kemi sind es etwa zehn Minuten nach Kemi selbst, und Tornio liegt rund fünfundzwanzig Minuten entfernt, beide Städte lassen sich also in einer Reise verbinden. Tornio und Haparanda sind eine Stadt in zwei Ländern. Die Grenze verläuft mitten durch die Einkaufsstraße und wird zu Fuß überquert.",
-      planStay: 'Dies ist das lappländische Ziel, das sich am leichtesten mit einem Einkaufstag verbinden lässt. IKEA Haparanda liegt direkt am Übergang, und ein Preisvergleich auf beiden Seiten lohnt sich. Ein bis zwei Nächte genügen im Winter für Eisbrecher und SnowCastle, im Sommer für Fluss und Golfplatz.',
+      planStay: 'Ein bis zwei Nächte genügen. Im Winter haben Sie Zeit für den Eisbrecher und den Schneepark. Im Sommer können Sie an den Fluss fahren und Golf spielen. Das IKEA in Haparanda liegt direkt an der Grenze.',
     },
     'pyha-luosto': {
       seasonsTitle: 'Pyhä-Luosto Saison für Saison',

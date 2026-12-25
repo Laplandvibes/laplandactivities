@@ -1029,7 +1029,7 @@ export const activities: Activity[] = [
   },
   {
     id: 'tor-snowcastle',
-    title: 'LumiLinna SnowCastle Kemi',
+    title: 'SnowCastle Area, Kemi',
     operator: 'The Icebreaking Company',
     destination: 'Tornio',
     destinationSlug: 'tornio',
@@ -1039,9 +1039,9 @@ export const activities: Activity[] = [
     duration: '1-2 hours',
     difficulty: 'Easy',
     season: ['winter'],
-    description: 'Kemi\'s famous snow-castle tradition lives on as the SnowCastle Winter Park and the year-round SnowExperience365 indoor snow world, with ice sculptures and an ice restaurant. The full castle is no longer rebuilt each year.',
+    description: 'SnowExperience is an indoor hall of real snow and ice in the SnowCastle area, open all year, with ice sculptures, an ice slide, an ice bar and ice tables. The Gemstone Exhibition is in the same building. The snow castle itself has not been built for years, but a winter park opens there in winter.',
     groupSize: 'Unlimited',
-    highlights: ['Year-round indoors', 'Ice restaurant', 'Ice chapel'],
+    highlights: ['Open all year', 'Ice slide and ice bar', 'Gemstone Exhibition'],
   },
   {
     id: 'tor-green-zone',

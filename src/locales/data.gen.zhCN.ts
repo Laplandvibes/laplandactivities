@@ -861,12 +861,12 @@ const d: LangData = {
       "category": "探险"
     },
     "tor-snowcastle": {
-      "title": "凯米雪堡（SnowCastle）",
-      "description": "凯米著名的雪堡传统如今延续为 SnowCastle 冬季公园和全年开放的室内冰雪世界 SnowExperience365，设有冰雕和冰餐厅。完整的城堡已不再每年重建。",
+      "title": "凯米 SnowCastle 雪堡区",
+      "description": "SnowExperience 是 SnowCastle 雪堡区里用真雪真冰布置的室内展厅，全年开放，有冰雕、冰滑梯、冰吧和冰桌。宝石展在同一栋楼里。雪堡本身已经多年没有建造，但冬天这里有冬季公园。",
       "highlights": [
-        "全年室内开放",
-        "冰雪餐厅",
-        "冰雪教堂"
+        "全年开放",
+        "冰滑梯和冰吧",
+        "宝石展"
       ],
       "duration": "1-2 小时",
       "difficulty": "简单",

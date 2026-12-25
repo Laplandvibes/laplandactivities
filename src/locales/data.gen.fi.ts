@@ -921,12 +921,12 @@ const d: LangData = {
       "category": "Seikkailu"
     },
     "tor-snowcastle": {
-      "title": "Kemin LumiLinna",
-      "description": "Kemin kuuluisa lumilinnaperinne jatkuu LumiLinnan talvipuistona ja ympärivuotisena SnowExperience365-sisälumimaailmana, joissa on jääveistoksia ja jääravintola. Täyttä linnaa ei enää rakenneta vuosittain.",
+      "title": "Kemin LumiLinnan alue",
+      "description": "SnowExperience on LumiLinnan alueen lumihalli, joka on auki ympäri vuoden. Siellä on oikeaa lunta, jääveistoksia, jääliukumäki, jääbaari ja jääpöytiä. Jalokivinäyttely on samassa rakennuksessa. Itse lumilinnaa ei ole rakennettu vuosiin, mutta talvella alueella on talvipuisto.",
       "highlights": [
-        "Ympärivuotinen sisätila",
-        "Jääravintola",
-        "Jääkappeli"
+        "Auki ympäri vuoden",
+        "Jääliukumäki ja jääbaari",
+        "Jalokivinäyttely"
       ],
       "duration": "1–2 h",
       "difficulty": "Helppo",
