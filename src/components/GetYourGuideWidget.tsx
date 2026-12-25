@@ -54,62 +54,62 @@ const GYG_LOCALE: Record<Lang, string> = {
 const DEFAULTS: Record<Lang, { title: string; subtitle: string; pricesNote: string }> = {
   en: {
     title: 'Book Hand-Picked Tours',
-    subtitle: 'Free cancellation up to 24h on most tours · Instant confirmation',
+    subtitle: 'Free cancellation up to 24h on most tours. Instant confirmation.',
     pricesNote: 'Prices & availability change daily. Book ahead for peak season.',
   },
   fi: {
     title: 'Varaa käsin valittuja kierroksia',
-    subtitle: 'Useimmissa tuotteissa ilmainen peruutus 24 h asti · Vahvistus heti',
+    subtitle: 'Useimmissa tuotteissa ilmainen peruutus 24 h asti. Vahvistus heti.',
     pricesNote: 'Hinnat ja saatavuus muuttuvat päivittäin. Varaa ajoissa ennen sesonkihuippua.',
   },
   de: {
     title: 'Handverlesene Touren buchen',
-    subtitle: 'Bei den meisten Touren bis zu 24h kostenlose Stornierung · Sofortige Bestätigung',
+    subtitle: 'Bei den meisten Touren bis zu 24h kostenlose Stornierung. Sofortige Bestätigung.',
     pricesNote: 'Preise & Verfügbarkeit ändern sich täglich. Buchen Sie früh für die Hauptsaison.',
   },
   ja: {
     title: '厳選ツアーを予約',
-    subtitle: 'ほとんどのツアーで24時間前まで無料キャンセル · 即時確定',
+    subtitle: 'ほとんどのツアーで24時間前まで無料キャンセル。即時確定。',
     pricesNote: '料金と空き状況は毎日変動します。ピークシーズンはお早めにご予約ください。',
   },
   es: {
     title: 'Reserve tours seleccionados',
-    subtitle: 'En la mayoría de tours, cancelación gratuita hasta 24 h · Confirmación inmediata',
+    subtitle: 'En la mayoría de tours, cancelación gratuita hasta 24 h. Confirmación inmediata.',
     pricesNote: 'Precios y disponibilidad cambian a diario. Reserve con antelación en temporada alta.',
   },
   'pt-BR': {
     title: 'Reserve tours selecionados',
-    subtitle: 'Cancelamento grátis até 24h na maioria dos tours · Confirmação imediata',
+    subtitle: 'Cancelamento grátis até 24h na maioria dos tours. Confirmação imediata.',
     pricesNote: 'Preços e disponibilidade mudam diariamente. Reserve antes na alta temporada.',
   },
   'zh-CN': {
     title: '预订精选行程',
-    subtitle: '大多数行程在24小时前可免费取消 · 即时确认',
+    subtitle: '大多数行程在24小时前可免费取消。即时确认。',
     pricesNote: '价格与可订情况每日变化。旺季请提前预订。',
   },
   ko: {
     title: '엄선한 투어 예약',
-    subtitle: '대부분의 투어는 24시간 전까지 무료 취소 · 즉시 확정',
+    subtitle: '대부분의 투어는 24시간 전까지 무료 취소. 즉시 확정.',
     pricesNote: '가격과 가능 여부는 매일 변동됩니다. 성수기에는 미리 예약하세요.',
   },
   fr: {
     title: 'Réservez des tours sélectionnés',
-    subtitle: "Annulation gratuite jusqu'à 24 h sur la plupart des tours · Confirmation immédiate",
+    subtitle: "Annulation gratuite jusqu'à 24 h sur la plupart des tours. Confirmation immédiate.",
     pricesNote: "Prix et disponibilité changent chaque jour. Réservez à l'avance pour la haute saison.",
   },
   it: {
     title: 'Prenoti tour selezionati',
-    subtitle: 'Cancellazione gratuita fino a 24 h sulla maggior parte dei tour · Conferma immediata',
+    subtitle: 'Cancellazione gratuita fino a 24 h sulla maggior parte dei tour. Conferma immediata.',
     pricesNote: "Prezzi e disponibilità cambiano ogni giorno. Prenoti in anticipo per l'alta stagione.",
   },
   nl: {
     title: 'Boek zorgvuldig gekozen tours',
-    subtitle: 'Gratis annulering tot 24 u op de meeste tours · Directe bevestiging',
+    subtitle: 'Gratis annulering tot 24 u op de meeste tours. Directe bevestiging.',
     pricesNote: 'Prijzen en beschikbaarheid wijzigen dagelijks. Boek vooraf voor het hoogseizoen.',
   },
   sv: {
     title: 'Boka handplockade turer',
-    subtitle: 'Gratis avbokning upp till 24 timmar på de flesta turer · Bekräftelse direkt',
+    subtitle: 'Gratis avbokning upp till 24 timmar på de flesta turer. Bekräftelse direkt.',
     pricesNote: 'Priser och tillgänglighet ändras dagligen. Boka i god tid inför högsäsong.',
   },
 };

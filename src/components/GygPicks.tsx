@@ -143,18 +143,18 @@ const COPY = {
     "sv": "Bokningsbart i dag"
   },
   "ledeProduct": {
-    "en": "Hand-picked winter activities, bookable online through GetYourGuide.",
-    "fi": "Poimitut talviaktiviteetit, varattavissa verkossa GetYourGuiden kautta.",
-    "de": "Ausgewählte Winteraktivitäten, online über GetYourGuide buchbar.",
-    "ja": "厳選した冬のアクティビティ。GetYourGuide でオンライン予約できます。",
-    "es": "Actividades de invierno seleccionadas, reservables en línea con GetYourGuide.",
-    "pt-BR": "Atividades de inverno selecionadas, reserváveis online via GetYourGuide.",
-    "zh-CN": "精选冬季活动，可通过 GetYourGuide 在线预订。",
-    "ko": "엄선한 겨울 액티비티, GetYourGuide에서 온라인 예약.",
-    "fr": "Une sélection d'activités hivernales, réservables en ligne via GetYourGuide.",
-    "it": "Attività invernali selezionate, prenotabili online tramite GetYourGuide.",
-    "nl": "Geselecteerde winteractiviteiten, online te boeken via GetYourGuide.",
-    "sv": "Utvalda vinteraktiviteter, bokas online via GetYourGuide."
+    "en": "Winter trips you can book online through GetYourGuide.",
+    "fi": "Talven retkiä, jotka voit varata verkossa GetYourGuiden kautta.",
+    "de": "Wintertouren, die Sie online über GetYourGuide buchen können.",
+    "ja": "GetYourGuideでオンライン予約できる冬のツアーです。",
+    "es": "Excursiones de invierno que puede reservar en línea con GetYourGuide.",
+    "pt-BR": "Passeios de inverno que você pode reservar online pelo GetYourGuide.",
+    "zh-CN": "可通过 GetYourGuide 在线预订的冬季行程。",
+    "ko": "GetYourGuide에서 온라인으로 예약할 수 있는 겨울 투어입니다.",
+    "fr": "Des excursions d'hiver à réserver en ligne via GetYourGuide.",
+    "it": "Escursioni invernali prenotabili online tramite GetYourGuide.",
+    "nl": "Wintertours die u online via GetYourGuide kunt boeken.",
+    "sv": "Vinterturer som du kan boka online via GetYourGuide."
   },
   "headingCategory": {
     "en": "Browse and book on GetYourGuide",
