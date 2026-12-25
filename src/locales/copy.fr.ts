@@ -402,9 +402,9 @@ const fr: SectionCopy = {
   },
   destinationsIndex: {
     metaTitle: 'Destinations Laponie & Kuusamo',
-    metaDescription: 'Dix destinations en Laponie et à Kuusamo : Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio et Tornio.',
+    metaDescription: 'Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio et Tornio. Dix destinations en Laponie et à Kuusamo.',
     kicker: 'Où aller', h1: 'Destinations',
-    lead: 'Dix destinations en Laponie et dans la voisine Kuusamo, chacune avec son caractère et ses propres excursions.',
+    lead: 'Dix destinations en Laponie et à Kuusamo, juste à côté, chacune avec son caractère et ses propres excursions.',
     activitiesLabel: 'activités', explore: 'Découvrir',
     gygTitle: 'Excursions à réserver dans toute la Laponie', gygEyebrow: 'Toutes destinations',
   },

@@ -46,7 +46,7 @@ const d: LangData = {
       "name": "Rovaniemi",
       "tagline": "De officiële thuisstad van de Kerstman",
       "description": "Hoofdstad van Lapland en toegangspoort tot arctische avonturen. Hier vindt u het Kerstmandorp, uitstekende verbindingen en een groot aanbod aan winter- en zomeractiviteiten.",
-      "access": "Directe vluchten vanuit Helsinki (1 uur 15)",
+      "access": "Directe vluchten vanuit Helsinki (1 uur 20 min)",
       "bestFor": "Eerste bezoekers en gezinnen",
       "why": "In Rovaniemi zit de infrastructuur van Lapland: een internationale luchthaven, het eindpunt van de nachttrein en de grootste keuze aan tours van de regio. Naast het Kerstmandorp vindt u het Arktikum-museum aan de rivier, de pistes van Ounasvaara boven de stad en tientallen husky-, rendier- en noorderlichtaanbieders binnen 20 minuten rijden. Ideaal voor eerste bezoekers en gezinnen. De poolcirkellijn oversteken is gratis, het certificaat niet: dat koopt u bij de toeristeninformatie op de poolcirkel, in de poolcirkeltoren of in de winkel van het Kersthuis, niet bij het postkantoor."
     },
@@ -88,7 +88,7 @@ const d: LangData = {
       "description": "Hier vindt u het legendarische Karhunkierros-berenpad, het Nationaal Park Oulanka en een van de beste skigebieden van Finland. Beroemd om berenobservatie, raften en een skiseizoen dat meestal van oktober tot in mei loopt. Ruka ligt in Kuusamo, net ten zuiden van Lapland, met dezelfde sneeuw en dezelfde noordelijke winter.",
       "access": "Vlieg naar Kuusamo (30 min met de auto)",
       "bestFor": "Wandelaars, skiërs en natuurliefhebbers",
-      "why": "Ruka is een compact skidorp met 41 pistes en 22 liften midden in de natuur van Kuusamo: nationaal park Oulanka, de 81 km lange Karhunkierros en stroomversnellingen waar van lente tot herfst wordt geraft. Dankzij opgeslagen sneeuw opent het gebied meestal in oktober en wordt er tot in mei geskied. In de zomer nemen de kijkhutten voor bruine beren en het bekroonde bikepark de plaats in."
+      "why": "Ruka is een compact skidorp met 41 pistes en 22 liften midden in de natuur van Kuusamo. Vlakbij liggen nationaal park Oulanka, de 81 km lange Karhunkierros en stroomversnellingen waar van lente tot herfst wordt geraft. Dankzij opgeslagen sneeuw opent het gebied meestal in oktober en wordt er tot in mei geskied. In de zomer zijn de kijkhutten voor bruine beren en het bekroonde bikepark aan de beurt."
     },
     "posio": {
       "name": "Posio",
@@ -719,10 +719,10 @@ const d: LangData = {
     },
     "ruk-ski-resort": {
       "title": "Ruka skigebied",
-      "description": "41 pistes, het langste skiseizoen van Finland (oktober tot mei) en wereldbeker-niveau langlaufloipes. Avondskiën beschikbaar.",
+      "description": "41 pistes en 22 liften. Het seizoen loopt meestal van oktober tot in mei en de langlaufloipes zijn van wereldbekerniveau. Avondskiën is mogelijk.",
       "highlights": [
         "41 pistes",
-        "Langste seizoen",
+        "Oktober tot in mei",
         "Avondskiën"
       ],
       "duration": "Dagkaart",

@@ -46,7 +46,7 @@ const d: LangData = {
       "name": "Rovaniemi",
       "tagline": "A cidade oficial do Papai Noel",
       "description": "A capital da Lapônia e porta de entrada para as aventuras árticas. Abriga a Vila do Papai Noel, ótimas conexões de transporte e uma vasta gama de atividades de inverno e verão.",
-      "access": "Voos diretos de Helsinque (1h15)",
+      "access": "Voos diretos de Helsinque (1h20)",
       "bestFor": "Primeiras viagens e famílias",
       "why": "Rovaniemi concentra a infraestrutura da Lapônia: aeroporto internacional, terminal do trem noturno e a maior oferta de passeios da região. Além da Vila do Papai Noel, há o museu Arktikum à beira do rio, as pistas de Ounasvaara logo acima da cidade e dezenas de operadoras de huskies, renas e auroras num raio de 20 minutos. Ideal para quem visita pela primeira vez e famílias. Cruzar a linha do Círculo Polar é grátis, mas o certificado é uma lembrança paga, vendida no posto de informações turísticas do Círculo Polar, na torre do Círculo Polar ou na loja da Casa do Natal, e não no correio."
     },
@@ -85,10 +85,10 @@ const d: LangData = {
     "ruka": {
       "name": "Ruka e Kuusamo",
       "tagline": "Temporada geralmente de outubro a maio",
-      "description": "Abriga a lendária trilha do urso Karhunkierros, do Parque Nacional de Oulanka e de uma das melhores estações de esqui da Finlândia. Famosa pela observação de ursos, pelo rafting e por uma temporada de esqui que costuma ir de outubro a maio. Ruka fica em Kuusamo, logo ao sul da Lapônia, com a mesma neve e o mesmo inverno nórdico.",
+      "description": "Abriga a lendária trilha do urso Karhunkierros, o Parque Nacional de Oulanka e uma das melhores estações de esqui da Finlândia. É famosa pela observação de ursos, pelo rafting e por uma temporada de esqui que costuma ir de outubro a maio. Ruka fica em Kuusamo, logo ao sul da Lapônia, com a mesma neve e o mesmo inverno nórdico.",
       "access": "Voo para Kuusamo (30 min de carro)",
       "bestFor": "Caminhantes, esquiadores e amantes da fauna",
-      "why": "Ruka é uma vila-estação compacta, com 41 pistas e 22 teleféricos no coração do território outdoor de Kuusamo: o parque nacional de Oulanka, os 81 km da trilha Karhunkierros e corredeiras com rafting da primavera ao outono. A neve armazenada costuma abrir a temporada em outubro, e se esquia até maio. No verão entram em cena os abrigos de observação de ursos-pardos e o premiado bike park."
+      "why": "Ruka é uma vila-estação compacta, com 41 pistas e 22 teleféricos no coração do território outdoor de Kuusamo. Perto dela ficam o parque nacional de Oulanka, os 81 km da trilha Karhunkierros e corredeiras com rafting da primavera ao outono. Graças à neve armazenada, a temporada costuma começar em outubro, e se esquia até maio. No verão entram em cena os abrigos de observação de ursos-pardos e o premiado bike park."
     },
     "posio": {
       "name": "Posio",
@@ -719,10 +719,10 @@ const d: LangData = {
     },
     "ruk-ski-resort": {
       "title": "Estação de esqui de Ruka",
-      "description": "41 pistas, a temporada de esqui mais longa da Finlândia (outubro-maio) e trilhas de cross-country de nível mundial. Esqui noturno disponível.",
+      "description": "41 pistas e 22 teleféricos. A temporada costuma ir de outubro a maio, e as trilhas de esqui cross-country têm nível de Copa do Mundo. Há esqui noturno.",
       "highlights": [
         "41 pistas",
-        "Temporada mais longa",
+        "De outubro a maio",
         "Esqui noturno"
       ],
       "duration": "Diário",

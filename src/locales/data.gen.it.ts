@@ -46,7 +46,7 @@ const d: LangData = {
       "name": "Rovaniemi",
       "tagline": "La città ufficiale di Babbo Natale",
       "description": "La capitale della Lapponia e porta d'accesso alle avventure artiche. Ospita il Villaggio di Babbo Natale, ottimi collegamenti di trasporto e una vasta scelta di attività invernali ed estive.",
-      "access": "Voli diretti da Helsinki (1 h 15)",
+      "access": "Voli diretti da Helsinki (1 h 20 min)",
       "bestFor": "Primi viaggi e famiglie",
       "why": "A Rovaniemi c’è l’infrastruttura della Lapponia: aeroporto internazionale, capolinea del treno notturno e la più ampia scelta di tour della regione. Oltre al Villaggio di Babbo Natale trova il museo Arktikum sul fiume, le piste dell’Ounasvaara sopra la città e decine di operatori di husky, renne e aurore entro 20 minuti. Ideale per chi arriva per la prima volta e per le famiglie. Attraversare la linea del Circolo Polare è gratis, mentre il certificato è un souvenir a pagamento: si compra all’ufficio turistico del Circolo Polare, alla torre del Circolo Polare o al negozio della Casa del Natale, non all’ufficio postale."
     },
@@ -88,7 +88,7 @@ const d: LangData = {
       "description": "Sede del leggendario sentiero dell'orso Karhunkierros, del Parco nazionale di Oulanka e di una delle migliori stazioni sciistiche della Finlandia. Famosa per l'osservazione degli orsi, il rafting e una stagione sciistica che di solito va da ottobre a maggio. Ruka si trova a Kuusamo, appena a sud della Lapponia, con la stessa neve e lo stesso inverno nordico.",
       "access": "Volo a Kuusamo (30 min in auto)",
       "bestFor": "Escursionisti, sciatori e amanti della fauna",
-      "why": "Ruka è un paese-stazione compatto con 41 piste e 22 impianti nel cuore del territorio outdoor di Kuusamo: il parco nazionale di Oulanka, gli 81 km del sentiero Karhunkierros e rapide dove si fa rafting da primavera ad autunno. La neve conservata apre di solito la stagione a ottobre e si scia fino a maggio. D’estate tocca ai capanni per osservare gli orsi bruni e al premiato bike park."
+      "why": "Ruka è un paese-stazione compatto con 41 piste e 22 impianti nel cuore del territorio outdoor di Kuusamo. Vicino ci sono il parco nazionale di Oulanka, gli 81 km del sentiero Karhunkierros e rapide dove si fa rafting da primavera ad autunno. Grazie alla neve conservata la stagione comincia di solito a ottobre e si scia fino a maggio. D’estate tocca ai capanni per osservare gli orsi bruni e al premiato bike park."
     },
     "posio": {
       "name": "Posio",
@@ -719,10 +719,10 @@ const d: LangData = {
     },
     "ruk-ski-resort": {
       "title": "Stazione sciistica di Ruka",
-      "description": "41 piste, la stagione sciistica più lunga della Finlandia (ottobre-maggio) e percorsi di fondo a livello coppa del mondo. Sci notturno disponibile.",
+      "description": "41 piste e 22 impianti. La stagione va di solito da ottobre a maggio, e i percorsi di fondo sono a livello di Coppa del Mondo. Si scia anche di sera.",
       "highlights": [
         "41 piste",
-        "Stagione più lunga",
+        "Da ottobre a maggio",
         "Sci notturno"
       ],
       "duration": "Giornaliero",

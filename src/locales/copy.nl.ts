@@ -402,7 +402,7 @@ const nl: SectionCopy = {
   },
   destinationsIndex: {
     metaTitle: 'Bestemmingen in Lapland & Kuusamo',
-    metaDescription: 'Tien bestemmingen in Lapland en Kuusamo: Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio en Tornio.',
+    metaDescription: 'Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio en Tornio. Tien bestemmingen in Lapland en Kuusamo.',
     kicker: 'Waarheen', h1: 'Bestemmingen',
     lead: 'Tien bestemmingen in Lapland en het naburige Kuusamo, elk met een eigen karakter en eigen tours.',
     activitiesLabel: 'activiteiten', explore: 'Ontdek',

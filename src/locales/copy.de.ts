@@ -448,7 +448,7 @@ const de: SectionCopy = {
   },
   destinationsIndex: {
     metaTitle: 'Reiseziele in Lappland & Kuusamo',
-    metaDescription: 'Zehn Reiseziele in Lappland und Kuusamo: Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio und Tornio.',
+    metaDescription: 'Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio und Tornio. Zehn Reiseziele in Lappland und Kuusamo.',
     kicker: 'Wohin reisen',
     h1: 'Reiseziele',
     lead: 'Zehn Reiseziele in Lappland und im benachbarten Kuusamo, jedes mit eigenem Charakter und eigenen Touren.',

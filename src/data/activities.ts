@@ -840,9 +840,9 @@ export const activities: Activity[] = [
     duration: 'Day pass',
     difficulty: 'Moderate',
     season: ['winter', 'spring'],
-    description: '41 slopes, 22 lifts, Finland\'s longest ski season (October to May), and world cup-level cross-country trails. Night skiing available.',
+    description: '41 slopes and 22 lifts. The season usually runs from October to May, and the cross-country trails are of World Cup standard. Night skiing available.',
     groupSize: 'Unlimited',
-    highlights: ['41 slopes', 'Longest season', 'Night skiing'],
+    highlights: ['41 slopes', 'Season October–May', 'Night skiing'],
   },
   {
     id: 'ruk-karhunkierros',

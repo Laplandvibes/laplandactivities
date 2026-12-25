@@ -46,7 +46,7 @@ const d: LangData = {
       "name": "Rovaniemi",
       "tagline": "La ville officielle du Père Noël",
       "description": "Capitale de la Laponie et porte d'entrée des aventures arctiques. On y trouve le Village du Père Noël, d’excellentes liaisons de transport et un vaste choix d'activités d'hiver comme d'été.",
-      "access": "Vol direct depuis Helsinki (1 h 15)",
+      "access": "Vol direct depuis Helsinki (1 h 20)",
       "bestFor": "Premiers voyages et familles",
       "why": "Rovaniemi concentre l’infrastructure de la Laponie : aéroport international, terminus du train de nuit et le plus grand choix d’excursions de la région. Au-delà du village du Père Noël, on y trouve le musée Arktikum au bord du fleuve, les pistes d’Ounasvaara juste au-dessus de la ville et des dizaines d’opérateurs de huskies, de rennes et d’aurores à 20 minutes. Idéal pour un premier séjour et les familles. Franchir la ligne du cercle polaire est gratuit, mais le certificat est un souvenir payant, vendu à l’office de tourisme du cercle polaire, à la tour du cercle polaire ou à la boutique de la Maison de Noël, et non à la poste."
     },
@@ -88,7 +88,7 @@ const d: LangData = {
       "description": "Le sentier mythique du Karhunkierros, le parc national d'Oulanka et l'une des meilleures stations de ski de Finlande. Connue pour l'observation des ours, le rafting et une saison de ski qui dure en général d’octobre à mai. Ruka se trouve à Kuusamo, juste au sud de la Laponie, avec la même neige et le même hiver nordique.",
       "access": "Vol vers Kuusamo (30 min en voiture)",
       "bestFor": "Randonneurs, skieurs et passionnés de faune",
-      "why": "Ruka est un village-station compact, 41 pistes et 22 remontées, au cœur du terrain de jeu de Kuusamo : parc national d’Oulanka, sentier Karhunkierros de 81 km et rapides où l’on pratique le rafting du printemps à l’automne. Grâce à la neige stockée, la station ouvre en général en octobre et reste skiable jusqu’en mai. L’été, place aux affûts d’observation des ours bruns et au bike park primé."
+      "why": "Ruka est un village-station compact, 41 pistes et 22 remontées, au cœur du terrain de jeu de Kuusamo. Tout près se trouvent le parc national d’Oulanka, le sentier Karhunkierros de 81 km et des rapides où l’on pratique le rafting du printemps à l’automne. Grâce à la neige stockée, la station ouvre en général en octobre et reste skiable jusqu’en mai. L’été, place aux affûts d’observation des ours bruns et au bike park primé."
     },
     "posio": {
       "name": "Posio",
@@ -719,10 +719,10 @@ const d: LangData = {
     },
     "ruk-ski-resort": {
       "title": "Station de ski de Ruka",
-      "description": "41 pistes, la plus longue saison de ski de Finlande (octobre à mai) et des pistes de fond de niveau Coupe du monde. Ski nocturne disponible.",
+      "description": "41 pistes et 22 remontées. La saison va en général d’octobre à mai, et les pistes de fond sont de niveau Coupe du monde. Ski nocturne possible.",
       "highlights": [
         "41 pistes",
-        "Saison la plus longue",
+        "D’octobre à mai",
         "Ski nocturne"
       ],
       "duration": "Pass journée",

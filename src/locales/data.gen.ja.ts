@@ -46,7 +46,7 @@ const d: LangData = {
       "name": "ロヴァニエミ",
       "tagline": "サンタクロース公式の街",
       "description": "ラップランド地方の中心都市であり、北極圏アドベンチャーの玄関口。サンタクロース村があり、交通アクセスに優れ、冬も夏も豊富なアクティビティが楽しめます。",
-      "access": "ヘルシンキから直行便（1時間15分）",
+      "access": "ヘルシンキから直行便（1時間20分）",
       "bestFor": "初めての旅行や家族連れ",
       "why": "ロヴァニエミにはラップランドのインフラが集まっています。国際空港、夜行列車の終着駅、そして地域最大のツアー選択肢。サンタクロース村のほかにも、川沿いのアルクティクム博物館、街のすぐ上に広がるオウナスヴァーラのゲレンデ、車で20分圏内に数十のハスキー・トナカイ・オーロラのオペレーターがあります。初めての旅行者や家族連れに最適。北極圏をまたぐのは無料ですが、通過証明書は有料の記念品で、北極圏観光案内所、北極圏タワー、クリスマスハウスの売店で購入します（郵便局では扱っていません）。"
     },
@@ -54,7 +54,7 @@ const d: LangData = {
       "name": "レヴィ",
       "tagline": "コース44本とゴンドラ2基",
       "description": "44本のコースと230kmのクロスカントリーコースがあるスキーリゾート。フッル・ポロの活気あるアフタースキーと、一年を通じたアウトドアアクティビティ。",
-      "access": "Kittiläへ空路（車で15分）",
+      "access": "キッティラへ空路（車で15分）",
       "bestFor": "スキーヤーやアクティブな旅行者",
       "why": "レヴィは44本のコースと、ゴンドラ2基を含む26基のリフトを、レヴィトゥントゥリの麓、徒歩で回れるひとつの村にまとめています。毎年11月には、アルペンW杯のスラローム開幕戦がここで行われ、リフトが止まると人々はフッル・ポロのアフタースキーへ。ゲレンデから徒歩圏にレストランとナイトライフが欲しいスキーヤーやグループ向き。夏はゴンドラがレヴィ・バイクパークを運びます。"
     },
@@ -62,7 +62,7 @@ const d: LangData = {
       "name": "ユッラス",
       "tagline": "2つの村、1つの山、1つの国立公園",
       "description": "ユッラス・フェルの両側に位置する2つのスキーリゾートが、最長3kmというフィンランド屈指の滑走を提供します。Pallas-Yllästunturi国立公園とともに、より静かで本物のラップランド体験を。",
-      "access": "Kittiläへ空路（車で35分）",
+      "access": "キッティラへ空路（車で35分）",
       "bestFor": "自然愛好家や本格派スキーヤー",
       "why": "ユッラスは大きなひとつの山の両側にある2つの静かな村、アカスロンポロとユッラスヤルヴィ。合わせて63本のコースと、3kmを超えるフィンランド最長の滑走が待っています。周囲には約300kmの整備されたクロスカントリーコースがパッラス・ユッラストゥントゥリ国立公園まで延びています。暗いオーロラの空、国立公園の静けさ、長いスキーの日々を求めるならレヴィよりこちら。"
     },
@@ -70,7 +70,7 @@ const d: LangData = {
       "name": "サーリセルカ",
       "tagline": "ウルホ・ケッコネン国立公園の玄関口",
       "description": "フィンランド最北のスキーリゾートで、ヨーロッパ最大級の原生自然に隣接しています。オーロラ観察、砂金採り、そして伝説的なキーロパーのスモークサウナで知られています。",
-      "access": "Ivaloへ空路（車で30分）",
+      "access": "イヴァロへ空路（車で30分）",
       "bestFor": "原生自然を求める人やオーロラハンター",
       "why": "サーリセルカはウルホ・ケッコネン国立公園の縁にあり、標識の整った登山道と無料の荒野小屋が村からそのまま延びています。これほど北ならオーロラは9月から4月まで期待でき、さらに南では味わえない体験もあります。見つけた金は全部自分のものになるタンカヴァーラの砂金採り、そして雪へ飛び込むキーロパーのスモークサウナ。サービスより荒野を優先する旅行者に最適です。"
     },
@@ -78,15 +78,15 @@ const d: LangData = {
       "name": "イナリ",
       "tagline": "サーミ博物館シーダとイナリ湖",
       "description": "3,000を超える島々を抱えるイナリ湖のほとりにあり、フィンランドのサーミの人々の文化的中心地です。Siida博物館と手つかずの自然があります。",
-      "access": "Ivaloへ空路（車で45分）",
+      "access": "イヴァロへ空路（車で45分）",
       "bestFor": "文化を探求する人や写真愛好家",
       "why": "イナリはフィンランドのサーミ議会の所在地で、生きたサーミ文化に出会える最良の場所。まずシーダ博物館へ、夏はイナリ湖をクルーズして聖なる島ウコンサーリのそばを通ります。村は小さく、周囲の荒野は広大。ピエルパヤルヴィの荒野教会へは古い松林を歩いて向かいます。文化と写真と静けさを求める旅人に応えてくれる場所です。"
     },
     "ruka": {
       "name": "ルカ・クーサモ",
       "tagline": "シーズンは例年10月から5月まで",
-      "description": "伝説的なクマの道カルフンキエッロス、オウランカ国立公園、そしてフィンランド屈指のスキーリゾートの拠点。クマ観察、ラフティング、そして例年10月から5月まで続くスキーシーズンで知られています。Rukaはラップランドのすぐ南のKuusamoに位置し、同じ雪と同じ北国の冬が楽しめます。",
-      "access": "Kuusamoへ空路（車で30分）",
+      "description": "伝説的なクマの道カルフンキエッロス、オウランカ国立公園、そしてフィンランド屈指のスキーリゾートの拠点。クマ観察、ラフティング、そして例年10月から5月まで続くスキーシーズンで知られています。ルカはラップランドのすぐ南のクーサモにあり、同じ雪と同じ北国の冬が楽しめます。",
+      "access": "クーサモへ空路（車で30分）",
       "bestFor": "ハイカー、スキーヤー、野生動物ファン",
       "why": "ルカは41本のコースと22基のリフトを持つコンパクトなスキー村で、クーサモのアウトドア天国の真ん中にあります。オウランカ国立公園、81kmのカルフンキエッロストレイル、春から秋までラフティングができる急流。貯蔵した雪のおかげで、例年10月に開き、5月まで滑れます。夏はヒグマ観察の隠れ小屋と受賞歴のあるバイクパークが主役になります。"
     },
@@ -94,7 +94,7 @@ const d: LangData = {
       "name": "ポシオ",
       "tagline": "リーシトゥントゥリとコロウオマの氷瀑",
       "description": "リーシトゥントゥリ国立公園の壮観な樹氷と、コロウオマ渓谷の氷瀑で有名です。人里離れた、純粋な原生自然。",
-      "access": "Rovaniemiから車で2時間、またはRukaから1時間",
+      "access": "ロヴァニエミから車で2時間、またはルカから1時間",
       "bestFor": "知られざる場所を探検する人",
       "why": "ポシオの切り札は自然そのもの。真冬の霜が彫刻のように曲げるリーシトゥントゥリの樹氷（フィンランド語で tykky）と、渓谷の壁に最大40mも垂れ下がるコロウオマの氷瀑です。世界最北の陶器工場ペンティックのギャラリーとアウトレットを加えれば、観光ルートから遠く離れた一日が完成します。車が必要で、ルカやロヴァニエミの旅と組み合わせるのが自然です。"
     },
@@ -102,7 +102,7 @@ const d: LangData = {
       "name": "トルニオ・ハパランダ・ケミ",
       "tagline": "北極圏の国境アドベンチャー",
       "description": "フィンランドとスウェーデンの国境の街で、唯一無二の北極圏体験への入口。伝説的な砕氷船Sampoでのクルーズ、SnowCastleウィンターパーク、そしてヨーロッパ最大の自然のまま流れるサーモンの川があります。",
-      "access": "Kemiへ空路（車で10〜25分）",
+      "access": "ケミへ空路（車で10〜25分）",
       "bestFor": "特別な体験や家族での楽しみ",
       "why": "トルニオとハパランダは2つの国にまたがるひとつの街。ショッピング街の真ん中で歩いて国境を越えられ、IKEAハパランダは国境のすぐ横、ゴルフのラウンドでは国と時間帯が4回変わります。25分先のケミには砕氷船サンポのクルーズと、スノーキャッスル・エリアの冬のスノーパークが。ヨーロッパ最大の自由に流れるサーモン河川トルニオンヨキでは、ククコランコスキの急流で伝統の網すくい漁が今も夏ごとに続いています。"
     },
@@ -197,8 +197,8 @@ const d: LangData = {
         "焚き火休憩",
         "防寒着の貸与"
       ],
-      "duration": "3 h",
-      "difficulty": "Moderato",
+      "duration": "3時間",
+      "difficulty": "中級",
       "category": "オーロラ"
     },
     "rov-santa-village": {
@@ -209,8 +209,8 @@ const d: LangData = {
         "北極線越え",
         "サンタの郵便局"
       ],
-      "duration": "2-4 h",
-      "difficulty": "Facile",
+      "duration": "2〜4時間",
+      "difficulty": "初級",
       "category": "文化と伝統"
     },
     "rov-husky-safari": {
@@ -221,8 +221,8 @@ const d: LangData = {
         "子犬とのふれあい",
         "ホットチョコレートとおやつ"
       ],
-      "duration": "4 h",
-      "difficulty": "Facile",
+      "duration": "4時間",
+      "difficulty": "初級",
       "category": "動物とのふれあい"
     },
     "rov-reindeer-farm": {
@@ -233,8 +233,8 @@ const d: LangData = {
         "2kmのそり乗り",
         "トナカイへの餌やり"
       ],
-      "duration": "2 h",
-      "difficulty": "Facile",
+      "duration": "2時間",
+      "difficulty": "初級",
       "category": "動物とのふれあい"
     },
     "rov-snowmobile-full": {
@@ -245,8 +245,8 @@ const d: LangData = {
         "山小屋でのランチ",
         "川渡り"
       ],
-      "duration": "6 h",
-      "difficulty": "Impegnativo",
+      "duration": "6時間",
+      "difficulty": "上級",
       "category": "アドベンチャー"
     },
     "rov-ice-karting": {
@@ -257,8 +257,8 @@ const d: LangData = {
         "アイスカートトラック",
         "家族向け"
       ],
-      "duration": "3 h",
-      "difficulty": "Facile",
+      "duration": "3時間",
+      "difficulty": "初級",
       "category": "アドベンチャー"
     },
     "rov-arktikum": {
@@ -269,8 +269,8 @@ const d: LangData = {
         "オーロラシアター",
         "北極圏の歴史"
       ],
-      "duration": "2-3 h",
-      "difficulty": "Facile",
+      "duration": "2〜3時間",
+      "difficulty": "初級",
       "category": "文化と伝統"
     },
     "rov-husky-summer": {
@@ -293,8 +293,8 @@ const d: LangData = {
         "50種の北極圏の動物",
         "遊歩道"
       ],
-      "duration": "3-4 h",
-      "difficulty": "Facile",
+      "duration": "3〜4時間",
+      "difficulty": "初級",
       "category": "動物とのふれあい"
     },
     "rov-ice-floating": {
@@ -305,8 +305,8 @@ const d: LangData = {
         "温かい飲み物付き",
         "唯一無二の体験"
       ],
-      "duration": "3 h",
-      "difficulty": "Facile",
+      "duration": "3時間",
+      "difficulty": "初級",
       "category": "ウェルネスとサウナ"
     },
     "rov-santapark": {
@@ -317,8 +317,8 @@ const d: LangData = {
         "エルフの学校",
         "氷のギャラリー"
       ],
-      "duration": "2-3 h",
-      "difficulty": "Facile",
+      "duration": "2〜3時間",
+      "difficulty": "初級",
       "category": "文化と伝統"
     },
     "rov-arctic-snow-hotel": {
@@ -329,8 +329,8 @@ const d: LangData = {
         "オーロラのモーニングコール",
         "サウナとディナー付き"
       ],
-      "duration": "Pernottamento",
-      "difficulty": "Moderato",
+      "duration": "1泊",
+      "difficulty": "中級",
       "category": "アドベンチャー"
     },
     "rov-ounasvaara-ski": {
@@ -341,8 +341,8 @@ const d: LangData = {
         "ナイタースキー",
         "レンタルあり"
       ],
-      "duration": "Giornaliero",
-      "difficulty": "Moderato",
+      "duration": "1日券",
+      "difficulty": "中級",
       "category": "ウィンタースポーツ"
     },
     "rov-campfire-dinner": {
@@ -353,8 +353,8 @@ const d: LangData = {
         "ラップランドのメニュー",
         "大自然のロケーション"
       ],
-      "duration": "3 h",
-      "difficulty": "Facile",
+      "duration": "3時間",
+      "difficulty": "初級",
       "category": "食と飲み物"
     },
     "lev-ski-resort": {
@@ -365,8 +365,8 @@ const d: LangData = {
         "スノーパーク",
         "ナイタースキー"
       ],
-      "duration": "Giornaliero",
-      "difficulty": "Moderato",
+      "duration": "1日券",
+      "difficulty": "中級",
       "category": "ウィンタースポーツ"
     },
     "lev-ice-karting": {
@@ -377,8 +377,8 @@ const d: LangData = {
         "高速ドリフト",
         "タイム計測"
       ],
-      "duration": "1 h 30",
-      "difficulty": "Moderato",
+      "duration": "1時間30分",
+      "difficulty": "中級",
       "category": "アドベンチャー"
     },
     "lev-snowvillage": {
@@ -389,8 +389,8 @@ const d: LangData = {
         "アイスバー",
         "毎年新しいテーマ"
       ],
-      "duration": "1 h",
-      "difficulty": "Facile",
+      "duration": "1時間",
+      "difficulty": "初級",
       "category": "文化と伝統"
     },
     "lev-samiland": {
@@ -401,8 +401,8 @@ const d: LangData = {
         "サーミの語り",
         "屋外展示"
       ],
-      "duration": "2 h",
-      "difficulty": "Facile",
+      "duration": "2時間",
+      "difficulty": "初級",
       "category": "動物とのふれあい"
     },
     "lev-husky-safari": {
@@ -413,8 +413,8 @@ const d: LangData = {
         "15kmのコース",
         "焚き火休憩"
       ],
-      "duration": "3 h",
-      "difficulty": "Facile",
+      "duration": "3時間",
+      "difficulty": "初級",
       "category": "動物とのふれあい"
     },
     "lev-snowmobile": {
@@ -425,8 +425,8 @@ const d: LangData = {
         "トナカイ牧場訪問",
         "温かい飲み物"
       ],
-      "duration": "3 h",
-      "difficulty": "Moderato",
+      "duration": "3時間",
+      "difficulty": "中級",
       "category": "アドベンチャー"
     },
     "lev-aurora-photo": {
@@ -437,8 +437,8 @@ const d: LangData = {
         "最良のオーロラスポット",
         "温かい飲み物とおやつ"
       ],
-      "duration": "4 h",
-      "difficulty": "Facile",
+      "duration": "4時間",
+      "difficulty": "初級",
       "category": "オーロラ"
     },
     "lev-midnight-sun-golf": {
@@ -449,8 +449,8 @@ const d: LangData = {
         "18ホールコース",
         "北極圏の風景"
       ],
-      "duration": "4-5 h",
-      "difficulty": "Facile",
+      "duration": "4〜5時間",
+      "difficulty": "初級",
       "category": "夏のアクティビティ"
     },
     "lev-ice-fishing": {
@@ -461,8 +461,8 @@ const d: LangData = {
         "伝統的な技法",
         "湖上の焚き火"
       ],
-      "duration": "3 h",
-      "difficulty": "Facile",
+      "duration": "3時間",
+      "difficulty": "初級",
       "category": "アドベンチャー"
     },
     "lev-fatbike": {
@@ -473,8 +473,8 @@ const d: LangData = {
         "森のトレイル",
         "走行後の温かい飲み物"
       ],
-      "duration": "2 h 30",
-      "difficulty": "Moderato",
+      "duration": "2時間30分",
+      "difficulty": "中級",
       "category": "ウィンタースポーツ"
     },
     "lev-bike-park": {
@@ -485,8 +485,8 @@ const d: LangData = {
         "全レベル対応",
         "レンタルあり"
       ],
-      "duration": "Giornaliero",
-      "difficulty": "Impegnativo",
+      "duration": "1日券",
+      "difficulty": "上級",
       "category": "夏のアクティビティ"
     },
     "lev-kota-dinner": {
@@ -497,8 +497,8 @@ const d: LangData = {
         "直火調理",
         "ジビエのメニュー"
       ],
-      "duration": "2 h",
-      "difficulty": "Facile",
+      "duration": "2時間",
+      "difficulty": "初級",
       "category": "食と飲み物"
     },
     "yll-ski-resort": {
@@ -509,8 +509,8 @@ const d: LangData = {
         "63本のゲレンデ",
         "300kmのクロスカントリー"
       ],
-      "duration": "Giornaliero",
-      "difficulty": "Moderato",
+      "duration": "1日券",
+      "difficulty": "中級",
       "category": "ウィンタースポーツ"
     },
     "yll-aurora-hunt": {
@@ -521,8 +521,8 @@ const d: LangData = {
         "熟練ガイド",
         "フェルからの眺め"
       ],
-      "duration": "3 h",
-      "difficulty": "Facile",
+      "duration": "3時間",
+      "difficulty": "初級",
       "category": "オーロラ"
     },
     "yll-snowmobile": {
@@ -533,8 +533,8 @@ const d: LangData = {
         "フェルの風景",
         "防寒着付き"
       ],
-      "duration": "3 h",
-      "difficulty": "Moderato",
+      "duration": "3時間",
+      "difficulty": "中級",
       "category": "アドベンチャー"
     },
     "yll-pallas-hike": {
@@ -545,8 +545,8 @@ const d: LangData = {
         "フェルからのパノラマ",
         "ガイド付き"
       ],
-      "duration": "5-7 h",
-      "difficulty": "Moderato",
+      "duration": "5〜7時間",
+      "difficulty": "中級",
       "category": "夏のアクティビティ"
     },
     "yll-husky": {
@@ -557,8 +557,8 @@ const d: LangData = {
         "国立公園のトレイル",
         "ハスキーとのふれあい"
       ],
-      "duration": "5-6 h",
-      "difficulty": "Moderato",
+      "duration": "5〜6時間",
+      "difficulty": "中級",
       "category": "動物とのふれあい"
     },
     "yll-snowshoe": {
@@ -569,8 +569,8 @@ const d: LangData = {
         "原生林",
         "穏やかな静寂"
       ],
-      "duration": "3 h",
-      "difficulty": "Facile",
+      "duration": "3時間",
+      "difficulty": "初級",
       "category": "ウィンタースポーツ"
     },
     "yll-lainio-snow": {
@@ -581,8 +581,8 @@ const d: LangData = {
         "アイスレストラン",
         "毎年新しいテーマ"
       ],
-      "duration": "1-2 h",
-      "difficulty": "Facile",
+      "duration": "1〜2時間",
+      "difficulty": "初級",
       "category": "文化と伝統"
     },
     "yll-reindeer": {
@@ -593,8 +593,8 @@ const d: LangData = {
         "冬景色",
         "温かい飲み物"
       ],
-      "duration": "2-3 h",
-      "difficulty": "Facile",
+      "duration": "2〜3時間",
+      "difficulty": "初級",
       "category": "動物とのふれあい"
     },
     "yll-cross-country": {
@@ -605,8 +605,8 @@ const d: LangData = {
         "国立公園の風景",
         "用具レンタル"
       ],
-      "duration": "3-5 h",
-      "difficulty": "Moderato",
+      "duration": "3〜5時間",
+      "difficulty": "中級",
       "category": "ウィンタースポーツ"
     },
     "saa-gold-panning": {
@@ -617,8 +617,8 @@ const d: LangData = {
         "博物館込み",
         "実際の砂金採り"
       ],
-      "duration": "1-2 h",
-      "difficulty": "Facile",
+      "duration": "1〜2時間",
+      "difficulty": "初級",
       "category": "文化と伝統"
     },
     "saa-amethyst-mine": {
@@ -629,8 +629,8 @@ const d: LangData = {
         "アメジストを持ち帰り",
         "フェルの上の立地"
       ],
-      "duration": "3 h",
-      "difficulty": "Facile",
+      "duration": "3時間",
+      "difficulty": "初級",
       "category": "文化と伝統"
     },
     "saa-uk-national-park": {
@@ -641,8 +641,8 @@ const d: LangData = {
         "原生の山小屋",
         "面積2,550km²"
       ],
-      "duration": "1 g - più giorni",
-      "difficulty": "Moderato",
+      "duration": "1日〜数日",
+      "difficulty": "中級",
       "category": "夏のアクティビティ"
     },
     "saa-kiilopaa-sauna": {
@@ -653,8 +653,8 @@ const d: LangData = {
         "アイススイミング",
         "通年営業"
       ],
-      "duration": "2-3 h",
-      "difficulty": "Moderato",
+      "duration": "2〜3時間",
+      "difficulty": "中級",
       "category": "ウェルネスとサウナ"
     },
     "saa-snowmobile": {
@@ -665,8 +665,8 @@ const d: LangData = {
         "フェルの風景",
         "防寒着付き"
       ],
-      "duration": "3 h",
-      "difficulty": "Moderato",
+      "duration": "3時間",
+      "difficulty": "中級",
       "category": "アドベンチャー"
     },
     "saa-aurora-hunt": {
@@ -677,8 +677,8 @@ const d: LangData = {
         "温かい飲み物",
         "複数の観察スポット"
       ],
-      "duration": "3 h",
-      "difficulty": "Facile",
+      "duration": "3時間",
+      "difficulty": "初級",
       "category": "オーロラ"
     },
     "saa-ice-fishing": {
@@ -689,8 +689,8 @@ const d: LangData = {
         "伝統的な手法",
         "湖上の焚き火"
       ],
-      "duration": "3 h",
-      "difficulty": "Facile",
+      "duration": "3時間",
+      "difficulty": "初級",
       "category": "アドベンチャー"
     },
     "ina-siida-museum": {
@@ -701,8 +701,8 @@ const d: LangData = {
         "自然展示",
         "屋外トレイル"
       ],
-      "duration": "2-3 h",
-      "difficulty": "Facile",
+      "duration": "2〜3時間",
+      "difficulty": "初級",
       "category": "文化と伝統"
     },
     "ina-lake-cruise": {
@@ -713,8 +713,8 @@ const d: LangData = {
         "Ukonsaariの眺め",
         "北極圏の眺め"
       ],
-      "duration": "2 h 30",
-      "difficulty": "Facile",
+      "duration": "2時間30分",
+      "difficulty": "初級",
       "category": "夏のアクティビティ"
     },
     "ina-midnight-kayak": {
@@ -725,8 +725,8 @@ const d: LangData = {
         "島々の探検",
         "野生動物観察"
       ],
-      "duration": "4 h",
-      "difficulty": "Moderato",
+      "duration": "4時間",
+      "difficulty": "中級",
       "category": "夏のアクティビティ"
     },
     "ina-sami-experience": {
@@ -737,8 +737,8 @@ const d: LangData = {
         "文化への没入",
         "トナカイとのふれあい"
       ],
-      "duration": "3 h",
-      "difficulty": "Facile",
+      "duration": "3時間",
+      "difficulty": "初級",
       "category": "動物とのふれあい"
     },
     "ina-pielpajärvi": {
@@ -749,8 +749,8 @@ const d: LangData = {
         "4.5kmのトレイル",
         "大自然のロケーション"
       ],
-      "duration": "4-5 h",
-      "difficulty": "Moderato",
+      "duration": "4〜5時間",
+      "difficulty": "中級",
       "category": "夏のアクティビティ"
     },
     "ina-aurora": {
@@ -761,8 +761,8 @@ const d: LangData = {
         "リアルタイム追跡",
         "温かい飲み物とおやつ"
       ],
-      "duration": "4 h",
-      "difficulty": "Facile",
+      "duration": "4時間",
+      "difficulty": "初級",
       "category": "オーロラ"
     },
     "ina-berry-foraging": {
@@ -773,20 +773,20 @@ const d: LangData = {
         "熟練ガイド",
         "伝統的なレシピ"
       ],
-      "duration": "3 h",
-      "difficulty": "Facile",
+      "duration": "3時間",
+      "difficulty": "初級",
       "category": "食と飲み物"
     },
     "ruk-ski-resort": {
       "title": "Rukaスキーリゾート",
-      "description": "41本のゲレンデ、フィンランド最長のスキーシーズン（10月〜5月）、そしてワールドカップ水準のクロスカントリーコース。ナイタースキーも可能です。",
+      "description": "41本のゲレンデと22基のリフト。シーズンは例年10月から5月まで。クロスカントリーコースはワールドカップ水準です。ナイタースキーも楽しめます。",
       "highlights": [
         "41本のゲレンデ",
-        "最長のシーズン",
+        "10月〜5月のシーズン",
         "ナイタースキー"
       ],
-      "duration": "Giornaliero",
-      "difficulty": "Moderato",
+      "duration": "1日券",
+      "difficulty": "中級",
       "category": "ウィンタースポーツ"
     },
     "ruk-karhunkierros": {
@@ -797,8 +797,8 @@ const d: LangData = {
         "吊り橋",
         "Oulanka国立公園"
       ],
-      "duration": "2-5 g",
-      "difficulty": "Impegnativo",
+      "duration": "2〜5日",
+      "difficulty": "上級",
       "category": "夏のアクティビティ"
     },
     "ruk-bear-watching": {
@@ -808,8 +808,8 @@ const d: LangData = {
         "撮影用隠れ小屋",
         "野生のクマ"
       ],
-      "duration": "Pernottamento",
-      "difficulty": "Moderato",
+      "duration": "1泊",
+      "difficulty": "中級",
       "category": "動物とのふれあい"
     },
     "ruk-river-rafting": {
@@ -820,8 +820,8 @@ const d: LangData = {
         "Oulankaの風景",
         "用具すべて貸与"
       ],
-      "duration": "3 h",
-      "difficulty": "Moderato",
+      "duration": "3時間",
+      "difficulty": "中級",
       "category": "アドベンチャー"
     },
     "ruk-snowmobile": {
@@ -832,8 +832,8 @@ const d: LangData = {
         "凍った川",
         "焚き火休憩"
       ],
-      "duration": "3 h",
-      "difficulty": "Moderato",
+      "duration": "3時間",
+      "difficulty": "中級",
       "category": "アドベンチャー"
     },
     "ruk-husky": {
@@ -844,8 +844,8 @@ const d: LangData = {
         "犬舎見学",
         "森のトレイル"
       ],
-      "duration": "3 h",
-      "difficulty": "Facile",
+      "duration": "3時間",
+      "difficulty": "初級",
       "category": "動物とのふれあい"
     },
     "ruk-ice-climbing": {
@@ -857,7 +857,7 @@ const d: LangData = {
         "プロのガイド"
       ],
       "duration": "終日",
-      "difficulty": "Impegnativo",
+      "difficulty": "上級",
       "category": "アドベンチャー"
     },
     "ruk-aurora": {
@@ -868,8 +868,8 @@ const d: LangData = {
         "丘の上の展望スポット",
         "焚き火と飲み物"
       ],
-      "duration": "3 h",
-      "difficulty": "Facile",
+      "duration": "3時間",
+      "difficulty": "初級",
       "category": "オーロラ"
     },
     "pos-riisitunturi": {
@@ -880,8 +880,8 @@ const d: LangData = {
         "入場無料",
         "象徴的な風景"
       ],
-      "duration": "3-6 h",
-      "difficulty": "Moderato",
+      "duration": "3〜6時間",
+      "difficulty": "中級",
       "category": "夏のアクティビティ"
     },
     "pos-korouoma": {
@@ -892,8 +892,8 @@ const d: LangData = {
         "渓谷ハイキング",
         "アイスクライミングの選択肢"
       ],
-      "duration": "5 h",
-      "difficulty": "Moderato",
+      "duration": "5時間",
+      "difficulty": "中級",
       "category": "アドベンチャー"
     },
     "pos-pentik": {
@@ -904,8 +904,8 @@ const d: LangData = {
         "陶芸博物館",
         "アウトレットショップ"
       ],
-      "duration": "1-2 h",
-      "difficulty": "Facile",
+      "duration": "1〜2時間",
+      "difficulty": "初級",
       "category": "文化と伝統"
     },
     "tor-icebreaker": {
@@ -916,8 +916,8 @@ const d: LangData = {
         "フローティング140cm以上",
         "一生もの体験"
       ],
-      "duration": "4 h",
-      "difficulty": "Facile",
+      "duration": "4時間",
+      "difficulty": "初級",
       "category": "アドベンチャー"
     },
     "tor-snowcastle": {
@@ -928,8 +928,8 @@ const d: LangData = {
         "氷のレストラン",
         "氷のチャペル"
       ],
-      "duration": "1-2 h",
-      "difficulty": "Facile",
+      "duration": "1〜2時間",
+      "difficulty": "初級",
       "category": "文化と伝統"
     },
     "tor-green-zone": {
@@ -940,8 +940,8 @@ const d: LangData = {
         "二つの時間帯",
         "白夜のゴルフ"
       ],
-      "duration": "3-4 h",
-      "difficulty": "Facile",
+      "duration": "3〜4時間",
+      "difficulty": "初級",
       "category": "夏のアクティビティ"
     },
     "tor-salmon-fishing": {
@@ -952,8 +952,8 @@ const d: LangData = {
         "ガイド付き",
         "用具貸与"
       ],
-      "duration": "6 h",
-      "difficulty": "Moderato",
+      "duration": "6時間",
+      "difficulty": "中級",
       "category": "夏のアクティビティ"
     },
     "tor-whitefish-festival": {
@@ -964,8 +964,8 @@ const d: LangData = {
         "直火焼きのホワイトフィッシュ",
         "歴史ある急流"
       ],
-      "duration": "2-3 h",
-      "difficulty": "Facile",
+      "duration": "2〜3時間",
+      "difficulty": "初級",
       "category": "食と飲み物"
     },
     "pyh-amethyst-mine": {
@@ -976,7 +976,7 @@ const d: LangData = {
         "冬は暖房付き雪上列車",
         "国立公園を見渡す眺め"
       ],
-      "duration": "2-3 h",
+      "duration": "2〜3時間",
       "category": "文化と伝統"
     },
     "pyh-national-park": {
@@ -987,7 +987,7 @@ const d: LangData = {
         "入場無料",
         "両方の村からルート"
       ],
-      "duration": "3-6 h",
+      "duration": "3〜6時間",
       "category": "夏のアクティビティ"
     },
     "pyh-ski-resort": {
@@ -998,7 +998,7 @@ const d: LangData = {
         "W杯モーグルコース",
         "ファミリー向けの緩斜面"
       ],
-      "duration": "Giornaliero",
+      "duration": "1日券",
       "category": "ウィンタースポーツ"
     },
     "pyh-aurora-snowshoe": {
@@ -1031,7 +1031,7 @@ const d: LangData = {
         "少人数グループのみ",
         "走行後に犬たちと対面"
       ],
-      "duration": "2 h",
+      "duration": "2時間",
       "category": "動物とのふれあい"
     },
     "kem-suomu-ski": {
@@ -1042,7 +1042,7 @@ const d: LangData = {
         "クロスカントリー75km",
         "北極圏線の上"
       ],
-      "duration": "Giornaliero",
+      "duration": "1日券",
       "category": "ウィンタースポーツ"
     },
     "kem-santas-village": {
@@ -1053,7 +1053,7 @@ const d: LangData = {
         "冬はオーロラ観察",
         "夏はボートとSUP"
       ],
-      "duration": "1-2 h",
+      "duration": "1〜2時間",
       "category": "文化と伝統"
     },
     "tor-haparanda-shopping": {
@@ -1064,7 +1064,7 @@ const d: LangData = {
         "IKEAハパランダ",
         "2つの国、ひとつの街"
       ],
-      "duration": "2-4 h",
+      "duration": "2〜4時間",
       "category": "文化と伝統"
     }
   }

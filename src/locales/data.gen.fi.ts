@@ -88,7 +88,7 @@ const d: LangData = {
       "description": "Täältä löytyvät legendaarinen Karhunkierros, Oulangan kansallispuisto ja yksi Suomen parhaista hiihtokeskuksista. Tunnettu karhujen tarkkailusta, koskenlaskusta ja hiihtokaudesta, joka alkaa yleensä lokakuussa ja jatkuu toukokuulle. Ruka on Kuusamossa, heti Lapin maakuntarajan eteläpuolella, samaa lunta ja samaa pohjoista talvea.",
       "access": "Lento Kuusamoon (30 min ajomatka)",
       "bestFor": "Vaeltajat, hiihtäjät ja luonnonystävät",
-      "why": "Ruka on tiivis rinnekylä, jossa on 41 rinnettä ja 22 hissiä keskellä Kuusamon retkeilymaastoja: Oulangan kansallispuisto, 81 kilometrin Karhunkierros ja kosket, joilla lasketaan keväästä syksyyn. Säilölumi avaa kauden yleensä jo lokakuussa, ja hiihto jatkuu toukokuulle. Kesällä ohjelma kääntyy karhunkatselukojuihin ja palkittuun bike parkiin, joten vaeltajat saavat täältä yhtä paljon kuin laskijat."
+      "why": "Ruka on tiivis rinnekylä, jossa on 41 rinnettä ja 22 hissiä keskellä Kuusamon retkeilymaastoja. Lähellä ovat Oulangan kansallispuisto, 81 kilometrin Karhunkierros ja kosket, joilla lasketaan keväästä syksyyn. Säilölumi avaa kauden yleensä jo lokakuussa, ja hiihto jatkuu toukokuulle. Kesällä ohjelma kääntyy karhunkatselukojuihin ja palkittuun bike parkiin, joten vaeltajat saavat täältä yhtä paljon kuin laskijat."
     },
     "posio": {
       "name": "Posio",
@@ -779,10 +779,10 @@ const d: LangData = {
     },
     "ruk-ski-resort": {
       "title": "Rukan hiihtokeskus",
-      "description": "41 rinnettä, Suomen pisin hiihtokausi (lokakuu-toukokuu) ja maailmancuptason hiihtoladut. Iltalaskettelu saatavilla.",
+      "description": "41 rinnettä ja 22 hissiä. Kausi kestää yleensä lokakuusta toukokuuhun, ja hiihtoladut ovat maailmancupin tasoa. Laskemaan pääsee myös illalla.",
       "highlights": [
         "41 rinnettä",
-        "Pisin kausi",
+        "Kausi loka–toukokuu",
         "Iltalaskettelu"
       ],
       "duration": "Päivälippu",

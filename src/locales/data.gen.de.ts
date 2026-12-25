@@ -46,7 +46,7 @@ const d: LangData = {
       "name": "Rovaniemi",
       "tagline": "Die offizielle Heimatstadt des Weihnachtsmanns",
       "description": "Die Hauptstadt Lapplands und das Tor zu arktischen Abenteuern. Hier finden Sie das Weihnachtsmanndorf, hervorragende Verkehrsverbindungen und eine große Auswahl an Winter- und Sommeraktivitäten.",
-      "access": "Direktflug ab Helsinki (1 Std. 15)",
+      "access": "Direktflug ab Helsinki (1 Std. 20 Min.)",
       "bestFor": "Erste Reisen und Familien",
       "why": "In Rovaniemi sitzt Lapplands Infrastruktur: internationaler Flughafen, Endstation des Nachtzugs und die größte Tourenauswahl der Region. Neben dem Weihnachtsmanndorf warten das Arktikum-Museum am Flussufer, die Pisten des Ounasvaara direkt über der Stadt und Dutzende Husky-, Rentier- und Polarlicht-Anbieter im Umkreis von 20 Minuten. Ideal für Erstbesucher und Familien. Den Polarkreis überqueren Sie gratis, die Urkunde dagegen ist ein kostenpflichtiges Souvenir aus der Touristeninformation am Polarkreis, dem Polarkreisturm oder dem Laden des Weihnachtshauses – nicht aus dem Postamt."
     },
@@ -88,7 +88,7 @@ const d: LangData = {
       "description": "Heimat des legendären Bärenpfads Karhunkierros, des Nationalparks Oulanka und eines der besten Skigebiete Finnlands. Berühmt für Bärenbeobachtung, Rafting und eine Skisaison, die meist von Oktober bis in den Mai dauert. Ruka liegt in Kuusamo, knapp südlich der Grenze Lapplands, mit demselben Schnee und demselben nordischen Winter.",
       "access": "Flug nach Kuusamo (30 Min. mit dem Auto)",
       "bestFor": "Wanderer, Skifahrer und Tierliebhaber",
-      "why": "Ruka ist ein kompaktes Skidorf mit 41 Pisten und 22 Liften mitten in Kuusamos Outdoor-Land: Oulanka-Nationalpark, der 81 km lange Karhunkierros und Stromschnellen mit Rafting von Frühjahr bis Herbst. Dank Schneedepot öffnet das Gebiet meist im Oktober, und der Betrieb läuft bis in den Mai. Im Sommer treten Braunbär-Verstecke und der prämierte Bikepark an ihre Stelle."
+      "why": "Ruka ist ein kompaktes Skidorf mit 41 Pisten und 22 Liften mitten in Kuusamos Outdoor-Land. In der Nähe liegen der Oulanka-Nationalpark, der 81 km lange Karhunkierros und Stromschnellen mit Rafting von Frühjahr bis Herbst. Dank Schneedepot öffnet das Gebiet meist im Oktober, und der Betrieb läuft bis in den Mai. Im Sommer sind die Beobachtungshütten für Braunbären und der prämierte Bikepark an der Reihe."
     },
     "posio": {
       "name": "Posio",
@@ -198,7 +198,7 @@ const d: LangData = {
         "Warme Kleidung gestellt"
       ],
       "duration": "3 Std.",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Nordlichter"
     },
     "rov-santa-village": {
@@ -210,7 +210,7 @@ const d: LangData = {
         "Weihnachtsmann-Postamt"
       ],
       "duration": "2-4 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Kultur und Erbe"
     },
     "rov-husky-safari": {
@@ -222,7 +222,7 @@ const d: LangData = {
         "Heiße Schokolade und Snacks"
       ],
       "duration": "4 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Tiererlebnisse"
     },
     "rov-reindeer-farm": {
@@ -234,7 +234,7 @@ const d: LangData = {
         "Rentiere füttern"
       ],
       "duration": "2 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Tiererlebnisse"
     },
     "rov-snowmobile-full": {
@@ -246,7 +246,7 @@ const d: LangData = {
         "Flussüberquerungen"
       ],
       "duration": "6 Std.",
-      "difficulty": "Challenging",
+      "difficulty": "Anspruchsvoll",
       "category": "Abenteuer"
     },
     "rov-ice-karting": {
@@ -258,7 +258,7 @@ const d: LangData = {
         "Familienfreundlich"
       ],
       "duration": "3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Abenteuer"
     },
     "rov-arktikum": {
@@ -270,7 +270,7 @@ const d: LangData = {
         "Arktische Geschichte"
       ],
       "duration": "2-3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Kultur und Erbe"
     },
     "rov-husky-summer": {
@@ -282,7 +282,7 @@ const d: LangData = {
         "Familienfreundlich"
       ],
       "duration": "2 Std.",
-      "difficulty": "Leicht",
+      "difficulty": "Einfach",
       "category": "Tiererlebnisse"
     },
     "rov-ranua-zoo": {
@@ -294,7 +294,7 @@ const d: LangData = {
         "Wanderwege"
       ],
       "duration": "3-4 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Tiererlebnisse"
     },
     "rov-ice-floating": {
@@ -306,7 +306,7 @@ const d: LangData = {
         "Einzigartiges Erlebnis"
       ],
       "duration": "3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Wellness und Sauna"
     },
     "rov-santapark": {
@@ -318,7 +318,7 @@ const d: LangData = {
         "Eisgalerie"
       ],
       "duration": "2-3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Kultur und Erbe"
     },
     "rov-arctic-snow-hotel": {
@@ -330,7 +330,7 @@ const d: LangData = {
         "Sauna und Abendessen inklusive"
       ],
       "duration": "Übernachtung",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Abenteuer"
     },
     "rov-ounasvaara-ski": {
@@ -342,7 +342,7 @@ const d: LangData = {
         "Verleih verfügbar"
       ],
       "duration": "Tageskarte",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Wintersport"
     },
     "rov-campfire-dinner": {
@@ -354,7 +354,7 @@ const d: LangData = {
         "Wildnis-Ambiente"
       ],
       "duration": "3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Essen und Trinken"
     },
     "lev-ski-resort": {
@@ -366,7 +366,7 @@ const d: LangData = {
         "Nachtskifahren"
       ],
       "duration": "Tageskarte",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Wintersport"
     },
     "lev-ice-karting": {
@@ -378,7 +378,7 @@ const d: LangData = {
         "Zeitmessung"
       ],
       "duration": "1 Std. 30",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Abenteuer"
     },
     "lev-snowvillage": {
@@ -390,7 +390,7 @@ const d: LangData = {
         "Jedes Jahr ein neues Thema"
       ],
       "duration": "1 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Kultur und Erbe"
     },
     "lev-samiland": {
@@ -402,7 +402,7 @@ const d: LangData = {
         "Außenausstellung"
       ],
       "duration": "2 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Tiererlebnisse"
     },
     "lev-husky-safari": {
@@ -414,7 +414,7 @@ const d: LangData = {
         "Pause am Lagerfeuer"
       ],
       "duration": "3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Tiererlebnisse"
     },
     "lev-snowmobile": {
@@ -426,7 +426,7 @@ const d: LangData = {
         "Heiße Getränke"
       ],
       "duration": "3 Std.",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Abenteuer"
     },
     "lev-aurora-photo": {
@@ -438,7 +438,7 @@ const d: LangData = {
         "Heiße Getränke und Snacks"
       ],
       "duration": "4 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Nordlichter"
     },
     "lev-midnight-sun-golf": {
@@ -450,7 +450,7 @@ const d: LangData = {
         "Arktische Landschaft"
       ],
       "duration": "4-5 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Sommerabenteuer"
     },
     "lev-ice-fishing": {
@@ -462,7 +462,7 @@ const d: LangData = {
         "Lagerfeuer am See"
       ],
       "duration": "3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Abenteuer"
     },
     "lev-fatbike": {
@@ -474,7 +474,7 @@ const d: LangData = {
         "Heiße Getränke danach"
       ],
       "duration": "2 Std. 30",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Wintersport"
     },
     "lev-bike-park": {
@@ -486,7 +486,7 @@ const d: LangData = {
         "Verleih verfügbar"
       ],
       "duration": "Tageskarte",
-      "difficulty": "Challenging",
+      "difficulty": "Anspruchsvoll",
       "category": "Sommerabenteuer"
     },
     "lev-kota-dinner": {
@@ -498,7 +498,7 @@ const d: LangData = {
         "Wildgericht-Menü"
       ],
       "duration": "2 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Essen und Trinken"
     },
     "yll-ski-resort": {
@@ -510,7 +510,7 @@ const d: LangData = {
         "300 km Langlauf"
       ],
       "duration": "Tageskarte",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Wintersport"
     },
     "yll-aurora-hunt": {
@@ -522,7 +522,7 @@ const d: LangData = {
         "Aussicht vom Fjäll"
       ],
       "duration": "3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Nordlichter"
     },
     "yll-snowmobile": {
@@ -534,7 +534,7 @@ const d: LangData = {
         "Warme Kleidung inklusive"
       ],
       "duration": "3 Std.",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Abenteuer"
     },
     "yll-pallas-hike": {
@@ -546,7 +546,7 @@ const d: LangData = {
         "Führung inklusive"
       ],
       "duration": "5-7 Std.",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Sommerabenteuer"
     },
     "yll-husky": {
@@ -558,7 +558,7 @@ const d: LangData = {
         "Begegnung mit den Huskys"
       ],
       "duration": "5-6 Std.",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Tiererlebnisse"
     },
     "yll-snowshoe": {
@@ -570,7 +570,7 @@ const d: LangData = {
         "Friedliche Stille"
       ],
       "duration": "3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Wintersport"
     },
     "yll-lainio-snow": {
@@ -582,7 +582,7 @@ const d: LangData = {
         "Jedes Jahr ein neues Thema"
       ],
       "duration": "1-2 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Kultur und Erbe"
     },
     "yll-reindeer": {
@@ -594,7 +594,7 @@ const d: LangData = {
         "Heiße Getränke"
       ],
       "duration": "2-3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Tiererlebnisse"
     },
     "yll-cross-country": {
@@ -606,7 +606,7 @@ const d: LangData = {
         "Ausrüstungsverleih"
       ],
       "duration": "3-5 Std.",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Wintersport"
     },
     "saa-gold-panning": {
@@ -618,7 +618,7 @@ const d: LangData = {
         "Aktives Suchen"
       ],
       "duration": "1-2 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Kultur und Erbe"
     },
     "saa-amethyst-mine": {
@@ -630,7 +630,7 @@ const d: LangData = {
         "Lage auf dem Fjäll"
       ],
       "duration": "3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Kultur und Erbe"
     },
     "saa-uk-national-park": {
@@ -642,7 +642,7 @@ const d: LangData = {
         "2.550 km² Fläche"
       ],
       "duration": "1 Tag - mehrtägig",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Sommerabenteuer"
     },
     "saa-kiilopaa-sauna": {
@@ -654,7 +654,7 @@ const d: LangData = {
         "Ganzjährig geöffnet"
       ],
       "duration": "2-3 Std.",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Wellness und Sauna"
     },
     "saa-snowmobile": {
@@ -666,7 +666,7 @@ const d: LangData = {
         "Warme Kleidung inklusive"
       ],
       "duration": "3 Std.",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Abenteuer"
     },
     "saa-aurora-hunt": {
@@ -678,7 +678,7 @@ const d: LangData = {
         "Mehrere Beobachtungspunkte"
       ],
       "duration": "3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Nordlichter"
     },
     "saa-ice-fishing": {
@@ -690,7 +690,7 @@ const d: LangData = {
         "Lagerfeuer am See"
       ],
       "duration": "3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Abenteuer"
     },
     "ina-siida-museum": {
@@ -702,7 +702,7 @@ const d: LangData = {
         "Außenpfade"
       ],
       "duration": "2-3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Kultur und Erbe"
     },
     "ina-lake-cruise": {
@@ -714,7 +714,7 @@ const d: LangData = {
         "Arktische Panoramen"
       ],
       "duration": "2 Std. 30",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Sommerabenteuer"
     },
     "ina-midnight-kayak": {
@@ -726,7 +726,7 @@ const d: LangData = {
         "Tierbeobachtung"
       ],
       "duration": "4 Std.",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Sommerabenteuer"
     },
     "ina-sami-experience": {
@@ -738,7 +738,7 @@ const d: LangData = {
         "Interaktion mit den Rentieren"
       ],
       "duration": "3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Tiererlebnisse"
     },
     "ina-pielpajärvi": {
@@ -750,7 +750,7 @@ const d: LangData = {
         "Wildnis-Ambiente"
       ],
       "duration": "4-5 Std.",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Sommerabenteuer"
     },
     "ina-aurora": {
@@ -762,7 +762,7 @@ const d: LangData = {
         "Heiße Getränke und Snacks"
       ],
       "duration": "4 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Nordlichter"
     },
     "ina-berry-foraging": {
@@ -774,19 +774,19 @@ const d: LangData = {
         "Traditionelle Rezepte"
       ],
       "duration": "3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Essen und Trinken"
     },
     "ruk-ski-resort": {
       "title": "Skigebiet Ruka",
-      "description": "41 Pisten und 22 Lifte, die längste Skisaison Finnlands (Oktober-Mai) und Langlaufloipen auf Weltcup-Niveau. Nachtskifahren verfügbar.",
+      "description": "41 Pisten und 22 Lifte. Die Saison dauert meist von Oktober bis Mai, und die Loipen haben Weltcup-Niveau. Nachtskifahren ist möglich.",
       "highlights": [
         "41 Pisten",
-        "Längste Saison",
+        "Saison Oktober–Mai",
         "Nachtskifahren"
       ],
       "duration": "Tageskarte",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Wintersport"
     },
     "ruk-karhunkierros": {
@@ -798,7 +798,7 @@ const d: LangData = {
         "Nationalpark Oulanka"
       ],
       "duration": "2-5 Tage",
-      "difficulty": "Challenging",
+      "difficulty": "Anspruchsvoll",
       "category": "Sommerabenteuer"
     },
     "ruk-bear-watching": {
@@ -809,7 +809,7 @@ const d: LangData = {
         "Wilde Bären"
       ],
       "duration": "Übernachtung",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Tiererlebnisse"
     },
     "ruk-river-rafting": {
@@ -821,7 +821,7 @@ const d: LangData = {
         "Gesamte Ausrüstung gestellt"
       ],
       "duration": "3 Std.",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Abenteuer"
     },
     "ruk-snowmobile": {
@@ -833,7 +833,7 @@ const d: LangData = {
         "Halt am Lagerfeuer"
       ],
       "duration": "3 Std.",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Abenteuer"
     },
     "ruk-husky": {
@@ -845,7 +845,7 @@ const d: LangData = {
         "Waldpfade"
       ],
       "duration": "3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Tiererlebnisse"
     },
     "ruk-ice-climbing": {
@@ -857,7 +857,7 @@ const d: LangData = {
         "Professionelle Guides"
       ],
       "duration": "Ganztägig",
-      "difficulty": "Challenging",
+      "difficulty": "Anspruchsvoll",
       "category": "Abenteuer"
     },
     "ruk-aurora": {
@@ -869,7 +869,7 @@ const d: LangData = {
         "Lagerfeuer und Getränke"
       ],
       "duration": "3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Nordlichter"
     },
     "pos-riisitunturi": {
@@ -881,7 +881,7 @@ const d: LangData = {
         "Ikonische Landschaft"
       ],
       "duration": "3-6 Std.",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Sommerabenteuer"
     },
     "pos-korouoma": {
@@ -893,7 +893,7 @@ const d: LangData = {
         "Option Eisklettern"
       ],
       "duration": "5 Std.",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Abenteuer"
     },
     "pos-pentik": {
@@ -905,7 +905,7 @@ const d: LangData = {
         "Outlet-Shop"
       ],
       "duration": "1-2 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Kultur und Erbe"
     },
     "tor-icebreaker": {
@@ -917,7 +917,7 @@ const d: LangData = {
         "Für die Wunschliste"
       ],
       "duration": "4 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Abenteuer"
     },
     "tor-snowcastle": {
@@ -929,7 +929,7 @@ const d: LangData = {
         "Eiskapelle"
       ],
       "duration": "1-2 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Kultur und Erbe"
     },
     "tor-green-zone": {
@@ -941,7 +941,7 @@ const d: LangData = {
         "Golf unter der Mitternachtssonne"
       ],
       "duration": "3-4 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Sommerabenteuer"
     },
     "tor-salmon-fishing": {
@@ -953,7 +953,7 @@ const d: LangData = {
         "Ausrüstung gestellt"
       ],
       "duration": "6 Std.",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Sommerabenteuer"
     },
     "tor-whitefish-festival": {
@@ -965,7 +965,7 @@ const d: LangData = {
         "Historische Stromschnellen"
       ],
       "duration": "2-3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Essen und Trinken"
     },
     "pyh-amethyst-mine": {

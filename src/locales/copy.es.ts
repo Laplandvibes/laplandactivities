@@ -448,7 +448,7 @@ const es: SectionCopy = {
   },
   destinationsIndex: {
     metaTitle: 'Destinos de Laponia y Kuusamo',
-    metaDescription: 'Diez destinos de la Laponia finlandesa y de Kuusamo: Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio y Tornio.',
+    metaDescription: 'Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio y Tornio. Diez destinos de la Laponia finlandesa y de Kuusamo.',
     kicker: 'Dónde ir',
     h1: 'Destinos',
     lead: 'Diez destinos en Laponia y la vecina Kuusamo, cada uno con su propio carácter y sus propias excursiones.',

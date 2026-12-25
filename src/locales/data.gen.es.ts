@@ -46,7 +46,7 @@ const d: LangData = {
       "name": "Rovaniemi",
       "tagline": "La ciudad oficial de Papá Noel",
       "description": "La capital de Laponia y puerta de acceso a las aventuras árticas. Alberga el Pueblo de Papá Noel, excelentes conexiones de transporte y una enorme variedad de actividades de invierno y verano.",
-      "access": "Vuelos directos desde Helsinki (1 h 15)",
+      "access": "Vuelos directos desde Helsinki (1 h 20 min)",
       "bestFor": "Primeros viajes y familias",
       "why": "En Rovaniemi está la infraestructura de Laponia: aeropuerto internacional, terminal del tren nocturno y la mayor oferta de tours de la región. Además de la Pueblo de Papá Noel encontrará el museo Arktikum junto al río, las pistas de Ounasvaara sobre la ciudad y decenas de operadores de huskies, renos y auroras a 20 minutos. Ideal para un primer viaje y para familias. Cruzar la línea del Círculo Polar es gratis, pero el certificado es un recuerdo de pago que se vende en la oficina de turismo del Círculo Polar, en la torre del Círculo Polar o en la tienda de la Casa de la Navidad, no en la oficina de correos."
     },
@@ -88,7 +88,7 @@ const d: LangData = {
       "description": "Sede del legendario sendero del oso Karhunkierros, del Parque nacional de Oulanka y de una de las mejores estaciones de esquí de Finlandia. Famosa por la observación de osos, el rafting y una temporada de esquí que suele ir de octubre a mayo. Ruka está en Kuusamo, justo al sur de Laponia, con la misma nieve y el mismo invierno nórdico.",
       "access": "Vuelo a Kuusamo (30 min en coche)",
       "bestFor": "Senderistas, esquiadores y amantes de la fauna",
-      "why": "Ruka es un pueblo de esquí compacto con 41 pistas y 22 remontes en plena zona de actividades al aire libre de Kuusamo: el parque nacional de Oulanka, los 81 km del sendero Karhunkierros y rápidos con rafting de primavera a otoño. La nieve almacenada suele abrir la temporada en octubre y se esquía hasta mayo. En verano toman el relevo los observatorios para ver osos pardos y el premiado bike park."
+      "why": "Ruka es un pueblo de esquí compacto con 41 pistas y 22 remontes en plena zona de actividades al aire libre de Kuusamo. Cerca están el parque nacional de Oulanka, los 81 km del sendero Karhunkierros y rápidos con rafting de primavera a otoño. Gracias a la nieve almacenada, la temporada suele empezar en octubre y se esquía hasta mayo. En verano toman el relevo los observatorios para ver osos pardos y el premiado bike park."
     },
     "posio": {
       "name": "Posio",
@@ -719,10 +719,10 @@ const d: LangData = {
     },
     "ruk-ski-resort": {
       "title": "Estación de esquí de Ruka",
-      "description": "41 pistas, la temporada de esquí más larga de Finlandia (octubre-mayo) y recorridos de fondo a nivel de copa del mundo. Esquí nocturno disponible.",
+      "description": "41 pistas y 22 remontes. La temporada suele ir de octubre a mayo, y los recorridos de fondo tienen nivel de Copa del Mundo. Hay esquí nocturno.",
       "highlights": [
         "41 pistas",
-        "Temporada más larga",
+        "De octubre a mayo",
         "Esquí nocturno"
       ],
       "duration": "Pase diario",

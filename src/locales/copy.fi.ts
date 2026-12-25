@@ -453,7 +453,7 @@ const fi: SectionCopy = {
   },
   destinationsIndex: {
     metaTitle: 'Lapin ja Kuusamon matkakohteet',
-    metaDescription: 'Kymmenen matkakohdetta Suomen Lapissa ja Kuusamossa: Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio ja Tornio.',
+    metaDescription: 'Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio ja Tornio. Kymmenen matkakohdetta Suomen Lapissa ja Kuusamossa.',
     kicker: 'Minne mennä',
     h1: 'Matkakohteet',
     lead: 'Kymmenen matkakohdetta Lapissa ja Kuusamossa. Jokaisella on oma luonteensa ja omat retkensä.',
