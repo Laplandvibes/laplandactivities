@@ -121,13 +121,14 @@ export default function Tanaan({ tieto, tila, nyt, t, locale, paikka: aloitus, k
         <div className="tn-ei"><p>{tila === 'virhe' ? t.virhe : t.eiMitaan}</p>{lista(paikka)}</div>
       )}
 
-      {jatko}
-
       <details className="tn-saannot">
         <summary>{t.naotsikko}<i aria-hidden="true" /></summary>
         <ul>{t.saannot.map((s) => <li key={s}>{s}</li>)}</ul>
       </details>
       {tieto && tulos.ehdotukset.length > 0 && <p className="tn-pieni">{t.luettu.replace('{x}', t.klo.replace('{x}', new Intl.DateTimeFormat(locale, { hour: 'numeric', minute: '2-digit', timeZone: 'Europe/Helsinki' }).format(new Date(tieto.luettu))))}</p>}
+
+      {/* Jatko on viimeisenä: säännöt ja lukuaika koskevat vain yllä olevia retkiä. */}
+      {jatko}
     </div>
     </div>
   );

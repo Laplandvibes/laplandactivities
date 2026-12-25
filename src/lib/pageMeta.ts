@@ -71,7 +71,7 @@ const DESTINATION_META: Record<string, Partial<Record<Lang, string>>> = {
     sv: "Lapplands huvudstad och porten till arktiska äventyr. Här finns Jultomtens by, utmärkta förbindelser och ett stort utbud av vinter- och sommaraktiviteter.",
   },
   posio: {
-    'zh-CN': "以 Riisitunturi 国家公园壮观的雪冠树木和 Korouoma 峡谷的冰封瀑布闻名。远离人迹，纯粹荒野。从罗瓦涅米或 Ruka 出发，当天往返最方便。",
+    'zh-CN': "以里西通图里国家公园壮观的雪冠树木和 Korouoma 峡谷的冰封瀑布闻名。远离人迹，纯粹荒野。从罗瓦涅米或鲁卡出发，当天往返最方便。",
   },
 };
 
@@ -80,10 +80,10 @@ const CATEGORY_META: Record<string, Partial<Record<Lang, string>>> = {
     'zh-CN': "雪地摩托探险之旅、冰上卡丁车、攀冰、河流漂流和野外生存课程。在北极荒野中点燃肾上腺素。拉普兰的探险多半靠引擎，或者离不开冰。",
   },
   animals: {
-    'zh-CN': "哈士奇雪橇、参观驯鹿农场、观赏野生棕熊以及 Ranua 动物园的北极熊。与北极令人惊叹的动物近距离相遇。棕熊观察屋位于 Kuusamo 以东的森林里。",
+    'zh-CN': "哈士奇雪橇、参观驯鹿农场、观赏野生棕熊以及拉努阿动物园的北极熊。与北极令人惊叹的动物近距离相遇。棕熊观察屋位于库萨莫以东的森林里。",
   },
   culture: {
-    'zh-CN': "萨米博物馆、圣诞老人村、冰雪酒店、淘金、紫水晶矿，以及迷人的北极遗产。萨米文化最好的入口是 Inari 的 Siida 和 Levi 的 Samiland。",
+    'zh-CN': "萨米博物馆、圣诞老人村、冰雪酒店、淘金、紫水晶矿，以及迷人的北极遗产。萨米文化最好的入口是伊纳里的 Siida 和莱维的 Samiland。",
     ko: "사미 박물관, 산타클로스 마을, 아이스 호텔, 사금 채취, 자수정 광산, 북극의 매혹적인 유산. 사미 문화는 이나리의 시이다와 레비의 사미란드가 가장 좋은 입구입니다.",
   },
   'northern-lights': {
@@ -104,7 +104,7 @@ const CATEGORY_META: Record<string, Partial<Record<Lang, string>>> = {
     ko: "코타 레스토랑, 야생 식재료 채집, 베리 따기, 별 아래의 순록 디너, 현지 양조장 투어. 이곳의 음식은 불과 계절에 묶여 있습니다.",
   },
   'winter-sports': {
-    'zh-CN': "在拉普兰最好的度假胜地体验高山滑雪、越野滑雪、单板滑雪、胖胎自行车、雪鞋健行和滑冰。本指南里有六座山丘设有缆车：罗瓦涅米上方的 Ounasvaara，以及 Levi、Ylläs、Ruka、Pyhä 和 Suomu。",
+    'zh-CN': "在拉普兰最好的度假胜地体验高山滑雪、越野滑雪、单板滑雪、胖胎自行车、雪鞋健行和滑冰。本指南里有六座山丘设有缆车：罗瓦涅米上方的 Ounasvaara，以及莱维、于拉斯、鲁卡、皮哈和 Suomu。",
   },
 };
 

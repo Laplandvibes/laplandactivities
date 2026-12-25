@@ -296,7 +296,7 @@ export const DESTINATION_PICKS: Record<string, GygPick[]> = {
         "pt-BR": "Passeio Noturno de Moto de Neve com Fogueira e Piquenique",
         ja: "焚き火＆ピクニック付き夜のスノーモービルツアー",
         ko: "저녁 스노모바일 투어(모닥불 & 피크닉 포함)",
-        "zh-CN": "萨里塞尔卡篝火与野餐雪地摩托傍晚之旅",
+        "zh-CN": "萨利色尔卡篝火与野餐雪地摩托傍晚之旅",
       },
     },
     {
@@ -328,7 +328,7 @@ export const DESTINATION_PICKS: Record<string, GygPick[]> = {
         "pt-BR": "Excursão Aurora Boreal e Passeio de Trenó com Renas",
         ja: "オーロラ鑑賞＆トナカイのソリツアー",
         ko: "북극광 & 순록 썰매 투어",
-        "zh-CN": "萨里塞尔卡北极光与驯鹿雪橇之旅",
+        "zh-CN": "萨利色尔卡北极光与驯鹿雪橇之旅",
       },
     },
   ],

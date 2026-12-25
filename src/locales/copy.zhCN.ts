@@ -171,7 +171,7 @@ const zhCN: SectionCopy = {
     },
     gettingThere: {
       title: "如何抵达与租车",
-      body: "这些河流距离机场很远，因此实际上必须有车。罗瓦涅米(RVN)通向西部各河；基蒂莱(KTT)适合前往于莱斯(Ylläs)、科拉里和穆奥尼奥；伊瓦洛(IVL)可达伊纳里、乌茨约基(Utsjoki)、努奥尔加姆(Nuorgam)以及继续驱车前往希尔克内斯之路。有一条值得重申的提醒：许多中介租车进入挪威需要预先授权和一笔跨境费用（曾见约 €60），取车时申报越境，否则合同作废。部分本地供应商将北欧跨境保障作为标准配置。",
+      body: "这些河流距离机场很远，因此实际上必须有车。罗瓦涅米(RVN)通向西部各河；基蒂莱(KTT)适合前往于拉斯(Ylläs)、科拉里和穆奥尼奥；伊瓦洛(IVL)可达伊纳里、乌茨约基(Utsjoki)、努奥尔加姆(Nuorgam)以及继续驱车前往希尔克内斯之路。有一条值得重申的提醒：许多中介租车进入挪威需要预先授权和一笔跨境费用（曾见约 €60），取车时申报越境，否则合同作废。部分本地供应商将北欧跨境保障作为标准配置。",
       cta: "从罗瓦涅米(RVN)租一辆车",
     },
     gear: {
@@ -288,7 +288,7 @@ const zhCN: SectionCopy = {
     imageKicker: '夏季分类',
     imageH3: '8种感受午夜阳光的方式',
     highlights: [
-      { title: '山地徒步', body: 'Pallas-Yllästunturi、Karhunkierros、Hetta-Pallas，长日，无人潮。' },
+      { title: '山地徒步', body: '帕拉斯-于拉斯通图里、Karhunkierros、Hetta-Pallas，长日，无人潮。' },
       { title: '皮划艇与桨板', body: '伊纳里湖的群岛、午夜太阳下的湖面，镜面般的水色持续到凌晨一点。' },
       { title: '鲑鱼飞钓', body: 'Tornionjoki 鲑鱼洄游的高峰在6–7月。' },
       { title: '午夜阳光行程', body: '摄影、采集、山地骑行，24小时日光。' },
@@ -358,7 +358,7 @@ const zhCN: SectionCopy = {
   },
   home: {
     metaTitle: "拉普兰旅游活动与行程",
-    metaDescription: "在罗瓦涅米、莱维、于拉斯、萨里塞尔卡等10个目的地预订雪地摩托、哈士奇雪橇、极光追寻与烟熏桑拿。",
+    metaDescription: "在罗瓦涅米、莱维、于拉斯、萨利色尔卡等10个目的地预订雪地摩托、哈士奇雪橇、极光追寻与烟熏桑拿，行程均由当地公司带领。",
     ogTitle: 'LaplandActivities: 精选北极体验',
     categoriesKicker: '可以做什么',
     categoriesH2: '选择您的冒险',
@@ -495,7 +495,7 @@ const zhCN: SectionCopy = {
       ],
       yllas: [
         { tip: '于拉斯拥有芬兰数一数二黑暗清澈的极光夜空。', icon: '✨' },
-        { tip: 'Äkäslompolo一侧更安静，酒吧都在Ylläsjärvi一侧。', icon: '🏔️' },
+        { tip: '阿卡斯隆波洛一侧更安静，酒吧都在于拉斯耶尔维一侧。', icon: '🏔️' },
         { tip: '300公里的越野滑雪道是芬兰数一数二的，三月中旬最佳。', icon: '🎿' },
       ],
       saariselka: [
@@ -514,7 +514,7 @@ const zhCN: SectionCopy = {
         { tip: '鲁卡10月便开放滑雪，芬兰最早。', icon: '⛷️' },
       ],
       posio: [
-        { tip: 'Riisitunturi的雾凇树景在1至3月最佳。', icon: '🌲' },
+        { tip: '里西通图里的雾凇树景在1至3月最佳。', icon: '🌲' },
         { tip: '前往Korouoma冰瀑需先走3公里林间小路。', icon: '🧊' },
         { tip: 'Pentik工厂直营店全年30–50%折扣。', icon: '🏺' },
       ],
@@ -607,7 +607,7 @@ const zhCN: SectionCopy = {
         ]
       },
       "lev-husky-safari": {
-        "duration": "约 3 小时。接送地点为 Levi 中心（Hissitie 11）",
+        "duration": "约 3 小时。接送地点为莱维中心（Hissitie 11）",
         "age": "4 岁起。13 岁起按成人价。",
         "group": null,
         "notFor": [
