@@ -57,9 +57,9 @@ const bearKuusamo: Partner = {
   // Pidempi kuvaus näkyy vain desktopissa (sm+). Sama hyväksytty teksti kuin
   // AdUnitin `sub` shared/ads/advertisers/bearkuusamo.ts:ssä.
   description:
-    'Kuusamon alkuperäinen karhuopas, yli kaksikymmentä vuotta itärajan metsissä. Katsele villejä ruskeakarhuja, ahmoja ja merikotkia kuvauskojusta.',
+    'Kuusamon vanhin karhunkatseluyritys, yli kaksikymmentä vuotta itärajan metsissä. Katsele villejä ruskeakarhuja, ahmoja ja merikotkia kuvauskojusta.',
   descriptionEn:
-    "Kuusamo's original bear guides, over twenty years in the eastern border forests. Watch wild brown bears, wolverine and sea eagles from a photography hide.",
+    "Kuusamo's original bear guides, over twenty years in the eastern border forests. Watch wild brown bears, wolverines and sea eagles from a photography hide.",
   descriptionSv:
     'Kuusamos ursprungliga björnguider, över tjugo år i gränsskogarna i öster. Se vilda brunbjörnar, järv och havsörnar från ett fotogömsle.',
   // Linkki myytyyn esittelyartikkeliin LaplandVibes-blogissa (Vesa 2026-07-27).
@@ -77,24 +77,24 @@ const bearKuusamo: Partner = {
   // blogi kieliprefiksillä (huom. hubin lyhyet /kr/ /cn/ /br/).
   i18n: {
     de: {
-      tagline: 'Eine Nacht im Bärenversteck, am Rand Lapplands',
-      description: 'Kuusamos ursprüngliche Bärenführer, über zwanzig Jahre in den Wäldern an der Ostgrenze. Beobachte wilde Braunbären, Vielfraße und Seeadler aus einem Fotoversteck.',
-      cta: 'Bärenansitz buchen',
+      tagline: 'Eine Nacht in der Bärenbeobachtungshütte, am Rand Lapplands',
+      description: 'Die Bärenguides der ersten Stunde in Kuusamo, seit über zwanzig Jahren in den Wäldern an der Ostgrenze. Beobachten Sie wilde Braunbären, Vielfraße und Seeadler aus einem Fotoversteck.',
+      cta: 'Bärenbeobachtung buchen',
       articleLabel: 'Artikel lesen',
       articleUrl: 'https://laplandvibes.com/de/blog/bear-kuusamo/',
       url: 'https://go.laplandvibes.com/go/bearkuusamo?sid=home_card_a&dest=https%3A%2F%2Fbearkuusamo.com%2Fde%2F',
     },
     fr: {
       tagline: 'Une nuit dans un affût à ours, en lisière de Laponie',
-      description: "Les guides ours originels de Kuusamo, plus de vingt ans dans les forêts de la frontière est. Observez des ours bruns sauvages, des gloutons et des pygargues depuis un affût photo.",
+      description: "Les premiers guides d'observation des ours à Kuusamo, avec plus de vingt ans dans les forêts de la frontière est. Observez des ours bruns sauvages, des gloutons et des pygargues depuis un affût photo.",
       cta: 'Réserver l\'observation',
       articleLabel: "Lire l'article",
       articleUrl: 'https://laplandvibes.com/fr/blog/bear-kuusamo/',
       url: 'https://go.laplandvibes.com/go/bearkuusamo?sid=home_card_a&dest=https%3A%2F%2Fbearkuusamo.com%2Ffr%2F',
     },
     es: {
-      tagline: 'Una noche en un escondite de osos, al borde de Laponia',
-      description: 'Los guías de osos originales de Kuusamo, más de veinte años en los bosques de la frontera oriental. Observe osos pardos salvajes, glotones y pigargos desde un escondite fotográfico.',
+      tagline: 'Una noche en un puesto de observación de osos, al borde de Laponia',
+      description: 'Los guías de osos originales de Kuusamo, más de veinte años en los bosques de la frontera oriental. Observe osos pardos salvajes, glotones y pigargos desde un puesto para fotógrafos.',
       cta: 'Reservar la observación',
       articleLabel: 'Leer el artículo',
       articleUrl: 'https://laplandvibes.com/es/blog/bear-kuusamo/',
@@ -102,14 +102,14 @@ const bearKuusamo: Partner = {
     },
     it: {
       tagline: 'Una notte in un capanno degli orsi, ai margini della Lapponia',
-      description: "Le guide originali di Kuusamo, oltre vent'anni nelle foreste del confine orientale. Osservi orsi bruni selvatici, ghiottoni e aquile di mare da un capanno fotografico.",
-      cta: 'Prenoti l\'osservazione',
+      description: "Le storiche guide di Kuusamo per l'osservazione degli orsi, da oltre vent'anni nelle foreste del confine orientale. Osservi orsi bruni selvatici, ghiottoni e aquile di mare da un capanno fotografico.",
+      cta: 'Prenota l\'osservazione degli orsi',
       articleLabel: "Leggi l'articolo",
       articleUrl: 'https://laplandvibes.com/it/blog/bear-kuusamo/',
       url: 'https://go.laplandvibes.com/go/bearkuusamo?sid=home_card_a&dest=https%3A%2F%2Fbearkuusamo.com%2Fit%2F',
     },
     nl: {
-      tagline: 'Een nacht in een berenhut, aan de rand van Lapland',
+      tagline: 'Een nacht in een berenkijkhut, aan de rand van Lapland',
       description: 'De oorspronkelijke berengidsen van Kuusamo, ruim twintig jaar in de bossen aan de oostgrens. Bekijk wilde bruine beren, veelvraten en zeearenden vanuit een fotohut.',
       cta: 'Boek uw berenobservatie',
       articleLabel: 'Lees het artikel',
@@ -117,32 +117,32 @@ const bearKuusamo: Partner = {
       url: 'https://go.laplandvibes.com/go/bearkuusamo?sid=home_card_a&dest=https%3A%2F%2Fbearkuusamo.com%2Fnl%2F',
     },
     ja: {
-      tagline: 'クマのブラインドで過ごす一夜、ラップランドの縁で',
-      description: 'クーサモで最も歴史あるクマ観察ガイド。東の国境の森で20年以上。フォトブラインドから野生のヒグマ、クズリ、オジロワシを観察できます。',
+      tagline: 'ラップランドとの境で過ごす、クマの観察小屋での一夜',
+      description: 'クーサモで最も歴史あるクマ観察ガイド。東の国境の森で20年以上。撮影用の観察小屋から野生のヒグマ、クズリ、オジロワシを観察できます。',
       cta: 'クマ観察を予約する',
       articleLabel: '記事を読む',
       articleUrl: 'https://laplandvibes.com/ja/blog/bear-kuusamo/',
       url: 'https://go.laplandvibes.com/go/bearkuusamo?sid=home_card_a',
     },
     ko: {
-      tagline: '곰 은신처에서의 하룻밤, 라플란드 가장자리에서',
-      description: '쿠사모에서 가장 오래된 곰 관찰 가이드. 동쪽 국경의 숲에서 20년 이상. 사진 은신처에서 야생 불곰, 울버린, 흰꼬리수리를 관찰하세요.',
+      tagline: '라플란드 가장자리, 곰 관찰용 은신처에서 보내는 하룻밤',
+      description: '쿠사모에서 가장 오래된 곰 관찰 업체. 동쪽 국경의 숲에서 20년 이상. 촬영용 은신처에서 야생 불곰, 울버린, 흰꼬리수리를 관찰하세요.',
       cta: '곰 관찰 예약하기',
       articleLabel: '기사 읽기',
       articleUrl: 'https://laplandvibes.com/kr/blog/bear-kuusamo/',
       url: 'https://go.laplandvibes.com/go/bearkuusamo?sid=home_card_a',
     },
     pt: {
-      tagline: 'Uma noite em um esconderijo de ursos, na borda da Lapônia',
-      description: 'Os guias de ursos originais de Kuusamo, mais de vinte anos nas florestas da fronteira leste. Observe ursos-pardos selvagens, carcajus e águias-rabalvas de um esconderijo fotográfico.',
+      tagline: 'Uma noite em um esconderijo de observação de ursos, na borda da Lapônia',
+      description: 'Pioneiros da observação de ursos em Kuusamo, há mais de vinte anos nas florestas da fronteira leste. Observe ursos-pardos selvagens, carcajus e águias-rabalvas de um esconderijo fotográfico.',
       cta: 'Reserve a observação',
       articleLabel: 'Leia o artigo',
       articleUrl: 'https://laplandvibes.com/br/blog/bear-kuusamo/',
       url: 'https://go.laplandvibes.com/go/bearkuusamo?sid=home_card_a',
     },
     zh: {
-      tagline: '在熊隐蔽屋度过一夜，拉普兰边缘',
-      description: '库萨莫历史最悠久的观熊向导，在东部边境森林已超过二十年。从摄影隐蔽屋观察野生棕熊、貂熊和白尾海雕。',
+      tagline: '在拉普兰边缘的观熊隐蔽屋过一夜',
+      description: '库萨莫历史最悠久的观熊公司，在东部边境森林已超过二十年。从摄影隐蔽屋观察野生棕熊、貂熊和白尾海雕。',
       cta: '预订观熊之夜',
       articleLabel: '阅读专题',
       articleUrl: 'https://laplandvibes.com/cn/blog/bear-kuusamo/',
@@ -208,7 +208,7 @@ const samiVillageInari: Partner = {
     es: {
       tagline: 'Escuche yoik en una kota de Nellim',
       description: 'Kessijärven Helmin Teija, sami de Inari, habla de la cultura sami y canta yoik en una kota de Nellim, a orillas del lago Inari. El espectáculo se puede encargar para un grupo o una pareja.',
-      cta: 'Solicitar una cotización',
+      cta: 'Solicitar presupuesto',
       articleLabel: 'Leer el artículo',
       articleUrl: 'https://laplandvibes.com/es/blog/sami-village-nellim/',
     },
@@ -241,7 +241,7 @@ const samiVillageInari: Partner = {
       articleUrl: 'https://laplandvibes.com/kr/blog/sami-village-nellim/',
     },
     zh: {
-      tagline: '来内利姆的科塔聆听约伊克',
+      tagline: '来内利姆的科塔（kota）聆听约伊克',
       description: '伊纳里萨米人 Kessijärven Helmin Teija 在伊纳里湖畔内利姆的科塔里讲述萨米文化，并唱约伊克。表演可为团体或两人预订。',
       cta: '申请报价',
       articleLabel: '阅读文章',
@@ -302,7 +302,7 @@ const samiVillageSaariselka: Partner = {
     es: {
       tagline: 'Un espectáculo sami en el centro de Saariselkä',
       description: 'A partir de noviembre de 2026, Kessijärven Helmin Teija canta yoik y habla de la cultura sami en Ságe, Lutontie 2 A 8. El espectáculo se ofrece algunas noches por semana y dura poco menos de una hora.',
-      cta: 'Reservar un lugar',
+      cta: 'Reservar plaza',
       articleLabel: 'Leer el artículo',
       articleUrl: 'https://laplandvibes.com/es/blog/sami-village-nellim/',
     },

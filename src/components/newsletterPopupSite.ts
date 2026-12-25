@@ -23,13 +23,13 @@ export const POPUP_COPY: NewsletterPopupCopy = {
     description: 'LaplandVibes創業者。ハスキー、スノーモービル、トナカイ、夏にはパドリングも。季節ごとにラップランドで何をするとよいか、早めの予約が必要なのはどのツアーかをご紹介します。',
   },
   es: {
-    description: 'Fundador de LaplandVibes. Huskies, motonieves, renos y, en verano, kayak. Le cuento qué vale la pena hacer en Laponia en cada estación del año y qué excursiones hay que reservar con anticipación.',
+    description: 'Fundador de LaplandVibes. Huskies, motos de nieve, renos y, en verano, kayak. Le cuento qué vale la pena hacer en Laponia en cada estación del año y qué excursiones hay que reservar con anticipación.',
   },
   'pt-BR': {
     description: 'Fundador do LaplandVibes. Huskies, motos de neve, renas e, no verão, caiaque. Conto para você o que vale a pena fazer na Lapônia em cada estação do ano e quais passeios é preciso reservar com antecedência.',
   },
   'zh-CN': {
-    description: 'LaplandVibes创始人。哈士奇、雪地摩托、驯鹿，夏天还有皮划艇。我会告诉你在拉普兰什么季节玩什么，哪些行程需要提前预订。',
+    description: 'LaplandVibes创始人。哈士奇、雪地摩托、驯鹿，夏天还有皮划艇。我会告诉您在拉普兰什么季节玩什么，哪些行程需要提前预订。',
   },
   ko: {
     description: 'LaplandVibes 창립자. 허스키와 스노모빌, 순록, 여름이면 패들링까지. 계절마다 라플란드에서 무엇을 하면 좋은지, 어떤 투어는 미리 예약해야 하는지 알려드립니다.',

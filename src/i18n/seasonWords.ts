@@ -106,7 +106,7 @@ export const SEASON_SECTIONS: Record<Lang, {
     accessLabel: 'Cómo llegar',
     bestForLabel: 'Ideal para',
     elevationLabel: 'Punto más alto',
-    operatorsShort: 'Operadores',
+    operatorsShort: 'Operadoras',
   },
   'pt-BR': {
     inSeasonKicker: 'Quando ir',
@@ -116,7 +116,7 @@ export const SEASON_SECTIONS: Record<Lang, {
     whyKicker: 'O destino',
     whyH2: (p) => `Por que ir a ${p}`,
     goodToKnowKicker: 'Em resumo',
-    goodToKnowH2: 'Bom saber',
+    goodToKnowH2: 'É bom saber',
     accessLabel: 'Como chegar',
     bestForLabel: 'Ideal para',
     elevationLabel: 'Ponto mais alto',
@@ -138,8 +138,8 @@ export const SEASON_SECTIONS: Record<Lang, {
   },
   ko: {
     inSeasonKicker: '방문 시기',
-    inSeasonNow: (s) => `지금이 최고: ${s}`,
-    alsoGreat: (s) => `이것도 놓치지 마세요: ${s}`,
+    inSeasonNow: (s) => `지금 추천하는 계절: ${s}`,
+    alsoGreat: (s) => `이 계절도 좋습니다: ${s}`,
     yearRound: '연중',
     whyKicker: '여행지',
     whyH2: (p) => `${p}을(를) 찾는 이유`,
@@ -179,7 +179,7 @@ export const SEASON_SECTIONS: Record<Lang, {
     operatorsShort: 'Operatori',
   },
   nl: {
-    inSeasonKicker: 'Wanneer gaan',
+    inSeasonKicker: 'Beste reistijd',
     inSeasonNow: (s) => `Nu op zijn best: ${s.toLowerCase()}`,
     alsoGreat: (s) => `Ook de moeite waard: ${s.toLowerCase()}`,
     yearRound: 'het hele jaar',
@@ -195,16 +195,16 @@ export const SEASON_SECTIONS: Record<Lang, {
   sv: {
     inSeasonKicker: 'När du bör åka',
     inSeasonNow: (s) => `Bäst just nu: ${s.toLowerCase()}`,
-    alsoGreat: (s) => `Också värt det: ${s.toLowerCase()}`,
+    alsoGreat: (s) => `Också värt en resa: ${s.toLowerCase()}`,
     yearRound: 'året runt',
     whyKicker: 'Platsen',
     whyH2: (p) => `Varför åka till ${p}`,
     goodToKnowKicker: 'I korthet',
     goodToKnowH2: 'Bra att veta',
-    accessLabel: 'Ta dig dit',
+    accessLabel: 'Så tar du dig dit',
     bestForLabel: 'Passar bäst för',
     elevationLabel: 'Högsta punkt',
-    operatorsShort: 'Researrangörer',
+    operatorsShort: 'Arrangörer',
   },
 };
 

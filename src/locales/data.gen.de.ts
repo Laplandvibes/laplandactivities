@@ -6,7 +6,7 @@ const d: LangData = {
   "categories": {
     "fishing": {
       "name": "Angeln & Eisangeln",
-      "description": "Kostenloses Eisangeln auf zugefrorenen Seen, lizenzierte Lachsflüsse wie der Tornio und Königskrabben-Safaris über die norwegische Grenze. Die Fischbestände zuerst: die Regeln kennen und zurücksetzen, was der Fluss zurückbraucht."
+      "description": "Kostenloses Eisangeln auf zugefrorenen Seen, lizenzpflichtige Lachsflüsse wie der Tornio und Königskrabben-Safaris über die norwegische Grenze. Kennen Sie die Regeln und setzen Sie zurück, was der Fluss zurückbraucht."
     },
     "adventure": {
       "name": "Abenteuer",
@@ -18,7 +18,7 @@ const d: LangData = {
     },
     "northern-lights": {
       "name": "Nordlichter",
-      "description": "Geführte Nordlichtjagden, Fototouren, Verfolgungsfahrten mit dem Schneemobil und Schneeschuhtouren unter den tanzenden Lichtern."
+      "description": "Geführte Nordlichtjagden, Fototouren, Schneemobilfahrten und Schneeschuhtouren unter den tanzenden Lichtern."
     },
     "winter-sports": {
       "name": "Wintersport",
@@ -30,7 +30,7 @@ const d: LangData = {
     },
     "culture": {
       "name": "Kultur und Erbe",
-      "description": "Sami-Museen, das Weihnachtsmanndorf, Eishotels, Goldwaschen, Amethystminen und das faszinierende Erbe der Arktis."
+      "description": "Sámi-Museen, das Weihnachtsmanndorf, Eishotels, Goldwaschen, Amethystminen und das faszinierende Erbe der Arktis."
     },
     "summer": {
       "name": "Sommerabenteuer",
@@ -46,9 +46,9 @@ const d: LangData = {
       "name": "Rovaniemi",
       "tagline": "Die offizielle Heimatstadt des Weihnachtsmanns",
       "description": "Die Hauptstadt Lapplands und das Tor zu arktischen Abenteuern. Hier finden Sie das Weihnachtsmanndorf, hervorragende Verkehrsverbindungen und eine große Auswahl an Winter- und Sommeraktivitäten.",
-      "access": "Direktflug ab Helsinki (1 Std. 15)",
-      "bestFor": "Erste Reisen und Familien",
-      "why": "In Rovaniemi sitzt Lapplands Infrastruktur: internationaler Flughafen, Endstation des Nachtzugs und die größte Tourenauswahl der Region. Neben dem Weihnachtsmanndorf warten das Arktikum-Museum am Flussufer, die Pisten des Ounasvaara direkt über der Stadt und Dutzende Husky-, Rentier- und Polarlicht-Anbieter im Umkreis von 20 Minuten. Ideal für Erstbesucher und Familien. Den Polarkreis überqueren Sie gratis, die Urkunde dagegen ist ein kostenpflichtiges Souvenir aus der Touristeninformation am Polarkreis, dem Polarkreisturm oder dem Laden des Weihnachtshauses – nicht aus dem Postamt."
+      "access": "Direktflug ab Helsinki (1 Std. 20 Min.)",
+      "bestFor": "Erstbesucher und Familien",
+      "why": "Rovaniemi hat Lapplands Infrastruktur, vom internationalen Flughafen über den Nachtzug aus Helsinki bis zur größten Tourenauswahl der Region. Neben dem Weihnachtsmanndorf warten das Arktikum-Museum am Flussufer, die Pisten des Ounasvaara direkt über der Stadt und Dutzende Husky-, Rentier- und Polarlicht-Anbieter im Umkreis von 20 Minuten. Ideal für Erstbesucher und Familien. Den Polarkreis überqueren Sie gratis, die Urkunde dagegen ist ein kostenpflichtiges Souvenir. Sie bekommen sie in der Touristeninformation am Polarkreis, im Polarkreisturm oder im Laden des Weihnachtshauses, nicht im Postamt."
     },
     "levi": {
       "name": "Levi",
@@ -56,55 +56,55 @@ const d: LangData = {
       "description": "Skigebiet mit 44 Pisten und 230 km Langlaufloipen. Lebhaftes Après-Ski im Hullu Poro und ganzjährige Outdoor-Aktivitäten.",
       "access": "Flughafen Kittilä (15 Min. mit dem Auto)",
       "bestFor": "Skifahrer und aktive Reisende",
-      "why": "Levi packt 44 Pisten und 26 Lifte, darunter zwei Gondelbahnen, in ein einziges Dorf, in dem alles zu Fuß erreichbar ist, am Fuß des Levitunturi. Jeden November eröffnet hier der alpine Weltcup seine Slalomsaison, und nach Liftschluss zieht die Menge ins Après-Ski des Hullu Poro. Perfekt für Skifahrer und Gruppen, die Restaurants und Nachtleben in Gehweite wollen; im Sommer bringt die Gondel Biker in den Levi Bike Park."
+      "why": "Levi packt 44 Pisten und 26 Lifte, darunter zwei Gondelbahnen, in ein einziges Dorf, in dem alles zu Fuß erreichbar ist, am Fuß des Levitunturi. Jeden November eröffnet hier der alpine Weltcup seine Slalomsaison, und nach Liftschluss zieht die Menge ins Après-Ski des Hullu Poro. Gut für Skifahrer und Gruppen, die Restaurants und Nachtleben in Gehweite wollen; im Sommer bringt die Gondel Biker in den Levi Bike Park."
     },
     "yllas": {
       "name": "Ylläs",
-      "tagline": "Zwei Dörfer, ein Fjell, ein Nationalpark",
-      "description": "Zwei Skigebiete auf beiden Seiten des Fjälls Ylläs bieten die längsten Abfahrten Finnlands, bis zu 3 km. Ein ruhigeres, authentischeres Lappland-Erlebnis mit dem Nationalpark Pallas-Yllästunturi.",
+      "tagline": "Zwei Dörfer, ein Fjäll, ein Nationalpark",
+      "description": "Zwei Skigebiete auf beiden Seiten des Fjälls Ylläs bieten die längsten Abfahrten Finnlands, bis zu 3 km. Ein ruhigeres Lappland-Erlebnis am Nationalpark Pallas-Yllästunturi.",
       "access": "Flug nach Kittilä (35 Min. mit dem Auto)",
       "bestFor": "Naturliebhaber und erfahrene Skifahrer",
-      "why": "Ylläs besteht aus zwei ruhigen Dörfern, Äkäslompolo und Ylläsjärvi, auf beiden Seiten eines großen Fjälls: zusammen 63 Pisten und mit über drei Kilometern die längsten Abfahrten Finnlands. Drumherum liegen rund 300 km gespurte Loipen bis in den Nationalpark Pallas-Yllästunturi. Die bessere Wahl als Levi für dunklen Polarlichthimmel, Nationalpark-Stille und lange Skitage; Äkäslompolo ist die ruhigere Seite, in Ylläsjärvi sind die Bars."
+      "why": "Ylläs besteht aus zwei ruhigen Dörfern, Äkäslompolo und Ylläsjärvi, auf beiden Seiten eines großen Fjälls. Zusammen haben sie 63 Pisten und mit drei Kilometern die längsten Abfahrten Finnlands. Drumherum liegen rund 300 km gespurte Loipen bis in den Nationalpark Pallas-Yllästunturi. Die bessere Wahl als Levi für dunklen Polarlichthimmel, Nationalpark-Stille und lange Skitage; Äkäslompolo ist die ruhigere Seite, in Ylläsjärvi sind die Bars."
     },
     "saariselka": {
       "name": "Saariselkä",
       "tagline": "Tor zum Nationalpark Urho Kekkonen",
-      "description": "Das nördlichste Skigebiet Finnlands, am Rand eines der größten Wildnisgebiete Europas. Berühmt für die Nordlichtbeobachtung, das Goldwaschen und die legendäre Rauchsauna von Kiilopää.",
+      "description": "Das nördlichste Skigebiet Finnlands, am Rand des Urho-Kekkonen-Nationalparks. Bekannt für die Nordlichtbeobachtung, das Goldwaschen und die Rauchsauna von Kiilopää.",
       "access": "Flug nach Ivalo (30 Min. mit dem Auto)",
       "bestFor": "Wildnissuchende und Nordlichtjäger",
       "why": "Saariselkä liegt am Rand des Urho-Kekkonen-Nationalparks; markierte Wege und offene Wildnishütten beginnen direkt im Dorf. So weit im Norden stehen die Polarlicht-Chancen von September bis April gut, dazu kommen Goldwaschen in Tankavaara, wo jeder Fund Ihnen gehört, und die Rauchsauna von Kiilopää mit anschließendem Bad im Schnee. Am besten für Reisende, denen Wildnis vor Service geht."
     },
     "inari": {
       "name": "Inari",
-      "tagline": "Herz der Sami-Kultur",
-      "description": "Am Ufer des Inarisees mit über 3.000 Inseln gelegen, ist Inari die kulturelle Hauptstadt der finnischen Sami. Hier finden Sie das Siida-Museum und unberührte Natur.",
-      "access": "Flug nach Ivalo (40 Min. mit dem Auto)",
+      "tagline": "Samisches Museum Siida und Inarisee",
+      "description": "Am Ufer des Inarisees mit über 3.000 Inseln gelegen, ist Inari die kulturelle Hauptstadt der finnischen Sámi. Hier finden Sie das Siida-Museum und unberührte Natur.",
+      "access": "Flug nach Ivalo (45 Min. mit dem Auto)",
       "bestFor": "Kulturentdecker und Fotografen",
-      "why": "Inari ist Sitz des finnischen Sami-Parlaments und der beste Ort, lebendige Sami-Kultur zu erleben: erst das Siida-Museum, im Sommer dann eine Bootsfahrt über den Inarisee vorbei an der heiligen Insel Ukonsaari. Das Dorf ist klein, die Wildnis riesig; zur Wildniskirche von Pielpajärvi wandert man durch alten Kiefernwald. Ideal für Reisende, die wegen Kultur, Fotografie und Stille kommen."
+      "why": "Inari ist Sitz des finnischen Sámi-Parlaments und der beste Ort, lebendige Sámi-Kultur zu erleben. Beginnen Sie im Siida-Museum und machen Sie im Sommer eine Bootsfahrt über den Inarisee, vorbei an der heiligen Insel Ukonsaari. Das Dorf ist klein, die Wildnis riesig; zur Wildniskirche von Pielpajärvi wandert man durch alten Kiefernwald. Ideal für Reisende, die wegen Kultur, Fotografie und Stille kommen."
     },
     "ruka": {
       "name": "Ruka und Kuusamo",
-      "tagline": "Finnlands Hauptstadt der Wildnis",
-      "description": "Heimat des legendären Bärenpfads Karhunkierros, des Nationalparks Oulanka und eines der besten Skigebiete Finnlands. Berühmt für Bärenbeobachtung, Rafting und die längste Skisaison. Ruka liegt in Kuusamo, knapp südlich der Grenze Lapplands, mit demselben Schnee und demselben nordischen Winter.",
-      "access": "Flug nach Kuusamo (25 Min. mit dem Auto)",
+      "tagline": "Saison meist von Oktober bis Mai",
+      "description": "Ausgangspunkt für den Fernwanderweg Karhunkierros und den Nationalpark Oulanka, dazu ein Skigebiet mit 41 Pisten. Berühmt für Bärenbeobachtung, Rafting und eine Skisaison, die meist von Oktober bis in den Mai dauert. Ruka liegt in Kuusamo, knapp südlich der Grenze Lapplands, mit demselben Schnee und demselben nordischen Winter.",
+      "access": "Flug nach Kuusamo (30 Min. mit dem Auto)",
       "bestFor": "Wanderer, Skifahrer und Tierliebhaber",
-      "why": "Ruka ist ein kompaktes Skidorf mit 41 Pisten und 22 Liften mitten in Kuusamos Outdoor-Land: Oulanka-Nationalpark, der 81 km lange Karhunkierros und Stromschnellen mit Rafting von Frühjahr bis Herbst. Dank Schneedepot öffnet das Gebiet im Oktober, und der Betrieb läuft bis in den Mai, die längste Saison Finnlands. Im Sommer treten Braunbär-Verstecke und der prämierte Bikepark an ihre Stelle."
+      "why": "Ruka ist ein kompaktes Skidorf mit 41 Pisten und 22 Liften mitten in Kuusamos Outdoor-Land. In der Nähe liegen der Oulanka-Nationalpark, der 81 km lange Karhunkierros und Stromschnellen mit Rafting von Frühjahr bis Herbst. Dank Schneedepot öffnet das Gebiet meist im Oktober, und der Betrieb läuft bis in den Mai. Im Sommer sind die Beobachtungshütten für Braunbären und der prämierte Bikepark an der Reihe."
     },
     "posio": {
       "name": "Posio",
-      "tagline": "Verborgenes Juwel Ostlapplands",
+      "tagline": "Riisitunturi und die Eisfälle von Korouoma",
       "description": "Berühmt für die spektakulären schneegekrönten Bäume des Nationalparks Riisitunturi und die gefrorenen Wasserfälle des Korouoma-Canyons. Abseits der ausgetretenen Pfade, pure Wildnis.",
       "access": "Mit dem Auto ab Rovaniemi (2 Std.) oder Ruka (1 Std.)",
       "bestFor": "Entdecker abseits der ausgetretenen Pfade",
-      "why": "Posios Trümpfe stammen aus der Natur: die vom Frost zu Skulpturen gebogenen Tykky-Bäume des Riisitunturi und die bis zu 40 Meter hohen gefrorenen Wasserfälle der Korouoma-Schlucht. Dazu kommt Pentik, die nördlichste Keramikfabrik der Welt mit Galerien und Outlet. Ein Auto ist nötig; Posio passt gut zu einer Ruka- oder Rovaniemi-Reise, und die Tykky-Bäume sind von Januar bis März am schönsten."
+      "why": "Posios Trümpfe stammen aus der Natur. Am Riisitunturi biegt der Frost die Tykky-Bäume zu Skulpturen, und in der Korouoma-Schlucht hängen bis zu 40 Meter hohe gefrorene Wasserfälle. Dazu kommt Pentik, die nördlichste Keramikfabrik der Welt mit Galerien und Outlet. Ein Auto ist nötig; Posio passt gut zu einer Ruka- oder Rovaniemi-Reise, und die Tykky-Bäume sind von Januar bis März am schönsten."
     },
     "tornio": {
       "name": "Tornio, Haparanda und Kemi",
       "tagline": "Arktische Abenteuer an der Grenze",
-      "description": "Die Grenzstadt zwischen Finnland und Schweden, das Tor zu einzigartigen arktischen Erlebnissen. Mit der legendären Fahrt auf dem Eisbrecher Sampo, dem SnowCastle Winter Park und Europas größtem frei fließendem Lachsfluss.",
-      "access": "Flug nach Kemi (15 Min. mit dem Auto)",
-      "bestFor": "Einzigartige Erlebnisse und Familienspaß",
-      "why": "Tornio und Haparanda sind eine Stadt in zwei Ländern: Man überquert die Grenze zu Fuß mitten auf der Einkaufsstraße, IKEA Haparanda liegt direkt am Übergang, und eine Golfrunde wechselt viermal Land und Zeitzone. Kemi, 25 Minuten entfernt, bietet die Eisbrecher-Sampo-Fahrt und den winterlichen Schneepark des SnowCastle-Areals. Am Tornionjoki, Europas größtem frei fließendem Lachsfluss, wird an den Kukkolankoski-Stromschnellen im Sommer noch traditionell mit dem Kescher gefischt."
+      "description": "Die Grenzstadt zwischen Finnland und Schweden, das Tor zu arktischen Erlebnissen. Mit der legendären Fahrt auf dem Eisbrecher Sampo, dem SnowCastle Winter Park und Europas größtem frei fließendem Lachsfluss.",
+      "access": "Flug nach Kemi (10–25 Min. mit dem Auto)",
+      "bestFor": "Besondere Erlebnisse und Familienspaß",
+      "why": "Tornio und Haparanda sind eine Stadt in zwei Ländern. Man überquert die Grenze zu Fuß mitten auf der Einkaufsstraße, IKEA Haparanda liegt direkt am Übergang, und bei einer Golfrunde wechseln Sie viermal Land und Zeitzone. Kemi, 25 Minuten entfernt, bietet die Eisbrecher-Sampo-Fahrt und den winterlichen Schneepark des SnowCastle-Areals. Am Tornionjoki, Europas größtem frei fließendem Lachsfluss, wird an den Kukkolankoski-Stromschnellen im Sommer noch traditionell mit dem Kescher gefischt."
     },
     "pyha-luosto": {
       "name": "Pyhä-Luosto",
@@ -112,7 +112,7 @@ const d: LangData = {
       "description": "Zwei Fjälldörfer, Pyhä und Luosto, verbunden durch eine uralte Fjällkette, dazwischen der Nationalpark Pyhä-Luosto. Skifahren, Schneeschuhwandern und eigene Amethyste am Lampivaara graben.",
       "access": "Flug nach Rovaniemi (1 Std. 30 Min. Fahrt)",
       "bestFor": "Nationalpark-Skifahrer und Familien",
-      "why": "Der Nationalpark zwischen den beiden Dörfern ist der eigentliche Grund: Isokuru, Finnlands tiefste Schlucht mit rund 220 Metern, Bohlenwege durch alten Wald und weite Blicke von Lapplands ältester Fjällkette. Auf dem Lampivaara in Luosto graben Sie in Europas einziger aktiver Amethystmine Ihren eigenen Stein und behalten ihn; im Winter zieht ein beheizter Schneezug hinauf. Zu Pyhäs Pisten gehört Huttu-Ukko, eine Buckelpiste mit Weltcup-Vergangenheit, Familien finden sanftes Gelände ohne Wartezeiten."
+      "why": "Der eigentliche Grund für eine Reise ist der Nationalpark zwischen den beiden Dörfern, mit Isokuru, der mit rund 220 Metern tiefsten Schlucht Finnlands, mit Bohlenwegen durch alten Wald und weiten Blicken von Lapplands ältester Fjällkette. Auf dem Lampivaara in Luosto graben Sie in Europas einziger aktiver Amethystmine Ihren eigenen Stein und behalten ihn; im Winter zieht ein beheizter Schneezug hinauf. Zu Pyhäs Pisten gehört Huttu-Ukko, eine Buckelpiste mit Weltcup-Vergangenheit, Familien finden sanftes Gelände ohne Wartezeiten."
     },
     "kemijarvi": {
       "name": "Kemijärvi",
@@ -120,7 +120,7 @@ const d: LangData = {
       "description": "Finnlands nördlichste Stadt liegt an ihrem eigenen See, wo der Nachtzug Santa Claus Express endet. Eine ruhige Basis für Ost-Lappland, Pyhä nur 50 km entfernt.",
       "access": "Nachtzug ab Helsinki oder Auto ab Rovaniemi (1 Std.)",
       "bestFor": "Bahnreisende und Ruhesuchende",
-      "why": "Kemijärvi ist die Stadt, in der der Santa Claus Express endet: Eine Abfahrt pro Tag fährt über Rovaniemi hinaus, Sie schlafen im Zug und wachen am See auf. Seit 1985 richtet die Stadt eine internationale Holzbildhauerwoche aus, deren große Skulpturen das ganze Jahr im Stadtbild stehen. Am Ufer von Uitonniemi verbindet Santa’s Little Village ein kleines Blockhotel mit Weihnachtsmann-Besuchen und Polarlicht-Touren, der Skiberg Suomu ist 40 Autominuten entfernt."
+      "why": "Kemijärvi ist die Stadt, in der der Santa Claus Express endet. Eine Abfahrt pro Tag fährt über Rovaniemi hinaus, Sie schlafen im Zug und wachen am See auf. Seit 1985 richtet die Stadt eine internationale Holzbildhauerwoche aus, deren große Skulpturen das ganze Jahr im Stadtbild stehen. Am Ufer von Uitonniemi verbindet Santa’s Little Village ein kleines Blockhotel mit Weihnachtsmann-Besuchen und Polarlicht-Touren, das Skigebiet am Fjäll Suomu ist 40 Autominuten entfernt."
     }
   },
   "difficulty": {
@@ -131,9 +131,9 @@ const d: LangData = {
   "activities": {
     "act-ice-fishing-great": {
       "title": "Großes Eisangel-Erlebnis",
-      "description": "Bohren Sie Ihr eigenes Loch in einen zugefrorenen See bei Rovaniemi und jiggen Sie mit einem erfahrenen Guide auf Barsch und Felchen. Einfaches Eisangeln braucht in Finnland keine Lizenz und kein Mindestalter. Es ist der einfachste Weg, arktisches Angeln auszuprobieren, bevor Sie entscheiden, ob sich die Jahresgenehmigung fürs Köderangeln anderswo lohnt. Endet mit einem am Feuer gegrillten Mittagessen.",
+      "description": "Bohren Sie Ihr eigenes Loch in einen zugefrorenen See bei Rovaniemi und angeln Sie mit einem erfahrenen Guide Barsch und Felchen. Für einfaches Eisangeln gibt es in Finnland weder Lizenzpflicht noch Mindestalter. Es ist der einfachste Weg, arktisches Angeln auszuprobieren, bevor Sie entscheiden, ob sich die Jahresgenehmigung fürs Angeln mit Kunstköder anderswo lohnt. Zum Abschluss gibt es ein am Feuer gegrilltes Mittagessen.",
       "highlights": [
-        "Technik: Loch selbst bohren",
+        "Das eigene Loch bohren",
         "Keine Lizenz fürs einfache Eisangeln nötig",
         "Am Feuer gegrilltes Mittagessen inklusive"
       ],
@@ -143,7 +143,7 @@ const d: LangData = {
     },
     "act-ice-fishing-rovaniemi": {
       "title": "Eisangeln in Rovaniemi",
-      "description": "Ein geführter Eisangel-Ausflug auf einem See kurz außerhalb von Rovaniemi, zugeschnitten auf eine Halbtagsbuchung. Einfaches Eisangeln braucht keine Genehmigung und kein Mindestalter, sodass Kinder neben Erwachsenen angeln. Die Guides erklären Jigg-Technik und Eissicherheit, bevor jemand aufs offene Eis tritt.",
+      "description": "Ein geführter Eisangel-Ausflug auf einem See kurz außerhalb von Rovaniemi, als Halbtagestour angelegt. Für einfaches Eisangeln gibt es weder Genehmigungspflicht noch Mindestalter, sodass Kinder neben Erwachsenen angeln. Die Guides erklären Angeltechnik und Eissicherheit, bevor jemand das Eis betritt.",
       "highlights": [
         "Halbtags, nahe Rovaniemi",
         "Familienfreundlich, jedes Alter",
@@ -155,7 +155,7 @@ const d: LangData = {
     },
     "act-ice-fishing-smallgroup": {
       "title": "Arktisches Eisangeln in kleiner Gruppe",
-      "description": "Eine Variante des Eisangel-Ausflugs mit begrenzter Gruppengröße und mehr persönlicher Anleitung zur Technik als bei den größeren Touren. Angeln Sie durch das Eis auf Barsch und Felchen an einem ruhigen See und nehmen Sie nur mit, was Sie essen wollen. Das Pilkki-Angeln war immer kleinräumig, und genau deshalb bleiben Lapplands Seen gesund.",
+      "description": "Eine Variante des Eisangel-Ausflugs mit begrenzter Gruppengröße und mehr persönlicher Anleitung zur Technik als bei den größeren Touren. Angeln Sie durch das Eis auf Barsch und Felchen an einem ruhigen See und nehmen Sie nur mit, was Sie essen wollen. Beim Eisangeln (pilkki) wurden schon immer nur kleine Mengen gefangen, und genau deshalb bleiben Lapplands Seen gesund.",
       "highlights": [
         "Begrenzte kleine Gruppengröße",
         "Mehr individuelle Betreuung durch den Guide",
@@ -169,7 +169,7 @@ const d: LangData = {
       "title": "Königskrabben-Safari von Saariselkä nach Kirkenes",
       "description": "Überqueren Sie die Grenze von Saariselkä ins norwegische Kirkenes für eine Rote-Königskrabben-Safari auf der Barentssee. Die Königskrabbe ist hier nicht heimisch. Sie wurde in den 1960er-Jahren aus dem Ochotskischen Meer eingeführt und hat in norwegischen Gewässern keine natürlichen Feinde, daher hält eine lizenzierte, quotengeregelte Entnahme die Population davon ab, heimische Dorsch- und Schalentierbestände zu überrennen. Die Guides holen die Reusen ein; der Tag endet mit einem Königskrabben-Mahl.",
       "highlights": [
-        "Überquert die Grenze ins norwegische Kirkenes",
+        "Über die Grenze ins norwegische Kirkenes",
         "Lizenzierte Entnahme einer invasiven Art",
         "Königskrabben-Mahl inklusive"
       ],
@@ -197,8 +197,8 @@ const d: LangData = {
         "Pause am Lagerfeuer",
         "Warme Kleidung gestellt"
       ],
-      "duration": "3 Std.",
-      "difficulty": "Moderate",
+      "duration": "4 Std.",
+      "difficulty": "Mittel",
       "category": "Nordlichter"
     },
     "rov-santa-village": {
@@ -210,19 +210,19 @@ const d: LangData = {
         "Weihnachtsmann-Postamt"
       ],
       "duration": "2-4 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Kultur und Erbe"
     },
     "rov-husky-safari": {
-      "title": "Husky-Safari und Zwingerbesuch",
-      "description": "Lenken Sie Ihr eigenes Huskygespann bis zu 18 km durch verschneite Wälder, besuchen Sie anschließend den Zwinger, treffen Sie die Welpen und erfahren Sie mehr über das arktische Mushing.",
+      "title": "Husky-Safari und Kennelbesuch",
+      "description": "Lenken Sie Ihr eigenes Huskygespann bis zu 18 km durch verschneite Wälder, besuchen Sie anschließend den Kennel, treffen Sie die Welpen und erfahren Sie mehr über das Schlittenhundefahren in der Arktis.",
       "highlights": [
         "Lenken Sie Ihren eigenen Schlitten",
         "Welpenbesuch",
         "Heiße Schokolade und Snacks"
       ],
       "duration": "4 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Tiererlebnisse"
     },
     "rov-reindeer-farm": {
@@ -233,8 +233,8 @@ const d: LangData = {
         "Schlittenfahrt über 2 km",
         "Rentiere füttern"
       ],
-      "duration": "2 Std.",
-      "difficulty": "Easy",
+      "duration": "2,5 Std.",
+      "difficulty": "Einfach",
       "category": "Tiererlebnisse"
     },
     "rov-snowmobile-full": {
@@ -245,20 +245,20 @@ const d: LangData = {
         "Mittagessen in der Hütte",
         "Flussüberquerungen"
       ],
-      "duration": "6 Std.",
-      "difficulty": "Challenging",
+      "duration": "8 Std.",
+      "difficulty": "Anspruchsvoll",
       "category": "Abenteuer"
     },
     "rov-ice-karting": {
       "title": "Schneemobil- und Ice-Karting-Kombi für Familien",
-      "description": "Beginnen Sie mit Mini-Schneemobilen für Kinder, rasen Sie anschließend in Go-Karts über die Eisbahn. Danach wärmen Sie sich bei heißer Schokolade auf.",
+      "description": "Beginnen Sie mit Mini-Schneemobilen für Kinder und rasen Sie anschließend in Go-Karts über die Eisbahn. Danach wärmen Sie sich bei heißer Schokolade auf.",
       "highlights": [
         "Schneemobile für Kinder",
         "Ice-Karting-Bahn",
         "Familienfreundlich"
       ],
-      "duration": "3 Std.",
-      "difficulty": "Easy",
+      "duration": "1,5 Std.",
+      "difficulty": "Einfach",
       "category": "Abenteuer"
     },
     "rov-arktikum": {
@@ -270,19 +270,19 @@ const d: LangData = {
         "Arktische Geschichte"
       ],
       "duration": "2-3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Kultur und Erbe"
     },
     "rov-husky-summer": {
       "title": "Sommerlicher Husky-Kennelbesuch mit Welpen",
-      "description": "Sehen Sie, was Schlittenhunde im Urlaub machen: Besichtigen Sie im Sommer einen aktiven Kennel, treffen Sie die Welpen des Jahres und erfahren Sie, wie Huskys zwischen den Saisons trainieren und ruhen. Ein ruhiger, familienfreundlicher Besuch, dessen Höhepunkt das Welpengehege ist.",
+      "description": "Sehen Sie, was Schlittenhunde im Urlaub machen. Besichtigen Sie im Sommer einen aktiven Kennel, treffen Sie die Welpen des Jahres und erfahren Sie, wie Huskys zwischen den Saisons trainieren und ruhen. Ein ruhiger, familienfreundlicher Besuch, dessen Höhepunkt das Welpengehege ist.",
       "highlights": [
-        "Welpen des Jahrgangs treffen",
+        "Die Welpen des Jahres treffen",
         "Rundgang durch aktiven Kennel",
         "Familienfreundlich"
       ],
       "duration": "2 Std.",
-      "difficulty": "Leicht",
+      "difficulty": "Einfach",
       "category": "Tiererlebnisse"
     },
     "rov-ranua-zoo": {
@@ -293,8 +293,8 @@ const d: LangData = {
         "50 arktische Arten",
         "Wanderwege"
       ],
-      "duration": "3-4 Std.",
-      "difficulty": "Easy",
+      "duration": "5 Std.",
+      "difficulty": "Einfach",
       "category": "Tiererlebnisse"
     },
     "rov-ice-floating": {
@@ -303,22 +303,22 @@ const d: LangData = {
       "highlights": [
         "Trockenanzug gestellt",
         "Heiße Getränke inklusive",
-        "Einzigartiges Erlebnis"
+        "Besonderes Erlebnis"
       ],
       "duration": "3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Wellness und Sauna"
     },
     "rov-santapark": {
       "title": "Unterirdische Höhle SantaPark",
-      "description": "Ein unterirdischer Weihnachts-Themenpark in einer echten Höhle. Elfenschule, Eisgalerie, Lebkuchenbäckerei und unvergessliche Shows tief unter der Arktis.",
+      "description": "Ein unterirdischer Weihnachts-Themenpark in einer Höhle. Elfenschule, Eisgalerie, Lebkuchenbäckerei und unvergessliche Shows tief unter der Arktis.",
       "highlights": [
         "Unterirdische Höhle",
         "Elfenschule",
         "Eisgalerie"
       ],
       "duration": "2-3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Kultur und Erbe"
     },
     "rov-arctic-snow-hotel": {
@@ -330,11 +330,11 @@ const d: LangData = {
         "Sauna und Abendessen inklusive"
       ],
       "duration": "Übernachtung",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Abenteuer"
     },
     "rov-ounasvaara-ski": {
-      "title": "Ski und Snowboard in Ounasvaara",
+      "title": "Ski und Snowboard am Ounasvaara",
       "description": "Fahren Sie Ski auf den Stadtpisten von Rovaniemi. 10 Pisten und Langlaufloipen im Zentrum, ideal für eine schnelle Session zwischen anderen Aktivitäten.",
       "highlights": [
         "In der Stadt",
@@ -342,7 +342,7 @@ const d: LangData = {
         "Verleih verfügbar"
       ],
       "duration": "Tageskarte",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Wintersport"
     },
     "rov-campfire-dinner": {
@@ -354,7 +354,7 @@ const d: LangData = {
         "Wildnis-Ambiente"
       ],
       "duration": "3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Essen und Trinken"
     },
     "lev-ski-resort": {
@@ -366,7 +366,7 @@ const d: LangData = {
         "Nachtskifahren"
       ],
       "duration": "Tageskarte",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Wintersport"
     },
     "lev-ice-karting": {
@@ -377,8 +377,8 @@ const d: LangData = {
         "Driften bei hoher Geschwindigkeit",
         "Zeitmessung"
       ],
-      "duration": "1 Std. 30",
-      "difficulty": "Moderate",
+      "duration": "1 Std. 30 Min.",
+      "difficulty": "Mittel",
       "category": "Abenteuer"
     },
     "lev-snowvillage": {
@@ -390,19 +390,19 @@ const d: LangData = {
         "Jedes Jahr ein neues Thema"
       ],
       "duration": "1 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Kultur und Erbe"
     },
     "lev-samiland": {
       "title": "Rentiere und Kultur in Samiland",
-      "description": "Begegnen Sie Rentieren und lernen Sie die Sami-Kultur an dieser authentischen Kulturerbestätte kennen. Füttern Sie die Rentiere von Hand im Wintergehege, erkunden Sie die Innen- und Außenausstellungen und lauschen Sie den Geschichten der indigenen Bevölkerung.",
+      "description": "Begegnen Sie Rentieren und lernen Sie an dieser Kulturerbestätte die samische Kultur kennen. Füttern Sie die Rentiere von Hand im Wintergehege, erkunden Sie die Innen- und Außenausstellungen und lauschen Sie den Geschichten der Sámi.",
       "highlights": [
         "Rentiere füttern",
-        "Sami-Geschichten",
+        "Geschichten der Sámi",
         "Außenausstellung"
       ],
       "duration": "2 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Tiererlebnisse"
     },
     "lev-husky-safari": {
@@ -414,7 +414,7 @@ const d: LangData = {
         "Pause am Lagerfeuer"
       ],
       "duration": "3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Tiererlebnisse"
     },
     "lev-snowmobile": {
@@ -426,7 +426,7 @@ const d: LangData = {
         "Heiße Getränke"
       ],
       "duration": "3 Std.",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Abenteuer"
     },
     "lev-aurora-photo": {
@@ -437,8 +437,8 @@ const d: LangData = {
         "Beste Nordlichtplätze",
         "Heiße Getränke und Snacks"
       ],
-      "duration": "4 Std.",
-      "difficulty": "Easy",
+      "duration": "8 Std.",
+      "difficulty": "Einfach",
       "category": "Nordlichter"
     },
     "lev-midnight-sun-golf": {
@@ -450,55 +450,55 @@ const d: LangData = {
         "Arktische Landschaft"
       ],
       "duration": "4-5 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Sommerabenteuer"
     },
     "lev-ice-fishing": {
       "title": "Eisangeln auf gefrorenem See",
-      "description": "Bohren Sie das Eis eines gefrorenen Sees und angeln Sie Barsch und Felchen mit traditionellen lappländischen Techniken. Der Fang wird über offenem Feuer zubereitet.",
+      "description": "Bohren Sie ein Loch ins Eis eines gefrorenen Sees und angeln Sie Barsch und Felchen mit traditionellen lappländischen Techniken. Der Fang wird über offenem Feuer zubereitet.",
       "highlights": [
         "Angeln und Zubereiten",
         "Traditionelle Techniken",
         "Lagerfeuer am See"
       ],
-      "duration": "3 Std.",
-      "difficulty": "Easy",
+      "duration": "3,5 Std.",
+      "difficulty": "Einfach",
       "category": "Abenteuer"
     },
     "lev-fatbike": {
       "title": "Fatbike-Tour durch den verschneiten Wald",
-      "description": "Radeln Sie mit dem Fatbike über verschneite Pfade und gefrorene Landschaften. Die breiten Reifen haften auf dem Schnee, während Sie durch alte Borealwälder fahren.",
+      "description": "Radeln Sie mit dem Fatbike über verschneite Pfade und durch gefrorene Landschaften. Die breiten Reifen haften auf dem Schnee, während Sie durch alte boreale Wälder fahren.",
       "highlights": [
         "Fatbike gestellt",
         "Waldpfade",
         "Heiße Getränke danach"
       ],
-      "duration": "2 Std. 30",
-      "difficulty": "Moderate",
+      "duration": "2 Std. 30 Min.",
+      "difficulty": "Mittel",
       "category": "Wintersport"
     },
     "lev-bike-park": {
       "title": "Levi Bike Park",
-      "description": "Fahren Sie im Levi Bike Park bergab auf liftgestützten Trails, von Flow-Trails für Anfänger bis zu schwarzen Abfahrten für Experten.",
+      "description": "Fahren Sie im Levi Bike Park bergab auf Trails mit Liftanschluss, von Flow-Trails für Anfänger bis zu schwarzen Abfahrten für Experten.",
       "highlights": [
-        "Liftgestützt",
+        "Mit Liftanschluss",
         "Alle Niveaus",
         "Verleih verfügbar"
       ],
       "duration": "Tageskarte",
-      "difficulty": "Challenging",
+      "difficulty": "Anspruchsvoll",
       "category": "Sommerabenteuer"
     },
     "lev-kota-dinner": {
       "title": "Lappländisches Kammi-Dinner am offenen Feuer",
-      "description": "Speisen Sie in einer traditionellen Torfhütte nach Sami-Art (Kammi) rund um ein offenes Feuer in der Mitte. Lachs, Rentier und saisonale Wildbeeren über der Flamme gegrillt.",
+      "description": "Speisen Sie in einer traditionellen Torfhütte (Kammi) rund um ein offenes Feuer in der Mitte. Lachs und Rentier werden über der Flamme gegrillt, dazu gibt es Wildbeeren der Saison.",
       "highlights": [
         "Traditionelles Kammi-Ambiente",
         "Zubereitung über dem Feuer",
         "Wildgericht-Menü"
       ],
       "duration": "2 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Essen und Trinken"
     },
     "yll-ski-resort": {
@@ -510,7 +510,7 @@ const d: LangData = {
         "300 km Langlauf"
       ],
       "duration": "Tageskarte",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Wintersport"
     },
     "yll-aurora-hunt": {
@@ -521,20 +521,20 @@ const d: LangData = {
         "Erfahrene Guides",
         "Aussicht vom Fjäll"
       ],
-      "duration": "3 Std.",
-      "difficulty": "Easy",
+      "duration": "4 Std.",
+      "difficulty": "Einfach",
       "category": "Nordlichter"
     },
     "yll-snowmobile": {
       "title": "Schneemobil-Safari in die Wildnis",
-      "description": "Ein ganzer Tag auf abgelegenen Schneemobilstrecken rund um Ylläs: Hänge hinauf, über Flüsse, vorbei an Seen und Mooren, mit Suppe zum Mittagessen im Wald.",
+      "description": "Ein ganzer Tag auf abgelegenen Schneemobilstrecken rund um Ylläs, Hänge hinauf, über Flüsse, vorbei an Seen und Mooren, mit Suppe zum Mittagessen im Wald.",
       "highlights": [
         "Wildnisstrecke",
         "Fjäll-Landschaften",
         "Warme Kleidung inklusive"
       ],
-      "duration": "3 Std.",
-      "difficulty": "Moderate",
+      "duration": "6 Std.",
+      "difficulty": "Mittel",
       "category": "Abenteuer"
     },
     "yll-pallas-hike": {
@@ -546,7 +546,7 @@ const d: LangData = {
         "Führung inklusive"
       ],
       "duration": "5-7 Std.",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Sommerabenteuer"
     },
     "yll-husky": {
@@ -558,7 +558,7 @@ const d: LangData = {
         "Begegnung mit den Huskys"
       ],
       "duration": "5-6 Std.",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Tiererlebnisse"
     },
     "yll-snowshoe": {
@@ -569,8 +569,8 @@ const d: LangData = {
         "Urwald",
         "Friedliche Stille"
       ],
-      "duration": "3 Std.",
-      "difficulty": "Easy",
+      "duration": "2,5 Std.",
+      "difficulty": "Einfach",
       "category": "Wintersport"
     },
     "yll-lainio-snow": {
@@ -582,43 +582,43 @@ const d: LangData = {
         "Jedes Jahr ein neues Thema"
       ],
       "duration": "1-2 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Kultur und Erbe"
     },
     "yll-reindeer": {
       "title": "Rentierschlittenfahrt in Ylläs",
-      "description": "Gleiten Sie auf einem traditionellen, von Rentieren gezogenen Schlitten durch die verschneiten Landschaften. Das gemächliche Tempo lässt Sie die arktische Stille aufsaugen und die gefrorene Schönheit erfassen.",
+      "description": "Gleiten Sie auf einem traditionellen, von Rentieren gezogenen Schlitten durch die verschneiten Landschaften. Das gemächliche Tempo lässt Ihnen Zeit für die arktische Stille und die Schönheit des Winters.",
       "highlights": [
         "Traditioneller Schlitten",
         "Winterlandschaft",
         "Heiße Getränke"
       ],
       "duration": "2-3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Tiererlebnisse"
     },
     "yll-cross-country": {
       "title": "Langlauf in Pallas",
       "description": "Laufen Sie auf 300 km gespurten Loipen durch den Nationalpark Pallas-Yllästunturi. Strecken für alle Niveaus, von sanften Runden am See bis zu Herausforderungen auf dem Fjäll.",
       "highlights": [
-        "Netz von 300 km",
+        "Loipennetz von 300 km",
         "Nationalpark-Landschaften",
         "Ausrüstungsverleih"
       ],
       "duration": "3-5 Std.",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Wintersport"
     },
     "saa-gold-panning": {
       "title": "Goldwaschen in Tankavaara",
-      "description": "Suchen Sie echtes Gold im Goldmuseum Finnlands. Lernen Sie die Techniken des lappländischen Goldrauschs von 1868 und behalten Sie das Gold, das Sie finden.",
+      "description": "Suchen Sie Gold im Goldmuseum Finnlands. Lernen Sie die Techniken des lappländischen Goldrauschs von 1868 und behalten Sie das Gold, das Sie finden.",
       "highlights": [
         "Behalten Sie Ihr Gold",
         "Museum inklusive",
-        "Aktives Suchen"
+        "Selbst Gold waschen"
       ],
       "duration": "1-2 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Kultur und Erbe"
     },
     "saa-amethyst-mine": {
@@ -630,7 +630,7 @@ const d: LangData = {
         "Lage auf dem Fjäll"
       ],
       "duration": "3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Kultur und Erbe"
     },
     "saa-uk-national-park": {
@@ -641,8 +641,8 @@ const d: LangData = {
         "Wildnishütten",
         "2.550 km² Fläche"
       ],
-      "duration": "1 Tag - mehrtägig",
-      "difficulty": "Moderate",
+      "duration": "1 Tag bis mehrere Tage",
+      "difficulty": "Mittel",
       "category": "Sommerabenteuer"
     },
     "saa-kiilopaa-sauna": {
@@ -654,95 +654,95 @@ const d: LangData = {
         "Ganzjährig geöffnet"
       ],
       "duration": "2-3 Std.",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Wellness und Sauna"
     },
     "saa-snowmobile": {
       "title": "Schneemobil-Safari in der Natur von Saariselkä",
       "description": "Fahren Sie durch die wilden Fjälls am Rand des Nationalparks Urho Kekkonen. Die Landschaft ist hier rauer und abgelegener als irgendwo sonst im finnischen Lappland.",
       "highlights": [
-        "Wilde Grenze",
+        "Am Rand der Wildnis",
         "Fjäll-Landschaften",
         "Warme Kleidung inklusive"
       ],
-      "duration": "3 Std.",
-      "difficulty": "Moderate",
+      "duration": "3,5 Std.",
+      "difficulty": "Mittel",
       "category": "Abenteuer"
     },
     "saa-aurora-hunt": {
       "title": "Nordlichttour mit dem Bus ab Saariselkä",
-      "description": "Jagen Sie das Nordlicht im Bus bis zu den dunkelsten Plätzen der Region Saariselkä. Keine Lichtverschmutzung bedeutet einige der klarsten Sichtungen in ganz Finnland.",
+      "description": "Jagen Sie das Nordlicht im Bus bis zu den dunkelsten Plätzen der Region Saariselkä. Ohne Lichtverschmutzung gehören die Sichtungen hier zu den klarsten in ganz Finnland.",
       "highlights": [
         "Minimale Lichtverschmutzung",
         "Heiße Getränke",
         "Mehrere Beobachtungspunkte"
       ],
       "duration": "3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Nordlichter"
     },
     "saa-ice-fishing": {
       "title": "Arktisches Eisangel-Erlebnis",
-      "description": "Bohren Sie das dicke Eis eines gefrorenen Sees und angeln Sie Barsch und Felchen mit traditionellen Methoden. Anschließend wärmen Sie sich bei einem Lagerfeuer-Mittagessen in einem Lavvu auf.",
+      "description": "Bohren Sie ein Loch ins dicke Eis eines gefrorenen Sees und angeln Sie Barsch und Felchen mit traditionellen Methoden. Anschließend wärmen Sie sich bei einem Lagerfeuer-Mittagessen in einem Lavvu auf.",
       "highlights": [
-        "Mittagessen aus Angeln und Zubereiten",
+        "Mittagessen mit eigenem Fang",
         "Traditionelle Methoden",
         "Lagerfeuer am See"
       ],
-      "duration": "3 Std.",
-      "difficulty": "Easy",
+      "duration": "4 Std.",
+      "difficulty": "Einfach",
       "category": "Abenteuer"
     },
     "ina-siida-museum": {
-      "title": "Siida, Sami-Museum und Naturzentrum",
-      "description": "Das wichtigste Sami-Museum Finnlands präsentiert die Kultur, Geschichte und Natur der nördlichsten Region. Bemerkenswerte Außenausstellung im Wandel der Jahreszeiten.",
+      "title": "Siida, Sámi-Museum und Naturzentrum",
+      "description": "Das wichtigste Sámi-Museum Finnlands präsentiert die Kultur, Geschichte und Natur der nördlichsten Region. Bemerkenswerte Außenausstellung im Wandel der Jahreszeiten.",
       "highlights": [
-        "Sami-Kultur",
+        "Sámi-Kultur",
         "Naturausstellungen",
-        "Außenpfade"
+        "Wege im Freien"
       ],
       "duration": "2-3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Kultur und Erbe"
     },
     "ina-lake-cruise": {
-      "title": "Bootskreuzfahrt auf dem Inarisee",
+      "title": "Bootsfahrt auf dem Inarisee",
       "description": "Fahren Sie über den drittgrößten See Finnlands mit über 3.000 Inseln. Fahren Sie an der heiligen Insel Ukonsaari vorbei und genießen Sie bemerkenswerte arktische Panoramen.",
       "highlights": [
         "3.000 Inseln",
         "Blick auf Ukonsaari",
         "Arktische Panoramen"
       ],
-      "duration": "2 Std. 30",
-      "difficulty": "Easy",
+      "duration": "2 Std. 30 Min.",
+      "difficulty": "Einfach",
       "category": "Sommerabenteuer"
     },
     "ina-midnight-kayak": {
       "title": "Kajak unter der Mitternachtssonne auf dem Inarisee",
-      "description": "Paddeln Sie auf dem Inarisee unter der Mitternachtssonne und erkunden Sie Inseln und Ufer. Das goldene Licht, das sich auf dem ruhigen Wasser spiegelt, schafft eine einzigartige Atmosphäre.",
+      "description": "Paddeln Sie auf dem Inarisee unter der Mitternachtssonne und erkunden Sie Inseln und Ufer. Das goldene Licht, das sich auf dem ruhigen Wasser spiegelt, schafft eine besondere Atmosphäre.",
       "highlights": [
         "Mitternachtssonne",
         "Inselerkundung",
         "Tierbeobachtung"
       ],
       "duration": "4 Std.",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Sommerabenteuer"
     },
     "ina-sami-experience": {
-      "title": "Authentische Sami-Rentierhaltung",
-      "description": "Begleiten Sie einen echten Sami-Rentierhirten zu einem intimen Kulturerlebnis. Lernen Sie die uralten Traditionen der Rentierhaltung kennen, die in Inari bis heute fortbestehen.",
+      "title": "Samische Rentierhaltung",
+      "description": "Begleiten Sie einen samischen Rentierhirten bei einem persönlichen Kulturerlebnis. Lernen Sie die alten Traditionen der Rentierhaltung kennen, die in Inari bis heute fortbestehen.",
       "highlights": [
-        "Echter Sami-Hirte",
-        "Kulturelles Eintauchen",
-        "Interaktion mit den Rentieren"
+        "Samischer Rentierhirte",
+        "Einblick in die Kultur",
+        "Begegnung mit den Rentieren"
       ],
-      "duration": "3 Std.",
-      "difficulty": "Easy",
+      "duration": "4 Std.",
+      "difficulty": "Einfach",
       "category": "Tiererlebnisse"
     },
     "ina-pielpajärvi": {
-      "title": "Trekking zur Wildniskirche Pielpajärvi",
+      "title": "Wanderung zur Wildniskirche Pielpajärvi",
       "description": "Wandern Sie (oder fahren Sie im Winter Ski) zu einer der abgelegensten Kirchen Finnlands, 1760 in der Wildnis erbaut. Ein schöner Weg von 4,5 km durch jahrhundertealte Wälder.",
       "highlights": [
         "Historische Kirche",
@@ -750,19 +750,19 @@ const d: LangData = {
         "Wildnis-Ambiente"
       ],
       "duration": "4-5 Std.",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Sommerabenteuer"
     },
     "ina-aurora": {
       "title": "Nordlichtjagd ab Inari",
-      "description": "Inari bietet einige der dunkelsten Himmel Finnlands. Die Guides nutzen Echtzeit-Nordlichtdaten, um die besten Beobachtungspunkte rund um den See zu finden.",
+      "description": "Inari hat einen der dunkelsten Himmel Finnlands. Die Guides nutzen Echtzeit-Nordlichtdaten, um die besten Beobachtungspunkte rund um den See zu finden.",
       "highlights": [
-        "Dunkelste Himmel",
-        "Echtzeit-Verfolgung",
+        "Besonders dunkler Himmel",
+        "Nordlichtdaten in Echtzeit",
         "Heiße Getränke und Snacks"
       ],
       "duration": "4 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Nordlichter"
     },
     "ina-berry-foraging": {
@@ -774,31 +774,31 @@ const d: LangData = {
         "Traditionelle Rezepte"
       ],
       "duration": "3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Essen und Trinken"
     },
     "ruk-ski-resort": {
       "title": "Skigebiet Ruka",
-      "description": "41 Pisten und 22 Lifte, die längste Skisaison Finnlands (Oktober-Mai) und Langlaufloipen auf Weltcup-Niveau. Nachtskifahren verfügbar.",
+      "description": "41 Pisten und 22 Lifte. Die Saison dauert meist von Oktober bis Mai, und die Loipen haben Weltcup-Niveau. Nachtskifahren ist möglich.",
       "highlights": [
         "41 Pisten",
-        "Längste Saison",
+        "Saison Oktober–Mai",
         "Nachtskifahren"
       ],
       "duration": "Tageskarte",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Wintersport"
     },
     "ruk-karhunkierros": {
       "title": "Trekking auf dem Bärenpfad Karhunkierros",
-      "description": "Der berühmteste Wanderweg Finnlands, 81 km durch den Nationalpark Oulanka. Hängebrücken, Stromschnellen, Wasserfälle und unberührter Borealwald.",
+      "description": "Der berühmteste Wanderweg Finnlands, 81 km durch den Nationalpark Oulanka. Hängebrücken, Stromschnellen, Wasserfälle und unberührter borealer Wald.",
       "highlights": [
         "Weg von 81 km",
         "Hängebrücken",
         "Nationalpark Oulanka"
       ],
       "duration": "2-5 Tage",
-      "difficulty": "Challenging",
+      "difficulty": "Anspruchsvoll",
       "category": "Sommerabenteuer"
     },
     "ruk-bear-watching": {
@@ -809,19 +809,19 @@ const d: LangData = {
         "Wilde Bären"
       ],
       "duration": "Übernachtung",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Tiererlebnisse"
     },
     "ruk-river-rafting": {
       "title": "Wildwasser-Rafting auf dem Fluss Kitka",
-      "description": "Bezwingen Sie Stromschnellen der Klasse II-III auf dem kristallklaren Fluss Kitka durch den Nationalpark Oulanka. Perfekte Mischung aus Adrenalin und bemerkenswerter Natur.",
+      "description": "Bezwingen Sie Stromschnellen der Klasse II-III auf dem kristallklaren Fluss Kitka durch den Nationalpark Oulanka. Eine Mischung aus Adrenalin und Natur.",
       "highlights": [
         "Stromschnellen Klasse II-III",
         "Landschaften von Oulanka",
         "Gesamte Ausrüstung gestellt"
       ],
       "duration": "3 Std.",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Abenteuer"
     },
     "ruk-snowmobile": {
@@ -833,19 +833,19 @@ const d: LangData = {
         "Halt am Lagerfeuer"
       ],
       "duration": "3 Std.",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Abenteuer"
     },
     "ruk-husky": {
       "title": "Husky-Safari in Ruka",
-      "description": "Eine 10 km lange Huskyfahrt in Ruka: Wer über 15 ist, lenkt den Schlitten, die anderen fahren mit. Danach lernen Sie Ihr Hundegespann kennen, und es gibt Kaffee vom Lagerfeuer und Würstchen.",
+      "description": "Eine 10 km lange Huskyfahrt in Ruka. Wer über 15 ist, lenkt den Schlitten, die anderen fahren mit. Danach lernen Sie Ihr Hundegespann kennen, und es gibt Kaffee vom Lagerfeuer und Würstchen.",
       "highlights": [
         "Lenken Sie Ihren eigenen Schlitten",
-        "Zwingerbesuch",
+        "Kennelbesuch",
         "Waldpfade"
       ],
-      "duration": "3 Std.",
-      "difficulty": "Easy",
+      "duration": "1,5–2 Std.",
+      "difficulty": "Einfach",
       "category": "Tiererlebnisse"
     },
     "ruk-ice-climbing": {
@@ -857,7 +857,7 @@ const d: LangData = {
         "Professionelle Guides"
       ],
       "duration": "Ganztägig",
-      "difficulty": "Challenging",
+      "difficulty": "Anspruchsvoll",
       "category": "Abenteuer"
     },
     "ruk-aurora": {
@@ -869,7 +869,7 @@ const d: LangData = {
         "Lagerfeuer und Getränke"
       ],
       "duration": "3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Nordlichter"
     },
     "pos-riisitunturi": {
@@ -878,10 +878,10 @@ const d: LangData = {
       "highlights": [
         "Tykky-Bäume",
         "Freier Eintritt",
-        "Ikonische Landschaft"
+        "Bekanntes Fotomotiv"
       ],
       "duration": "3-6 Std.",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Sommerabenteuer"
     },
     "pos-korouoma": {
@@ -892,8 +892,8 @@ const d: LangData = {
         "Canyon-Wanderung",
         "Option Eisklettern"
       ],
-      "duration": "5 Std.",
-      "difficulty": "Moderate",
+      "duration": "7 Std.",
+      "difficulty": "Mittel",
       "category": "Abenteuer"
     },
     "pos-pentik": {
@@ -905,19 +905,19 @@ const d: LangData = {
         "Outlet-Shop"
       ],
       "duration": "1-2 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Kultur und Erbe"
     },
     "tor-icebreaker": {
-      "title": "Kreuzfahrt auf dem Eisbrecher Sampo",
-      "description": "Fahren Sie auf einem echten Eisbrecherschiff durch die gefrorene Ostsee und treiben Sie anschließend in einem Überlebensanzug im vereisten Meer. Ein arktisches Erlebnis für die Wunschliste. Um im Meer zu treiben, müssen Sie mindestens 140 cm groß sein.",
+      "title": "Fahrt auf dem Eisbrecher Sampo",
+      "description": "Fahren Sie auf einem Eisbrecher durch die gefrorene Ostsee und treiben Sie anschließend in einem Überlebensanzug im vereisten Meer. Ein arktisches Erlebnis für die Wunschliste. Um im Meer zu treiben, müssen Sie mindestens 140 cm groß sein.",
       "highlights": [
-        "Echter Eisbrecher",
+        "Fahrt auf dem Eisbrecher",
         "Floating ab 140 cm",
         "Für die Wunschliste"
       ],
-      "duration": "4 Std.",
-      "difficulty": "Easy",
+      "duration": "6,5–7 Std.",
+      "difficulty": "Einfach",
       "category": "Abenteuer"
     },
     "tor-snowcastle": {
@@ -929,43 +929,43 @@ const d: LangData = {
         "Eiskapelle"
       ],
       "duration": "1-2 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Kultur und Erbe"
     },
     "tor-green-zone": {
       "title": "Green Zone Golf, zwei Länder",
-      "description": "Spielen Sie Golf in zwei Ländern an der Grenze zwischen Finnland und Schweden. Abschlag in Finnland, Putt in Schweden. Viermal pro Runde überqueren Sie die Grenze – und eine Stunde Zeitunterschied.",
+      "description": "Spielen Sie Golf in zwei Ländern an der Grenze zwischen Finnland und Schweden. Abschlag in Finnland, Putt in Schweden. Viermal pro Runde überqueren Sie die Grenze und damit auch eine Stunde Zeitunterschied.",
       "highlights": [
         "Zwei Länder",
         "Zwei Zeitzonen",
         "Golf unter der Mitternachtssonne"
       ],
       "duration": "3-4 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Sommerabenteuer"
     },
     "tor-salmon-fishing": {
       "title": "Lachsangeln im Tornionjoki",
-      "description": "Angeln Sie atlantischen Lachs in Europas größtem frei fließendem Lachsfluss. Der Tornionjoki fließt entlang der Grenze zwischen Finnland und Schweden und ist für seine gewaltigen Fänge berühmt.",
+      "description": "Angeln Sie Atlantiklachs in Europas größtem frei fließendem Lachsfluss. Der Tornionjoki fließt entlang der Grenze zwischen Finnland und Schweden und ist für seine gewaltigen Fänge berühmt.",
       "highlights": [
         "Europas größter frei fließender Lachsfluss",
         "Führung inklusive",
         "Ausrüstung gestellt"
       ],
       "duration": "6 Std.",
-      "difficulty": "Moderate",
+      "difficulty": "Mittel",
       "category": "Sommerabenteuer"
     },
     "tor-whitefish-festival": {
       "title": "Felchen-Erlebnis in Kukkolankoski",
-      "description": "Beobachten Sie das traditionelle Fischen mit dem Kescher an den Stromschnellen von Kukkolankoski und probieren Sie anschließend das über der Flamme gegrillte Felchen, seit Jahrhunderten auf dieselbe Weise zubereitet. Die älteste Fischereitradition Finnlands.",
+      "description": "Beobachten Sie das traditionelle Fischen mit dem Kescher an den Stromschnellen von Kukkolankoski und probieren Sie anschließend den über der Flamme gegrillten Felchen, seit Jahrhunderten auf dieselbe Weise zubereitet. Die älteste Fischereitradition Finnlands.",
       "highlights": [
         "Fischen mit dem Kescher",
-        "Über der Flamme gegrilltes Felchen",
+        "Über der Flamme gegrillter Felchen",
         "Historische Stromschnellen"
       ],
       "duration": "2-3 Std.",
-      "difficulty": "Easy",
+      "difficulty": "Einfach",
       "category": "Essen und Trinken"
     },
     "pyh-amethyst-mine": {
@@ -981,7 +981,7 @@ const d: LangData = {
     },
     "pyh-national-park": {
       "title": "Nationalpark Pyhä-Luosto und Isokuru-Schlucht",
-      "description": "Wandern Sie zwischen den beiden Fjälldörfern durch Finnlands tiefste Schlucht: Isokuru fällt rund 220 Meter zwischen die Fjälls ab, Treppen und Bohlenwege führen am Uhriharju-Grat und altem Wald vorbei. Freier Eintritt, gut markierte Wege und Tagesrouten ab Pyhä wie ab Luosto.",
+      "description": "Wandern Sie zwischen den beiden Fjälldörfern durch Finnlands tiefste Schlucht. Isokuru fällt rund 220 Meter zwischen die Fjälls ab, Treppen und Bohlenwege führen am Uhriharju-Grat und altem Wald vorbei. Freier Eintritt, gut markierte Wege und Tagesrouten ab Pyhä wie ab Luosto.",
       "highlights": [
         "Isokuru, Finnlands tiefste Schlucht",
         "Freier Eintritt",
@@ -992,7 +992,7 @@ const d: LangData = {
     },
     "pyh-ski-resort": {
       "title": "Skigebiet Pyhä",
-      "description": "Ein Skigebiet am Nationalpark mit 280 Metern Höhenunterschied und Pisten für beide Enden der Skala: sanftes Familiengelände auf der einen Seite, auf der anderen Huttu-Ukko, eine Buckelpiste mit Weltcup-Geschichte. Liftkarten und Verleih vor Ort.",
+      "description": "Ein Skigebiet am Nationalpark mit 280 Metern Höhenunterschied und Pisten für beide Enden der Skala, sanftes Familiengelände auf der einen Seite und auf der anderen Huttu-Ukko, eine Buckelpiste mit Weltcup-Geschichte. Liftkarten und Verleih vor Ort.",
       "highlights": [
         "280 m Höhenunterschied",
         "Weltcup-Buckelpiste",
@@ -1003,7 +1003,7 @@ const d: LangData = {
     },
     "pyh-aurora-snowshoe": {
       "title": "Polarlicht-Schneeschuhtour in Luosto",
-      "description": "Stapfen Sie mit Schneeschuhen aus dem Dorflicht in den stillen Wald unter den Fjälls und warten Sie am Feuer mit heißen Getränken auf das Polarlicht. Luosto ist so klein, dass echte Dunkelheit wenige Minuten von der Hoteltür beginnt.",
+      "description": "Stapfen Sie mit Schneeschuhen aus dem Dorflicht in den stillen Wald unter den Fjälls und warten Sie am Feuer mit heißen Getränken auf das Polarlicht. Luosto ist so klein, dass es schon wenige Minuten von der Hoteltür ganz dunkel ist.",
       "highlights": [
         "Dunkler Himmel nahe dem Dorf",
         "Schneeschuhe und Ausrüstung inklusive",
@@ -1014,7 +1014,7 @@ const d: LangData = {
     },
     "kem-ice-fishing": {
       "title": "Eisangeln auf dem Kemijärvi-See",
-      "description": "Bohren Sie ein Loch ins Eis des stadteigenen Sees und angeln Sie mit einem lokalen Guide Barsche, heiße Getränke inklusive. Einfaches Eisangeln braucht in Finnland keine Lizenz, und der See beginnt direkt an den Uferstraßen: Eisangeln in Lappland ganz ohne Transferzeit.",
+      "description": "Bohren Sie ein Loch ins Eis des stadteigenen Sees und angeln Sie mit einem lokalen Guide Barsche, heiße Getränke inklusive. Einfaches Eisangeln braucht in Finnland keine Lizenz, und der See beginnt direkt an den Uferstraßen. So angeln Sie in Lappland ganz ohne Transferzeit.",
       "highlights": [
         "See direkt am Stadtufer",
         "Keine Lizenz nötig",
@@ -1025,7 +1025,7 @@ const d: LangData = {
     },
     "kem-husky-safari": {
       "title": "Husky-Safari zum Selbstfahren",
-      "description": "Lenken Sie Ihren eigenen Schlitten über eine 5-km-Waldrunde in kleiner Gruppe und besuchen Sie danach die Hunde und ihre Betreuer auf der Farm. Es fahren nur wenige Schlitten zugleich, also echte Anleitung statt Warteschlange.",
+      "description": "Lenken Sie Ihren eigenen Schlitten über eine 5-km-Waldrunde in kleiner Gruppe und besuchen Sie danach die Hunde und ihre Betreuer auf der Farm. Es fahren nur wenige Schlitten zugleich, also bleibt Zeit für die Anleitung und niemand steht Schlange.",
       "highlights": [
         "Eigenen Schlitten lenken",
         "Nur kleine Gruppen",
@@ -1036,7 +1036,7 @@ const d: LangData = {
     },
     "kem-suomu-ski": {
       "title": "Skigebiet Suomu (Suomutunturi)",
-      "description": "Ein ruhiges Fjällgebiet am Polarkreis, rund 40 Minuten von Kemijärvi: 10 lange, gut profilierte Pisten mit 1,7 km längster Abfahrt, dazu 75 km Loipen, davon 25 km beleuchtet. Skibetrieb seit 1965, die Liftschlangen sind berühmt kurz.",
+      "description": "Ein ruhiges Fjällgebiet am Polarkreis, rund 40 Minuten von Kemijärvi, mit 10 langen, gut profilierten Pisten, längste Abfahrt 1,7 km, dazu 75 km Loipen, davon 25 km beleuchtet. Skibetrieb seit 1965, die Liftschlangen sind bekanntlich kurz.",
       "highlights": [
         "10 lange Pisten, längste 1,7 km",
         "75 km Loipen",

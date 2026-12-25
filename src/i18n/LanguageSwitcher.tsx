@@ -48,7 +48,7 @@ const LANGS: { code: string; label: string; native: string }[] = [
 const ARIA: Record<string, string> = {
   en: 'Change language', fi: 'Vaihda kieli', de: 'Sprache wechseln', ja: '言語を切り替える',
   es: 'Cambiar idioma', 'pt-BR': 'Mudar idioma', 'zh-CN': '切换语言', ko: '언어 변경',
-  fr: 'Changer de langue', it: 'Cambia lingua', nl: 'Taal wijzigen', sv: 'Byt språk',
+  fr: 'Changer de langue', it: 'Cambi lingua', nl: 'Taal wijzigen', sv: 'Byt språk',
 };
 
 const KNOWN_PREFIXES = new Set(Object.values(PREFIX_OF).filter(Boolean));

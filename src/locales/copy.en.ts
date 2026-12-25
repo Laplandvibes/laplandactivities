@@ -28,7 +28,7 @@ const en: SectionCopy = {
     auroraTours: 'Aurora tours',
     auroraToursDesc: 'Hand-picked operators',
     allCategories: 'All categories',
-    allCategoriesDesc: '8 ways to experience the Arctic',
+    allCategoriesDesc: 'Nine ways to experience the Arctic',
     huskyReindeer: "Husky and reindeer",
     huskyReindeerDesc: "Sled rides and farm visits",
     snowmobileTours: "Snowmobile safaris",
@@ -41,17 +41,17 @@ const en: SectionCopy = {
   },
   summerBand: {
     eyebrow: "Summer season, booking now",
-    h2: 'Lapland in summer is the best-kept secret.',
-    lead: 'Midnight sun never sets. Forests open up. Salmon are running and the fells turn red with ruska from August. Most operators still have wide availability through June. By July the best slots are gone.',
+    h2: 'Summer is Lapland\'s best-kept secret.',
+    lead: 'The midnight sun never sets. Forests open up. Salmon are running, and in September the fells turn red with ruska. Most operators still have wide availability through June. By July the best slots are gone.',
     bookCta: 'Browse tours',
     browseCta: 'Browse summer guide',
     imageKicker: 'Summer category',
-    imageH3: '8 ways to feel the midnight sun',
+    imageH3: 'Feel the midnight sun',
     highlights: [
-      { title: 'Fjell hiking', body: 'Pallas-Yllästunturi, Karhunkierros, Hetta-Pallas. Long days, no crowds.' },
+      { title: 'Fell hiking', body: 'Pallas-Yllästunturi, Karhunkierros, Hetta-Pallas. Long days, no crowds.' },
       { title: 'Kayak & SUP', body: 'Lake Inari islands and midnight-sun lakes, glassy water until 1 a.m.' },
       { title: 'Salmon fly-fishing', body: 'Tornionjoki salmon runs peak June–July.' },
-      { title: 'Midnight sun tours', body: 'Photography, foraging, fjell mountain biking, all in 24-hour daylight.' },
+      { title: 'Midnight sun tours', body: 'Photography, foraging, mountain biking on the fells, all in 24-hour daylight.' },
     ],
     gygTitle: "Lapland's most-booked tours right now",
     gygEyebrow: 'Bookable now · Free cancellation',
@@ -59,9 +59,9 @@ const en: SectionCopy = {
   destPicks: {
     kicker: "Our picks",
     h2: (n, place) => `${['', '', '', 'Three', 'Four', 'Five', 'Six'][n] || n} tours we checked in ${place}`,
-    lede: (date) => `Hand-picked, and we opened each one on ${date} to make sure it is still on sale. Prices and availability live on the partner's page, so we do not print them here.`,
+    lede: (date) => `We opened the page of each trip on ${date} to make sure it is still on sale. Prices and free dates are on the partner's page, so we do not print them here.`,
     cta: "Check availability",
-    disclosure: "Affiliate links: booking through them pays us a commission, at no extra cost to you.",
+    disclosure: "These are affiliate links. Booking through them pays us a commission, at no extra cost to you.",
   },
   hotelsStrip: {
     kicker: 'Where to stay',
@@ -69,43 +69,43 @@ const en: SectionCopy = {
     lead: "Glass igloos, log cabins and hotels across Lapland. Compare stays and choose where to sleep.",
     compareCta: 'Compare Lapland hotels',
     lodging: [
-      { name: 'Glass Igloos', blurb: 'Sleep under aurora through a curved glass roof.' },
+      { name: 'Glass Igloos', blurb: 'Watch for the northern lights through a curved glass roof.' },
       { name: 'Lakeside log cabins', blurb: 'Smoke saunas, wood-fired hot tubs, your own dock. Year-round.' },
       { name: 'Fell resorts', blurb: 'Levi, Ylläs, Saariselkä and Ruka (Kuusamo, just south of the Lapland border). Ski-in, ski-out, plus summer activities.' },
-      { name: 'Boutique city', blurb: 'Rovaniemi, Kemi, Ivalo. Design hotels with a kitchen and city access.' },
-      { name: 'Smoke sauna cabins', blurb: 'The real savusauna: small, dark, ridiculously hot.' },
+      { name: 'Boutique city hotels', blurb: 'Rovaniemi, Kemi, Ivalo. Design hotels with a kitchen, close to the centre.' },
+      { name: 'Smoke sauna cabins', blurb: 'A savusauna is small, dark and ridiculously hot.' },
     ],
     comparePrices: 'Compare prices',
   },
   bookingCta: {
     eyebrow: "Services from separate companies",
     heading: "Stays and car rental in Lapland",
-    blurb: "You book a cabin from Lomarengas and a car from DiscoverCars. LaplandVibes does not organise trips: you make the contract directly with the company.",
+    blurb: "You book a cabin from Lomarengas and a car from DiscoverCars. LaplandVibes does not organise trips. Your contract is directly with the company.",
     activities: 'Activities',
-    activitiesDesc: 'Husky safaris, snowmobiles, aurora tours and ice-fishing, with instant confirmation via GetYourGuide.',
+    activitiesDesc: 'Husky safaris, snowmobiles, aurora tours and ice fishing, with instant confirmation via GetYourGuide.',
     browseTours: 'Browse tours',
     stayNearby: 'Stay nearby',
     stayNearbyDesc: "Glass igloos, log cabins, ski-in hotels.",
     compareHotels: "Compare places to stay",
     rentCar: 'Rent a car',
-    rentCarDesc: 'Compare rental companies at Rovaniemi, Kittilä, Ivalo and Kemi airports. Winter tires included.',
+    rentCarDesc: 'Compare rental companies at Rovaniemi, Kittilä, Ivalo and Kemi airports. Winter tyres included.',
     findBestPrice: 'Find best price',
     disclaimer: 'ⓘ This page contains affiliate links. LaplandVibes may earn a commission when you book, at no extra cost to you.',
   },
   newsletter: {
     eyebrow: 'The #LaplandVibes newsletter',
-    h2: 'Get the booking windows that always sell out.',
-    lead: 'A short email when something is worth flagging: how the aurora season is shaping up, which operators stay open through mud-season, and which tours sell out first.',
+    h2: 'Find out when to book the tours that always sell out.',
+    lead: 'We send a short email when there is something worth knowing, such as how the aurora season is shaping up, which operators stay open between seasons and which tours sell out first.',
     benefits: [
       { title: 'Aurora know-how', body: 'When the season peaks, how to read the Kp index, and which months have the darkest skies.' },
-      { title: 'What is open now', body: 'Real seasonal windows for huskies, snowmobiles and saunas.' },
+      { title: 'What is open now', body: 'When huskies, snowmobiles and saunas are in season.' },
       { title: 'Local tips', body: 'Seasonal tours and when they open for booking.' },
     ],
     emailPlaceholder: 'Your email address',
     subscribeBtn: 'Subscribe',
     subscribingBtn: 'Subscribing…',
     successTitle: 'Almost there.',
-    successBody: 'Confirm your subscription from the email we just sent you.',
+    successBody: 'Confirm your subscription in the email we just sent you.',
     alreadyTitle: 'Already on the list!',
     alreadyBody: 'Looks like you are already subscribed. Talk soon.',
     footnote: 'Unsubscribe any time.',
@@ -122,7 +122,7 @@ const en: SectionCopy = {
     ogTitle: 'LaplandActivities · Hand-Picked Arctic Experiences',
     categoriesKicker: 'What to Do',
     categoriesH2: 'Choose Your Adventure',
-    categoriesLead: 'Nine ways to experience the Arctic. Pick a category and we will point you to the right hand-picked operators.',
+    categoriesLead: "Nine ways to experience the Arctic. Pick a category to see what the trips are like and where to book them.",
     activitiesLabel: 'activities',
     viewAllCategories: 'View all categories',
     gygTitle: 'Top-rated Lapland tours this week',
@@ -136,7 +136,7 @@ const en: SectionCopy = {
     seasons: [
       { name: 'Winter', months: 'Nov – Mar', blurb: 'Deep snow, polar night, peak aurora. Snowmobiles, huskies, smoke saunas.', temp: '-15 to -5°C' },
       { name: 'Spring', months: 'Apr – May', blurb: 'Snow plus daylight. Late-season skiing, reindeer calving, aurora to mid-April.', temp: '-5 to +5°C' },
-      { name: 'Summer', months: 'Jun – Aug', blurb: 'Midnight sun never sets. Hiking, kayaking, salmon fishing, mountain biking.', temp: '+10 to +25°C' },
+      { name: 'Summer', months: 'Jun – Aug', blurb: 'The midnight sun never sets. Hiking, kayaking, salmon fishing, mountain biking.', temp: '+10 to +25°C' },
       { name: 'Autumn', months: 'Sep – Oct', blurb: 'Ruska colours the fells. The first auroras return. Mushroom and berry season.', temp: '+5 to -5°C' },
     ],
     destinationsKicker: 'Where to Go',
@@ -153,7 +153,7 @@ const en: SectionCopy = {
       { pre: 'Prefer your own throttle? See the best', anchor: 'snowmobile safari routes & prices', post: 'across Lapland.' },
       { pre: 'Chasing fresh powder? Find out', anchor: 'where to ski in Lapland', post: 'with resort-by-resort comparisons.' },
       { pre: 'For the quiet side of the Arctic, read about', anchor: 'northern lights & national parks', post: 'and the best aurora skies.' },
-      { pre: 'And before you book the tours, sort out', anchor: 'where to stay in Lapland', post: ': igloos, cabins and fell resorts.' },
+      { pre: 'And before you book the tours, sort out', anchor: 'where to stay in Lapland', post: ', from igloos and cabins to fell resorts.' },
     ],
   },
   faq: {
@@ -167,7 +167,7 @@ const en: SectionCopy = {
       },
       {
         q: 'What are the best winter vs summer activities?',
-        a: 'Winter (November to March) is the season for snow and darkness: snowmobiles, dog sledding and aurora tours all depend on it. Summer (June to August) trades the snow for the midnight sun, when the light never fully fades and hiking, paddling and fishing run almost around the clock. Spring still has snow with far more daylight, and autumn brings the ruska colours and the first auroras. Both are quieter shoulder seasons.',
+        a: 'Winter (November to March) is the season for snow and darkness, and snowmobiles, dog sledding and aurora tours all depend on them. Summer (June to August) trades the snow for light. The midnight sun shines in June and July, when hiking, paddling and fishing run almost around the clock. Spring still has snow with far more daylight, and autumn brings the ruska colours and the first auroras. Both are quieter shoulder seasons.',
       },
       {
         q: 'How much do Lapland activities cost?',
@@ -179,7 +179,7 @@ const en: SectionCopy = {
       },
       {
         q: 'Do you need to book Lapland activities in advance?',
-        a: 'For the busiest weeks — Christmas, New Year and the February–March aurora and ski peak — yes: book well ahead, as popular husky and snowmobile tours fill up. In quieter periods you have more flexibility, but the best-rated operators and small-group departures still sell out first. Booking ahead also lets you keep your aurora nights flexible and wait for a clear sky rather than competing for the last seats.',
+        a: 'Yes, for the busiest weeks, which are Christmas, New Year and the February–March aurora and ski peak. Book well ahead, as popular husky and snowmobile tours fill up. In quieter periods you have more flexibility, but the best-rated operators and small-group departures still sell out first. Booking ahead also lets you keep your aurora nights flexible and wait for a clear sky rather than competing for the last seats.',
       },
     ],
   },
@@ -188,7 +188,7 @@ const en: SectionCopy = {
     metaDescription: 'Browse Arctic activities by category. Adventure, animal experiences, northern lights, winter sports, wellness, culture, summer adventures and food experiences.',
     kicker: 'What to Do',
     h1: 'Lapland Activities by Type',
-    lead: 'Nine ways to experience the Arctic. Pick a thread and we will route you to hand-picked operators.',
+    lead: "Nine ways to experience the Arctic. Pick a category to see what the trips are like and where to book them.",
     activitiesLabel: 'activities',
     exploreAdventures: 'Explore adventures',
     explore: 'Explore',
@@ -211,7 +211,7 @@ const en: SectionCopy = {
     metaDescription: 'Tours and activities by destination. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio and Tornio. Pick where you are going.',
     kicker: 'Where to Go',
     h1: 'Destinations',
-    lead: 'Ten iconic destinations across Lapland and neighbouring Kuusamo, each with its own character and its own set of operators.',
+    lead: 'Ten destinations across Lapland and neighbouring Kuusamo, each with its own character and its own tours.',
     activitiesLabel: 'activities',
     explore: 'Explore',
     gygTitle: 'Bookable tours across Lapland',
@@ -226,7 +226,7 @@ const en: SectionCopy = {
     activitiesShort: 'activities',
     mustDoKicker: 'Must-Do',
     mustDoH2: "Our pick in this destination",
-    localKicker: 'Local intel',
+    localKicker: 'Local tips',
     localH2: 'Insider tips',
     operatorsLabel: 'Trusted operators in',
     gygTitlePrefix: 'Hand-picked',
@@ -239,14 +239,14 @@ const en: SectionCopy = {
     sleepInBlurb: 'Glass igloos, log cabins, ski-in hotels. Compare rates on Sembo or Trip.com.',
     compareHotels: "Compare places to stay",
     driveYourself: 'Drive yourself',
-    driveYourselfBlurb: 'Lapland is wide open and rentals come with winter tires already fitted. Compare rental companies at the nearest airport.',
+    driveYourselfBlurb: 'Lapland is wide open and rentals come with winter tyres already fitted. Compare rental companies at the nearest airport.',
     findBestPrice: 'Find best price',
     keepExploringKicker: 'Keep Exploring',
     otherDestinationsH2: 'Other Destinations',
     allDestinations: 'All destinations',
     tipsByDestination: {
       rovaniemi: [
-        { tip: 'Visit Santa Claus Village early morning to skip the cruise-coach crowds.', icon: '🎅' },
+        { tip: 'Visit Santa Claus Village early in the morning to avoid the cruise coach crowds.', icon: '🎅' },
         { tip: 'Crossing the Arctic Circle line is free, but the certificate is a paid souvenir from the Arctic Circle Information point.', icon: '📜' },
       ],
       levi: [
@@ -255,38 +255,38 @@ const en: SectionCopy = {
       ],
       yllas: [
         { tip: 'Ylläs has some of the darkest, clearest aurora skies in Finland.', icon: '✨' },
-        { tip: 'Äkäslompolo side is quieter; Ylläsjärvi has the bars.', icon: '🏔️' },
-        { tip: "The 300 km cross-country network is one of Finland's best; mid-March is sweet.", icon: '🎿' },
+        { tip: 'The Äkäslompolo side is quieter; Ylläsjärvi has the bars.', icon: '🏔️' },
+        { tip: "The 300 km cross-country network is one of Finland's best; mid-March is the best time.", icon: '🎿' },
       ],
       saariselka: [
-        { tip: 'Kiilopää smoke sauna runs year-round. Book the afternoon slot.', icon: '🧖' },
-        { tip: 'Tankavaara gold panning: anything you find, you keep.', icon: '🥇' },
-        { tip: 'UKK National Park wilderness huts are free, first-come-first-served.', icon: '🏕️' },
+        { tip: 'The Kiilopää smoke sauna runs year-round. Book the afternoon slot.', icon: '🧖' },
+        { tip: 'Pan for gold at Tankavaara and keep anything you find.', icon: '🥇' },
+        { tip: 'UKK National Park wilderness huts are free, first come, first served.', icon: '🏕️' },
       ],
       inari: [
-        { tip: 'Siida museum needs three hours minimum. Read the Sámi-language wing.', icon: '🏛️' },
+        { tip: 'Allow at least three hours for the Siida museum. From October to May it is closed on Sundays.', icon: '🏛️' },
         { tip: 'Lake Inari boat trips run only June–September.', icon: '⛵' },
-        { tip: 'Cloudberry season peaks late July along the Pielpajärvi trail.', icon: '🫐' },
+        { tip: 'Cloudberry season peaks in late July along the Pielpajärvi trail.', icon: '🫐' },
       ],
       ruka: [
         { tip: 'Bear-watching hides book out months ahead.', icon: '🐻' },
-        { tip: 'Karhunkierros has a 12 km "Little Bear" loop for non-multi-day hikers.', icon: '🥾' },
-        { tip: "Ruka opens for skiing already in October, Finland's earliest.", icon: '⛷️' },
+        { tip: 'Karhunkierros has a 12 km "Little Bear" loop for day hikers.', icon: '🥾' },
+        { tip: "Ruka opens for skiing as early as October, the earliest in Finland.", icon: '⛷️' },
       ],
       posio: [
-        { tip: 'Riisitunturi tykky-snow trees are best Jan–Mar.', icon: '🌲' },
-        { tip: 'Korouoma frozen waterfalls need a 3 km forest walk to reach.', icon: '🧊' },
-        { tip: 'The Pentik outlet shop runs 30–50% off all year.', icon: '🏺' },
+        { tip: 'The snow-crowned tykky trees of Riisitunturi are at their best Jan–Mar.', icon: '🌲' },
+        { tip: 'To reach the frozen waterfalls of Korouoma, you walk 3 km through the forest.', icon: '🧊' },
+        { tip: 'The Pentik outlet shop has 30–50% off all year.', icon: '🏺' },
       ],
       tornio: [
         { tip: 'Icebreaker Sampo runs Dec–Apr only. Book the moment dates open.', icon: '🚢' },
         { tip: "The SnowCastle Area's snow park is rebuilt each winter; SnowExperience365 runs year-round.", icon: '🏰' },
         { tip: 'Green Zone Golf crosses the Finland-Sweden border mid-round.', icon: '⛳' },
-        { tip: 'Sweden is an hour behind Finland: shops in Haparanda open "late" and close "late".', icon: '🕐' },
+        { tip: 'Sweden is an hour behind Finland, so by Finnish time shops in Haparanda open late and close late.', icon: '🕐' },
       ],
       'pyha-luosto': [
         { tip: 'The amethyst mine snow train runs in winter; in summer you walk up Lampivaara.', icon: '💎' },
-        { tip: 'Isokuru gorge stairs are open snow-free season only; in winter go around via Uhriharju.', icon: '🥾' },
+        { tip: 'The Isokuru gorge stairs are open only in the snow-free season; in winter go around via Uhriharju.', icon: '🥾' },
         { tip: 'Luosto is the calmer village; Pyhä has the bigger slopes and more restaurants.', icon: '🏔️' },
       ],
       kemijarvi: [
@@ -303,10 +303,10 @@ const en: SectionCopy = {
     h1: "Who's behind LaplandActivities",
     lead: "On this site you can see what there is to do in Lapland and who you can book each tour with.",
     whoH2: "Who I am",
-    whoBody: "I'm Vesa Pesola. Lapland deserves to be sold to the world as well as it deserves to be visited, and that's why I make this site. I travel north to see places with my own eyes, most recently in July and October. The site is published by LaPeso Oy, a company I founded.",
+    whoBody: "I'm Vesa Pesola. Lapland is well worth visiting and deserves to be sold to the world just as well, and that's why I make this site. I travel north to see places with my own eyes, most recently in July and October. The site is published by LaPeso Oy, a company I founded.",
     howH2: "How a tour gets onto the site",
     howItems: [
-      "Every tour has a named provider and can actually be booked. I also show free public places, such as national parks.",
+      "Every tour has a named provider and can be booked. I also show free public places, such as national parks.",
       "I check each tour's season, duration and what's included on the provider's or GetYourGuide's page before I add it here.",
     ],
     earnH2: "How I make money",
@@ -357,13 +357,13 @@ const en: SectionCopy = {
       "rov-aurora-snowmobile": {
         "duration": "4–5 hours in total, about 2 hours on the snowmobile",
         "age": "From 6. Drivers must be 18 or over and hold a car driving licence (category B). Children under 15 ride in a sled towed by the guide; those aged 15 or over and at least 140 cm tall ride on the snowmobile as passengers.",
-        "group": "Up to 8 guests: 4 snowmobiles per guide, 2 people per snowmobile",
+        "group": "Up to 8 guests, with 4 snowmobiles per guide and 2 people per snowmobile",
         "notFor": [
           "Children under 6",
           "Pregnant travellers, or anyone with back, neck or other musculoskeletal problems",
           "Driving without a B licence or under 18",
-          "Seeing the northern lights for certain: the operator does not guarantee them",
-          "Anyone not willing to cover damage: the driver is liable for up to €950 per snowmobile (an optional waiver lowers it to €0)"
+          "Anyone who wants to be certain of seeing the northern lights, as the operator does not guarantee them",
+          "Anyone not willing to cover damage, as the driver is liable for up to €950 per snowmobile (an optional waiver lowers it to €0)"
         ]
       },
       "lev-husky-safari": {
@@ -372,8 +372,8 @@ const en: SectionCopy = {
         "group": null,
         "notFor": [
           "Children under 4",
-          "A team of your own at the shared price: two people share a team and swap drivers halfway, and driving alone costs more",
-          "Same-day bookings: bookings should generally be made and confirmed by 18:00 the day before"
+          "Anyone who wants a team of their own at the shared price. Two people share a team and swap drivers halfway, and driving alone costs more",
+          "Same-day bookings, as bookings should generally be made and confirmed by 18:00 the day before"
         ]
       },
       "ruk-husky": {
@@ -383,8 +383,8 @@ const en: SectionCopy = {
         "notFor": [
           "Anyone not physically able to steer and control a dog sled as instructed",
           "Driving the sled unless you are over 15",
-          "A guaranteed departure: if fewer than 4 people in total have booked by 16:00 the day before, the trip is cancelled and your money refunded",
-          "Anyone without winter clothing: warm winter clothes are not included"
+          "Anyone who needs a guaranteed departure. If fewer than 4 people in total have booked by 16:00 the day before, the trip is cancelled and your money refunded",
+          "Anyone without winter clothing, as warm winter clothes are not included"
         ]
       },
       "yll-snowmobile": {
@@ -395,7 +395,7 @@ const en: SectionCopy = {
           "Children under 13",
           "Pregnant travellers, or anyone with a fragile musculoskeletal system (the operator does not recommend it)",
           "Driving without a B licence or under 18",
-          "Anyone not willing to cover damage: you are liable for up to €990 per person per snowmobile, or €150 with the €20 insurance"
+          "Anyone not willing to cover damage, as you are liable for up to €990 per person per snowmobile, or €150 with the €20 insurance"
         ]
       },
       "yll-aurora-hunt": {
@@ -403,8 +403,8 @@ const en: SectionCopy = {
         "age": null,
         "group": null,
         "notFor": [
-          "Seeing the northern lights for certain: the operator cannot guarantee them",
-          "Small children, at their parents' discretion: the trip means time outdoors and a late finish"
+          "Anyone who wants to be certain of seeing the northern lights, as the operator cannot guarantee them",
+          "Small children, at their parents' discretion, as the trip means time outdoors and a late finish"
         ]
       }
     },
@@ -420,7 +420,7 @@ const en: SectionCopy = {
           "q": "Where do the figures come from?",
           "a": "From the operator's own website, read on the date shown.",
           "body": [
-            "We open the tour behind the booking button and check who actually runs it. Then we look up the same tour on that operator's own website and read the price, duration, age limits, group size and the conditions they set.",
+            "We open the tour behind the booking button and check who runs it. Then we look up the same tour on that operator's own website and read the price, duration, age limits, group size and the conditions they set.",
             "The website and the date sit next to the figures. We do not fill gaps from booking platforms, reviews or memory."
           ]
         },
@@ -476,15 +476,15 @@ const en: SectionCopy = {
     }
   },
   fishing: {
-    chooser: { kicker: 'Pick your way', ice: 'Ice fishing', iceSub: 'Free, no permit. An auger, a short rod and a frozen lake.', rivers: 'Salmon & grayling rivers', riversSub: 'Permit needed. Tornio open, Teno closed in 2026.', norway: 'Sea & king crab', norwaySub: 'Across in Norway: sea fishing is free, king crab only with a guide.' },
+    chooser: { kicker: 'Pick your way', ice: 'Ice fishing', iceSub: 'Free, no permit. An auger, a short rod and a frozen lake.', rivers: 'Salmon & grayling rivers', riversSub: 'Permit needed. Tornio open, Teno closed in 2026.', norway: 'Sea & king crab', norwaySub: 'Across the border in Norway, sea fishing is free, king crab only with a guide.' },
     metaTitle: 'Fishing in Lapland & the Arctic Ocean',
     metaDescription: "Ice fishing is free, salmon rivers like the Tornio need a permit, and king crab is caught in Norway with a guide. Rules, fees and official permit links.",
-    verifyBanner: 'Regulations change every year. Check the official permit terms before you fish. Every figure below names and links its source.',
+    verifyBanner: 'The river and salmon details are for the 2026 season. The 2027 rules for the Tornio and the Teno are decided in spring 2027, so check the official permit terms before you fish. Every figure below names and links its source.',
     readMore: 'Read more',
     hero: {
       eyebrow: 'Finnish Lapland, Arctic Norway',
       title: 'Fishing in Lapland & the Arctic Ocean',
-      sub: 'Three kinds of fishing, one trip: free ice fishing on frozen lakes, licensed summer salmon rivers, and king-crab safaris across the Norwegian border. Here is what is open in 2026, and the rules that keep the fish coming back.',
+      sub: 'Three kinds of fishing meet here, with free ice fishing on frozen lakes, licensed summer salmon rivers, and king-crab safaris across the Norwegian border. Here is what is open in 2026, and the rules that keep the fish coming back.',
       ctaBook: 'Book a guided ice-fishing trip',
       ctaRules: 'Licences & rules →',
       trustLine: 'Checked against official Finnish (eräluvat.fi, MMM) and Norwegian (fiskeridir.no) sources. Regulations change every year. Check the rules for the water you plan to fish.',
@@ -492,7 +492,7 @@ const en: SectionCopy = {
     eyebrows: {
       eco: 'Eco-first',
       freshwater: 'Freshwater',
-      legal: 'The legal core',
+      legal: 'What the law says',
       liability: "Rules for 2026",
       explore: 'Keep exploring',
     },
@@ -503,7 +503,7 @@ const en: SectionCopy = {
     },
     eco: {
       title: 'The fish come first',
-      lead: 'Lapland’s waters are under real pressure, and the rules reflect it. Four short stories explain why some rivers are wide open and others are shut, and why catch-and-release shows up on nearly every card below.',
+      lead: 'Lapland’s waters are under pressure, and the rules reflect it. Four short stories explain why some rivers are wide open and others are shut, and why catch-and-release shows up on nearly every card below.',
       stories: [
         {
           title: 'The Teno salmon collapse',
@@ -515,7 +515,7 @@ const en: SectionCopy = {
         },
         {
           title: 'King crab, prized and invasive',
-          body: 'The red king crab was moved into the Barents Sea from the Pacific and spread west along the Finnmark coast. It is valuable enough to support a whole safari industry, yet invasive enough that Norway runs a two-zone system: a quota-regulated fishery in the east and a free suppression zone in the west to slow its spread.',
+          body: 'The red king crab was moved into the Barents Sea from the Pacific and spread west along the Finnmark coast. It is valuable enough to support a whole safari industry, yet invasive enough that Norway runs a two-zone system, with a quota-regulated fishery in the east and a fishery without quotas in the west to slow its spread.',
         },
         {
           title: 'The Tornio’s quiet comeback',
@@ -525,8 +525,8 @@ const en: SectionCopy = {
     },
     firstThings: {
       title: 'Two things to sort out first',
-      body1: 'Finland runs a two-layer system. Layer one is the national fisheries management fee (kalastonhoitomaksu), payable by anyone aged 18–69 who fishes with a lure, spinner or trolling gear: 47 € for the calendar year, 16 € for seven days, or 6 € for one day in 2026, per eräluvat.fi. Under-18s and everyone 70 and over fish free of it. Layer two is a water-specific permit for the exact lake or river you fish.',
-      body2: 'The big exception: simple float angling and ice fishing (pilkki) are a free general right for everyone, any age, with no fee and no permit, on ordinary waters. Latitude matters too: most of Lapland sits north of the 67°N line, where several minimum sizes are lower. Always check your exact spot on the official restriction map before you go.',
+      body1: 'Finland runs a two-layer system. Layer one is the national fisheries management fee (kalastonhoitomaksu), payable by anyone aged 18–69 who fishes with a lure, spinner or trolling gear. In 2026 and 2027 it costs 47 € for the calendar year, 16 € for seven days, or 6 € for one day, per eräluvat.fi. Under-18s and everyone 70 and over fish free of it. Layer two is a water-specific permit. You need it in the rapids and flowing stretches of salmon and trout rivers, at special sites, and whenever you fish with more than one rod.',
+      body2: 'The big exception is simple float angling and ice fishing (pilkki), which are a free general right for everyone, any age, with no fee and no permit, on ordinary waters. Latitude matters too. Most of Lapland sits north of the 67°N line, where several minimum sizes are lower. Always check your exact spot on the official restriction map before you go.',
       feeLink: 'National fee: eräluvat.fi',
       mapLink: 'Restriction map: kalastusrajoitus.fi',
     },
@@ -538,7 +538,7 @@ const en: SectionCopy = {
           name: 'Tornio–Muonio–Könkämäeno',
           badge: 'Salmon open 2026',
           body: 'The realistic Atlantic-salmon river to plan a trip around while the Teno is closed. A free-flowing border system shared with Sweden, with classic beats at Pello, Kolari, Muonio and Enontekiö. The 2026 salmon season runs 8 June to 15 August under strict caps. Full details in the box below. Season and size figures per eräluvat.fi area 2502 and valtioneuvosto.fi.',
-          crNote: 'Catch-and-release: all trout must be released (sea trout is protected), and once you have taken two salmon, that is your season.',
+          crNote: 'All trout must be released (sea trout is protected), and once you have taken two salmon, that is your season.',
           officialLabel: 'Permit: eräluvat.fi area 2502',
         },
         {
@@ -559,20 +559,20 @@ const en: SectionCopy = {
           name: 'Ivalojoki',
           badge: 'Grayling and trout, closed on Mondays',
           body: 'Gold-panning country flowing into Lake Inari, and the key spawning river for the wild Inari lake trout. The 2026 season on the Toloskoski–Appisjokisuu stretch runs 17 June to 31 August, with all fishing closed every Monday (00:00–23:59) from 15 June. Dates per eräluvat.fi area 1581.',
-          crNote: 'The Inari-strain lake trout is protected; adipose-fin-present trout under 50 cm (north of 67°N) go straight back, and the river closes for trout 1 Sept–30 Nov.',
+          crNote: 'The Inari-strain lake trout is protected; trout under 50 cm with an intact adipose fin (north of 67°N) go straight back, and the river closes for trout 1 Sept–30 Nov.',
           officialLabel: 'Permit: eräluvat.fi area 1581',
         },
         {
           name: 'Simojoki',
           badge: 'Salmon open 2026',
           body: 'A wild Atlantic-salmon river on the southern edge of Lapland, reaching the Bothnian Bay. The official rules allow one salmon per day as part of a three-salmonid daily bag, with a weekly closure from Monday 19:00 to Tuesday 19:00 (15 June–31 August) and an autumn river closure 1 Sept–30 Nov. Check the current permit for any season-total cap. Rules per simojoki.com.',
-          crNote: 'Fish the daily bag and no further; this is a recovering wild-salmon river, so release anything you do not plan to eat.',
+          crNote: 'Keep to the daily bag limit. This is a recovering wild-salmon river, so release anything you do not plan to eat.',
           officialLabel: 'Rules: simojoki.com',
         },
         {
           name: 'Wilderness fly waters',
           badge: 'Remote grayling & trout',
-          body: 'For anglers willing to walk in: the Lutto and Suomujoki in the Urho Kekkonen park area, and the Käkkälö and Pöyris in the upper Ounasjoki system. Fly-only grayling and trout in Metsähallitus permit areas: remote, lightly fished, and worth confirming the exact permit area on eräluvat.fi before you set out.',
+          body: 'These waters suit anglers willing to walk in. They are the Lutto and Suomujoki in the Urho Kekkonen park area, and the Käkkälö and Pöyris in the upper Ounasjoki system. Grayling and trout fishing is fly-only in Metsähallitus permit areas. The waters are remote and lightly fished, and it is worth confirming the exact permit area on eräluvat.fi before you set out.',
           crNote: 'Wilderness stocks are thin and slow-growing; a light touch and mostly release keeps them fishable.',
           officialLabel: 'Permits: eräluvat.fi',
         },
@@ -580,7 +580,7 @@ const en: SectionCopy = {
     },
     lakes: {
       title: 'The lakes',
-      body: 'Lake Inari, Finland’s third-largest at around 1,040 km², is the headline: grayling, perch and whitefish within reach, plus the prized Arctic char (a 45 cm minimum in Inari, and a rare catch). It is big, exposed water, so go with a local or a guide. Smaller waters like Ounasjärvi and the Levi-area lakes give easy perch, whitefish and grayling. Basic ice fishing on all of them is free; guided trips are widely sold. Minimums and permits per eräluvat.fi.',
+      body: 'Lake Inari, Finland’s third-largest at around 1,040 km², is the main one, with grayling, perch and whitefish within reach, plus the prized Arctic char (a 45 cm minimum in Inari, and a rare catch). It is big, exposed water, so go with a local or a guide. Smaller waters like Ounasjärvi and the Levi-area lakes give easy perch, whitefish and grayling. Basic ice fishing on all of them is free; guided trips are widely sold. Minimums and permits per eräluvat.fi.',
     },
     tornioBox: {
       title: 'Tornio salmon, before you cast',
@@ -605,16 +605,16 @@ const en: SectionCopy = {
     },
     iceFishing: {
       title: 'Ice fishing, the easy way in',
-      body: 'Pilkki, one short rod and a jigged lure, is the most beginner-friendly fishing in Lapland: free, no permit, any age, on ordinary lakes under Finland’s general fishing rights (per eräluvat.fi). The exceptions are salmon-river rapids, prohibited areas and certain special sites, plus anything beyond a single rod (tip-ups, nets, set-lines) which needs the fee and a permit. Best waters: Lake Inari, Ounasjärvi and the Levi-area lakes for perch, whitefish and grayling.',
+      body: 'Pilkki, one short rod and a jigged lure, is the most beginner-friendly fishing in Lapland. It is free, with no permit and no age limit, on ordinary lakes under Finland’s general fishing rights (per eräluvat.fi). The exceptions are salmon-river rapids, prohibited areas and certain special sites, plus anything beyond a single rod (tip-ups, nets, set-lines), which needs the fee and a permit. The best waters are Lake Inari, Ounasjärvi and the Levi-area lakes for perch, whitefish and grayling.',
       safetyTitle: 'Ice safety',
-      safetyBody: 'Lake ice is unreliable near inlets, outlets, rapids and reservoir draw-down zones. Check the thickness, stay off flowing water, and take a local guide on big open waters like Inari. This is safety advice, not a regulation, but the lakes do not grade on a curve.',
+      safetyBody: 'Lake ice is unreliable near inlets, outlets, rapids and reservoir draw-down zones. Check the thickness, stay off flowing water, and take a local guide on big open waters like Inari. This is safety advice, not a regulation, but the ice does not forgive mistakes.',
       cta: 'Book a guided ice-fishing trip',
     },
     licenses: {
       title: 'Licences & permits',
-      fee: 'National fisheries management fee (2026): 47 € for the calendar year, 16 € for seven days, or 6 € for one day, per eräluvat.fi. Mandatory for lure, spinning and trolling anglers aged 18–69; free for under-18s and anyone 70 or over (and those who turned 65 by 31 December 2023). Carry the receipt.',
-      freeRights: 'Free general rights: float angling, ice fishing (pilkki) and the Baltic herring rig are free for everyone: no fee, no permit. Single-rod lure fishing is a general right too, but the 18–69 group still needs the paid national fee for it. None of this applies in migratory-fish rapids or at prohibited / special sites.',
-      waterPermits: 'Water-specific permits: on top of the fee, lure or multi-rod fishing needs a permit for the exact water: Metsähallitus state-water permits via eräluvat.fi, local osakaskunta / fisheries-area permits on shared waters, or the special border-river permits for the Teno and Tornio. Per-permit terms are often stricter than the national floors.',
+      fee: 'National fisheries management fee (2026 and 2027): 47 € for the calendar year, 16 € for seven days, or 6 € for one day, per eräluvat.fi. Mandatory for lure, spinning and trolling anglers aged 18–69; free for under-18s and anyone 70 or over (and those who turned 65 by 31 December 2023). Carry the receipt.',
+      freeRights: 'Float angling, ice fishing (pilkki) and fishing with a Baltic herring rig are general rights, free for everyone, with no fee and no permit. Single-rod lure fishing is a general right too, but the 18–69 group still needs the paid national fee for it. None of this applies in migratory-fish rapids or at prohibited / special sites.',
+      waterPermits: 'On top of the fee, you need a permit for the exact water when you fish the rapids or flowing stretches of a salmon or trout river, a special site, or with more than one rod. These are Metsähallitus state-water permits via eräluvat.fi, permits from a local water owners’ association (osakaskunta) or fisheries area on shared waters, or the special border-river permits for the Teno and Tornio. The terms of a single permit are often stricter than the national minimums.',
       sizesTitle: 'National minimum sizes, which local rules can tighten',
       sizes: [
         'Salmon: 60 cm generally, 50 cm in the Bothnian Bay north of 63°30′N. River closure 1 Sept–30 Nov.',
@@ -622,44 +622,44 @@ const en: SectionCopy = {
         'Grayling: 30 cm north of 67°N, 35 cm to the south; spring closure 1 Apr–31 May inland south of 67°N.',
         'Pikeperch (kuha): 42 cm. Pike and perch: no national minimum size.',
         'Arctic char: 45 cm in Lake Inari. Whitefish: no national minimum size.',
-        'These are national floors from the Fishing Decree (1360/2015); ELY centres may adjust them by ±20 % and river-specific rules override, per eräluvat.fi and mmm.fi.',
+        'These are national minimums from the Fishing Decree (1360/2015); the regional Economic Development Centres (elinvoimakeskus) may adjust them by ±20 % and river-specific rules override them, per eräluvat.fi and mmm.fi.',
       ],
-      alwaysCheck: 'Always check kalastusrajoitus.fi for your exact water before fishing; it shows every restriction under the Fishing Act, ELY decisions and protected areas.',
+      alwaysCheck: 'Always check kalastusrajoitus.fi for your exact water before fishing; it shows every restriction under the Fishing Act, regional authority decisions and protected areas.',
     },
     teno: {
       title: 'The Teno, in detail',
       body: 'The Teno (Tenojoki / Tana) is a Finland–Norway border river on its own bilateral quota system. Atlantic-salmon fishing is prohibited for the 2026 season, in force through 31 December under the Teno fishing agreement protocol, a ban that has held since 2021 and is re-decided each year. (A 2026 tributary decree, 367/2026, governs the side waters from 1 June.) Status per valtioneuvosto.fi and tenonkalatalousalue.fi.',
-      whatYouCan: 'What you can do: buy the “fishing licence for other species”, 20 €/day for adults, 10 €/day for under-18s, for grayling, whitefish and trout, light fly gear only, valid 10 June–20 August 2026, plus the national fee. Salmon and sea char are excluded.',
+      whatYouCan: 'You can still buy the “fishing licence for other species”, 20 €/day for adults, 10 €/day for under-18s. It covers grayling, whitefish and trout with light fly gear only and is valid 10 June–20 August 2026. You also need the national fee. Salmon and sea char are excluded.',
       warnThirdParty: 'Buy it only from the official shop, tenonkalaluvat.fi. Do not book the legal permit through third-party sites; a wrong or invalid permit on a border river means fishing illegally.',
     },
     norway: {
       title: 'Sea fishing and king crab across the border in Norway',
-      seaBody: 'Sea fishing in Norway is free for everyone, but foreigners may use handheld tackle only: rod, hand-line or jig; nets, pots and longlines are off-limits (which is exactly why you cannot self-catch king crab). Selling your catch is illegal. Winter cod off Finnmark is the draw, with halibut and saithe too. Norway publishes its minimum sizes on lovdata.no (Høstingsforskriften §47): cod 44 cm offshore north of 62°N (55 cm close in), haddock 40 cm, halibut 84 cm and 7.2 kg, saithe 45 cm on rod and line. One separate hard rule: release every halibut over 2 metres. Keep 100 m from fish farms, wear a life jacket, and note that a boating licence is required for anyone born in 1980 or later on bigger craft.',
+      seaBody: 'Sea fishing in Norway is free for everyone, but foreigners may use handheld tackle only, meaning a rod, hand-line or jig. Nets, pots and longlines are off-limits (which is why you cannot catch king crab yourself). Selling your catch is illegal. Winter cod off Finnmark is the draw, with halibut and saithe too. Norway publishes its minimum sizes on lovdata.no (Høstingsforskriften §47). They are cod 44 cm offshore north of 62°N (55 cm close in), haddock 40 cm, halibut 84 cm and 7.2 kg, and saithe 45 cm on rod and line. You must also release every halibut over 2 metres. Keep 100 m from fish farms, wear a life jacket, and note that a boating licence is required for anyone born in 1980 or later on bigger craft.',
       exportTitle: 'Export rule for taking fish home',
-      exportBody: 'Eat-on-site, or a day’s free fishing, is fine. To carry fish across the border you are limited to 15 kg per person, twice a calendar year in 2026, dropping to 10 kg from 1 January 2027, and only if the catch came through a tourist-fishing business registered with the Directorate of Fisheries, which must file daily catch reports and issue your export document. Minimum age 12; trophy fish do not count toward the limit. Driving a cooler of cod over from a random rock is not allowed. Per fiskeridir.no and toll.no.',
+      exportBody: 'Eating your catch on site, or a day’s free fishing, is fine. To carry fish across the border you are limited to 10 kg per person, twice a calendar year (15 kg until the end of 2026), and only if the catch came through a tourist-fishing business registered with the Directorate of Fisheries, which must file daily catch reports and issue your export document. Minimum age 12. You cannot take a trophy fish on top of the limit. You may not drive a cool box of cod across the border if you caught it on your own from the shore. Per fiskeridir.no and toll.no.',
       crabTitle: 'King crab only with a licensed operator',
-      crabBody: 'Tourists may not catch king crab themselves; it is legal only through a licensed operator holding an allocated tourist quota, concentrated around Kirkenes and Varanger. Norway’s quota-regulated area lies east of 26°E (roughly North Cape), where the minimum carapace is 13 cm and the 2026 tourist quota is 10 tonnes of male crabs; west of that line is a free suppression zone. Ask your operator about the current size and sex rules; they hold the permit conditions. Per fiskeridir.no.',
+      crabBody: 'Tourists may not catch king crab themselves; it is legal only through a licensed operator holding an allocated tourist quota, concentrated around Kirkenes and Varanger. Norway’s quota-regulated area lies east of 26°E (roughly North Cape), where the minimum carapace size is 13 cm and the 2026 tourist quota is 10 tonnes of male crabs; west of that line the fishery has no quotas, to slow the spread. Ask your operator about the current size and sex rules; they hold the permit conditions. Per fiskeridir.no.',
       cta: 'Book a king-crab safari',
       ribLabel: 'Summer RIB safari',
       carNote: 'Getting there means driving into Norway. See the car-rental note below, because most broker rentals need pre-authorisation and a cross-border fee before they will let you cross.',
     },
     gettingThere: {
       title: 'Getting there & renting a car',
-      body: 'The rivers are a long way from airports, so a car is effectively required. Rovaniemi (RVN) opens up the western rivers; Kittilä (KTT) suits Ylläs, Kolari and Muonio; Ivalo (IVL) reaches Inari, Utsjoki, Nuorgam and the onward drive to Kirkenes. One warning worth repeating: many broker cars need pre-authorisation and a cross-border fee (around €60 has been seen) to enter Norway. Declare the crossing at pickup, or the contract is void. Some local suppliers include Nordic cross-border cover as standard.',
-      cta: 'Rent a car from Rovaniemi (RVN)',
+      body: 'The rivers are a long way from airports, so a car is effectively required. Rovaniemi (RVN) opens up the western rivers; Kittilä (KTT) suits Ylläs, Kolari and Muonio; Ivalo (IVL) reaches Inari, Utsjoki, Nuorgam and the onward drive to Kirkenes. One warning is worth repeating. Many broker cars need pre-authorisation and a cross-border fee (around €60 has been seen) to enter Norway. Declare the crossing at pickup, or the contract is void. Some local suppliers include Nordic cross-border cover as standard.',
+      cta: 'Rent a car from Rovaniemi',
     },
     gear: {
       title: 'What to pack',
-      body: 'Summer rivers call for breathable waders, layers and midge protection; the water stays cold even under the midnight sun. Winter pilkki needs genuinely insulated kit, an ice auger, and something warm to sit on. You do not need much to start: a short rod, a handful of jigs and a warm flask cover a first day on the ice. Buy or rent locally if you are flying in light.',
+      body: 'Summer rivers call for breathable waders, layers and midge protection; the water stays cold even under the midnight sun. Winter pilkki needs properly insulated kit, an ice auger, and something warm to sit on. You do not need much to start. A short rod, a handful of jigs and a warm flask cover a first day on the ice. Buy or rent locally if you are travelling light.',
     },
     season: {
       title: 'Season at a glance',
       rows: [
-        { period: 'Jan–Apr', what: 'Prime ice fishing on frozen lakes: free, family-friendly, any age.' },
+        { period: 'Jan–Apr', what: 'Prime ice fishing on frozen lakes, free and family-friendly at any age.' },
         { period: 'Apr–May', what: 'Grayling spring closure inland south of 67°N (1 Apr–31 May).' },
         { period: 'June', what: 'Rivers open; Tornio salmon opens 8 June; the Teno stays closed for salmon; Ivalojoki closes every Monday from 15 June.' },
         { period: 'Jul–mid-Aug', what: 'Peak summer salmon on the Tornio and Simojoki.' },
-        { period: '16–25 Aug', what: 'Tornio restricted tail: fly or lure, barbless hooks, release any salmon over 65 cm.' },
+        { period: '16–25 Aug', what: 'The Tornio season ends with restrictions. Fly or lure only, barbless hooks, release any salmon over 65 cm.' },
         { period: '1 Sep–30 Nov', what: 'Autumn river closure for trout and salmon in rivers and streams.' },
         { period: 'Sources', what: 'Dates per eräluvat.fi, valtioneuvosto.fi and simojoki.com. Re-verify each season.' },
       ],
@@ -681,7 +681,7 @@ const en: SectionCopy = {
         },
         {
           q: 'Can I bring my catch home from Norway?',
-          a: 'Only through a registered tourist-fishing camp. The export limit is 15 kg per person, twice per calendar year in 2026 (dropping to 10 kg from 1 January 2027), the catch must come through a business registered with the Directorate of Fisheries, and the minimum age is 12. A day’s free fishing to eat on site is fine; exporting fish you caught on your own is not (fiskeridir.no).',
+          a: 'Only through a registered tourist-fishing camp. The export limit is 10 kg per person, twice per calendar year (15 kg until the end of 2026), the catch must come through a business registered with the Directorate of Fisheries, and the minimum age is 12. A day’s free fishing to eat on site is fine; exporting fish you caught on your own is not (fiskeridir.no).',
         },
         {
           q: 'Can I catch king crab myself?',
@@ -689,15 +689,15 @@ const en: SectionCopy = {
         },
         {
           q: 'What is the fishing fee and who is exempt?',
-          a: 'The national fisheries management fee for 2026 is 47 € for the calendar year, 16 € for seven days or 6 € for one day (eräluvat.fi). It is required for lure, spinning and trolling anglers aged 18–69; under-18s and anyone 70 or over are exempt, as are those who turned 65 by 31 December 2023.',
+          a: 'The national fisheries management fee for 2026 and 2027 is 47 € for the calendar year, 16 € for seven days or 6 € for one day (eräluvat.fi). It is required for lure, spinning and trolling anglers aged 18–69; under-18s and anyone 70 or over are exempt, as are those who turned 65 by 31 December 2023.',
         },
         {
           q: 'Which Lapland river is best for salmon in 2026?',
-          a: 'The Tornio–Muonio system: it is the realistic open Atlantic-salmon fishery while the Teno is closed, with a 2026 season of 8 June to 15 August. The Simojoki in southern Lapland is also open. Both are capped and closely regulated, so check eräluvat.fi before you go.',
+          a: 'The Tornio–Muonio system is the realistic choice for Atlantic salmon while the Teno is closed, with a 2026 season of 8 June to 15 August. The Simojoki in southern Lapland is also open. Both are capped and closely regulated, so check eräluvat.fi before you go.',
         },
         {
-          q: 'Do minimum sizes really change with latitude?',
-          a: 'Yes. Most of Lapland is north of 67°N, where several floors are lower: grayling is 30 cm north of the line versus 35 cm south of it, and trout with an intact adipose fin is 50 cm north of 67°N. Always confirm your exact stretch, because per-permit rules can be stricter (eräluvat.fi).',
+          q: 'Do minimum sizes change with latitude?',
+          a: 'Yes. Most of Lapland is north of 67°N, where several minimum sizes are lower. Grayling is 30 cm north of the line versus 35 cm south of it, and trout with an intact adipose fin is 50 cm north of 67°N. Always confirm your exact stretch, because the terms of a single permit can be stricter (eräluvat.fi).',
         },
       ],
     },
@@ -708,7 +708,7 @@ const en: SectionCopy = {
       },
       {
         title: 'Lapland’s freshwater nature',
-        blurb: 'The rivers and lakes behind the fishery, on LaplandNature.',
+        blurb: 'The rivers and lakes behind the fishing, on LaplandNature.',
       },
       {
         title: 'Arctic Norway',
@@ -728,8 +728,8 @@ const en: SectionCopy = {
       title: 'Bear Kuusamo, bear watching in Finland on the edge of Lapland',
     },
     intro: {
-      para1: 'In the border forests east of Kuusamo, where the boreal forest runs unbroken toward the frontier, brown bears step out of the treeline in the long northern dusk. Bear Kuusamo has guided travellers into that quiet for more than twenty years. It is the oldest bear-watching operation in the Ruka–Kuusamo region, and the northernmost in the country.',
-      para2Pre: 'This is real ',
+      para1: 'In the border forests east of Kuusamo, where the boreal forest runs unbroken towards the frontier, brown bears step out of the treeline in the long northern dusk. Bear Kuusamo has guided travellers into that quiet for more than twenty years. By its own account it is the oldest bear-watching operation in the Ruka–Kuusamo region and the northernmost in the country.',
+      para2Pre: 'This is ',
       para2Post: ', not a zoo or a show. The hides stand in a protected stretch of forest that joins Paanajärvi National Park just across the Russian border. Founder Pekka Veteläinen and his guides work with Metsähallitus and researchers, and hide the food in changing spots so the bears forage and search the way they naturally would. The bears stay wild and unhabituated; you simply get a still, well-placed seat to watch them.',
     },
     hide: {
@@ -751,7 +751,7 @@ const en: SectionCopy = {
     where: {
       title: 'Where it is',
       pre: "Kuusamo sits in Finland's north-east, right against the Lapland border, among the fells and old-growth forests around Oulanka National Park. It is the natural base for a ",
-      post: ': fly to Kuusamo, or drive over from Ruka, and you are at the hides within the hour.',
+      post: '. Fly to Kuusamo, or drive over from Ruka, and you are at the hides within the hour.',
     },
     cta: 'Book directly with Bear Kuusamo',
     imageAlts: {

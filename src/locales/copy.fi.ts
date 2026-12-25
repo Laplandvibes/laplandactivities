@@ -2,10 +2,10 @@ import type { SectionCopy } from './types'
 
 const fi: SectionCopy = {
   fishing: {
-    chooser: { kicker: 'Valitse tapasi', ice: 'Pilkkiminen', iceSub: 'Ilmaista, ei lupaa. Kaira, lyhyt vapa ja jäätynyt järvi.', rivers: 'Lohi- ja harjusjoet', riversSub: 'Lupa tarvitaan. Tornionjoki auki, Teno kiinni 2026.', norway: 'Meri ja kuningasrapu', norwaySub: 'Norjan puolella: merikalastus on vapaata, rapu vain oppaan kanssa.' },
+    chooser: { kicker: 'Valitse tapasi', ice: 'Pilkkiminen', iceSub: 'Ilmaista, ei lupaa. Kaira, lyhyt vapa ja jäätynyt järvi.', rivers: 'Lohi- ja harjusjoet', riversSub: 'Lupa tarvitaan. Tornionjoki auki, Teno kiinni 2026.', norway: 'Meri ja kuningasrapu', norwaySub: 'Norjan puolella merikalastus on vapaata, mutta rapua saa pyytää vain oppaan kanssa.' },
     metaTitle: 'Kalastus Lapissa ja Jäämerellä',
     metaDescription: 'Pilkkiminen on ilmaista, lohijokiin kuten Tornionjokeen tarvitset luvan ja kuningasrapua pyydetään Norjassa oppaan kanssa. Säännöt, maksut ja lupalinkit.',
-    verifyBanner: 'Säännöt muuttuvat vuosittain. Tarkista virallisen luvan ehdot ennen kalastusta. Jokainen alla oleva luku nimeää ja linkittää lähteensä.',
+    verifyBanner: 'Joki- ja lohitiedot ovat kaudelta 2026. Tornionjoen ja Tenon säännöt vuodelle 2027 päätetään keväällä 2027, joten tarkista virallisen luvan ehdot ennen kalastusta. Jokaisen alla olevan luvun lähde on kerrottu ja linkitetty.',
     readMore: "Lue lisää",
     hero: {
       eyebrow: "Suomen Lappi ja Jäämeren rannikko",
@@ -18,18 +18,18 @@ const fi: SectionCopy = {
     eyebrows: {
       eco: 'Luonto edellä',
       freshwater: 'Sisävedet',
-      legal: 'Lain ydin',
+      legal: 'Mitä laki vaatii',
       liability: "Säännöt 2026",
-      explore: 'Jatka tutkimista',
+      explore: 'Tutustu myös',
     },
     imageAlts: {
       river: 'Leveä subarktinen lohijoki Lapissa sorasärkkineen ja mataline koskineen kultaisen keskiyön auringon alla',
       ice: 'Jäätynyt Lapin järvi, johon on kairattu pilkkireikä, ja jäähän pystytetty kaira matalan talviauringon alla',
-      kingCrab: 'Lumen peittämä Arktisen Norjan vuonon ranta, jossa rapumertoja pinottuna sään harmaannuttamalle puulaiturille',
+      kingCrab: 'Luminen vuonon ranta Pohjois-Norjassa, rapumertoja pinottuna harmaantuneelle puulaiturille',
     },
     eco: {
       title: 'Kalat ensin',
-      lead: 'Lapin vedet ovat todellisen paineen alla, ja säännöt heijastavat sitä. Neljä lyhyttä tarinaa selittää, miksi jotkin joet ovat auki ja toiset kiinni, ja miksi pyydä ja päästä toistuu lähes joka kortissa alla.',
+      lead: 'Lapin kalakannat ovat ahtaalla, ja se näkyy säännöissä. Neljä lyhyttä tarinaa selittää, miksi jotkin joet ovat auki ja toiset kiinni ja miksi pyydä ja päästä toistuu lähes joka kortissa alla.',
       stories: [
         {
           title: 'Tenon lohikannan romahdus',
@@ -37,40 +37,40 @@ const fi: SectionCopy = {
         },
         {
           title: 'Kyttyrälohi, kutsumaton vieras',
-          body: 'Kyttyrälohi (Oncorhynchus gorbuscha) kuuluu Tyynenmeren pohjoisosaan. 1950-luvun lopulta luoteis-Venäjälle istutettuna se ryntää nyt Tenoon, Näätämöön ja Pohjois-Norjaan parittomina vuosina, ja Suomen vieraslajirekisteri (vieraslajit.fi) luokittelee sen haitalliseksi. Yksilömäärät heittelevät rajusti vuodesta toiseen, joten kalastajia pyydetään ottamaan talteen ja ilmoittamaan jokainen saatu kyttyrälohi sen sijaan, että päästäisi sen takaisin.',
+          body: 'Kyttyrälohi (Oncorhynchus gorbuscha) kuuluu Tyynenmeren pohjoisosaan. Sitä istutettiin Luoteis-Venäjälle 1950-luvun lopulta alkaen, ja nyt se nousee sankoin joukoin Tenoon, Näätämöön ja Pohjois-Norjaan parittomina vuosina. Suomen vieraslajirekisteri (vieraslajit.fi) luokittelee sen haitalliseksi. Yksilömäärät vaihtelevat rajusti vuodesta toiseen, joten kalastajia pyydetään ottamaan talteen ja ilmoittamaan jokainen saatu kyttyrälohi sen sijaan, että päästäisi sen takaisin.',
         },
         {
           title: 'Kuningasrapu on haluttu vieraslaji',
-          body: 'Punakuningasrapu siirrettiin Barentsinmereen Tyyneltämereltä ja levisi länteen Finnmarkin rannikkoa pitkin. Se on arvokas, riittävän arvokas ylläpitämään koko safariteollisuutta, mutta samalla niin haitallinen vieraslaji, että Norja soveltaa kahden vyöhykkeen järjestelmää: kiintiösäädelty kalastus idässä ja vapaa torjuntavyöhyke lännessä leviämisen hillitsemiseksi.',
+          body: 'Punakuningasrapu siirrettiin Barentsinmereen Tyyneltämereltä, ja se levisi länteen Finnmarkin rannikkoa pitkin. Se on niin arvokas, että se elättää koko safarialan, mutta samalla niin haitallinen vieraslaji, että Norjassa on kaksi vyöhykettä. Idässä kalastus on säädelty kiintiöillä, lännessä on vapaa torjuntavyöhyke leviämisen hillitsemiseksi.',
         },
         {
           title: 'Tornionjoen hiljainen paluu',
-          body: 'Tornion–Muonion vesistö on yhdessä Ruotsin Kalixin kanssa yksi vain kahdesta suuresta säännöstelemättömästä jokijärjestelmästä, joita Suomessa ja EU:ssa on jäljellä, Suomen ympäristöviranomaisen (ymparisto.fi) mukaan. Sen villilohi on toipunut niin hyvin, että tiukasti rajoitettu kalastus, kaksi lohta kalastajaa kohti koko kaudella, pysyy auki 2026. Se on Tenon peilikuva ja todiste siitä, että säännöt voivat toimia.',
+          body: 'Tornion–Muonion vesistö ja Ruotsin Kalixjoki ovat Suomen ympäristöviranomaisen (ymparisto.fi) mukaan ainoat kaksi suurta säännöstelemätöntä jokijärjestelmää, jotka Suomessa ja EU:ssa ovat jäljellä. Tornionjoen villilohi on toipunut niin hyvin, että tiukasti rajoitettu kalastus, kaksi lohta kalastajaa kohti koko kaudella, on auki vuonna 2026. Se on Tenon peilikuva ja todiste siitä, että säännöt voivat toimia.',
         },
       ],
     },
     firstThings: {
-      title: 'Kaksi asiaa hoidettavaksi ensin',
-      body1: 'Suomessa on kaksitasoinen järjestelmä. Ensimmäinen taso on valtakunnallinen kalastonhoitomaksu, jonka maksaa jokainen 18–69-vuotias, joka kalastaa vieheellä, uistimella tai vetouistimella: 47 € kalenterivuodelta, 16 € seitsemältä vuorokaudelta tai 6 € yhdeltä vuorokaudelta vuonna 2026, eräluvat.fi:n mukaan. Alle 18-vuotiaat ja kaikki 70 vuotta täyttäneet kalastavat ilman sitä. Toinen taso on vesialuekohtainen lupa juuri sille järvelle tai joelle, jolla kalastat.',
-      body2: 'Iso poikkeus: onkiminen ja pilkkiminen ovat kaikkien ilmainen jokamiehenoikeus, minkä ikäisenä tahansa, ilman maksua ja lupaa, tavallisilla vesillä. Leveysasteella on myös väliä: suurin osa Lapista on 67°N-linjan pohjoispuolella, missä useat alamitat ovat pienempiä. Tarkista aina tarkka paikkasi virallisesta rajoituskartasta ennen lähtöä.',
+      title: 'Hoida ensin nämä kaksi asiaa',
+      body1: 'Suomessa on kaksitasoinen järjestelmä. Ensimmäinen taso on valtakunnallinen kalastonhoitomaksu. Sen maksaa jokainen 18–69-vuotias, joka kalastaa vieheellä, uistimella tai vetouistimella. Vuosina 2026 ja 2027 maksu on eräluvat.fi:n mukaan 47 € kalenterivuodelta, 16 € seitsemältä vuorokaudelta tai 6 € yhdeltä vuorokaudelta. Alle 18-vuotiaat ja kaikki 70 vuotta täyttäneet kalastavat ilman sitä. Toinen taso on vesialuekohtainen lupa. Tarvitset sen lohi- ja taimenjokien koskissa ja virtapaikoissa, erityiskohteissa ja aina, kun kalastat usealla vavalla.',
+      body2: 'Iso poikkeus on, että onkia ja pilkkiä saa tavallisilla vesillä kuka tahansa iästä riippumatta, ilman maksua ja lupaa. Se on jokamiehenoikeus. Myös leveysasteella on väliä. Suurin osa Lapista on 67°N-linjan pohjoispuolella, missä useat alamitat ovat pienempiä. Tarkista aina tarkka paikkasi virallisesta rajoituskartasta ennen lähtöä.',
       feeLink: 'Valtakunnallinen maksu: eräluvat.fi',
       mapLink: 'Rajoituskartta: kalastusrajoitus.fi',
     },
     rivers: {
       title: 'Joet',
-      lead: 'Kuusi ajomatkan arvoista vesialuetta, 2026-tilanne edessä. Kausi-, mitta- ja kiintiöluvut muuttuvat vuosittain. Jokainen kortti nimeää virallisen lähteensä, joten varmista ennen kalastusta.',
+      lead: 'Kuusi ajomatkan arvoista vesialuetta ja niiden tilanne vuonna 2026. Kausi-, mitta- ja kiintiöluvut muuttuvat vuosittain. Jokaisessa kortissa on virallinen lähde, joten varmista tiedot ennen kalastusta.',
       cards: [
         {
           name: 'Tornio–Muonio–Könkämäeno',
           badge: 'Lohi auki 2026',
-          body: 'Realistinen atlantinlohijoki, jonka ympärille matka kannattaa suunnitella Tenon ollessa kiinni. Ruotsin kanssa jaettu, vapaana virtaava rajavesistö, jonka klassiset apajat ovat Pellossa, Kolarissa, Muoniossa ja Enontekiöllä. Vuoden 2026 lohikausi kestää 8. kesäkuuta–15. elokuuta tiukoin rajoituksin. Täydet tiedot alla olevassa laatikossa. Kausi- ja mittatiedot eräluvat.fi-alueelta 2502 ja valtioneuvosto.fi:stä.',
-          crNote: 'Pyydä ja päästä: kaikki taimenet on vapautettava (meritaimen on rauhoitettu), ja kun olet ottanut kaksi lohta, kautesi on siinä.',
+          body: 'Kun Teno on kiinni, lohimatka kannattaa suunnitella tämän joen ympärille. Ruotsin kanssa jaettu, vapaana virtaava rajavesistö, jonka tunnetuimmat apajat ovat Pellossa, Kolarissa, Muoniossa ja Enontekiöllä. Vuoden 2026 atlantinlohikausi kestää 8. kesäkuuta–15. elokuuta, ja rajoitukset ovat tiukat. Kaikki tiedot ovat alla olevassa laatikossa. Kausi- ja mittatiedot eräluvat.fi-alueelta 2502 ja valtioneuvosto.fi:stä.',
+          crNote: 'Pyydä ja päästä. Kaikki taimenet on vapautettava (meritaimen on rauhoitettu), ja kun olet ottanut kaksi lohta, kautesi on siinä.',
           officialLabel: 'Lupa: eräluvat.fi alue 2502',
         },
         {
           name: 'Teno / Tana',
           badge: 'Lohi kiinni 2026',
-          body: 'Atlantinlohen kalastus Tenon pääuomassa on kielletty vuonna 2026, voimassa 31. joulukuuta asti Suomen ja Norjan Tenon kalastussopimuksen mukaan. Älä suunnittele lohimatkaa tänne. Muita lajeja (harjus, siika, taimen) saa yhä kalastaa 20 €/vrk maksavalla "muiden lajien" luvalla, vain kevyillä perhovälineillä, ja sitä myydään ainoastaan virallisessa kaupassa tenonkalaluvat.fi. Tilanne valtioneuvosto.fi:n ja tenonkalatalousalue.fi:n mukaan.',
+          body: 'Atlantinlohen kalastus Tenon pääuomassa on kielletty vuonna 2026. Kielto perustuu Suomen ja Norjan Tenon kalastussopimukseen ja on voimassa 31. joulukuuta asti. Älä suunnittele lohimatkaa tänne. Muita lajeja (harjus, siika, taimen) saa yhä kalastaa vain kevyillä perhovälineillä ja 20 €/vrk maksavalla "muiden lajien" luvalla, jota myydään ainoastaan virallisessa kaupassa tenonkalaluvat.fi. Tilanne valtioneuvosto.fi:n ja tenonkalatalousalue.fi:n mukaan.',
           crNote: 'Lohi ja rautu eivät sisälly muiden lajien lupaan. Vahingossa tarttuneen lohen vapauttaminen on pakollista, ei valinta.',
           officialLabel: 'Lupa: tenonkalaluvat.fi',
         },
@@ -84,32 +84,32 @@ const fi: SectionCopy = {
         {
           name: 'Ivalojoki',
           badge: 'Harjus ja taimen, maanantaisin kiinni',
-          body: 'Kullanhuuhdontaseutua, joka laskee Inarijärveen, ja villin Inarin järvitaimenen keskeinen kutujoki. Vuoden 2026 kausi Toloskoski–Appisjokisuu-osuudella kestää 17. kesäkuuta–31. elokuuta, ja kaikki kalastus on kiellettyä joka maanantai (00:00–23:59) 15. kesäkuuta alkaen. Päivämäärät eräluvat.fi-alueelta 1581.',
-          crNote: 'Inarin kannan järvitaimen on rauhoitettu: rasvaevällinen taimen alle 50 cm (67°N pohjoispuolella) menee suoraan takaisin, ja joki on taimenelle kiinni 1.9.–30.11.',
+          body: 'Kullanhuuhdontaseudun joki, joka laskee Inarijärveen ja on villin Inarin järvitaimenen tärkein kutujoki. Vuoden 2026 kausi Toloskoski–Appisjokisuu-osuudella kestää 17. kesäkuuta–31. elokuuta, ja kaikki kalastus on kiellettyä joka maanantai (00:00–23:59) 15. kesäkuuta alkaen. Päivämäärät eräluvat.fi-alueelta 1581.',
+          crNote: 'Inarin kannan järvitaimen on rauhoitettu. Rasvaevällinen, alle 50 cm:n taimen (67°N pohjoispuolella) lasketaan heti takaisin, ja joki on taimenelle kiinni 1.9.–30.11.',
           officialLabel: 'Lupa: eräluvat.fi alue 1581',
         },
         {
           name: 'Simojoki',
           badge: 'Lohi auki 2026',
-          body: 'Villi atlantinlohijoki Lapin eteläreunalla, laskee Perämereen. Viralliset säännöt sallivat yhden lohen vuorokaudessa osana kolmen lohikalan vuorokausisaalista, viikkorauhoituksella maanantaista klo 19:00 tiistaihin klo 19:00 (15.6.–31.8.) ja syysrauhoituksella joessa 1.9.–30.11. Tarkista voimassa olevasta luvasta mahdollinen kausikohtainen kokonaiskiintiö. Säännöt simojoki.comin mukaan.',
+          body: 'Villi atlantinlohijoki Lapin eteläreunalla, laskee Perämereen. Viralliset säännöt sallivat yhden lohen vuorokaudessa osana kolmen lohikalan vuorokausisaalista. Viikkorauhoitus on maanantaista klo 19:00 tiistaihin klo 19:00 (15.6.–31.8.) ja syysrauhoitus joessa 1.9.–30.11. Tarkista voimassa olevasta luvasta mahdollinen kausikohtainen kokonaiskiintiö. Säännöt simojoki.comin mukaan.',
           crNote: 'Kalasta vuorokausisaaliin verran äläkä enempää. Tämä on toipuva villilohijoki, joten vapauta kaikki mitä et aio syödä.',
           officialLabel: 'Säännöt: simojoki.com',
         },
         {
           name: 'Erämaan perhovedet',
-          badge: 'Syrjäinen harjus ja taimen',
-          body: 'Kävelyyn valmiille kalastajille: Lutto ja Suomujoki Urho Kekkosen puiston alueella sekä Käkkälö ja Pöyris ylä-Ounasjoen vesistössä. Vain perhokalastusta harjukselle ja taimenelle Metsähallituksen lupa-alueilla. Nämä ovat syrjäisiä ja vähän kalastettuja vesiä, ja tarkka lupa-alue kannattaa varmistaa eräluvat.fi:stä ennen lähtöä.',
-          crNote: 'Erämaan kannat ovat ohuita ja hidaskasvuisia; kevyt kosketus ja enimmäkseen vapauttaminen pitää ne kalastettavina.',
+          badge: 'Harjus ja taimen erämaassa',
+          body: 'Näille vesille pitää kävellä. Lutto ja Suomujoki ovat Urho Kekkosen puiston alueella, Käkkälö ja Pöyris Ounasjoen latvoilla. Harjusta ja taimenta saa kalastaa vain perholla Metsähallituksen lupa-alueilla. Nämä ovat syrjäisiä ja vähän kalastettuja vesiä, ja tarkka lupa-alue kannattaa varmistaa eräluvat.fi:stä ennen lähtöä.',
+          crNote: 'Erämaan kalakannat ovat pieniä ja kasvavat hitaasti. Ota vähän ja vapauta suurin osa saaliista, niin kalaa riittää jatkossakin.',
           officialLabel: 'Luvat: eräluvat.fi',
         },
       ],
     },
     lakes: {
       title: 'Järvet',
-      body: 'Inarijärvi, Suomen kolmanneksi suurin, noin 1 040 km², on pääosassa: harjus, ahven ja siika ulottuvilla, ja lisäksi arvostettu nieriä (Inarissa 45 cm alamitta, harvinainen saalis). Se on suuri, avoin vesi, joten mene paikallisen tai oppaan kanssa. Pienemmät vedet kuten Ounasjärvi ja Levin alueen järvet tarjoavat helposti ahventa, siikaa ja harjusta. Peruspilkkiminen niillä kaikilla on ilmaista; opastettuja retkiä myydään laajasti. Alamitat ja luvat eräluvat.fi:n mukaan.',
+      body: 'Inarijärvi on Suomen kolmanneksi suurin järvi, noin 1 040 km². Sieltä saa harjusta, ahventa ja siikaa sekä arvostettua nieriää (Inarissa 45 cm alamitta, harvinainen saalis). Järvi on suuri ja avoin, joten mene paikallisen tai oppaan kanssa. Pienemmistä vesistä, kuten Ounasjärvestä ja Levin alueen järvistä, saa helposti ahventa, siikaa ja harjusta. Peruspilkkiminen on niillä kaikilla ilmaista, ja opastettuja retkiä on paljon tarjolla. Alamitat ja luvat eräluvat.fi:n mukaan.',
     },
     tornioBox: {
-      title: 'Tornion lohi, ennen ensimmäistä heittoa',
+      title: 'Tornionjoen lohi, ennen ensimmäistä heittoa',
       facts: [
         { value: "8.6.–15.8.", label: "Lohikausi 2026, alkaa klo 19.00" },
         { value: "1", label: "lohi vuorokaudessa (24 h)" },
@@ -126,21 +126,21 @@ const fi: SectionCopy = {
         { label: "Saalisilmoitus", text: "14 vuorokauden kuluessa, myös vapautetuista kaloista." },
         { label: "Luvat", text: "Eräluvat-alueen 2502 lupa ja valtakunnallinen kalastonhoitomaksu. Tarvitset molemmat." },
       ],
-      verifyLine: 'Luvut tarkistettu eräluvat.fi-alueen 2502 ja valtioneuvosto.fi:n 2026-tietoja vasten, mutta Tornion lohisäännöt päätetään uudelleen joka kevät. Tarkista molemmat ennen matkaa.',
+      verifyLine: 'Luvut on tarkistettu eräluvat.fi-alueen 2502 ja valtioneuvosto.fi:n vuoden 2026 tiedoista, mutta Tornionjoen lohisäännöt päätetään uudelleen joka kevät. Tarkista molemmat ennen matkaa.',
       ctaStay: 'Vertaile majoitusta Pellossa',
     },
     iceFishing: {
       title: 'Pilkkiminen on helpoin tapa aloittaa',
-      body: 'Pilkkiminen, yksi lyhyt vapa ja liikuteltava viehe, on Lapin aloittelijaystävällisintä kalastusta: ilmaista, ilman lupaa, minkä ikäisenä tahansa, tavallisilla järvillä Suomen jokamiehenoikeuksien nojalla (eräluvat.fi:n mukaan). Poikkeuksia ovat lohijokien kosket, kielletyt alueet ja tietyt erityiskohteet, sekä kaikki yhtä vapaa laajempi pyynti (useampi vapa, verkot, pitkäsiima), joka vaatii maksun ja luvan. Parhaat vedet: Inarijärvi, Ounasjärvi ja Levin alueen järvet ahvenelle, siialle ja harjukselle.',
+      body: 'Pilkkimiseen riittää lyhyt vapa ja pilkki, ja se on Lapin aloittelijaystävällisintä kalastusta. Se on ilmaista eikä vaadi lupaa, ja kaikenikäiset saavat pilkkiä tavallisilla järvillä Suomen jokamiehenoikeuksien nojalla (eräluvat.fi:n mukaan). Poikkeuksia ovat lohijokien kosket, kielletyt alueet ja tietyt erityiskohteet. Useampi vapa, verkot ja pitkäsiima vaativat aina maksun ja luvan. Parhaita vesiä ovat Inarijärvi, Ounasjärvi ja Levin alueen järvet, joista saa ahventa, siikaa ja harjusta.',
       safetyTitle: 'Jääturvallisuus',
-      safetyBody: 'Järven jää on epäluotettavaa lähellä tulo- ja lasku-uomia, koskia ja tekojärvien säännöstelyvyöhykkeitä. Tarkista jään paksuus, pysy pois virtaavasta vedestä ja ota paikallinen opas suurille avoimille vesille kuten Inarille. Tämä on turvallisuusohje, ei säännös, mutta järvet eivät jousta.',
+      safetyBody: 'Järven jää on epäluotettavaa lähellä tulo- ja lasku-uomia, koskia ja tekojärvien säännöstelyvyöhykkeitä. Tarkista jään paksuus, pysy pois virtaavasta vedestä ja ota paikallinen opas suurille avoimille vesille, kuten Inarijärvelle. Tämä on turvallisuusohje, ei säännös, mutta heikko jää ei anna anteeksi.',
       cta: 'Varaa opastettu pilkkiretki',
     },
     licenses: {
       title: 'Luvat ja maksut',
-      fee: 'Valtakunnallinen kalastonhoitomaksu (2026): 47 € kalenterivuodelta, 16 € seitsemältä vuorokaudelta tai 6 € yhdeltä vuorokaudelta, eräluvat.fi:n mukaan. Pakollinen viehe-, uistin- ja vetouistinkalastajille 18–69-vuotiaana; ilmainen alle 18-vuotiaille ja kaikille 70 vuotta täyttäneille (sekä niille, jotka täyttivät 65 vuotta 31. joulukuuta 2023 mennessä). Pidä kuitti mukana.',
-      freeRights: 'Ilmaiset jokamiehenoikeudet: onkiminen, pilkkiminen ja silakan litkaus ovat ilmaisia kaikille: ei maksua, ei lupaa. Yhden vavan viehekalastus on myös jokamiehenoikeus, mutta 18–69-vuotiaat tarvitsevat siihen silti maksullisen valtakunnallisen maksun. Mikään tästä ei päde vaelluskalojen koskissa eikä kielletyillä tai erityiskohteilla.',
-      waterPermits: 'Vesialuekohtaiset luvat: maksun päälle viehe- tai monen vavan kalastus vaatii luvan juuri sille vedelle: Metsähallituksen valtion vesien luvat eräluvat.fi:n kautta, paikalliset osakaskuntien / kalastusalueiden luvat yhteisvesillä, tai erityiset rajajokiluvat Tenolle ja Torniolle. Lupakohtaiset ehdot ovat usein tiukempia kuin valtakunnalliset vähimmäisrajat.',
+      fee: 'Valtakunnallinen kalastonhoitomaksu (2026 ja 2027): 47 € kalenterivuodelta, 16 € seitsemältä vuorokaudelta tai 6 € yhdeltä vuorokaudelta, eräluvat.fi:n mukaan. Pakollinen viehe-, uistin- ja vetouistinkalastajille 18–69-vuotiaana; ilmainen alle 18-vuotiaille ja kaikille 70 vuotta täyttäneille (sekä niille, jotka täyttivät 65 vuotta 31. joulukuuta 2023 mennessä). Pidä kuitti mukana.',
+      freeRights: 'Ilmaisia jokamiehenoikeuksia ovat onkiminen, pilkkiminen ja silakan litkaus. Niihin ei tarvita maksua eikä lupaa. Myös yhden vavan viehekalastus on jokamiehenoikeus, mutta 18–69-vuotiaiden on maksettava siitä valtakunnallinen kalastonhoitomaksu. Mikään tästä ei päde vaelluskalojen koskissa eikä kielletyillä alueilla tai erityiskohteissa.',
+      waterPermits: 'Vesialuekohtaisen luvan tarvitset maksun lisäksi, kun kalastat lohi- tai taimenjoen koskessa tai virtapaikassa, erityiskohteessa tai usealla vavalla. Valtion vesille luvan saa Metsähallitukselta eräluvat.fi:n kautta, yhteisvesille paikalliselta osakaskunnalta tai kalastusalueelta, ja Tenolla ja Tornionjoella on omat rajajokiluvat. Lupakohtaiset ehdot ovat usein tiukempia kuin valtakunnalliset vähimmäisrajat.',
       sizesTitle: 'Valtakunnalliset alamitat (vähimmäisrajat; paikalliset säännöt voivat olla tiukempia)',
       sizes: [
         'Lohi: yleisesti 60 cm, 50 cm Perämerellä 63°30′N pohjoispuolella. Jokirauhoitus 1.9.–30.11.',
@@ -148,44 +148,44 @@ const fi: SectionCopy = {
         'Harjus: 30 cm 67°N pohjoispuolella, 35 cm eteläpuolella; kevätrauhoitus 1.4.–31.5. sisämaassa 67°N eteläpuolella.',
         'Kuha: 42 cm. Hauki ja ahven: ei valtakunnallista alamittaa.',
         'Nieriä: 45 cm Inarijärvessä. Siika: ei valtakunnallista alamittaa.',
-        'Nämä ovat kalastusasetuksen (1360/2015) valtakunnallisia vähimmäisrajoja; ELY-keskukset voivat muuttaa niitä ±20 %, ja jokikohtaiset säännöt menevät edelle, eräluvat.fi:n ja mmm.fi:n mukaan.',
+        'Nämä ovat kalastusasetuksen (1360/2015) valtakunnallisia vähimmäisrajoja; elinvoimakeskukset voivat muuttaa niitä ±20 %, ja jokikohtaiset säännöt menevät edelle, eräluvat.fi:n ja mmm.fi:n mukaan.',
       ],
-      alwaysCheck: 'Tarkista aina kalastusrajoitus.fi omalle vesialueellesi ennen kalastusta. Se näyttää kaikki kalastuslain mukaiset rajoitukset, ELY-päätökset ja suojelualueet.',
+      alwaysCheck: 'Tarkista oman vesialueesi rajoitukset aina kalastusrajoitus.fi-palvelusta ennen kalastusta. Se näyttää kaikki kalastuslain mukaiset rajoitukset, elinvoimakeskusten päätökset ja suojelualueet.',
     },
     teno: {
       title: 'Teno tarkemmin',
-      body: 'Teno (Tenojoki / Tana) on Suomen ja Norjan rajajoki omalla kahdenvälisellä kiintiöjärjestelmällään. Atlantinlohen kalastus on kielletty vuoden 2026 kaudella, voimassa 31. joulukuuta asti Tenon kalastussopimuksen pöytäkirjan mukaan, kielto, joka on pitänyt vuodesta 2021 ja päätetään uudelleen joka vuosi. (Vuoden 2026 sivuvesiasetus, 367/2026, säätää sivuvedet 1. kesäkuuta alkaen.) Tilanne valtioneuvosto.fi:n ja tenonkalatalousalue.fi:n mukaan.',
-      whatYouCan: 'Mitä voit tehdä: osta "muiden lajien kalastuslupa", 20 €/vrk aikuisille, 10 €/vrk alle 18-vuotiaille, harjukselle, siialle ja taimenelle, vain kevyillä perhovälineillä, voimassa 10. kesäkuuta–20. elokuuta 2026, sekä valtakunnallinen maksu. Lohi ja rautu eivät sisälly.',
-      warnThirdParty: 'Osta se vain virallisesta kaupasta, tenonkalaluvat.fi. Älä varaa laillista lupaa kolmannen osapuolen sivustoilta. Väärä tai virheellinen lupa rajajoella tarkoittaa laitonta kalastusta.',
+      body: 'Teno (Tenojoki / Tana) on Suomen ja Norjan rajajoki, jolla on oma kahdenvälinen kiintiöjärjestelmä. Atlantinlohen kalastus on kielletty kaudella 2026, ja kielto on Tenon kalastussopimuksen pöytäkirjan mukaan voimassa 31. joulukuuta asti. Kielto on ollut voimassa vuodesta 2021, ja siitä päätetään joka vuosi uudelleen. (Vuoden 2026 sivuvesiasetus, 367/2026, koskee sivuvesiä 1. kesäkuuta alkaen.) Tilanne valtioneuvosto.fi:n ja tenonkalatalousalue.fi:n mukaan.',
+      whatYouCan: 'Voit ostaa "muiden lajien kalastusluvan", joka maksaa aikuisille 20 €/vrk ja alle 18-vuotiaille 10 €/vrk. Sillä saa kalastaa harjusta, siikaa ja taimenta vain kevyillä perhovälineillä, ja se on voimassa 10. kesäkuuta–20. elokuuta 2026. Lisäksi tarvitset valtakunnallisen maksun. Lohi ja rautu eivät sisälly lupaan.',
+      warnThirdParty: 'Osta se vain virallisesta kaupasta, tenonkalaluvat.fi. Älä osta lupaa muilta sivustoilta. Väärä tai virheellinen lupa rajajoella tarkoittaa laitonta kalastusta.',
     },
     norway: {
       title: 'Merikalastus ja kuningasrapu Norjan puolella',
-      seaBody: 'Merikalastus Norjassa on ilmaista kaikille, mutta ulkomaalaiset saavat käyttää vain käsivälineitä: vapaa, käsisiimaa tai pilkkiä; verkot, merrat ja pitkäsiimat ovat kiellettyjä (juuri siksi et voi itse pyytää kuningasrapua). Saaliin myyminen on laitonta. Talven turska Finnmarkin edustalla on vetonaula, myös pallas ja seiti. Norja julkaisee alamittansa lovdata.no:ssa (Høstingsforskriften §47): turska 44 cm ulkomerellä 62°N pohjoispuolella (55 cm lähellä rantaa), kolja 40 cm, pallas 84 cm ja 7,2 kg, seiti 45 cm vavalla ja siimalla. Yksi erillinen ehdoton sääntö: vapauta jokainen yli 2 metrin pallas. Pysy 100 m kalankasvattamoista, käytä pelastusliiviä, ja huomaa, että veneilylupa vaaditaan kaikilta vuonna 1980 tai myöhemmin syntyneiltä suuremmilla aluksilla.',
-      exportTitle: 'Kalan vientisääntö kotiin vietäessä',
-      exportBody: 'Paikan päällä syöminen tai päivän ilmainen kalastus on sallittua. Kalan vieminen rajan yli on rajoitettu 15 kiloon henkilöä kohti, kahdesti kalenterivuodessa 2026, pudoten 10 kiloon 1. tammikuuta 2027 alkaen, ja vain jos saalis tuli Kalastusdirektoraatille rekisteröidyn turistikalastusyrityksen kautta, jonka on tehtävä päivittäiset saalisilmoitukset ja annettava vientiasiakirjasi. Vähimmäisikä 12 vuotta; palkintokalat eivät lasketa rajaan mukaan. Turskalaatikon kuljettaminen sattumanvaraiselta kalliolta ei ole sallittua. fiskeridir.no:n ja toll.no:n mukaan.',
-      crabTitle: 'Kuningasravun pyynti vain luvanvaraisen toimijan kanssa',
-      crabBody: 'Turistit eivät saa pyytää kuningasrapua itse. Se on laillista vain luvanvaraisen toimijan kautta, jolla on osoitettu turistikiintiö, keskittyneenä Kirkenesin ja Varangin ympärille. Norjan kiintiösäädelty alue on 26°E itäpuolella (suunnilleen Nordkapp), missä kilven vähimmäisleveys on 13 cm ja vuoden 2026 turistikiintiö on 10 tonnia koirasrapuja; siitä länteen on vapaa torjuntavyöhyke. Kysy toimijaltasi voimassa olevista koko- ja sukupuolisäännöistä. Heillä on lupaehdot. fiskeridir.no:n mukaan.',
+      seaBody: 'Merikalastus Norjassa on ilmaista kaikille, mutta ulkomaalaiset saavat käyttää vain käsivälineitä eli vapaa, käsisiimaa tai pilkkiä. Verkot, merrat ja pitkäsiimat ovat kiellettyjä, ja juuri siksi et voi itse pyytää kuningasrapua. Saaliin myyminen on laitonta. Talvella Finnmarkin edustalle tullaan turskan takia, ja saaliiksi saa myös pallasta ja seitiä. Norjan alamitat ovat osoitteessa lovdata.no (Høstingsforskriften §47). Turskan alamitta on 44 cm ulkomerellä 62°N pohjoispuolella (55 cm lähellä rantaa), koljan 40 cm, pallaksen 84 cm ja 7,2 kg ja seitin 45 cm vavalla ja siimalla. Vapauta aina jokainen yli 2 metrin pallas. Pysy 100 m:n päässä kalankasvattamoista, käytä pelastusliiviä ja huomaa, että vuonna 1980 tai myöhemmin syntyneet tarvitsevat suuremmilla aluksilla veneilyluvan.',
+      exportTitle: 'Kalan vienti Norjasta kotiin',
+      exportBody: 'Paikan päällä saa syödä oman saaliinsa, ja päivän ilmainen kalastus on sallittua. Kalaa saa viedä rajan yli enintään 10 kiloa henkilöä kohti, kahdesti kalenterivuodessa (vuoden 2026 loppuun asti 15 kiloa). Vienti on sallittu vain, jos saalis tuli Kalastusdirektoraatille rekisteröidyn turistikalastusyrityksen kautta. Yrityksen on tehtävä päivittäiset saalisilmoitukset ja annettava sinulle vientiasiakirjat. Vähimmäisikä on 12 vuotta, eikä palkintokalaa saa viedä rajan lisäksi. Itse rannalta pyydettyä turskaa ei saa viedä maasta. Tiedot fiskeridir.no:n ja toll.no:n mukaan.',
+      crabTitle: 'Kuningasrapua saa pyytää vain luvan saaneen yrityksen kanssa',
+      crabBody: 'Turistit eivät saa pyytää kuningasrapua itse. Se on laillista vain sellaisen yrityksen kanssa, jolla on lupa ja oma turistikiintiö. Useimmat niistä toimivat Kirkenesin ja Varangin seudulla. Norjan kiintiöillä säädelty alue on 26°E itäpuolella (suunnilleen Nordkapp). Siellä kilven vähimmäisleveys on 13 cm ja vuoden 2026 turistikiintiö on 10 tonnia koirasrapuja. Siitä länteen on vapaa torjuntavyöhyke. Kysy yritykseltä voimassa olevista koko- ja sukupuolisäännöistä, sillä se tuntee lupansa ehdot. Tiedot fiskeridir.no:n mukaan.',
       cta: 'Varaa kuningasrapusafari',
       ribLabel: 'Kesän RIB-safari',
-      carNote: 'Sinne pääsy tarkoittaa ajamista Norjaan. Katso alla oleva vuokra-autohuomautus, sillä useimmat välittäjävuokraukset vaativat ennakkovaltuutuksen ja rajanylitysmaksun ennen kuin sallivat ylityksen.',
+      carNote: 'Sinne pääsee ajamalla Norjan puolelle. Lue alta, mitä vuokra-autosta pitää tietää, sillä useimmat välittäjien autot vaativat ennakkoluvan ja rajanylitysmaksun, ennen kuin niillä saa ajaa rajan yli.',
     },
     gettingThere: {
-      title: 'Sinne pääsy ja auton vuokraus',
-      body: 'Joet ovat kaukana lentokentistä, joten auto on käytännössä välttämätön. Rovaniemi (RVN) avaa läntiset joet; Kittilä (KTT) sopii Ylläkselle, Kolariin ja Muonioon; Ivalo (IVL) yltää Inariin, Utsjoelle, Nuorgamiin ja edelleen ajoon Kirkenesiin. Yksi toistamisen arvoinen varoitus: monet välittäjäautot vaativat ennakkovaltuutuksen ja rajanylitysmaksun (noin 60 € on nähty) Norjaan menoon. Ilmoita ylityksestä noudettaessa, tai sopimus raukeaa. Jotkin paikalliset toimittajat sisällyttävät pohjoismaisen rajanylityssuojan vakiona.',
-      cta: 'Vuokraa auto Rovaniemeltä (RVN)',
+      title: 'Perille pääsy ja auton vuokraus',
+      body: 'Joet ovat kaukana lentokentistä, joten auto on käytännössä välttämätön. Rovaniemeltä (RVN) pääset läntisille joille, Kittilä (KTT) sopii Ylläkselle, Kolariin ja Muonioon, ja Ivalosta (IVL) ajat Inariin, Utsjoelle, Nuorgamiin ja edelleen Kirkenesiin. Muista, että monet välittäjien autot vaativat Norjaan ajamiseen ennakkoluvan ja rajanylitysmaksun (olemme nähneet noin 60 €). Ilmoita rajanylityksestä autoa noutaessasi, tai sopimus raukeaa. Joillakin paikallisilla vuokraamoilla pohjoismainen rajanylitysturva kuuluu aina hintaan.',
+      cta: 'Vuokraa auto Rovaniemeltä',
     },
     gear: {
       title: 'Mitä pakata',
-      body: 'Kesän joet vaativat hengittävät kahluuhousut, kerrospukeutumisen ja hyttyssuojan; vesi pysyy kylmänä keskiyön auringossakin. Talven pilkkiminen vaatii aidosti lämpöeristetyt varusteet, jääkairan ja jotain lämmintä istuttavaa. Aloittamiseen ei tarvita paljon: lyhyt vapa, kourallinen pilkkejä ja lämmin termospullo riittävät ensimmäiseen päivään jäällä. Osta tai vuokraa paikan päältä, jos saavut kevyin kantamuksin.',
+      body: 'Kesän joilla tarvitset hengittävät kahluuhousut, kerroksittain vaatetta ja hyttyssuojan. Vesi pysyy kylmänä keskiyön auringossakin. Talven pilkkimiseen tarvitset lämpöeristetyt varusteet, jääkairan ja lämpimän istuinalustan. Alkuun pääsee vähällä. Lyhyt vapa, kourallinen pilkkejä ja termospullo riittävät ensimmäiseen päivään jäällä. Osta tai vuokraa varusteet paikan päältä, jos saavut kevyin kantamuksin.',
     },
     season: {
       title: 'Kausi yhdellä silmäyksellä',
       rows: [
-        { period: 'Tammi–huhti', what: 'Parasta pilkkiaikaa jäätyneillä järvillä: ilmaista, perheystävällistä, minkä ikäisenä tahansa.' },
+        { period: 'Tammi–huhti', what: 'Parasta pilkkiaikaa jäätyneillä järvillä. Ilmaista, perheystävällistä ja sopii kaikenikäisille.' },
         { period: 'Huhti–touko', what: 'Harjuksen kevätrauhoitus sisämaassa 67°N eteläpuolella (1.4.–31.5.).' },
-        { period: 'Kesäkuu', what: 'Joet avautuvat; Tornion lohi avautuu 8. kesäkuuta; Teno pysyy kiinni lohelta; Ivalojoki kiinni joka maanantai 15. kesäkuuta alkaen.' },
-        { period: 'Heinä–elokuun puoliväli', what: 'Kesän lohihuippu Torniolla ja Simojoella.' },
-        { period: '16.–25. elokuuta', what: 'Tornion rajoitettu jakso: perho tai viehe, väkäsettömät koukut, vapauta kaikki yli 65 cm lohet.' },
+        { period: 'Kesäkuu', what: 'Joet avautuvat. Tornionjoen lohikausi alkaa 8. kesäkuuta, Tenolla lohta ei saa kalastaa, ja Ivalojoki on kiinni joka maanantai 15. kesäkuuta alkaen.' },
+        { period: 'Heinäkuu–elokuun puoliväli', what: 'Kesän lohihuippu Tornionjoella ja Simojoella.' },
+        { period: '16.–25. elokuuta', what: 'Tornionjoen rajoitettu jakso. Vain perho tai viehe ja väkäsettömät koukut. Vapauta kaikki yli 65 cm:n lohet.' },
         { period: '1.9.–30.11.', what: 'Syysrauhoitus taimenelle ja lohelle joissa ja puroissa.' },
         { period: 'Lähteet', what: 'Päivämäärät eräluvat.fi:n, valtioneuvosto.fi:n ja simojoki.comin mukaan. Tarkista uudelleen joka kausi.' },
       ],
@@ -195,35 +195,35 @@ const fi: SectionCopy = {
       items: [
         {
           q: 'Tarvitsenko luvan pilkkimiseen?',
-          a: 'Et. Peruspilkkiminen yhdellä pilkkivavalla on Suomessa kaikkien ilmainen jokamiehenoikeus, minkä ikäisenä tahansa, ei maksua eikä lupaa, tavallisilla järvillä. Se poikkeaa vain lohijokien koskissa, kielletyillä alueilla ja erityiskohteilla, tai jos käytät pilkkihärveleitä, verkkoja tai iskukoukkuja, jotka vaativat valtakunnallisen maksun ja vesialueluvan (eräluvat.fi).',
+          a: 'Et. Peruspilkkiminen yhdellä pilkkivavalla on Suomessa jokamiehenoikeus, joka kuuluu kaikille iästä riippumatta. Tavallisilla järvillä et tarvitse maksua etkä lupaa. Poikkeuksia ovat lohijokien kosket, kielletyt alueet ja erityiskohteet. Myös iskukoukut, verkot ja pitkäsiima vaativat valtakunnallisen maksun ja vesialueluvan (eräluvat.fi).',
         },
         {
           q: 'Voinko kalastaa lohta Tenolla vuonna 2026?',
-          a: 'Et. Atlantinlohen kalastus Tenon pääuomassa on kielletty vuonna 2026, voimassa 31. joulukuuta asti Suomen ja Norjan Tenon kalastussopimuksen mukaan. Voit kalastaa muita lajeja (harjus, siika, taimen) 20 €/vrk maksavalla "muiden lajien" luvalla tenonkalaluvat.fi:stä, lohi pois lukien.',
+          a: 'Et. Atlantinlohen kalastus Tenon pääuomassa on kielletty vuonna 2026. Kielto perustuu Suomen ja Norjan Tenon kalastussopimukseen ja on voimassa 31. joulukuuta asti. Voit kalastaa muita lajeja (harjus, siika, taimen) 20 €/vrk maksavalla "muiden lajien" luvalla, jonka saa tenonkalaluvat.fi:stä. Lohi ei kuulu lupaan.',
         },
         {
           q: 'Kuinka monta lohta saan pitää Tornionjoella?',
-          a: 'Vuonna 2026 enintään 1 lohi per 24 tuntia ja enintään 2 lohta koko kaudella. Molemmat rajat pätevät yhtä aikaa. Toisen lohesi jälkeen sinun on lopetettava lohenkalastus loppuvuodeksi. Alamitta on 50 cm (eräluvat.fi-alueen 2502 ja valtioneuvosto.fi:n mukaan).',
+          a: 'Vuonna 2026 enintään 1 lohi vuorokaudessa (24 tuntia) ja enintään 2 lohta koko kaudella. Molemmat rajat pätevät yhtä aikaa. Toisen lohen jälkeen sinun on lopetettava lohenkalastus loppuvuodeksi. Alamitta on 50 cm (eräluvat.fi-alueen 2502 ja valtioneuvosto.fi:n mukaan).',
         },
         {
           q: 'Voinko tuoda saaliini kotiin Norjasta?',
-          a: 'Vain rekisteröidyn turistikalastusleirin kautta. Vientiraja on 15 kg henkilöä kohti, kahdesti kalenterivuodessa 2026 (1. tammikuuta 2027 alkaen raja on 10 kg), saaliin on tultava Kalastusdirektoraatille rekisteröidyn yrityksen kautta, ja vähimmäisikä on 12 vuotta. Päivän ilmainen kalastus paikan päällä syötäväksi on sallittua; itse pyytämäsi kalan vieminen ei (fiskeridir.no).',
+          a: 'Vain rekisteröidyn turistikalastusleirin kautta. Vientiraja on 10 kg henkilöä kohti, kahdesti kalenterivuodessa (vuoden 2026 loppuun asti 15 kg), saaliin on tultava Kalastusdirektoraatille rekisteröidyn yrityksen kautta, ja vähimmäisikä on 12 vuotta. Päivän ilmainen kalastus paikan päällä syötäväksi on sallittua; itse pyytämäsi kalan vieminen ei (fiskeridir.no).',
         },
         {
           q: 'Voinko pyytää kuningasrapua itse?',
-          a: 'Et. Turistit eivät saa pyytää kuningasrapua suoraan. Se on laillista vain luvanvaraisen toimijan kautta, jolla on osoitettu turistikiintiö, keskittyneenä Kirkenesin ja Varangin ympärille. Oman rapumerran laskeminen vierailijana on laitonta (fiskeridir.no).',
+          a: 'Et. Turistit eivät saa pyytää kuningasrapua itse. Se on laillista vain sellaisen yrityksen kanssa, jolla on lupa ja oma turistikiintiö. Useimmat niistä toimivat Kirkenesin ja Varangin seudulla. Oman rapumerran laskeminen on vierailijalle laitonta (fiskeridir.no).',
         },
         {
-          q: 'Mikä on kalastusmaksu ja kuka on siitä vapautettu?',
-          a: 'Valtakunnallinen kalastonhoitomaksu vuodelle 2026 on 47 € kalenterivuodelta, 16 € seitsemältä vuorokaudelta tai 6 € yhdeltä vuorokaudelta (eräluvat.fi). Se vaaditaan 18–69-vuotiailta viehe-, uistin- ja vetouistinkalastajilta; alle 18-vuotiaat ja kaikki 70 vuotta täyttäneet ovat vapautettuja, samoin ne, jotka täyttivät 65 vuotta 31. joulukuuta 2023 mennessä.',
+          q: 'Mikä on kalastonhoitomaksu ja kuka on siitä vapautettu?',
+          a: 'Valtakunnallinen kalastonhoitomaksu vuosina 2026 ja 2027 on 47 € kalenterivuodelta, 16 € seitsemältä vuorokaudelta tai 6 € yhdeltä vuorokaudelta (eräluvat.fi). Se vaaditaan 18–69-vuotiailta viehe-, uistin- ja vetouistinkalastajilta; alle 18-vuotiaat ja kaikki 70 vuotta täyttäneet ovat vapautettuja, samoin ne, jotka täyttivät 65 vuotta 31. joulukuuta 2023 mennessä.',
         },
         {
-          q: 'Mikä Lapin joki on paras lohelle 2026?',
-          a: 'Tornion–Muonion vesistö: se on realistinen avoin atlantinlohivesi Tenon ollessa kiinni, ja vuoden 2026 kausi on 8. kesäkuuta–15. elokuuta. Myös Simojoki eteläisessä Lapissa on auki. Molemmat ovat rajoitettuja ja tarkoin säädeltyjä, joten tarkista eräluvat.fi ennen lähtöä.',
+          q: 'Missä Lapin joessa kannattaa kalastaa lohta vuonna 2026?',
+          a: 'Tornion–Muonion vesistössä, jossa saa kalastaa atlantinlohta Tenon ollessa kiinni. Vuoden 2026 kausi on 8. kesäkuuta–15. elokuuta. Myös Simojoki eteläisessä Lapissa on auki. Molemmat ovat rajoitettuja ja tarkoin säädeltyjä, joten tarkista eräluvat.fi ennen lähtöä.',
         },
         {
-          q: 'Muuttuvatko alamitat todella leveysasteen mukaan?',
-          a: 'Kyllä. Suurin osa Lapista on 67°N pohjoispuolella, missä useat vähimmäisrajat ovat pienempiä: harjus on 30 cm linjan pohjoispuolella ja 35 cm eteläpuolella, ja rasvaevällinen taimen on 50 cm 67°N pohjoispuolella. Varmista aina tarkka jokiosuutesi, sillä lupakohtaiset säännöt voivat olla tiukempia (eräluvat.fi).',
+          q: 'Muuttuvatko alamitat leveysasteen mukaan?',
+          a: 'Kyllä. Suurin osa Lapista on 67°N pohjoispuolella, missä useat alamitat ovat pienempiä. Harjuksen alamitta on 30 cm linjan pohjoispuolella ja 35 cm eteläpuolella, ja rasvaevällisen taimenen 50 cm 67°N pohjoispuolella. Varmista aina tarkka jokiosuutesi, sillä lupakohtaiset säännöt voivat olla tiukempia (eräluvat.fi).',
         },
       ],
     },
@@ -234,11 +234,11 @@ const fi: SectionCopy = {
       },
       {
         title: 'Lapin sisävesiluonto',
-        blurb: 'Kalastuksen taustalla olevat joet ja järvet, LaplandNaturessa.',
+        blurb: 'Kalavesien luonnosta kertoo LaplandNature.',
       },
       {
         title: 'Arktinen Norja',
-        blurb: 'Ylitys Kirkenesiin ja Varangin rannikolle, LaplandVisitissä.',
+        blurb: 'Rajan yli Kirkenesiin ja Varangin rannikolle. Lue lisää LaplandVisitistä.',
       },
     ],
   },
@@ -281,17 +281,17 @@ const fi: SectionCopy = {
   },
   summerBand: {
     eyebrow: "Kesäkausi, varattavissa nyt",
-    h2: 'Lappi kesällä on parhaiten varjeltu salaisuus.',
-    lead: 'Keskiyön aurinko ei laske. Metsät avautuvat. Lohi nousee ja tunturit punertuvat ruskan myötä elokuusta alkaen. Useimmilla toimijoilla on hyvin tilaa kesäkuun loppuun asti. Heinäkuussa parhaat ajat on jo varattu.',
+    h2: 'Lapin kesä on monelle vielä tuntematon.',
+    lead: 'Aurinko ei laske yölläkään. Metsissä pääsee taas kulkemaan, lohi nousee, ja syyskuussa ruska punaa tunturit. Useimmilla yrityksillä on hyvin tilaa kesäkuun loppuun asti. Heinäkuussa parhaat ajat on jo varattu.',
     bookCta: 'Selaa retkiä',
     browseCta: 'Selaa kesäopasta',
     imageKicker: 'Kesäkategoria',
-    imageH3: 'Kahdeksan tapaa kokea keskiyön aurinko',
+    imageH3: 'Näin koet keskiyön auringon',
     highlights: [
-      { title: 'Tunturivaellus', body: 'Pallas-Yllästunturi, Karhunkierros, Hetta-Pallas. Pitkät päivät, ei ruuhkia.' },
-      { title: 'Melonta & SUP', body: 'Inarin saaret ja keskiyön auringon järvet, peilityyni vesi yhteen yöllä.' },
-      { title: 'Lohenkalastus perhokalastusvälinein', body: 'Tornionjoen lohennousu huipussaan kesä- ja heinäkuussa.' },
-      { title: 'Keskiyön auringon retket', body: 'Valokuvaus, ruoka-ainesten keräily, tunturipyöräily, valoa 24/7.' },
+      { title: 'Tunturivaellus', body: 'Pallas-Yllästunturi, Karhunkierros, Hetta–Pallas. Pitkät päivät, ei ruuhkia.' },
+      { title: 'Melonta & SUP', body: 'Inarin saaret ja keskiyön auringon järvet, vesi peilityyntä yhteen asti yöllä.' },
+      { title: 'Lohen perhokalastus', body: 'Tornionjoen lohennousu huipussaan kesä- ja heinäkuussa.' },
+      { title: 'Keskiyön auringon retket', body: 'Valokuvausta, marjojen ja sienten keräilyä ja tunturipyöräilyä, valoa ympäri vuorokauden.' },
     ],
     gygTitle: 'Lapin varatuimmat retket juuri nyt',
     gygEyebrow: 'Varattavissa nyt · Ilmainen peruutus',
@@ -299,9 +299,9 @@ const fi: SectionCopy = {
   destPicks: {
     kicker: "Meidän poimintamme",
     h2: (n, place) => `${['', '', '', 'Kolme', 'Neljä', 'Viisi', 'Kuusi'][n] || n} tarkistettua retkeä ${place}`,
-    lede: (date) => `Valitsimme retket käsin, ja ${date.replace('. ', '.\u00a0')} jokainen niistä oli myynnissä. Hinnan ja vapaat ajat näet kumppanin sivulta.`,
+    lede: (date) => `Jokainen näistä retkistä oli myynnissä ${date.replace('. ', '.\u00a0')}. Hinnan ja vapaat ajat näet kumppanin sivulta.`,
     cta: "Katso saatavuus",
-    disclosure: "Kumppanilinkit: varauksesta maksetaan meille provisio, sinulle hinta on sama.",
+    disclosure: "Linkit ovat kumppanilinkkejä. Varauksesta maksetaan meille palkkio, ja sinulle hinta on sama.",
   },
   hotelsStrip: {
     kicker: 'Missä yöpyä',
@@ -312,8 +312,8 @@ const fi: SectionCopy = {
       { name: 'Lasi-iglut', blurb: 'Nuku revontulien alla kaarevan lasikaton kautta.' },
       { name: 'Järvenrantamökit', blurb: 'Savusauna, puulämmitteinen palju, oma laituri. Ympärivuotinen.' },
       { name: 'Tunturikeskukset', blurb: 'Levi, Ylläs, Saariselkä ja Ruka (Kuusamo, aivan Lapin rajan eteläpuolella). Rinteet vieressä ja kesäaktiviteetit.' },
-      { name: 'Boutique-kaupunkihotellit', blurb: 'Rovaniemi, Kemi, Ivalo. Design-hotellit keittiöllä ja keskustan vieressä.' },
-      { name: 'Savusaunamökit', blurb: 'Aito savusauna on pieni, pimeä ja järjettömän kuuma.' },
+      { name: 'Boutique-kaupunkihotellit', blurb: 'Rovaniemi, Kemi, Ivalo. Design-hotelleja, joissa on keittiö, lähellä keskustaa.' },
+      { name: 'Savusaunamökit', blurb: 'Savusauna on pieni, pimeä ja järjettömän kuuma.' },
     ],
     comparePrices: 'Vertaile hintoja',
   },
@@ -330,15 +330,15 @@ const fi: SectionCopy = {
     rentCar: 'Vuokraa auto',
     rentCarDesc: 'Vertaile vuokraamoja Rovaniemen, Kittilän, Ivalon ja Kemin lentokentillä. Talvirenkaat sisältyvät.',
     findBestPrice: 'Etsi paras hinta',
-    disclaimer: 'ⓘ Tämä sivu sisältää kumppanilinkkejä. LaplandVibes voi saada komission varauksestasi, sinulle se ei maksa mitään ylimääräistä.',
+    disclaimer: 'ⓘ Tämä sivu sisältää kumppanilinkkejä. LaplandVibes voi saada palkkion varauksestasi. Sinulle se ei maksa mitään ylimääräistä.',
   },
   newsletter: {
     eyebrow: '#LaplandVibes-uutiskirje',
-    h2: 'Saa tiedot varausikkunoista, jotka loppuvat aina kesken.',
-    lead: 'Lyhyt sähköposti silloin kun on jotain kerrottavaa: miltä revontulikausi näyttää, mitkä toimijat ovat auki myös välikaudella ja mitkä retket myydään ensimmäisenä loppuun.',
+    h2: 'Kerromme, milloin nopeimmin täyttyvät retket voi varata.',
+    lead: 'Lyhyt sähköposti silloin, kun on jotain kerrottavaa. Kerromme, miltä revontulikausi näyttää, mitkä yritykset ovat auki myös välikaudella ja mitkä retket myydään ensimmäisenä loppuun.',
     benefits: [
       { title: 'Revontulikaudet', body: 'Milloin revontulikausi on parhaimmillaan, miten Kp-lukua luetaan ja mitkä kuukaudet ovat pimeimmät.' },
-      { title: 'Mikä on auki nyt', body: 'Todelliset kausi-ikkunat huskysafareille, moottorikelkoille ja saunoille.' },
+      { title: 'Mikä on auki nyt', body: 'Milloin huskysafarit, moottorikelkat ja saunat ovat auki.' },
       { title: 'Paikallisten vinkit', body: 'Kauden retket ja se, milloin niihin voi varata.' },
     ],
     emailPlaceholder: 'Sähköpostiosoitteesi',
@@ -347,7 +347,7 @@ const fi: SectionCopy = {
     successTitle: 'Melkein valmista.',
     successBody: 'Käy vahvistamassa tilaus sähköpostiisi tulleesta viestistä.',
     alreadyTitle: 'Olet jo listalla!',
-    alreadyBody: 'Näyttää siltä että olet jo tilannut. Pidetään yhteyttä.',
+    alreadyBody: 'Näyttää siltä, että olet jo tilannut. Pidetään yhteyttä.',
     footnote: 'Voit peruuttaa milloin tahansa.',
     errorFallback: 'Tilaus epäonnistui. Yritä uudelleen.',
   },
@@ -362,7 +362,7 @@ const fi: SectionCopy = {
     ogTitle: 'LaplandActivities · käsin valitut arktiset elämykset',
     categoriesKicker: 'Mitä tehdä',
     categoriesH2: 'Valitse seikkailusi',
-    categoriesLead: 'Yhdeksän tapaa kokea arktinen Lappi. Valitse kategoria, niin ohjaamme sinut käsin valittujen retkijärjestäjien luo.',
+    categoriesLead: "Yhdeksän tapaa kokea arktinen Lappi. Valitse laji, niin näet, millaisia retket ovat ja mistä ne varataan.",
     activitiesLabel: 'aktiviteettia',
     viewAllCategories: 'Katso kaikki kategoriat',
     gygTitle: 'Tämän viikon parhaiten arvioidut Lapin retket',
@@ -375,7 +375,7 @@ const fi: SectionCopy = {
     seasonsLead: 'Jokainen vuodenaika tekee Lapista aivan toisen maan.',
     seasons: [
       { name: 'Talvi', months: 'marras–maaliskuu', blurb: 'Paksu lumi, kaamos, parhaat revontulet. Moottorikelkat, huskyt, savusaunat.', temp: '−15…−5 °C' },
-      { name: 'Kevät', months: 'huhti–toukokuu', blurb: 'Lunta ja päivänvaloa. Kevätlaskettelua, poron vasomista, revontulia huhtikuun puoliväliin.', temp: '−5…+5 °C' },
+      { name: 'Kevät', months: 'huhti–toukokuu', blurb: 'Lunta ja päivänvaloa. Kevätlaskettelua, porojen vasonta-aika, revontulia huhtikuun puoliväliin.', temp: '−5…+5 °C' },
       { name: 'Kesä', months: 'kesä–elokuu', blurb: 'Keskiyön aurinko ei laske. Vaellus, melonta, lohenkalastus, maastopyöräily.', temp: '+10…+25 °C' },
       { name: 'Syksy', months: 'syys–lokakuu', blurb: 'Ruska värittää tunturit. Ensimmäiset revontulet palaavat. Sienien ja marjojen kausi.', temp: '+5…−5 °C' },
     ],
@@ -392,13 +392,13 @@ const fi: SectionCopy = {
   relatedSites: {
     kicker: 'Lisää #LaplandVibes-verkostosta',
     h2: 'Suunnittele loputkin Lapin-reissustasi',
-    lead: 'Aktiviteetit ovat vain puolet matkasta. Nämä sisaroppaat Lapin-verkostostamme syventyvät loppuun.',
+    lead: 'Aktiviteetit ovat vain puolet matkasta. Lopusta kertovat verkostomme muut Lapin-oppaat.',
     links: [
-      { pre: 'Koiravaljakot kiinnostavat? Oma', anchor: "opas huskysafareihin", post: 'vertailee tarhoja, matkoja ja hintoja.' },
-      { pre: 'Mieluummin oma kaasukahva? Katso parhaat', anchor: 'moottorikelkkareitit ja hinnat', post: 'eri puolilta Lappia.' },
-      { pre: 'Tuoretta puuteria etsimässä? Selvitä', anchor: 'missä Lapissa kannattaa lasketella', post: 'rinnekeskusten vertailuilla.' },
-      { pre: 'Arktiksen hiljaisesta puolesta lue lisää aiheesta', anchor: 'revontulet ja kansallispuistot', post: 'ja parhaat revontulitaivaat.' },
-      { pre: 'Ja ennen kuin varaat retket, päätä', anchor: 'missä yöpyä Lapissa', post: ': iglut, mökit ja tunturikeskukset.' },
+      { pre: 'Kiinnostavatko koiravaljakot? Oma', anchor: "opas huskysafareihin", post: 'vertailee tarhoja, matkoja ja hintoja.' },
+      { pre: 'Haluatko ajaa itse? Katso parhaat', anchor: 'moottorikelkkareitit ja hinnat', post: 'eri puolilta Lappia.' },
+      { pre: 'Etsitkö tuoretta puuterilunta? Katso,', anchor: 'missä Lapissa kannattaa lasketella', post: '. Apuna on rinnekeskusten vertailu.' },
+      { pre: 'Haluatko hiljaisempaa Lappia? Lue, mistä löydät', anchor: 'revontulet ja kansallispuistot', post: 'sekä pimeimmän taivaan.' },
+      { pre: 'Ja ennen kuin varaat retket, päätä,', anchor: 'missä yöpyä Lapissa', post: '. Vertailussa ovat iglut, mökit ja tunturikeskukset.' },
     ],
   },
   faq: {
@@ -408,23 +408,23 @@ const fi: SectionCopy = {
     items: [
       {
         q: 'Mitä aktiviteetteja Lapissa voi tehdä?',
-        a: 'Talvella klassikoita ovat husky- ja porovaljakot, moottorikelkkasafarit, revontuliretket, lumikenkäily, maastohiihto ja laskettelu, pilkkiminen ja avantokelluminen. Kesällä samassa erämaassa vaelletaan, melotaan ja lasketaan koskia, maastopyöräilyksi, lohenkalastukseksi ja kullanhuuhdonnaksi. Ympäri vuoden savusauna ja saamelaiskulttuurin elämykset näyttävät arktisen pohjolan hiljaisemman puolen.',
+        a: 'Talvella klassikoita ovat husky- ja poroajelut, moottorikelkkasafarit, revontuliretket, lumikenkäily, maastohiihto ja laskettelu, pilkkiminen ja avantokelluminen. Kesällä samassa erämaassa vaelletaan, melotaan, lasketaan koskia, maastopyöräillään, kalastetaan lohta ja huuhdotaan kultaa. Ympäri vuoden savusauna ja saamelaiskulttuurin elämykset näyttävät arktisen pohjolan hiljaisemman puolen.',
       },
       {
         q: 'Mitkä ovat parhaat talvi- ja kesäaktiviteetit?',
-        a: 'Talvi (marraskuusta maaliskuuhun) on lumen ja pimeyden aikaa: moottorikelkat, koiravaljakot ja revontuliretket vaativat kaikki sitä. Kesä (kesäkuusta elokuuhun) vaihtaa lumen keskiyön aurinkoon, jolloin valo ei koskaan täysin katoa ja vaellus, melonta ja kalastus onnistuvat lähes kellon ympäri. Keväällä on yhä lunta mutta paljon enemmän valoa, ja syksy tuo ruskan ja ensimmäiset revontulet. Molemmat ovat hiljaisempia väliaikoja.',
+        a: 'Talvi (marraskuusta maaliskuuhun) on lumen ja pimeyden aikaa. Moottorikelkat ja koiravaljakot tarvitsevat lunta, revontuliretket pimeyttä. Kesällä (kesäkuusta elokuuhun) lumen tilalla on valo. Kesä- ja heinäkuussa paistaa keskiyön aurinko, ja vaellus, melonta ja kalastus onnistuvat lähes kellon ympäri. Keväällä on yhä lunta mutta paljon enemmän valoa, ja syksy tuo ruskan ja ensimmäiset revontulet. Kevät ja syksy ovat hiljaisempia väliaikoja.',
       },
       {
         q: 'Paljonko Lapin aktiviteetit maksavat?',
-        a: 'Hinta vaihtelee paljon aktiviteetin, keston ja ryhmäkoon mukaan. Lyhyt ryhmäretki, kuten porokyyti tai revontulibussiretki, on edullisemmasta päästä; usean tunnin tai yksityiset retket kuten pitkä husky-safari tai opastettu moottorikelkkaretki maksavat enemmän, osin koska niihin sisältyvät lämpöhaalarit, saappaat, turvavarusteet ja opas. Ajantasaiset, tarkat hinnat näet avaamalla minkä tahansa retken varauskumppanimme kautta; hinta näkyy ennen vahvistusta.',
+        a: 'Hinta vaihtelee paljon aktiviteetin, keston ja ryhmäkoon mukaan. Lyhyt ryhmäretki, kuten porokyyti tai revontuliretki bussilla, on edullisimmasta päästä. Usean tunnin tai yksityiset retket, kuten pitkä huskysafari tai opastettu moottorikelkkaretki, maksavat enemmän, osin koska niihin sisältyvät lämpöhaalarit, saappaat, turvavarusteet ja opas. Ajantasaisen hinnan näet, kun avaat retken varauskumppanimme sivulla. Hinta näkyy ennen vahvistusta.',
       },
       {
         q: 'Sopivatko Lapin aktiviteetit pienille lapsille?',
-        a: 'Monet sopivat, kun valitsee oikein. Porovaljakkoajelut, husky-tilavierailut, rauhalliset lumikenkäkävelyt, pulkkamäki ja Joulupukin tapaaminen toimivat hyvin pienille lapsille. Moottorikelkkailussa on yleensä ikäraja kuljettajalle (lapset matkustavat reessä tai kärryssä), ja myöhäiset revontuliretket voivat olla pitkiä ja kylmiä pienimmille. Useimmat järjestäjät ilmoittavat ikärajat ja perhevaihtoehdot retken sivulla, joten tarkista ennen varausta.',
+        a: 'Monet sopivat, kun valitsee oikein. Poroajelut, vierailut huskytiloilla, rauhalliset lumikenkäkävelyt, pulkkamäki ja Joulupukin tapaaminen toimivat hyvin pienille lapsille. Moottorikelkkailussa on yleensä ikäraja kuljettajalle (lapset matkustavat reessä tai kärryssä), ja myöhäiset revontuliretket voivat olla pitkiä ja kylmiä pienimmille. Useimmat järjestäjät ilmoittavat ikärajat ja perhevaihtoehdot retken sivulla, joten tarkista ennen varausta.',
       },
       {
         q: 'Pitääkö Lapin aktiviteetit varata etukäteen?',
-        a: 'Kiireisimpinä viikkoina, jouluna ja uutenavuotena sekä helmi–maaliskuun revontuli- ja hiihtohuippuna, kyllä: varaa hyvissä ajoin, sillä suositut husky- ja moottorikelkkaretket täyttyvät. Hiljaisempina aikoina on enemmän joustoa, mutta parhaiten arvioidut järjestäjät ja pienryhmälähdöt myydään silti ensin loppuun. Etukäteen varaaminen jättää myös liikkumavaraa: voit ajoittaa revontuliretken kirkkaalle yölle sen sijaan, että kilpailisit viimeisistä paikoista.',
+        a: 'Kiireisimpinä viikkoina kyllä. Varaa hyvissä ajoin jouluksi ja uudeksivuodeksi sekä helmi–maaliskuun revontuli- ja hiihtosesonkiin, sillä suositut husky- ja moottorikelkkaretket täyttyvät. Hiljaisempina aikoina on enemmän joustoa, mutta parhaiten arvioidut järjestäjät ja pienryhmälähdöt myydään silti ensin loppuun. Etukäteen varaaminen jättää myös liikkumavaraa. Voit odottaa revontuliretkelle kirkasta yötä sen sijaan, että kilpailisit viimeisistä paikoista.',
       },
     ],
   },
@@ -433,7 +433,7 @@ const fi: SectionCopy = {
     metaDescription: 'Selaa arktisia aktiviteetteja kategorioittain. Seikkailu, eläinkokemukset, revontulet, talviurheilu, hyvinvointi, kulttuuri, kesäaktiviteetit ja ruoka.',
     kicker: 'Mitä tehdä',
     h1: 'Lapin aktiviteetit lajeittain',
-    lead: 'Yhdeksän tapaa kokea arktinen Lappi. Valitse aihe, niin ohjataan luotettavien toimijoiden luokse.',
+    lead: "Yhdeksän tapaa kokea arktinen Lappi. Valitse laji, niin näet, millaisia retket ovat ja mistä ne varataan.",
     activitiesLabel: 'aktiviteettia',
     exploreAdventures: 'Tutustu seikkailuihin',
     explore: 'Tutustu',
@@ -456,7 +456,7 @@ const fi: SectionCopy = {
     metaDescription: 'Retket ja aktiviteetit kohteittain. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio ja Tornio. Valitse, mihin matkustat.',
     kicker: 'Minne mennä',
     h1: 'Matkakohteet',
-    lead: 'Kymmenen ikonista matkakohdetta Lapissa ja Kuusamossa, jokaisella oma luonne ja toimijaverkosto.',
+    lead: 'Kymmenen matkakohdetta Lapissa ja Kuusamossa. Jokaisella on oma luonteensa ja omat retkensä.',
     activitiesLabel: 'aktiviteettia',
     explore: 'Tutustu',
     gygTitle: 'Varattavat retket eri puolilla Lappia',
@@ -469,7 +469,7 @@ const fi: SectionCopy = {
     bookActivitiesIn: 'Selaa retkiä',
     stayIn: 'Yövy',
     activitiesShort: 'aktiviteettia',
-    mustDoKicker: 'Pakko tehdä',
+    mustDoKicker: 'Älä jätä väliin',
     mustDoH2: "Toimituksen poiminta täältä",
     localKicker: 'Paikallistietoa',
     localH2: 'Sisäpiirivinkit',
@@ -500,48 +500,48 @@ const fi: SectionCopy = {
     driveYourself: 'Aja itse',
     driveYourselfBlurb: 'Lappi on laaja ja vuokra-autot on jo varustettu talvirenkailla. Vertaile vuokraamoja lähimmällä lentokentällä.',
     findBestPrice: 'Etsi paras hinta',
-    keepExploringKicker: 'Jatka tutkimista',
+    keepExploringKicker: 'Tutustu myös',
     otherDestinationsH2: 'Muita matkakohteita',
     allDestinations: 'Kaikki matkakohteet',
     tipsByDestination: {
       rovaniemi: [
-        { tip: 'Mene Joulupukin pajakylään heti aamusta, niin vältät risteilybussien ruuhkat.', icon: '🎅' },
+        { tip: 'Mene Joulupukin Pajakylään heti aamusta, niin vältät bussiryhmien ruuhkat.', icon: '🎅' },
         { tip: 'Napapiirin viivan ylitys on ilmainen, mutta ylitystodistus on maksullinen matkamuisto Napapiirin matkailuneuvonnasta.', icon: '📜' },
       ],
       levi: [
-        { tip: 'Hullu Poro on Lapin äänekkäin après-ski. Käy perjantaina.', icon: '🍺' },
+        { tip: 'Hullu Poro on Lapin äänekkäin after ski -paikka. Mene perjantaina.', icon: '🍺' },
         { tip: 'Suurin osa Levin rinteistä on valaistu, joten laskea voi aamusta iltaan myös keskitalven pimeässä.', icon: '⛷️' },
       ],
       yllas: [
-        { tip: 'Ylläksellä on yhdet Suomen pimeimmistä ja kirkkaimmista revontulitaivaista.', icon: '✨' },
+        { tip: 'Ylläksen revontulitaivas on Suomen pimeimpiä ja kirkkaimpia.', icon: '✨' },
         { tip: 'Äkäslompolon puoli on rauhallisempi; Ylläsjärvellä on baarit.', icon: '🏔️' },
         { tip: '300 km:n latuverkosto on Suomen parhaita, ja maaliskuun puoliväli on parasta aikaa.', icon: '🎿' },
       ],
       saariselka: [
-        { tip: 'Kiilopään savusauna toimii ympäri vuoden. Varaa iltapäiväkierros.', icon: '🧖' },
-        { tip: 'Tankavaaran kullankaivuu: kaikki mitä löydät, on sinun.', icon: '🥇' },
-        { tip: 'UKK-kansallispuiston erämaakämpät ovat ilmaisia, ensimmäinen ehtii.', icon: '🏕️' },
+        { tip: 'Kiilopään savusauna toimii ympäri vuoden. Varaa iltapäivävuoro.', icon: '🧖' },
+        { tip: 'Tankavaarassa kaikki huuhtomasi kulta on sinun.', icon: '🥇' },
+        { tip: 'UKK-puiston autiotuvat ovat ilmaisia, ja niihin majoitutaan saapumisjärjestyksessä.', icon: '🏕️' },
       ],
       inari: [
-        { tip: 'Siida-museoon tarvitaan vähintään kolme tuntia. Lue myös saamenkielinen siipi.', icon: '🏛️' },
+        { tip: 'Varaa Siida-museoon vähintään kolme tuntia. Lokakuusta toukokuuhun se on kiinni sunnuntaisin.', icon: '🏛️' },
         { tip: 'Inarijärven veneretket vain kesä–syyskuussa.', icon: '⛵' },
         { tip: 'Lakkasesonki huipussaan heinäkuun lopussa Pielpajärven polulla.', icon: '🫐' },
       ],
       ruka: [
         { tip: 'Karhunkatselukojut menevät täyteen kuukausia etukäteen.', icon: '🐻' },
-        { tip: 'Karhunkierroksella on 12 km "Pieni karhu" -lenkki ilman monipäiväreittiä.', icon: '🥾' },
-        { tip: 'Ruka avaa lasketteluhiihtokauden jo lokakuussa, Suomen varhaisimpana.', icon: '⛷️' },
+        { tip: 'Pieni Karhunkierros on 12 km:n lenkki niille, jotka eivät halua usean päivän vaellusta.', icon: '🥾' },
+        { tip: 'Ruka avaa laskettelukauden jo lokakuussa, Suomen varhaisimpana.', icon: '⛷️' },
       ],
       posio: [
         { tip: 'Riisitunturin tykkylumipuut parhaimmillaan tammi–maaliskuussa.', icon: '🌲' },
-        { tip: 'Korouoman jääputouksille pääsee 3 km metsäkävelyllä.', icon: '🧊' },
-        { tip: 'Pentikin tehtaanmyymälä alennus 30–50 % ympäri vuoden.', icon: '🏺' },
+        { tip: 'Korouoman jääputouksille pääsee 3 km:n metsäkävelyllä.', icon: '🧊' },
+        { tip: 'Pentikin tehtaanmyymälässä alennus on 30–50 % ympäri vuoden.', icon: '🏺' },
       ],
       tornio: [
         { tip: 'Jäänmurtaja Sampo kulkee vain joulu–huhtikuussa. Varaa heti kun varauskausi aukeaa.', icon: '🚢' },
         { tip: 'LumiLinnan talvipuisto rakennetaan joka talvi; SnowExperience365 on auki ympäri vuoden.', icon: '🏰' },
-        { tip: 'Green Zone Golf ylittää Suomi-Ruotsi -rajan kierroksen aikana.', icon: '⛳' },
-        { tip: 'Ruotsi on tunnin Suomea jäljessä: Haaparannan kaupat aukeavat ja sulkevat "myöhään".', icon: '🕐' },
+        { tip: 'Green Zone Golfin kierros ylittää Suomen ja Ruotsin rajan.', icon: '⛳' },
+        { tip: 'Ruotsin kello on tunnin Suomea jäljessä, joten Haaparannan kaupat aukeavat ja sulkeutuvat Suomen ajassa "myöhään".', icon: '🕐' },
       ],
       'pyha-luosto': [
         { tip: 'Ametistikaivoksen lumijuna kulkee talvisin; kesällä Lampivaaraan kävellään.', icon: '💎' },
@@ -567,7 +567,7 @@ const fi: SectionCopy = {
     whoBody: "Olen Vesa Pesola. Lappi ansaitsee, että se myydään maailmalle yhtä hyvin kuin siellä kannattaa käydä, ja siksi teen tätä sivustoa. Matkustan pohjoiseen katsomaan paikkoja omin silmin, viimeksi heinäkuussa ja lokakuussa. Sivuston julkaisee perustamani yritys LaPeso Oy.",
     howH2: "Miten retki päätyy sivustolle",
     howItems: [
-      "Retkellä on nimetty järjestäjä, ja sen voi oikeasti varata. Lisäksi näytän ilmaisia julkisia kohteita, kuten kansallispuistoja.",
+      "Retkellä on nimetty järjestäjä, ja sen voi varata. Lisäksi näytän ilmaisia julkisia kohteita, kuten kansallispuistoja.",
       "Tarkistan jokaisen retken kauden, keston ja sisällön järjestäjän tai GetYourGuiden sivulta, ennen kuin lisään sen tänne.",
     ],
     earnH2: "Mistä saan rahaa",
@@ -618,13 +618,13 @@ const fi: SectionCopy = {
       "rov-aurora-snowmobile": {
         "duration": "4–5 tuntia, josta moottorikelkalla noin 2 tuntia",
         "age": "6 vuotta. Kuljettajan on oltava vähintään 18-vuotias, ja hänellä on oltava henkilöauton ajokortti (B). Alle 15-vuotiaat istuvat oppaan vetämässä reessä, 15 vuotta täyttäneet ja vähintään 140 cm pitkät kelkan kyydissä.",
-        "group": "Enintään 8 asiakasta: 4 kelkkaa opasta kohden, 2 henkeä kelkassa",
+        "group": "Enintään 8 asiakasta, 4 kelkkaa opasta kohden ja 2 henkeä kelkassa",
         "notFor": [
           "Alle 6-vuotiaat",
           "Raskaana olevat ja ne, joilla on selkä-, niska- tai muita tuki- ja liikuntaelinvaivoja",
           "Kelkan ajaminen ilman henkilöauton ajokorttia (B) tai alle 18-vuotiaana",
-          "Varma revontulien näkeminen: järjestäjä ei lupaa niitä",
-          "Ne, jotka eivät halua vastata vahingoista: kuljettajan omavastuu on enintään 950 € kelkkaa kohden (vapaaehtoinen lisäturva laskee sen nollaan)"
+          "Ne, jotka haluavat varmasti nähdä revontulet. Järjestäjä ei lupaa niitä",
+          "Ne, jotka eivät halua vastata vahingoista. Kuljettajan omavastuu on enintään 950 € kelkkaa kohden (vapaaehtoinen lisäturva laskee sen nollaan)"
         ]
       },
       "lev-husky-safari": {
@@ -633,8 +633,8 @@ const fi: SectionCopy = {
         "group": null,
         "notFor": [
           "Alle 4-vuotiaat",
-          "Oma valjakko jaetun reen hinnalla: kaksi henkeä jakaa valjakon ja vaihtaa ohjastajaa puolivälissä, ja yksin ajaminen maksaa enemmän",
-          "Saman päivän varaus: varaus on yleensä tehtävä ja vahvistettava edellisenä päivänä klo 18.00 mennessä"
+          "Ne, jotka haluavat oman valjakon jaetun reen hinnalla. Kaksi henkeä jakaa valjakon ja vaihtaa ohjastajaa puolivälissä, ja yksin ajaminen maksaa enemmän",
+          "Ne, jotka haluavat varata samalle päivälle. Varaus on yleensä tehtävä ja vahvistettava edellisenä päivänä klo 18.00 mennessä"
         ]
       },
       "ruk-husky": {
@@ -644,8 +644,8 @@ const fi: SectionCopy = {
         "notFor": [
           "Ne, jotka eivät pysty fyysisesti ohjaamaan ja hallitsemaan koiravaljakkoa ohjeiden mukaan",
           "Reen ohjastaminen, jos et ole yli 15-vuotias",
-          "Varma lähtö: jos edellisenä päivänä klo 16.00 mennessä varanneita on yhteensä alle 4, retki perutaan ja maksu palautetaan",
-          "Ne, joilla ei ole talvivaatteita: lämpimät talvivaatteet eivät sisälly hintaan"
+          "Ne, joille lähdön pitää olla varma. Jos edellisenä päivänä klo 16.00 mennessä varanneita on yhteensä alle 4, retki perutaan ja maksu palautetaan",
+          "Ne, joilla ei ole talvivaatteita. Lämpimät talvivaatteet eivät sisälly hintaan"
         ]
       },
       "yll-snowmobile": {
@@ -656,7 +656,7 @@ const fi: SectionCopy = {
           "Alle 13-vuotiaat",
           "Raskaana olevat ja ne, joiden tuki- ja liikuntaelimistö on hauras (järjestäjä ei suosittele)",
           "Kelkan ajaminen ilman henkilöauton ajokorttia (B) tai alle 18-vuotiaana",
-          "Ne, jotka eivät halua vastata vahingoista: omavastuu on enintään 990 € henkilöä ja kelkkaa kohden, 20 euron vakuutuksella 150 €"
+          "Ne, jotka eivät halua vastata vahingoista. Omavastuu on enintään 990 € henkilöä ja kelkkaa kohden, 20 euron vakuutuksella 150 €"
         ]
       },
       "yll-aurora-hunt": {
@@ -664,8 +664,8 @@ const fi: SectionCopy = {
         "age": null,
         "group": null,
         "notFor": [
-          "Varma revontulien näkeminen: järjestäjä ei voi luvata niitä",
-          "Pienet lapset vanhempien harkinnan mukaan: retkellä ollaan ulkona, ja se päättyy myöhään"
+          "Ne, jotka haluavat varmasti nähdä revontulet. Järjestäjä ei voi luvata niitä",
+          "Pienet lapset vanhempien harkinnan mukaan. Retkellä ollaan ulkona, ja se päättyy myöhään"
         ]
       }
     },
@@ -681,7 +681,7 @@ const fi: SectionCopy = {
           "q": "Mistä luvut tulevat?",
           "a": "Järjestäjän omalta sivulta, ja lukupäivä näkyy.",
           "body": [
-            "Avaamme varausnapin takana olevan retken ja katsomme, kuka sen oikeasti järjestää. Sitten etsimme saman retken järjestäjän omalta sivulta ja luemme sieltä hinnan, keston, ikärajat, ryhmäkoon ja järjestäjän omat ehdot.",
+            "Avaamme varausnapin takana olevan retken ja katsomme, kuka sen järjestää. Sitten etsimme saman retken järjestäjän omalta sivulta ja luemme sieltä hinnan, keston, ikärajat, ryhmäkoon ja järjestäjän omat ehdot.",
             "Sivuston osoite ja lukupäivä ovat lukujen vieressä. Emme täydennä puuttuvia tietoja varauspalveluista, arvosteluista emmekä muistista."
           ]
         },
@@ -748,22 +748,22 @@ const fi: SectionCopy = {
       title: "Bear Kuusamo, karhunkatselua Suomessa aivan Lapin rajalla",
     },
     intro: {
-      para1: "Kuusamon itäpuolisissa rajametsissä, missä havumetsä jatkuu katkeamattomana kohti rajaa, ruskeakarhut astuvat esiin puurajalta pohjoisen pitkässä hämärässä. Bear Kuusamo on opastanut matkaajia tähän hiljaisuuteen yli kahdenkymmenen vuoden ajan. Se on Ruka–Kuusamon alueen vanhin karhunkatselutoimija ja koko maan pohjoisin.",
-      para2Pre: "Tämä on aitoa ",
+      para1: "Kuusamon itäpuolisissa rajametsissä, missä havumetsä jatkuu katkeamattomana kohti rajaa, ruskeakarhut astuvat esiin metsänreunasta pohjoisen pitkässä hämärässä. Bear Kuusamo on opastanut matkaajia tähän hiljaisuuteen yli kahdenkymmenen vuoden ajan. Yritys kertoo olevansa Ruka–Kuusamon alueen vanhin karhunkatselupaikka ja koko maan pohjoisin.",
+      para2Pre: "Tämä on ",
       para2Post: ", ei eläintarha eikä esitys. Kojut sijaitsevat suojellulla metsäalueella, joka rajautuu Paanajärven kansallispuistoon aivan Venäjän rajan takana. Perustaja Pekka Veteläinen ja hänen oppaansa tekevät yhteistyötä Metsähallituksen ja tutkijoiden kanssa ja kätkevät ruoan vaihtuviin paikkoihin, jotta karhut etsivät ravintonsa luontaiseen tapaan. Karhut pysyvät villeinä eivätkä kesynny; sinä saat vain rauhallisen, hyvin sijoitetun paikan katsella niitä.",
     },
     hide: {
       title: "Yö kojussa",
-      body: "Seitsemän hirsikojua sijaitsee metsänreunassa, rakennettuina pitämään ihmisen äänet ja hajut sisällään. Panoraamaikkunoista katselijoilla on selkeä näkymä aukealle, ja valokuvaajilla on omat kamera-aukkonsa säkkituilla ja videopäillä, joten kenenkään ei tarvitse kuvata lasin läpi. Pääkoju on esteetön, ja käymälät ovat omissa erillisissä tiloissaan. Ikkunoista voit nähdä ruskeakarhuja, keväisin ohi livahtavan ahman, merikotkia yläpuolella ja korppeja, joiden huudot kertovat oppaille karhun olevan lähellä.",
+      body: "Metsänreunassa on seitsemän hirsikojua, jotka on rakennettu pitämään ihmisen äänet ja hajut sisällään. Panoraamaikkunoista katselijoilla on selkeä näkymä aukealle, ja valokuvaajilla on omat kamera-aukkonsa, hernepussituet ja videopäät, joten kenenkään ei tarvitse kuvata lasin läpi. Pääkoju on esteetön, ja käymälät ovat omissa erillisissä tiloissaan. Ikkunoista voit nähdä ruskeakarhuja, keväisin ohi livahtavan ahman, merikotkia yläpuolella ja korppeja, joiden huudot kertovat oppaille karhun olevan lähellä.",
     },
     treeCaption: "Nuori ruskeakarhu kiipeää mäntyyn kojujen lähellä.",
     ways: {
       title: "Kaksi tapaa lähteä",
       eveningLabel: "Iltaretki (noin 4 tuntia, klo 18–22)",
-      eveningBody: "Opastettu kävely kojulle ja pohjoisen illan parhaiten valaistut tunnit.",
+      eveningBody: "Opastettu kävely kojulle ja pohjoisen illan valoisimmat tunnit.",
       overnightLabel: "Yöretki",
-      overnightBody: "Ilta jatkuu aamuun, ja usein näytös on runsaampi. Yötunteina liikkeellä on yleensä huomattavasti enemmän karhuja, suurista uroksista pentujensa kanssa liikkuviin emoihin, joita näkee jopa keskikesällä. Kesäöinä karhut menevät myös uimaan.",
-      season: "Opastus ja vakuutus sisältyvät hintaan, ja kausi kestää 1.5.–30.9. Kevät tuo emot pentuineen, ja keskikesällä aurinko ei laske täällä lainkaan, joten karhuja voi katsella ja kuvata läpi valoisan yön. Jos metsä pysyy tyhjänä, karhutakuu tuo sinut takaisin uudeksi illaksi veloituksetta.",
+      overnightBody: "Ilta jatkuu aamuun, ja usein nähtävää on enemmän. Yötunteina liikkeellä on yleensä huomattavasti enemmän karhuja, suurista uroksista pentujensa kanssa liikkuviin emoihin, joita näkee jopa keskikesällä. Kesäöinä karhut menevät myös uimaan.",
+      season: "Opastus ja vakuutus sisältyvät hintaan, ja kausi kestää 1.5.–30.9. Kevät tuo emot pentuineen, ja keskikesällä aurinko ei laske täällä lainkaan, joten karhuja voi katsella ja kuvata läpi valoisan yön. Jos karhuja ei näy, karhutakuulla pääset uudelleen toiseksi illaksi veloituksetta.",
       bookingPre: "Ajantasaiset hinnat, päivämäärät ja saatavuus löytyvät ",
       bookingLink: "Bear Kuusamon omalta varaussivulta",
       bookingPost: ".",
@@ -771,7 +771,7 @@ const fi: SectionCopy = {
     where: {
       title: "Missä se sijaitsee",
       pre: "Kuusamo sijaitsee Suomen koillisosassa, aivan Lapin rajan tuntumassa, Oulangan kansallispuistoa ympäröivien tuntureiden ja vanhojen metsien keskellä. Se on luonteva tukikohta, kun suunnittelet omaa ",
-      post: ": lennä Kuusamoon tai aja Rukalta, niin olet kojuilla tunnin sisällä.",
+      post: ". Lennä Kuusamoon tai aja Rukalta, niin olet kojuilla tunnin sisällä.",
     },
     cta: "Varaa suoraan Bear Kuusamolta",
     imageAlts: {
@@ -802,7 +802,7 @@ const fi: SectionCopy = {
   },
   notFound: {
     metaTitle: '404',
-    h2: 'Eksyitkö Arktisille?',
+    h2: 'Eksyitkö tunturiin?',
     body: 'Tätä sivua ei ole olemassa. Ehkä revontulet siirsivät sen.',
     backCta: 'Takaisin etusivulle',
   },

@@ -10,7 +10,7 @@ const d: LangData = {
     },
     "animals": {
       "name": "Djurupplevelser",
-      "description": "Hundspann med huskies, besök på rengårdar, skådning av vilda björnar och isbjörnar i Ranua Zoo. Möt Arktis fascinerande djurliv."
+      "description": "Hundspann med huskyer, besök på rengårdar, skådning av vilda björnar och isbjörnar i Ranua djurpark. Möt Arktis fascinerande djurliv."
     },
     "northern-lights": {
       "name": "Norrsken",
@@ -38,7 +38,7 @@ const d: LangData = {
     },
     "fishing": {
       "name": "Fiske och pimpelfiske",
-      "description": "Gratis pilkfiske på tillfrusna sjöar, licensbelagda laxälvar som Torne älv och kungskrabbsafarier över den norska gränsen. Fiskbestånden går först: känn reglerna och släpp tillbaka det älven behöver."
+      "description": "Gratis pimpelfiske på tillfrusna sjöar, licensbelagda laxälvar som Torne älv och kungskrabbsafarier över den norska gränsen. Fiskbestånden går först, så lär dig reglerna och släpp tillbaka det älven behöver."
     }
   },
   "destinations": {
@@ -48,7 +48,7 @@ const d: LangData = {
       "description": "Lapplands huvudstad och porten till arktiska äventyr. Här finns Jultomtens by, utmärkta transportförbindelser och ett stort utbud av vinter- och sommaraktiviteter.",
       "access": "Direktflyg från Helsingfors (1 tim 20 min)",
       "bestFor": "Förstagångsbesökare och familjer",
-      "why": "I Rovaniemi finns Lapplands infrastruktur: internationell flygplats, nattågets slutstation och regionens största utbud av turer. Utöver Jultomtens by hittar du Arktikum-museet vid älvstranden, Ounasvaaras backar rakt ovanför staden och tiotals husky-, ren- och norrskensarrangörer inom 20 minuters bilfärd. Perfekt för förstagångsbesökare och familjer. Att korsa polcirkeln är gratis, men diplomet är en souvenir för några euro som säljs på turistinformationen vid polcirkeln, i polcirkeltornet eller i Julhusets butik – inte på postkontoret."
+      "why": "Rovaniemi är Lapplands knutpunkt, med internationell flygplats, nattåg från Helsingfors och regionens största utbud av turer. Utöver Jultomtens by hittar du Arktikum-museet vid älvstranden, Ounasvaaras backar rakt ovanför staden och tiotals husky-, ren- och norrskensarrangörer inom 20 minuters bilfärd. Passar förstagångsbesökare och familjer. Att korsa polcirkeln är gratis, men diplomet är en souvenir för några euro som säljs på turistinformationen vid polcirkeln, i polcirkeltornet eller i Julhusets butik, inte på postkontoret."
     },
     "levi": {
       "name": "Levi",
@@ -61,58 +61,58 @@ const d: LangData = {
     "yllas": {
       "name": "Ylläs",
       "tagline": "Två byar, ett fjäll, en nationalpark",
-      "description": "Två skidorter på var sin sida om Ylläsfjället erbjuder Finlands längsta nedfarter på 3 km. En lugnare, mer autentisk Lapplandsupplevelse med Pallas-Yllästunturi nationalpark.",
+      "description": "Två skidorter på var sin sida om Ylläsfjället erbjuder Finlands längsta nedfarter på 3 km. En lugnare Lapplandsupplevelse intill Pallas-Yllästunturi nationalpark.",
       "access": "Flyg till Kittilä (35 minuters bilfärd)",
       "bestFor": "Naturälskare och erfarna skidåkare",
-      "why": "Ylläs är två lugna byar, Äkäslompolo och Ylläsjärvi, på var sin sida av ett stort fjäll: sammanlagt 63 pister och Finlands längsta nedfarter på över tre kilometer. Runtomkring breder cirka 300 km preparerade längdspår ut sig ända in i Pallas-Yllästunturi nationalpark. Välj Ylläs i stället för Levi om du vill ha mörk norrskenshimmel, nationalparkstystnad och långa skiddagar; Äkäslompolo är den lugnare sidan, Ylläsjärvi har barerna."
+      "why": "Ylläs är två lugna byar, Äkäslompolo och Ylläsjärvi, på var sin sida av ett stort fjäll, med sammanlagt 63 pister och Finlands längsta nedfarter på tre kilometer. Runtomkring breder cirka 300 km preparerade längdspår ut sig ända in i Pallas-Yllästunturi nationalpark. Välj Ylläs i stället för Levi om du vill ha mörk norrskenshimmel, nationalparkstystnad och långa skiddagar; Äkäslompolo är den lugnare sidan, barerna finns i Ylläsjärvi."
     },
     "saariselka": {
       "name": "Saariselkä",
       "tagline": "Porten till Urho Kekkonens nationalpark",
-      "description": "Finlands nordligaste skidort, gränsande till ett av Europas största vildmarksområden. Känd för norrskensskådning, guldvaskning och den legendariska rökbastun i Kiilopää.",
+      "description": "Finlands nordligaste skidort, vid kanten av Urho Kekkonens nationalpark. Känd för norrskensskådning, guldvaskning och rökbastun i Kiilopää.",
       "access": "Flyg till Ivalo (30 minuters bilfärd)",
       "bestFor": "Vildmarkssökare och norrskensjägare",
-      "why": "Saariselkä ligger i utkanten av Urho Kekkonens nationalpark: markerade leder och öppna ödestugor börjar direkt i byn. Så här långt norrut syns norrskenet från september till april, och här finns sådant som saknas längre söderut: guldvaskning i Tankavaara, där varje korn du hittar är ditt, och Kiilopääs rökbastu följd av en rullning i snön. Bäst för resenärer som sätter vildmarken före servicen."
+      "why": "Saariselkä ligger i utkanten av Urho Kekkonens nationalpark, och markerade leder och öppna ödestugor börjar direkt i byn. Så här långt norrut syns norrskenet från september till april, och här finns sådant som saknas längre söderut, som guldvaskning i Tankavaara, där varje korn du hittar är ditt, och Kiilopääs rökbastu följd av en rullning i snön. Bäst för resenärer som sätter vildmarken före servicen."
     },
     "inari": {
       "name": "Inari",
-      "tagline": "Hjärtat av den samiska kulturen",
+      "tagline": "Samemuseet Siida och Enare träsk",
       "description": "Vid stränderna av Enare träsk med över 3 000 öar ligger den finska samekulturens huvudstad. Här finns Siida-museet och orörd vildmark.",
-      "access": "Flyg till Ivalo (40 minuters bilfärd)",
+      "access": "Flyg till Ivalo (45 minuters bilfärd)",
       "bestFor": "Kulturintresserade och fotografer",
-      "why": "Inari är säte för Sametinget i Finland och den bästa platsen att möta levande samisk kultur: börja på Siida-museet och ta på sommaren en båttur på Enare träsk förbi den heliga ön Ukonsaari. Byn är liten och vildmarken runtomkring enorm; till Pielpajärvi ödemarkskyrka vandrar man genom gammal tallskog. Inari belönar den som kommer för kultur, fotografering och tystnad."
+      "why": "Inari är säte för Sametinget i Finland och den bästa platsen att möta levande samisk kultur. Börja på Siida-museet och ta på sommaren en båttur på Enare träsk förbi den heliga ön Ukonsaari. Byn är liten och vildmarken runtomkring enorm; till Pielpajärvi ödemarkskyrka vandrar man genom gammal tallskog. Inari passar den som kommer för kultur, fotografering och tystnad."
     },
     "ruka": {
       "name": "Ruka och Kuusamo",
-      "tagline": "Hemvist för Finlands längsta skidsäsong",
-      "description": "Här finns den legendariska vandringsleden Björnrundan (Karhunkierros), Oulanka nationalpark och en av Finlands bästa skidorter. Känd för björnskådning, forsränning och den längsta skidsäsongen. Ruka ligger i Kuusamo, strax söder om Lapplands gräns, med samma snö och samma nordliga vinter.",
-      "access": "Flyg till Kuusamo (25 minuters bilfärd)",
+      "tagline": "Säsong oftast från oktober till maj",
+      "description": "Här finns vandringsleden Björnrundan (Karhunkierros), Oulanka nationalpark och en skidort med 41 nedfarter. Känd för björnskådning, forsränning och en skidsäsong som oftast varar från oktober in i maj. Ruka ligger i Kuusamo, strax söder om Lapplands gräns, med samma snö och samma nordliga vinter.",
+      "access": "Flyg till Kuusamo (30 minuters bilfärd)",
       "bestFor": "Vandrare, skidåkare och naturintresserade",
-      "why": "Ruka är en kompakt skidby med 41 pister och 22 liftar mitt i Kuusamos friluftsområden: Oulanka nationalpark, den 81 km långa Karhunkierros-leden och forsar med forsränning från vår till höst. Tack vare lagrad snö öppnar orten i oktober och håller öppet ända in i maj, Finlands längsta säsong. På sommaren tar björnskådningsgömslen och den prisade cykelparken över."
+      "why": "Ruka är en kompakt skidby med 41 pister och 22 liftar mitt i Kuusamos friluftsområden. I närheten finns Oulanka nationalpark, den 81 km långa Karhunkierros-leden och forsar med forsränning från vår till höst. Tack vare lagrad snö öppnar orten oftast i oktober och håller öppet ända in i maj. På sommaren tar björnskådningsgömslen och den prisade cykelparken över."
     },
     "posio": {
       "name": "Posio",
-      "tagline": "Östra Lapplands dolda pärla",
+      "tagline": "Riisitunturi och isfallen i Korouoma",
       "description": "Känd för de spektakulära snötyngda träden i Riisitunturi nationalpark och de tillfrusna vattenfallen i Korouoma-kanjonen. Bortom de vanliga turiststråken, ren vildmark.",
       "access": "Med bil från Rovaniemi (2 tim) eller Ruka (1 tim)",
       "bestFor": "Upptäckare av det mindre kända",
-      "why": "Posios trumfkort kommer från naturen: Riisitunturis tykky-träd, böjda till skulpturer av frosten mitt i vintern, och Korouomas frusna vattenfall som hänger upp till 40 meter längs kanjonväggen. Lägg till Pentik, världens nordligaste keramikfabrik med gallerier och outlet, så fylls dagen långt från turiststråken. Bil behövs; Posio passar fint ihop med en resa till Ruka eller Rovaniemi."
+      "why": "Posios trumfkort kommer från naturen, Riisitunturis snötyngda träd, böjda till skulpturer av frosten mitt i vintern, och Korouomas frusna vattenfall som hänger upp till 40 meter längs kanjonväggen. Lägg till Pentik, världens nordligaste keramikfabrik med gallerier och outlet, så fylls dagen långt från turiststråken. Bil behövs; Posio passar fint ihop med en resa till Ruka eller Rovaniemi."
     },
     "tornio": {
       "name": "Torneå, Haparanda och Kemi",
       "tagline": "Arktiska gränsäventyr",
-      "description": "Gränsstaden mellan Finland och Sverige och porten till unika arktiska upplevelser. Här finns den legendariska isbrytarkryssningen med Sampo, SnowCastle Winter Park och Europas största fritt strömmande laxälv.",
-      "access": "Flyg till Kemi (15 minuters bilfärd)",
-      "bestFor": "Unika upplevelser och familjenöje",
-      "why": "Torneå och Haparanda är en stad i två länder: du korsar gränsen till fots mitt på affärsgatan, IKEA Haparanda ligger alldeles vid övergången och en golfrunda byter land och tidszon fyra gånger. Kemi, 25 minuter bort, bjuder på isbrytaren Sampos kryssning och SnowCastle som byggs upp på nytt varje vinter. I Torne älv, Europas största fritt strömmande laxälv, lever det traditionella håvfisket vid Kukkolaforsen vidare varje sommar."
+      "description": "Gränsstaden mellan Finland och Sverige och porten till arktiska upplevelser. Här finns den legendariska isbrytarkryssningen med Sampo, SnowCastle Winter Park och Europas största fritt strömmande laxälv.",
+      "access": "Flyg till Kemi (10–25 minuters bilfärd)",
+      "bestFor": "Annorlunda upplevelser och familjenöje",
+      "why": "Torneå och Haparanda är en stad i två länder. Du korsar gränsen till fots mitt på affärsgatan, IKEA Haparanda ligger alldeles vid övergången och en golfrunda byter land och tidszon fyra gånger. Kemi, 25 minuter bort, bjuder på kryssningar med isbrytaren Sampo och SnowCastles vinterpark. I Torne älv, Europas största fritt strömmande laxälv, lever det traditionella håvfisket vid Kukkolaforsen vidare varje sommar."
     },
     "pyha-luosto": {
       "name": "Pyhä-Luosto",
       "tagline": "Tvillingfjäll i den äldsta nationalparken",
-      "description": "Två fjällbyar, Pyhä och Luosto, förbundna av en urgammal fjällkedja med Pyhä-Luosto nationalpark emellan. Åk skidor, vandra med snöskor och gräv din egen ametist på Lampivaara.",
+      "description": "Två fjällbyar, Pyhä och Luosto, förbundna av en urgammal fjällkedja med Pyhä-Luosto nationalpark emellan. Åk skidor, vandra med snöskor och gräv fram din egen ametist på Lampivaara.",
       "access": "Flyg till Rovaniemi (1 h 30 min bilfärd)",
       "bestFor": "Nationalparksskidåkare och familjer",
-      "why": "Nationalparken mellan de två byarna är själva poängen: Isokuru, Finlands djupaste ravin på cirka 220 meter, spänger genom gammelskog och vida vyer från Lapplands äldsta fjällkedja. På Lampivaara i Luosto gräver du i Europas enda aktiva ametistgruva och behåller en sten; på vintern drar ett uppvärmt snötåg dig upp. Bland Pyhäs pister finns Huttu-Ukko, en puckelpist med världscupsförflutet, och familjer får milda backar utan köer."
+      "why": "Nationalparken mellan de två byarna är själva poängen, med Isokuru, Finlands djupaste ravin på cirka 220 meter, spänger genom gammelskog och vida vyer från Lapplands äldsta fjällkedja. På Lampivaara i Luosto gräver du i Europas enda aktiva ametistgruva och behåller en sten; på vintern drar ett uppvärmt snötåg dig upp. Bland Pyhäs pister finns Huttu-Ukko, en puckelpist med världscupsförflutet, och familjer får milda backar utan köer."
     },
     "kemijarvi": {
       "name": "Kemijärvi",
@@ -120,7 +120,7 @@ const d: LangData = {
       "description": "Finlands nordligaste stad ligger vid sin egen sjö, där nattåget Santa Claus Express slutar. En lugn bas för östra Lappland, med Pyhä 50 km bort.",
       "access": "Nattåg från Helsingfors eller bil från Rovaniemi (1 h)",
       "bestFor": "Tågresenärer och lugnsökare",
-      "why": "Kemijärvi är staden där Santa Claus Express tar slut: en avgång per dag fortsätter förbi Rovaniemi, så du sover på tåget och vaknar vid sjön. Sedan 1985 står staden värd för en internationell träskulpturvecka, och de stora skulpturerna står kvar i gatubilden året om. Vid Uitonniemis strand kombinerar Santa’s Little Village ett litet timmerhotell med tomtebesök och norrskensturer; skidbacken Suomu ligger 40 minuter bort med bil."
+      "why": "Kemijärvi är staden där Santa Claus Express har sin slutstation. En avgång per dag fortsätter förbi Rovaniemi, så du sover på tåget och vaknar vid sjön. Sedan 1985 står staden värd för en internationell träskulpturvecka, och de stora skulpturerna står kvar i gatubilden året om. Vid Uitonniemis strand kombinerar Santa’s Little Village ett litet timmerhotell med tomtebesök och norrskensturer; skidbacken Suomu ligger 40 minuter bort med bil."
     }
   },
   "difficulty": {
@@ -143,7 +143,7 @@ const d: LangData = {
     },
     "rov-santa-village": {
       "title": "Besök i Jultomtens by",
-      "description": "Besök jultomtens officiella hem, precis på polcirkeln. Träffa jultomten, skicka vykort från Arktiska postkontoret och korsa den minnesvärda polcirkellinjen.",
+      "description": "Besök jultomtens officiella hem, precis på polcirkeln. Träffa jultomten, skicka vykort från Arktiska postkontoret och korsa polcirkeln.",
       "highlights": [
         "Träffa jultomten",
         "Korsa polcirkeln",
@@ -151,7 +151,7 @@ const d: LangData = {
       ],
       "duration": "2-4 timmar",
       "difficulty": "Lätt",
-      "category": "Kultur och arv"
+      "category": "Kultur och kulturarv"
     },
     "rov-husky-safari": {
       "title": "Huskysafari och kennelbesök",
@@ -173,37 +173,37 @@ const d: LangData = {
         "2 km slädtur",
         "Utfodring av renar"
       ],
-      "duration": "2 timmar",
+      "duration": "2,5 timmar",
       "difficulty": "Lätt",
       "category": "Djurupplevelser"
     },
     "rov-snowmobile-full": {
-      "title": "Heldags vildmarksexpedition med snöskoter",
+      "title": "Heldagsexpedition i vildmarken med snöskoter",
       "description": "En heldagstur med snöskoter djupt in i den lappländska vildmarken. Korsa tillfrusna älvar, ta dig fram på skogsstigar och stanna vid en vildmarksstuga för lunch.",
       "highlights": [
         "Heldagsexpedition",
         "Lunch i vildmarksstuga",
         "Älvkorsningar"
       ],
-      "duration": "6 timmar",
+      "duration": "8 timmar",
       "difficulty": "Krävande",
       "category": "Äventyr"
     },
     "rov-ice-karting": {
-      "title": "Kombinerad familjeaktivitet: snöskoter och iskarting",
-      "description": "Börja med minisnöskotrar för barn och tävla sedan i gokart på en tillfrusen isbana. Värm upp med varm choklad efteråt.",
+      "title": "Snöskoter och iskarting för hela familjen",
+      "description": "Börja med minisnöskotrar för barn och tävla sedan i gokart på en isbana. Värm upp med varm choklad efteråt.",
       "highlights": [
         "Snöskotrar för barn",
         "Iskartingbana",
         "Familjevänligt"
       ],
-      "duration": "3 timmar",
+      "duration": "1,5 timmar",
       "difficulty": "Lätt",
       "category": "Äventyr"
     },
     "rov-arktikum": {
-      "title": "Arktikum vetenskapsmuseum och arktiska centret",
-      "description": "Utforska Arktis fascinerande historia och kultur i detta förstklassiga museum med en imponerande glastunnel-arkitektur med utsikt över Ounasjoki-älven.",
+      "title": "Vetenskapsmuseet Arktikum och Arktiskt centrum",
+      "description": "Utforska Arktis fascinerande historia och kultur på ett förstklassigt museum med en imponerande glastunnel och utsikt över Ounasjoki.",
       "highlights": [
         "Interaktiva utställningar",
         "Norrskensteater",
@@ -211,11 +211,11 @@ const d: LangData = {
       ],
       "duration": "2-3 timmar",
       "difficulty": "Lätt",
-      "category": "Kultur och arv"
+      "category": "Kultur och kulturarv"
     },
     "rov-husky-summer": {
       "title": "Sommarbesök på huskykennel med valpträff",
-      "description": "Se vad slädhundarna gör på sin semester: följ med på en rundtur i en aktiv kennel på sommaren, träffa årets valpar och lär dig hur huskyerna tränar och vilar mellan säsongerna. Ett lugnt och familjevänligt besök där valphagen är den givna höjdpunkten.",
+      "description": "Se vad slädhundarna gör på sin semester. Följ med på en rundtur i en aktiv kennel på sommaren, träffa årets valpar och lär dig hur huskyerna tränar och vilar mellan säsongerna. Ett lugnt och familjevänligt besök där valphagen är den givna höjdpunkten.",
       "highlights": [
         "Träffa årets valpar",
         "Rundtur på en aktiv kennel",
@@ -233,37 +233,37 @@ const d: LangData = {
         "50 arktiska arter",
         "Vandringsstigar"
       ],
-      "duration": "3-4 timmar",
+      "duration": "5 timmar",
       "difficulty": "Lätt",
       "category": "Djurupplevelser"
     },
     "rov-ice-floating": {
-      "title": "Arktisk isflottning",
+      "title": "Arktisk isflytning",
       "description": "Flyt i en tillfrusen älv iklädd torrdräkt under den arktiska himlen. En surrealistisk, fridfull upplevelse följd av varm dryck vid öppen eld.",
       "highlights": [
         "Torrdräkt ingår",
         "Varm dryck ingår",
-        "Unik upplevelse"
+        "Annorlunda upplevelse"
       ],
       "duration": "3 timmar",
       "difficulty": "Lätt",
       "category": "Wellness och bastu"
     },
     "rov-santapark": {
-      "title": "SantaPark underjordisk grotta",
-      "description": "En underjordisk julnöjespark inuti en verklig grotta. Alvskola, isgalleri, pepparkaksbak och minnesvärda shower djupt under den arktiska marken.",
+      "title": "SantaPark, en underjordisk grotta",
+      "description": "En underjordisk julnöjespark inuti en grotta. Nisseskola, isgalleri, pepparkaksbak och minnesvärda föreställningar djupt under den arktiska marken.",
       "highlights": [
         "Underjordisk grotta",
-        "Alvskola",
+        "Nisseskola",
         "Isgalleri"
       ],
       "duration": "2-3 timmar",
       "difficulty": "Lätt",
-      "category": "Kultur och arv"
+      "category": "Kultur och kulturarv"
     },
     "rov-arctic-snow-hotel": {
       "title": "Övernattning på Arctic Snow Hotel",
-      "description": "Sov i ett rum helt gjort av is och snö i −5 °C i en mysig termosovsäck. Inklusive bastu, middag och norrskensväckning.",
+      "description": "Sov i en varm sovsäck i ett rum av is och snö där det är −5 °C. Bastu, middag och norrskensväckning ingår.",
       "highlights": [
         "Övernattning i isrum",
         "Norrskensväckning",
@@ -274,8 +274,8 @@ const d: LangData = {
       "category": "Äventyr"
     },
     "rov-ounasvaara-ski": {
-      "title": "Skidåkning och snowboard i Ounasvaara",
-      "description": "Åk skidor på Rovaniemis stadsbackar. 10 pister och längdskidspår mitt i centrum, perfekt för en snabb åktur mellan andra aktiviteter.",
+      "title": "Skidåkning och snowboard på Ounasvaara",
+      "description": "Åk skidor i Rovaniemis stadsbackar. 10 pister och längdskidspår mitt i centrum, bra för en snabb åktur mellan andra aktiviteter.",
       "highlights": [
         "Centralt läge",
         "Kvällsåkning",
@@ -299,7 +299,7 @@ const d: LangData = {
     },
     "lev-ski-resort": {
       "title": "Levi skidort, 44 pister",
-      "description": "Skidort med 44 pister, 230 km längdskidspår och en förstklassig terrängpark. Kvällsåkning under norrskenet finns.",
+      "description": "Skidort med 44 pister, 230 km längdskidspår och en förstklassig terrängpark. Kvällsåkning under norrskenet.",
       "highlights": [
         "44 pister",
         "Terrängpark",
@@ -331,11 +331,11 @@ const d: LangData = {
       ],
       "duration": "1 timme",
       "difficulty": "Lätt",
-      "category": "Kultur och arv"
+      "category": "Kultur och kulturarv"
     },
     "lev-samiland": {
-      "title": "Samiland renar och kultur",
-      "description": "Möt renar och lär dig om samisk kultur på denna autentiska kulturplats. Mata renar för hand i vinterhagen, utforska inom- och utomhusutställningarna och hör berättelser om urfolket.",
+      "title": "Renar och kultur på Samiland",
+      "description": "Möt renar och lär dig om samisk kultur på Samiland. Mata renar för hand i vinterhagen, utforska inom- och utomhusutställningarna och hör berättelser om urfolket.",
       "highlights": [
         "Utfodring av renar",
         "Samiska berättelser",
@@ -371,13 +371,13 @@ const d: LangData = {
     },
     "lev-aurora-photo": {
       "title": "Fototur med norrsken",
-      "description": "En fotofokuserad norrskenstur ledd av en professionell guide. Lär dig fånga skenet med din kamera medan du njuter av varm bärsaft.",
+      "description": "En norrskenstur med fokus på foto, ledd av en professionell guide. Lär dig fånga skenet med din kamera medan du njuter av varm bärsaft.",
       "highlights": [
         "Kameratips och stativ",
         "De bästa norrskensplatserna",
         "Varm dryck och tilltugg"
       ],
-      "duration": "4 timmar",
+      "duration": "8 timmar",
       "difficulty": "Lätt",
       "category": "Norrsken"
     },
@@ -394,20 +394,20 @@ const d: LangData = {
       "category": "Sommaräventyr"
     },
     "lev-ice-fishing": {
-      "title": "Pilkfiske på tillfrusen sjö",
+      "title": "Pimpelfiske på tillfrusen sjö",
       "description": "Borra genom isen på en tillfrusen sjö och fiska abborre och sik med traditionella lappländska metoder. Fångsten tillagas över öppen eld.",
       "highlights": [
         "Fånga och tillaga",
         "Traditionella metoder",
         "Lägereld vid sjön"
       ],
-      "duration": "3 timmar",
+      "duration": "3,5 timmar",
       "difficulty": "Lätt",
       "category": "Äventyr"
     },
     "lev-fatbike": {
       "title": "Fatbike-tur genom snötäckt skog",
-      "description": "Cykla fatbike med breda däck genom snötäckta stigar och tillfrusna landskap. De breda däcken griper tag i snön medan du cyklar genom uråldriga boreala skogar.",
+      "description": "Cykla fatbike på snötäckta stigar genom ett fruset landskap. De breda däcken griper tag i snön medan du cyklar genom uråldriga boreala skogar.",
       "highlights": [
         "Fatbike ingår",
         "Skogsstigar",
@@ -419,7 +419,7 @@ const d: LangData = {
     },
     "lev-bike-park": {
       "title": "Levi Bike Park",
-      "description": "Åk utförsleder på Levi Bike Park med liftservade nedfarter, från nybörjarvänliga flowleder till svarta diamant-nedfarter för experter.",
+      "description": "Åk utförsleder i Levi Bike Park med liftservade nedfarter, från nybörjarvänliga flowleder till svarta nedfarter för experter.",
       "highlights": [
         "Liftservad",
         "Alla nivåer",
@@ -435,17 +435,17 @@ const d: LangData = {
       "highlights": [
         "Traditionell kammi-miljö",
         "Matlagning över öppen eld",
-        "Vildmatsmeny"
+        "Viltmeny"
       ],
       "duration": "2 timmar",
       "difficulty": "Lätt",
       "category": "Mat och dryck"
     },
     "yll-ski-resort": {
-      "title": "Ylläs skidort, längsta pisterna",
+      "title": "Ylläs skidort, de längsta pisterna",
       "description": "Finlands längsta pister på 3 km på båda sidor av Ylläsfjället. 63 pister, en gondol och 300 km preparerade längdskidspår genom nationalparken.",
       "highlights": [
-        "3 km längsta nedfarten",
+        "Längsta nedfarten 3 km",
         "63 pister",
         "300 km längdskidspår"
       ],
@@ -461,19 +461,19 @@ const d: LangData = {
         "Erfarna guider",
         "Utsikt från fjälltoppen"
       ],
-      "duration": "3 timmar",
+      "duration": "4 timmar",
       "difficulty": "Lätt",
       "category": "Norrsken"
     },
     "yll-snowmobile": {
       "title": "Snöskotersafari genom vildmarken",
-      "description": "En hel dag på avlägsna snöskoterleder runt Ylläs: uppför sluttningar, över älvar, förbi sjöar och myrar, med soppa till lunch i skogen.",
+      "description": "En hel dag på avlägsna snöskoterleder runt Ylläs, uppför sluttningar, över älvar och förbi sjöar och myrar, med soppa till lunch i skogen.",
       "highlights": [
         "Vildmarksrutt",
         "Fjällandskap",
         "Varm utrustning ingår"
       ],
-      "duration": "3 timmar",
+      "duration": "6 timmar",
       "difficulty": "Medel",
       "category": "Äventyr"
     },
@@ -490,8 +490,8 @@ const d: LangData = {
       "category": "Sommaräventyr"
     },
     "yll-husky": {
-      "title": "Huskydagssafari i Pallas-Yllästunturi nationalpark",
-      "description": "Kör ditt eget huskyspann genom Pallas-Yllästunturi nationalpark med en liten familjedriven gård från Rauhala, norr om Ylläs. Max sex gäster per tur.",
+      "title": "Dagstur med huskyspann i Pallas-Yllästunturi nationalpark",
+      "description": "Kör ditt eget huskyspann genom Pallas-Yllästunturi nationalpark med guide från en liten familjegård i Rauhala, norr om Ylläs. Max sex gäster per tur.",
       "highlights": [
         "Liten grupp",
         "Leder i nationalparken",
@@ -509,13 +509,13 @@ const d: LangData = {
         "Uråldrig skog",
         "Fridfull tystnad"
       ],
-      "duration": "3 timmar",
+      "duration": "2,5 timmar",
       "difficulty": "Lätt",
       "category": "Vintersport"
     },
     "yll-lainio-snow": {
       "title": "Lainio Snow Village",
-      "description": "Utforska ishotellet, isrestaurangen och iskapellet i Lainio. Byggs om varje år med ett nytt tema – imponerande isarkitektur du kan vandra igenom.",
+      "description": "Utforska ishotellet, isrestaurangen och iskapellet i Lainio. Byggs upp på nytt varje år med ett nytt tema, med imponerande isarkitektur du kan vandra igenom.",
       "highlights": [
         "Ishotell",
         "Isrestaurang",
@@ -523,11 +523,11 @@ const d: LangData = {
       ],
       "duration": "1-2 timmar",
       "difficulty": "Lätt",
-      "category": "Kultur och arv"
+      "category": "Kultur och kulturarv"
     },
     "yll-reindeer": {
-      "title": "Rensledtur i Ylläs",
-      "description": "Glid genom snöiga landskap på en traditionell rensläde. Det lugna tempot låter dig ta in den arktiska tystnaden och den tillfrusna skönheten.",
+      "title": "Renslädtur i Ylläs",
+      "description": "Glid genom snöiga landskap på en traditionell rensläde. Det lugna tempot låter dig ta in den arktiska tystnaden och den frusna skönheten.",
       "highlights": [
         "Traditionell släde",
         "Vinterlandskap",
@@ -551,7 +551,7 @@ const d: LangData = {
     },
     "saa-gold-panning": {
       "title": "Guldvaskning i Tankavaara",
-      "description": "Vaska efter äkta guld vid Finlands guldmuseum. Lär dig teknikerna från guldrusningen i Lappland 1868 och behåll allt guld du hittar.",
+      "description": "Vaska efter guld vid Finlands guldmuseum. Lär dig teknikerna från guldrusningen i Lappland 1868 och behåll allt guld du hittar.",
       "highlights": [
         "Behåll ditt guld",
         "Museum ingår",
@@ -559,11 +559,11 @@ const d: LangData = {
       ],
       "duration": "1-2 timmar",
       "difficulty": "Lätt",
-      "category": "Kultur och arv"
+      "category": "Kultur och kulturarv"
     },
     "saa-amethyst-mine": {
       "title": "Dagsutflykt till ametistgruvan (Luosto)",
-      "description": "Gräv fram din egen ametist i Europas enda aktiva ametistgruva, uppe på Lampivaarafjället. På vintern tar du dig upp med den uppvärmda släden Amethyst Pendolino; på sommaren är det en kort och naturskön promenad från caféet.",
+      "description": "Gräv fram din egen ametist i Europas enda aktiva ametistgruva, uppe på Lampivaarafjället. På vintern tar du dig upp med det uppvärmda snötåget Amethyst Pendolino; på sommaren är det en kort och naturskön promenad från caféet.",
       "highlights": [
         "Gräv fram din egen sten",
         "Behåll en ametist",
@@ -571,7 +571,7 @@ const d: LangData = {
       ],
       "duration": "3 timmar",
       "difficulty": "Lätt",
-      "category": "Kultur och arv"
+      "category": "Kultur och kulturarv"
     },
     "saa-uk-national-park": {
       "title": "Vandring i Urho Kekkonens nationalpark",
@@ -581,7 +581,7 @@ const d: LangData = {
         "Ödestugor",
         "2 550 km² område"
       ],
-      "duration": "1 dag - flera dagar",
+      "duration": "1 dag till flera dagar",
       "difficulty": "Medel",
       "category": "Sommaräventyr"
     },
@@ -605,13 +605,13 @@ const d: LangData = {
         "Fjällandskap",
         "Varm utrustning ingår"
       ],
-      "duration": "3 timmar",
+      "duration": "3,5 timmar",
       "difficulty": "Medel",
       "category": "Äventyr"
     },
     "saa-aurora-hunt": {
-      "title": "Norrskensbussresa från Saariselkä",
-      "description": "Jaga norrskenet med buss till de mörkaste platserna i Saariselkä-området. Ingen ljusförorening innebär några av de klaraste norrskensvyerna i hela Finland.",
+      "title": "Norrskenstur med buss från Saariselkä",
+      "description": "Jaga norrskenet med buss till de mörkaste platserna i Saariselkä-området. Utan ljusföroreningar hör norrskenshimlen här till de klaraste i hela Finland.",
       "highlights": [
         "Minimal ljusförorening",
         "Varm dryck",
@@ -622,14 +622,14 @@ const d: LangData = {
       "category": "Norrsken"
     },
     "saa-ice-fishing": {
-      "title": "Arktisk pilkfiskeupplevelse",
-      "description": "Borra genom tjock is på en tillfrusen sjö och fiska abborre och sik med traditionella metoder, och värm sedan upp med en lägereldslunch i en lavvu.",
+      "title": "Arktisk pimpelfisketur",
+      "description": "Borra genom tjock is på en tillfrusen sjö och fiska abborre och sik med traditionella metoder, och värm dig sedan med lunch vid lägerelden i en lavvu.",
       "highlights": [
-        "Fånga och tillaga lunch",
+        "Fånga och laga din lunch",
         "Traditionella metoder",
         "Lägereld vid sjön"
       ],
-      "duration": "3 timmar",
+      "duration": "4 timmar",
       "difficulty": "Lätt",
       "category": "Äventyr"
     },
@@ -643,7 +643,7 @@ const d: LangData = {
       ],
       "duration": "2-3 timmar",
       "difficulty": "Lätt",
-      "category": "Kultur och arv"
+      "category": "Kultur och kulturarv"
     },
     "ina-lake-cruise": {
       "title": "Båtkryssning på Enare träsk",
@@ -670,19 +670,19 @@ const d: LangData = {
       "category": "Sommaräventyr"
     },
     "ina-sami-experience": {
-      "title": "Autentisk samisk renskötsel",
-      "description": "Följ med en verklig samisk renskötare för en nära kulturell upplevelse. Lär dig om de urgamla skötseltraditioner som fortfarande lever i Inari.",
+      "title": "Samisk renskötsel",
+      "description": "Följ med en samisk renskötare och lär känna kulturen på nära håll. Lär dig om de urgamla renskötseltraditioner som fortfarande lever i Inari.",
       "highlights": [
-        "Verklig samisk renskötare",
+        "Samisk renskötare",
         "Kulturell fördjupning",
         "Kontakt med renar"
       ],
-      "duration": "3 timmar",
+      "duration": "4 timmar",
       "difficulty": "Lätt",
       "category": "Djurupplevelser"
     },
     "ina-pielpajärvi": {
-      "title": "Vandring till Pielpajärvis vildmarkskyrka",
+      "title": "Vandring till Pielpajärvi ödemarkskyrka",
       "description": "Vandra (eller åk skidor på vintern) till en av Finlands mest avlägsna kyrkor, byggd 1760 i vildmarken. En vacker 4,5 km lång led genom naturskog.",
       "highlights": [
         "Historisk kyrka",
@@ -695,10 +695,10 @@ const d: LangData = {
     },
     "ina-aurora": {
       "title": "Norrskensjakt från Inari",
-      "description": "Inari erbjuder några av Finlands mörkaste himlar. Din guide använder realtidsdata om norrsken för att hitta de bästa utsiktsplatserna runt sjön.",
+      "description": "Himlen över Inari hör till de mörkaste i Finland. Din guide använder realtidsdata om norrsken för att hitta de bästa utsiktsplatserna runt sjön.",
       "highlights": [
-        "Mörkaste himlarna",
-        "Realtidsspårning",
+        "Mycket mörk himmel",
+        "Norrskensdata i realtid",
         "Varm dryck och tilltugg"
       ],
       "duration": "4 timmar",
@@ -706,8 +706,8 @@ const d: LangData = {
       "category": "Norrsken"
     },
     "ina-berry-foraging": {
-      "title": "Insamling av vilda bär och svamp",
-      "description": "Samla vilda hjortron, lingon och svamp i den arktiska skogen tillsammans med en lokal guide. Lär dig traditionella metoder för konservering och matlagning.",
+      "title": "Plockning av vilda bär och svamp",
+      "description": "Plocka hjortron, lingon och svamp i den arktiska skogen tillsammans med en lokal guide. Lär dig traditionella metoder för konservering och matlagning.",
       "highlights": [
         "Hjortron",
         "Erfaren guide",
@@ -719,10 +719,10 @@ const d: LangData = {
     },
     "ruk-ski-resort": {
       "title": "Ruka skidort",
-      "description": "41 pister, Finlands längsta skidsäsong (oktober till maj) och längdskidspår i världscupklass. Kvällsåkning finns.",
+      "description": "41 pister och 22 liftar. Säsongen pågår oftast från oktober till maj, och längdspåren håller världscupklass. Det går att åka även på kvällen.",
       "highlights": [
         "41 pister",
-        "Längsta säsongen",
+        "Säsong oktober–maj",
         "Kvällsåkning"
       ],
       "duration": "Dagskort",
@@ -730,8 +730,8 @@ const d: LangData = {
       "category": "Vintersport"
     },
     "ruk-karhunkierros": {
-      "title": "Vandring på Karhunkierros björnstig",
-      "description": "Finlands mest kända vandringsled – 81 km genom Oulanka nationalpark. Hängbroar, forsar, vattenfall och orörd boreal skog.",
+      "title": "Vandring på Karhunkierros (Björnrundan)",
+      "description": "Finlands mest kända vandringsled, 81 km genom Oulanka nationalpark. Hängbroar, forsar, vattenfall och orörd boreal skog.",
       "highlights": [
         "81 km led",
         "Hängbroar",
@@ -754,7 +754,7 @@ const d: LangData = {
     },
     "ruk-river-rafting": {
       "title": "Forsränning på Kitkaälven",
-      "description": "Ta dig igenom klass II–III-forsar på den kristallklara Kitkaälven genom Oulanka nationalpark. En perfekt blandning av adrenalin och slående natur.",
+      "description": "Ta dig igenom klass II–III-forsar på den kristallklara Kitkaälven genom Oulanka nationalpark. Både adrenalin och storslagen natur.",
       "highlights": [
         "Klass II–III-forsar",
         "Oulanka-landskap",
@@ -778,13 +778,13 @@ const d: LangData = {
     },
     "ruk-husky": {
       "title": "Huskysafari i Ruka",
-      "description": "En 10 km lång huskytur i Ruka: de som är över 15 styr släden, övriga åker med. Efteråt träffar du ditt spann, sedan blir det kokkaffe och korv vid elden.",
+      "description": "En 10 km lång huskytur i Ruka. De som är över 15 år styr släden, övriga åker med. Efteråt träffar du ditt spann, sedan blir det kokkaffe och korv vid elden.",
       "highlights": [
         "Kör din egen släde",
         "Kennelbesök",
         "Skogsstigar"
       ],
-      "duration": "3 timmar",
+      "duration": "1,5–2 timmar",
       "difficulty": "Lätt",
       "category": "Djurupplevelser"
     },
@@ -816,9 +816,9 @@ const d: LangData = {
       "title": "Riisitunturi nationalpark, snöträd",
       "description": "Känd för spektakulära snökrönta \"tykky\"-träd som liknar frusna skulpturer. En av Finlands mest fotogena nationalparker.",
       "highlights": [
-        "Tykky-snöträd",
+        "Snötyngda träd (tykky)",
         "Fri entré",
-        "Ikoniskt landskap"
+        "Välkänt landskap"
       ],
       "duration": "3-6 timmar",
       "difficulty": "Medel",
@@ -832,7 +832,7 @@ const d: LangData = {
         "Kanjonvandring",
         "Möjlighet till isklättring"
       ],
-      "duration": "5 timmar",
+      "duration": "7 timmar",
       "difficulty": "Medel",
       "category": "Äventyr"
     },
@@ -846,23 +846,23 @@ const d: LangData = {
       ],
       "duration": "1-2 timmar",
       "difficulty": "Lätt",
-      "category": "Kultur och arv"
+      "category": "Kultur och kulturarv"
     },
     "tor-icebreaker": {
       "title": "Isbrytarkryssning med Sampo",
-      "description": "Kryssa genom det tillfrusna Östersjön ombord på en riktig isbrytare, och flyt sedan i det tillfrusna havet iklädd överlevnadsdräkt. En arktisk bucket list-upplevelse. För att flyta i havet måste du vara minst 140 cm lång.",
+      "description": "Kryssa genom den frusna Östersjön ombord på en isbrytare, och flyt sedan i det frusna havet iklädd överlevnadsdräkt. En arktisk upplevelse man gör en gång i livet. För att flyta i havet måste du vara minst 140 cm lång.",
       "highlights": [
-        "Riktig isbrytare",
+        "Isbrytaren Sampo",
         "Isflytning från 140 cm",
-        "Bucket list"
+        "En gång i livet"
       ],
-      "duration": "4 timmar",
+      "duration": "6,5–7 timmar",
       "difficulty": "Lätt",
       "category": "Äventyr"
     },
     "tor-snowcastle": {
       "title": "LumiLinna SnowCastle Kemi",
-      "description": "Kemis berömda snöslottstradition lever vidare som SnowCastle Winter Park och den åretruntöppna inomhussnövärlden SnowExperience365, med isskulpturer och isrestaurang. Det fulla slottet byggs inte längre varje år.",
+      "description": "Kemis berömda snöslottstradition lever vidare som SnowCastle Winter Park och SnowExperience365, en snövärld inomhus som är öppen året runt, med isskulpturer och isrestaurang. Hela slottet byggs inte längre varje år.",
       "highlights": [
         "Öppet året runt",
         "Isrestaurang",
@@ -870,7 +870,7 @@ const d: LangData = {
       ],
       "duration": "1-2 timmar",
       "difficulty": "Lätt",
-      "category": "Kultur och arv"
+      "category": "Kultur och kulturarv"
     },
     "tor-green-zone": {
       "title": "Green Zone Golf, två länder",
@@ -885,8 +885,8 @@ const d: LangData = {
       "category": "Sommaräventyr"
     },
     "tor-salmon-fishing": {
-      "title": "Laxfiske i Tornionjoki",
-      "description": "Fiska efter atlantlax i Europas största fritt strömmande laxälv. Tornionjoki rinner längs gränsen mellan Finland och Sverige och är känd för enorma fångster.",
+      "title": "Laxfiske i Torne älv",
+      "description": "Fiska efter atlantlax i Europas största fritt strömmande laxälv. Torne älv rinner längs gränsen mellan Finland och Sverige och är känd för enorma fångster.",
       "highlights": [
         "Europas största fritt strömmande laxälv",
         "Guide ingår",
@@ -897,8 +897,8 @@ const d: LangData = {
       "category": "Sommaräventyr"
     },
     "tor-whitefish-festival": {
-      "title": "Sikupplevelse vid Kukkolankoski",
-      "description": "Se traditionellt håvfiske vid forsarna i Kukkolankoski, och smaka sedan flamgrillad sik tillagad på samma sätt i århundraden. Finlands äldsta fisketradition.",
+      "title": "Sikupplevelse vid Kukkolaforsen",
+      "description": "Se traditionellt håvfiske vid Kukkolaforsen, och smaka sedan flamgrillad sik som har tillagats på samma sätt i århundraden. Finlands äldsta fisketradition.",
       "highlights": [
         "Traditionellt håvfiske",
         "Flamgrillad sik",
@@ -909,20 +909,20 @@ const d: LangData = {
       "category": "Mat och dryck"
     },
     "act-ice-fishing-great": {
-      "title": "Härlig pilkfiskeupplevelse",
-      "description": "Borra ditt eget hål i en tillfrusen sjö nära Rovaniemi och pilka efter abborre och sik tillsammans med en erfaren guide. Enkelt pilkfiske kräver varken licens eller minimiålder i Finland. Det är det enklaste sättet att prova arktiskt fiske innan du bestämmer dig för om det årliga tillståndet för spöfiske på andra håll är värt det. Avslutas med lunch grillad över eld.",
+      "title": "Härlig pimpelfisketur",
+      "description": "Borra ditt eget hål i en tillfrusen sjö nära Rovaniemi och pimpla efter abborre och sik tillsammans med en erfaren guide. Enkelt pimpelfiske kräver inget tillstånd i Finland och har ingen åldersgräns. Det är det enklaste sättet att prova arktiskt fiske innan du bestämmer dig för om årstillståndet för fiske med drag på andra håll är värt det. Avslutas med lunch grillad över eld.",
       "highlights": [
-        "Borra ditt eget hål-teknik",
-        "Ingen licens krävs för enkelt pilkfiske",
+        "Borra ditt eget hål",
+        "Inget tillstånd krävs för enkelt pimpelfiske",
         "Lunch grillad över eld ingår"
       ],
       "duration": "3 timmar",
       "difficulty": "Lätt",
-      "category": "Fiske och pilkfiske"
+      "category": "Fiske och pimpelfiske"
     },
     "act-ice-fishing-rovaniemi": {
-      "title": "Pilkfiske i Rovaniemi",
-      "description": "En guidad pilkfiskeutflykt på en sjö strax utanför Rovaniemi, upplagd för en halvdagsbokning. Enkelt pilkfiske kräver varken tillstånd eller minimiålder, så barn fiskar tillsammans med vuxna. Guiderna går igenom pilktekniken och issäkerheten innan någon beträder den öppna isen.",
+      "title": "Pimpelfiske i Rovaniemi",
+      "description": "En guidad pimpelfisketur på en sjö strax utanför Rovaniemi, upplagd för en halvdagsbokning. Enkelt pimpelfiske kräver inget tillstånd och har ingen åldersgräns, så barn fiskar tillsammans med vuxna. Guiderna går igenom pimpeltekniken och issäkerheten innan någon går ut på isen.",
       "highlights": [
         "Halvdag, nära Rovaniemi",
         "Familjevänligt, alla åldrar",
@@ -930,11 +930,11 @@ const d: LangData = {
       ],
       "duration": "3 timmar",
       "difficulty": "Lätt",
-      "category": "Fiske och pilkfiske"
+      "category": "Fiske och pimpelfiske"
     },
     "act-ice-fishing-smallgroup": {
-      "title": "Arktiskt pilkfiske i liten grupp",
-      "description": "En version av pilkfisketuren med begränsat antal deltagare, med mer personlig teknikvägledning än de större turerna. Fiska abborre och sik genom isen på en tyst sjö, och ta bara med dig hem det du tänker äta. Pilkfiske har alltid varit småskaligt, och det är just därför Lapplands sjöar hålls friska.",
+      "title": "Arktiskt pimpelfiske i liten grupp",
+      "description": "En pimpelfisketur med begränsat antal deltagare och mer personlig hjälp med tekniken än på de större turerna. Fiska abborre och sik genom isen på en tyst sjö, och ta bara med dig hem det du tänker äta. Pimpelfiske har alltid varit småskaligt, och det är just därför Lapplands sjöar mår bra.",
       "highlights": [
         "Begränsad gruppstorlek",
         "Mer personlig uppmärksamhet från guiden",
@@ -942,11 +942,11 @@ const d: LangData = {
       ],
       "duration": "3 timmar",
       "difficulty": "Lätt",
-      "category": "Fiske och pilkfiske"
+      "category": "Fiske och pimpelfiske"
     },
     "act-kingcrab-kirkenes-saariselka": {
       "title": "Kungskrabbsafari från Saariselkä till Kirkenes",
-      "description": "Korsa gränsen från Saariselkä till Kirkenes i Norge för en safari efter rödkungskrabba i Barentshavet. Kungskrabban är inte ursprunglig här. Den introducerades från Ochotska havet på 1960-talet och har inga naturliga fiender i norska vatten, så en licensierad och kvotreglerad fångst hindrar populationen från att breda ut sig på bekostnad av inhemska bestånd av torsk och skaldjur. Guiderna drar upp burarna, och dagen avslutas med en kungskrabbmåltid.",
+      "description": "Korsa gränsen från Saariselkä till Kirkenes i Norge för en safari efter röd kungskrabba i Barents hav. Kungskrabban är inte ursprunglig här. Den introducerades från Ochotska havet på 1960-talet och har inga naturliga fiender i norska vatten, så en licensierad och kvotreglerad fångst hindrar populationen från att breda ut sig på bekostnad av inhemska bestånd av torsk och skaldjur. Guiderna drar upp burarna, och dagen avslutas med en kungskrabbmåltid.",
       "highlights": [
         "Korsar gränsen till Kirkenes i Norge",
         "Licensierad fångst av en invasiv art",
@@ -954,34 +954,34 @@ const d: LangData = {
       ],
       "duration": "Hel dag",
       "difficulty": "Medel",
-      "category": "Fiske och pilkfiske"
+      "category": "Fiske och pimpelfiske"
     },
     "act-kingcrab-rib-kirkenes": {
       "title": "Sommarsafari med RIB-båt efter kungskrabba i Kirkenes",
-      "description": "En sommarsafari med RIB-båt som avgår från själva Kirkenes, ut på Barentshavet för att dra upp kungskrabbeburar. Rödkungskrabba är en invasiv art här, och reglerad fångst av licensierade aktörer är en del av hur Norge hanterar den: krabbor som inte fångas fortsätter att sprida sig västerut längs kusten. Turen avslutas med en färsk krabbmåltid ombord eller i land.",
+      "description": "En sommarsafari med RIB-båt som avgår från själva Kirkenes, ut på Barents hav för att dra upp krabbtinor. Röd kungskrabba är en invasiv art här, och reglerad fångst av licensierade aktörer är en del av hur Norge hanterar den. Krabbor som inte fångas fortsätter att sprida sig västerut längs kusten. Turen avslutas med en färsk krabbmåltid ombord eller i land.",
       "highlights": [
-        "RIB-båtsafari på Barentshavet",
+        "RIB-båtsafari på Barents hav",
         "Kvotreglerad fångst av en invasiv art",
         "Färsk kungskrabbmåltid"
       ],
       "duration": "3 timmar",
       "difficulty": "Medel",
-      "category": "Fiske och pilkfiske"
+      "category": "Fiske och pimpelfiske"
     },
     "pyh-amethyst-mine": {
       "title": "Lampivaaras ametistgruva",
-      "description": "Gräv din egen ädelsten i Europas enda aktiva ametistgruva på toppen av Lampivaara i Luosto, och behåll en sten som ryms i handflatan. På vintern går det uppvärmda snötåget Amethyst Pendolino upp; på sommaren är det en panoramapromenad med utsikt över nationalparken.",
+      "description": "Gräv fram din egen ädelsten i Europas enda aktiva ametistgruva på toppen av Lampivaara i Luosto, och behåll en sten som ryms i handflatan. På vintern går det uppvärmda snötåget Amethyst Pendolino upp; på sommaren är det en panoramapromenad med utsikt över nationalparken.",
       "highlights": [
         "Gräv och behåll din ametist",
         "Uppvärmt snötåg på vintern",
         "Utsikt över nationalparken"
       ],
       "duration": "2-3 timmar",
-      "category": "Kultur och arv"
+      "category": "Kultur och kulturarv"
     },
     "pyh-national-park": {
       "title": "Pyhä-Luosto nationalpark och Isokuru-ravinen",
-      "description": "Vandra mellan de två byarna genom Finlands djupaste ravin: Isokuru stupar cirka 220 meter mellan fjällen, med trappor och spänger förbi Uhriharju-åsen och gammelskogen. Fritt inträde, väl markerade leder och dagsturer från både Pyhä och Luosto.",
+      "description": "Vandra mellan de två byarna genom Finlands djupaste ravin. Isokuru stupar cirka 220 meter mellan fjällen, med trappor och spänger förbi Uhriharju-åsen och gammelskogen. Fritt inträde, väl markerade leder och dagsturer från både Pyhä och Luosto.",
       "highlights": [
         "Isokuru, Finlands djupaste ravin",
         "Fritt inträde",
@@ -992,7 +992,7 @@ const d: LangData = {
     },
     "pyh-ski-resort": {
       "title": "Pyhä skidort",
-      "description": "En skidort intill nationalparken med 280 meters fallhöjd och pister för båda ytterligheterna: milt familjeterräng på ena sidan och på den andra Huttu-Ukko, en puckelpist som stått värd för världscupen i freestyle. Liftkort och uthyrning på plats.",
+      "description": "En skidort intill nationalparken med 280 meters fallhöjd och pister för båda ytterligheterna, mild familjeterräng på ena sidan och på den andra Huttu-Ukko, en puckelpist som stått värd för världscupen i freestyle. Liftkort och uthyrning på plats.",
       "highlights": [
         "280 m fallhöjd",
         "Puckelpist med världscupshistoria",
@@ -1003,7 +1003,7 @@ const d: LangData = {
     },
     "pyh-aurora-snowshoe": {
       "title": "Norrskenstur med snöskor i Luosto",
-      "description": "Gå med snöskor bort från byns ljus in i den tysta skogen under fjällen och vänta på norrskenet vid en lägereld med varma drycker. Luosto är så litet att det riktiga mörkret börjar några minuter från hotelldörren.",
+      "description": "Gå med snöskor bort från byns ljus in i den tysta skogen under fjällen och vänta på norrskenet vid en lägereld med varma drycker. Luosto är så litet att mörkret börjar bara några minuter från hotelldörren.",
       "highlights": [
         "Mörk himmel nära byn",
         "Snöskor och utrustning ingår",
@@ -1013,19 +1013,19 @@ const d: LangData = {
       "category": "Norrsken"
     },
     "kem-ice-fishing": {
-      "title": "Pimpelfiske på Kemijärvi sjö",
-      "description": "Borra ett hål i isen på stadens egen sjö och pimpla abborre med en lokal guide, varma drycker ingår. Enkelt pimpelfiske kräver inget tillstånd i Finland, och sjön börjar direkt vid strandgatorna: Lapplands isfiske utan transfertid.",
+      "title": "Pimpelfiske på sjön Kemijärvi",
+      "description": "Borra ett hål i isen på stadens egen sjö och pimpla abborre med en lokal guide, varma drycker ingår. Enkelt pimpelfiske kräver inget tillstånd i Finland, och sjön börjar direkt vid strandgatorna, så du fiskar utan transfertid.",
       "highlights": [
         "Sjön börjar vid stadens strand",
         "Inget tillstånd behövs",
         "Varma drycker på isen"
       ],
       "duration": "3 timmar",
-      "category": "Fiske och pilkfiske"
+      "category": "Fiske och pimpelfiske"
     },
     "kem-husky-safari": {
-      "title": "Kör-själv-huskysafari",
-      "description": "Kör din egen släde på en 5 km lång skogsslinga i liten grupp och träffa sedan hundarna och deras skötare på gården. Bara några slädar åker åt gången, så du får riktig instruktion i stället för kö.",
+      "title": "Huskysafari där du kör själv",
+      "description": "Kör din egen släde på en 5 km lång skogsslinga i liten grupp och träffa sedan hundarna och deras skötare på gården. Bara några slädar åker åt gången, så du får ordentlig instruktion och slipper köa.",
       "highlights": [
         "Kör din egen släde",
         "Endast små grupper",
@@ -1036,7 +1036,7 @@ const d: LangData = {
     },
     "kem-suomu-ski": {
       "title": "Suomu skidort (Suomutunturi)",
-      "description": "En stillsam fjällort på polcirkeln, cirka 40 minuter från Kemijärvi: 10 långa pister med fin profil, den längsta 1,7 km, plus 75 km längdspår varav 25 km belysta. Här har man åkt sedan 1965, och liftköerna är berömt korta.",
+      "description": "En stillsam fjällort på polcirkeln, cirka 40 minuter från Kemijärvi. Här finns 10 långa pister med fin profil, den längsta 1,7 km, plus 75 km längdspår varav 25 km belysta. Man har åkt här sedan 1965, och liftköerna är kända för att vara korta.",
       "highlights": [
         "10 långa pister, längst 1,7 km",
         "75 km längdspår",
@@ -1046,26 +1046,26 @@ const d: LangData = {
       "category": "Vintersport"
     },
     "kem-santas-village": {
-      "title": "Santa’s Little Village vid Kemijärvi sjö",
-      "description": "En liten timmerhotellby vid Uitonniemis strand där du möter jultomten utan nöjesparkstrasslet. Vintern bjuder på norrskensturer i uppvärmd släde och snöskouthyrning; sommaren byter till roddbåtar och SUP-brädor på sjön. Bokas direkt hos byn.",
+      "title": "Santa’s Little Village vid sjön Kemijärvi",
+      "description": "En liten timmerhotellby vid Uitonniemis strand där du möter jultomten utan trängseln i en nöjespark. På vintern finns norrskensturer i uppvärmd släde och uthyrning av snöskor, på sommaren roddbåtar och SUP-brädor på sjön. Bokas direkt hos byn.",
       "highlights": [
         "Möt tomten vid sjön",
         "Norrskensturer på vintern",
         "Rodd och SUP på sommaren"
       ],
       "duration": "1-2 timmar",
-      "category": "Kultur och arv"
+      "category": "Kultur och kulturarv"
     },
     "tor-haparanda-shopping": {
       "title": "Shoppingdag över gränsen i Haparanda",
-      "description": "Korsa finsk-svenska gränsen till fots mitt i stan och gör en shoppingdag på båda sidor av samma gata. IKEA Haparanda ligger alldeles vid övergången, och den svenska sidan lägger till matbutiker och outlets; priser och sortiment skiljer sig mellan länderna, och det är just det som lockar. Kom ihåg timmens tidsskillnad när du kollar öppettider.",
+      "description": "Korsa finsk-svenska gränsen till fots mitt i stan och gör en shoppingdag på båda sidor av samma gata. IKEA Haparanda ligger alldeles vid övergången, och på den svenska sidan finns också matbutiker och outlets; priser och sortiment skiljer sig mellan länderna, och det är just det som lockar. Kom ihåg timmens tidsskillnad när du kollar öppettider.",
       "highlights": [
         "Korsa gränsen till fots",
         "IKEA Haparanda",
         "Två länder, en stad"
       ],
       "duration": "2-4 timmar",
-      "category": "Kultur och arv"
+      "category": "Kultur och kulturarv"
     }
   }
 }

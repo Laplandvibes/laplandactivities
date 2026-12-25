@@ -172,6 +172,14 @@ function splitLabel(s: string): [string, string] {
   return m ? [m[1], m[2]] : ['', s];
 }
 
+/** eräluvat.fi:n kolmen linkin nimet lukijan kielellä: maksu, luvat ja alamitat. */
+const LUPALINKKI: Record<'fee' | 'permits' | 'sizes', Record<string, string>> = {
+  fee: { fi: 'Maksu', en: 'Fee', sv: 'Avgift', de: 'Abgabe', es: 'Tasa', fr: 'Redevance', it: 'Tariffa', nl: 'Heffing', 'pt-BR': 'Taxa', ja: '料金', ko: '요금', 'zh-CN': '费用' },
+  permits: { fi: 'Luvat', en: 'Permits', sv: 'Tillstånd', de: 'Genehmigungen', es: 'Permisos', fr: 'Permis', it: 'Permessi', nl: 'Vergunningen', 'pt-BR': 'Licenças', ja: '許可', ko: '허가', 'zh-CN': '许可' },
+  sizes: { fi: 'Alamitat', en: 'Minimum sizes', sv: 'Minimimått', de: 'Mindestmaße', es: 'Tallas mínimas', fr: 'Tailles minimales', it: 'Misure minime', nl: 'Minimummaten', 'pt-BR': 'Tamanhos mínimos', ja: '最小サイズ', ko: '최소 크기', 'zh-CN': '最小尺寸' },
+};
+const lupaLinkki = (k: keyof typeof LUPALINKKI, lang: string) => `${LUPALINKKI[k][lang] ?? LUPALINKKI[k].en}, eräluvat.fi`;
+
 export default function FishingPage() {
   const lang = useLang();
   const to = useLocalePath();
@@ -547,9 +555,9 @@ export default function FishingPage() {
                 <span>{c.licenses.alwaysCheck}</span>
               </p>
               <div className="flex flex-wrap gap-x-5 gap-y-2 mt-5 pt-5 border-t border-deep-night/10">
-                <OfficialLink href={OFFICIAL.fee} onPaper>eräluvat.fi: fee</OfficialLink>
-                <OfficialLink href={OFFICIAL.permits} onPaper>eräluvat.fi: permits</OfficialLink>
-                <OfficialLink href={OFFICIAL.sizes} onPaper>eräluvat.fi: sizes</OfficialLink>
+                <OfficialLink href={OFFICIAL.fee} onPaper>{lupaLinkki('fee', lang)}</OfficialLink>
+                <OfficialLink href={OFFICIAL.permits} onPaper>{lupaLinkki('permits', lang)}</OfficialLink>
+                <OfficialLink href={OFFICIAL.sizes} onPaper>{lupaLinkki('sizes', lang)}</OfficialLink>
                 <OfficialLink href={OFFICIAL.mmm} onPaper>mmm.fi</OfficialLink>
                 <OfficialLink href={OFFICIAL.restrictionMap} onPaper>kalastusrajoitus.fi</OfficialLink>
               </div>

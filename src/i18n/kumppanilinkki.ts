@@ -5,6 +5,6 @@ import type { Lang } from './useLang';
  * ei irrallaan kesken sivua. Sanat ovat samoja kuin sivuston entisissä selosteissa.
  */
 export const KUMPPANILINKKI: Record<Lang, string> = {
-  en: 'Affiliate link', fi: 'Kumppanilinkki', de: 'Affiliate-Link', ja: 'アフィリエイトリンク', es: 'Enlace de afiliación', 'pt-BR': 'Link de afiliado',
+  en: 'Affiliate link', fi: 'Kumppanilinkki', de: 'Partnerlink', ja: 'アフィリエイトリンク', es: 'Enlace de afiliación', 'pt-BR': 'Link de afiliado',
   'zh-CN': '联盟链接', ko: '제휴 링크', fr: 'Lien d’affiliation', it: 'Link di affiliazione', nl: 'Affiliatelink', sv: 'Affiliatelänk',
 };

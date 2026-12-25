@@ -20,7 +20,7 @@ type HahmoCopy = {
  */
 const TUISKU_COPY: Record<Lang, HahmoCopy> = {
   'fi': {
-    label: "Mainos GetYourGuide",
+    label: "Mainos: GetYourGuide",
     headline: "Tuisku on husky, mutta töissä toimistolla. Rekeä vetävät oikeat koirat.",
     body: "Vertaile Lapin huskysafareita ja varaa GetYourGuidessa.",
     cta: "Katso huskysafarit",
@@ -50,15 +50,15 @@ const TUISKU_COPY: Record<Lang, HahmoCopy> = {
   'es': {
     label: "Anuncio de GetYourGuide",
     headline: "Tuisku es un husky de oficina. Del trineo tiran perros de verdad.",
-    body: "Compare safaris de huskies en Laponia y reserve en GetYourGuide.",
-    cta: "Ver safaris de huskies",
+    body: "Compare safaris con huskies en Laponia y reserve en GetYourGuide.",
+    cta: "Ver safaris con huskies",
     disclaimer: "Tuisku es un personaje de IA de LaplandVibes. Ganamos una comisión si reserva a través del enlace.",
   },
   'pt-BR': {
     label: "Anúncio do GetYourGuide",
     headline: "Tuisku é um husky de escritório. Quem puxa o trenó são cães de verdade.",
-    body: "Compare safáris de huskies na Lapônia e reserve no GetYourGuide.",
-    cta: "Ver safáris de huskies",
+    body: "Compare safáris com huskies na Lapônia e reserve no GetYourGuide.",
+    cta: "Ver safáris com huskies",
     disclaimer: "Tuisku é um personagem de IA do LaplandVibes. Recebemos uma comissão se você reservar pelo link.",
   },
   'zh-CN': {
@@ -78,8 +78,8 @@ const TUISKU_COPY: Record<Lang, HahmoCopy> = {
   'fr': {
     label: "Publicité pour GetYourGuide",
     headline: "Tuisku, un husky, travaille au bureau. De vrais chiens tirent le traîneau.",
-    body: "Comparez les safaris en huskies en Laponie et réservez sur GetYourGuide.",
-    cta: "Voir les safaris en huskies",
+    body: "Comparez les safaris en traîneau à huskies en Laponie et réservez sur GetYourGuide.",
+    cta: "Voir les safaris en traîneau à huskies",
     disclaimer: "Tuisku est un personnage IA de LaplandVibes. Nous recevons une commission si vous réservez via le lien.",
   },
   'it': {
@@ -92,8 +92,8 @@ const TUISKU_COPY: Record<Lang, HahmoCopy> = {
   'nl': {
     label: "Advertentie voor GetYourGuide",
     headline: "Tuisku is een husky met een kantoorbaan. Echte honden trekken de slee.",
-    body: "Vergelijk husky-safari’s in Lapland en boek via GetYourGuide.",
-    cta: "Bekijk husky-safari’s",
+    body: "Vergelijk huskysafari’s in Lapland en boek via GetYourGuide.",
+    cta: "Bekijk huskysafari’s",
     disclaimer: "Tuisku is een AI-personage van LaplandVibes. Wij ontvangen een commissie als u via de link boekt.",
   },
   'sv': {
