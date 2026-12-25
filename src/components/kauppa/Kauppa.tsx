@@ -99,7 +99,7 @@ export default function KauppaTulokset({ kauppa, t, sivu }: { kauppa: Kauppa; t:
         </p>
       ) : osumat.length > naytetaan && (
         <p className="kp-lisaa">
-          <button type="button" className="lvy-nappi lvy-nappi--sini" onClick={() => setLisaa({ kysely: kauppa.kysely, n })}>{t.lisaa} ({osumat.length - naytetaan}) <ChevronDown aria-hidden="true" /></button>
+          <button type="button" className="lvy-nappi lvy-nappi--sini" onClick={() => setLisaa({ kysely: kauppa.kysely, n })}>{t.lisaa} <ChevronDown aria-hidden="true" /></button>
         </p>
       )}
       {luettu && <p className="kp-pieni kp-alaviite">{t.alaviite.replace('{pvm}', luettu)}</p>}

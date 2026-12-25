@@ -172,7 +172,7 @@ const de: SectionCopy = {
     gettingThere: {
       title: 'Anreise & Mietwagen',
       body: 'Die Flüsse liegen weit von Flughäfen entfernt, ein Auto ist also praktisch erforderlich. Rovaniemi (RVN) erschließt die westlichen Flüsse; Kittilä (KTT) passt zu Ylläs, Kolari und Muonio; Ivalo (IVL) erreicht Inari, Utsjoki, Nuorgam und die Weiterfahrt nach Kirkenes. Eine Warnung, die sich zu wiederholen lohnt: Viele Broker-Autos brauchen für die Einreise nach Norwegen eine Vorautorisierung und eine Grenzübertrittsgebühr (rund 60 € wurden gesehen). Melden Sie den Grenzübertritt bei der Abholung, sonst ist der Vertrag nichtig. Manche lokalen Anbieter schließen den nordischen Grenzübertrittsschutz serienmäßig ein.',
-      cta: 'Mietwagen ab Rovaniemi (RVN)',
+      cta: 'Mietwagen ab Rovaniemi',
     },
     gear: {
       title: 'Was einpacken',

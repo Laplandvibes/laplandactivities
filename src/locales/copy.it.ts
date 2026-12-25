@@ -172,7 +172,7 @@ const it: SectionCopy = {
     gettingThere: {
       title: 'Come arrivare e noleggiare un\'auto',
       body: 'I fiumi sono lontani dagli aeroporti, quindi un\'auto è praticamente indispensabile. Rovaniemi (RVN) apre i fiumi occidentali; Kittilä (KTT) è comoda per Ylläs, Kolari e Muonio; Ivalo (IVL) raggiunge Inari, Utsjoki, Nuorgam e il tragitto verso Kirkenes. Un avvertimento che vale la pena ripetere: molte auto da broker richiedono una preautorizzazione e una tariffa transfrontaliera (visti circa 60 €) per entrare in Norvegia. Dichiari il passaggio al ritiro, altrimenti il contratto è nullo. Alcuni fornitori locali includono di serie la copertura transfrontaliera nordica.',
-      cta: 'Noleggia un\'auto da Rovaniemi (RVN)',
+      cta: 'Noleggia un\'auto da Rovaniemi',
     },
     gear: {
       title: 'Cosa mettere in valigia',

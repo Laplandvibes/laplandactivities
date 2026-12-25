@@ -172,7 +172,7 @@ const fr: SectionCopy = {
     gettingThere: {
       title: 'S\'y rendre et louer une voiture',
       body: 'Les rivières sont loin des aéroports, donc une voiture est quasi indispensable. Rovaniemi (RVN) ouvre les rivières de l\'ouest ; Kittilä (KTT) convient pour Ylläs, Kolari et Muonio ; Ivalo (IVL) atteint Inari, Utsjoki, Nuorgam et le trajet vers Kirkenes. Un avertissement à répéter : beaucoup de voitures de courtiers exigent une préautorisation et des frais de franchissement de frontière (environ 60 € constatés) pour entrer en Norvège. Déclarez le passage à la prise en charge, sinon le contrat est nul. Certains loueurs locaux incluent d\'office la couverture transfrontalière nordique.',
-      cta: 'Louer une voiture depuis Rovaniemi (RVN)',
+      cta: 'Louer une voiture depuis Rovaniemi',
     },
     gear: {
       title: 'Qu\'emporter',

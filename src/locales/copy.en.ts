@@ -646,7 +646,7 @@ const en: SectionCopy = {
     gettingThere: {
       title: 'Getting there & renting a car',
       body: 'The rivers are a long way from airports, so a car is effectively required. Rovaniemi (RVN) opens up the western rivers; Kittilä (KTT) suits Ylläs, Kolari and Muonio; Ivalo (IVL) reaches Inari, Utsjoki, Nuorgam and the onward drive to Kirkenes. One warning worth repeating: many broker cars need pre-authorisation and a cross-border fee (around €60 has been seen) to enter Norway. Declare the crossing at pickup, or the contract is void. Some local suppliers include Nordic cross-border cover as standard.',
-      cta: 'Rent a car from Rovaniemi (RVN)',
+      cta: 'Rent a car from Rovaniemi',
     },
     gear: {
       title: 'What to pack',

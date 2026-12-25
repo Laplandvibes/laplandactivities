@@ -172,7 +172,7 @@ const fi: SectionCopy = {
     gettingThere: {
       title: 'Sinne pääsy ja auton vuokraus',
       body: 'Joet ovat kaukana lentokentistä, joten auto on käytännössä välttämätön. Rovaniemi (RVN) avaa läntiset joet; Kittilä (KTT) sopii Ylläkselle, Kolariin ja Muonioon; Ivalo (IVL) yltää Inariin, Utsjoelle, Nuorgamiin ja edelleen ajoon Kirkenesiin. Yksi toistamisen arvoinen varoitus: monet välittäjäautot vaativat ennakkovaltuutuksen ja rajanylitysmaksun (noin 60 € on nähty) Norjaan menoon. Ilmoita ylityksestä noudettaessa, tai sopimus raukeaa. Jotkin paikalliset toimittajat sisällyttävät pohjoismaisen rajanylityssuojan vakiona.',
-      cta: 'Vuokraa auto Rovaniemeltä (RVN)',
+      cta: 'Vuokraa auto Rovaniemeltä',
     },
     gear: {
       title: 'Mitä pakata',

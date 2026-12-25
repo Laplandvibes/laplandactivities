@@ -172,7 +172,7 @@ const es: SectionCopy = {
     gettingThere: {
       title: 'Cómo llegar y alquilar un coche',
       body: 'Los ríos quedan lejos de los aeropuertos, así que un coche es prácticamente imprescindible. Rovaniemi (RVN) abre los ríos occidentales; Kittilä (KTT) va bien para Ylläs, Kolari y Muonio; Ivalo (IVL) llega a Inari, Utsjoki, Nuorgam y el trayecto hasta Kirkenes. Un aviso que conviene repetir: muchos coches de broker necesitan una preautorización y una tasa transfronteriza (se han visto unos 60 €) para entrar en Noruega; declare el cruce en la recogida o el contrato queda anulado. Algunos proveedores locales incluyen la cobertura transfronteriza nórdica de serie.',
-      cta: 'Alquile un coche desde Rovaniemi (RVN)',
+      cta: 'Alquile un coche desde Rovaniemi',
     },
     gear: {
       title: 'Qué llevar',

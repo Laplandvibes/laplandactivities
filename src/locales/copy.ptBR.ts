@@ -172,7 +172,7 @@ const ptBR: SectionCopy = {
     gettingThere: {
       title: "Como chegar e alugar um carro",
       body: "Os rios ficam bem longe dos aeroportos, então um carro é praticamente indispensável. Rovaniemi (RVN) dá acesso aos rios do oeste; Kittilä (KTT) serve Ylläs, Kolari e Muonio; Ivalo (IVL) alcança Inari, Utsjoki, Nuorgam e a estrada adiante até Kirkenes. Um aviso que vale repetir: muitos carros de intermediárias exigem pré-autorização e uma taxa de cruzamento de fronteira (por volta de €60 já foi visto) para entrar na Noruega. Declare o cruzamento na retirada, ou o contrato é anulado. Alguns fornecedores locais incluem a cobertura nórdica transfronteiriça como padrão.",
-      cta: "Alugue um carro em Rovaniemi (RVN)",
+      cta: "Alugue um carro em Rovaniemi",
     },
     gear: {
       title: "O que levar",

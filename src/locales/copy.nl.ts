@@ -172,7 +172,7 @@ const nl: SectionCopy = {
     gettingThere: {
       title: "Erheen reizen en een auto huren",
       body: "De rivieren liggen ver van de luchthavens, dus een auto is feitelijk noodzakelijk. Rovaniemi (RVN) ontsluit de westelijke rivieren; Kittilä (KTT) past bij Ylläs, Kolari en Muonio; Ivalo (IVL) bereikt Inari, Utsjoki, Nuorgam en de verdere rit naar Kirkenes. Eén waarschuwing die het herhalen waard is: veel brokerauto's vereisen een voorafgaande autorisatie en een grensoverschrijdingstoeslag (bedragen rond de 60 € zijn gezien) om Noorwegen in te rijden. Meld de oversteek bij het ophalen, anders is het contract ongeldig. Sommige lokale aanbieders bieden standaard Noord-Europese grensdekking.",
-      cta: "Huur een auto vanaf Rovaniemi (RVN)",
+      cta: "Huur een auto vanaf Rovaniemi",
     },
     gear: {
       title: "Wat mee te nemen",

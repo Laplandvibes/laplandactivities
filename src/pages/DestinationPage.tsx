@@ -207,7 +207,7 @@ export default function DestinationPage() {
                 to={to(`/categories/${g.slug}`)}
                 className="inline-flex shrink-0 snap-start items-center justify-center gap-1.5 whitespace-nowrap px-3.5 py-2 sm:py-1.5 rounded-full text-[13px] sm:text-sm font-medium border border-white/15 bg-white/5 text-snow/80 hover:bg-vibe-pink/15 hover:border-vibe-pink/40 hover:text-snow transition-colors"
               >
-                <span>{g.name}{'\u00A0'}({g.activities.length})</span>
+                <span>{g.name}</span><span className="tabular-nums opacity-75">{g.activities.length}</span>
               </Link>
             ))}
           </div>
@@ -251,7 +251,7 @@ export default function DestinationPage() {
                     onClick={() => setShowAll(true)}
                     className="lv-tap inline-flex w-full max-w-sm items-center justify-center gap-2 rounded-full border border-white/25 bg-white/10 px-6 py-3 text-sm font-semibold text-snow hover:bg-white/20 transition-colors"
                   >
-                    {c.allActivitiesKicker} ({inSeason.length + offSeason.length}) <ChevronDown className="w-4 h-4" aria-hidden="true" />
+                    {c.allActivitiesKicker} <span className="tabular-nums opacity-75">{inSeason.length + offSeason.length}</span> <ChevronDown className="w-4 h-4" aria-hidden="true" />
                   </button>
                 </div>
               )}

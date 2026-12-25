@@ -172,6 +172,12 @@ function splitLabel(s: string): [string, string] {
   return m ? [m[1], m[2]] : ['', s];
 }
 
+/** Vuokra-autonappien paikat omalla kirjoituksellaan. Lentokentän tunnus sulkeissa ei kerro lukijalle mitään. */
+const LENTOPAIKKA: Record<'KTT' | 'IVL', Partial<Record<string, string>>> = {
+  KTT: { ja: 'キッティラ', ko: '키틸래', 'zh-CN': '基蒂莱' },
+  IVL: { ja: 'イヴァロ', ko: '이발로', 'zh-CN': '伊瓦洛' },
+};
+
 export default function FishingPage() {
   const lang = useLang();
   const to = useLocalePath();
@@ -689,7 +695,7 @@ export default function FishingPage() {
                   destination="KTT"
                   className="inline-flex items-center gap-2 border border-snow/40 hover:border-snow text-snow px-5 py-2.5 rounded-full text-sm font-semibold transition-all"
                 >
-                  Kittilä (KTT)
+                  {LENTOPAIKKA.KTT[lang] ?? 'Kittilä'}
                 </AffiliateCTA>
                 <AffiliateCTA
                   partner="discovercars"
@@ -697,7 +703,7 @@ export default function FishingPage() {
                   destination="IVL"
                   className="inline-flex items-center gap-2 border border-snow/40 hover:border-snow text-snow px-5 py-2.5 rounded-full text-sm font-semibold transition-all"
                 >
-                  Ivalo (IVL)
+                  {LENTOPAIKKA.IVL[lang] ?? 'Ivalo'}
                 </AffiliateCTA>
               </div>
             </div>

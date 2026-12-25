@@ -646,7 +646,7 @@ const sv: SectionCopy = {
     gettingThere: {
       title: 'Ta sig dit och hyra bil',
       body: 'Älvarna ligger långt från flygplatserna, så en bil är i praktiken ett krav. Rovaniemi (RVN) öppnar upp de västra älvarna; Kittilä (KTT) passar Ylläs, Kolari och Muonio; Ivalo (IVL) når Inari, Utsjoki, Nuorgam och den fortsatta körningen till Kirkenes. En varning värd att upprepa: många förmedlade hyrbilar kräver förhandsgodkännande och en gränsövergångsavgift (omkring 60 € har förekommit) för att köra in i Norge. Deklarera gränspassagen vid upphämtningen, annars blir avtalet ogiltigt. Vissa lokala uthyrare inkluderar nordisk gränsövergångstäckning som standard.',
-      cta: 'Hyr bil från Rovaniemi (RVN)',
+      cta: 'Hyr bil från Rovaniemi',
     },
     gear: {
       title: 'Vad du ska packa',
