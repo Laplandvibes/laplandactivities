@@ -1,0 +1,36 @@
+name: Puhelinkuvat (ei julkaise)
+on:
+  push:
+    branches: [kuvat-puhelin]
+concurrency:
+  group: kuvat-puhelin
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  kuvat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        r: [{"k": "fi"}, {"k": "en"}, {"k": "sv"}, {"k": "de"}, {"k": "fr"}, {"k": "es"}, {"k": "it"}, {"k": "nl"}, {"k": "pt-BR"}, {"k": "ja"}, {"k": "ko"}, {"k": "zh-CN"}]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - if: contains(fromJSON('["ja","ko","zh-CN"]'), matrix.r.k)
+        run: timeout 150 sudo apt-get install -y -qq fonts-noto-cjk > /dev/null || echo "fonttia ei saatu"
+      - run: mkdir ../k && cp kuvaus/kuvaa.mjs ../k/ && cd ../k && npm init -y > /dev/null && npm i --no-audit --no-fund puppeteer-core@24 sharp@0.34
+      - run: cd ../k && node kuvaa.mjs --osoite https://app.laplandvibes.com --kielet "${{ matrix.r.k }}" --ulos ulos/kuvat --juttu ulos/juttu | tee loki.txt; mkdir -p ulos && cp loki.txt "ulos/loki-${{ matrix.r.k }}.txt"
+      - run: cp -r ../k/ulos "$GITHUB_WORKSPACE/ulos"
+        if: always()
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: puhelin-${{ matrix.r.k }}
+          path: ulos
+          retention-days: 3
+          compression-level: 0
