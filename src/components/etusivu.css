@@ -21,6 +21,7 @@
 @media (min-width: 1024px) {
   .ak-etusivu > .ev-osio:nth-child(odd) { --yla: var(--ev-jaa); --ala: var(--ev-lumi); --keski: #F0F6FC; }
   .ak-etusivu > .ev-osio:nth-child(even) { --yla: var(--ev-lumi); --ala: var(--ev-jaa); --keski: #F0F6FC; }
+  .ak-etusivu > .ev-osio:nth-child(odd) + .lvuk { --lvuk-alku: var(--ev-lumi); }
 }
 /* Osio, jonka otsikko on yläosan kääreessä. */
 .ev-osio.ak-jatko { padding-top: 0; }
@@ -88,4 +89,12 @@
   .ak-ehdot section :is(h2, h3) { break-after: avoid; }
   .ak-ehdot section :is(p, li, [class*="rounded-xl"]) { break-inside: avoid; }
   .ak-ehdot [class*="space-y-"] > section:has(table) { column-span: all; margin-block: 34px; }
+}
+
+/* Kumppanin juttusivu: isolla näytöllä otsikko vasemmassa palstassa ja teksti oikealla, joten sivu alkaa samasta reunasta kuin yläpalkki. */
+@media (min-width: 1024px) {
+  .ak-juttu { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); column-gap: 56px; align-items: start; }
+  .ak-juttu > * { grid-column: 2; }
+  .ak-juttu > :first-child { grid-column: 1; grid-row: 1 / span 9; }
+  .ak-juttu > :nth-child(2) { margin-top: 0; }
 }

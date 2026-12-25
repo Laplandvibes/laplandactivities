@@ -301,10 +301,10 @@ export default function FishingPage() {
 
 
       {/* VERIFY BANNER */}
-      <div className="bg-amber-500/10 border-y border-amber-400/30">
-        <div className="max-w-screen-2xl mx-auto px-4 sm:px-6 xl:px-8 py-3 flex items-start justify-center lg:justify-start gap-2.5">
-          <AlertTriangle className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" aria-hidden="true" />
-          <p className="text-amber-100/90 text-sm leading-relaxed">{c.verifyBanner}</p>
+      <div className="max-w-screen-2xl mx-auto px-4 sm:px-6 xl:px-8">
+        <div className="flex items-start gap-3 rounded-2xl border border-[#9DB4D2] bg-white px-4 py-3.5 sm:px-5">
+          <AlertTriangle className="w-5 h-5 text-[#002F6C] shrink-0 mt-0.5" aria-hidden="true" />
+          <p className="text-base leading-relaxed text-[#0F172A]">{c.verifyBanner}</p>
         </div>
       </div>
 

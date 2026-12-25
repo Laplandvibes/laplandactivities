@@ -206,9 +206,6 @@
     --lv-ink-pink: #EC4899;
   }
 
-  html {
-    scroll-behavior: smooth;
-  }
 
   body {
     font-family: var(--font-body);

@@ -45,7 +45,8 @@
 .kp-tanaan b { margin-right: 4px; font-weight: 780; color: #002F6C; }
 .kp-tanaan > svg { width: 22px; height: 22px; color: #002F6C; }
 .kp-tanaan > svg:first-child { color: #DB2777; }
-#tanaan { scroll-margin-top: 66px; }
+/* Tausta jatkaa kaupan vaaleaa pohjaa ja päättyy seuraavan osion sävyyn, joten kummassakaan rajassa väri ei taitu. */
+#tanaan { --yla: var(--ev-lumi); --keski: #E8F1FA; --ala: var(--ev-jaa); scroll-margin-top: 66px; }
 
 /* ── Tulosrivi ── */
 .kp-tulokset { scroll-margin-top: 84px; }

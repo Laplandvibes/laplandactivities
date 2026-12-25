@@ -150,7 +150,7 @@ export default function BearKuusamoPage() {
             headline started 232px to the left of the first paragraph and the page read
             as two unrelated layouts (Vesa 2026-07-27). Hero and body must share one
             measure — do not widen this back. */}
-        <div className="max-w-3xl mx-auto px-4 sm:px-6 pt-7 pb-10 md:pt-9 md:pb-12 w-full">
+        <div className="ev-sisus pt-7 pb-10 md:pt-9 md:pb-12">
           {/* Commercial-partnership disclosure — small, visible, near the top. Bear
               brand green used only as a restrained dot + border accent. */}
           <span
@@ -177,7 +177,7 @@ export default function BearKuusamoPage() {
       <div className="bg-deep-night">
         {/* INTRO */}
         <section className="py-14 sm:py-18 border-b border-white/5">
-          <div className="max-w-3xl mx-auto px-4 sm:px-6">
+          <div className="ev-sisus ak-juttu">
             {/* First paragraph as a larger lead so the feature has a clear opening
                 beat under the photo; body paragraph follows at normal size. */}
             <p className="text-snow/90 text-xl sm:text-2xl font-light leading-relaxed">
@@ -193,7 +193,7 @@ export default function BearKuusamoPage() {
 
         {/* A NIGHT IN A HIDE */}
         <section className="py-14 sm:py-18 border-b border-white/5">
-          <div className="max-w-3xl mx-auto px-4 sm:px-6">
+          <div className="ev-sisus ak-juttu">
             <div className="flex items-center gap-2.5 mb-3">
               <Moon className="w-6 h-6 text-arctic-cyan" aria-hidden="true" />
               <h2 className={H2}>{c.hide.title}</h2>
@@ -224,7 +224,7 @@ export default function BearKuusamoPage() {
 
         {/* TWO WAYS TO GO */}
         <section className="py-14 sm:py-18 border-b border-white/5">
-          <div className="max-w-3xl mx-auto px-4 sm:px-6">
+          <div className="ev-sisus ak-juttu">
             <h2 className={H2}>{c.ways.title}</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
               <div className={`${CARD} p-6`}>
@@ -249,7 +249,7 @@ export default function BearKuusamoPage() {
 
         {/* WHERE IT IS */}
         <section className="py-14 sm:py-18 border-b border-white/5">
-          <div className="max-w-3xl mx-auto px-4 sm:px-6">
+          <div className="ev-sisus ak-juttu">
             <div className="flex items-center gap-2.5 mb-3">
               <MapPin className="w-6 h-6 text-vibe-pink" aria-hidden="true" />
               <h2 className={H2}>{c.where.title}</h2>
