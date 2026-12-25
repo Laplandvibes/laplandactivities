@@ -121,6 +121,8 @@ export function jarjesta(kortit: readonly Kauppakortti[], sort: Jarjestys, laji:
     a.sija - b.sija);
   return sort === 'best' && laji === null ? vuorottele(j) : j;
 }
+/** Listan ensimmäinen rivi: neljä lajia, joiden takia Lappiin tullaan. Kustakin nousee sen suosituin retki, jonka hinta tiedetään. */
+export const ETURIVI: readonly KauppaLaji[] = ['husky', 'reindeer', 'aurora', 'snowmobile'];
 /** Lajit vuorotellen: sama päälaji ei ole neljän peräkkäisen kortin joukossa kahdesti, jos muuta on jäljellä samassa ryhmässä. */
 function vuorottele(j: readonly Kauppakortti[]): Kauppakortti[] {
   const ryhma = (k: Kauppakortti) => `${k.oma !== null}${k.hinta !== null}`;
@@ -129,7 +131,9 @@ function vuorottele(j: readonly Kauppakortti[]): Kauppakortti[] {
   while (jaljella.length > 0) {
     const r = ryhma(jaljella[0]);
     const viimeiset = ulos.slice(-3).map((k) => k.lajit[0]);
-    const i = jaljella.findIndex((k) => ryhma(k) === r && !viimeiset.includes(k.lajit[0]));
+    const eturivi = jaljella[0].oma === null ? ETURIVI[ulos.filter((k) => k.oma === null).length] : undefined;
+    const nosto = eturivi === undefined ? -1 : jaljella.findIndex((k) => ryhma(k) === r && k.lajit[0] === eturivi);
+    const i = nosto >= 0 ? nosto : jaljella.findIndex((k) => ryhma(k) === r && !viimeiset.includes(k.lajit[0]));
     ulos.push(...jaljella.splice(Math.max(i, 0), 1));
   }
   return ulos;

@@ -94,6 +94,7 @@ test('halvin ensin, ilman hintaa olevat lopussa', () => {
 test('suositelluissa hinnalliset ovat ensin ja lajit vaihtelevat', () => {
   const j = jarjesta(kortit, 'best');
   assert.ok(j.slice(0, 8).every((k) => k.hinta !== null));
+  assert.deepEqual(j.slice(0, 4).map((k) => k.lajit[0]), ['husky', 'reindeer', 'aurora', 'snowmobile'], 'ensimmäinen rivi');
   const lajit = j.slice(8, 40).map((k) => k.lajit[0]);
   for (let i = 1; i < lajit.length; i++) assert.notEqual(lajit[i], lajit[i - 1], `kaksi samaa peräkkäin: ${lajit[i]}`);
   // Lajihaussa pelkät huskyretket ennen yhdistelmiä.

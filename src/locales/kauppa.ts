@@ -35,7 +35,7 @@ export interface KauppaCopy {
 }
 
 const fi: KauppaCopy = {
-  leadAlku: 'Lapin retket samassa paikassa.', lead: 'Valitse, vertaa hintoja ja varaa heti.',
+  leadAlku: 'Lapin retket samassa paikassa.', lead: 'Valitse sopiva ja varaa heti.',
   mita: 'Mitä', missa: 'Missä', milloin: 'Milloin', hinta: 'Hinta enintään',
   kaikkiLajit: 'Kaikki retket', kokoLappi: 'Koko Lappi', milloinVain: 'Milloin vain', eiRajaa: 'Ei ylärajaa',
   nayta: { yksi: 'Näytä {n} retki', monta: 'Näytä {n} retkeä' },
