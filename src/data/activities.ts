@@ -161,7 +161,7 @@ export const activities: Activity[] = [
   },
   {
     id: 'rov-ranua-zoo',
-    title: 'Ranua Wildlife Park - Polar Bears',
+    title: 'Ranua Wildlife Park, Polar Bears',
     operator: 'SV Travel Rovaniemi',
     destination: 'Rovaniemi',
     destinationSlug: 'rovaniemi',
@@ -259,7 +259,7 @@ export const activities: Activity[] = [
   // === LEVI ===
   {
     id: 'lev-ski-resort',
-    title: 'Levi Ski Resort - 43 Slopes',
+    title: 'Levi Ski Resort, 44 Slopes',
     operator: 'Levi Ski Resort',
     destination: 'Levi',
     destinationSlug: 'levi',
@@ -454,7 +454,7 @@ export const activities: Activity[] = [
   // === YLLÄS ===
   {
     id: 'yll-ski-resort',
-    title: 'Ylläs Ski Resort - Longest Slopes',
+    title: "Ylläs Ski Resort, Finland's Longest Slopes",
     operator: 'Ylläs Ski Resort',
     destination: 'Ylläs',
     destinationSlug: 'yllas',
@@ -716,7 +716,7 @@ export const activities: Activity[] = [
   // === INARI ===
   {
     id: 'ina-siida-museum',
-    title: 'Siida - Sámi Museum & Nature Centre',
+    title: 'Siida, Sámi Museum & Nature Centre',
     operator: 'Siida',
     destination: 'Inari',
     destinationSlug: 'inari',
@@ -962,7 +962,7 @@ export const activities: Activity[] = [
   // === POSIO ===
   {
     id: 'pos-riisitunturi',
-    title: 'Riisitunturi National Park - Snow Trees',
+    title: 'Riisitunturi National Park, Snow Trees',
     operator: 'Metsähallitus',
     destination: 'Posio',
     destinationSlug: 'posio',
@@ -1045,7 +1045,7 @@ export const activities: Activity[] = [
   },
   {
     id: 'tor-green-zone',
-    title: 'Green Zone Golf - Two Countries',
+    title: 'Green Zone Golf, Two Countries',
     operator: 'Green Zone Golf',
     destination: 'Tornio',
     destinationSlug: 'tornio',

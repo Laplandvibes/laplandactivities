@@ -145,11 +145,8 @@ export default function BearKuusamoPage() {
             fetchPriority="high"
           />
         </div>
-        {/* Hero copy sits in the SAME 3xl column as the article body below, with the
-            same px-4/sm:px-6 gutters. Before this it was max-w-7xl, so at 1440px the
-            headline started 232px to the left of the first paragraph and the page read
-            as two unrelated layouts (Vesa 2026-07-27). Hero and body must share one
-            measure — do not widen this back. */}
+        {/* Otsikko ja juttu alkavat samasta reunasta (Vesa 27.7.2026: eri reunat näyttivät kahdelta eri sivulta).
+            Reuna on yläpalkin reuna (.ev-sisus), ja juttu jakautuu isolla näytöllä kahteen palstaan (.ak-juttu, etusivu.css). */}
         <div className="ev-sisus pt-7 pb-10 md:pt-9 md:pb-12">
           {/* Commercial-partnership disclosure — small, visible, near the top. Bear
               brand green used only as a restrained dot + border accent. */}

@@ -97,4 +97,5 @@
   .ak-juttu > * { grid-column: 2; }
   .ak-juttu > :first-child { grid-column: 1; grid-row: 1 / span 9; }
   .ak-juttu > :nth-child(2) { margin-top: 0; }
+  .ak-juttu > a { justify-self: start; }
 }

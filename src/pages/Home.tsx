@@ -177,12 +177,13 @@ export default function Home() {
         <div className="ev-sisus">
           {/* Kun kategoriat ovat sivun ensimmäinen osio, otsikko on yläosan kääreessä (yo-kaari) eikä täällä. */}
           {otsikkoOsiossa && kategoriaotsikko}
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
             {categories.map((rawCat, i) => {
               const cat = localizeCategory(rawCat, lang);
               const isBig = i === 0 || i === 5;
               // 9 kategoriaa + 2 isoa korttia jätti ruudukkoon tyhjän paikan (lg: 15/16 ruutua,
               // puhelin 11/12). Viimeinen kortti kahden levyiseksi täyttää sen molemmissa.
+              // Tabletilla kaksi palstaa kuten puhelimella: kolmessa palstassa "Summer Adventures" jakautui kahdelle riville.
               const isWide = i === categories.length - 1;
               const count = getActivitiesByCategory(cat.slug).length;
               return (
@@ -192,7 +193,7 @@ export default function Home() {
                   className={`group relative rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-vibe-pink/10 transition-all border border-white/10 hover:border-vibe-pink/30 ${
                     // Pienet kortit 184 → 216 px (sm+): valokuvasta näkyi alle puolet tekstipohjan yläpuolella.
                     // Puhelimella kaikki laatat ovat yhtä matalia kahdessa palstassa (SAANNOT.md 49): nimi ja kuva, lukumäärä tabletista ylöspäin.
-                    isBig ? 'h-28 sm:h-[13.5rem] lg:col-span-2 lg:row-span-2 lg:h-[28rem]' : isWide ? 'col-span-2 h-28 sm:col-span-1 sm:h-[13.5rem] lg:col-span-2' : 'h-28 sm:h-[13.5rem]'
+                    isBig ? 'h-28 sm:h-44 lg:col-span-2 lg:row-span-2 lg:h-[28rem]' : isWide ? 'col-span-2 h-28 sm:h-44 lg:h-[13.5rem]' : 'h-28 sm:h-44 lg:h-[13.5rem]'
                   }`}
                 >
                   {/* 17.10.2026 (Vesa: "kuvat näyttää pixelöidyltä"): leveä kortti on puolet ruudukosta,
