@@ -596,7 +596,7 @@ const es: SectionCopy = {
     "facts": {
       "rov-aurora-snowmobile": {
         "duration": "4–5 horas en total, unas 2 horas en moto de nieve",
-        "age": "Mínimo 6 años. Quien conduce debe tener 18 años cumplidos y carnet de conducir de clase B. Los menores de 15 años van en el trineo del guía. Quienes tienen 15 años o más pueden ir como pasajeros en la moto de nieve si miden al menos 140 cm.",
+        "age": "Mínimo 6 años. Quien conduce debe tener 18 años cumplidos y carnet de conducir de clase B. Los menores de 15 años van en el trineo del guía. A partir de 15 años se puede ir como pasajero en la moto de nieve si se mide al menos 140 cm. Los menores de 18 años deben ir con un adulto.",
         "group": "Máximo 8 clientes. Van dos personas por moto de nieve",
         "notFor": [
           "Niños menores de 6 años",

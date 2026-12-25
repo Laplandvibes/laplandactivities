@@ -535,7 +535,7 @@ const fr: SectionCopy = {
     "facts": {
       "rov-aurora-snowmobile": {
         "duration": "4–5 heures au total, dont environ 2 heures en motoneige",
-        "age": "Au moins 6 ans. Le conducteur doit avoir au moins 18 ans et un permis de conduire B. Les enfants de moins de 15 ans sont assis dans le traîneau du guide. Une personne de 15 ans ou plus peut être passagère de la motoneige si elle mesure au moins 140 cm.",
+        "age": "Au moins 6 ans. Le conducteur doit avoir au moins 18 ans et un permis de conduire B. Les enfants de moins de 15 ans sont assis dans le traîneau du guide. Dès 15 ans, on peut être passager de la motoneige si l’on mesure au moins 140 cm. Les moins de 18 ans doivent être accompagnés d’un adulte.",
         "group": "8 clients au maximum. Deux personnes par motoneige",
         "notFor": [
           "Enfants de moins de 6 ans",
