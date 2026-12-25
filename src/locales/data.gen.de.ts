@@ -64,7 +64,7 @@ const d: LangData = {
       "description": "Zwei Skigebiete auf beiden Seiten des Fjälls Ylläs bieten die längsten Abfahrten Finnlands, bis zu 3 km. Ein ruhigeres Lappland-Erlebnis am Nationalpark Pallas-Yllästunturi.",
       "access": "Flug nach Kittilä (35 Min. mit dem Auto)",
       "bestFor": "Naturliebhaber und erfahrene Skifahrer",
-      "why": "Ylläs besteht aus zwei ruhigen Dörfern, Äkäslompolo und Ylläsjärvi, auf beiden Seiten eines großen Fjälls. Zusammen haben sie 63 Pisten und mit drei Kilometern die längsten Abfahrten Finnlands. Drumherum liegen rund 300 km gespurte Loipen bis in den Nationalpark Pallas-Yllästunturi. Die bessere Wahl als Levi für dunklen Polarlichthimmel, Nationalpark-Stille und lange Skitage; Äkäslompolo ist die ruhigere Seite, in Ylläsjärvi sind die Bars."
+      "why": "Ylläs besteht aus zwei ruhigen Dörfern, Äkäslompolo und Ylläsjärvi, auf beiden Seiten eines großen Fjälls. Zusammen haben sie 63 Pisten und mit drei Kilometern die längsten Abfahrten Finnlands. Drumherum liegen rund 300 km gespurte Loipen bis in den Nationalpark Pallas-Yllästunturi. Die bessere Wahl als Levi für dunklen Polarlichthimmel, Nationalpark-Stille und lange Skitage; Äkäslompolo ist die ruhigere Seite, in Ylläsjärvi sind die Bars."
     },
     "saariselka": {
       "name": "Saariselkä",
@@ -88,7 +88,7 @@ const d: LangData = {
       "description": "Ausgangspunkt für den Fernwanderweg Karhunkierros und den Nationalpark Oulanka, dazu ein Skigebiet mit 41 Pisten. Berühmt für Bärenbeobachtung, Rafting und eine Skisaison, die meist von Oktober bis in den Mai dauert. Ruka liegt in Kuusamo, knapp südlich der Grenze Lapplands, mit demselben Schnee und demselben nordischen Winter.",
       "access": "Flug nach Kuusamo (30 Min. mit dem Auto)",
       "bestFor": "Wanderer, Skifahrer und Tierliebhaber",
-      "why": "Ruka ist ein kompaktes Skidorf mit 41 Pisten und 22 Liften mitten in Kuusamos Outdoor-Land. In der Nähe liegen der Oulanka-Nationalpark, der 81 km lange Karhunkierros und Stromschnellen mit Rafting von Frühjahr bis Herbst. Dank Schneedepot öffnet das Gebiet meist im Oktober, und der Betrieb läuft bis in den Mai. Im Sommer sind die Beobachtungshütten für Braunbären und der prämierte Bikepark an der Reihe."
+      "why": "Ruka ist ein kompaktes Skidorf mit 41 Pisten und 22 Liften mitten in Kuusamos Outdoor-Land. In der Nähe liegen der Oulanka-Nationalpark, der 81 km lange Karhunkierros und Stromschnellen mit Rafting von Frühjahr bis Herbst. Dank Schneedepot öffnet das Gebiet meist im Oktober, und der Betrieb läuft bis in den Mai. Im Sommer sind die Beobachtungshütten für Braunbären und der prämierte Bikepark an der Reihe."
     },
     "posio": {
       "name": "Posio",
@@ -117,7 +117,7 @@ const d: LangData = {
     "kemijarvi": {
       "name": "Kemijärvi",
       "tagline": "Finnlands nördlichste Stadt",
-      "description": "Finnlands nördlichste Stadt liegt an ihrem eigenen See, wo der Nachtzug Santa Claus Express endet. Eine ruhige Basis für Ost-Lappland, Pyhä nur 50 km entfernt.",
+      "description": "Finnlands nördlichste Stadt liegt an ihrem eigenen See, wo der Nachtzug Santa Claus Express endet. Eine ruhige Basis für Ost-Lappland, Pyhä nur 50 km entfernt.",
       "access": "Nachtzug ab Helsinki oder Auto ab Rovaniemi (1 Std.)",
       "bestFor": "Bahnreisende und Ruhesuchende",
       "why": "Kemijärvi ist die Stadt, in der der Santa Claus Express endet. Eine Abfahrt pro Tag fährt über Rovaniemi hinaus, Sie schlafen im Zug und wachen am See auf. Seit 1985 richtet die Stadt eine internationale Holzbildhauerwoche aus, deren große Skulpturen das ganze Jahr im Stadtbild stehen. Am Ufer von Uitonniemi verbindet Santa’s Little Village ein kleines Blockhotel mit Weihnachtsmann-Besuchen und Polarlicht-Touren, das Skigebiet am Fjäll Suomu ist 40 Autominuten entfernt."
@@ -407,7 +407,7 @@ const d: LangData = {
     },
     "lev-husky-safari": {
       "title": "Husky-Safari in Levi",
-      "description": "Rund 15 km hinter einem Huskygespann bei Levi, zwei Personen pro Schlitten, die sich beim Lenken abwechseln. Danach lernen Sie die Hunde kennen und wärmen sich am Feuer auf.",
+      "description": "Rund 15 km hinter einem Huskygespann bei Levi, zwei Personen pro Schlitten, die sich beim Lenken abwechseln. Danach lernen Sie die Hunde kennen und wärmen sich am Feuer auf.",
       "highlights": [
         "Lenken Sie Ihren eigenen Schlitten",
         "Strecke von 15 km",
@@ -838,7 +838,7 @@ const d: LangData = {
     },
     "ruk-husky": {
       "title": "Husky-Safari in Ruka",
-      "description": "Eine 10 km lange Huskyfahrt in Ruka. Wer über 15 ist, lenkt den Schlitten, die anderen fahren mit. Danach lernen Sie Ihr Hundegespann kennen, und es gibt Kaffee vom Lagerfeuer und Würstchen.",
+      "description": "Eine 10 km lange Huskyfahrt in Ruka. Wer über 15 ist, lenkt den Schlitten, die anderen fahren mit. Danach lernen Sie Ihr Hundegespann kennen, und es gibt Kaffee vom Lagerfeuer und Würstchen.",
       "highlights": [
         "Lenken Sie Ihren eigenen Schlitten",
         "Kennelbesuch",
@@ -888,7 +888,7 @@ const d: LangData = {
       "title": "Korouoma-Canyon und gefrorene Wasserfälle",
       "description": "Wandern Sie durch den dramatischen Korouoma-Canyon, um massive gefrorene Wasserfälle von bis zu 40 Metern Höhe zu sehen. Eisklettern optional für die Abenteuerlustigen.",
       "highlights": [
-        "Gefrorene Wasserfälle 40 m",
+        "Gefrorene Wasserfälle 40 m",
         "Canyon-Wanderung",
         "Option Eisklettern"
       ],
@@ -910,10 +910,10 @@ const d: LangData = {
     },
     "tor-icebreaker": {
       "title": "Fahrt auf dem Eisbrecher Sampo",
-      "description": "Fahren Sie auf einem Eisbrecher durch die gefrorene Ostsee und treiben Sie anschließend in einem Überlebensanzug im vereisten Meer. Ein arktisches Erlebnis für die Wunschliste. Um im Meer zu treiben, müssen Sie mindestens 140 cm groß sein.",
+      "description": "Fahren Sie auf einem Eisbrecher durch die gefrorene Ostsee und treiben Sie anschließend in einem Überlebensanzug im vereisten Meer. Ein arktisches Erlebnis für die Wunschliste. Um im Meer zu treiben, müssen Sie mindestens 140 cm groß sein.",
       "highlights": [
         "Fahrt auf dem Eisbrecher",
-        "Floating ab 140 cm",
+        "Floating ab 140 cm",
         "Für die Wunschliste"
       ],
       "duration": "6,5–7 Std.",
@@ -994,7 +994,7 @@ const d: LangData = {
       "title": "Skigebiet Pyhä",
       "description": "Ein Skigebiet am Nationalpark mit 280 Metern Höhenunterschied und Pisten für beide Enden der Skala, sanftes Familiengelände auf der einen Seite und auf der anderen Huttu-Ukko, eine Buckelpiste mit Weltcup-Geschichte. Liftkarten und Verleih vor Ort.",
       "highlights": [
-        "280 m Höhenunterschied",
+        "280 m Höhenunterschied",
         "Weltcup-Buckelpiste",
         "Familienfreundliches Gelände"
       ],
@@ -1036,10 +1036,10 @@ const d: LangData = {
     },
     "kem-suomu-ski": {
       "title": "Skigebiet Suomu (Suomutunturi)",
-      "description": "Ein ruhiges Fjällgebiet am Polarkreis, rund 40 Minuten von Kemijärvi, mit 10 langen, gut profilierten Pisten, längste Abfahrt 1,7 km, dazu 75 km Loipen, davon 25 km beleuchtet. Skibetrieb seit 1965, die Liftschlangen sind bekanntlich kurz.",
+      "description": "Ein ruhiges Fjällgebiet am Polarkreis, rund 40 Minuten von Kemijärvi, mit 10 langen, gut profilierten Pisten, längste Abfahrt 1,7 km, dazu 75 km Loipen, davon 25 km beleuchtet. Skibetrieb seit 1965, die Liftschlangen sind bekanntlich kurz.",
       "highlights": [
-        "10 lange Pisten, längste 1,7 km",
-        "75 km Loipen",
+        "10 lange Pisten, längste 1,7 km",
+        "75 km Loipen",
         "Am Polarkreis"
       ],
       "duration": "Tageskarte",

@@ -92,18 +92,18 @@ const LIST_TITLE: Record<string, string> = {
   fr: 'Crédits photo', it: 'Crediti fotografici', nl: 'Fotoverantwoording',
 };
 const LIST_LEAD: Record<string, string> = {
-  en: "Some of the photographs on this site are our own. The ones listed below come from Wikimedia Commons under the licence shown; each link opens the original file and its licence.",
-  fi: "Osa sivuston kuvista on omiamme. Alla luetellut kuvat ovat Wikimedia Commonsista mainitulla lisenssillä; linkit avaavat alkuperäisen tiedoston ja lisenssin.",
-  de: "Ein Teil der Fotos auf dieser Website stammt von uns. Die unten aufgeführten Fotos kommen von Wikimedia Commons unter der angegebenen Lizenz; jeder Link öffnet die Originaldatei und ihre Lizenz.",
-  sv: "En del av bilderna på webbplatsen är våra egna. Bilderna nedan kommer från Wikimedia Commons under angiven licens; länkarna öppnar originalfilen och licensen.",
-  ja: "本サイトの写真の一部は自社で撮影したものです。以下の写真はWikimedia Commonsから記載のライセンスで使用しており、リンク先で元ファイルとライセンスを確認できます。",
-  es: "Algunas fotos del sitio son nuestras. Las que aparecen abajo proceden de Wikimedia Commons con la licencia indicada; cada enlace abre el archivo original y su licencia.",
-  'pt-BR': "Algumas fotos do site são nossas. As listadas abaixo vêm do Wikimedia Commons com a licença indicada; cada link abre o arquivo original e sua licença.",
-  'zh-CN': "本站部分照片为我们自己拍摄。以下照片来自维基共享资源，采用所示许可协议；链接指向原始文件及其许可。",
-  ko: "이 사이트의 사진 일부는 직접 촬영한 것입니다. 아래 사진은 위키미디어 공용에서 표시된 라이선스로 사용하며, 링크는 원본 파일과 라이선스로 연결됩니다.",
-  fr: "Une partie des photos du site sont les nôtres. Celles listées ci-dessous proviennent de Wikimedia Commons sous la licence indiquée ; chaque lien ouvre le fichier original et sa licence.",
-  it: "Alcune foto del sito sono nostre. Quelle elencate qui sotto provengono da Wikimedia Commons con la licenza indicata; ogni link apre il file originale e la sua licenza.",
-  nl: "Een deel van de foto's op de site is van onszelf. De foto's hieronder komen van Wikimedia Commons onder de vermelde licentie; elke link opent het originele bestand en de licentie.",
+  en: "Some of the photos are our own. The photos below are from Wikimedia Commons. The link shows the original photo and its licence.",
+  fi: "Osa kuvista on omiamme. Alla olevat kuvat ovat Wikimedia Commonsista. Linkistä näet alkuperäisen kuvan ja lisenssin.",
+  de: "Einige Bilder sind unsere eigenen. Die Bilder unten stammen von Wikimedia Commons. Über den Link sehen Sie das Originalbild und die Lizenz.",
+  sv: "En del av bilderna är våra egna. Bilderna nedan kommer från Wikimedia Commons. Via länken ser du originalbilden och licensen.",
+  ja: "写真の一部は当サイトのものです。以下の写真はWikimedia Commonsのものです。リンクから元の写真とライセンスを確認できます。",
+  es: "Algunas fotos son nuestras. Las de abajo son de Wikimedia Commons. En el enlace puede ver la foto original y su licencia.",
+  'pt-BR': "Algumas fotos são nossas. As fotos abaixo são do Wikimedia Commons. Pelo link, você vê a foto original e a licença.",
+  'zh-CN': "部分照片是我们自己的。下面的照片来自 Wikimedia Commons。通过链接可以查看原图和许可协议。",
+  ko: "일부 사진은 저희 사진입니다. 아래 사진은 Wikimedia Commons에서 가져왔습니다. 링크를 누르면 원본 사진과 라이선스를 볼 수 있습니다.",
+  fr: "Certaines photos sont les nôtres. Les photos ci-dessous viennent de Wikimedia Commons. Le lien vous montre la photo d’origine et sa licence.",
+  it: "Alcune foto sono nostre. Quelle qui sotto vengono da Wikimedia Commons. Dal link può vedere la foto originale e la licenza.",
+  nl: "Een deel van de foto’s is van onszelf. De foto’s hieronder komen van Wikimedia Commons. Via de link ziet u de originele foto en de licentie.",
 };
 
 /** Commonsin tiedostonimi on nimi (translate="no"); perään merkitty "· cropped" lukijan kielellä. */

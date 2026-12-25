@@ -46,7 +46,7 @@ const d: LangData = {
       "name": "Rovaniemi",
       "tagline": "La ciudad oficial de Papá Noel",
       "description": "La capital de Laponia y puerta de acceso a las aventuras árticas. Alberga el Pueblo de Papá Noel, excelentes conexiones de transporte y una enorme variedad de actividades de invierno y verano.",
-      "access": "Vuelos directos desde Helsinki (1 h 20 min)",
+      "access": "Vuelos directos desde Helsinki (1 h 20 min)",
       "bestFor": "Primeros viajes y familias",
       "why": "En Rovaniemi está la infraestructura de Laponia, con aeropuerto internacional, tren nocturno desde Helsinki y la mayor oferta de tours de la región. Además del Pueblo de Papá Noel encontrará el museo Arktikum junto al río, las pistas de Ounasvaara sobre la ciudad y decenas de operadores de huskies, renos y auroras boreales a 20 minutos. Ideal para un primer viaje y para familias. Cruzar la línea del Círculo Polar es gratis, pero el certificado es un recuerdo de pago que se vende en la oficina de turismo del Círculo Polar, en la torre del Círculo Polar o en la tienda de la Casa de la Navidad, no en la oficina de correos."
     },
@@ -54,7 +54,7 @@ const d: LangData = {
       "name": "Levi",
       "tagline": "44 pistas y dos telecabinas",
       "description": "Estación de esquí con 44 pistas y 230 km de recorridos de fondo. Animado après-ski en el Hullu Poro y actividades al aire libre durante todo el año.",
-      "access": "Vuelo a Kittilä (15 min en coche)",
+      "access": "Vuelo a Kittilä (15 min en coche)",
       "bestFor": "Esquiadores y viajeros activos",
       "why": "Levi concentra 44 pistas y 26 remontes, dos de ellos telecabinas, en un solo pueblo que se recorre a pie, al pie del Levitunturi. La Copa del Mundo de esquí alpino abre aquí su temporada de eslalon cada noviembre, y al cerrar los remontes la gente se traslada al après-ski del Hullu Poro. Encaja con esquiadores y grupos que quieren restaurantes y vida nocturna a pie de pista; en verano la telecabina da servicio al Levi Bike Park."
     },
@@ -62,15 +62,15 @@ const d: LangData = {
       "name": "Ylläs",
       "tagline": "Dos pueblos, un fjell, un parque nacional",
       "description": "Dos estaciones de esquí a ambos lados del monte Ylläs ofrecen las bajadas más largas de Finlandia, hasta 3 km. Una experiencia de Laponia más tranquila junto al Parque nacional de Pallas-Yllästunturi.",
-      "access": "Vuelo a Kittilä (35 min en coche)",
+      "access": "Vuelo a Kittilä (35 min en coche)",
       "bestFor": "Amantes de la naturaleza y esquiadores expertos",
-      "why": "Ylläs son dos pueblos tranquilos, Äkäslompolo y Ylläsjärvi, a ambos lados de un gran fjell, con 63 pistas en total y los descensos más largos de Finlandia, de tres kilómetros. Alrededor se extienden unos 300 km de pistas de fondo preparadas que llegan al parque nacional Pallas-Yllästunturi. Elíjalo en lugar de Levi si busca cielos oscuros para ver auroras boreales, silencio de parque nacional y jornadas largas de esquí; Äkäslompolo es el lado tranquilo, Ylläsjärvi tiene los bares."
+      "why": "Ylläs son dos pueblos tranquilos, Äkäslompolo y Ylläsjärvi, a ambos lados de un gran fjell, con 63 pistas en total y los descensos más largos de Finlandia, de tres kilómetros. Alrededor se extienden unos 300 km de pistas de fondo preparadas que llegan al parque nacional Pallas-Yllästunturi. Elíjalo en lugar de Levi si busca cielos oscuros para ver auroras boreales, silencio de parque nacional y jornadas largas de esquí; Äkäslompolo es el lado tranquilo, Ylläsjärvi tiene los bares."
     },
     "saariselka": {
       "name": "Saariselkä",
       "tagline": "Puerta de acceso al Parque nacional Urho Kekkonen",
       "description": "La estación de esquí más septentrional de Finlandia, junto al parque nacional Urho Kekkonen. Conocida por la observación de auroras boreales, la búsqueda de oro y la sauna de humo de Kiilopää.",
-      "access": "Vuelo a Ivalo (30 min en coche)",
+      "access": "Vuelo a Ivalo (30 min en coche)",
       "bestFor": "Quienes buscan naturaleza salvaje y auroras boreales",
       "why": "Saariselkä está al borde del parque nacional Urho Kekkonen, y los senderos marcados y los refugios abiertos empiezan en el propio pueblo. Tan al norte hay auroras boreales de septiembre a abril, y además cosas que no existen más al sur, como el bateo de oro de Tankavaara, donde todo lo que encuentre es suyo, y la sauna de humo de Kiilopää con baño en la nieve. Para viajeros que ponen la naturaleza salvaje por delante de los servicios."
     },
@@ -78,7 +78,7 @@ const d: LangData = {
       "name": "Inari",
       "tagline": "Museo sami Siida y lago Inari",
       "description": "A orillas del lago Inari, con más de 3000 islas, es la capital cultural del pueblo sami finlandés. Alberga el museo Siida y una naturaleza intacta.",
-      "access": "Vuelo a Ivalo (45 min en coche)",
+      "access": "Vuelo a Ivalo (45 min en coche)",
       "bestFor": "Exploradores culturales y fotógrafos",
       "why": "Inari es la sede del Parlamento Sami de Finlandia y el mejor lugar para conocer la cultura sami viva. Empiece en el museo Siida y en verano navegue por el lago Inari junto a la isla sagrada de Ukonsaari. El pueblo es pequeño y la naturaleza que lo rodea, enorme; a la iglesia de Pielpajärvi, en plena naturaleza, se llega a pie entre pinos centenarios. Premia a quien viene por la cultura, la fotografía y el silencio."
     },
@@ -86,15 +86,15 @@ const d: LangData = {
       "name": "Ruka y Kuusamo",
       "tagline": "Temporada normalmente de octubre a mayo",
       "description": "Puerta de entrada al sendero Karhunkierros y al Parque Nacional de Oulanka, con una estación de esquí de 41 pistas. Famosa por la observación de osos, el rafting y una temporada de esquí que suele ir de octubre a mayo. Ruka está en Kuusamo, justo al sur de Laponia, con la misma nieve y el mismo invierno nórdico.",
-      "access": "Vuelo a Kuusamo (30 min en coche)",
+      "access": "Vuelo a Kuusamo (30 min en coche)",
       "bestFor": "Senderistas, esquiadores y amantes de la fauna",
-      "why": "Ruka es un pueblo de esquí compacto con 41 pistas y 22 remontes en plena zona de actividades al aire libre de Kuusamo. Cerca están el parque nacional de Oulanka, los 81 km del sendero Karhunkierros y rápidos con rafting de primavera a otoño. Gracias a la nieve almacenada, la temporada suele empezar en octubre y se esquía hasta mayo. En verano toman el relevo los observatorios para ver osos pardos y el premiado bike park."
+      "why": "Ruka es un pueblo de esquí compacto con 41 pistas y 22 remontes en plena zona de actividades al aire libre de Kuusamo. Cerca están el parque nacional de Oulanka, los 81 km del sendero Karhunkierros y rápidos con rafting de primavera a otoño. Gracias a la nieve almacenada, la temporada suele empezar en octubre y se esquía hasta mayo. En verano toman el relevo los observatorios para ver osos pardos y el premiado bike park."
     },
     "posio": {
       "name": "Posio",
       "tagline": "Riisitunturi y las cascadas de hielo de Korouoma",
       "description": "Famosa por los espectaculares árboles coronados de nieve del Parque nacional Riisitunturi y por las cascadas heladas del cañón de Korouoma. Fuera de las rutas habituales, naturaleza pura.",
-      "access": "En coche desde Rovaniemi (2 h) o Ruka (1 h)",
+      "access": "En coche desde Rovaniemi (2 h) o Ruka (1 h)",
       "bestFor": "Exploradores fuera de las rutas habituales",
       "why": "Las bazas de Posio son naturales. Destacan los árboles tykky de Riisitunturi, que la helada convierte en esculturas en pleno invierno, y las cascadas heladas de Korouoma, que cuelgan hasta 40 metros por la pared del cañón. Sume Pentik, la fábrica de cerámica más septentrional del mundo con sus galerías y su tienda de fábrica, y tendrá un día completo lejos de las rutas turísticas. Hace falta coche; combina bien con un viaje a Ruka o Rovaniemi."
     },
@@ -102,7 +102,7 @@ const d: LangData = {
       "name": "Tornio, Haparanda y Kemi",
       "tagline": "Aventuras árticas en la frontera",
       "description": "Ciudad fronteriza entre Finlandia y Suecia, puerta de entrada a experiencias árticas. Crucero en el legendario rompehielos Sampo, el SnowCastle Winter Park y el mayor río salmonero de curso libre de Europa.",
-      "access": "Vuelo a Kemi (10–25 min en coche)",
+      "access": "Vuelo a Kemi (10–25 min en coche)",
       "bestFor": "Experiencias árticas y diversión para familias",
       "why": "Tornio y Haparanda son una ciudad en dos países. Se cruza la frontera a pie en plena calle comercial, IKEA Haparanda está junto al paso y una ronda de golf cambia de país y de zona horaria cuatro veces. Kemi, a 25 minutos, añade el crucero del rompehielos Sampo y el parque de nieve invernal del recinto SnowCastle. En el Tornionjoki, el mayor río salmonero de flujo libre de Europa, los rápidos de Kukkolankoski mantienen viva la pesca tradicional con salabre cada verano."
     },
@@ -110,15 +110,15 @@ const d: LangData = {
       "name": "Pyhä-Luosto",
       "tagline": "Fjells gemelos del parque nacional más antiguo",
       "description": "Dos pueblos de fjell, Pyhä y Luosto, unidos por una cadena montañosa antiquísima con el parque nacional Pyhä-Luosto en medio. Esquíe, camine con raquetas y excave su propia amatista en Lampivaara.",
-      "access": "Vuelo a Rovaniemi (1 h 30 min en coche)",
+      "access": "Vuelo a Rovaniemi (1 h 30 min en coche)",
       "bestFor": "Esquiadores de parque nacional y familias",
       "why": "El parque nacional entre los dos pueblos es la clave, con Isokuru, la garganta más profunda de Finlandia con unos 220 metros, pasarelas por bosque primario y vistas abiertas desde la cadena de fjells más antigua de Laponia. En el Lampivaara de Luosto puede excavar en la única mina de amatista activa de Europa y quedarse una piedra; en invierno sube un tren de nieve calefactado. Entre las pistas de Pyhä está Huttu-Ukko, una pista de baches con pasado de Copa del Mundo, y las familias tienen terreno suave sin colas."
     },
     "kemijarvi": {
       "name": "Kemijärvi",
       "tagline": "La ciudad más septentrional de Finlandia",
-      "description": "La ciudad más septentrional de Finlandia está junto a su propio lago, donde termina el tren nocturno Santa Claus Express. Una base tranquila para la Laponia oriental, con Pyhä a 50 km.",
-      "access": "Tren nocturno desde Helsinki o coche desde Rovaniemi (1 h)",
+      "description": "La ciudad más septentrional de Finlandia está junto a su propio lago, donde termina el tren nocturno Santa Claus Express. Una base tranquila para la Laponia oriental, con Pyhä a 50 km.",
+      "access": "Tren nocturno desde Helsinki o coche desde Rovaniemi (1 h)",
       "bestFor": "Viajeros en tren y buscadores de calma",
       "why": "Kemijärvi es la ciudad donde termina el Santa Claus Express. Una salida diaria continúa más allá de Rovaniemi, así que puede dormir en el tren y despertar junto al lago. Desde 1985 la ciudad acoge una semana internacional de escultura en madera, y sus grandes tallas permanecen en las calles todo el año. En la orilla de Uitonniemi, Santa’s Little Village combina un pequeño hotel de troncos con visitas a Papá Noel y salidas para ver auroras boreales; la estación de esquí de Suomu queda a 40 minutos en coche."
     }
@@ -137,7 +137,7 @@ const d: LangData = {
         "Pausa en la hoguera",
         "Ropa de abrigo incluida"
       ],
-      "duration": "3 h",
+      "duration": "3 h",
       "difficulty": "Moderado",
       "category": "Auroras boreales"
     },
@@ -149,7 +149,7 @@ const d: LangData = {
         "Cruce del Círculo Polar",
         "Oficina de Correos de Papá Noel"
       ],
-      "duration": "2-4 h",
+      "duration": "2-4 h",
       "difficulty": "Fácil",
       "category": "Cultura y patrimonio"
     },
@@ -161,7 +161,7 @@ const d: LangData = {
         "Visita a los cachorros",
         "Chocolate caliente y aperitivos"
       ],
-      "duration": "4 h",
+      "duration": "4 h",
       "difficulty": "Fácil",
       "category": "Experiencias con animales"
     },
@@ -173,7 +173,7 @@ const d: LangData = {
         "Paseo en trineo de 2 km",
         "Alimentación de los renos"
       ],
-      "duration": "2,5 h",
+      "duration": "2,5 h",
       "difficulty": "Fácil",
       "category": "Experiencias con animales"
     },
@@ -185,7 +185,7 @@ const d: LangData = {
         "Almuerzo en cabaña",
         "Cruces de ríos"
       ],
-      "duration": "8 h",
+      "duration": "8 h",
       "difficulty": "Difícil",
       "category": "Aventura"
     },
@@ -197,7 +197,7 @@ const d: LangData = {
         "Pista de karting sobre hielo",
         "Apto para familias"
       ],
-      "duration": "1,5 h",
+      "duration": "1,5 h",
       "difficulty": "Fácil",
       "category": "Aventura"
     },
@@ -209,7 +209,7 @@ const d: LangData = {
         "Teatro de la aurora boreal",
         "Historia ártica"
       ],
-      "duration": "2-3 h",
+      "duration": "2-3 h",
       "difficulty": "Fácil",
       "category": "Cultura y patrimonio"
     },
@@ -221,7 +221,7 @@ const d: LangData = {
         "Recorrido por el criadero",
         "Ideal para familias"
       ],
-      "duration": "2 h",
+      "duration": "2 h",
       "difficulty": "Fácil",
       "category": "Experiencias con animales"
     },
@@ -233,7 +233,7 @@ const d: LangData = {
         "50 especies árticas",
         "Senderos"
       ],
-      "duration": "5 h",
+      "duration": "5 h",
       "difficulty": "Fácil",
       "category": "Experiencias con animales"
     },
@@ -245,7 +245,7 @@ const d: LangData = {
         "Bebidas calientes incluidas",
         "Experiencia ártica"
       ],
-      "duration": "3 h",
+      "duration": "3 h",
       "difficulty": "Fácil",
       "category": "Bienestar y sauna"
     },
@@ -257,7 +257,7 @@ const d: LangData = {
         "Escuela de elfos",
         "Galería de hielo"
       ],
-      "duration": "2-3 h",
+      "duration": "2-3 h",
       "difficulty": "Fácil",
       "category": "Cultura y patrimonio"
     },
@@ -293,7 +293,7 @@ const d: LangData = {
         "Menú típico de Laponia",
         "Entorno salvaje"
       ],
-      "duration": "3 h",
+      "duration": "3 h",
       "difficulty": "Fácil",
       "category": "Comida y bebida"
     },
@@ -317,19 +317,19 @@ const d: LangData = {
         "Derrapes a alta velocidad",
         "Tiempos cronometrados"
       ],
-      "duration": "1 h 30",
+      "duration": "1 h 30",
       "difficulty": "Moderado",
       "category": "Aventura"
     },
     "lev-snowvillage": {
-      "title": "Hotel de hielo SnowVillage, a 30 min de Levi",
+      "title": "Hotel de hielo SnowVillage, a 30 min de Levi",
       "description": "Recorra un pueblo entero hecho de hielo y nieve, a 30 minutos de Levi en Lainio, con salas finamente esculpidas, un bar de hielo y una capilla. Nuevo tema cada año.",
       "highlights": [
         "Esculturas de hielo",
         "Bar de hielo",
         "Nuevo tema cada año"
       ],
-      "duration": "1 h",
+      "duration": "1 h",
       "difficulty": "Fácil",
       "category": "Cultura y patrimonio"
     },
@@ -341,19 +341,19 @@ const d: LangData = {
         "Relatos sami",
         "Exposición exterior"
       ],
-      "duration": "2 h",
+      "duration": "2 h",
       "difficulty": "Fácil",
       "category": "Experiencias con animales"
     },
     "lev-husky-safari": {
       "title": "Safari con huskies en Levi",
-      "description": "Unos 15 km detrás de un tiro de huskies cerca de Levi, dos personas por trineo turnándose para conducir. Al final conoce a los perros y entra en calor junto al fuego.",
+      "description": "Unos 15 km detrás de un tiro de huskies cerca de Levi, dos personas por trineo turnándose para conducir. Al final conoce a los perros y entra en calor junto al fuego.",
       "highlights": [
         "Conduzca su propio trineo",
         "Recorrido de 15 km",
         "Pausa en la hoguera"
       ],
-      "duration": "3 h",
+      "duration": "3 h",
       "difficulty": "Fácil",
       "category": "Experiencias con animales"
     },
@@ -365,7 +365,7 @@ const d: LangData = {
         "Visita a la granja de renos",
         "Bebidas calientes"
       ],
-      "duration": "3 h",
+      "duration": "3 h",
       "difficulty": "Moderado",
       "category": "Aventura"
     },
@@ -377,7 +377,7 @@ const d: LangData = {
         "Los mejores puntos para ver auroras boreales",
         "Bebidas calientes y aperitivos"
       ],
-      "duration": "8 h",
+      "duration": "8 h",
       "difficulty": "Fácil",
       "category": "Auroras boreales"
     },
@@ -389,7 +389,7 @@ const d: LangData = {
         "Campo de 18 hoyos",
         "Paisaje ártico"
       ],
-      "duration": "4-5 h",
+      "duration": "4-5 h",
       "difficulty": "Fácil",
       "category": "Aventuras de verano"
     },
@@ -401,7 +401,7 @@ const d: LangData = {
         "Técnicas tradicionales",
         "Hoguera en el lago"
       ],
-      "duration": "3,5 h",
+      "duration": "3,5 h",
       "difficulty": "Fácil",
       "category": "Aventura"
     },
@@ -413,7 +413,7 @@ const d: LangData = {
         "Senderos forestales",
         "Bebidas calientes después"
       ],
-      "duration": "2 h 30",
+      "duration": "2 h 30",
       "difficulty": "Moderado",
       "category": "Deportes de invierno"
     },
@@ -437,7 +437,7 @@ const d: LangData = {
         "Cocina al fuego",
         "Menú de caza"
       ],
-      "duration": "2 h",
+      "duration": "2 h",
       "difficulty": "Fácil",
       "category": "Comida y bebida"
     },
@@ -461,7 +461,7 @@ const d: LangData = {
         "Guías expertos",
         "Vista desde el fjell"
       ],
-      "duration": "4 h",
+      "duration": "4 h",
       "difficulty": "Fácil",
       "category": "Auroras boreales"
     },
@@ -473,7 +473,7 @@ const d: LangData = {
         "Paisajes de fjell",
         "Ropa de abrigo incluida"
       ],
-      "duration": "6 h",
+      "duration": "6 h",
       "difficulty": "Moderado",
       "category": "Aventura"
     },
@@ -485,7 +485,7 @@ const d: LangData = {
         "Panoramas desde el fjell",
         "Guía incluido"
       ],
-      "duration": "5-7 h",
+      "duration": "5-7 h",
       "difficulty": "Moderado",
       "category": "Aventuras de verano"
     },
@@ -497,7 +497,7 @@ const d: LangData = {
         "Senderos del parque nacional",
         "Encuentro con los huskies"
       ],
-      "duration": "5-6 h",
+      "duration": "5-6 h",
       "difficulty": "Moderado",
       "category": "Experiencias con animales"
     },
@@ -509,7 +509,7 @@ const d: LangData = {
         "Bosque antiguo",
         "Silencio apacible"
       ],
-      "duration": "2,5 h",
+      "duration": "2,5 h",
       "difficulty": "Fácil",
       "category": "Deportes de invierno"
     },
@@ -521,7 +521,7 @@ const d: LangData = {
         "Restaurante de hielo",
         "Nuevo tema cada año"
       ],
-      "duration": "1-2 h",
+      "duration": "1-2 h",
       "difficulty": "Fácil",
       "category": "Cultura y patrimonio"
     },
@@ -533,7 +533,7 @@ const d: LangData = {
         "Paisaje invernal",
         "Bebidas calientes"
       ],
-      "duration": "2-3 h",
+      "duration": "2-3 h",
       "difficulty": "Fácil",
       "category": "Experiencias con animales"
     },
@@ -545,7 +545,7 @@ const d: LangData = {
         "Paisajes del parque",
         "Alquiler de equipo"
       ],
-      "duration": "3-5 h",
+      "duration": "3-5 h",
       "difficulty": "Moderado",
       "category": "Deportes de invierno"
     },
@@ -557,7 +557,7 @@ const d: LangData = {
         "Museo incluido",
         "Búsqueda práctica"
       ],
-      "duration": "1-2 h",
+      "duration": "1-2 h",
       "difficulty": "Fácil",
       "category": "Cultura y patrimonio"
     },
@@ -569,7 +569,7 @@ const d: LangData = {
         "Quédese con una amatista",
         "Ubicación en el fjell"
       ],
-      "duration": "3 h",
+      "duration": "3 h",
       "difficulty": "Fácil",
       "category": "Cultura y patrimonio"
     },
@@ -593,7 +593,7 @@ const d: LangData = {
         "Baño en el hielo",
         "Abierto todo el año"
       ],
-      "duration": "2-3 h",
+      "duration": "2-3 h",
       "difficulty": "Moderado",
       "category": "Bienestar y sauna"
     },
@@ -605,7 +605,7 @@ const d: LangData = {
         "Paisajes de fjell",
         "Ropa de abrigo incluida"
       ],
-      "duration": "3,5 h",
+      "duration": "3,5 h",
       "difficulty": "Moderado",
       "category": "Aventura"
     },
@@ -617,7 +617,7 @@ const d: LangData = {
         "Bebidas calientes",
         "Varios puntos de observación"
       ],
-      "duration": "3 h",
+      "duration": "3 h",
       "difficulty": "Fácil",
       "category": "Auroras boreales"
     },
@@ -629,7 +629,7 @@ const d: LangData = {
         "Métodos tradicionales",
         "Hoguera en el lago"
       ],
-      "duration": "4 h",
+      "duration": "4 h",
       "difficulty": "Fácil",
       "category": "Aventura"
     },
@@ -641,7 +641,7 @@ const d: LangData = {
         "Exposiciones sobre la naturaleza",
         "Senderos exteriores"
       ],
-      "duration": "2-3 h",
+      "duration": "2-3 h",
       "difficulty": "Fácil",
       "category": "Cultura y patrimonio"
     },
@@ -653,7 +653,7 @@ const d: LangData = {
         "Vistas de Ukonsaari",
         "Panoramas árticos"
       ],
-      "duration": "2 h 30",
+      "duration": "2 h 30",
       "difficulty": "Fácil",
       "category": "Aventuras de verano"
     },
@@ -665,7 +665,7 @@ const d: LangData = {
         "Exploración de islas",
         "Avistamiento de fauna"
       ],
-      "duration": "4 h",
+      "duration": "4 h",
       "difficulty": "Moderado",
       "category": "Aventuras de verano"
     },
@@ -677,7 +677,7 @@ const d: LangData = {
         "Inmersión cultural",
         "Interacción con los renos"
       ],
-      "duration": "4 h",
+      "duration": "4 h",
       "difficulty": "Fácil",
       "category": "Experiencias con animales"
     },
@@ -689,7 +689,7 @@ const d: LangData = {
         "Sendero de 4,5 km",
         "Entorno salvaje"
       ],
-      "duration": "4-5 h",
+      "duration": "4-5 h",
       "difficulty": "Moderado",
       "category": "Aventuras de verano"
     },
@@ -701,7 +701,7 @@ const d: LangData = {
         "Seguimiento en tiempo real",
         "Bebidas calientes y aperitivos"
       ],
-      "duration": "4 h",
+      "duration": "4 h",
       "difficulty": "Fácil",
       "category": "Auroras boreales"
     },
@@ -713,7 +713,7 @@ const d: LangData = {
         "Guía experto",
         "Recetas tradicionales"
       ],
-      "duration": "3 h",
+      "duration": "3 h",
       "difficulty": "Fácil",
       "category": "Comida y bebida"
     },
@@ -760,7 +760,7 @@ const d: LangData = {
         "Paisajes de Oulanka",
         "Todo el equipo incluido"
       ],
-      "duration": "3 h",
+      "duration": "3 h",
       "difficulty": "Moderado",
       "category": "Aventura"
     },
@@ -772,19 +772,19 @@ const d: LangData = {
         "Ríos helados",
         "Parada en la hoguera"
       ],
-      "duration": "3 h",
+      "duration": "3 h",
       "difficulty": "Moderado",
       "category": "Aventura"
     },
     "ruk-husky": {
       "title": "Safari con huskies en Ruka",
-      "description": "Un paseo de 10 km con huskies en Ruka. Quienes tienen más de 15 años conducen el trineo y los demás van como pasajeros. Después conoce a los perros de su tiro, y junto al fuego hay café hervido y salchichas.",
+      "description": "Un paseo de 10 km con huskies en Ruka. Quienes tienen más de 15 años conducen el trineo y los demás van como pasajeros. Después conoce a los perros de su tiro, y junto al fuego hay café hervido y salchichas.",
       "highlights": [
         "Conduzca su propio trineo",
         "Visita al criadero",
         "Senderos forestales"
       ],
-      "duration": "1,5–2 h",
+      "duration": "1,5–2 h",
       "difficulty": "Fácil",
       "category": "Experiencias con animales"
     },
@@ -808,7 +808,7 @@ const d: LangData = {
         "Mirador en la colina",
         "Hoguera y bebidas"
       ],
-      "duration": "3 h",
+      "duration": "3 h",
       "difficulty": "Fácil",
       "category": "Auroras boreales"
     },
@@ -820,7 +820,7 @@ const d: LangData = {
         "Entrada gratuita",
         "Paisaje fotogénico"
       ],
-      "duration": "3-6 h",
+      "duration": "3-6 h",
       "difficulty": "Moderado",
       "category": "Aventuras de verano"
     },
@@ -828,11 +828,11 @@ const d: LangData = {
       "title": "Cañón de Korouoma y cascadas heladas",
       "description": "Camine por el imponente cañón de Korouoma para ver enormes cascadas heladas de hasta 40 metros de altura. Escalada en hielo opcional para los más aventureros.",
       "highlights": [
-        "Cascadas heladas de 40 m",
+        "Cascadas heladas de 40 m",
         "Excursión por el cañón",
         "Opción de escalada en hielo"
       ],
-      "duration": "7 h",
+      "duration": "7 h",
       "difficulty": "Moderado",
       "category": "Aventura"
     },
@@ -844,19 +844,19 @@ const d: LangData = {
         "Museo de la cerámica",
         "Tienda outlet"
       ],
-      "duration": "1-2 h",
+      "duration": "1-2 h",
       "difficulty": "Fácil",
       "category": "Cultura y patrimonio"
     },
     "tor-icebreaker": {
       "title": "Crucero en el rompehielos Sampo",
-      "description": "Navegue por el mar Báltico helado en un buque rompehielos y luego flote en el mar helado vestido con un traje de supervivencia. Una experiencia ártica imprescindible. Para flotar en el mar helado hay que medir al menos 140 cm.",
+      "description": "Navegue por el mar Báltico helado en un buque rompehielos y luego flote en el mar helado vestido con un traje de supervivencia. Una experiencia ártica imprescindible. Para flotar en el mar helado hay que medir al menos 140 cm.",
       "highlights": [
         "A bordo de un rompehielos",
-        "Flotar desde 140 cm",
+        "Flotar desde 140 cm",
         "Imprescindible"
       ],
-      "duration": "6,5–7 h",
+      "duration": "6,5–7 h",
       "difficulty": "Fácil",
       "category": "Aventura"
     },
@@ -868,7 +868,7 @@ const d: LangData = {
         "Tobogán y bar de hielo",
         "Exposición de gemas"
       ],
-      "duration": "1-2 h",
+      "duration": "1-2 h",
       "difficulty": "Fácil",
       "category": "Cultura y patrimonio"
     },
@@ -880,7 +880,7 @@ const d: LangData = {
         "Dos husos horarios",
         "Golf bajo el sol de medianoche"
       ],
-      "duration": "3-4 h",
+      "duration": "3-4 h",
       "difficulty": "Fácil",
       "category": "Aventuras de verano"
     },
@@ -892,7 +892,7 @@ const d: LangData = {
         "Guía incluido",
         "Equipo incluido"
       ],
-      "duration": "6 h",
+      "duration": "6 h",
       "difficulty": "Moderado",
       "category": "Aventuras de verano"
     },
@@ -904,7 +904,7 @@ const d: LangData = {
         "Corégono asado a la llama",
         "Rápidos históricos"
       ],
-      "duration": "2-3 h",
+      "duration": "2-3 h",
       "difficulty": "Fácil",
       "category": "Comida y bebida"
     },
@@ -916,7 +916,7 @@ const d: LangData = {
         "Sin licencia para la pesca en hielo básica",
         "Almuerzo asado a la llama incluido"
       ],
-      "duration": "3 h",
+      "duration": "3 h",
       "difficulty": "Fácil",
       "category": "Pesca y pesca en hielo"
     },
@@ -928,7 +928,7 @@ const d: LangData = {
         "Familiar, a cualquier edad",
         "Charla de seguridad en el hielo incluida"
       ],
-      "duration": "3 h",
+      "duration": "3 h",
       "difficulty": "Fácil",
       "category": "Pesca y pesca en hielo"
     },
@@ -940,7 +940,7 @@ const d: LangData = {
         "Más atención individual del guía",
         "Perca y corégono a través del hielo"
       ],
-      "duration": "3 h",
+      "duration": "3 h",
       "difficulty": "Fácil",
       "category": "Pesca y pesca en hielo"
     },
@@ -964,7 +964,7 @@ const d: LangData = {
         "Captura regulada por cuotas de una especie invasora",
         "Comida de cangrejo real fresco"
       ],
-      "duration": "3 h",
+      "duration": "3 h",
       "difficulty": "Moderado",
       "category": "Pesca y pesca en hielo"
     },
@@ -976,7 +976,7 @@ const d: LangData = {
         "Tren de nieve calefactado en invierno",
         "Vistas sobre el parque nacional"
       ],
-      "duration": "2-3 h",
+      "duration": "2-3 h",
       "category": "Cultura y patrimonio"
     },
     "pyh-national-park": {
@@ -987,14 +987,14 @@ const d: LangData = {
         "Entrada gratuita",
         "Rutas desde ambos pueblos"
       ],
-      "duration": "3-6 h",
+      "duration": "3-6 h",
       "category": "Aventuras de verano"
     },
     "pyh-ski-resort": {
       "title": "Estación de esquí de Pyhä",
       "description": "Una estación junto al parque nacional con 280 metros de desnivel y pistas para los dos extremos, con terreno familiar suave por un lado y, por el otro, Huttu-Ukko, una pista de baches que ha acogido Copas del Mundo de freestyle. Pases de esquí y alquiler en la estación.",
       "highlights": [
-        "280 m de desnivel",
+        "280 m de desnivel",
         "Pista de baches de Copa del Mundo",
         "Terreno para familias"
       ],
@@ -1009,7 +1009,7 @@ const d: LangData = {
         "Raquetas y equipo incluidos",
         "Hoguera y bebidas calientes"
       ],
-      "duration": "3 h",
+      "duration": "3 h",
       "category": "Auroras boreales"
     },
     "kem-ice-fishing": {
@@ -1020,26 +1020,26 @@ const d: LangData = {
         "Sin licencia",
         "Bebidas calientes sobre el hielo"
       ],
-      "duration": "3 h",
+      "duration": "3 h",
       "category": "Pesca y pesca en hielo"
     },
     "kem-husky-safari": {
       "title": "Safari con huskies conduciendo usted mismo",
-      "description": "Conduzca su propio trineo por un circuito forestal de 5 km en grupo reducido y conozca después a los perros y sus cuidadores en la granja. Salen solo unos pocos trineos a la vez, así que hay tiempo para la instrucción y no hay colas.",
+      "description": "Conduzca su propio trineo por un circuito forestal de 5 km en grupo reducido y conozca después a los perros y sus cuidadores en la granja. Salen solo unos pocos trineos a la vez, así que hay tiempo para la instrucción y no hay colas.",
       "highlights": [
         "Conduzca su propio trineo",
         "Solo grupos pequeños",
         "Conozca a los perros después"
       ],
-      "duration": "2 h",
+      "duration": "2 h",
       "category": "Experiencias con animales"
     },
     "kem-suomu-ski": {
       "title": "Estación de esquí de Suomu (Suomutunturi)",
-      "description": "Una estación tranquila sobre el círculo polar, a unos 40 minutos de Kemijärvi, con 10 pistas largas y de buen perfil, la mayor de 1,7 km, más 75 km de pistas de fondo, 25 de ellos iluminados. Se esquía aquí desde 1965 y las colas son célebres por su brevedad.",
+      "description": "Una estación tranquila sobre el círculo polar, a unos 40 minutos de Kemijärvi, con 10 pistas largas y de buen perfil, la mayor de 1,7 km, más 75 km de pistas de fondo, 25 de ellos iluminados. Se esquía aquí desde 1965 y las colas son célebres por su brevedad.",
       "highlights": [
-        "10 pistas largas, la mayor de 1,7 km",
-        "75 km de esquí de fondo",
+        "10 pistas largas, la mayor de 1,7 km",
+        "75 km de esquí de fondo",
         "En el círculo polar"
       ],
       "duration": "Pase diario",
@@ -1053,7 +1053,7 @@ const d: LangData = {
         "Salidas para ver auroras boreales en invierno",
         "Remo y SUP en verano"
       ],
-      "duration": "1-2 h",
+      "duration": "1-2 h",
       "category": "Cultura y patrimonio"
     },
     "tor-haparanda-shopping": {
@@ -1064,7 +1064,7 @@ const d: LangData = {
         "IKEA Haparanda",
         "Dos países, una ciudad"
       ],
-      "duration": "2-4 h",
+      "duration": "2-4 h",
       "category": "Cultura y patrimonio"
     }
   }

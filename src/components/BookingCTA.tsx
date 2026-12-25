@@ -62,7 +62,7 @@ const LATIN_AIRPORTS: Record<Iata, string> = { RVN: 'Rovaniemi', KTT: 'Kittilä'
 const TRIP: Record<Lang, TripCopy> = {
   fi: {
     heading: "Majoitus ja vuokra-auto Lapissa",
-    blurb: "Mökin varaat Lomarenkaalta ja auton DiscoverCarsilta. LaplandVibes ei järjestä matkoja, vaan teet sopimuksen suoraan yrityksen kanssa.",
+    blurb: "Varaat mökin Lomarenkaalta ja auton DiscoverCarsilta. LaplandVibes ei järjestä matkoja. Teet sopimuksen suoraan yrityksen kanssa.",
     cabinsFrom: (d) => `Mökit Lomarenkaalta, tiedot päivitetty ${d}`,
     sleeps: 'Henkilöitä', bedrooms: 'Makuuhuoneita', pickup: 'Auton nouto lentokentältä',
     car: {
@@ -74,7 +74,7 @@ const TRIP: Record<Lang, TripCopy> = {
   },
   en: {
     heading: "Stays and car rental in Lapland",
-    blurb: "You book a cabin from Lomarengas and a car from DiscoverCars. LaplandVibes does not organise trips. Your contract is directly with the company.",
+    blurb: "You book the cabin from Lomarengas and the car from DiscoverCars. LaplandVibes does not organise trips. Your contract is directly with the company.",
     cabinsFrom: (d) => `Cabins from Lomarengas, details updated ${d}`,
     sleeps: 'Guests', bedrooms: 'Bedrooms', pickup: 'Pick up your car at the airport',
     car: {
@@ -86,7 +86,7 @@ const TRIP: Record<Lang, TripCopy> = {
   },
   sv: {
     heading: "Boende och hyrbil i Lappland",
-    blurb: "Stugan bokar du hos Lomarengas och bilen hos DiscoverCars. LaplandVibes ordnar inga resor, du ingår avtalet direkt med företaget.",
+    blurb: "Du bokar stugan hos Lomarengas och bilen hos DiscoverCars. LaplandVibes arrangerar inga resor. Avtalet ingår du direkt med företaget.",
     cabinsFrom: (d) => `Stugor från Lomarengas, uppgifter uppdaterade ${d}`,
     sleeps: 'Gäster', bedrooms: 'Sovrum', pickup: 'Hämta bilen på flygplatsen',
     car: {
@@ -98,7 +98,7 @@ const TRIP: Record<Lang, TripCopy> = {
   },
   de: {
     heading: "Unterkunft und Mietwagen in Lappland",
-    blurb: "Die Hütte buchen Sie bei Lomarengas, das Auto bei DiscoverCars. LaplandVibes veranstaltet keine Reisen, den Vertrag schließen Sie direkt mit dem jeweiligen Unternehmen.",
+    blurb: "Die Hütte buchen Sie bei Lomarengas, das Auto bei DiscoverCars. LaplandVibes veranstaltet keine Reisen. Den Vertrag schließen Sie direkt mit dem Unternehmen.",
     cabinsFrom: (d) => `Hütten von Lomarengas, Angaben aktualisiert am ${d}`,
     sleeps: 'Gäste', bedrooms: 'Schlafzimmer', pickup: 'Auto am Flughafen abholen',
     car: {
@@ -110,7 +110,7 @@ const TRIP: Record<Lang, TripCopy> = {
   },
   nl: {
     heading: "Verblijf en huurauto in Lapland",
-    blurb: "De hut boekt u bij Lomarengas en de auto bij DiscoverCars. LaplandVibes organiseert geen reizen. U sluit de overeenkomst rechtstreeks met het bedrijf.",
+    blurb: "U boekt de hut bij Lomarengas en de auto bij DiscoverCars. LaplandVibes organiseert geen reizen. U sluit de overeenkomst rechtstreeks met het bedrijf.",
     cabinsFrom: (d) => `Hutten van Lomarengas, gegevens bijgewerkt op ${d}`,
     sleeps: 'Gasten', bedrooms: 'Slaapkamers', pickup: 'Auto ophalen op de luchthaven',
     car: {
@@ -134,7 +134,7 @@ const TRIP: Record<Lang, TripCopy> = {
   },
   it: {
     heading: "Alloggio e auto a noleggio in Lapponia",
-    blurb: "La baita la prenota con Lomarengas e l’auto con DiscoverCars. LaplandVibes non organizza viaggi. Il contratto lo conclude direttamente con l’azienda.",
+    blurb: "La baita si prenota da Lomarengas e l’auto da DiscoverCars. LaplandVibes non organizza viaggi. Lei conclude il contratto direttamente con l’azienda.",
     cabinsFrom: (d) => `Baite di Lomarengas, dati aggiornati il ${d}`,
     sleeps: 'Ospiti', bedrooms: 'Camere', pickup: 'Ritiro in aeroporto',
     car: {
@@ -146,7 +146,7 @@ const TRIP: Record<Lang, TripCopy> = {
   },
   es: {
     heading: "Alojamiento y coche de alquiler en Laponia",
-    blurb: "La cabaña la reserva con Lomarengas y el coche con DiscoverCars. LaplandVibes no organiza viajes. Usted firma el contrato directamente con la empresa.",
+    blurb: "Reserve la cabaña en Lomarengas y el coche en DiscoverCars. LaplandVibes no organiza viajes. El contrato lo hace directamente con la empresa.",
     cabinsFrom: (d) => `Cabañas de Lomarengas, datos actualizados el ${d}`,
     sleeps: 'Huéspedes', bedrooms: 'Dormitorios', pickup: 'Recogida en el aeropuerto',
     car: {
@@ -158,7 +158,7 @@ const TRIP: Record<Lang, TripCopy> = {
   },
   'pt-BR': {
     heading: "Hospedagem e carro alugado na Lapônia",
-    blurb: "A cabana você reserva com a Lomarengas e o carro com a DiscoverCars. O LaplandVibes não organiza viagens, e o contrato é feito diretamente com a empresa.",
+    blurb: "Você reserva a cabana na Lomarengas e o carro na DiscoverCars. O LaplandVibes não organiza viagens. O contrato é feito direto com a empresa.",
     cabinsFrom: (d) => `Cabanas da Lomarengas, dados atualizados em ${d}`,
     sleeps: 'Hóspedes', bedrooms: 'Quartos', pickup: 'Retirada no aeroporto',
     car: {
@@ -170,7 +170,7 @@ const TRIP: Record<Lang, TripCopy> = {
   },
   ja: {
     heading: "ラップランドの宿泊とレンタカー",
-    blurb: "コテージはLomarengas、レンタカーはDiscoverCarsで予約します。LaplandVibesは旅行を手配しません。契約は各社と直接結びます。",
+    blurb: "コテージはLomarengasで、車はDiscoverCarsで予約します。LaplandVibesは旅行を手配しません。契約は各社と直接結びます。",
     cabinsFrom: (d) => `Lomarengasのコテージ（${d}更新）`,
     sleeps: '定員', bedrooms: '寝室', pickup: '空港で受け取り',
     car: {
@@ -182,7 +182,7 @@ const TRIP: Record<Lang, TripCopy> = {
   },
   ko: {
     heading: "라플란드 숙소와 렌터카",
-    blurb: "오두막은 Lomarengas에서, 차량은 DiscoverCars에서 예약합니다. LaplandVibes는 여행을 기획하지 않으며, 계약은 해당 업체와 직접 체결합니다.",
+    blurb: "오두막은 Lomarengas에서, 차는 DiscoverCars에서 예약합니다. LaplandVibes는 여행을 운영하지 않습니다. 계약은 해당 업체와 직접 맺습니다.",
     cabinsFrom: (d) => `Lomarengas 제공 오두막, 정보는 ${d} 기준`,
     sleeps: '인원', bedrooms: '침실', pickup: '공항에서 차량 인수',
     car: {
@@ -194,7 +194,7 @@ const TRIP: Record<Lang, TripCopy> = {
   },
   'zh-CN': {
     heading: "拉普兰住宿与租车",
-    blurb: "小屋向 Lomarengas 预订，租车向 DiscoverCars 预订。LaplandVibes 不组织旅行，您直接与相关公司签订合同。",
+    blurb: "小屋在 Lomarengas 预订，车在 DiscoverCars 预订。LaplandVibes 不组织旅行。合同由您与相应公司直接签订。",
     cabinsFrom: (d) => `Lomarengas 小屋，信息更新于 ${d}`,
     sleeps: '可住人数', bedrooms: '卧室', pickup: '机场取车',
     car: {
