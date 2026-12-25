@@ -1,5 +1,5 @@
 /**
- * GENEROITU. Sama tiedosto laplanddealsissa, laplandactivitiesissa ja sovelluksessa. Älä muokkaa käsin.
+ * GENEROITU viikkotarkistuksesta. Sama tiedosto laplanddealsissa, laplandactivitiesissa ja sovelluksessa. Älä muokkaa käsin.
  *
  * Aikuisen normaalihinta GetYourGuidessa, johon varausnappi vie. Järjestäjän oman kalenterin hinta voi olla eri (jääkarting 95 ja 115 euroa),
  * joten kortissa näytetään hinta vain, kun luvut ovat samat ja tarkistus on enintään 8 päivää vanha. Muuten "Hinta näkyy varaussivulla".
@@ -23,6 +23,11 @@ export const GYG_AIKUINEN: Readonly<Record<string, number>> = {
   '1107299': 175, // kalenterissa 159
   '673126': 140, // kalenterissa 149
   '1134130': 89, // kalenterissa 85
+  '509765': 255,
+  '654057': 155,
+  '1107156': 187,
+  '1107170': 132,
+  '1107191': 44,
 };
 const VOIMASSA_MS = 8 * 86_400_000;
 
