@@ -565,7 +565,7 @@ const en: SectionCopy = {
         {
           name: 'Simojoki',
           badge: 'Salmon open 2026',
-          body: 'A salmon river in southern Lapland. Per day you can keep one salmon and no more than three salmonids in total. In summer fishing is banned from Monday 19:00 to Tuesday 19:00. In autumn the river is closed from 1 September to 30 November.',
+          body: 'A salmon river in southern Lapland. You can keep one salmon a day and no more than three salmonids in total. In summer fishing is banned from Monday 19:00 to Tuesday 19:00. In autumn the river is closed from 1 September to 30 November.',
           crNote: 'Keep only what you eat. Release the rest.',
           officialLabel: 'Read the rules, simojoki.com',
         },

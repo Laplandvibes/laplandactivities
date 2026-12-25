@@ -91,7 +91,7 @@ const fi: SectionCopy = {
         {
           name: 'Simojoki',
           badge: 'Lohi auki 2026',
-          body: 'Lohijoki Lapin eteläosassa. Saat pitää päivässä yhden lohen ja yhteensä enintään kolme lohikalaa. Kesällä kalastus on kielletty maanantaista klo 19 tiistaihin klo 19. Syksyllä joki on kiinni 1.9.–30.11.',
+          body: 'Lohijoki Lapin eteläosassa. Saat pitää yhden lohen päivässä ja yhteensä enintään kolme lohikalaa. Kesällä kalastus on kielletty maanantaista klo 19 tiistaihin klo 19. Syksyllä joki on kiinni 1.9.–30.11.',
           crNote: 'Ota vain se, minkä syöt. Päästä muut takaisin.',
           officialLabel: 'Lue säännöt, simojoki.com',
         },

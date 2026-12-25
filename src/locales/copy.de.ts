@@ -63,14 +63,14 @@ const de: SectionCopy = {
         {
           name: 'Tornio–Muonio–Könkämäeno',
           badge: 'Lachs offen 2026',
-          body: 'Das ist der beste Ort für Lachs, solange der Teno für Lachs gesperrt ist. Der Fluss liegt an der Grenze zwischen Finnland und Schweden. Gute Stellen gibt es in Pello, Kolari, Muonio und Enontekiö. Im Sommer 2026 durfte man vom 8. Juni bis 15. August auf Lachs angeln.',
+          body: 'Das ist der beste Ort für Lachs, solange der Teno für Lachs gesperrt ist. Der Fluss liegt an der Grenze zwischen Finnland und Schweden. Gute Stellen gibt es in Pello, Kolari, Muonio und Enontekiö. Im Sommer 2026 durfte man vom 8. Juni bis 15. August auf Lachs angeln.',
           crNote: 'Setzen Sie jede Forelle zurück. Wenn Sie zwei Lachse gefangen haben, beenden Sie das Lachsangeln.',
           officialLabel: 'Genehmigung kaufen, eräluvat.fi Gebiet 2502',
         },
         {
           name: 'Teno / Tana',
           badge: 'Lachs gesperrt 2026',
-          body: 'Das Lachsangeln ist mindestens bis zum 31. Dezember 2026 verboten. Im Sommer 2026 durfte man mit der Fliege auf Äsche, Felchen und Forelle fischen. Die Genehmigung kostete 20 € pro Tag. Kaufen Sie sie nur auf tenonkalaluvat.fi.',
+          body: 'Das Lachsangeln ist mindestens bis zum 31. Dezember 2026 verboten. Im Sommer 2026 durfte man mit der Fliege auf Äsche, Felchen und Forelle fischen. Die Genehmigung kostete 20 € pro Tag. Kaufen Sie sie nur auf tenonkalaluvat.fi.',
           crNote: 'Lachs und Seesaibling dürfen Sie nicht behalten. Wenn Sie versehentlich einen Lachs fangen, setzen Sie ihn sofort zurück.',
           officialLabel: 'Genehmigung kaufen, tenonkalaluvat.fi',
         },
@@ -78,20 +78,20 @@ const de: SectionCopy = {
           name: 'Ounasjoki',
           badge: 'Äsche & Forelle',
           body: 'Der Fluss fließt rund 300 km von Enontekiö nach Rovaniemi. Hier fangen Sie Äschen und Forellen, aber keinen Lachs. In den Stromschnellen dürfen Sie ohne Genehmigung weder angeln noch eisangeln. Sie müssen die staatliche Fischereiabgabe zahlen und brauchen eine Genehmigung von Metsähallitus.',
-          crNote: 'Die Forelle ist vom 1. September bis 30. November geschützt. Die Äsche ist im südlichen Teil des Flusses, südlich des 67. Breitengrads, vom 1. April bis 31. Mai geschützt.',
+          crNote: 'Die Forelle ist vom 1. September bis 30. November geschützt. Die Äsche ist im südlichen Teil des Flusses, südlich des 67. Breitengrads, vom 1. April bis 31. Mai geschützt.',
           officialLabel: 'Genehmigung kaufen, eräluvat.fi (Ounasjoki)',
         },
         {
           name: 'Ivalojoki',
           badge: 'Äsche & Forelle, montags gesperrt',
-          body: 'Der Fluss mündet in den Inarisee, und hier wird auch Gold gewaschen. Im Sommer 2026 durfte man zwischen Toloskoski und Appisjokisuu vom 17. Juni bis 31. August angeln. Montags war das Angeln verboten.',
-          crNote: 'Hat eine Forelle eine Fettflosse und ist sie kürzer als 50 cm, setzen Sie sie zurück. Die Forelle ist vom 1. September bis 30. November geschützt.',
+          body: 'Der Fluss mündet in den Inarisee, und hier wird auch Gold gewaschen. Im Sommer 2026 durfte man zwischen Toloskoski und Appisjokisuu vom 17. Juni bis 31. August angeln. Montags war das Angeln verboten.',
+          crNote: 'Hat eine Forelle eine Fettflosse und ist sie kürzer als 50 cm, setzen Sie sie zurück. Die Forelle ist vom 1. September bis 30. November geschützt.',
           officialLabel: 'Genehmigung kaufen, eräluvat.fi Gebiet 1581',
         },
         {
           name: 'Simojoki',
           badge: 'Lachs offen 2026',
-          body: 'Ein Lachsfluss im Süden Lapplands. Pro Tag dürfen Sie einen Lachs und insgesamt höchstens drei Lachsfische behalten. Im Sommer ist das Angeln von Montag 19 Uhr bis Dienstag 19 Uhr verboten. Im Herbst ist der Fluss vom 1. September bis 30. November gesperrt.',
+          body: 'Ein Lachsfluss im Süden Lapplands. Pro Tag dürfen Sie einen Lachs und insgesamt höchstens drei Lachsfische behalten. Im Sommer ist das Angeln von Montag 19 Uhr bis Dienstag 19 Uhr verboten. Im Herbst ist der Fluss vom 1. September bis 30. November gesperrt.',
           crNote: 'Behalten Sie nur, was Sie essen. Setzen Sie die übrigen Fische zurück.',
           officialLabel: 'Regeln lesen, simojoki.com',
         },
@@ -207,7 +207,7 @@ const de: SectionCopy = {
         },
         {
           q: 'Darf ich meinen Fang aus Norwegen mit nach Hause nehmen?',
-          a: 'Ja, wenn Sie mit einem registrierten Unternehmen geangelt haben. Im Jahr 2026 sind 15 kg erlaubt, zweimal im Jahr, und ab dem 1. Januar 2027 sind es 10 kg. Fisch, den Sie auf eigene Faust gefangen haben, dürfen Sie nicht über die Grenze mitnehmen.',
+          a: 'Ja, wenn Sie mit einem registrierten Unternehmen geangelt haben. Im Jahr 2026 sind 15 kg erlaubt, zweimal im Jahr, und ab dem 1. Januar 2027 sind es 10 kg. Fisch, den Sie auf eigene Faust gefangen haben, dürfen Sie nicht über die Grenze mitnehmen.',
         },
         {
           q: 'Darf ich Königskrabben selbst fangen?',
@@ -219,7 +219,7 @@ const de: SectionCopy = {
         },
         {
           q: 'Wo kann ich in Lappland auf Lachs angeln?',
-          a: 'Am Tornio und am Simojoki. Im Sommer 2026 durfte man am Tornio vom 8. Juni bis 15. August angeln. Der Teno ist für Lachs gesperrt. Prüfen Sie die neuen Regeln vor der Reise.',
+          a: 'Am Tornio und am Simojoki. Im Sommer 2026 durfte man am Tornio vom 8. Juni bis 15. August angeln. Der Teno ist für Lachs gesperrt. Prüfen Sie die neuen Regeln vor der Reise.',
         },
         {
           q: 'Warum ist das Mindestmaß nicht überall gleich?',
