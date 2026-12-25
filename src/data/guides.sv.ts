@@ -52,7 +52,7 @@ const guides: Guides = {
       seasonWinter: 'I Ruka kan man oftast åka utför från oktober till maj, eftersom snö sparas över sommaren. Det finns 41 nedfarter och 22 liftar, och byn ligger intill backarna. Du kan också köra snöskoter och hundspann. I Korouoma klättrar man på frusna vattenfall.',
       seasonSummer: 'På sommaren kan du skåda björn från ett gömsle och åka forsränning på Kitkajoki. Karhunkierros är en 81 kilometer lång vandringsled i Oulanka nationalpark. I backarna kan man cykla mountainbike.',
       planTitle: 'Planera en resa till Ruka',
-      planGetting: 'Från Kuusamo flygplats tar det ungefär en halvtimme. Ruka ligger i Kuusamo, precis söder om gränsen till Lappland. Hyr bil om du vill besöka Oulanka, Korouoma eller björngömslena.',
+      planGetting: 'Från Kuusamo flygplats är det 27 kilometer till Ruka, ungefär en halvtimme med bil. Ruka ligger i Kuusamo, precis söder om gränsen till Lappland. Hyr bil om du vill besöka Oulanka, Korouoma eller björngömslena.',
       planStay: 'Bo intill backen om du åker utför. Då behöver du ingen bil. Boka björngömslet flera månader i förväg. Karhunkierros har också en rutt på 12 kilometer som du går på en dag.',
     },
     posio: {

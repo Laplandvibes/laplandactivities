@@ -596,7 +596,7 @@ const es: SectionCopy = {
     "facts": {
       "rov-aurora-snowmobile": {
         "duration": "4–5 horas en total, unas 2 horas en moto de nieve",
-        "age": "Mínimo 6 años. Quien conduce debe tener 18 años cumplidos y carnet de conducir de clase B. Los menores de 15 años van en el trineo del guía. Quienes tienen 15 años o más pueden ir como pasajeros en la moto de nieve si miden al menos 140 cm.",
+        "age": "Mínimo 6 años. Quien conduce debe tener 18 años cumplidos y carnet de conducir de clase B. Los menores de 15 años van en el trineo del guía. A partir de 15 años se puede ir como pasajero en la moto de nieve si se mide al menos 140 cm. Los menores de 18 años deben ir con un adulto.",
         "group": "Máximo 8 clientes. Van dos personas por moto de nieve",
         "notFor": [
           "Niños menores de 6 años",
@@ -618,11 +618,11 @@ const es: SectionCopy = {
       },
       "ruk-husky": {
         "duration": "2 horas, con cerca de 1 hora en el trineo",
-        "age": "Quien conduce debe tener más de 15 años. Los más jóvenes van sentados en el trineo. El billete infantil es para niños de 1 a 14 años",
+        "age": "Conduce un adulto. Los niños y adolescentes van sentados en el trineo. El billete infantil es para niños de 1 a 14 años",
         "group": "4–10 personas",
         "notFor": [
           "Quien no tenga fuerzas para dirigir a los perros",
-          "Menores de 15 años que quieran conducir",
+          "Niños y adolescentes que quieran conducir",
           "Quien necesite tener la certeza de que la excursión se hará. Si hay menos de 4 participantes, la excursión se cancela y se le devuelve el dinero",
           "Quien no tenga ropa de invierno. La ropa no está incluida en el precio"
         ]

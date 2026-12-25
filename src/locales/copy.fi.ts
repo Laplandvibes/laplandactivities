@@ -617,7 +617,7 @@ const fi: SectionCopy = {
     "facts": {
       "rov-aurora-snowmobile": {
         "duration": "4–5 tuntia, josta moottorikelkalla noin 2 tuntia",
-        "age": "Vähintään 6 vuotta. Kuljettajan on oltava 18-vuotias, ja hänellä on oltava B-ajokortti. Alle 15-vuotiaat istuvat oppaan reessä. 15 vuotta täyttänyt saa istua kelkan kyydissä, jos hän on vähintään 140 cm pitkä.",
+        "age": "Vähintään 6 vuotta. Kuljettajan on oltava 18-vuotias, ja hänellä on oltava B-ajokortti. Alle 15-vuotiaat istuvat oppaan reessä. 15 vuotta täyttänyt saa istua kelkan kyydissä, jos hän on vähintään 140 cm pitkä. Alle 18-vuotiaan mukana pitää olla aikuinen.",
         "group": "Enintään 8 asiakasta. Yhdessä kelkassa on kaksi",
         "notFor": [
           "Alle 6-vuotiaat",
@@ -639,11 +639,11 @@ const fi: SectionCopy = {
       },
       "ruk-husky": {
         "duration": "2 tuntia, josta reessä noin tunti",
-        "age": "Ohjaajan on oltava yli 15-vuotias. Nuoremmat istuvat kyydissä. Lapsen lippu on 1–14-vuotiaille",
+        "age": "Aikuinen ohjaa valjakkoa. Lapset ja nuoret istuvat kyydissä. Lapsen lippu on 1–14-vuotiaille",
         "group": "4–10 henkeä",
         "notFor": [
           "Ne, jotka eivät jaksa ohjata koiria",
-          "Alle 15-vuotiaat, jos he haluavat ohjata",
+          "Lapset ja nuoret, jotka haluavat ohjata itse",
           "Sinulle, jos retken pitää varmasti toteutua. Jos lähtijöitä on alle 4, retki perutaan ja saat rahat takaisin",
           "Ne, joilla ei ole talvivaatteita. Vaatteet eivät kuulu hintaan"
         ]

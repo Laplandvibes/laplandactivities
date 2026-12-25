@@ -356,7 +356,7 @@ const sv: SectionCopy = {
     "facts": {
       "rov-aurora-snowmobile": {
         "duration": "4–5 timmar totalt, varav cirka 2 timmar på snöskotern",
-        "age": "Minst 6 år. Föraren måste vara minst 18 år och ha B-körkort. Barn under 15 år sitter i guidens släde. Den som har fyllt 15 år och är minst 140 cm lång får åka med på snöskotern.",
+        "age": "Minst 6 år. Föraren måste vara minst 18 år och ha B-körkort. Barn under 15 år sitter i guidens släde. Den som har fyllt 15 år och är minst 140 cm lång får åka med på snöskotern. Den som är under 18 år måste ha en vuxen med sig.",
         "group": "Högst 8 gäster. Två personer på varje snöskoter",
         "notFor": [
           "Barn under 6 år",
@@ -378,11 +378,11 @@ const sv: SectionCopy = {
       },
       "ruk-husky": {
         "duration": "2 timmar, varav cirka 1 timme i släden",
-        "age": "Föraren måste vara över 15 år. Yngre åker med som passagerare. Barnbiljetten gäller för 1–14 år",
+        "age": "En vuxen kör spannet. Barn och ungdomar åker med som passagerare. Barnbiljetten gäller för 1–14 år",
         "group": "4–10 personer",
         "notFor": [
           "Den som inte orkar styra hundarna",
-          "Barn under 15 år som vill köra",
+          "Barn och ungdomar som vill köra själva",
           "Dig som måste vara säker på att turen blir av. Om färre än 4 deltar ställs turen in och du får pengarna tillbaka",
           "Den som saknar vinterkläder. Kläder ingår inte i priset"
         ]

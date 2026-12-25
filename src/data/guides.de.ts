@@ -52,7 +52,7 @@ const guides: Guides = {
       seasonWinter: 'In Ruka kann man meist von Oktober bis Mai Ski fahren, denn Schnee wird über den Sommer gelagert. Es gibt 41 Pisten und 22 Lifte, und das Dorf liegt direkt an den Pisten. Sie können auch Schneemobil und Huskyschlitten fahren. In Korouoma klettert man an gefrorenen Wasserfällen.',
       seasonSummer: 'Im Sommer können Sie aus einer Beobachtungshütte Bären beobachten und auf dem Kitkajoki raften. Der Karhunkierros ist ein 81 Kilometer langer Wanderweg im Nationalpark Oulanka. An den Hängen kann man Mountainbike fahren.',
       planTitle: 'Eine Reise nach Ruka planen',
-      planGetting: 'Vom Flughafen Kuusamo sind es etwa 30 Minuten. Ruka liegt in Kuusamo, knapp südlich der Grenze Lapplands. Mieten Sie ein Auto, wenn Sie Oulanka, Korouoma oder die Bärenbeobachtungshütten besuchen möchten.',
+      planGetting: 'Vom Flughafen Kuusamo sind es 27 Kilometer nach Ruka, mit dem Auto etwa eine halbe Stunde. Ruka liegt in Kuusamo, knapp südlich der Grenze Lapplands. Mieten Sie ein Auto, wenn Sie Oulanka, Korouoma oder die Bärenbeobachtungshütten besuchen möchten.',
       planStay: 'Wohnen Sie direkt an der Piste, wenn Sie Ski fahren. Dann brauchen Sie kein Auto. Reservieren Sie die Bärenbeobachtungshütte Monate im Voraus. Zum Karhunkierros gehört auch eine Strecke von 12 Kilometern, die Sie an einem Tag gehen.',
     },
     posio: {

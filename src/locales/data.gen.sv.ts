@@ -778,7 +778,7 @@ const d: LangData = {
     },
     "ruk-husky": {
       "title": "Huskysafari i Ruka",
-      "description": "En 10 km lång huskytur i Ruka. De som är över 15 år styr släden, övriga åker med. Efteråt träffar du ditt spann, sedan blir det kokkaffe och korv vid elden.",
+      "description": "En 10 km lång huskytur i Ruka. En vuxen kör spannet, barn och ungdomar sitter i släden. Efteråt träffar du ditt spann, sedan blir det kokkaffe och korv vid elden.",
       "highlights": [
         "Kör din egen släde",
         "Kennelbesök",

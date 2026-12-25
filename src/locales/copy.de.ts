@@ -596,7 +596,7 @@ const de: SectionCopy = {
     "facts": {
       "rov-aurora-snowmobile": {
         "duration": "Insgesamt 4–5 Stunden, davon etwa 2 Stunden auf dem Schneemobil",
-        "age": "Mindestens 6 Jahre. Der Fahrer muss mindestens 18 Jahre alt sein und einen Führerschein der Klasse B haben. Kinder unter 15 Jahren sitzen im Schlitten des Guides. Wer mindestens 15 Jahre alt und mindestens 140 cm groß ist, darf auf dem Schneemobil mitfahren.",
+        "age": "Mindestens 6 Jahre. Der Fahrer muss mindestens 18 Jahre alt sein und einen Führerschein der Klasse B haben. Kinder unter 15 Jahren sitzen im Schlitten des Guides. Wer mindestens 15 Jahre alt und mindestens 140 cm groß ist, darf auf dem Schneemobil mitfahren. Unter 18-Jährige müssen von einem Erwachsenen begleitet werden.",
         "group": "Höchstens 8 Gäste. Zwei Personen pro Schneemobil",
         "notFor": [
           "Kinder unter 6 Jahren",
@@ -618,11 +618,11 @@ const de: SectionCopy = {
       },
       "ruk-husky": {
         "duration": "2 Stunden, davon etwa 1 Stunde im Schlitten",
-        "age": "Wer lenkt, muss über 15 Jahre alt sein. Jüngere fahren im Schlitten mit. Das Kinderticket gilt für 1–14 Jahre",
+        "age": "Ein Erwachsener lenkt das Gespann. Kinder und Jugendliche fahren im Schlitten mit. Das Kinderticket gilt für 1–14 Jahre",
         "group": "4–10 Personen",
         "notFor": [
           "Alle, denen die Kraft fehlt, die Hunde zu lenken",
-          "Kinder unter 15 Jahren, die selbst lenken möchten",
+          "Kinder und Jugendliche, die selbst lenken möchten",
           "Alle, für die die Tour sicher stattfinden muss. Bei weniger als 4 Gästen wird sie abgesagt, und Sie bekommen Ihr Geld zurück",
           "Alle ohne Winterkleidung. Kleidung ist nicht im Preis enthalten"
         ]
