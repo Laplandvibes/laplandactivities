@@ -208,10 +208,10 @@ const en: SectionCopy = {
   },
   destinationsIndex: {
     metaTitle: 'Destinations in Lapland & Kuusamo',
-    metaDescription: 'Ten iconic destinations in Finnish Lapland and Kuusamo: Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio and Tornio.',
+    metaDescription: 'Ten destinations in Finnish Lapland and Kuusamo: Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio and Tornio.',
     kicker: 'Where to Go',
     h1: 'Destinations',
-    lead: 'Ten iconic destinations across Lapland and neighbouring Kuusamo, each with its own character and its own set of operators.',
+    lead: 'Ten destinations across Lapland and neighbouring Kuusamo, each with its own character and its own tours.',
     activitiesLabel: 'activities',
     explore: 'Explore',
     gygTitle: 'Bookable tours across Lapland',

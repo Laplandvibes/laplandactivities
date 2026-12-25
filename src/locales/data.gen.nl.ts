@@ -78,7 +78,7 @@ const d: LangData = {
       "name": "Inari",
       "tagline": "Samisch museum Siida en het Inarimeer",
       "description": "Aan de oevers van het Inarimeer met meer dan 3.000 eilanden ligt de culturele hoofdstad van het Finse Sami-volk. Hier vindt u het Siida-museum en ongerepte wildernis.",
-      "access": "Vlieg naar Ivalo (40 min met de auto)",
+      "access": "Vlieg naar Ivalo (45 min met de auto)",
       "bestFor": "Cultuurliefhebbers en fotografen",
       "why": "Inari is de zetel van het Finse Sami-parlement en de beste plek om levende Sami-cultuur te ontmoeten: begin in het Siida-museum en vaar in de zomer over het Inarimeer langs het heilige eiland Ukonsaari. Het dorp is klein en de wildernis eromheen enorm; naar de wilderniskerk van Pielpajärvi wandelt u door oud dennenbos. Ideaal voor wie komt voor cultuur, fotografie en stilte."
     },
@@ -102,7 +102,7 @@ const d: LangData = {
       "name": "Tornio, Haparanda en Kemi",
       "tagline": "Arctische grensavonturen",
       "description": "De grensstad tussen Finland en Zweden, toegangspoort tot unieke arctische ervaringen. Met de legendarische ijsbreker Sampo, het SnowCastle Winter Park en de grootste vrij stromende zalmrivier van Europa.",
-      "access": "Vlieg naar Kemi (15 min met de auto)",
+      "access": "Vlieg naar Kemi (10–25 min met de auto)",
       "bestFor": "Unieke ervaringen en gezinsplezier",
       "why": "Tornio en Haparanda zijn één stad in twee landen: u steekt de grens te voet over midden in de winkelstraat, IKEA Haparanda ligt pal naast de overgang en een rondje golf wisselt vier keer van land en tijdzone. Kemi, 25 minuten verderop, voegt de ijsbreker Sampo en het winterse sneeuwpark van het SnowCastle-terrein toe. Op de Tornionjoki, Europa’s grootste vrij stromende zalmrivier, wordt bij de Kukkolankoski elke zomer nog traditioneel met het schepnet gevist."
     },

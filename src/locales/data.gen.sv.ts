@@ -78,7 +78,7 @@ const d: LangData = {
       "name": "Inari",
       "tagline": "Samemuseet Siida och Enare träsk",
       "description": "Vid stränderna av Enare träsk med över 3 000 öar ligger den finska samekulturens huvudstad. Här finns Siida-museet och orörd vildmark.",
-      "access": "Flyg till Ivalo (40 minuters bilfärd)",
+      "access": "Flyg till Ivalo (45 minuters bilfärd)",
       "bestFor": "Kulturintresserade och fotografer",
       "why": "Inari är säte för Sametinget i Finland och den bästa platsen att möta levande samisk kultur: börja på Siida-museet och ta på sommaren en båttur på Enare träsk förbi den heliga ön Ukonsaari. Byn är liten och vildmarken runtomkring enorm; till Pielpajärvi ödemarkskyrka vandrar man genom gammal tallskog. Inari belönar den som kommer för kultur, fotografering och tystnad."
     },
@@ -102,7 +102,7 @@ const d: LangData = {
       "name": "Torneå, Haparanda och Kemi",
       "tagline": "Arktiska gränsäventyr",
       "description": "Gränsstaden mellan Finland och Sverige och porten till unika arktiska upplevelser. Här finns den legendariska isbrytarkryssningen med Sampo, SnowCastle Winter Park och Europas största fritt strömmande laxälv.",
-      "access": "Flyg till Kemi (15 minuters bilfärd)",
+      "access": "Flyg till Kemi (10–25 minuters bilfärd)",
       "bestFor": "Unika upplevelser och familjenöje",
       "why": "Torneå och Haparanda är en stad i två länder: du korsar gränsen till fots mitt på affärsgatan, IKEA Haparanda ligger alldeles vid övergången och en golfrunda byter land och tidszon fyra gånger. Kemi, 25 minuter bort, bjuder på isbrytaren Sampos kryssning och SnowCastle som byggs upp på nytt varje vinter. I Torne älv, Europas största fritt strömmande laxälv, lever det traditionella håvfisket vid Kukkolaforsen vidare varje sommar."
     },

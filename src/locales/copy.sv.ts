@@ -208,10 +208,10 @@ const sv: SectionCopy = {
   },
   destinationsIndex: {
     metaTitle: 'Resmål i Lappland och Kuusamo',
-    metaDescription: 'Tio ikoniska resmål i finska Lappland och Kuusamo: Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio och Torneå.',
+    metaDescription: 'Tio resmål i finska Lappland och Kuusamo: Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio och Torneå.',
     kicker: 'Vart du ska åka',
     h1: 'Resmål',
-    lead: 'Tio ikoniska resmål i Lappland och grannstaden Kuusamo, var och en med sin egen karaktär och sitt eget nätverk av researrangörer.',
+    lead: 'Tio resmål i Lappland och grannstaden Kuusamo, vart och ett med sin egen karaktär och sina egna turer.',
     activitiesLabel: 'aktiviteter',
     explore: 'Utforska',
     gygTitle: 'Bokningsbara turer i hela Lappland',

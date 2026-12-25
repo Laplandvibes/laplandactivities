@@ -78,7 +78,7 @@ const d: LangData = {
       "name": "Inari",
       "tagline": "Saamelaismuseo Siida ja Inarijärvi",
       "description": "Yli 3 000 saaren Inarijärven rannalla sijaitseva Suomen saamelaisten kulttuuripääkaupunki. Täällä ovat Siida-museo ja koskematon erämaa.",
-      "access": "Lento Ivaloon (40 min ajomatka)",
+      "access": "Lento Ivaloon (45 min ajomatka)",
       "bestFor": "Kulttuurin tutkijat ja valokuvaajat",
       "why": "Inari on Saamelaiskäräjien kotipaikka ja paras paikka kohdata elävää saamelaiskulttuuria: aloita Siida-museosta ja jatka kesällä järviristeilylle Inarijärven pyhän Ukonsaaren ohi. Kylä on pieni ja erämaa sen ympärillä valtava; Pielpajärven erämaakirkolle kävellään vanhan mäntymetsän halki. Inari palkitsee kulkijan, joka tulee kulttuurin, valokuvauksen ja hiljaisuuden takia."
     },
@@ -102,7 +102,7 @@ const d: LangData = {
       "name": "Tornio, Haaparanta ja Kemi",
       "tagline": "Arktisia rajaseikkailuja",
       "description": "Suomen ja Ruotsin rajakaupunki ja portti ainutlaatuisiin arktisiin elämyksiin. Legendaarinen Sampo-jäänmurtajaristeily, LumiLinnan talvipuisto ja Euroopan suurin vapaana virtaava lohijoki.",
-      "access": "Lento Kemiin (15 min ajomatka)",
+      "access": "Lento Kemiin (10–25 min ajomatka)",
       "bestFor": "Ainutlaatuiset elämykset ja perhematkat",
       "why": "Tornio ja Haaparanta ovat yksi kaupunki kahdessa maassa: rajan ylittää kävellen keskellä kauppakatua, IKEA Haaparanta on heti ylityksen vieressä, ja golfkierros vaihtaa maata ja aikavyöhykettä neljästi. Kemistä, 25 minuutin päässä, löytyvät Sampo-jäänmurtajan risteilyt ja LumiLinnan talvipuisto. Tornionjoella, Euroopan suurimmalla vapaana virtaavalla lohijoella, Kukkolankosken lippousperinne elää yhä joka kesä."
     },

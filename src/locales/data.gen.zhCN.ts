@@ -78,7 +78,7 @@ const d: LangData = {
       "name": "Inari",
       "tagline": "萨米博物馆Siida与伊纳里湖",
       "description": "坐落在拥有逾 3,000 座岛屿的 Inari 湖畔，是芬兰萨米人的文化首府。这里有 Siida 博物馆和未受侵扰的原始自然。",
-      "access": "飞往 Ivalo（车程 40 分钟）",
+      "access": "飞往 Ivalo（车程 45 分钟）",
       "bestFor": "文化探索者与摄影师",
       "why": "伊纳里是芬兰萨米议会所在地，也是接触活生生萨米文化的最佳去处：先逛 Siida 博物馆，夏天再乘船游伊纳里湖，经过圣岛 Ukonsaari。村子很小，四周荒野辽阔；步行穿过古老松林即可抵达 Pielpajärvi 荒野教堂。它回报那些为文化、摄影与宁静而来的人。"
     },
@@ -102,7 +102,7 @@ const d: LangData = {
       "name": "Tornio、Haparanda 与 Kemi",
       "tagline": "边境上的北极探险",
       "description": "芬兰与瑞典之间的边境城市，是通往独特北极体验的门户。可乘坐传奇的桑普号破冰船巡航、参观 SnowCastle 冬季公园，并垂钓欧洲最大的自由流淌的鲑鱼河。",
-      "access": "飞往 Kemi（车程 15 分钟）",
+      "access": "飞往 Kemi（车程 10–25 分钟）",
       "bestFor": "独特体验与家庭欢乐",
       "why": "托尔尼奥和哈帕兰达是横跨两国的一座城：在购物街正中步行过境，IKEA 哈帕兰达就在口岸旁，一场高尔夫要换四次国家和时区。25 分钟外的凯米补上桑普号破冰船巡航和 SnowCastle 雪堡区的冬季雪上乐园。在欧洲最大的自由流淌鲑鱼河托尔尼奥河上，Kukkolankoski 急流的传统抄网捕鱼每年夏天仍在延续。"
     },

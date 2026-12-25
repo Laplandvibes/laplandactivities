@@ -78,7 +78,7 @@ const d: LangData = {
       "name": "Inari",
       "tagline": "Samisches Museum Siida und Inarisee",
       "description": "Am Ufer des Inarisees mit über 3.000 Inseln gelegen, ist Inari die kulturelle Hauptstadt der finnischen Sami. Hier finden Sie das Siida-Museum und unberührte Natur.",
-      "access": "Flug nach Ivalo (40 Min. mit dem Auto)",
+      "access": "Flug nach Ivalo (45 Min. mit dem Auto)",
       "bestFor": "Kulturentdecker und Fotografen",
       "why": "Inari ist Sitz des finnischen Sami-Parlaments und der beste Ort, lebendige Sami-Kultur zu erleben: erst das Siida-Museum, im Sommer dann eine Bootsfahrt über den Inarisee vorbei an der heiligen Insel Ukonsaari. Das Dorf ist klein, die Wildnis riesig; zur Wildniskirche von Pielpajärvi wandert man durch alten Kiefernwald. Ideal für Reisende, die wegen Kultur, Fotografie und Stille kommen."
     },
@@ -102,7 +102,7 @@ const d: LangData = {
       "name": "Tornio, Haparanda und Kemi",
       "tagline": "Arktische Abenteuer an der Grenze",
       "description": "Die Grenzstadt zwischen Finnland und Schweden, das Tor zu einzigartigen arktischen Erlebnissen. Mit der legendären Fahrt auf dem Eisbrecher Sampo, dem SnowCastle Winter Park und Europas größtem frei fließendem Lachsfluss.",
-      "access": "Flug nach Kemi (15 Min. mit dem Auto)",
+      "access": "Flug nach Kemi (10–25 Min. mit dem Auto)",
       "bestFor": "Einzigartige Erlebnisse und Familienspaß",
       "why": "Tornio und Haparanda sind eine Stadt in zwei Ländern: Man überquert die Grenze zu Fuß mitten auf der Einkaufsstraße, IKEA Haparanda liegt direkt am Übergang, und eine Golfrunde wechselt viermal Land und Zeitzone. Kemi, 25 Minuten entfernt, bietet die Eisbrecher-Sampo-Fahrt und den winterlichen Schneepark des SnowCastle-Areals. Am Tornionjoki, Europas größtem frei fließendem Lachsfluss, wird an den Kukkolankoski-Stromschnellen im Sommer noch traditionell mit dem Kescher gefischt."
     },

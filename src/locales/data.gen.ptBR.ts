@@ -78,7 +78,7 @@ const d: LangData = {
       "name": "Inari",
       "tagline": "Museu sámi Siida e lago Inari",
       "description": "Às margens do lago Inari, com mais de 3.000 ilhas, é a capital cultural do povo sámi finlandês. Abriga o museu Siida e uma natureza intocada.",
-      "access": "Voo para Ivalo (40 min de carro)",
+      "access": "Voo para Ivalo (45 min de carro)",
       "bestFor": "Exploradores culturais e fotógrafos",
       "why": "Inari é a sede do Parlamento Sámi da Finlândia e o melhor lugar para conhecer a cultura sámi viva: comece no museu Siida e, no verão, navegue pelo lago Inari passando pela ilha sagrada de Ukonsaari. O vilarejo é pequeno e a natureza ao redor, imensa; à igreja do ermo de Pielpajärvi se chega a pé por pinheirais antigos. Recompensa quem vem pela cultura, pela fotografia e pelo silêncio."
     },
@@ -102,7 +102,7 @@ const d: LangData = {
       "name": "Tornio, Haparanda e Kemi",
       "tagline": "Aventuras árticas na fronteira",
       "description": "A cidade fronteiriça entre Finlândia e Suécia, porta de entrada para experiências árticas únicas. Cruzeiro no lendário quebra-gelo Sampo, o SnowCastle Winter Park e o maior rio de salmão de fluxo livre da Europa.",
-      "access": "Voo para Kemi (15 min de carro)",
+      "access": "Voo para Kemi (10–25 min de carro)",
       "bestFor": "Experiências únicas e diversão em família",
       "why": "Tornio e Haparanda são uma cidade em dois países: atravessa-se a fronteira a pé no meio da rua comercial, a IKEA Haparanda fica junto à travessia e uma rodada de golfe muda de país e de fuso quatro vezes. Kemi, a 25 minutos, soma o cruzeiro do quebra-gelo Sampo e o parque de neve de inverno da área do SnowCastle. No Tornionjoki, o maior rio de salmão de curso livre da Europa, as corredeiras de Kukkolankoski mantêm viva a pesca tradicional com puçá todo verão."
     },
