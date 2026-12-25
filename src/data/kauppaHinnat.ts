@@ -1,161 +1,137 @@
-// GENEROITU: scripts/lue-kauppahinnat.mjs. Älä muokkaa käsin. Hinta järjestäjän omalta sivulta, näytetään 7 päivää lukupäivästä.
-export interface KauppaHinta { aikuinen: number; lapsi?: number; luettu: string; sivu: string }
+/**
+ * Aikuisen hinta GetYourGuiden tuotesivulla, johon kortin nappi vie. Avain on tuotenumero. Hinnat on katsottu selaimessa päivänä
+ * KATSOTTU, ja ne näkyvät kahdeksan päivää. Sen jälkeen hinta katoaa itsestään ja napissa lukee "Katso hinta ja varaa".
+ *
+ * - Tarjouksen ajalta tässä on normaali hinta, joten kortti ei lupaa halvempaa kuin varaussivu.
+ * - VAIHTELEE: tuotesivulla lukee "alkaen", koska hinta riippuu päivästä tai valinnasta. Niissä myös kortissa lukee "alkaen".
+ * - Puuttuva tuote on ilman hintaa, esimerkiksi ryhmän hinnalla myytävä retki.
+ */
+export const KATSOTTU = '2026-12-25';
+export const VOIMASSA_PV = 8;
 
-export const KAUPPAHINNAT: Record<string, KauppaHinta> = /*JSON*/{
-  "t1103626": {
-    "aikuinen": 105,
-    "luettu": "2026-12-25",
-    "sivu": "lammintupa.fi"
-  },
-  "t1106609": {
-    "aikuinen": 70,
-    "lapsi": 55,
-    "luettu": "2026-12-25",
-    "sivu": "lammintupa.fi"
-  },
-  "t1107156": {
-    "aikuinen": 170,
-    "lapsi": 115,
-    "luettu": "2026-12-25",
-    "sivu": "lammintupa.fi"
-  },
-  "t1107170": {
-    "aikuinen": 120,
-    "lapsi": 95,
-    "luettu": "2026-12-25",
-    "sivu": "lammintupa.fi"
-  },
-  "t1107191": {
-    "aikuinen": 40,
-    "luettu": "2026-12-25",
-    "sivu": "lammintupa.fi"
-  },
-  "t1107299": {
-    "aikuinen": 159,
-    "luettu": "2026-12-25",
-    "sivu": "lammintupa.fi"
-  },
-  "t1120706": {
-    "aikuinen": 135,
-    "luettu": "2026-12-25",
-    "sivu": "arcticgm.com"
-  },
-  "t1134130": {
-    "aikuinen": 85,
-    "luettu": "2026-12-25",
-    "sivu": "rukaadventures.fi"
-  },
-  "t195392": {
-    "aikuinen": 89,
-    "lapsi": 69,
-    "luettu": "2026-12-25",
-    "sivu": "wildaboutlapland.com"
-  },
-  "t300556": {
-    "aikuinen": 87,
-    "lapsi": 58,
-    "luettu": "2026-12-25",
-    "sivu": "snowmobilepark.com"
-  },
-  "t302863": {
-    "aikuinen": 35,
-    "lapsi": 17,
-    "luettu": "2026-12-25",
-    "sivu": "arcticsnowhotel.fi"
-  },
-  "t311913": {
-    "aikuinen": 89,
-    "luettu": "2026-12-25",
-    "sivu": "accesslapland.com"
-  },
-  "t349531": {
-    "aikuinen": 145,
-    "lapsi": 109,
-    "luettu": "2026-12-25",
-    "sivu": "wildaboutlapland.com"
-  },
-  "t404948": {
-    "aikuinen": 35,
-    "luettu": "2026-12-25",
-    "sivu": "snowmanworld.fi"
-  },
-  "t437502": {
-    "aikuinen": 189,
-    "lapsi": 141.75,
-    "luettu": "2026-12-25",
-    "sivu": "safartica.com"
-  },
-  "t462526": {
-    "aikuinen": 63,
-    "lapsi": 52,
-    "luettu": "2026-12-25",
-    "sivu": "bearhillhusky.com"
-  },
-  "t462648": {
-    "aikuinen": 164,
-    "lapsi": 99,
-    "luettu": "2026-12-25",
-    "sivu": "bearhillhusky.com"
-  },
-  "t468799": {
-    "aikuinen": 105,
-    "lapsi": 75,
-    "luettu": "2026-12-25",
-    "sivu": "beyondarctic.com"
-  },
-  "t486232": {
-    "aikuinen": 119,
-    "luettu": "2026-12-25",
-    "sivu": "nordicadventures.fi"
-  },
-  "t495459": {
-    "aikuinen": 95,
-    "luettu": "2026-12-25",
-    "sivu": "icekarting.fi"
-  },
-  "t509765": {
-    "aikuinen": 255,
-    "luettu": "2026-12-25",
-    "sivu": "wildaboutlapland.com"
-  },
-  "t654057": {
-    "aikuinen": 145,
-    "lapsi": 125,
-    "luettu": "2026-12-25",
-    "sivu": "keowilderness.com"
-  },
-  "t672280": {
-    "aikuinen": 119,
-    "lapsi": 89.25,
-    "luettu": "2026-12-25",
-    "sivu": "safartica.com"
-  },
-  "t673126": {
-    "aikuinen": 149,
-    "lapsi": 79,
-    "luettu": "2026-12-25",
-    "sivu": "kairankutsu.fi"
-  },
-  "t790865": {
-    "aikuinen": 179,
-    "lapsi": 89,
-    "luettu": "2026-12-25",
-    "sivu": "laplandwelcome.fi"
-  },
-  "t833435": {
-    "aikuinen": 22,
-    "luettu": "2026-12-25",
-    "sivu": "arktikum.fi"
-  },
-  "t96006": {
-    "aikuinen": 259,
-    "luettu": "2026-12-25",
-    "sivu": "safartica.com"
-  },
-  "t97047": {
-    "aikuinen": 89,
-    "lapsi": 66.75,
-    "luettu": "2026-12-25",
-    "sivu": "safartica.com"
-  }
-}/*JSON*/;
+export const KAUPPAHINNAT: Readonly<Record<string, number>> = {
+  '54455': 99,
+  '96006': 259,
+  '97047': 89,
+  '97059': 178,
+  '97086': 132,
+  '183797': 105,
+  '192594': 130,
+  '195392': 89,
+  '239642': 142,
+  '300556': 87,
+  '301148': 188,
+  '301248': 139,
+  '302863': 37,
+  '311913': 89,
+  '320613': 198,
+  '330931': 259,
+  '331216': 219,
+  '349531': 145,
+  '388479': 150,
+  '404447': 199,
+  '404689': 126,
+  '404705': 209,
+  '404948': 37,
+  '407158': 159,
+  '434430': 150,
+  '437502': 189,
+  '439000': 190,
+  '453311': 121,
+  '454802': 149,
+  '462526': 63,
+  '462648': 164,
+  '462678': 145,
+  '468799': 105,
+  '476219': 209,
+  '478499': 126,
+  '486232': 119,
+  '492901': 139,
+  '495118': 89,
+  '495459': 115,
+  '503967': 169,
+  '504004': 428,
+  '509765': 255,
+  '510769': 368,
+  '514130': 133,
+  '515201': 141,
+  '516799': 149,
+  '521039': 114,
+  '527869': 103,
+  '539112': 109,
+  '540471': 80,
+  '593867': 199,
+  '600186': 109,
+  '606672': 130,
+  '654057': 155,
+  '672280': 119,
+  '672688': 399,
+  '673126': 140,
+  '675809': 359,
+  '693623': 199,
+  '699161': 119,
+  '727384': 307,
+  '727868': 461,
+  '762238': 174,
+  '786889': 99,
+  '790865': 199,
+  '800450': 75,
+  '805244': 189,
+  '820274': 219,
+  '823102': 75,
+  '826892': 139,
+  '828814': 200,
+  '830206': 110,
+  '833435': 22,
+  '833481': 13,
+  '834694': 119,
+  '853272': 249,
+  '863793': 159,
+  '865688': 155,
+  '896901': 155,
+  '901372': 195,
+  '908250': 125,
+  '986260': 149,
+  '997691': 279,
+  '1073428': 99,
+  '1074394': 397,
+  '1100044': 165,
+  '1101825': 129,
+  '1103626': 116,
+  '1106609': 77,
+  '1107156': 187,
+  '1107170': 132,
+  '1107191': 44,
+  '1107299': 175,
+  '1120706': 159,
+  '1134130': 89,
+  '1139451': 142,
+  '1158887': 780,
+  '1163689': 142,
+  '1167518': 95,
+  '1167711': 130,
+  '1187391': 93,
+  '1200620': 254,
+  '1205230': 78,
+  '1205565': 59,
+  '1220978': 135,
+  '1231030': 129,
+  '1272707': 280,
+  '1289642': 182,
+  '1303463': 239,
+  '1385664': 1890,
+  '1391700': 289,
+  '1391922': 219,
+};
+
+export const VAIHTELEE: ReadonlySet<string> = new Set([
+  '54455', '192594', '195392', '239642', '302863', '331216', '349531', '404689', '404705', '404948', '407158', '437502',
+  '439000', '453311', '454802', '462648', '462678', '468799', '478499', '492901', '495118', '504004', '527869', '606672',
+  '672688', '699161', '727384', '727868', '790865', '800450', '820274', '828814', '863793', '896901', '901372', '908250',
+  '1120706', '1231030',
+]);
+
+export const hinnatVoimassa = (nyt: number): boolean => {
+  const ika = (nyt - Date.parse(`${KATSOTTU}T00:00:00Z`)) / 86_400_000;
+  return ika >= -1 && ika < VOIMASSA_PV;
+};

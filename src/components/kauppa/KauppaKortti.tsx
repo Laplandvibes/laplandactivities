@@ -14,8 +14,8 @@ import { sido } from '../osat/apu';
 import { kestoTeksti, kestotTeksti } from './apu';
 
 /**
- * Yksi kumppanin retki. Koko kortti on linkki juuri tähän retkeen, ei koskaan listaan. Hinta näkyy vain, kun se on luettu
- * viimeisten seitsemän päivän aikana, ja lasten hinta omana tietonaan. Järjestäjä on kortissa, kun se on tiedossa.
+ * Yksi kumppanin retki. Koko kortti on linkki juuri tähän retkeen, ei koskaan listaan. Hinta on aikuisen hinta sillä sivulla,
+ * jolle nappi vie, ja se näkyy vain, kun se on katsottu viimeisten kahdeksan päivän aikana (data/kauppaHinnat.ts).
  * Kun sama retki on eri mittaisina, jokainen kesto on linkki omaan varaukseensa ja kortin nappi vie halvimpaan.
  */
 export default function KauppaKortti({ retki, t, sid, laji, iso }: {
@@ -35,13 +35,10 @@ export default function KauppaKortti({ retki, t, sid, laji, iso }: {
   const paikka = retki.missa ?? t.paikka[retki.paikat[0]];
   const nimet = retki.kestot && kestotTeksti(retki.kestot.map((k) => k.min), locale);
   const kestot = retki.kestot?.map((k, i) => ({ id: k.id, kesto: nimet![i], hinta: retkenHinta(k.id) }));
-  const paa = kestot?.find((k) => hinta && k.hinta?.aikuinen === hinta.aikuinen) ?? kestot?.[0];
+  const paa = kestot?.find((k) => hinta && k.hinta?.euroa === hinta.euroa) ?? kestot?.[0];
   const varaa = (kesto?: string) => t.varaaNimi.replace('{nimi}', kesto ? `${retki.nimi}, ${kesto}` : retki.nimi);
   const tiedot: RetkiTieto[] = [];
-  if (!kestot) {
-    if (retki.kesto) tiedot.push({ ikoni: 'kello', arvo: kestoTeksti(retki.kesto, locale) });
-    if (hinta?.lapsi) tiedot.push({ ikoni: 'ika', nimi: t.lapset, arvo: euro(hinta.lapsi) });
-  }
+  if (!kestot && retki.kesto) tiedot.push({ ikoni: 'kello', arvo: kestoTeksti(retki.kesto, locale) });
   return (
     <Retkikortti
       data-kauppa={retki.id}
@@ -56,15 +53,15 @@ export default function KauppaKortti({ retki, t, sid, laji, iso }: {
         <>
           <div className="kp-mitat" role="group" aria-label={t.valitseKesto}>
             {kestot.map((k) => (
-              <AffiliateCTA key={k.id} partner="activities" sid={`${sid}_t${k.id}`} destination={`-t${k.id}`} aria-label={k.hinta ? `${varaa(k.kesto)}, ${euro(k.hinta.aikuinen)}` : varaa(k.kesto)}>
-                <b>{k.kesto}</b>{k.hinta && <span>{euro(k.hinta.aikuinen)}</span>}
+              <AffiliateCTA key={k.id} partner="activities" sid={`${sid}_t${k.id}`} destination={`-t${k.id}`} aria-label={k.hinta ? `${varaa(k.kesto)}, ${euro(k.hinta.euroa)}` : varaa(k.kesto)}>
+                <b>{k.kesto}</b>{k.hinta && <span>{euro(k.hinta.euroa)}</span>}
               </AffiliateCTA>
             ))}
           </div>
-          <p>{hinta?.lapsi ? `${t.lapsetAlkaen.replace('{x}', euro(hinta.lapsi))} ${t.kumppanilinkki}` : t.kumppanilinkki}</p>
+          <p>{t.kumppanilinkki}</p>
         </>
       ) : t.kumppanilinkki}
-      hinta={hinta && { ennen: t.alkaen, arvo: euro(hinta.aikuinen), jalkeen: t.henkilo }}
+      hinta={hinta && { ennen: hinta.alkaen ? t.alkaen : undefined, arvo: euro(hinta.euroa), jalkeen: t.henkilo }}
       nappi={
         <AffiliateCTA partner="activities" sid={`${sid}_t${paa?.id ?? retki.id}`} destination={`-t${paa?.id ?? retki.id}`} className="rk-nappi" aria-label={varaa(paa?.kesto)}>
           {hinta ? t.varaa : t.katsoHinta}

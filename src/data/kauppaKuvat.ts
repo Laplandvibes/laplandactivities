@@ -113,7 +113,6 @@ export const KAUPPA_KUVAT: Record<string, string> = {
   '830206': '/images/retket/korouoma-portaat.webp',
   '439000': '/images/retket/riisitunturi-aamurusko.webp',
   '786889': '/images/activities/wildlife/polar-bears.webp',
-  '751631': '/images/retket/tulenteko-lumessa.webp',
   '515201': '/images/activities/winter/fatbike-snow.webp',
   '388479': '/images/activities/summer/kayak-inari.webp',
   '1231030': '/images/retket/vesiputous-kesalla.webp',

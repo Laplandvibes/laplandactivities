@@ -26,7 +26,7 @@ export default function TanaanOsa({ t, haettu }: { t: KauppaCopy; haettu: string
   const locale = useHtmlLang();
   const to = useLocalePath();
   const { tieto, tila, nyt } = useTanaan(OSOITE);
-  const kortti = (id: string): TanaanKortti | null => {
+  const kortti = (id: string, pv: string, hinta: boolean): TanaanKortti | null => {
     const r = KAUPPA_RETKET.find((x) => x.id === id || x.kestot?.some((k) => k.id === id));
     if (!r) return null;
     const kuva = KAUPPA_KUVAT[TOINEN_KUVA[id] ?? id];
@@ -35,7 +35,7 @@ export default function TanaanOsa({ t, haettu }: { t: KauppaCopy; haettu: string
       nimi: tavuta(sido(r.nimi), lang), kuka: r.kuka ? `${paikka}, ${r.kuka}` : paikka,
       kuva: { src: kuva, ...respImg(kuva, 'card'), sizes: '(min-width: 1024px) 440px, (min-width: 768px) 33vw, 330px', alt: '', style: { objectPosition: focalFor(kuva) } },
       kuvanPaalla: <PhotoCredit src={kuva} />,
-      nappi: <AffiliateCTA partner="activities" sid={`shop_today_t${id}`} destination={`-t${id}`} className="rk-nappi" aria-label={t.varaaNimi.replace('{nimi}', r.nimi)}>{t.varaa}</AffiliateCTA>,
+      nappi: <AffiliateCTA partner="activities" sid={`shop_today_t${id}`} destination={`-t${id}`} query={{ date_from: pv, date_to: pv }} className="rk-nappi" aria-label={t.varaaNimi.replace('{nimi}', r.nimi)}>{hinta ? t.varaa : t.katsoHinta}</AffiliateCTA>,
       merkinta: t.kumppanilinkki,
     };
   };

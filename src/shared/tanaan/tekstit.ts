@@ -14,8 +14,6 @@ export interface TanaanTekstit {
   halvin: string;
   kaikenikaisille: string;
   ikaraja: string;
-  /** Ikä ja lasten hinta samalla rivillä. */
-  ikaJaLapset: string;
   tyyni: string; eiTuulta: string; selkea: string; pakkanen: string; tuuli: string; tuuliMetsa: string; sade: string; revontulet: string;
   pakkasta: { yksi: string; monta: string }; lamminta: { yksi: string; monta: string }; nolla: string;
   taivas: { selkea: string; puoli: string; pilvi: string };
@@ -30,7 +28,7 @@ export interface TanaanTekstit {
   eiMitaan: string; virhe: string; listaan: string;
   luettu: string;
   naotsikko: string; saannot: readonly string[];
-  henkilo: string;
+  henkilo: string; /** Kun hinta ei ole varmasti sama varaussivulla. */ hintaVaraussivulla: string;
   /** Napin tekstit sovelluksessa: {nimi} on retken nimi. */
   varaa: string; varaaNimi: string; kumppanilinkki: string;
   nosto: string; nostoTanaan: { yksi: string; monta: string }; nostoHuomenna: { yksi: string; monta: string };
@@ -55,7 +53,6 @@ export const TANAAN_FI: TanaanTekstit = {
   halvin: 'Halvin vapaa retki',
   kaikenikaisille: 'Sopii kaikenikäisille',
   ikaraja: 'Ikäraja {n} vuotta',
-  ikaJaLapset: '{ika}, lapset {x}',
   tyyni: 'Tyyntä ja {x}', eiTuulta: 'Ei kovaa tuulta, {x}', selkea: 'Selkeää ja {x}', pakkanen: 'Kova pakkanen, {x}', tuuli: 'Tuulta {n} m/s ja {x}', tuuliMetsa: 'Tuulta {n} m/s, reitti on metsän suojassa',
   sade: 'Lunta tai vettä luvassa, {x}', revontulet: 'Revontulien mahdollisuus {n} %',
   pakkasta: { yksi: '{n} aste pakkasta', monta: '{n} astetta pakkasta' }, lamminta: { yksi: '{n} aste lämmintä', monta: '{n} astetta lämmintä' }, nolla: 'nolla astetta',
@@ -68,16 +65,16 @@ export const TANAAN_FI: TanaanTekstit = {
   lahtoKeskustasta: 'lähtö {x}', matkaPaikasta: 'noin {matka} {x}', matkaSinusta: 'noin {matka} sinusta',
   tarjollaTanaan: 'Vapaita lähtöjä tänään {n}.', tarjollaHuomenna: 'Tänään ei ole enää vapaita lähtöjä, huomenna niitä on {n}.', tarjollaMyohemmin: 'Tänään ja huomenna ei ole vapaita lähtöjä. Tässä ovat seuraavat.',
   eiMitaan: 'Täältä ei löytynyt vapaita lähtöjä viikon sisällä.', virhe: 'Vapaita lähtöjä ei saatu juuri nyt luettua.', listaan: 'Katso kaikki retket',
-  luettu: 'Vapaat paikat on luettu järjestäjien kalentereista {x}. Sää on Ilmatieteen laitoksen ennuste.',
+  luettu: 'Vapaat paikat on luettu järjestäjien kalentereista {x}. Varaat GetYourGuidessa ja näet siellä lopullisen hinnan ja vapaat ajat ennen maksua. Sää on Ilmatieteen laitoksen ennuste.',
   naotsikko: 'Näin valitsemme',
   saannot: [
     'Mukana ovat retket, joiden kalenterista vapaat paikat voi lukea. Luku on enintään 15 minuuttia vanha, ja lähtöön on vähintään puolitoista tuntia.',
-    'Edullisin on halvin aikuisen hinta.',
+    'Hinta näkyy, kun se on sama järjestäjän kalenterissa ja varaussivulla. Edullisin on halvin näistä.',
     'Lasten kanssa sopii retki, jonka ikäraja on enintään 6 vuotta, kesto enintään 3 tuntia ja lähtö päivällä.',
     'Säähän sopivin valitaan retken ajan ennusteesta. Tuulessa ja pakkasessa etusijalla ovat lyhyet retket metsässä, ja revontuliretki on mukana vain, kun mahdollisuus on vähintään 25 prosenttia.',
     'Paikkaa tässä osassa ei voi ostaa.',
   ],
-  henkilo: '/ henkilö',
+  henkilo: '/ henkilö', hintaVaraussivulla: 'Hinta näkyy varaussivulla.',
   varaa: 'Varaa', varaaNimi: 'Varaa GetYourGuidessa, {nimi}', kumppanilinkki: 'Kumppanilinkki',
   nosto: 'Kolme vapaata retkeä säähän, hintaan ja lapsille',
   nostoTanaan: { yksi: 'Tänään {paikka} {n}\u00A0vapaa lähtö, hinta\u00A0{x}', monta: 'Tänään {paikka} {n}\u00A0vapaata lähtöä alkaen\u00A0{x}' },

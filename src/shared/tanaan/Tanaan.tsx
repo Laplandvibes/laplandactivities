@@ -12,8 +12,7 @@ export interface TanaanKortti { nimi: string; kuka: string; kuva: ImgHTMLAttribu
 function syyLause(e: Ehdotus, t: TanaanTekstit, locale: string): string {
   if (e.syy === 'edullisin') return t.halvin;
   if (e.syy === 'lapset') {
-    const ika = e.retki.ika ? t.ikaraja.replace('{n}', String(e.retki.ika)) : t.kaikenikaisille;
-    return e.lahto.lapsi === null ? ika : t.ikaJaLapset.replace('{ika}', ika).replace('{x}', euroa(e.lahto.lapsi, locale));
+    return e.retki.ika ? t.ikaraja.replace('{n}', String(e.retki.ika)) : t.kaikenikaisille;
   }
   const s = e.saaSyy;
   if (!s) return '';
@@ -30,7 +29,8 @@ function syyLause(e: Ehdotus, t: TanaanTekstit, locale: string): string {
 export default function Tanaan({ tieto, tila, nyt, t, locale, paikka: aloitus, kortti, lista, kysymys, jatko, paikkanapit = true }: {
   tieto: TanaanVastaus | null; tila: 'haetaan' | 'valmis' | 'virhe'; nyt: number; t: TanaanTekstit; locale: string;
   paikka: TanaanPaikka;
-  kortti: (id: string) => TanaanKortti | null;
+  /** `pv` on lähdön päivä (2026-12-28) varauslinkkiin, ja `hinta` kertoo, näkyykö kortissa hinta. */
+  kortti: (id: string, pv: string, hinta: boolean) => TanaanKortti | null;
   /** Linkki koko listaan, kun vapaita lähtöjä ei ole. */
   lista: (p: TanaanPaikka) => ReactNode;
   kysymys?: ReactNode;
@@ -93,7 +93,7 @@ export default function Tanaan({ tieto, tila, nyt, t, locale, paikka: aloitus, k
       {tulos.ehdotukset.length > 0 ? (
         <ul className="tn-kortit" data-maara={tulos.ehdotukset.length}>
           {tulos.ehdotukset.map((e) => {
-            const k = kortti(e.retki.id);
+            const k = kortti(e.retki.id, e.lahto.pv, e.hinta !== null);
             if (!k) return null;
             const syy = syyLause(e, t, locale);
             const tiedot: RetkiTieto[] = [
@@ -107,8 +107,8 @@ export default function Tanaan({ tieto, tila, nyt, t, locale, paikka: aloitus, k
                   className="rk--koko lv-vaalea"
                   kuva={k.kuva} kuvanPaalla={k.kuvanPaalla}
                   laji={t.syy[e.syy]} nimi={k.nimi} kuka={k.kuka} tiedot={tiedot}
-                  lisa={<>{syy && <p className="tn-syy"><b>{syy}</b></p>}<p className="tn-syy">{t.kestoJaMatka.replace('{x}', kesto(e.retki.kesto, locale)).replace('{matka}', matka(e))}</p>{k.merkinta && <p className="tn-merkinta">{k.merkinta}</p>}</>}
-                  hinta={{ arvo: euroa(e.lahto.aikuinen, locale), jalkeen: t.henkilo }}
+                  lisa={<>{syy && <p className="tn-syy"><b>{syy}</b></p>}<p className="tn-syy">{t.kestoJaMatka.replace('{x}', kesto(e.retki.kesto, locale)).replace('{matka}', matka(e))}</p>{(k.merkinta || e.hinta === null) && <p className="tn-merkinta">{[e.hinta === null && t.hintaVaraussivulla, k.merkinta].filter(Boolean).join(' ')}</p>}</>}
+                  hinta={e.hinta === null ? null : { arvo: euroa(e.hinta, locale), jalkeen: t.henkilo }}
                   nappi={k.nappi}
                 />
               </li>

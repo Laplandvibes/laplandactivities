@@ -20,7 +20,7 @@ export interface KauppaCopy {
   /** Kun tarkkoja osumia ei ole. */
   lahin: string; luovuttu: Record<Luovuttu, string>; ja: string;
   hintarajasta: string;
-  lapset: string; lapsetAlkaen: string; aikuinen: string; alkaen: string; henkilo: string; valitseKesto: string;
+  alkaen: string; henkilo: string; valitseKesto: string;
   varaa: string; katsoHinta: string; varaaNimi: string; kumppanilinkki: string;
   omatOtsikko: string; omatJohdanto: string; muutOtsikko: string;
   lisaa: string; kaikki: string;
@@ -46,11 +46,11 @@ const fi: KauppaCopy = {
   lahin: 'Näillä valinnoilla ei löytynyt retkeä. Tässä ovat lähimmät, kun {x} jätetään pois.',
   luovuttu: { max: 'hintaraja', time: 'kesto', month: 'kuukausi', place: 'paikka', kind: 'laji' }, ja: 'ja',
   hintarajasta: 'Mukana ovat vain retket, joiden hinnan olemme lukeneet.',
-  lapset: 'Lapset', lapsetAlkaen: 'Lapset alkaen {x}.', aikuinen: 'Aikuiset', alkaen: 'alkaen', henkilo: '/ henkilö', valitseKesto: 'Valitse kesto',
+  alkaen: 'alkaen', henkilo: '/ henkilö', valitseKesto: 'Valitse kesto',
   varaa: 'Varaa', katsoHinta: 'Katso hinta ja\u00A0varaa', varaaNimi: 'Varaa GetYourGuidessa, {nimi}', kumppanilinkki: 'Kumppanilinkki',
   omatOtsikko: 'Suoraan paikallisilta yrityksiltä', omatJohdanto: 'Varaat retken järjestävältä yritykseltä. LaplandVibes on tarkistanut jokaisen retken.', muutOtsikko: 'Kumppanien retket',
   lisaa: 'Näytä lisää retkiä', kaikki: 'Näytä kaikki {n} retkeä',
-  alaviite: 'Hinnat on luettu {pvm} järjestäjien omilta sivuilta. Varaat retken GetYourGuidessa, jossa näet lopullisen hinnan ja vapaat ajat. Kuva näyttää retken lajin, ei aina samaa retkeä.',
+  alaviite: 'Hinnat on katsottu GetYourGuidesta {pvm}, eikä niissä ole mukana tarjouksia. Varaat retken siellä ja näet lopullisen hinnan ja vapaat ajat ennen maksua. Kuva näyttää retken lajin, ei aina samaa retkeä.',
   laji: {
     husky: 'Husky', reindeer: 'Porot', snowmobile: 'Moottorikelkka', aurora: 'Revontulet', snowshoe: 'Lumikengät', skiing: 'Hiihto', fishing: 'Kalastus',
     sauna: 'Sauna', food: 'Ruoka', culture: 'Kulttuuri', ice: 'Jää ja lumi', nature: 'Luonto',

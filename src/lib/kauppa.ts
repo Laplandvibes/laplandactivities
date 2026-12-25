@@ -197,10 +197,3 @@ export const KATEGORIAN_RETKET: Record<string, Partial<Valinnat>> = {
   adventure: { kind: 'snowmobile' }, animals: { kind: 'husky' }, 'northern-lights': { kind: 'aurora' }, 'winter-sports': { kind: 'snowshoe' }, wellness: { kind: 'sauna' },
   culture: { kind: 'culture' }, summer: { month: 7 }, food: { kind: 'food' }, fishing: { kind: 'fishing' },
 };
-
-/** Hinta näkyy vain näin monta päivää lukupäivästä. */
-export const HINTA_TUORE_PV = 7;
-export const hintaTuore = (luettu: string, nyt: number): boolean => {
-  const ika = (nyt - Date.parse(`${luettu}T00:00:00Z`)) / 86_400_000;
-  return ika >= -1 && ika <= HINTA_TUORE_PV;
-};

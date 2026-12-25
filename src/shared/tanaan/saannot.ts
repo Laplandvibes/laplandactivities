@@ -7,15 +7,16 @@
  *    on vähintään 90 minuuttia. Vanhaa lukua ei näytetä vapaana.
  * 2. Lähtöpaikka on enintään 60 kilometrin päässä kävijästä tai valitusta paikkakunnasta.
  * 3. Ensin tämän päivän lähdöt, sitten huomisen ja sen jälkeen lähin päivä viikon sisällä. Kortissa lukee aina, mistä päivästä on kyse.
- * 4. Edullisin on aikuisen halvin hinta. Tasatilanteessa aikaisempi lähtö.
- * 5. Lasten kanssa kelpaa retki, jonka ikäraja on enintään 6 vuotta, kesto enintään 3 tuntia ja lähtö kello 8–17. Niistä halvin
- *    kahdelle aikuiselle ja yhdelle lapselle.
+ * 4. Edullisin on aikuisen halvin hinta niistä, joiden hinta on sama myös varaussivulla (gygHinnat.ts). Tasatilanteessa aikaisempi lähtö.
+ * 5. Lasten kanssa kelpaa retki, jonka ikäraja on enintään 6 vuotta, kesto enintään 3 tuntia ja lähtö kello 8–17. Niistä halvin, ja
+ *    retket, joiden hintaa ei näytetä, viimeisenä.
  * 6. Sopii tähän säähän saa eniten pisteitä retken ajan sääennusteesta (saapisteet), joten se etsitään enintään kahden vuorokauden
  *    päästä. Revontuliretki kelpaa vain, kun revontulien mahdollisuus on retken aikana vähintään 25 %.
  * 7. Sama retki on vain yhdessä kortissa, myös eri mittaisena. Ensin valitaan edullisin, sitten lasten retki ja viimeisenä säähän
  *    sopiva.
  * 8. Jos jollekin syylle ei löydy retkeä, sen paikalla on seuraava vapaa lähtö (syy Lähtee ensin).
  */
+import { naytettavaHinta } from './gygHinnat.ts';
 import { TANAAN_PAIKAT, TANAAN_RETKET, type Lahto, type SaaTunti, type TanaanPaikka, type TanaanRetki, type TanaanVastaus } from './retket.ts';
 
 export const RAJAT = {
@@ -37,6 +38,8 @@ export interface Ehdotus {
   syy: Syy;
   retki: TanaanRetki;
   lahto: Lahto;
+  /** Aikuisen hinta, kun se on sama järjestäjällä ja varaussivulla. null = "Hinta näkyy varaussivulla". */
+  hinta: number | null;
   /** Kilometriä kävijästä tai valitun paikan keskustasta, kokonaisina ja arviona tietä pitkin. */
   km: number;
   /** 0 = tänään, 1 = huomenna. */
@@ -111,16 +114,13 @@ export function saapisteet(r: TanaanRetki, tunnit: readonly SaaTunti[], revontul
   return { pisteet: Math.max(0, Math.min(100, Math.round(p))), syy: { laji, temp, wind } };
 }
 
-/** Kahden aikuisen ja yhden lapsen hinta. Ilman lapsen hintaluokkaa lapsi maksaa saman kuin aikuinen. */
-export const perheHinta = (l: Lahto): number => 2 * l.aikuinen + (l.lapsi ?? l.aikuinen);
-
 export interface Tulos {
   /** Kolme ehdotusta järjestyksessä Edullisin, Sopii tähän säähän, Lasten kanssa. Vähemmän, jos vapaita retkiä on vähemmän. */
   ehdotukset: Ehdotus[];
   /** Vapaita lähtöjä säteen sisällä tänään ja huomenna. */
   tanaan: number;
   huomenna: number;
-  /** Aikuisen halvin hinta tältä päivältä. Kun tänään ei ole vapaata, huomiselta. */
+  /** Aikuisen halvin näytettävä hinta tältä päivältä. Kun tänään ei ole vapaata, huomiselta. null = yhtään hintaa ei näytetä. */
   halvin: number | null;
 }
 
@@ -136,7 +136,7 @@ export function valitse(v: TanaanVastaus | null, kavija: Paikka, nyt: number): T
     if (alku - nyt < RAJAT.ehtiiMin * 60_000) return [];
     const km = matkaKm(kavija, retki);
     if (km > RAJAT.sadeKm) return [];
-    return [{ lahto, retki, km, alku, paivia, saa: saapisteet(retki, v.saa[retki.paikka] ?? [], v.revontulet[retki.paikka] ?? [], alku) }];
+    return [{ lahto, retki, hinta: naytettavaHinta(lahto, nyt), km, alku, paivia, saa: saapisteet(retki, v.saa[retki.paikka] ?? [], v.revontulet[retki.paikka] ?? [], alku) }];
   });
   type E = (typeof ehdokkaat)[number];
   const kaytetty = new Set<string>();
@@ -148,24 +148,25 @@ export function valitse(v: TanaanVastaus | null, kavija: Paikka, nyt: number): T
     kaytetty.add(sama(l[0].retki));
     return l[0];
   };
-  const edullisin = paras(() => true, (a, b) => a.lahto.aikuinen - b.lahto.aikuinen);
+  const halvempi = (a: E, b: E) => (a.hinta === b.hinta ? 0 : (a.hinta ?? Infinity) - (b.hinta ?? Infinity));
+  const edullisin = paras((e) => e.hinta !== null, halvempi);
   const lapset = paras(
     (e) => e.retki.ika !== null && e.retki.ika <= RAJAT.lastenIka && e.retki.kesto <= RAJAT.lastenKesto && e.lahto.klo >= RAJAT.lastenAika[0] && e.lahto.klo <= RAJAT.lastenAika[1] && (e.lahto.paikkoja ?? 3) >= 3,
-    (a, b) => perheHinta(a.lahto) - perheHinta(b.lahto),
+    halvempi,
   );
   const saa = paras((e) => e.saa.pisteet > 0 && e.saa.syy !== null, (a, b) => b.saa.pisteet - a.saa.pisteet);
   const ensin = () => paras(() => true, () => 0);
   const kortti = (syy: Syy, e: E | null): Ehdotus[] => {
     const x = e ?? ensin();
-    return x ? [{ syy: e ? syy : 'ensin', retki: x.retki, lahto: x.lahto, km: x.km, paivia: x.paivia, saaSyy: e && syy === 'saa' ? x.saa.syy : null }] : [];
+    return x ? [{ syy: e ? syy : 'ensin', retki: x.retki, lahto: x.lahto, hinta: x.hinta, km: x.km, paivia: x.paivia, saaSyy: e && syy === 'saa' ? x.saa.syy : null }] : [];
   };
   const tanaan = ehdokkaat.filter((e) => e.paivia === 0);
   const huomenna = ehdokkaat.filter((e) => e.paivia === 1);
-  const lahin = tanaan.length > 0 ? tanaan : huomenna;
+  const hinnat = (tanaan.length > 0 ? tanaan : huomenna).flatMap((e) => e.hinta ?? []);
   return {
     ehdotukset: [...kortti('edullisin', edullisin), ...kortti('saa', saa), ...kortti('lapset', lapset)],
     tanaan: tanaan.length,
     huomenna: huomenna.length,
-    halvin: lahin.length > 0 ? Math.min(...lahin.map((e) => e.lahto.aikuinen)) : null,
+    halvin: hinnat.length > 0 ? Math.min(...hinnat) : null,
   };
 }

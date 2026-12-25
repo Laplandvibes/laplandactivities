@@ -6,8 +6,9 @@ import assert from 'node:assert/strict';
 
 const juuri = (p) => new URL(`../src/shared/tanaan/${p}`, import.meta.url).href;
 const { TANAAN_PAIKAT, TANAAN_RETKET } = await import(juuri('retket.ts'));
-const { RAJAT, hetki, lahinPaikka, matkaKm, paivatAlkaen, perheHinta, saapisteet, suomenPaiva, valitse } = await import(juuri('saannot.ts'));
+const { RAJAT, hetki, lahinPaikka, matkaKm, paivatAlkaen, saapisteet, suomenPaiva, valitse } = await import(juuri('saannot.ts'));
 const { lahdotKalenterista, lueTanaan } = await import(juuri('lue.ts'));
+const { GYG_AIKUINEN, GYG_TARKISTETTU } = await import(juuri('gygHinnat.ts'));
 const { KAUPPA_RETKET } = await import(new URL('../src/data/kauppa.ts', import.meta.url).href);
 
 const NYT = Date.parse('2026-12-28T06:00:00Z'); // maanantai klo 8.00 Suomen aikaa
@@ -58,6 +59,20 @@ test('vain vapaat lähdöt, joihin ehtii', () => {
   assert.deepEqual(syyt(valitse(vastaus([L('195392', T, '09:30', 89)]), ROI, NYT)).map((s) => s.split(':')[1]), ['195392']);
 });
 
+test('hinta näkyy vain, kun se on sama järjestäjällä ja varaussivulla, eikä muu retki ole edullisin', () => {
+  // Jääkarting on kalenterissa halvempi kuin varaussivulla: retki on mukana, mutta ilman hintaa.
+  assert.ok(GYG_AIKUINEN['495459'] > 95);
+  const levi = { lat: 67.8, lng: 24.8 };
+  const t = valitse(vastaus([L('495459', T, '12:00', 95)]), levi, NYT);
+  assert.deepEqual([syyt(t)[0], t.ehdotukset[0].hinta, t.halvin], ['saa:495459:0', null, null]);
+  const r = valitse(vastaus([L('195392', T, '14:00', GYG_AIKUINEN['195392']), L('437502', T, '11:00', 20)]), ROI, NYT);
+  assert.deepEqual([syyt(r)[0], r.ehdotukset[0].hinta, r.halvin], ['edullisin:195392:0', GYG_AIKUINEN['195392'], GYG_AIKUINEN['195392']]);
+  // Yli kahdeksan päivää vanha tarkistus ei kelpaa.
+  const nyt = Date.parse(`${GYG_TARKISTETTU}T06:00:00Z`) + 9 * 86_400_000; const pv = suomenPaiva(new Date(nyt));
+  const v = { ...vastaus([L('195392', pv, '14:00', GYG_AIKUINEN['195392'])], { saa: {} }), luettu: new Date(nyt - 60_000).toISOString() };
+  assert.deepEqual(valitse(v, ROI, nyt).ehdotukset.map((e) => e.hinta), [null]);
+});
+
 test('yli 15 minuuttia vanhaa lukua ei näytetä vapaana', () => {
   const v = vastaus(PERUS);
   assert.equal(valitse({ ...v, luettu: new Date(NYT - (RAJAT.luettuMin + 1) * 60_000).toISOString() }, ROI, NYT).ehdotukset.length, 0);
@@ -83,12 +98,11 @@ test('lapsille vain tiedetty ikäraja, lyhyt retki ja päivälähtö', () => {
   assert.equal(lapset([L('654057', T, '11:30', 145, { lapsi: 95 })]), '654057');
   assert.equal(lapset([L('654057', T, '17:30', 145)]), null, 'liian myöhään');
   assert.equal(lapset([L('654057', T, '11:30', 145, { paikkoja: 2 })]), null, 'perheelle ei ole tilaa');
-  assert.equal(perheHinta(L('1', T, '10:00', 100, { lapsi: 50 })), 250);
 });
 
 test('puuttuvan syyn paikalla on seuraava vapaa lähtö', () => {
   const t = valitse(vastaus([L('509765', T, '10:00', 255), L('349531', T, '10:30', 145), L('486232', T, '12:30', 115)], { saa: {} }), ROI, NYT);
-  assert.deepEqual(syyt(t), ['edullisin:486232:0', 'ensin:509765:0', 'ensin:349531:0']);
+  assert.deepEqual(syyt(t), ['edullisin:349531:0', 'ensin:509765:0', 'ensin:486232:0']);
 });
 
 test('sää ratkaisee: tuulessa metsään, kirkkaalla pakkasella avoimelle, revontulille vain hyvällä mahdollisuudella', () => {
