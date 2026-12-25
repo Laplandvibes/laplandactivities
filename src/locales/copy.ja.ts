@@ -424,7 +424,7 @@ const ja: SectionCopy = {
     ],
   },
   categoriesIndex: {
-    metaTitle: 'アクティビティのカテゴリー｜LaplandActivities',
+    metaTitle: 'ラップランドのアクティビティを種類から探す',
     metaDescription: 'カテゴリー別に北極アクティビティを閲覧。アドベンチャー、動物体験、オーロラ、ウィンタースポーツ、ウェルネス、文化、夏の冒険、食体験。',
     kicker: 'やること',
     h1: 'アクティビティのカテゴリー',

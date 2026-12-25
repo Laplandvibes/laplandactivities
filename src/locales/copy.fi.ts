@@ -429,10 +429,10 @@ const fi: SectionCopy = {
     ],
   },
   categoriesIndex: {
-    metaTitle: 'Aktiviteettikategoriat',
-    metaDescription: 'Selaa arktisia aktiviteetteja kategorioittain: seikkailu, eläinkokemukset, revontulet, talviurheilu, hyvinvointi, kulttuuri, kesäaktiviteetit ja ruoka.',
+    metaTitle: 'Lapin aktiviteetit lajeittain',
+    metaDescription: 'Selaa arktisia aktiviteetteja kategorioittain. Seikkailu, eläinkokemukset, revontulet, talviurheilu, hyvinvointi, kulttuuri, kesäaktiviteetit ja ruoka.',
     kicker: 'Mitä tehdä',
-    h1: 'Aktiviteettikategoriat',
+    h1: 'Lapin aktiviteetit lajeittain',
     lead: "Yhdeksän tapaa kokea arktinen Lappi. Valitse laji, niin näet, millaisia retket ovat ja mistä ne varataan.",
     activitiesLabel: 'aktiviteettia',
     exploreAdventures: 'Tutustu seikkailuihin',

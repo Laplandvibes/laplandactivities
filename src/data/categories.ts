@@ -42,7 +42,7 @@ export const categories: Category[] = [
   {
     slug: 'winter-sports',
     name: 'Winter Sports',
-    description: 'Downhill skiing, cross-country, snowboarding, fat biking, snowshoeing, and ice skating across Lapland\'s top-tier resorts.',
+    description: 'Downhill, cross-country, snowboarding, fat biking, snowshoeing and ice skating. Lifts run at Ounasvaara, Levi, Ylläs, Ruka, Pyhä and Suomu.',
     icon: Mountain,
     color: 'bg-cyan/10 text-cyan border-cyan/20',
     image: HERO.snowyForest,  // snowy forest sunlight, no text
@@ -50,7 +50,7 @@ export const categories: Category[] = [
   {
     slug: 'wellness',
     name: 'Wellness & Sauna',
-    description: 'Traditional smoke saunas, ice swimming, Arctic floating, spa treatments, and the ultimate Nordic wellness experiences.',
+    description: 'Smoke saunas, ice swimming, Arctic floating and spa treatments in Lapland. See where you can take a sauna and an icy dip, and how to book.',
     icon: Heart,
     color: 'bg-pink/10 text-pink border-pink/20',
     image: MKT.igluCouple,  // glass igloo + couple under aurora, no text
@@ -74,7 +74,7 @@ export const categories: Category[] = [
   {
     slug: 'food',
     name: 'Food & Drink',
-    description: 'Kota restaurants, wild food foraging, berry picking, reindeer dinners under the stars, and local brewery tours.',
+    description: 'Dinner by an open fire in a kota, guided berry and mushroom foraging, and whitefish from the Kukkolankoski rapids. Food experiences in Lapland by season.',
     icon: Utensils,
     color: 'bg-pink/10 text-pink border-pink/20',
     image: MKT.campfireTripod,  // campfire cooking with tripod, no text

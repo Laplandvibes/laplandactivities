@@ -18,11 +18,11 @@ const d: LangData = {
     },
     "winter-sports": {
       "name": "Sport invernali",
-      "description": "Sci alpino, sci di fondo, snowboard, fat bike, ciaspolate e pattinaggio nei migliori resort della Lapponia."
+      "description": "Sci alpino, sci di fondo, snowboard, fat bike, ciaspole e pattinaggio. Gli impianti sono a Ounasvaara, Levi, Ylläs, Ruka, Pyhä e Suomu."
     },
     "wellness": {
       "name": "Benessere e sauna",
-      "description": "Saune a fumo tradizionali, nuotata nel ghiaccio, galleggiamento artico, trattamenti spa e la massima esperienza di benessere nordica."
+      "description": "Saune a fumo, bagno nel ghiaccio, galleggiamento artico e trattamenti spa in Lapponia. Dove provare la sauna e l’acqua gelata, e come prenotare."
     },
     "culture": {
       "name": "Cultura e patrimonio",
@@ -34,7 +34,7 @@ const d: LangData = {
     },
     "food": {
       "name": "Cibo e bevande",
-      "description": "Ristoranti kota, raccolta di cibo selvatico, bacche, cene a base di renna sotto le stelle e tour dei birrifici locali."
+      "description": "Cena davanti al fuoco in una kota, raccolta guidata di bacche e funghi e coregone delle rapide di Kukkolankoski. Esperienze di cibo in Lapponia per stagione."
     },
     "fishing": {
       "name": "Pesca e pesca sul ghiaccio",

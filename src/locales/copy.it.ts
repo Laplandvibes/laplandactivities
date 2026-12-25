@@ -385,9 +385,9 @@ const it: SectionCopy = {
     ],
   },
   categoriesIndex: {
-    metaTitle: 'Categorie di attività',
+    metaTitle: 'Attività in Lapponia per tipo',
     metaDescription: 'Sfogli le attività artiche per categoria, avventura, animali, aurora, sport invernali, benessere, cultura, estate e gastronomia.',
-    kicker: 'Cosa fare', h1: 'Categorie di attività',
+    kicker: 'Cosa fare', h1: 'Attività in Lapponia per tipo',
     lead: "Nove modi di vivere l'Artico. Scelga una categoria per vedere come sono le escursioni e dove prenotarle.",
     activitiesLabel: 'attività', exploreAdventures: 'Scopri le avventure', explore: 'Scopri',
     gygTitle: 'Scopra i tour in Lapponia', gygEyebrow: 'Tutte le categorie',

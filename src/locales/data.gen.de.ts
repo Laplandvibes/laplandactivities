@@ -22,11 +22,11 @@ const d: LangData = {
     },
     "winter-sports": {
       "name": "Wintersport",
-      "description": "Alpinski, Langlauf, Snowboard, Fatbike, Schneeschuhwandern und Eislaufen in den besten Skigebieten Lapplands."
+      "description": "Alpinski, Langlauf, Snowboard, Fatbike, Schneeschuhwandern und Eislaufen. Lifte gibt es am Ounasvaara, in Levi, Ylläs, Ruka, Pyhä und Suomu."
     },
     "wellness": {
       "name": "Wellness und Sauna",
-      "description": "Traditionelle Rauchsaunen, Eisbaden, arktisches Floating, Spa-Behandlungen und das ultimative nordische Wellness-Erlebnis."
+      "description": "Rauchsaunen, Eisbaden, arktisches Floating und Spa-Behandlungen in Lappland. Wo Sie saunieren und ins Eiswasser steigen können und wie Sie buchen."
     },
     "culture": {
       "name": "Kultur und Erbe",
@@ -38,7 +38,7 @@ const d: LangData = {
     },
     "food": {
       "name": "Essen und Trinken",
-      "description": "Kota-Restaurants, Sammeln wilder Zutaten, Beerenpflücken, Rentier-Dinner unter den Sternen und Touren durch lokale Brauereien."
+      "description": "Abendessen am offenen Feuer in der Kota, Beeren und Pilze sammeln mit Guide und Felchen von den Stromschnellen Kukkolankoski. Essen in Lappland nach Saison."
     }
   },
   "destinations": {

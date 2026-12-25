@@ -22,11 +22,11 @@ const d: LangData = {
     },
     "winter-sports": {
       "name": "Talviurheilu",
-      "description": "Laskettelua, maastohiihtoa, lumilautailua, läskipyöräilyä, lumikenkäilyä ja luistelua Lapin parhailla hiihtokeskuksilla."
+      "description": "Laskettelua, maastohiihtoa, lumilautailua, läskipyöräilyä, lumikenkäilyä ja luistelua. Rinteet Ounasvaaralla, Levillä, Ylläksellä, Rukalla, Pyhällä ja Suomulla."
     },
     "wellness": {
       "name": "Hyvinvointi ja sauna",
-      "description": "Perinteisiä savusaunoja, avantouintia, arktista kelluntaa, spa-hoitoja ja parasta pohjoismaista hyvinvointia."
+      "description": "Savusaunoja, avantouintia, arktista kelluntaa ja kylpylähoitoja Lapissa. Katso, missä pääset saunaan ja jääveteen ja miten varaat vuoron."
     },
     "culture": {
       "name": "Kulttuuri ja perintö",
@@ -38,7 +38,7 @@ const d: LangData = {
     },
     "food": {
       "name": "Ruoka ja juoma",
-      "description": "Kotaravintoloita, villiruoan keräilyä, marjastusta, poroillallisia tähtitaivaan alla ja paikallisia panimokierroksia."
+      "description": "Illallinen kodassa avotulen ääressä, marjojen ja sienten keruuta oppaan kanssa ja Kukkolankosken siikaa. Ruokaelämykset Lapissa vuodenajan mukaan."
     }
   },
   "destinations": {

@@ -184,10 +184,10 @@ const en: SectionCopy = {
     ],
   },
   categoriesIndex: {
-    metaTitle: 'Activity Categories',
-    metaDescription: 'Browse Arctic activities by category: adventure, animal experiences, northern lights, winter sports, wellness, culture, summer adventures and food experiences.',
+    metaTitle: 'Lapland Activities by Type',
+    metaDescription: 'Browse Arctic activities by category. Adventure, animal experiences, northern lights, winter sports, wellness, culture, summer adventures and food experiences.',
     kicker: 'What to Do',
-    h1: 'Activity Categories',
+    h1: 'Lapland Activities by Type',
     lead: "Nine ways to experience the Arctic. Pick a category to see what the trips are like and where to book them.",
     activitiesLabel: 'activities',
     exploreAdventures: 'Explore adventures',

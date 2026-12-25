@@ -385,9 +385,9 @@ const nl: SectionCopy = {
     ],
   },
   categoriesIndex: {
-    metaTitle: 'Activiteitencategorieën',
+    metaTitle: 'Activiteiten in Lapland per soort',
     metaDescription: 'Blader door arctische activiteiten per categorie, avontuur, dieren, noorderlicht, wintersport, wellness, cultuur, zomer en eten en drinken.',
-    kicker: 'Wat te doen', h1: 'Activiteitencategorieën',
+    kicker: 'Wat te doen', h1: 'Activiteiten in Lapland per soort',
     lead: "Negen manieren om het Noordpoolgebied te beleven. Kies een categorie en zie hoe de tours zijn en waar u ze boekt.",
     activitiesLabel: 'activiteiten', exploreAdventures: 'Ontdek avonturen', explore: 'Ontdek',
     gygTitle: 'Bekijk tours in Lapland', gygEyebrow: 'Alle categorieën',

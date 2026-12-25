@@ -18,11 +18,11 @@ const d: LangData = {
     },
     "winter-sports": {
       "name": "Sports d'hiver",
-      "description": "Ski alpin, ski de fond, snowboard, fat bike, raquettes et patin à glace dans les meilleures stations de Laponie."
+      "description": "Ski alpin, ski de fond, snowboard, fatbike, raquettes et patinage. Des remontées fonctionnent à Ounasvaara, Levi, Ylläs, Ruka, Pyhä et Suomu."
     },
     "wellness": {
       "name": "Bien-être et sauna",
-      "description": "Saunas à fumée traditionnels, bain glacé, flottaison arctique, soins spa et la quintessence du bien-être nordique."
+      "description": "Saunas à fumée, bain glacé, flottaison arctique et soins de spa en Laponie. Où essayer le sauna et l’eau glacée, et comment réserver."
     },
     "culture": {
       "name": "Culture et patrimoine",
@@ -34,7 +34,7 @@ const d: LangData = {
     },
     "food": {
       "name": "Gastronomie",
-      "description": "Restaurants kota, cueillette en forêt, baies sauvages, dîners au renne sous les étoiles et tours des brasseries locales."
+      "description": "Dîner au coin du feu dans une kota, cueillette guidée de baies et de champignons, et corégone des rapides de Kukkolankoski. Saveurs de Laponie par saison."
     },
     "fishing": {
       "name": "Pêche et pêche blanche",

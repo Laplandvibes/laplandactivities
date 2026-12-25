@@ -424,10 +424,10 @@ const de: SectionCopy = {
     ],
   },
   categoriesIndex: {
-    metaTitle: 'Aktivitätskategorien',
-    metaDescription: 'Arktische Aktivitäten nach Kategorie durchsuchen: Abenteuer, Tiererlebnisse, Nordlicht, Wintersport, Wellness, Kultur, Sommeraktivitäten und Kulinarik.',
+    metaTitle: 'Lappland-Aktivitäten nach Art',
+    metaDescription: 'Arktische Aktivitäten nach Kategorie durchsuchen. Abenteuer, Tiererlebnisse, Nordlicht, Wintersport, Wellness, Kultur, Sommeraktivitäten und Kulinarik.',
     kicker: 'Was zu tun ist',
-    h1: 'Aktivitätskategorien',
+    h1: 'Lappland-Aktivitäten nach Art',
     lead: "Neun Wege, die Arktis zu erleben. Wählen Sie eine Kategorie und sehen Sie, wie die Touren ablaufen und wo Sie sie buchen.",
     activitiesLabel: 'Aktivitäten',
     exploreAdventures: 'Abenteuer entdecken',

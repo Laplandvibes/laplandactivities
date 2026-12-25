@@ -18,11 +18,11 @@ const d: LangData = {
     },
     "winter-sports": {
       "name": "Wintersport",
-      "description": "Alpineskiën, langlaufen, snowboarden, fatbiken, sneeuwschoenwandelen en schaatsen in de beste resorts van Lapland."
+      "description": "Skiën, langlaufen, snowboarden, fatbiken, sneeuwschoenwandelen en schaatsen. Liften vindt u op Ounasvaara, in Levi, Ylläs, Ruka, Pyhä en Suomu."
     },
     "wellness": {
       "name": "Wellness en sauna",
-      "description": "Traditionele rooksauna's, ijszwemmen, arctisch drijven, spa-behandelingen en de ultieme Noord-Europese wellnesservaring."
+      "description": "Rooksauna’s, ijszwemmen, drijven in ijswater en spabehandelingen in Lapland. Waar u naar de sauna en in het ijswater kunt en hoe u boekt."
     },
     "culture": {
       "name": "Cultuur en erfgoed",
@@ -34,7 +34,7 @@ const d: LangData = {
     },
     "food": {
       "name": "Eten en drinken",
-      "description": "Kota-restaurants, foerageren in de natuur, bessen plukken, rendierdiners onder de sterren en lokale brouwerijtours."
+      "description": "Dineren bij open vuur in een kota, met gids bessen en paddenstoelen plukken en marene uit de stroomversnelling Kukkolankoski. Eten in Lapland per seizoen."
     },
     "fishing": {
       "name": "Vissen en ijsvissen",

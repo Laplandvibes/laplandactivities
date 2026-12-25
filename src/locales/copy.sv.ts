@@ -184,10 +184,10 @@ const sv: SectionCopy = {
     ],
   },
   categoriesIndex: {
-    metaTitle: 'Aktivitetskategorier',
-    metaDescription: 'Utforska arktiska aktiviteter efter kategori: äventyr, djurupplevelser, norrsken, vintersport, wellness, kultur, sommaräventyr och matupplevelser.',
+    metaTitle: 'Aktiviteter i Lappland efter typ',
+    metaDescription: 'Utforska arktiska aktiviteter efter kategori. Äventyr, djurupplevelser, norrsken, vintersport, wellness, kultur, sommaräventyr och matupplevelser.',
     kicker: 'Vad du kan göra',
-    h1: 'Aktivitetskategorier',
+    h1: 'Aktiviteter i Lappland efter typ',
     lead: "Nio sätt att uppleva Arktis. Välj en kategori så ser du hur turerna är och var du bokar dem.",
     activitiesLabel: 'aktiviteter',
     exploreAdventures: 'Utforska äventyr',

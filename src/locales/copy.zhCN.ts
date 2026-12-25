@@ -424,10 +424,10 @@ const zhCN: SectionCopy = {
     ],
   },
   categoriesIndex: {
-    metaTitle: '活动分类',
-    metaDescription: '按分类浏览北极活动：冒险、与动物互动、北极光、冬季运动、养生、文化、夏季冒险与美食体验。雪地摩托探险之旅、冰上卡丁车、攀冰、河流漂流和野外生存课程。',
+    metaTitle: '拉普兰活动分类',
+    metaDescription: '按分类浏览北极活动。冒险、与动物互动、北极光、冬季运动、养生、文化、夏季冒险与美食体验。雪地摩托探险之旅、冰上卡丁车、攀冰、河流漂流和野外生存课程。',
     kicker: '可以做什么',
-    h1: '活动分类',
+    h1: '拉普兰活动分类',
     lead: "9 种体验北极的方式。选一个分类，即可了解行程内容和预订渠道。",
     activitiesLabel: '项目',
     exploreAdventures: '探索冒险',

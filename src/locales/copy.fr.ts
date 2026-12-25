@@ -385,9 +385,9 @@ const fr: SectionCopy = {
     ],
   },
   categoriesIndex: {
-    metaTitle: 'Catégories d\'activités',
+    metaTitle: 'Activités en Laponie par thème',
     metaDescription: 'Parcourez les activités arctiques par catégorie, aventure, animaux, aurores, sports d\'hiver, bien-être, culture, été et gastronomie.',
-    kicker: 'Que faire', h1: 'Catégories d\'activités',
+    kicker: 'Que faire', h1: 'Activités en Laponie par thème',
     lead: "Neuf façons de vivre l'Arctique. Choisissez une catégorie pour voir à quoi ressemblent les excursions et où les réserver.",
     activitiesLabel: 'activités', exploreAdventures: 'Découvrir les aventures', explore: 'Découvrir',
     gygTitle: 'Parcourez les excursions en Laponie', gygEyebrow: 'Toutes catégories',

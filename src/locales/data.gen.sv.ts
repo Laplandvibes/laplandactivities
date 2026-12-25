@@ -18,11 +18,11 @@ const d: LangData = {
     },
     "winter-sports": {
       "name": "Vintersport",
-      "description": "Utförsåkning, längdskidåkning, snowboard, fatbike, snöskovandring och skridskoåkning i Lapplands bästa skidorter."
+      "description": "Utförsåkning, längdskidor, snowboard, fatbike, snöskor och skridskor. Liftar finns på Ounasvaara, Levi, Ylläs, Ruka, Pyhä och Suomu."
     },
     "wellness": {
       "name": "Wellness och bastu",
-      "description": "Traditionella rökbastur, isbad, arktisk isflytning, spabehandlingar och den ultimata nordiska wellnessupplevelsen."
+      "description": "Rökbastu, vinterbad, arktisk floating och spabehandlingar i Lappland. Se var du kan basta och doppa dig i isvattnet och hur du bokar."
     },
     "culture": {
       "name": "Kultur och kulturarv",
@@ -34,7 +34,7 @@ const d: LangData = {
     },
     "food": {
       "name": "Mat och dryck",
-      "description": "Kåtarestauranger, insamling av vildmat, bärplockning, renmiddagar under stjärnorna och lokala bryggeriturer."
+      "description": "Middag vid öppen eld i en kåta, bär- och svampplockning med guide och sik från Kukkolaforsen. Matupplevelser i Lappland efter säsong."
     },
     "fishing": {
       "name": "Fiske och pimpelfiske",

@@ -424,10 +424,10 @@ const ptBR: SectionCopy = {
     ],
   },
   categoriesIndex: {
-    metaTitle: 'Categorias de atividades',
+    metaTitle: 'Atividades na Lapônia por tipo',
     metaDescription: 'Veja atividades árticas por categoria, aventura, experiências com animais, aurora boreal, esportes de inverno, bem-estar, cultura, verão e gastronomia.',
     kicker: 'O que fazer',
-    h1: 'Categorias de atividades',
+    h1: 'Atividades na Lapônia por tipo',
     lead: "Nove maneiras de viver o Ártico. Escolha uma categoria para ver como são os passeios e onde reservá-los.",
     activitiesLabel: 'atividades',
     exploreAdventures: 'Explorar aventuras',
