@@ -596,7 +596,7 @@ const ptBR: SectionCopy = {
     "facts": {
       "rov-aurora-snowmobile": {
         "duration": "4–5 horas no total, cerca de 2 horas na moto de neve",
-        "age": "Mínimo de 6 anos. Quem dirige precisa ter 18 anos completos e carteira de habilitação categoria B. Menores de 15 anos vão no trenó do guia. Quem tem 15 anos ou mais pode ir na moto de neve como passageiros se tiverem pelo menos 140 cm de altura.",
+        "age": "Mínimo de 6 anos. Quem dirige precisa ter 18 anos completos e carteira de habilitação categoria B. Menores de 15 anos vão no trenó do guia. Quem já tem 15 anos pode ir na moto de neve como passageiro se tiver pelo menos 140 cm de altura. Menores de 18 anos precisam ir com um adulto.",
         "group": "No máximo 8 clientes. Vão duas pessoas em cada moto de neve",
         "notFor": [
           "Crianças com menos de 6 anos",

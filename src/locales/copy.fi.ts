@@ -617,7 +617,7 @@ const fi: SectionCopy = {
     "facts": {
       "rov-aurora-snowmobile": {
         "duration": "4–5 tuntia, josta moottorikelkalla noin 2 tuntia",
-        "age": "Vähintään 6 vuotta. Kuljettajan on oltava 18-vuotias, ja hänellä on oltava B-ajokortti. Alle 15-vuotiaat istuvat oppaan reessä. 15 vuotta täyttänyt saa istua kelkan kyydissä, jos hän on vähintään 140 cm pitkä.",
+        "age": "Vähintään 6 vuotta. Kuljettajan on oltava 18-vuotias, ja hänellä on oltava B-ajokortti. Alle 15-vuotiaat istuvat oppaan reessä. 15 vuotta täyttänyt saa istua kelkan kyydissä, jos hän on vähintään 140 cm pitkä. Alle 18-vuotiaan mukana pitää olla aikuinen.",
         "group": "Enintään 8 asiakasta. Yhdessä kelkassa on kaksi",
         "notFor": [
           "Alle 6-vuotiaat",

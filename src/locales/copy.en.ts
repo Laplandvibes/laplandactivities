@@ -356,7 +356,7 @@ const en: SectionCopy = {
     "facts": {
       "rov-aurora-snowmobile": {
         "duration": "4–5 hours in total, about 2 hours on the snowmobile",
-        "age": "At least 6 years. The driver must be 18 and have a B driving licence. Under-15s sit in the guide's sled. From 15 you can ride as a passenger if you are at least 140 cm tall.",
+        "age": "At least 6 years. The driver must be 18 and have a B driving licence. Under-15s sit in the guide's sled. From 15 you can ride as a passenger if you are at least 140 cm tall. Under-18s must have an adult with them.",
         "group": "Up to 8 guests. Two people share a snowmobile",
         "notFor": [
           "Children under 6",

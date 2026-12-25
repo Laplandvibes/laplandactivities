@@ -535,7 +535,7 @@ const nl: SectionCopy = {
     "facts": {
       "rov-aurora-snowmobile": {
         "duration": "4–5 uur in totaal, waarvan ongeveer 2 uur op de sneeuwscooter",
-        "age": "Minstens 6 jaar. De bestuurder moet 18 jaar zijn en rijbewijs B hebben. Kinderen onder 15 jaar zitten in de slee van de gids. Wie 15 jaar of ouder is, mag als passagier op de sneeuwscooter meerijden als hij of zij minstens 140 cm lang is.",
+        "age": "Minstens 6 jaar. De bestuurder moet 18 jaar zijn en rijbewijs B hebben. Kinderen onder 15 jaar zitten in de slee van de gids. Wie 15 jaar of ouder is, mag als passagier op de sneeuwscooter meerijden als hij of zij minstens 140 cm lang is. Wie jonger is dan 18 jaar, moet met een volwassene mee.",
         "group": "Maximaal 8 gasten. Er zitten twee personen op één sneeuwscooter",
         "notFor": [
           "Kinderen onder 6 jaar",

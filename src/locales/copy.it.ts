@@ -535,7 +535,7 @@ const it: SectionCopy = {
     "facts": {
       "rov-aurora-snowmobile": {
         "duration": "4–5 ore in tutto, di cui circa 2 ore in motoslitta",
-        "age": "Almeno 6 anni. Chi guida deve avere almeno 18 anni e la patente B. Chi ha meno di 15 anni sta seduto nella slitta della guida. Chi ha almeno 15 anni può salire sulla motoslitta come passeggero se è alto almeno 140 cm.",
+        "age": "Almeno 6 anni. Chi guida deve avere almeno 18 anni e la patente B. Chi ha meno di 15 anni sta seduto nella slitta della guida. Chi ha almeno 15 anni può salire sulla motoslitta come passeggero se è alto almeno 140 cm. Chi ha meno di 18 anni deve essere accompagnato da un adulto.",
         "group": "Al massimo 8 clienti. Due persone per motoslitta",
         "notFor": [
           "Bambini sotto i 6 anni",

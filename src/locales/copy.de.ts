@@ -596,7 +596,7 @@ const de: SectionCopy = {
     "facts": {
       "rov-aurora-snowmobile": {
         "duration": "Insgesamt 4–5 Stunden, davon etwa 2 Stunden auf dem Schneemobil",
-        "age": "Mindestens 6 Jahre. Der Fahrer muss mindestens 18 Jahre alt sein und einen Führerschein der Klasse B haben. Kinder unter 15 Jahren sitzen im Schlitten des Guides. Wer mindestens 15 Jahre alt und mindestens 140 cm groß ist, darf auf dem Schneemobil mitfahren.",
+        "age": "Mindestens 6 Jahre. Der Fahrer muss mindestens 18 Jahre alt sein und einen Führerschein der Klasse B haben. Kinder unter 15 Jahren sitzen im Schlitten des Guides. Wer mindestens 15 Jahre alt und mindestens 140 cm groß ist, darf auf dem Schneemobil mitfahren. Unter 18-Jährige müssen von einem Erwachsenen begleitet werden.",
         "group": "Höchstens 8 Gäste. Zwei Personen pro Schneemobil",
         "notFor": [
           "Kinder unter 6 Jahren",
