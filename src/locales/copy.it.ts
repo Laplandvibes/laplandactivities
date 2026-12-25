@@ -41,7 +41,7 @@ const it: SectionCopy = {
         },
         {
           title: 'Il granchio reale si è diffuso in Norvegia',
-          body: 'Il granchio reale fu portato dal Pacifico nel mare di Barents e si diffuse lungo la costa norvegese. A est una quota ne limita la pesca. A ovest i pescatori norvegesi possono pescarlo liberamente, perché non si diffonda ancora di più.',
+          body: 'Il granchio reale fu portato dal Pacifico nel mare di Barents e si diffuse lungo la costa norvegese. A est una quota ne limita la pesca. A ovest si può pescare liberamente, perché non si diffonda ancora di più.',
         },
         {
           title: 'I salmoni sono tornati nel Tornio',
@@ -450,7 +450,7 @@ const it: SectionCopy = {
       ruka: [
         { tip: 'Prenoti il capanno di osservazione degli orsi con mesi di anticipo.', icon: '🐻' },
         { tip: 'Il piccolo Karhunkierros è lungo 12 km. Si fa a piedi in un giorno.', icon: '🥾' },
-        { tip: 'A Ruka di solito si può sciare già a ottobre.', icon: '⛷️' },
+        { tip: 'A Ruka si può sciare già a ottobre.', icon: '⛷️' },
       ],
       posio: [
         { tip: 'Gli alberi di Riisitunturi sono coperti da uno spesso strato di neve da gennaio a marzo.', icon: '🌲' },

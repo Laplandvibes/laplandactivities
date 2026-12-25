@@ -271,7 +271,7 @@ const sv: SectionCopy = {
       ruka: [
         { tip: 'Boka björngömslet flera månader i förväg.', icon: '🐻' },
         { tip: 'Lilla Karhunkierros är 12 km lång. Du går den på en dag.', icon: '🥾' },
-        { tip: 'I Ruka kan man oftast åka utför redan i oktober.', icon: '⛷️' },
+        { tip: 'I Ruka kan man åka utför redan i oktober.', icon: '⛷️' },
       ],
       posio: [
         { tip: 'Träden på Riisitunturi är täckta av tjock snö från januari till mars.', icon: '🌲' },
@@ -515,7 +515,7 @@ const sv: SectionCopy = {
         },
         {
           title: 'Kungskrabban spred sig till Norge',
-          body: 'Kungskrabban fördes till Barents hav från Stilla havet och spred sig till Norges kust. I öster begränsas fångsten med en kvot. I väster får norska fiskare fånga den fritt, så att den inte sprider sig mer.',
+          body: 'Kungskrabban fördes till Barents hav från Stilla havet och spred sig till Norges kust. I öster begränsas fångsten med en kvot. I väster får den fångas fritt, så att den inte sprider sig mer.',
         },
         {
           title: 'Laxen är tillbaka i Torneälven',

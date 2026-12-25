@@ -33,7 +33,7 @@ const de: SectionCopy = {
       stories: [
         {
           title: 'Im Teno gibt es zu wenig Lachs',
-          body: 'Der Teno war früher einer der größten Lachsflüsse der Welt. Der Lachs ging so stark zurück, dass Finnland und Norwegen das Lachsangeln 2021 verboten. Das Verbot gilt mindestens bis zum 31. Dezember 2026. Auf Äsche und Felchen dürfen Sie mit Genehmigung angeln.',
+          body: 'Der Teno war früher einer der größten Lachsflüsse der Welt. Der Lachs ging so stark zurück, dass Finnland und Norwegen das Lachsangeln 2021 verboten. Das Verbot gilt mindestens bis zum 31. Dezember 2026. Auf Äsche und Felchen dürfen Sie mit Genehmigung angeln.',
         },
         {
           title: 'Der Buckellachs gehört nicht hierher',
@@ -41,7 +41,7 @@ const de: SectionCopy = {
         },
         {
           title: 'Die Königskrabbe kam bis nach Norwegen',
-          body: 'Die Königskrabbe wurde aus dem Pazifik in die Barentssee gebracht und breitete sich an der Küste Norwegens aus. Im Osten begrenzt eine Quote den Fang. Im Westen dürfen norwegische Fischer sie frei fangen, damit sie sich nicht weiter ausbreitet.',
+          body: 'Die Königskrabbe wurde aus dem Pazifik in die Barentssee gebracht und breitete sich an der Küste Norwegens aus. Im Osten begrenzt eine Quote den Fang. Im Westen darf man sie frei fangen, damit sie sich nicht weiter ausbreitet.',
         },
         {
           title: 'Im Tornio gibt es wieder Lachs',
@@ -138,14 +138,14 @@ const de: SectionCopy = {
     },
     licenses: {
       title: 'Lizenzen & Genehmigungen',
-      fee: 'In den Jahren 2026 und 2027 kostet die staatliche Fischereiabgabe 47 € im Jahr, 16 € pro Woche oder 6 € pro Tag. Alle von 18 bis 69 Jahren, die mit Kunstköder angeln, müssen sie zahlen. Sie entfällt, wenn Sie spätestens am 31. Dezember 2023 Ihren 65. Geburtstag hatten. Tragen Sie die Quittung bei sich.',
+      fee: 'In den Jahren 2026 und 2027 kostet die staatliche Fischereiabgabe 47 € im Jahr, 16 € pro Woche oder 6 € pro Tag. Alle von 18 bis 69 Jahren, die mit Kunstköder angeln, müssen sie zahlen. Sie entfällt, wenn Sie spätestens am 31. Dezember 2023 Ihren 65. Geburtstag hatten. Tragen Sie die Quittung bei sich.',
       freeRights: 'Stippangeln, Eisangeln und das Angeln mit dem Heringsvorfach sind für alle kostenlos. In Stromschnellen und an gesperrten Stellen ist das alles ohne Genehmigung verboten.',
       waterPermits: 'Mit der staatlichen Fischereiabgabe dürfen Sie mit einer Rute und Kunstköder angeln. Für Stromschnellen, Spezialgewässer und mehrere Ruten brauchen Sie eine eigene Genehmigung. Genehmigungen für staatliche Gewässer gibt es auf eräluvat.fi. Anderswo verkauft sie die örtliche Fischereigenossenschaft. Für den Teno und den Tornio gibt es jeweils eine eigene Genehmigung.',
       sizesTitle: 'Wie groß der Fisch sein muss',
       sizes: [
-        'Lachs 60 cm, im Norden der Bottnischen Bucht 50 cm. In Flüssen vom 1. September bis 30. November geschützt.',
+        'Lachs 60 cm, im Norden der Bottnischen Bucht 50 cm. In Flüssen vom 1. September bis 30. November geschützt.',
         'Forelle mit Fettflosse 50 cm nördlich des 67. Breitengrads und 60 cm südlich davon. Im Meer vollständig geschützt.',
-        'Äsche 30 cm nördlich des 67. Breitengrads und 35 cm südlich davon. Im Süden vom 1. April bis 31. Mai geschützt.',
+        'Äsche 30 cm nördlich des 67. Breitengrads und 35 cm südlich davon. Im Süden vom 1. April bis 31. Mai geschützt.',
         'Zander 42 cm. Für Hecht und Barsch gibt es kein Mindestmaß.',
         'Seesaibling 45 cm im Inarisee. Für Felchen gibt es kein Mindestmaß.',
         'Die regionale Behörde (elinvoimakeskus) kann für einen Fluss oder See eine strengere Grenze festlegen. Dann gilt diese Grenze.',
@@ -154,15 +154,15 @@ const de: SectionCopy = {
     },
     teno: {
       title: 'Der Teno im Detail',
-      body: 'Der Teno ist die Grenze zwischen Finnland und Norwegen. Das Lachsangeln ist seit 2021 verboten, und darüber wird jedes Jahr entschieden. Das Verbot gilt mindestens bis zum 31. Dezember 2026.',
-      whatYouCan: 'Im Sommer 2026 durfte man vom 10. Juni bis 20. August mit der Fliege auf Äsche, Felchen und Forelle fischen. Die Genehmigung kostete für Erwachsene 20 € pro Tag und für Personen unter 18 Jahren 10 € pro Tag. Dazu kam die staatliche Fischereiabgabe.',
+      body: 'Der Teno ist die Grenze zwischen Finnland und Norwegen. Das Lachsangeln ist seit 2021 verboten, und darüber wird jedes Jahr entschieden. Das Verbot gilt mindestens bis zum 31. Dezember 2026.',
+      whatYouCan: 'Im Sommer 2026 durfte man vom 10. Juni bis 20. August mit der Fliege auf Äsche, Felchen und Forelle fischen. Die Genehmigung kostete für Erwachsene 20 € pro Tag und für Personen unter 18 Jahren 10 € pro Tag. Dazu kam die staatliche Fischereiabgabe.',
       warnThirdParty: 'Kaufen Sie die Genehmigung nur auf tenonkalaluvat.fi. Eine Genehmigung von anderswo ist nicht gültig.',
     },
     norway: {
       title: 'Meeresangeln und Königskrabbe in Norwegen',
       seaBody: 'In Norwegen dürfen Sie im Meer kostenlos mit Rute oder Handleine angeln. Netze und Reusen dürfen Sie nicht benutzen. Den Fang dürfen Sie nicht verkaufen. Ein Dorsch muss auf offener See mindestens 44 cm lang sein und in Küstennähe mindestens 55 cm. Ein Heilbutt muss mindestens 84 cm lang sein. Ist er länger als 2 Meter, müssen Sie ihn zurücksetzen. Halten Sie 100 Meter Abstand zu Fischfarmen und tragen Sie eine Rettungsweste.',
       exportTitle: 'Darf der Fisch mit nach Hause',
-      exportBody: 'In Norwegen dürfen Sie den Fisch essen. Mit nach Hause nehmen dürfen Sie ihn nur, wenn Sie mit einem registrierten Unternehmen geangelt haben. Im Jahr 2026 sind 15 kg erlaubt, zweimal im Jahr. Ab dem 1. Januar 2027 sind es 10 kg, ebenfalls zweimal im Jahr. Ein Trophäenfisch darf nicht zusätzlich mitgenommen werden. Das Unternehmen gibt Ihnen ein Dokument für die Grenze. Wer angelt, muss mindestens 12 Jahre alt sein.',
+      exportBody: 'In Norwegen dürfen Sie den Fisch essen. Mit nach Hause nehmen dürfen Sie ihn nur, wenn Sie mit einem registrierten Unternehmen geangelt haben. Im Jahr 2026 sind 15 kg erlaubt, zweimal im Jahr. Ab dem 1. Januar 2027 sind es 10 kg, ebenfalls zweimal im Jahr. Ein Trophäenfisch darf nicht zusätzlich mitgenommen werden. Das Unternehmen gibt Ihnen ein Dokument für die Grenze. Wer angelt, muss mindestens 12 Jahre alt sein.',
       crabTitle: 'Königskrabben nur mit Guide',
       crabBody: 'Reisende dürfen Königskrabben nicht selbst fangen. Buchen Sie eine Tour bei einem Unternehmen mit Lizenz. Solche Anbieter gibt es in Kirkenes und Varanger. Der Guide sagt Ihnen, welche Größe die Krabben haben müssen.',
       cta: 'Königskrabbentouren ansehen',
@@ -182,8 +182,8 @@ const de: SectionCopy = {
       title: 'Die Saison auf einen Blick',
       rows: [
         { period: 'Jan–Apr', what: 'Die beste Zeit zum Eisangeln.' },
-        { period: 'Apr–Mai', what: 'Die Äsche ist im Süden Lapplands vom 1. April bis 31. Mai geschützt.' },
-        { period: 'Juni', what: 'Die Flüsse öffnen. 2026 begann das Lachsangeln am Tornio am 8. Juni. Der Teno blieb für Lachs gesperrt.' },
+        { period: 'Apr–Mai', what: 'Die Äsche ist im Süden Lapplands vom 1. April bis 31. Mai geschützt.' },
+        { period: 'Juni', what: 'Die Flüsse öffnen. 2026 begann das Lachsangeln am Tornio am 8. Juni. Der Teno blieb für Lachs gesperrt.' },
         { period: 'Juli–Mitte Aug.', what: 'Die beste Zeit für Lachs am Tornio und am Simojoki.' },
         { period: '16.–25. Aug.', what: 'Am Tornio nur Fliege oder Kunstköder und ein Haken ohne Widerhaken. Lachse über 65 cm müssen zurückgesetzt werden.' },
         { period: '1. Sept.–30. Nov.', what: 'Forelle und Lachs sind in Flüssen geschützt.' },
@@ -215,7 +215,7 @@ const de: SectionCopy = {
         },
         {
           q: 'Wer zahlt die Fischereiabgabe?',
-          a: 'Alle von 18 bis 69 Jahren, die mit Kunstköder angeln. In den Jahren 2026 und 2027 kostet die Abgabe 47 € im Jahr, 16 € pro Woche oder 6 € pro Tag. Sie entfällt, wenn Sie spätestens am 31. Dezember 2023 Ihren 65. Geburtstag hatten.',
+          a: 'Alle von 18 bis 69 Jahren, die mit Kunstköder angeln. In den Jahren 2026 und 2027 kostet die Abgabe 47 € im Jahr, 16 € pro Woche oder 6 € pro Tag. Sie entfällt, wenn Sie spätestens am 31. Dezember 2023 Ihren 65. Geburtstag hatten.',
         },
         {
           q: 'Wo kann ich in Lappland auf Lachs angeln?',
@@ -511,7 +511,7 @@ const de: SectionCopy = {
       ruka: [
         { tip: 'Reservieren Sie die Bärenbeobachtungshütte Monate im Voraus.', icon: '🐻' },
         { tip: 'Der Kleine Karhunkierros ist 12 km lang. Man schafft ihn an einem Tag.', icon: '🥾' },
-        { tip: 'In Ruka kann man meist schon im Oktober Ski fahren.', icon: '⛷️' },
+        { tip: 'In Ruka kann man schon im Oktober Ski fahren.', icon: '⛷️' },
       ],
       posio: [
         { tip: 'Die Bäume am Riisitunturi sind von Januar bis März dick verschneit.', icon: '🌲' },

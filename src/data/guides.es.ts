@@ -49,7 +49,7 @@ const guides: Guides = {
     },
     ruka: {
       seasonsTitle: 'Ruka temporada a temporada',
-      seasonWinter: 'En Ruka se suele poder esquiar de octubre a mayo, porque la nieve se guarda durante el verano. Hay 41 pistas y 22 remontes, y el pueblo está junto a las pistas. También puede ir en moto de nieve y en trineo de huskies. En Korouoma se escalan cascadas heladas.',
+      seasonWinter: 'En Ruka se puede esquiar de octubre a mayo, porque la nieve se guarda durante el verano. Hay 41 pistas y 22 remontes, y el pueblo está junto a las pistas. También puede ir en moto de nieve y en trineo de huskies. En Korouoma se escalan cascadas heladas.',
       seasonSummer: 'En verano puede observar osos desde un puesto de observación y hacer rafting en el río Kitkajoki. Karhunkierros es una ruta de senderismo de 81 kilómetros en el parque nacional de Oulanka. En las pistas se puede montar en bicicleta de montaña.',
       planTitle: 'Planificar un viaje a Ruka',
       planGetting: 'Desde el aeropuerto de Kuusamo hay 27 kilómetros hasta Ruka, una media hora en coche. Ruka está en Kuusamo, justo al sur del límite de Laponia. Alquile un coche si quiere ir a Oulanka, a Korouoma o a los puestos de observación de osos.',
@@ -117,7 +117,7 @@ const guides: Guides = {
     'winter-sports': {
       coversTitle: 'Esquí y deportes de nieve en Laponia',
       covers: "Puede hacer esquí alpino en Levi, Ylläs, Saariselkä, Ruka, Pyhä, Luosto, Suomu y Ounasvaara, en Rovaniemi. También puede hacer esquí de fondo, caminar con raquetas y montar en fatbike.",
-      whenToGo: 'Ruka y Levi suelen abrir pistas ya en octubre. En la mayoría de los lugares se puede esquiar desde noviembre o diciembre hasta abril. En marzo y abril hay mucha nieve y días luminosos.',
+      whenToGo: 'Ruka y Levi abren pistas ya en octubre. En la mayoría de los lugares se puede esquiar desde noviembre o diciembre hasta abril. En marzo y abril hay mucha nieve y días luminosos.',
       chooseTitle: 'Elegir estación',
       choosing: 'Levi está a un cuarto de hora del aeropuerto y es la estación con más vida nocturna. Ylläs tiene pistas largas y mucho esquí de fondo. En Ruka se aloja junto a las pistas. Pyhä va bien para familias. A Ounasvaara se llega desde el centro de Rovaniemi, y Suomu es tranquila.',
       bring: "Puede alquilar esquís o tabla en todas las estaciones. Lleve gafas de esquí y protección para la cara, porque en el fjell hace viento. Consulte el estado de las pistas de fondo antes de salir.",

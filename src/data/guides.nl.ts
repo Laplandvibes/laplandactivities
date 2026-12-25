@@ -49,7 +49,7 @@ const guides: Guides = {
     },
     ruka: {
       seasonsTitle: 'Ruka per seizoen',
-      seasonWinter: 'In Ruka kunt u meestal van oktober tot en met mei skiën, want sneeuw wordt hier de hele zomer bewaard. Er zijn 41 pistes en 22 liften, en het dorp ligt naast de pistes. U kunt ook met een sneeuwscooter of met husky’s op pad. In Korouoma worden bevroren watervallen beklommen.',
+      seasonWinter: 'In Ruka kunt u van oktober tot en met mei skiën, want sneeuw wordt hier de hele zomer bewaard. Er zijn 41 pistes en 22 liften, en het dorp ligt naast de pistes. U kunt ook met een sneeuwscooter of met husky’s op pad. In Korouoma worden bevroren watervallen beklommen.',
       seasonSummer: 'In de zomer kunt u beren kijken vanuit een hut en raften op de Kitkajoki. De Karhunkierros is een wandelroute van 81 kilometer in Nationaal Park Oulanka. Op de pistes kunt u mountainbiken.',
       planTitle: 'Een reis naar Ruka plannen',
       planGetting: 'Van luchthaven Kuusamo naar Ruka is het 27 kilometer, ongeveer een half uur met de auto. Ruka ligt in Kuusamo, net ten zuiden van de grens van Lapland. Huur een auto als u naar Oulanka, Korouoma of de berenkijkhutten wilt.',
@@ -117,7 +117,7 @@ const guides: Guides = {
     'winter-sports': {
       coversTitle: 'Skiën en sneeuwsport in Lapland',
       covers: "U kunt skiën in Levi, Ylläs, Saariselkä, Ruka, Pyhä, Luosto en Suomu en op de Ounasvaara in Rovaniemi. U kunt ook langlaufen, sneeuwschoenwandelen en fatbiken.",
-      whenToGo: 'Ruka en Levi openen meestal al in oktober pistes. In de meeste gebieden kunt u skiën van november of december tot en met april. In maart en april ligt er veel sneeuw en zijn de dagen licht.',
+      whenToGo: 'Ruka en Levi openen al in oktober pistes. In de meeste gebieden kunt u skiën van november of december tot en met april. In maart en april ligt er veel sneeuw en zijn de dagen licht.',
       chooseTitle: 'Het juiste skigebied kiezen',
       choosing: 'Levi ligt op een kwartier van de luchthaven en heeft het meeste uitgaansleven. Ylläs heeft lange pistes en veel loipes. In Ruka verblijft u naast de pistes. Pyhä is geschikt voor gezinnen. De Ounasvaara bereikt u vanuit het centrum van Rovaniemi, en in Suomu is het rustig.',
       bring: "Ski’s en een snowboard kunt u in elk skigebied huren. Neem een skibril en gezichtsbescherming mee, want op het fjäll waait het. Kijk voor vertrek hoe de loipes erbij liggen.",

@@ -271,7 +271,7 @@ const en: SectionCopy = {
       ruka: [
         { tip: 'Book a bear hide months ahead.', icon: '🐻' },
         { tip: "The Little Bear's Ring trail is 12 km long. You can walk it in a day.", icon: '🥾' },
-        { tip: "You can usually ski in Ruka as early as October.", icon: '⛷️' },
+        { tip: "You can ski in Ruka as early as October.", icon: '⛷️' },
       ],
       posio: [
         { tip: 'The trees on Riisitunturi are covered in thick snow from January to March.', icon: '🌲' },
@@ -515,7 +515,7 @@ const en: SectionCopy = {
         },
         {
           title: 'King crab spread to Norway',
-          body: 'King crab was brought to the Barents Sea from the Pacific, and it spread along the Norwegian coast. In the east a quota limits the catch. In the west Norwegian fishers can catch it freely, so it does not spread further.',
+          body: 'King crab was brought to the Barents Sea from the Pacific, and it spread along the Norwegian coast. In the east a quota limits the catch. In the west it can be caught freely, so it does not spread further.',
         },
         {
           title: 'Salmon are back in the Tornionjoki',

@@ -52,7 +52,7 @@ const guides: Guides = {
     },
     ruka: {
       seasonsTitle: 'Ruka season by season',
-      seasonWinter: 'You can usually ski in Ruka from October to May, because snow is stored over the summer. There are 41 slopes and 22 lifts, and the village is next to them. You can also go snowmobiling and husky sledding. In Korouoma people climb frozen waterfalls.',
+      seasonWinter: 'You can ski in Ruka from October to May, because snow is stored over the summer. There are 41 slopes and 22 lifts, and the village is next to them. You can also go snowmobiling and husky sledding. In Korouoma people climb frozen waterfalls.',
       seasonSummer: 'In summer you can watch bears from a hide and go rafting on the Kitkajoki river. Karhunkierros is an 81 km hiking trail in Oulanka National Park. You can ride a mountain bike on the slopes.',
       planTitle: 'Planning a Ruka trip',
       planGetting: 'From Kuusamo Airport it is 27 kilometres to Ruka, about half an hour by car. Ruka is in Kuusamo, just south of the Lapland border. Rent a car if you want to visit Oulanka, Korouoma or the bear hides.',
@@ -120,7 +120,7 @@ const guides: Guides = {
     'winter-sports': {
       coversTitle: 'Skiing and snow sports in Lapland',
       covers: "You can ski downhill at Levi, Ylläs, Saariselkä, Ruka, Pyhä, Luosto, Suomu and Ounasvaara in Rovaniemi. You can also cross-country ski, go snowshoeing and ride a fat bike.",
-      whenToGo: 'Ruka and Levi usually open slopes as early as October. In most places you can ski from November or December to April. March and April have plenty of snow and daylight.',
+      whenToGo: 'Ruka and Levi open slopes as early as October. In most places you can ski from November or December to April. March and April have plenty of snow and daylight.',
       chooseTitle: 'Choosing a resort',
       choosing: 'Levi is fifteen minutes from the airport and has the most nightlife. Ylläs has long slopes and many ski trails. In Ruka you stay next to the slopes. Pyhä suits families. Ounasvaara is easy to reach from the centre of Rovaniemi, and Suomu is quiet.',
       bring: "You can rent skis or a board at every resort. Bring goggles and a face cover, because it is windy on the fell. Check the condition of the ski trails before you go.",
