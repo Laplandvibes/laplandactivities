@@ -198,10 +198,10 @@
     "lahde": "Wikimedia Commons File:Nopsa is taking a rest after the long journey (16719652219).jpg, Markus Trienke, CC BY-SA 2.0, 5472x3648 -> 1280 px, ei rajattu. https://commons.wikimedia.org/wiki/File:Nopsa_is_taking_a_rest_after_the_long_journey_(16719652219).jpg",
     "lisatty": "2026-12-24"
   },
-  "/images/retket/husky-reesta-katsottuna.webp": {
+  "/images/retket/husky-pikku-musta.webp": {
     "laji": "commons",
     "kohde": "Retkikauppa, retkikortti 239642",
-    "lahde": "Wikimedia Commons File:Dog sled pulled by dogs (Unsplash).jpg, fox jia foxjeef, CC0, 5760x3840 -> 1280 px, ei rajattu. https://commons.wikimedia.org/wiki/File:Dog_sled_pulled_by_dogs_(Unsplash).jpg",
+    "lahde": "Wikimedia Commons File:Whats up? (16285995173).jpg, Markus Trienke, CC BY-SA 2.0, 5472x3648 -> 1280 px, ei rajattu. https://commons.wikimedia.org/wiki/File:Whats_up%3F_(16285995173).jpg",
     "lisatty": "2026-12-24"
   },
   "/images/retket/husky-reki-ja-tarha.webp": {
@@ -462,12 +462,6 @@
     "lahde": "Wikimedia Commons File:Kuusamo, Finland - 49633674283.jpg, Ninara, CC BY 2.0, 4743x3162 -> 1280 px, ei rajattu. https://commons.wikimedia.org/wiki/File:Kuusamo,_Finland_-_49633674283.jpg",
     "lisatty": "2026-12-24"
   },
-  "/images/retket/nuotio-yossa.webp": {
-    "laji": "commons",
-    "kohde": "Retkikauppa, retkikortti 301248",
-    "lahde": "Wikimedia Commons File:Rovaniemi, Finland (Unsplash).jpg, Vincent Guth vingtcent, CC0, 6000x4004 -> 1280 px, ei rajattu. https://commons.wikimedia.org/wiki/File:Rovaniemi,_Finland_(Unsplash).jpg",
-    "lisatty": "2026-12-24"
-  },
   "/images/retket/pilkkija-jaalla.webp": {
     "laji": "commons",
     "kohde": "Retkikauppa, retkikortti 195392",
@@ -568,6 +562,12 @@
     "laji": "commons",
     "kohde": "Retkikauppa, retkikortti 192594",
     "lahde": "Wikimedia Commons File:Northern lights rayed bands above Vuopajanniemi, Inari, Lapland, Finland, 2018 March.jpg, Ximonic (Simo Räsänen), CC BY-SA 4.0, 2700x1800 -> 1280 px, ei rajattu. https://commons.wikimedia.org/wiki/File:Northern_lights_rayed_bands_above_Vuopajanniemi,_Inari,_Lapland,_Finland,_2018_March.jpg",
+    "lisatty": "2026-12-24"
+  },
+  "/images/retket/revontulikaari-inari.webp": {
+    "laji": "commons",
+    "kohde": "Retkikauppa, retkikortti 301248",
+    "lahde": "Wikimedia Commons File:Aurora ad Inari - 2.jpg, Daniele57C, CC BY 4.0, 6048x4024 -> 1280 px, ei rajattu. https://commons.wikimedia.org/wiki/File:Aurora_ad_Inari_-_2.jpg",
     "lisatty": "2026-12-24"
   },
   "/images/retket/riisitunturi-aamurusko.webp": {
