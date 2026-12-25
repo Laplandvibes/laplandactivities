@@ -69,7 +69,7 @@ const guides: Guides = {
       seasonSummer: "Sommaren tillhör älven. Torne älv är Europas största fritt strömmande laxälv, och vid Kukkolaforsen pågår det traditionella håvfisket fortfarande varje sommar. Green Zone Golf skickar dig fram och tillbaka över gränsen, fyra byten av land och tidszon på en runda, vilket bara fungerar på snöfri mark.",
       planTitle: 'Planera en resa till Torneå',
       planGetting: "Kemi flygplats ligger ett tiotal minuter från Kemi självt, och Torneå ungefär tjugofem minuter bort, så de två städerna fungerar som en enda resa. Torneå och Haparanda är en stad i två länder, gränsen går mitt genom affärsgatan och passeras till fots.",
-      planStay: 'Det här är det resmål i Lappland som lättast kombineras med en shoppingdag, med IKEA Haparanda alldeles vid gränsövergången och priser värda att jämföra på båda sidor. En eller två nätter räcker för isbrytaren och SnowExperience på vintern, eller för älven och golfbanan på sommaren.',
+      planStay: 'En eller två nätter räcker. På vintern hinner du med isbrytaren och snöparken. På sommaren hinner du besöka älven och spela golf. IKEA i Haparanda ligger precis vid gränsen.',
     },
     'pyha-luosto': {
       seasonsTitle: 'Pyhä-Luosto säsong för säsong',

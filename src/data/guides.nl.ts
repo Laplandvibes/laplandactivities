@@ -69,7 +69,7 @@ const guides: Guides = {
       seasonSummer: "De zomer is van de rivier. De Tornionjoki is de grootste vrij stromende zalmrivier van Europa, en bij de stroomversnellingen van Kukkolankoski wordt elke zomer nog traditioneel met het schepnet gevist. Green Zone Golf stuurt u heen en weer over de grens, vier keer van land en tijdzone wisselen in één ronde, wat alleen lukt op sneeuwvrije grond.",
       planTitle: 'Een reis naar Tornio plannen',
       planGetting: "De luchthaven Kemi ligt een minuut of tien van Kemi zelf, en Tornio ongeveer vijfentwintig minuten, dus de twee steden werken als één reis. Tornio en Haparanda zijn één stad in twee landen, de grens loopt midden door de winkelstraat en u steekt hem te voet over.",
-      planStay: 'Dit is de Laplandse bestemming die zich het makkelijkst laat combineren met een winkeldag, met IKEA Haparanda pal bij de grensovergang en prijzen die aan beide kanten het vergelijken waard zijn. Eén of twee nachten volstaan in de winter voor de ijsbreker en SnowExperience, in de zomer voor de rivier en de golfbaan.',
+      planStay: 'Eén of twee nachten is genoeg. In de winter hebt u tijd voor de ijsbreker en het sneeuwpark. In de zomer kunt u naar de rivier en golf spelen. De IKEA in Haparanda ligt vlak bij de grens.',
     },
     'pyha-luosto': {
       seasonsTitle: 'Pyhä-Luosto per seizoen',

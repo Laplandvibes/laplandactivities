@@ -70,7 +70,7 @@ const guides: Guides = {
       seasonSummer: 'Kesä kuuluu joelle. Tornionjoki on Euroopan suurin vapaana virtaava lohijoki, ja Kukkolankoskella perinteinen lippoaminen jatkuu joka kesä. Green Zone Golf heittelee pelaajaa rajan yli niin, että maa ja aikavyöhyke vaihtuvat kierroksen aikana neljästi, se onnistuu vain sulan maan aikaan.',
       planTitle: 'Tornion matkan suunnittelu',
       planGetting: "Kemin lentoasemalta on Kemiin itseensä noin kymmenen minuuttia, ja Tornioon noin kaksikymmentäviisi, joten kaupungit toimivat yhtenä matkana. Tornio ja Haaparanta ovat yksi kaupunki kahdessa maassa, raja kulkee keskellä kauppakatua ja sen ylittää jalan.",
-      planStay: "Tämä on helpoin Lapin kohde yhdistää ostospäivään. IKEA Haaparanta on aivan rajanylityksen vieressä ja hinnat kannattaa vertailla molemmin puolin. Yksi tai kaksi yötä riittää talvella jäänmurtajaan ja LumiLinnan alueeseen, kesällä jokeen ja golfkierrokseen.",
+      planStay: "Yksi tai kaksi yötä riittää. Talvella ehdit jäänmurtajalle ja lumipuistoon. Kesällä ehdit joelle ja pelaamaan golfia. Haaparannan IKEA on aivan rajan vieressä.",
     },
     'pyha-luosto': {
       seasonsTitle: 'Pyhä-Luosto kausi kerrallaan',

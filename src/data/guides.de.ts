@@ -69,7 +69,7 @@ const guides: Guides = {
       seasonSummer: 'Der Sommer gehört dem Fluss. Der Tornionjoki ist der größte frei fließende Lachsfluss Europas, und an den Stromschnellen von Kukkolankoski wird jeden Sommer noch traditionell mit dem Kescher gefischt. Green Zone Golf schickt Sie über die Grenze hin und her, viermal Land- und Zeitzonenwechsel pro Runde, was nur bei schneefreiem Boden funktioniert.',
       planTitle: 'Eine Reise nach Tornio planen',
       planGetting: "Vom Flughafen Kemi sind es etwa zehn Minuten nach Kemi selbst, und Tornio liegt rund fünfundzwanzig Minuten entfernt, beide Städte lassen sich also als eine Reise behandeln. Tornio und Haparanda sind eine Stadt in zwei Ländern. Die Grenze verläuft mitten durch die Einkaufsstraße und wird zu Fuß überquert.",
-      planStay: 'Dies ist das lappländische Ziel, das sich am leichtesten mit einem Einkaufstag verbinden lässt, mit IKEA Haparanda direkt am Übergang und Preisen, die sich beidseitig zu vergleichen lohnen. Ein bis zwei Nächte genügen im Winter für Eisbrecher und SnowExperience, im Sommer für Fluss und Golfplatz.',
+      planStay: 'Ein bis zwei Nächte genügen. Im Winter haben Sie Zeit für den Eisbrecher und den Schneepark. Im Sommer können Sie an den Fluss fahren und Golf spielen. Das IKEA in Haparanda liegt direkt an der Grenze.',
     },
     'pyha-luosto': {
       seasonsTitle: 'Pyhä-Luosto Saison für Saison',

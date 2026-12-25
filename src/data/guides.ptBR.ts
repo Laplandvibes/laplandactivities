@@ -69,7 +69,7 @@ const guides: Guides = {
       seasonSummer: "O verão é do rio. O Tornionjoki é o maior rio de salmão de curso livre da Europa, e nas corredeiras de Kukkolankoski a pesca tradicional com puçá continua acontecendo todo verão. O Green Zone Golf manda você de um lado a outro da fronteira, quatro trocas de país e de fuso horário em uma volta, o que só funciona com o chão livre de neve.",
       planTitle: 'Planejando uma viagem a Tornio',
       planGetting: "O aeroporto de Kemi fica a uns dez minutos da própria Kemi, e Tornio a uns vinte e cinco minutos, então as duas cidades funcionam como uma viagem só. Tornio e Haparanda são uma cidade em dois países, a fronteira passa no meio da rua de comércio e se atravessa a pé.",
-      planStay: 'É o destino da Lapônia mais fácil de combinar com um dia de compras, com a IKEA Haparanda logo ao lado da travessia e preços que vale a pena comparar dos dois lados. Uma ou duas noites bastam no inverno para o quebra-gelo e o SnowExperience, ou no verão para o rio e o campo de golfe.',
+      planStay: 'Uma ou duas noites bastam. No inverno, dá tempo de conhecer o quebra-gelo e o parque de neve. No verão, você pode ir ao rio e jogar golfe. A IKEA de Haparanda fica bem ao lado da fronteira.',
     },
     'pyha-luosto': {
       seasonsTitle: 'Pyhä-Luosto estação por estação',

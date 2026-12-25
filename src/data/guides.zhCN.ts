@@ -69,7 +69,7 @@ const guides: Guides = {
       seasonSummer: "夏天属于河流。Tornionjoki 是欧洲最大的自由流淌鲑鱼河，Kukkolankoski 急流处至今每年夏天仍在进行传统抄网捕捞。Green Zone 高尔夫球场会让你来回跨越国界，一轮之内换四次国家和时区，只有地面无雪时才成立。",
       planTitle: '规划 Tornio 之行',
       planGetting: "Kemi 机场距 Kemi 市区约十分钟，距 Tornio 约二十五分钟，两座城市可以当作一次行程来安排。Tornio 与 Haparanda 是横跨两国的同一座城，国界从商业街正中穿过，步行即可越过。",
-      planStay: '这是拉普兰最容易和购物日搭配的目的地，IKEA Haparanda 就在过境点旁，两边的价格都值得比一比。冬天一两晚足够看破冰船和 SnowExperience，夏天则用来走河边和打一轮高尔夫。',
+      planStay: '住一两晚就够了。冬天可以乘破冰船、逛雪上乐园。夏天可以去河边，也可以打高尔夫。哈帕兰达的宜家就在边境旁。',
     },
     'pyha-luosto': {
       seasonsTitle: '皮哈-卢奥斯托的四季',

@@ -72,7 +72,7 @@ const guides: Guides = {
       seasonSummer: 'Summer belongs to the river. The Tornionjoki is the largest free-flowing salmon river in Europe, and at the Kukkolankoski rapids traditional dipnet fishing still runs each summer. Green Zone Golf sends you back and forth across the border, changing country and time zone four times in a round, which only works while the ground is clear.',
       planTitle: 'Planning a Tornio trip',
       planGetting: "Kemi airport is about ten minutes from Kemi itself, and Tornio is roughly twenty-five minutes away, so the two towns work as one trip. Tornio and Haparanda are a single town in two countries, the border runs through the middle of the shopping street and you cross it on foot.",
-      planStay: 'This is the easiest Lapland destination to combine with a shopping day, with IKEA Haparanda right by the crossing and prices worth comparing on both sides. One or two nights is enough for the icebreaker and SnowExperience in winter, or the river and the golf course in summer.',
+      planStay: 'One or two nights is enough. In winter you have time for the icebreaker and the snow park. In summer you can visit the river and play golf. The IKEA in Haparanda is right by the border.',
     },
     'pyha-luosto': {
       seasonsTitle: 'Pyhä-Luosto season by season',

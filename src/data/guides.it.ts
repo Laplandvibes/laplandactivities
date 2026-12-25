@@ -69,7 +69,7 @@ const guides: Guides = {
       seasonSummer: "L'estate appartiene al fiume. Il Tornionjoki è il più grande fiume da salmone a corso libero d'Europa, e alle rapide di Kukkolankoski la pesca tradizionale con il guadino si pratica ancora ogni estate. Il Green Zone Golf le fa attraversare il confine avanti e indietro, quattro cambi di Paese e di fuso in un giro, cosa che funziona solo con il terreno libero dalla neve.",
       planTitle: 'Organizzare un viaggio a Tornio',
       planGetting: "L'aeroporto di Kemi dista una decina di minuti da Kemi stessa, e Tornio circa venticinque minuti, quindi le due città funzionano come un viaggio solo. Tornio e Haparanda sono una città in due Paesi, il confine passa in mezzo alla via dello shopping e si attraversa a piedi.",
-      planStay: 'È la destinazione della Lapponia più facile da unire a una giornata di acquisti, con IKEA Haparanda proprio accanto al valico e prezzi che vale la pena confrontare su entrambi i lati. Una o due notti bastano d\'inverno per il rompighiaccio e SnowExperience, d\'estate per il fiume e il campo da golf.',
+      planStay: 'Bastano una o due notti. In inverno ha tempo per il rompighiaccio e il parco di neve. In estate può andare al fiume e giocare a golf. L’IKEA di Haparanda è proprio accanto al confine.',
     },
     'pyha-luosto': {
       seasonsTitle: 'Pyhä-Luosto stagione per stagione',

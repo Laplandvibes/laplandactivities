@@ -69,7 +69,7 @@ const guides: Guides = {
       seasonSummer: "L'été appartient au fleuve. Le Tornionjoki est le plus grand fleuve à saumons à cours libre d'Europe, et aux rapides de Kukkolankoski la pêche traditionnelle à l'épuisette a toujours lieu chaque été. Le Green Zone Golf vous fait franchir la frontière plusieurs fois, quatre changements de pays et de fuseau horaire dans un parcours, ce qui ne marche que sur un sol dégagé.",
       planTitle: 'Préparer un séjour à Tornio',
       planGetting: "L'aéroport de Kemi est à une dizaine de minutes de Kemi même, et Tornio à environ vingt-cinq minutes, les deux villes se visitent comme un seul séjour. Tornio et Haparanda forment une ville en deux pays, la frontière passe au milieu de la rue commerçante et se franchit à pied.",
-      planStay: 'C\'est la destination de Laponie la plus facile à combiner avec une journée shopping, avec IKEA Haparanda juste au passage de la frontière et des prix à comparer des deux côtés. Une ou deux nuits suffisent pour le brise-glace et SnowExperience en hiver, ou pour le fleuve et le golf en été.',
+      planStay: 'Une ou deux nuits suffisent. En hiver, vous avez le temps de voir le brise-glace et le parc de neige. En été, vous pouvez aller au bord du fleuve et jouer au golf. L’IKEA de Haparanda est juste à côté de la frontière.',
     },
     'pyha-luosto': {
       seasonsTitle: 'Pyhä-Luosto saison par saison',
