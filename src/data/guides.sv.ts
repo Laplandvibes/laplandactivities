@@ -65,11 +65,11 @@ const guides: Guides = {
     },
     tornio: {
       seasonsTitle: 'Torneå, Haparanda och Kemi säsong för säsong',
-      seasonWinter: 'Här bygger vintern i stället för att bara täcka. Snöparken vid SnowCastle-området i Kemi byggs upp från grunden varje vinter, och isbrytaren Sampo går ut i den frusna Bottenviken och låter passagerare som är minst 140 cm långa flyta i räddningsdräkt mellan isflaken. Inget av dem finns på sommaren, vilket gör det här till det enda resmålet i Lappland vars huvudattraktioner är strikt säsongsbundna.',
+      seasonWinter: 'Vinterns höjdpunkt är isbrytaren. Sampo går ut i den frusna Bottenviken och låter passagerare som är minst 140 cm långa flyta i räddningsdräkt mellan isflaken. Du checkar in i SnowCastle-området i Kemi, där det finns en hall med snö och is inomhus som är öppen året runt och en vinterpark på vintern. Själva snöslottet byggs inte längre.',
       seasonSummer: "Sommaren tillhör älven. Torne älv är Europas största fritt strömmande laxälv, och vid Kukkolaforsen pågår det traditionella håvfisket fortfarande varje sommar. Green Zone Golf skickar dig fram och tillbaka över gränsen, fyra byten av land och tidszon på en runda, vilket bara fungerar på snöfri mark.",
       planTitle: 'Planera en resa till Torneå',
       planGetting: "Kemi flygplats ligger ett tiotal minuter från Kemi självt, och Torneå ungefär tjugofem minuter bort, så de två städerna fungerar som en enda resa. Torneå och Haparanda är en stad i två länder, gränsen går mitt genom affärsgatan och passeras till fots.",
-      planStay: 'Det här är det resmål i Lappland som lättast kombineras med en shoppingdag, med IKEA Haparanda alldeles vid gränsövergången och priser värda att jämföra på båda sidor. En eller två nätter räcker för isbrytaren och SnowCastle på vintern, eller för älven och golfbanan på sommaren.',
+      planStay: 'En eller två nätter räcker. På vintern hinner du med isbrytaren och snöparken. På sommaren hinner du besöka älven och spela golf. IKEA i Haparanda ligger precis vid gränsen.',
     },
     'pyha-luosto': {
       seasonsTitle: 'Pyhä-Luosto säsong för säsong',

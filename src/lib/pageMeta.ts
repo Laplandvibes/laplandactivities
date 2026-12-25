@@ -93,7 +93,7 @@ const DESTINATION_META: Record<string, Partial<Record<Lang, string>>> = {
     fr: "La station de ski la plus au nord de Finlande, au bord du parc national Urho Kekkonen. Motoneige, aurores boréales, sauna à fumée de Kiilopää et orpaillage.",
     it: "La stazione sciistica più a nord della Finlandia, vicino al parco nazionale Urho Kekkonen. Motoslitte, aurora boreale, sauna a fumo e ricerca dell’oro.",
     nl: "Het noordelijkste skigebied van Finland, aan de rand van nationaal park Urho Kekkonen. Sneeuwscooters, noorderlicht, de rooksauna van Kiilopää en goudpannen.",
-    'pt-BR': "A estação de esqui mais ao norte da Finlândia, junto ao Parque Nacional Urho Kekkonen. Motos de neve, aurora boreal, sauna a fumaça e garimpo de ouro.",
+    'pt-BR': "A estação de esqui mais ao norte da Finlândia, junto ao Parque Nacional Urho Kekkonen. Motos de neve, aurora boreal, sauna de fumaça e garimpo de ouro.",
   },
   yllas: {
     fi: "Ylläksellä on 63 rinnettä tunturin kahdella puolella, ja pisin lasku on 3 km. Vieressä on Pallas-Yllästunturin kansallispuisto. Retket ja aktiviteetit.",

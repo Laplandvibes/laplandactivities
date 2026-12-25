@@ -60,6 +60,25 @@ export function destinationTitle(name: string, lang: string): string {
   return `${name}, ${tail}`;
 }
 
+/** Saman kategorian H1 retkihaun mukaan. Näkyvä nimi (category.name) pysyy ennallaan valikossa ja korteissa. */
+const CATEGORY_H1: Record<string, Record<string, string>> = {
+  'northern-lights': {
+    fi: "Revontuliretket",
+    en: "Northern Lights Tours",
+    sv: "Norrskensturer",
+    de: "Polarlicht-Touren",
+    es: "Excursiones de auroras boreales",
+    fr: "Excursions aurores boréales",
+    it: "Tour per l’aurora boreale",
+    nl: "Noorderlichttochten",
+    'pt-BR': "Passeios para ver a aurora boreal",
+    ja: "オーロラツアー",
+    ko: "오로라 투어",
+    'zh-CN': "极光团",
+  },
+};
+export const categoryH1 = (name: string, lang: string, slug: string): string => CATEGORY_H1[slug]?.[lang] ?? name;
+
 /** Kategoria, joka myy retkiä: hakusana on retki, ei ilmiö (SEO-asiantuntija 25.12.2026). Näkyvä nimi pysyy ennallaan. */
 const CATEGORY_TITLE: Record<string, Record<string, string>> = {
   'northern-lights': {

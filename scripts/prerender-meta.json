@@ -53,8 +53,8 @@
       ]
     },
     "de": {
-      "title": "Lappland Aktivitäten und Safaris",
-      "description": "Schneemobil-Safaris, Husky-Schlittenfahrten, Nordlichter-Touren und Rauchsaunen in Rovaniemi, Levi, Ylläs, Saariselkä und sechs weiteren Orten.",
+      "title": "Lappland-Aktivitäten und Safaris",
+      "description": "Schneemobil-Safaris, Husky-Schlittenfahrten, Nordlicht-Touren und Rauchsaunen in Rovaniemi, Levi, Ylläs, Saariselkä und sechs weiteren Orten.",
       "faq": [
         {
           "q": "Welche Aktivitäten kann man in Lappland unternehmen?",
@@ -79,7 +79,7 @@
       ]
     },
     "ja": {
-      "title": "フィンランドのラップランドでツアーとアクティビティ",
+      "title": "フィンランド・ラップランドのアクティビティとツアー",
       "description": "ロヴァニエミ、レヴィ、ユッラス、サーリセルカなど10の拠点で、スノーモービル、ハスキー犬ぞり、オーロラツアー、スモークサウナを予約できます。",
       "faq": [
         {
@@ -106,7 +106,7 @@
     },
     "es": {
       "title": "Actividades y excursiones en Laponia",
-      "description": "Safaris en moto de nieve, paseos en trineo de huskies, auroras y saunas de humo en Rovaniemi, Levi, Ylläs, Saariselkä y otros seis destinos.",
+      "description": "Safaris en moto de nieve, paseos en trineo de huskies, auroras boreales y saunas de humo en Rovaniemi, Levi, Ylläs, Saariselkä y otros seis destinos.",
       "faq": [
         {
           "q": "¿Qué actividades se pueden hacer en Laponia?",
@@ -132,7 +132,7 @@
     },
     "pt-BR": {
       "title": "Atividades e passeios na Lapônia",
-      "description": "Safáris de moto de neve, passeios de trenó com huskies, caça à aurora e saunas a fumaça em Rovaniemi, Levi, Ylläs, Saariselkä e mais seis destinos.",
+      "description": "Safáris de moto de neve, passeios de trenó com huskies, caça à aurora boreal e saunas de fumaça em Rovaniemi, Levi, Ylläs, Saariselkä e mais seis destinos.",
       "faq": [
         {
           "q": "Quais atividades dá para fazer na Lapônia?",
@@ -236,7 +236,7 @@
     },
     "it": {
       "title": "Escursioni e attività in Lapponia",
-      "description": "Safari in motoslitta, slitte trainate dai husky, cacce all'aurora e saune a fumo a Rovaniemi, Levi, Ylläs, Saariselkä e altre sei destinazioni.",
+      "description": "Safari in motoslitta, slitte trainate dagli husky, caccia all'aurora boreale e saune a fumo a Rovaniemi, Levi, Ylläs, Saariselkä e altre sei destinazioni.",
       "faq": [
         {
           "q": "Quali attività si possono fare in Lapponia?",
@@ -261,8 +261,8 @@
       ]
     },
     "nl": {
-      "title": "Lapland activiteiten en excursies",
-      "description": "Sneeuwscootersafari's, huskysledentochten, noorderlichtexcursies en rooksauna's in Rovaniemi, Levi, Ylläs, Saariselkä en zes andere bestemmingen.",
+      "title": "Activiteiten en excursies in Lapland",
+      "description": "Sneeuwscootersafari's, huskysledetochten, noorderlichtexcursies en rooksauna's in Rovaniemi, Levi, Ylläs, Saariselkä en zes andere bestemmingen.",
       "faq": [
         {
           "q": "Welke activiteiten kunt u in Lapland doen?",
@@ -287,7 +287,7 @@
       ]
     },
     "sv": {
-      "title": "Lappland resor och aktiviteter",
+      "title": "Resor och aktiviteter i Lappland",
       "description": "Skotersafari, hundspann, norrskensturer och rökbastu i Rovaniemi, Levi, Ylläs, Saariselkä och sex orter till.",
       "faq": [
         {
@@ -428,23 +428,23 @@
     },
     "ja": {
       "title": "Bear Kuusamo｜ラップランドの境のクマ観察ツアー",
-      "description": "Bear Kuusamoは、ラップランド境のクーサモ東部の森で野生のヒグマ観察ハイドを運営。夕方・一泊ツアー、5月1日〜9月30日。"
+      "description": "Bear Kuusamoは、ラップランドに接するクーサモ東部の国境の森で、野生のヒグマの観察小屋を運営。夕方ツアーと一泊ツアー、5月1日〜9月30日。"
     },
     "es": {
       "title": "Bear Kuusamo, observación ética de osos",
-      "description": "Bear Kuusamo lleva a escondites para ver osos pardos salvajes cerca de Kuusamo, al borde de Laponia. Tours de tarde y noche, 1 de mayo–30 de septiembre."
+      "description": "Bear Kuusamo lleva a puestos de observación de osos pardos salvajes cerca de Kuusamo, al borde de Laponia. Tours de tarde y noche, 1 de mayo–30 de septiembre."
     },
     "pt-BR": {
       "title": "Bear Kuusamo, observação ética de ursos",
       "description": "A Bear Kuusamo leva você a esconderijos para ver ursos-pardos selvagens a leste de Kuusamo, na borda da Lapônia. De 1º de maio a 30 de setembro."
     },
     "zh-CN": {
-      "title": "Bear Kuusamo，在芬兰拉普兰边缘进行合乎道德的观熊",
-      "description": "Bear Kuusamo 在库萨莫以东、拉普兰边缘的边境森林中经营导览观熊掩体，观察野生棕熊。傍晚团与过夜团，5月1日至9月30日。"
+      "title": "Bear Kuusamo，在芬兰拉普兰边缘负责任地观熊",
+      "description": "Bear Kuusamo 在库萨莫以东、拉普兰边缘的边境森林中设有观熊掩体，由向导带队观察野生棕熊。傍晚团与过夜团，5月1日至9月30日。"
     },
     "ko": {
-      "title": "핀란드와 라플란드 경계의 윤리적인 곰 관찰, Bear Kuusamo",
-      "description": "Bear Kuusamo는 라플란드 경계에 자리한 쿠사모 동쪽 국경 숲에서 야생 불곰을 관찰하는 가이드 은신처를 운영합니다. 저녁 투어와 1박 투어, 5월 1일부터 9월 30일까지."
+      "title": "라플란드 경계에서 하는 핀란드의 윤리적인 곰 관찰, Bear Kuusamo",
+      "description": "Bear Kuusamo는 라플란드 경계에 자리한 쿠사모 동쪽 국경 숲에서 야생 불곰을 가이드와 함께 관찰하는 은신처를 운영합니다. 저녁 투어와 1박 투어, 5월 1일부터 9월 30일까지."
     },
     "fr": {
       "title": "Bear Kuusamo, observation des ours en Finlande",
@@ -460,7 +460,7 @@
     },
     "sv": {
       "title": "Bear Kuusamo, etisk björnskådning vid Lapplands gräns",
-      "description": "Bear Kuusamo tar dig till gömslen för att se vilda brunbjörnar i gränsskogarna öster om Kuusamo, vid kanten av Lappland."
+      "description": "Bear Kuusamo tar dig till gömslen för att se vilda brunbjörnar i gränsskogarna öster om Kuusamo, vid Lapplands gräns."
     }
   },
   "/categories": {
@@ -478,7 +478,7 @@
     },
     "ja": {
       "title": "ラップランドのアクティビティを種類から探す",
-      "description": "カテゴリー別に北極アクティビティを閲覧。アドベンチャー、動物体験、オーロラ、ウィンタースポーツ、ウェルネス、文化、夏の冒険、食体験。"
+      "description": "北極圏のアクティビティをカテゴリー別に紹介。アドベンチャー、動物体験、オーロラ、ウィンタースポーツ、ウェルネス、文化、夏の冒険、食体験。"
     },
     "es": {
       "title": "Actividades en Laponia por tipo",
@@ -486,7 +486,7 @@
     },
     "pt-BR": {
       "title": "Atividades na Lapônia por tipo",
-      "description": "Veja atividades árticas por categoria, aventura, experiências com animais, aurora boreal, esportes de inverno, bem-estar, cultura, verão e gastronomia."
+      "description": "Veja atividades árticas por categoria, de aventura e experiências com animais a aurora boreal, esportes de inverno, bem-estar, cultura, verão e gastronomia."
     },
     "zh-CN": {
       "title": "拉普兰活动分类",
@@ -494,7 +494,7 @@
     },
     "ko": {
       "title": "라플란드 액티비티 종류별 보기",
-      "description": "카테고리별 북극 액티비티, 어드벤처, 동물 체험, 오로라, 겨울 스포츠, 웰니스, 문화, 여름 액티비티, 음식."
+      "description": "북극 액티비티를 카테고리별로 둘러보세요. 어드벤처, 동물 체험, 오로라, 겨울 스포츠, 웰니스, 문화, 여름 액티비티, 음식."
     },
     "fr": {
       "title": "Activités en Laponie par thème",
@@ -502,11 +502,11 @@
     },
     "it": {
       "title": "Attività in Lapponia per tipo",
-      "description": "Sfogli le attività artiche per categoria, avventura, animali, aurora, sport invernali, benessere, cultura, estate e gastronomia."
+      "description": "Sfogli le attività artiche per categoria, tra avventura, animali, aurora boreale, sport invernali, benessere, cultura, estate e gastronomia."
     },
     "nl": {
       "title": "Activiteiten in Lapland per soort",
-      "description": "Blader door arctische activiteiten per categorie, avontuur, dieren, noorderlicht, wintersport, wellness, cultuur, zomer en eten en drinken."
+      "description": "Blader door arctische activiteiten per categorie, van avontuur, dieren en noorderlicht tot wintersport, wellness, cultuur, zomer en eten en drinken."
     },
     "sv": {
       "title": "Aktiviteter i Lappland efter typ",
@@ -547,7 +547,7 @@
       "description": "목적지별 투어와 액티비티. 로바니에미, 레비, 윌래스, 사리셀카, 이나리, 루카, 퓌해-루오스토, 케미야르비, 포시오, 토르니오 가운데 고르세요."
     },
     "fr": {
-      "title": "Destinations Laponie & Kuusamo",
+      "title": "Destinations en Laponie et à Kuusamo",
       "description": "Excursions et activités par destination. Rovaniemi, Levi, Ylläs, Saariselkä, Inari, Ruka, Pyhä-Luosto, Kemijärvi, Posio et Tornio. Choisissez la vôtre."
     },
     "it": {
@@ -566,15 +566,15 @@
   "/privacy": {
     "en": {
       "title": "Privacy Policy",
-      "description": "How LaPeso Oy (LaplandActivities) processes personal data: newsletter signups, analytics and affiliate cookies. GDPR and ePrivacy compliant."
+      "description": "How LaPeso Oy (LaplandActivities) processes personal data in newsletter sign-ups, analytics and affiliate cookies. GDPR and ePrivacy compliant."
     },
     "fi": {
       "title": "Tietosuojakäytäntö",
-      "description": "Miten LaPeso Oy (LaplandActivities) käsittelee henkilötietoja: uutiskirjeen tilaukset, analytiikka ja kumppanuusevästeet. GDPR- ja ePrivacy-yhteensopiva."
+      "description": "Miten LaPeso Oy (LaplandActivities) käsittelee henkilötietoja uutiskirjeen tilauksissa, analytiikassa ja kumppanievästeissä. GDPR- ja ePrivacy-yhteensopiva."
     },
     "de": {
       "title": "Datenschutzerklärung",
-      "description": "Wie LaPeso Oy (LaplandActivities) personenbezogene Daten verarbeitet: Newsletter-Anmeldungen, Analyse und Affiliate-Cookies. DSGVO- und ePrivacy-konform."
+      "description": "Wie LaPeso Oy (LaplandActivities) personenbezogene Daten bei Newsletter-Anmeldungen, Analyse und Affiliate-Cookies verarbeitet. DSGVO- und ePrivacy-konform."
     },
     "ja": {
       "title": "プライバシーポリシー｜LaplandActivities",
@@ -582,15 +582,15 @@
     },
     "es": {
       "title": "Política de privacidad",
-      "description": "Cómo LaPeso Oy (LaplandActivities) trata sus datos: boletín, analítica y cookies de afiliación. Conforme al RGPD y la ePrivacy."
+      "description": "Cómo LaPeso Oy (LaplandActivities) trata sus datos en el boletín, la analítica y las cookies de afiliación. Conforme al RGPD y la ePrivacy."
     },
     "pt-BR": {
       "title": "Política de privacidade",
-      "description": "Como a LaPeso Oy (LaplandActivities) trata seus dados: newsletter, análise de uso e cookies de afiliação. Conforme GDPR e ePrivacy."
+      "description": "Como a LaPeso Oy (LaplandActivities) trata seus dados na newsletter, na análise de uso e nos cookies de afiliação. Conforme GDPR e ePrivacy."
     },
     "zh-CN": {
       "title": "隐私政策",
-      "description": "LaPeso Oy（LaplandActivities）如何处理个人数据：通讯订阅、访问分析与联盟推广 Cookie。符合 GDPR 与 ePrivacy 要求。"
+      "description": "LaPeso Oy（LaplandActivities）如何处理通讯订阅、访问分析与联盟推广 Cookie 涉及的个人数据。符合 GDPR 与 ePrivacy 要求。"
     },
     "ko": {
       "title": "개인정보 처리방침",
@@ -598,33 +598,33 @@
     },
     "fr": {
       "title": "Politique de confidentialité",
-      "description": "Comment LaPeso Oy (LaplandActivities) traite vos données : inscriptions newsletter, mesure d'audience et cookies d'affiliation. RGPD et ePrivacy."
+      "description": "Comment LaPeso Oy (LaplandActivities) traite vos données pour la newsletter, la mesure d'audience et les cookies d'affiliation. RGPD et ePrivacy."
     },
     "it": {
       "title": "Informativa sulla privacy",
-      "description": "Come LaPeso Oy (LaplandActivities) tratta i dati personali: iscrizioni alla newsletter, statistiche e cookie di affiliazione. Conforme a GDPR ed ePrivacy."
+      "description": "Come LaPeso Oy (LaplandActivities) tratta i dati personali per newsletter, statistiche e cookie di affiliazione. Conforme a GDPR ed ePrivacy."
     },
     "nl": {
       "title": "Privacybeleid",
-      "description": "Hoe LaPeso Oy (LaplandActivities) persoonsgegevens verwerkt: nieuwsbriefaanmeldingen, statistieken en affiliate-cookies. AVG- en ePrivacy-conform."
+      "description": "Hoe LaPeso Oy (LaplandActivities) persoonsgegevens verwerkt, van nieuwsbriefaanmeldingen en statistieken tot affiliatecookies. AVG- en ePrivacy-conform."
     },
     "sv": {
       "title": "Integritetspolicy",
-      "description": "Så behandlar LaPeso Oy (LaplandActivities) personuppgifter: nyhetsbrevsanmälningar, analys och affiliatecookies. Följer GDPR och ePrivacy."
+      "description": "Så behandlar LaPeso Oy (LaplandActivities) personuppgifter, från nyhetsbrevsanmälningar och analys till affiliatecookies. Följer GDPR och ePrivacy."
     }
   },
   "/terms": {
     "en": {
       "title": "Terms of Use",
-      "description": "Terms of use for laplandactivities.fi: content and licensing, affiliate disclosure, liability and editorial standards. Operated by LaPeso Oy, Finland."
+      "description": "Terms of use for laplandactivities.fi, covering content and licensing, affiliate disclosure, liability and editorial standards. Operated by LaPeso Oy, Finland."
     },
     "fi": {
       "title": "Käyttöehdot",
-      "description": "Sivuston laplandactivities.fi käyttöehdot: sisältö ja käyttöoikeudet, kumppanuuslinkkien ilmoitus, vastuut ja toimitukselliset periaatteet. LaPeso Oy, Suomi."
+      "description": "Sivuston laplandactivities.fi käyttöehdot. Sisältö ja käyttöoikeudet, kumppanilinkit, vastuut ja toimitukselliset periaatteet. LaPeso Oy, Suomi."
     },
     "de": {
       "title": "Nutzungsbedingungen",
-      "description": "Nutzungsbedingungen für laplandactivities.fi: Inhalte, Affiliate-Hinweis, Haftung und redaktionelle Standards. Betrieben von LaPeso Oy, Finnland."
+      "description": "Nutzungsbedingungen für laplandactivities.fi mit Angaben zu Inhalten, Affiliate-Links, Haftung und redaktionellen Standards. Betrieben von LaPeso Oy, Finnland."
     },
     "ja": {
       "title": "利用規約｜LaplandActivities",
@@ -632,15 +632,15 @@
     },
     "es": {
       "title": "Condiciones de uso",
-      "description": "Condiciones de uso de laplandactivities.fi: contenidos, licencias, enlaces de afiliación, responsabilidad y normas editoriales. Gestionado por LaPeso Oy."
+      "description": "Condiciones de uso de laplandactivities.fi. Contenidos, licencias, enlaces de afiliación, responsabilidad y normas editoriales. Gestionado por LaPeso Oy."
     },
     "pt-BR": {
       "title": "Termos de uso",
-      "description": "Termos de uso do laplandactivities.fi: conteúdo, licenças, afiliação, responsabilidade e padrões editoriais. Operado pela LaPeso Oy, Finlândia."
+      "description": "Termos de uso do laplandactivities.fi, com conteúdo, licenças, afiliação, responsabilidade e padrões editoriais. Operado pela LaPeso Oy, Finlândia."
     },
     "zh-CN": {
       "title": "使用条款",
-      "description": "laplandactivities.fi 的使用条款：内容与授权、联盟链接披露、责任范围与编辑准则。由芬兰 LaPeso Oy 运营。"
+      "description": "laplandactivities.fi 的使用条款，涵盖内容与授权、联盟链接披露、责任范围与编辑准则。由芬兰 LaPeso Oy 运营。"
     },
     "ko": {
       "title": "이용약관",
@@ -648,19 +648,19 @@
     },
     "fr": {
       "title": "Conditions d'utilisation",
-      "description": "Conditions d'utilisation de laplandactivities.fi : contenus, licences, affiliation, responsabilité et règles éditoriales. Exploité par LaPeso Oy."
+      "description": "Conditions d'utilisation de laplandactivities.fi, avec contenus, licences, affiliation, responsabilité et règles éditoriales. Exploité par LaPeso Oy."
     },
     "it": {
       "title": "Condizioni d'uso",
-      "description": "Condizioni d'uso di laplandactivities.fi: contenuti e licenze, informativa sui link di affiliazione, responsabilità e standard editoriali. Gestito da LaPeso Oy."
+      "description": "Condizioni d'uso di laplandactivities.fi, con contenuti, licenze, link di affiliazione, responsabilità e standard editoriali. Gestito da LaPeso Oy."
     },
     "nl": {
       "title": "Gebruiksvoorwaarden",
-      "description": "Gebruiksvoorwaarden van laplandactivities.fi: inhoud, licenties, affiliate-informatie, aansprakelijkheid en redactionele normen."
+      "description": "Gebruiksvoorwaarden van laplandactivities.fi over inhoud, licenties, affiliate-informatie, aansprakelijkheid en redactionele normen."
     },
     "sv": {
       "title": "Användarvillkor",
-      "description": "Användarvillkor för laplandactivities.fi: innehåll och licenser, information om affiliatelänkar, ansvar och redaktionella principer."
+      "description": "Användarvillkor för laplandactivities.fi. Innehåll och licenser, information om affiliatelänkar, ansvar och redaktionella principer."
     }
   },
   "/cookie-policy": {
@@ -1386,7 +1386,7 @@
     },
     "pt-BR": {
       "title": "Saariselkä, atividades e passeios",
-      "description": "A estação de esqui mais ao norte da Finlândia, junto ao Parque Nacional Urho Kekkonen. Motos de neve, aurora boreal, sauna a fumaça e garimpo de ouro."
+      "description": "A estação de esqui mais ao norte da Finlândia, junto ao Parque Nacional Urho Kekkonen. Motos de neve, aurora boreal, sauna de fumaça e garimpo de ouro."
     },
     "zh-CN": {
       "title": "萨利色尔卡活动与旅行团",

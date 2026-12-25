@@ -861,12 +861,12 @@ const d: LangData = {
       "category": "Aventura"
     },
     "tor-snowcastle": {
-      "title": "LumiLinna SnowCastle Kemi",
-      "description": "La famosa tradición del castillo de nieve de Kemi continúa como el SnowCastle Winter Park y el mundo de nieve cubierto SnowExperience365, abierto todo el año, con esculturas y restaurante de hielo. El castillo completo ya no se construye cada año.",
+      "title": "Zona del SnowCastle, Kemi",
+      "description": "SnowExperience es una sala cubierta con nieve y hielo de verdad en la zona del SnowCastle, abierta todo el año, con esculturas, tobogán, bar y mesas de hielo. La exposición de gemas está en el mismo edificio. El castillo de nieve en sí lleva años sin construirse, pero en invierno la zona tiene un parque de invierno.",
       "highlights": [
         "Abierto todo el año",
-        "Restaurante de hielo",
-        "Capilla de hielo"
+        "Tobogán y bar de hielo",
+        "Exposición de gemas"
       ],
       "duration": "1-2 h",
       "difficulty": "Fácil",
