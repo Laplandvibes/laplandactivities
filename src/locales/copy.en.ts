@@ -378,11 +378,11 @@ const en: SectionCopy = {
       },
       "ruk-husky": {
         "duration": "2 hours, of which about 1 hour on the sled",
-        "age": "The driver must be over 15. Younger guests sit in the sled. The child ticket is for ages 1–14",
+        "age": "An adult drives the team. Children and teenagers sit in the sled. The child ticket is for ages 1–14",
         "group": "4–10 people",
         "notFor": [
           "People who are not fit enough to drive the dogs",
-          "Under-15s who want to drive",
+          "Children and teenagers who want to drive",
           "You, if the tour must run for certain. If there are fewer than 4 guests, it is cancelled and you get your money back",
           "People without winter clothes. Clothes are not included"
         ]

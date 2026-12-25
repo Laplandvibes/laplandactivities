@@ -52,7 +52,7 @@ const guides: Guides = {
       seasonWinter: 'A Ruka di solito si può sciare da ottobre a maggio, perché la neve viene conservata durante l’estate. Le piste sono 41 e gli impianti di risalita 22, e il paese è accanto alle piste. Può anche andare in motoslitta e in slitta con gli husky. A Korouoma ci si arrampica sulle cascate ghiacciate.',
       seasonSummer: 'In estate può osservare gli orsi da un capanno e fare rafting sul fiume Kitkajoki. Il Karhunkierros è un sentiero di 81 chilometri nel parco nazionale di Oulanka. Sulle piste si può andare in mountain bike.',
       planTitle: 'Organizzare un viaggio a Ruka',
-      planGetting: 'Dall’aeroporto di Kuusamo ci vogliono circa 30 minuti. Ruka si trova a Kuusamo, appena a sud del confine della Lapponia. Noleggi un’auto se vuole visitare Oulanka, Korouoma o i capanni di osservazione degli orsi.',
+      planGetting: 'Dall’aeroporto di Kuusamo a Ruka ci sono 27 chilometri, circa mezz’ora in auto. Ruka si trova a Kuusamo, appena a sud del confine della Lapponia. Noleggi un’auto se vuole visitare Oulanka, Korouoma o i capanni di osservazione degli orsi.',
       planStay: 'Se vuole sciare, alloggi accanto alle piste. Così non Le serve l’auto. Prenoti il capanno di osservazione degli orsi con mesi di anticipo. Il Karhunkierros ha anche un percorso di 12 chilometri, che si fa a piedi in un giorno.',
     },
     posio: {

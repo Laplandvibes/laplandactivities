@@ -778,7 +778,7 @@ const d: LangData = {
     },
     "ruk-husky": {
       "title": "Safari con gli husky a Ruka",
-      "description": "Un giro di 10 km con gli husky a Ruka. Chi ha più di 15 anni guida la slitta, gli altri viaggiano come passeggeri. Poi conosce la Sua muta; accanto al fuoco, caffè fatto nel bricco e salsicce.",
+      "description": "Un giro di 10 km con gli husky a Ruka. Un adulto guida la muta, bambini e ragazzi stanno seduti nella slitta. Poi conosce la Sua muta; accanto al fuoco, caffè fatto nel bricco e salsicce.",
       "highlights": [
         "Guidi la sua slitta",
         "Visita al canile",

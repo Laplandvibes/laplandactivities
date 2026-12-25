@@ -639,11 +639,11 @@ const fi: SectionCopy = {
       },
       "ruk-husky": {
         "duration": "2 tuntia, josta reessä noin tunti",
-        "age": "Ohjaajan on oltava yli 15-vuotias. Nuoremmat istuvat kyydissä. Lapsen lippu on 1–14-vuotiaille",
+        "age": "Aikuinen ohjaa valjakkoa. Lapset ja nuoret istuvat kyydissä. Lapsen lippu on 1–14-vuotiaille",
         "group": "4–10 henkeä",
         "notFor": [
           "Ne, jotka eivät jaksa ohjata koiria",
-          "Alle 15-vuotiaat, jos he haluavat ohjata",
+          "Lapset ja nuoret, jotka haluavat ohjata itse",
           "Sinulle, jos retken pitää varmasti toteutua. Jos lähtijöitä on alle 4, retki perutaan ja saat rahat takaisin",
           "Ne, joilla ei ole talvivaatteita. Vaatteet eivät kuulu hintaan"
         ]

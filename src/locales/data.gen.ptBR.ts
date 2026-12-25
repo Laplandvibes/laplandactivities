@@ -778,7 +778,7 @@ const d: LangData = {
     },
     "ruk-husky": {
       "title": "Safári com huskies em Ruka",
-      "description": "Um passeio de 10 km com huskies em Ruka. Quem tem mais de 15 anos conduz o trenó, os outros vão como passageiros. Depois você conhece sua matilha e toma um café feito na fogueira, com salsichas.",
+      "description": "Um passeio de 10 km com huskies em Ruka. Um adulto conduz a matilha, e crianças e adolescentes vão sentados no trenó. Depois você conhece sua matilha e toma um café feito na fogueira, com salsichas.",
       "highlights": [
         "Conduza seu trenó",
         "Visita ao canil",

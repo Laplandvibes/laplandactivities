@@ -55,7 +55,7 @@ const guides: Guides = {
       seasonWinter: 'You can usually ski in Ruka from October to May, because snow is stored over the summer. There are 41 slopes and 22 lifts, and the village is next to them. You can also go snowmobiling and husky sledding. In Korouoma people climb frozen waterfalls.',
       seasonSummer: 'In summer you can watch bears from a hide and go rafting on the Kitkajoki river. Karhunkierros is an 81 km hiking trail in Oulanka National Park. You can ride a mountain bike on the slopes.',
       planTitle: 'Planning a Ruka trip',
-      planGetting: 'It is about half an hour from Kuusamo Airport. Ruka is in Kuusamo, just south of the Lapland border. Rent a car if you want to visit Oulanka, Korouoma or the bear hides.',
+      planGetting: 'From Kuusamo Airport it is 27 kilometres to Ruka, about half an hour by car. Ruka is in Kuusamo, just south of the Lapland border. Rent a car if you want to visit Oulanka, Korouoma or the bear hides.',
       planStay: 'If you ski, stay next to the slopes. Then you do not need a car. Book a bear hide months ahead. Karhunkierros also has a 12 km route that you can walk in a day.',
     },
     posio: {

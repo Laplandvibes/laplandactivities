@@ -52,7 +52,7 @@ const guides: Guides = {
       seasonWinter: 'En Ruka se suele poder esquiar de octubre a mayo, porque la nieve se guarda durante el verano. Hay 41 pistas y 22 remontes, y el pueblo está junto a las pistas. También puede ir en moto de nieve y en trineo de huskies. En Korouoma se escalan cascadas heladas.',
       seasonSummer: 'En verano puede observar osos desde un puesto de observación y hacer rafting en el río Kitkajoki. Karhunkierros es una ruta de senderismo de 81 kilómetros en el parque nacional de Oulanka. En las pistas se puede montar en bicicleta de montaña.',
       planTitle: 'Planificar un viaje a Ruka',
-      planGetting: 'Desde el aeropuerto de Kuusamo hay unos 30 minutos. Ruka está en Kuusamo, justo al sur del límite de Laponia. Alquile un coche si quiere ir a Oulanka, a Korouoma o a los puestos de observación de osos.',
+      planGetting: 'Desde el aeropuerto de Kuusamo hay 27 kilómetros hasta Ruka, una media hora en coche. Ruka está en Kuusamo, justo al sur del límite de Laponia. Alquile un coche si quiere ir a Oulanka, a Korouoma o a los puestos de observación de osos.',
       planStay: 'Si va a esquiar, alójese junto a las pistas. Así no necesita coche. Reserve el puesto de observación de osos con meses de antelación. Karhunkierros tiene también una ruta de 12 kilómetros que se hace a pie en un día.',
     },
     posio: {

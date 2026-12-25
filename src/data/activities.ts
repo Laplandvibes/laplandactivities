@@ -922,7 +922,7 @@ export const activities: Activity[] = [
     duration: '1.5-2 hours',
     difficulty: 'Easy',
     season: ['winter', 'spring'],
-    description: "A 10 km husky ride at Ruka. Drivers over 15 steer the sled, others ride along. Afterwards you meet your dog team and have campfire coffee and sausages.",
+    description: "A 10 km husky ride at Ruka. An adult drives the team, children and teenagers sit in the sled. Afterwards you meet your dog team and have campfire coffee and sausages.",
     groupSize: '2-8',
     highlights: ['Drive your own sled', 'Kennel visit', 'Forest trails'],
   },

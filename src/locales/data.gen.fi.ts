@@ -838,7 +838,7 @@ const d: LangData = {
     },
     "ruk-husky": {
       "title": "Rukan huskysafari",
-      "description": "10 km:n huskyajelu Rukalla. Yli 15-vuotiaat ohjastavat, muut matkustavat kyydissä. Lopuksi tapaat valjakkosi koirat, ja nuotiolla on nokipannukahvia ja makkaraa.",
+      "description": "10 km:n huskyajelu Rukalla. Aikuinen ohjaa valjakkoa, lapset ja nuoret istuvat kyydissä. Lopuksi tapaat valjakkosi koirat, ja nuotiolla on nokipannukahvia ja makkaraa.",
       "highlights": [
         "Ohjaat omaa rekeäsi",
         "Kennelvierailu",

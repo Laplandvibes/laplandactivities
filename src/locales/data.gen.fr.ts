@@ -778,7 +778,7 @@ const d: LangData = {
     },
     "ruk-husky": {
       "title": "Safari en traîneau à huskies à Ruka",
-      "description": "Une balade de 10 km en traîneau à huskies à Ruka. Les participants de plus de 15 ans dirigent le traîneau, les autres sont passagers. Ensuite, vous rencontrez votre attelage, puis vous prenez un café préparé sur le feu de camp et des saucisses.",
+      "description": "Une balade de 10 km en traîneau à huskies à Ruka. Un adulte conduit l’attelage, les enfants et les adolescents sont assis dans le traîneau. Ensuite, vous rencontrez votre attelage, puis vous prenez un café préparé sur le feu de camp et des saucisses.",
       "highlights": [
         "Pilotez votre propre traîneau",
         "Visite du chenil",

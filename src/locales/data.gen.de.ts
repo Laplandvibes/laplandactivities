@@ -838,7 +838,7 @@ const d: LangData = {
     },
     "ruk-husky": {
       "title": "Husky-Safari in Ruka",
-      "description": "Eine 10 km lange Huskyfahrt in Ruka. Wer über 15 ist, lenkt den Schlitten, die anderen fahren mit. Danach lernen Sie Ihr Hundegespann kennen, und es gibt Kaffee vom Lagerfeuer und Würstchen.",
+      "description": "Eine 10 km lange Huskyfahrt in Ruka. Ein Erwachsener lenkt das Gespann, Kinder und Jugendliche fahren im Schlitten mit. Danach lernen Sie Ihr Hundegespann kennen, und es gibt Kaffee vom Lagerfeuer und Würstchen.",
       "highlights": [
         "Lenken Sie Ihren eigenen Schlitten",
         "Kennelbesuch",

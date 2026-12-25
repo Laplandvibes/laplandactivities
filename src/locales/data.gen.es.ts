@@ -778,7 +778,7 @@ const d: LangData = {
     },
     "ruk-husky": {
       "title": "Safari con huskies en Ruka",
-      "description": "Un paseo de 10 km con huskies en Ruka. Quienes tienen más de 15 años conducen el trineo y los demás van como pasajeros. Después conoce a los perros de su tiro, y junto al fuego hay café hervido y salchichas.",
+      "description": "Un paseo de 10 km con huskies en Ruka. Un adulto conduce el tiro, y los niños y adolescentes van sentados en el trineo. Después conoce a los perros de su tiro, y junto al fuego hay café hervido y salchichas.",
       "highlights": [
         "Conduzca su propio trineo",
         "Visita al criadero",

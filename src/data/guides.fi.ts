@@ -53,7 +53,7 @@ const guides: Guides = {
       seasonWinter: 'Rukalla voi yleensä lasketella lokakuusta toukokuuhun, sillä lunta säilötään kesän yli. Rinteitä on 41 ja hissejä 22, ja kylä on rinteiden vieressä. Voit myös ajaa kelkalla ja huskyilla. Korouomassa kiivetään jäätyneillä putouksilla.',
       seasonSummer: 'Kesällä voit katsella karhuja kojusta ja laskea koskea Kitkajoella. Karhunkierros on 81 kilometrin vaellusreitti Oulangan kansallispuistossa. Rinteissä voi ajaa maastopyörällä.',
       planTitle: 'Suunnittele matka Rukalle',
-      planGetting: 'Kuusamon lentoasemalta on noin puoli tuntia. Ruka on Kuusamossa, aivan Lapin rajan eteläpuolella. Vuokraa auto, jos haluat käydä Oulangassa, Korouomassa tai karhukojuilla.',
+      planGetting: 'Kuusamon lentoasemalta on Rukalle 27 kilometriä, autolla noin puoli tuntia. Ruka on Kuusamossa, aivan Lapin rajan eteläpuolella. Vuokraa auto, jos haluat käydä Oulangassa, Korouomassa tai karhukojuilla.',
       planStay: 'Jos lasket, majoitu rinteen vieressä. Silloin et tarvitse autoa. Varaa karhukoju kuukausia ennen. Karhunkierroksella on myös 12 kilometrin reitti, jonka kävelet yhdessä päivässä.',
     },
     posio: {
