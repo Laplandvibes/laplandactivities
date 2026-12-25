@@ -1,0 +1,14 @@
+// Yläpalkki kaikilla 12 kielellä: mahtuuko rivi ja kuinka paljon tilaa jää. node navi.mjs <osoite> <ulos>. Yksi sivu per kieli, leveyttä vaihdetaan ilman uutta latausta.
+import { mkdirSync } from 'node:fs';
+import { chromium as KONE } from 'playwright-core'; const chromium = { launch: (o = {}) => KONE.launch({ channel: 'chrome', ...o }) };
+const [U, OUT] = process.argv.slice(2); mkdirSync(OUT, { recursive: true });
+const K = { en: '/', fi: '/fi/', de: '/de/', ja: '/ja/', es: '/es/', br: '/br/', cn: '/cn/', kr: '/kr/', fr: '/fr/', it: '/it/', nl: '/nl/', sv: '/sv/' };
+const L = { en: 'en-GB', fi: 'fi-FI', de: 'de-DE', ja: 'ja-JP', es: 'es-ES', br: 'pt-BR', cn: 'zh-CN', kr: 'ko-KR', fr: 'fr-FR', it: 'it-IT', nl: 'nl-NL', sv: 'sv-SE' };
+// Vierityspalkki näkyvissä kuten oikealla koneella (JONO rivi 14).
+const b = await chromium.launch({ ignoreDefaultArgs: ['--hide-scrollbars'] }); const jono = Object.keys(K); let viat = 0;
+await Promise.all([0, 1].map(async () => { while (jono.length) { const k = jono.shift(); const c = await b.newContext({ viewport: { width: 1280, height: 700 }, locale: L[k] }); const p = await c.newPage(); const rivi = [];
+  await p.goto(U + K[k], { waitUntil: 'load', timeout: 60000 }); await p.waitForSelector('.lv-navrivi', { timeout: 30000 }); await p.evaluate(() => document.fonts.ready);
+  for (const w of [1280, 1366, 1440, 1536, 1024, 768, 390, 360]) { await p.setViewportSize({ width: w, height: 700 }); await p.waitForTimeout(250);
+    const m = await p.evaluate(() => { const r = document.querySelector('.lv-navrivi'), W = document.documentElement.clientWidth, nakyy = (e) => { const b = e.getBoundingClientRect(); return b.width > 0 && getComputedStyle(e).visibility !== 'hidden'; }; const lapset = [...r.children].filter(nakyy).map((e) => e.getBoundingClientRect()); let vali = 999; for (let i = 1; i < lapset.length; i++) vali = Math.min(vali, lapset[i].left - lapset[i - 1].right); const kork = [...r.querySelectorAll('a,button')].filter(nakyy).filter((e) => { const x = document.createRange(); x.selectNodeContents(e); return new Set([...x.getClientRects()].filter((q) => q.width > 4).map((q) => Math.round(q.top / 14))).size > 2; }).map((e) => e.textContent.trim().slice(0, 20)); return { lev: W, oikea: Math.round(W - Math.max(...lapset.map((q) => q.right))), vali: Math.round(vali), kork, sw: document.documentElement.scrollWidth - W }; });
+    const vika = m.oikea < 8 || m.vali < 2 || m.sw > 0; if (vika) viat++; if (w === 1280 && rivi.length === 0) rivi.push('sivun leveys ' + m.lev); rivi.push(`${w}: reuna ${m.oikea} väli ${m.vali}${m.sw > 0 ? ' YLIVUOTO ' + m.sw : ''}${vika ? ' VIKA' : ''}`); if ([1280, 390].includes(w)) await p.screenshot({ path: `${OUT}/${k}-${w}.png`, clip: { x: 0, y: 0, width: w, height: 90 } }); }
+  console.log(k.padEnd(3), rivi.join(' | ')); await c.close(); } })); await b.close(); console.log('vikoja', viat);
