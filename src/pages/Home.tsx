@@ -65,7 +65,7 @@ const SCANDINAVIANOUTDOOR_TUOTTEET: readonly SoTuote[] = [
   },
   {
     sku: '7028567100165',
-    title: 'Merinohousut',
+    title: 'Merino\u00adhousut',
     meta: 'Devold, naisten',
     price: 99.9,
     url: 'https://scandinavianoutdoor.fi/devold/vaatteet/alus-ja-valiasut/merinovilla-alusasut/expedition-housut-lady/?currency=EUR&delivery_country=FI&select-color=black&select-size=l',

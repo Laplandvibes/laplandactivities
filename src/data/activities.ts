@@ -73,7 +73,7 @@ export const activities: Activity[] = [
     duration: '4 hours',
     difficulty: 'Easy',
     season: ['winter', 'spring'],
-    description: 'Drive your own husky team through snowy forests for up to 18 km, then visit the kennel to meet the puppies and learn about arctic dog sledding.',
+    description: 'Drive your own husky team through snowy forests for up to 18 km, then visit the kennel to meet the puppies and learn about arctic dog sledding.',
     groupSize: '2-8',
     highlights: ['Drive your own sled', 'Puppy visit', 'Hot chocolate & snacks'],
     featured: true,
@@ -92,7 +92,7 @@ export const activities: Activity[] = [
     season: ['winter', 'spring'],
     description: 'Visit a traditional reindeer farm, enjoy a peaceful sleigh ride through winter wonderland, and learn about local reindeer-herding culture.',
     groupSize: '2-20',
-    highlights: ['Herding culture talk', '2 km sleigh ride', 'Reindeer feeding'],
+    highlights: ['Herding culture talk', '2 km sleigh ride', 'Reindeer feeding'],
   },
   {
     id: 'rov-husky-summer',
@@ -269,7 +269,7 @@ export const activities: Activity[] = [
     duration: 'Day pass',
     difficulty: 'Moderate',
     season: ['winter', 'spring'],
-    description: 'Ski resort with 44 slopes, 26 lifts, 230 km of cross-country trails, and a top-tier terrain park. Night skiing available, sometimes under the northern lights.',
+    description: 'Ski resort with 44 slopes, 26 lifts, 230 km of cross-country trails, and a top-tier terrain park. Night skiing available, sometimes under the northern lights.',
     groupSize: 'Unlimited',
     highlights: ['44 slopes', 'Terrain park', 'Night skiing'],
     featured: true,
@@ -292,7 +292,7 @@ export const activities: Activity[] = [
   },
   {
     id: 'lev-snowvillage',
-    title: 'SnowVillage Ice Hotel, 30 min from Levi',
+    title: 'SnowVillage Ice Hotel, 30 min from Levi',
     operator: 'Lapland Hotels SnowVillage',
     destination: 'Levi',
     destinationSlug: 'levi',
@@ -334,9 +334,9 @@ export const activities: Activity[] = [
     duration: '3 hours',
     difficulty: 'Easy',
     season: ['winter', 'spring'],
-    description: "About 15 km behind a husky team near Levi, two people per sled taking turns to drive. Afterwards you meet the dogs and warm up by the fire.",
+    description: "About 15 km behind a husky team near Levi, two people per sled taking turns to drive. Afterwards you meet the dogs and warm up by the fire.",
     groupSize: '2-8',
-    highlights: ['Drive your own sled', '15 km trail', 'Campfire break'],
+    highlights: ['Drive your own sled', '15 km trail', 'Campfire break'],
   },
   {
     id: 'lev-snowmobile',
@@ -464,9 +464,9 @@ export const activities: Activity[] = [
     duration: 'Day pass',
     difficulty: 'Moderate',
     season: ['winter', 'spring'],
-    description: 'Finland\'s longest slopes at 3 km on both sides of Ylläs fell. 63 slopes, a gondola, and about 300 km of groomed cross-country trails through the national park.',
+    description: 'Finland\'s longest slopes at 3 km on both sides of Ylläs fell. 63 slopes, a gondola, and about 300 km of groomed cross-country trails through the national park.',
     groupSize: 'Unlimited',
-    highlights: ['3 km longest run', '63 slopes', '300 km cross-country'],
+    highlights: ['3 km longest run', '63 slopes', '300 km cross-country'],
     featured: true,
   },
   {
@@ -593,9 +593,9 @@ export const activities: Activity[] = [
     duration: '3-5 hours',
     difficulty: 'Moderate',
     season: ['winter', 'spring'],
-    description: 'Ski along about 300 km of groomed trails through Pallas-Yllästunturi National Park. Routes for all levels from gentle lakeside loops to fell-top challenges.',
+    description: 'Ski along about 300 km of groomed trails through Pallas-Yllästunturi National Park. Routes for all levels from gentle lakeside loops to fell-top challenges.',
     groupSize: '1-10',
-    highlights: ['300 km trail network', 'National park scenery', 'Equipment rental'],
+    highlights: ['300 km trail network', 'National park scenery', 'Equipment rental'],
   },
 
   // === SAARISELKÄ ===
@@ -790,9 +790,9 @@ export const activities: Activity[] = [
     duration: '4-5 hours',
     difficulty: 'Moderate',
     season: ['summer', 'autumn', 'winter'],
-    description: 'Hike (or ski in winter) to one of Finland\'s most remote churches, built in 1760 in the wilderness. A beautiful 4.5 km trail through old-growth forest.',
+    description: 'Hike (or ski in winter) to one of Finland\'s most remote churches, built in 1760 in the wilderness. A beautiful 4.5 km trail through old-growth forest.',
     groupSize: '1-6',
-    highlights: ['Historic church', '4.5 km trail', 'Wilderness setting'],
+    highlights: ['Historic church', '4.5 km trail', 'Wilderness setting'],
   },
   {
     id: 'ina-aurora',
@@ -856,9 +856,9 @@ export const activities: Activity[] = [
     duration: '2-5 days',
     difficulty: 'Challenging',
     season: ['summer', 'autumn'],
-    description: 'Finland\'s most famous hiking trail runs 81 km through Oulanka National Park. Hanging bridges, rapids, waterfalls, and pristine boreal forest.',
+    description: 'Finland\'s most famous hiking trail runs 81 km through Oulanka National Park. Hanging bridges, rapids, waterfalls, and pristine boreal forest.',
     groupSize: '1-6',
-    highlights: ['81 km trail', 'Hanging bridges', 'Oulanka National Park'],
+    highlights: ['81 km trail', 'Hanging bridges', 'Oulanka National Park'],
     featured: true,
   },
   {
@@ -922,7 +922,7 @@ export const activities: Activity[] = [
     duration: '1.5-2 hours',
     difficulty: 'Easy',
     season: ['winter', 'spring'],
-    description: "A 10 km husky ride at Ruka. Drivers over 15 steer the sled, others ride along. Afterwards you meet your dog team and have campfire coffee and sausages.",
+    description: "A 10 km husky ride at Ruka. Drivers over 15 steer the sled, others ride along. Afterwards you meet your dog team and have campfire coffee and sausages.",
     groupSize: '2-8',
     highlights: ['Drive your own sled', 'Kennel visit', 'Forest trails'],
   },
@@ -1022,9 +1022,9 @@ export const activities: Activity[] = [
     duration: '6.5-7 hours',
     difficulty: 'Easy',
     season: ['winter'],
-    description: 'Cruise through the frozen Baltic Sea on an icebreaker, then float in the frozen sea wearing a survival suit. A bucket-list Arctic experience. You need to be at least 140 cm tall to float.',
+    description: 'Cruise through the frozen Baltic Sea on an icebreaker, then float in the frozen sea wearing a survival suit. A bucket-list Arctic experience. You need to be at least 140 cm tall to float.',
     groupSize: '2-150',
-    highlights: ['Icebreaker cruise', 'Sea floating, 140 cm+', 'Bucket-list trip'],
+    highlights: ['Icebreaker cruise', 'Sea floating, 140 cm+', 'Bucket-list trip'],
     featured: true,
   },
   {
@@ -1157,7 +1157,7 @@ export const activities: Activity[] = [
     season: ['winter', 'spring'],
     description: 'A national-park ski resort with a 280-metre vertical drop. There is gentle family terrain on one side and, on the other, Huttu-Ukko, a mogul slope that has hosted World Cup freestyle skiing. Lift tickets and rentals are at the resort.',
     groupSize: 'Unlimited',
-    highlights: ['280 m vertical', 'World Cup mogul slope', 'Family-friendly terrain'],
+    highlights: ['280 m vertical', 'World Cup mogul slope', 'Family-friendly terrain'],
   },
   {
     id: 'pyh-aurora-snowshoe',
@@ -1205,7 +1205,7 @@ export const activities: Activity[] = [
     duration: '2 hours',
     difficulty: 'Easy',
     season: ['winter', 'spring'],
-    description: 'Drive your own sled on a 5 km forest loop with a small group, then meet the dogs and their handlers at the farm. Groups are just a few sleds at a time, so you get proper instruction instead of a queue.',
+    description: 'Drive your own sled on a 5 km forest loop with a small group, then meet the dogs and their handlers at the farm. Groups are just a few sleds at a time, so you get proper instruction instead of a queue.',
     groupSize: '2-8',
     highlights: ['Drive your own sled', 'Small groups only', 'Meet the dogs afterwards'],
   },
@@ -1221,9 +1221,9 @@ export const activities: Activity[] = [
     duration: 'Day pass',
     difficulty: 'Moderate',
     season: ['winter', 'spring'],
-    description: 'A quiet fell resort on the Arctic Circle, about 40 minutes from Kemijärvi. It has 10 long slopes, the longest 1.7 km, plus 75 km of cross-country trails, 25 km of them lit. People have skied here since 1965, and lift queues are famously short.',
+    description: 'A quiet fell resort on the Arctic Circle, about 40 minutes from Kemijärvi. It has 10 long slopes, the longest 1.7 km, plus 75 km of cross-country trails, 25 km of them lit. People have skied here since 1965, and lift queues are famously short.',
     groupSize: 'Unlimited',
-    highlights: ['10 long slopes, longest 1.7 km', '75 km of cross-country trails', 'On the Arctic Circle'],
+    highlights: ['10 long slopes, longest 1.7 km', '75 km of cross-country trails', 'On the Arctic Circle'],
   },
   {
     id: 'kem-santas-village',
@@ -1491,8 +1491,8 @@ export const GYG_PRODUCT: Record<string, string> = {
   'ina-sami-experience':  'inari-l245909/inari-sami-reindeer-herding-family-workshop-visitlunch-t1303463',      // [catalog] Sámi Reindeer Herding Workshop & Visit
   'ina-aurora':            'ivalo-l187030/inariivalo-aurora-hunting-tour-by-car-with-warm-drinks-t863793',       // [catalog] Inari/Ivalo: Aurora Hunting Tour
   // Ruka / Kuusamo
-  'ruk-snowmobile':        'ruka-l192178/ruka-4h-snowmobile-safari-with-snack-and-campfire-t1107299',            // [dest] 4 h Snowmobile Safari
-  'ruk-husky':             'ruka-l192178/ruka-10km-husky-sled-ride-with-snacks-and-campfire-t1107156',           // [dest] 10 km Husky Sled Ride
+  'ruk-snowmobile':        'ruka-l192178/ruka-4h-snowmobile-safari-with-snack-and-campfire-t1107299',            // [dest] 4 h Snowmobile Safari
+  'ruk-husky':             'ruka-l192178/ruka-10km-husky-sled-ride-with-snacks-and-campfire-t1107156',           // [dest] 10 km Husky Sled Ride
   'ruk-aurora':            'ruka-l192178/ruka-evening-snowshoe-hike-in-search-of-northern-lights-t1134130',      // [catalog] Evening snowshoe hike for northern lights
   // Posio
   'pos-korouoma':          'rovaniemi-l2653/rovaniemi-korouoma-canyon-frozen-waterfalls-tour-t349531',           // [picks] VISIT_PICKS

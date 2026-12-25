@@ -46,7 +46,7 @@ const d: LangData = {
       "name": "Rovaniemi",
       "tagline": "De officiële thuisstad van de Kerstman",
       "description": "Hoofdstad van Lapland en toegangspoort tot arctische avonturen. Hier vindt u het Kerstmandorp, uitstekende verbindingen en een groot aanbod aan winter- en zomeractiviteiten.",
-      "access": "Directe vluchten vanuit Helsinki (1 uur 20 min)",
+      "access": "Directe vluchten vanuit Helsinki (1 uur 20 min)",
       "bestFor": "Een eerste bezoek en gezinnen",
       "why": "In Rovaniemi zit de infrastructuur van Lapland, met een internationale luchthaven, de nachttrein uit Helsinki en de grootste keuze aan tours van de regio. Naast het Kerstmandorp vindt u het Arktikum-museum aan de rivier, de pistes van Ounasvaara boven de stad en tientallen husky-, rendier- en noorderlichtaanbieders binnen 20 minuten rijden. Ideaal voor een eerste bezoek en voor gezinnen. De poolcirkel oversteken is gratis, het certificaat niet. Dat koopt u bij de toeristeninformatie op de poolcirkel, in de poolcirkeltoren of in de winkel van het Kersthuis, niet bij het postkantoor."
     },
@@ -54,7 +54,7 @@ const d: LangData = {
       "name": "Levi",
       "tagline": "44 pistes en twee gondelbanen",
       "description": "Skigebied met 44 pistes en 230 km langlaufloipes. Levendige après-ski in Hullu Poro en het hele jaar door buitenactiviteiten.",
-      "access": "Vlieg naar Kittilä (15 min met de auto)",
+      "access": "Vlieg naar Kittilä (15 min met de auto)",
       "bestFor": "Skiërs en actieve reizigers",
       "why": "Levi verenigt 44 pistes en 26 liften, waaronder twee gondelbanen, in één dorp waar alles op loopafstand ligt, aan de voet van de Levitunturi. Elke november opent de alpine wereldbeker hier zijn slalomseizoen, en na sluiting van de liften trekt het publiek naar de après-ski van Hullu Poro. Geschikt voor skiërs en groepen die restaurants en nachtleven op loopafstand van de piste willen; in de zomer brengt de gondel bikers naar het Levi Bike Park."
     },
@@ -62,15 +62,15 @@ const d: LangData = {
       "name": "Ylläs",
       "tagline": "Twee dorpen, één fjäll, één nationaal park",
       "description": "Twee skigebieden aan beide zijden van de Ylläs-fjäll met de langste afdalingen van Finland (3 km). Een rustigere kant van Lapland, pal naast Nationaal Park Pallas-Yllästunturi.",
-      "access": "Vlieg naar Kittilä (35 min met de auto)",
+      "access": "Vlieg naar Kittilä (35 min met de auto)",
       "bestFor": "Natuurliefhebbers en ervaren skiërs",
-      "why": "Ylläs bestaat uit twee rustige dorpen, Äkäslompolo en Ylläsjärvi, aan weerszijden van één grote fjäll (heuvel). Samen hebben ze 63 pistes en met drie kilometer de langste afdalingen van Finland. Eromheen liggen zo'n 300 km geprepareerde langlaufloipes, tot in het nationale park Pallas-Yllästunturi. Kies Ylläs boven Levi voor een donkere hemel met kans op noorderlicht, de stilte van het nationale park en lange skidagen; Äkäslompolo is de rustige kant, Ylläsjärvi heeft de bars."
+      "why": "Ylläs bestaat uit twee rustige dorpen, Äkäslompolo en Ylläsjärvi, aan weerszijden van één grote fjäll (heuvel). Samen hebben ze 63 pistes en met drie kilometer de langste afdalingen van Finland. Eromheen liggen zo'n 300 km geprepareerde langlaufloipes, tot in het nationale park Pallas-Yllästunturi. Kies Ylläs boven Levi voor een donkere hemel met kans op noorderlicht, de stilte van het nationale park en lange skidagen; Äkäslompolo is de rustige kant, Ylläsjärvi heeft de bars."
     },
     "saariselka": {
       "name": "Saariselkä",
       "tagline": "Toegangspoort tot Nationaal Park Urho Kekkonen",
       "description": "Het noordelijkste skigebied van Finland, aan de rand van nationaal park Urho Kekkonen. Bekend om het noorderlicht, het goudwassen en de rooksauna van Kiilopää.",
-      "access": "Vlieg naar Ivalo (30 min met de auto)",
+      "access": "Vlieg naar Ivalo (30 min met de auto)",
       "bestFor": "Wildernisliefhebbers en noorderlichtjagers",
       "why": "Saariselkä ligt aan de rand van het nationale park Urho Kekkonen. Gemarkeerde routes en het netwerk van open wildernishutten beginnen in het dorp zelf. Zo noordelijk is de kans op noorderlicht goed van september tot april, en hier vindt u wat verder zuidelijk ontbreekt, zoals goudwassen in Tankavaara, waar alles wat u vindt van u is, en de rooksauna van Kiilopää met een rol door de sneeuw erna. Voor reizigers die wildernis boven voorzieningen stellen."
     },
@@ -78,7 +78,7 @@ const d: LangData = {
       "name": "Inari",
       "tagline": "Samisch museum Siida en het Inarimeer",
       "description": "Aan de oevers van het Inarimeer met meer dan 3.000 eilanden ligt de culturele hoofdstad van het Finse Sami-volk. Hier vindt u het Siida-museum en ongerepte wildernis.",
-      "access": "Vlieg naar Ivalo (45 min met de auto)",
+      "access": "Vlieg naar Ivalo (45 min met de auto)",
       "bestFor": "Cultuurliefhebbers en fotografen",
       "why": "Inari is de zetel van het Finse Sami-parlement en de beste plek om kennis te maken met levende Sami-cultuur. Begin in het Siida-museum en vaar in de zomer over het Inarimeer langs het heilige eiland Ukonsaari. Het dorp is klein en de wildernis eromheen enorm; naar de wilderniskerk van Pielpajärvi wandelt u door oud dennenbos. Ideaal voor wie komt voor cultuur, fotografie en stilte."
     },
@@ -86,15 +86,15 @@ const d: LangData = {
       "name": "Ruka en Kuusamo",
       "tagline": "Seizoen meestal van oktober tot in mei",
       "description": "Hier vindt u het wandelpad Karhunkierros, het Nationaal Park Oulanka en een skigebied met 41 pistes. Beroemd om berenobservatie, raften en een skiseizoen dat meestal van oktober tot in mei loopt. Ruka ligt in Kuusamo, net ten zuiden van Lapland, met dezelfde sneeuw en dezelfde noordelijke winter.",
-      "access": "Vlieg naar Kuusamo (30 min met de auto)",
+      "access": "Vlieg naar Kuusamo (30 min met de auto)",
       "bestFor": "Wandelaars, skiërs en natuurliefhebbers",
-      "why": "Ruka is een compact skidorp met 41 pistes en 22 liften midden in de natuur van Kuusamo. Vlakbij liggen nationaal park Oulanka, de 81 km lange Karhunkierros en stroomversnellingen waar van lente tot herfst wordt geraft. Dankzij opgeslagen sneeuw opent het gebied meestal in oktober en wordt er tot in mei geskied. In de zomer zijn de kijkhutten voor bruine beren en het bekroonde bikepark aan de beurt."
+      "why": "Ruka is een compact skidorp met 41 pistes en 22 liften midden in de natuur van Kuusamo. Vlakbij liggen nationaal park Oulanka, de 81 km lange Karhunkierros en stroomversnellingen waar van lente tot herfst wordt geraft. Dankzij opgeslagen sneeuw opent het gebied meestal in oktober en wordt er tot in mei geskied. In de zomer zijn de kijkhutten voor bruine beren en het bekroonde bikepark aan de beurt."
     },
     "posio": {
       "name": "Posio",
       "tagline": "Riisitunturi en de ijswatervallen van Korouoma",
       "description": "Beroemd om de spectaculaire sneeuwbeladen bomen van Nationaal Park Riisitunturi en de bevroren watervallen van de Korouoma-canyon. Buiten de gebaande paden, pure wildernis.",
-      "access": "Met de auto vanuit Rovaniemi (2 u) of Ruka (1 u)",
+      "access": "Met de auto vanuit Rovaniemi (2 u) of Ruka (1 u)",
       "bestFor": "Ontdekkers van het minder bekende",
       "why": "De troeven van Posio komen uit de natuur, met de tykky-bomen van Riisitunturi, door de vorst tot sculpturen gebogen, en de bevroren watervallen van Korouoma, tot 40 meter hangend langs de canyonwand. Tel daar Pentik bij op, de noordelijkste keramiekfabriek ter wereld met galerieën en outlet, en de dag is vol, ver van de toeristische routes. Een auto is nodig; het past goed bij een reis naar Ruka of Rovaniemi."
     },
@@ -102,7 +102,7 @@ const d: LangData = {
       "name": "Tornio, Haparanda en Kemi",
       "tagline": "Arctische grensavonturen",
       "description": "De grensstad tussen Finland en Zweden, toegangspoort tot bijzondere arctische ervaringen. Met de legendarische ijsbreker Sampo, het SnowCastle Winter Park en de grootste vrij stromende zalmrivier van Europa.",
-      "access": "Vlieg naar Kemi (10–25 min met de auto)",
+      "access": "Vlieg naar Kemi (10–25 min met de auto)",
       "bestFor": "Bijzondere ervaringen en gezinsreizen",
       "why": "Tornio en Haparanda zijn één stad in twee landen. U steekt de grens te voet over midden in de winkelstraat, IKEA Haparanda ligt pal naast de overgang en een rondje golf wisselt vier keer van land en tijdzone. In Kemi, 25 minuten verderop, vindt u de ijsbreker Sampo en het winterse sneeuwpark van het SnowCastle-terrein. Op de Tornionjoki, Europa’s grootste vrij stromende zalmrivier, wordt bij Kukkolankoski elke zomer nog traditioneel met het schepnet gevist."
     },
@@ -110,15 +110,15 @@ const d: LangData = {
       "name": "Pyhä-Luosto",
       "tagline": "Tweelingfjälls in het oudste nationale park",
       "description": "Twee fjälldorpen, Pyhä en Luosto, verbonden door een oeroude fjällketen met daartussen het nationale park Pyhä-Luosto. Skiën, sneeuwschoenwandelen en uw eigen amethist opgraven op de Lampivaara.",
-      "access": "Vlucht naar Rovaniemi (1 u 30 min rijden)",
+      "access": "Vlucht naar Rovaniemi (1 u 30 min rijden)",
       "bestFor": "Skiërs in het nationale park en gezinnen",
       "why": "Het nationale park tussen de twee dorpen is de reden om te komen. U vindt er Isokuru, met zo’n 220 meter de diepste kloof van Finland, vlonderpaden door oerbos en weidse uitzichten vanaf de oudste fjällketen van Lapland. Op de Lampivaara in Luosto graaft u in Europa’s enige actieve amethistmijn uw eigen steen en houdt u die; in de winter brengt een verwarmde sneeuwtrein u omhoog. Tot Pyhä’s pistes hoort Huttu-Ukko, een buckelpiste met wereldbekerverleden, en gezinnen krijgen glooiend terrein zonder rijen."
     },
     "kemijarvi": {
       "name": "Kemijärvi",
       "tagline": "De noordelijkste stad van Finland",
-      "description": "De noordelijkste stad van Finland ligt aan haar eigen meer, waar de nachttrein Santa Claus Express eindigt. Een rustige uitvalsbasis voor Oost-Lapland, met Pyhä op 50 km.",
-      "access": "Nachttrein vanuit Helsinki of auto vanaf Rovaniemi (1 u)",
+      "description": "De noordelijkste stad van Finland ligt aan haar eigen meer, waar de nachttrein Santa Claus Express eindigt. Een rustige uitvalsbasis voor Oost-Lapland, met Pyhä op 50 km.",
+      "access": "Nachttrein vanuit Helsinki of auto vanaf Rovaniemi (1 u)",
       "bestFor": "Treinreizigers en rustzoekers",
       "why": "Kemijärvi is de stad waar de Santa Claus Express eindigt. Eén vertrek per dag rijdt voorbij Rovaniemi door, dus u slaapt in de trein en wordt wakker aan het meer. Sinds 1985 organiseert de stad een internationale houtsculptuurweek, en de grote beelden staan het hele jaar in het straatbeeld. Aan de oever van Uitonniemi combineert Santa’s Little Village een klein blokhuthotel met bezoeken aan de Kerstman en noorderlichttochten; het skigebied Suomu ligt op 40 minuten rijden."
     }
@@ -322,7 +322,7 @@ const d: LangData = {
       "category": "Avontuur"
     },
     "lev-snowvillage": {
-      "title": "SnowVillage-ijshotel, 30 min van Levi",
+      "title": "SnowVillage-ijshotel, 30 min van Levi",
       "description": "Wandel door een heel dorp van ijs en sneeuw, op 30 minuten van Levi in Lainio, met fijn uitgehakte kamers, een ijsbar en een kapel. Elk jaar een nieuw thema.",
       "highlights": [
         "IJssculpturen",
@@ -347,7 +347,7 @@ const d: LangData = {
     },
     "lev-husky-safari": {
       "title": "Huskysafari in Levi",
-      "description": "Ongeveer 15 km achter een huskyteam bij Levi, twee personen per slee die om de beurt sturen. Daarna maakt u kennis met de honden en warmt u op bij het vuur.",
+      "description": "Ongeveer 15 km achter een huskyteam bij Levi, twee personen per slee die om de beurt sturen. Daarna maakt u kennis met de honden en warmt u op bij het vuur.",
       "highlights": [
         "Bestuur uw eigen slee",
         "Route van 15 km",
@@ -778,7 +778,7 @@ const d: LangData = {
     },
     "ruk-husky": {
       "title": "Huskysafari in Ruka",
-      "description": "Een huskytocht van 10 km in Ruka. Wie ouder is dan 15 bestuurt de slee, de anderen rijden mee. Daarna maakt u kennis met uw hondenspan en krijgt u kampvuurkoffie en worstjes.",
+      "description": "Een huskytocht van 10 km in Ruka. Wie ouder is dan 15 bestuurt de slee, de anderen rijden mee. Daarna maakt u kennis met uw hondenspan en krijgt u kampvuurkoffie en worstjes.",
       "highlights": [
         "Bestuur uw eigen slee",
         "Kennelbezoek",
@@ -828,7 +828,7 @@ const d: LangData = {
       "title": "Korouoma-canyon en bevroren watervallen",
       "description": "Wandel door de indrukwekkende Korouoma-canyon en zie enorme bevroren watervallen tot 40 meter hoog. IJsklimmen optioneel voor de avontuurlijken.",
       "highlights": [
-        "Bevroren watervallen van 40 m",
+        "Bevroren watervallen van 40 m",
         "Wandeling door de canyon",
         "IJsklimmen mogelijk"
       ],
@@ -850,10 +850,10 @@ const d: LangData = {
     },
     "tor-icebreaker": {
       "title": "Cruise met de ijsbreker Sampo",
-      "description": "Vaar door de bevroren Oostzee op een ijsbreker en drijf daarna in zee in een overlevingspak. Een arctische ervaring voor op de bucketlist. Voor het drijven in zee geldt een minimumlengte van 140 cm.",
+      "description": "Vaar door de bevroren Oostzee op een ijsbreker en drijf daarna in zee in een overlevingspak. Een arctische ervaring voor op de bucketlist. Voor het drijven in zee geldt een minimumlengte van 140 cm.",
       "highlights": [
         "Varen op een ijsbreker",
-        "Drijven vanaf 140 cm",
+        "Drijven vanaf 140 cm",
         "Voor op de bucketlist"
       ],
       "duration": "6,5–7 uur",
@@ -994,7 +994,7 @@ const d: LangData = {
       "title": "Skigebied Pyhä",
       "description": "Een skigebied tegen het nationale park met 280 meter hoogteverschil en pistes voor beide uitersten. Aan de ene kant ligt glooiend gezinsterrein en aan de andere Huttu-Ukko, een buckelpiste met wereldbekergeschiedenis. Liftpassen en verhuur ter plaatse.",
       "highlights": [
-        "280 m hoogteverschil",
+        "280 m hoogteverschil",
         "Buckelpiste met wereldbekerverleden",
         "Gezinsvriendelijk terrein"
       ],
@@ -1025,7 +1025,7 @@ const d: LangData = {
     },
     "kem-husky-safari": {
       "title": "Huskysafari waarbij u zelf ment",
-      "description": "Bestuur uw eigen slee op een bosronde van 5 km in een kleine groep en ontmoet daarna de honden en hun verzorgers op de boerderij. Er vertrekken maar enkele sleeën tegelijk, dus u krijgt goede instructie in plaats van een wachtrij.",
+      "description": "Bestuur uw eigen slee op een bosronde van 5 km in een kleine groep en ontmoet daarna de honden en hun verzorgers op de boerderij. Er vertrekken maar enkele sleeën tegelijk, dus u krijgt goede instructie in plaats van een wachtrij.",
       "highlights": [
         "Bestuur uw eigen slee",
         "Alleen kleine groepen",
@@ -1036,10 +1036,10 @@ const d: LangData = {
     },
     "kem-suomu-ski": {
       "title": "Skigebied Suomu (Suomutunturi)",
-      "description": "Een rustig fjällgebied op de poolcirkel, zo’n 40 minuten van Kemijärvi. Er zijn 10 lange pistes met mooi profiel, de langste 1,7 km, plus 75 km langlaufloipes waarvan 25 km verlicht. Hier wordt sinds 1965 geskied en de liftrijen zijn beroemd kort.",
+      "description": "Een rustig fjällgebied op de poolcirkel, zo’n 40 minuten van Kemijärvi. Er zijn 10 lange pistes met mooi profiel, de langste 1,7 km, plus 75 km langlaufloipes waarvan 25 km verlicht. Hier wordt sinds 1965 geskied en de liftrijen zijn beroemd kort.",
       "highlights": [
-        "10 lange pistes, langste 1,7 km",
-        "75 km langlaufloipes",
+        "10 lange pistes, langste 1,7 km",
+        "75 km langlaufloipes",
         "Op de poolcirkel"
       ],
       "duration": "Dagkaart",

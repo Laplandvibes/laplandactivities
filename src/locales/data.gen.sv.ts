@@ -46,14 +46,14 @@ const d: LangData = {
       "name": "Rovaniemi",
       "tagline": "Jultomtens officiella hemstad",
       "description": "Lapplands huvudstad och porten till arktiska äventyr. Här finns Jultomtens by, utmärkta transportförbindelser och ett stort utbud av vinter- och sommaraktiviteter.",
-      "access": "Direktflyg från Helsingfors (1 tim 20 min)",
+      "access": "Direktflyg från Helsingfors (1 tim 20 min)",
       "bestFor": "Förstagångsbesökare och familjer",
       "why": "Rovaniemi är Lapplands knutpunkt, med internationell flygplats, nattåg från Helsingfors och regionens största utbud av turer. Utöver Jultomtens by hittar du Arktikum-museet vid älvstranden, Ounasvaaras backar rakt ovanför staden och tiotals husky-, ren- och norrskensarrangörer inom 20 minuters bilfärd. Passar förstagångsbesökare och familjer. Att korsa polcirkeln är gratis, men diplomet är en souvenir för några euro som säljs på turistinformationen vid polcirkeln, i polcirkeltornet eller i Julhusets butik, inte på postkontoret."
     },
     "levi": {
       "name": "Levi",
       "tagline": "44 backar och två gondolliftar",
-      "description": "Skidort med 44 pister och 230 km längdskidspår. Livlig afterski-stämning på Hullu Poro och utomhusaktiviteter året runt.",
+      "description": "Skidort med 44 pister och 230 km längdskidspår. Livlig afterski-stämning på Hullu Poro och utomhusaktiviteter året runt.",
       "access": "Flyg till Kittilä (15 minuters bilfärd)",
       "bestFor": "Skidåkare och aktiva resenärer",
       "why": "Levi rymmer 44 pister och 26 liftar, varav två gondolliftar, i en enda promenadvänlig by vid foten av Levitunturi. Alpina världscupen öppnar sin slalomsäsong här varje november, och när liftarna stänger drar folkmassan vidare till Hullu Poros afterski. Passar skidåkare och sällskap som vill ha restauranger och nattliv på gångavstånd från backen; på sommaren går gondolen till Levi Bike Park."
@@ -61,10 +61,10 @@ const d: LangData = {
     "yllas": {
       "name": "Ylläs",
       "tagline": "Två byar, ett fjäll, en nationalpark",
-      "description": "Två skidorter på var sin sida om Ylläsfjället erbjuder Finlands längsta nedfarter på 3 km. En lugnare Lapplandsupplevelse intill Pallas-Yllästunturi nationalpark.",
+      "description": "Två skidorter på var sin sida om Ylläsfjället erbjuder Finlands längsta nedfarter på 3 km. En lugnare Lapplandsupplevelse intill Pallas-Yllästunturi nationalpark.",
       "access": "Flyg till Kittilä (35 minuters bilfärd)",
       "bestFor": "Naturälskare och erfarna skidåkare",
-      "why": "Ylläs är två lugna byar, Äkäslompolo och Ylläsjärvi, på var sin sida av ett stort fjäll, med sammanlagt 63 pister och Finlands längsta nedfarter på tre kilometer. Runtomkring breder cirka 300 km preparerade längdspår ut sig ända in i Pallas-Yllästunturi nationalpark. Välj Ylläs i stället för Levi om du vill ha mörk norrskenshimmel, nationalparkstystnad och långa skiddagar; Äkäslompolo är den lugnare sidan, barerna finns i Ylläsjärvi."
+      "why": "Ylläs är två lugna byar, Äkäslompolo och Ylläsjärvi, på var sin sida av ett stort fjäll, med sammanlagt 63 pister och Finlands längsta nedfarter på tre kilometer. Runtomkring breder cirka 300 km preparerade längdspår ut sig ända in i Pallas-Yllästunturi nationalpark. Välj Ylläs i stället för Levi om du vill ha mörk norrskenshimmel, nationalparkstystnad och långa skiddagar; Äkäslompolo är den lugnare sidan, barerna finns i Ylläsjärvi."
     },
     "saariselka": {
       "name": "Saariselkä",
@@ -88,7 +88,7 @@ const d: LangData = {
       "description": "Här finns vandringsleden Björnrundan (Karhunkierros), Oulanka nationalpark och en skidort med 41 nedfarter. Känd för björnskådning, forsränning och en skidsäsong som oftast varar från oktober in i maj. Ruka ligger i Kuusamo, strax söder om Lapplands gräns, med samma snö och samma nordliga vinter.",
       "access": "Flyg till Kuusamo (30 minuters bilfärd)",
       "bestFor": "Vandrare, skidåkare och naturintresserade",
-      "why": "Ruka är en kompakt skidby med 41 pister och 22 liftar mitt i Kuusamos friluftsområden. I närheten finns Oulanka nationalpark, den 81 km långa Karhunkierros-leden och forsar med forsränning från vår till höst. Tack vare lagrad snö öppnar orten oftast i oktober och håller öppet ända in i maj. På sommaren tar björnskådningsgömslen och den prisade cykelparken över."
+      "why": "Ruka är en kompakt skidby med 41 pister och 22 liftar mitt i Kuusamos friluftsområden. I närheten finns Oulanka nationalpark, den 81 km långa Karhunkierros-leden och forsar med forsränning från vår till höst. Tack vare lagrad snö öppnar orten oftast i oktober och håller öppet ända in i maj. På sommaren tar björnskådningsgömslen och den prisade cykelparken över."
     },
     "posio": {
       "name": "Posio",
@@ -110,15 +110,15 @@ const d: LangData = {
       "name": "Pyhä-Luosto",
       "tagline": "Tvillingfjäll i den äldsta nationalparken",
       "description": "Två fjällbyar, Pyhä och Luosto, förbundna av en urgammal fjällkedja med Pyhä-Luosto nationalpark emellan. Åk skidor, vandra med snöskor och gräv fram din egen ametist på Lampivaara.",
-      "access": "Flyg till Rovaniemi (1 h 30 min bilfärd)",
+      "access": "Flyg till Rovaniemi (1 h 30 min bilfärd)",
       "bestFor": "Nationalparksskidåkare och familjer",
       "why": "Nationalparken mellan de två byarna är själva poängen, med Isokuru, Finlands djupaste ravin på cirka 220 meter, spänger genom gammelskog och vida vyer från Lapplands äldsta fjällkedja. På Lampivaara i Luosto gräver du i Europas enda aktiva ametistgruva och behåller en sten; på vintern drar ett uppvärmt snötåg dig upp. Bland Pyhäs pister finns Huttu-Ukko, en puckelpist med världscupsförflutet, och familjer får milda backar utan köer."
     },
     "kemijarvi": {
       "name": "Kemijärvi",
       "tagline": "Finlands nordligaste stad",
-      "description": "Finlands nordligaste stad ligger vid sin egen sjö, där nattåget Santa Claus Express slutar. En lugn bas för östra Lappland, med Pyhä 50 km bort.",
-      "access": "Nattåg från Helsingfors eller bil från Rovaniemi (1 h)",
+      "description": "Finlands nordligaste stad ligger vid sin egen sjö, där nattåget Santa Claus Express slutar. En lugn bas för östra Lappland, med Pyhä 50 km bort.",
+      "access": "Nattåg från Helsingfors eller bil från Rovaniemi (1 h)",
       "bestFor": "Tågresenärer och lugnsökare",
       "why": "Kemijärvi är staden där Santa Claus Express har sin slutstation. En avgång per dag fortsätter förbi Rovaniemi, så du sover på tåget och vaknar vid sjön. Sedan 1985 står staden värd för en internationell träskulpturvecka, och de stora skulpturerna står kvar i gatubilden året om. Vid Uitonniemis strand kombinerar Santa’s Little Village ett litet timmerhotell med tomtebesök och norrskensturer; skidbacken Suomu ligger 40 minuter bort med bil."
     }
@@ -155,7 +155,7 @@ const d: LangData = {
     },
     "rov-husky-safari": {
       "title": "Huskysafari och kennelbesök",
-      "description": "Kör ditt eget huskyspann genom snötäckta skogar i upp till 18 km, och besök sedan kenneln för att träffa valparna och lära dig om arktisk hundspannskörning.",
+      "description": "Kör ditt eget huskyspann genom snötäckta skogar i upp till 18 km, och besök sedan kenneln för att träffa valparna och lära dig om arktisk hundspannskörning.",
       "highlights": [
         "Kör din egen släde",
         "Valpbesök",
@@ -170,7 +170,7 @@ const d: LangData = {
       "description": "Besök en traditionell rengård, njut av en fridfull slädtur genom ett vinterlandskap och lär dig om den lokala renskötselkulturen.",
       "highlights": [
         "Berättelse om renskötselkulturen",
-        "2 km slädtur",
+        "2 km slädtur",
         "Utfodring av renar"
       ],
       "duration": "2,5 timmar",
@@ -299,7 +299,7 @@ const d: LangData = {
     },
     "lev-ski-resort": {
       "title": "Levi skidort, 44 pister",
-      "description": "Skidort med 44 pister, 230 km längdskidspår och en förstklassig terrängpark. Kvällsåkning under norrskenet.",
+      "description": "Skidort med 44 pister, 230 km längdskidspår och en förstklassig terrängpark. Kvällsåkning under norrskenet.",
       "highlights": [
         "44 pister",
         "Terrängpark",
@@ -322,7 +322,7 @@ const d: LangData = {
       "category": "Äventyr"
     },
     "lev-snowvillage": {
-      "title": "SnowVillage ishotell, 30 min från Levi",
+      "title": "SnowVillage ishotell, 30 min från Levi",
       "description": "Vandra genom en hel by byggd av is och snö, 30 minuter från Levi i Lainio, med intrikat huggna rum, en isbar och ett kapell. Nytt tema varje år.",
       "highlights": [
         "Isskulpturer",
@@ -347,10 +347,10 @@ const d: LangData = {
     },
     "lev-husky-safari": {
       "title": "Huskysafari i Levi",
-      "description": "Cirka 15 km bakom ett huskyspann nära Levi, två personer per släde som turas om att köra. Efteråt träffar du hundarna och värmer dig vid elden.",
+      "description": "Cirka 15 km bakom ett huskyspann nära Levi, två personer per släde som turas om att köra. Efteråt träffar du hundarna och värmer dig vid elden.",
       "highlights": [
         "Kör din egen släde",
-        "15 km led",
+        "15 km led",
         "Paus vid lägerelden"
       ],
       "duration": "3 timmar",
@@ -443,11 +443,11 @@ const d: LangData = {
     },
     "yll-ski-resort": {
       "title": "Ylläs skidort, de längsta pisterna",
-      "description": "Finlands längsta pister på 3 km på båda sidor av Ylläsfjället. 63 pister, en gondol och 300 km preparerade längdskidspår genom nationalparken.",
+      "description": "Finlands längsta pister på 3 km på båda sidor av Ylläsfjället. 63 pister, en gondol och 300 km preparerade längdskidspår genom nationalparken.",
       "highlights": [
-        "Längsta nedfarten 3 km",
+        "Längsta nedfarten 3 km",
         "63 pister",
-        "300 km längdskidspår"
+        "300 km längdskidspår"
       ],
       "duration": "Dagskort",
       "difficulty": "Medel",
@@ -539,9 +539,9 @@ const d: LangData = {
     },
     "yll-cross-country": {
       "title": "Längdskidåkning i Pallas",
-      "description": "Åk längdskidor på 300 km preparerade spår genom Pallas-Yllästunturi nationalpark. Rutter för alla nivåer, från lugna sjörundor till utmaningar på fjälltoppar.",
+      "description": "Åk längdskidor på 300 km preparerade spår genom Pallas-Yllästunturi nationalpark. Rutter för alla nivåer, från lugna sjörundor till utmaningar på fjälltoppar.",
       "highlights": [
-        "300 km spårnät",
+        "300 km spårnät",
         "Nationalparkslandskap",
         "Utrustningsuthyrning"
       ],
@@ -683,10 +683,10 @@ const d: LangData = {
     },
     "ina-pielpajärvi": {
       "title": "Vandring till Pielpajärvi ödemarkskyrka",
-      "description": "Vandra (eller åk skidor på vintern) till en av Finlands mest avlägsna kyrkor, byggd 1760 i vildmarken. En vacker 4,5 km lång led genom naturskog.",
+      "description": "Vandra (eller åk skidor på vintern) till en av Finlands mest avlägsna kyrkor, byggd 1760 i vildmarken. En vacker 4,5 km lång led genom naturskog.",
       "highlights": [
         "Historisk kyrka",
-        "4,5 km led",
+        "4,5 km led",
         "Vildmarksmiljö"
       ],
       "duration": "4-5 timmar",
@@ -731,9 +731,9 @@ const d: LangData = {
     },
     "ruk-karhunkierros": {
       "title": "Vandring på Karhunkierros (Björnrundan)",
-      "description": "Finlands mest kända vandringsled, 81 km genom Oulanka nationalpark. Hängbroar, forsar, vattenfall och orörd boreal skog.",
+      "description": "Finlands mest kända vandringsled, 81 km genom Oulanka nationalpark. Hängbroar, forsar, vattenfall och orörd boreal skog.",
       "highlights": [
-        "81 km led",
+        "81 km led",
         "Hängbroar",
         "Oulanka nationalpark"
       ],
@@ -778,7 +778,7 @@ const d: LangData = {
     },
     "ruk-husky": {
       "title": "Huskysafari i Ruka",
-      "description": "En 10 km lång huskytur i Ruka. De som är över 15 år styr släden, övriga åker med. Efteråt träffar du ditt spann, sedan blir det kokkaffe och korv vid elden.",
+      "description": "En 10 km lång huskytur i Ruka. De som är över 15 år styr släden, övriga åker med. Efteråt träffar du ditt spann, sedan blir det kokkaffe och korv vid elden.",
       "highlights": [
         "Kör din egen släde",
         "Kennelbesök",
@@ -828,7 +828,7 @@ const d: LangData = {
       "title": "Korouoma-kanjonen och tillfrusna vattenfall",
       "description": "Vandra genom den dramatiska Korouoma-kanjonen och se massiva tillfrusna vattenfall på upp till 40 meter. Isklättring valfritt för de äventyrslystna.",
       "highlights": [
-        "40 m tillfrusna vattenfall",
+        "40 m tillfrusna vattenfall",
         "Kanjonvandring",
         "Möjlighet till isklättring"
       ],
@@ -850,10 +850,10 @@ const d: LangData = {
     },
     "tor-icebreaker": {
       "title": "Isbrytarkryssning med Sampo",
-      "description": "Kryssa genom den frusna Östersjön ombord på en isbrytare, och flyt sedan i det frusna havet iklädd överlevnadsdräkt. En arktisk upplevelse man gör en gång i livet. För att flyta i havet måste du vara minst 140 cm lång.",
+      "description": "Kryssa genom den frusna Östersjön ombord på en isbrytare, och flyt sedan i det frusna havet iklädd överlevnadsdräkt. En arktisk upplevelse man gör en gång i livet. För att flyta i havet måste du vara minst 140 cm lång.",
       "highlights": [
         "Isbrytaren Sampo",
-        "Isflytning från 140 cm",
+        "Isflytning från 140 cm",
         "En gång i livet"
       ],
       "duration": "6,5–7 timmar",
@@ -994,7 +994,7 @@ const d: LangData = {
       "title": "Pyhä skidort",
       "description": "En skidort intill nationalparken med 280 meters fallhöjd och pister för båda ytterligheterna, mild familjeterräng på ena sidan och på den andra Huttu-Ukko, en puckelpist som stått värd för världscupen i freestyle. Liftkort och uthyrning på plats.",
       "highlights": [
-        "280 m fallhöjd",
+        "280 m fallhöjd",
         "Puckelpist med världscupshistoria",
         "Familjevänlig terräng"
       ],
@@ -1025,7 +1025,7 @@ const d: LangData = {
     },
     "kem-husky-safari": {
       "title": "Huskysafari där du kör själv",
-      "description": "Kör din egen släde på en 5 km lång skogsslinga i liten grupp och träffa sedan hundarna och deras skötare på gården. Bara några slädar åker åt gången, så du får ordentlig instruktion och slipper köa.",
+      "description": "Kör din egen släde på en 5 km lång skogsslinga i liten grupp och träffa sedan hundarna och deras skötare på gården. Bara några slädar åker åt gången, så du får ordentlig instruktion och slipper köa.",
       "highlights": [
         "Kör din egen släde",
         "Endast små grupper",
@@ -1036,10 +1036,10 @@ const d: LangData = {
     },
     "kem-suomu-ski": {
       "title": "Suomu skidort (Suomutunturi)",
-      "description": "En stillsam fjällort på polcirkeln, cirka 40 minuter från Kemijärvi. Här finns 10 långa pister med fin profil, den längsta 1,7 km, plus 75 km längdspår varav 25 km belysta. Man har åkt här sedan 1965, och liftköerna är kända för att vara korta.",
+      "description": "En stillsam fjällort på polcirkeln, cirka 40 minuter från Kemijärvi. Här finns 10 långa pister med fin profil, den längsta 1,7 km, plus 75 km längdspår varav 25 km belysta. Man har åkt här sedan 1965, och liftköerna är kända för att vara korta.",
       "highlights": [
-        "10 långa pister, längst 1,7 km",
-        "75 km längdspår",
+        "10 långa pister, längst 1,7 km",
+        "75 km längdspår",
         "På polcirkeln"
       ],
       "duration": "Dagskort",

@@ -372,9 +372,9 @@ test('FareHarbor: the two texts of the tab offer, in twelve languages', async ()
   const { VARAA } = await import(new URL('../src/locales/varaa.ts', import.meta.url).href);
   assert.equal(Object.keys(VARAA).length, 12);
   // A no-break space keeps the last word from standing alone on the last line on a phone (the text at 360 px, the button at 390 px).
-  assert.equal(VARAA.fi.blockedBody, 'Kalenteri ei auennut tälle sivulle. Selaimesi estää todennäköisesti toisen palvelun evästeet, joita varauskalenteri\u00A0tarvitsee.');
+  assert.equal(VARAA.fi.blockedBody, 'Kalenteri ei auennut. Selaimesi estää luultavasti evästeet, joita kalenteri\u00A0tarvitsee.');
   assert.equal(VARAA.fi.openNewTab, 'Avaa varauskalenteri uudessa\u00A0välilehdessä');
-  assert.equal(VARAA.en.blockedBody, 'The calendar did not open on this page. Your browser probably blocks third-party cookies, which the booking calendar needs.');
+  assert.equal(VARAA.en.blockedBody, 'The calendar did not open. Your browser is probably blocking cookies the calendar\u00A0needs.');
   assert.equal(VARAA.en.openNewTab, 'Open the booking calendar in a new tab');
   const seen = { body: new Set(), button: new Set() };
   for (const [lang, copy] of Object.entries(VARAA)) {
