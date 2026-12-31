@@ -75,7 +75,8 @@ export default function DestinationPicks({ slug, place }: { slug: string; place:
           <p className="text-snow/70 text-sm sm:text-base leading-relaxed mt-2 max-w-2xl mx-auto lg:mx-0 max-sm:text-left">{c.lede(checkedOn(locale))}</p>
         </div>
 
-        <div className="flex gap-4 overflow-x-auto pb-3 -mx-4 px-4 scroll-px-4 snap-x snap-mandatory sm:mx-0 sm:px-0 sm:overflow-visible sm:grid sm:grid-cols-2 lg:grid-cols-4 sm:gap-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+        {/* Kolme korttia täyttää rivin: neljän palstan jaossa oikea reuna jäi tyhjäksi (Levi, Inari) */}
+        <div className={`flex gap-4 overflow-x-auto pb-3 -mx-4 px-4 scroll-px-4 snap-x snap-mandatory sm:mx-0 sm:px-0 sm:overflow-visible sm:grid sm:gap-5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden ${rows.length === 3 ? 'sm:grid-cols-2 md:grid-cols-3 sm:max-md:[&>:last-child]:col-span-2' : 'sm:grid-cols-2 lg:grid-cols-4'}`}>
           {rows.map((p) => {
             return (
               <a
