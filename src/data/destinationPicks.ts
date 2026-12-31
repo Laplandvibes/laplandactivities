@@ -61,7 +61,7 @@ import type { GygPick } from '../shared/gyg/picks';
  * risteily). Sampo-, Arktis- ja jäätuotteet voivat
  * palata talvikaudeksi: avaa ennen palautusta.
  * Korvaajat avattu samana päivänä: yllas t1289642, saariselka t800450 + t805244,
- * inari t1303463, tornio t727868 (Sampo Haaparannan/Tornion lähdöllä) + t908250.
+ * inari t1303463 (poistui myynnistä 31.12.2026), tornio t727868 (Sampo Haaparannan/Tornion lähdöllä) + t908250.
  *
  * ── Poistuneet 20.9.2026 (älä palauta ilman uutta mittausta) ───────────────
  * rovaniemi t407463 (aurora ice floating), t301248 (aurora snowmobile safari),
@@ -82,6 +82,12 @@ import type { GygPick } from '../shared/gyg/picks';
  */
 /** Päivä, jona jokainen alla oleva rivi avattiin selaimessa (näytetään lukijalle). */
 export const PICKS_CHECKED = '2026-10-18';
+/** Paikkakunnat, joiden jokainen poiminta luettiin myynnissä olevaksi uudemmassa tarkistuksessa (retkihinnat/luku-20261231.txt).
+ *  Rovaniemi puuttuu, koska t751631 ei ollut mukana. Päivä vaihtuu vain, kun paikkakunnan kaikki retket on avattu. */
+const UUDEMPI_TARKISTUS: Readonly<Record<string, string>> = Object.fromEntries(
+  ['levi', 'yllas', 'saariselka', 'inari', 'posio', 'tornio', 'ruka'].map((k) => [k, '2026-12-31']),
+);
+export const picksChecked = (slug: string): string => UUDEMPI_TARKISTUS[slug] ?? PICKS_CHECKED;
 
 export const DESTINATION_PICKS: Record<string, GygPick[]> = {
   rovaniemi: [
@@ -347,22 +353,6 @@ export const DESTINATION_PICKS: Record<string, GygPick[]> = {
         ja: "サーミ博物館「シーダ」とイナリ村訪問",
         ko: "사미 박물관 '시이다' 및 이나리 마을 방문",
         "zh-CN": "参观萨米博物馆Siida和伊纳里村",
-      },
-    },
-    {
-      path: 'inari-l245909/inari-sami-reindeer-herding-family-workshop-visitlunch-t1303463', title: 'Sámi Reindeer Herding Family Workshop & Visit+Lunch', place: 'Inari', duration: '4 h', sid: 'dest_inari_sami_reindeer',
-      titles: {
-        fi: "Saamelaisperheen porotalouden työpaja ja vierailu + lounas",
-        sv: "Workshop och besök hos en samisk renskötselfamilj + lunch",
-        de: "Workshop und Besuch bei einer samischen Rentierhirtenfamilie + Mittagessen",
-        es: "Taller familiar de pastoreo de renos sami, visita y almuerzo",
-        fr: "Atelier et visite chez une famille d'éleveurs de rennes samis + déjeuner",
-        it: "Laboratorio e visita a una famiglia di allevatori di renne Sámi + pranzo",
-        nl: "Samische rendierhoeder-workshop voor gezinnen & bezoek + lunch",
-        "pt-BR": "Oficina em Família sobre Criação de Renas Sámi e Visita + Almoço",
-        ja: "サーミのトナカイ飼育家族によるワークショップ＆訪問＋ランチ",
-        ko: "사미족 가족의 순록 목축 워크숍 및 방문+점심 식사",
-        "zh-CN": "萨米驯鹿牧民家庭工作坊与参观 + 午餐",
       },
     },
     {

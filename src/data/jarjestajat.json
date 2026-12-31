@@ -45,7 +45,7 @@
   "ina-siida-museum": { "jarjestaja": "Siida", "tapa": "virallinen", "lahde": "https://siida.fi/", "luettu": "2026-12-08" },
   "ina-lake-cruise": { "jarjestaja": "Visit Inari", "tapa": "kumppani", "lahde": "https://visitinari.fi/lake-inari-cruise/", "luettu": "2026-12-08" },
   "ina-midnight-kayak": { "jarjestaja": "", "tapa": "selaus", "luettu": "2026-12-08" },
-  "ina-sami-experience": { "jarjestaja": "Finntation", "tapa": "gyg-tuote", "gygTuote": "t1303463", "gygTarjoaja": "FINNTATION OY", "lahde": "https://finntation.com/destinations/finland/inari/", "luettu": "2026-12-08", "huom": "Finntation myy retkiä muiden toteuttamina; poronhoitoperhettä ei nimetä GetYourGuidessa eikä omalla sivulla." },
+  "ina-sami-experience": { "jarjestaja": "", "tapa": "selaus", "luettu": "2026-12-31" },
   "ina-pielpajärvi": { "jarjestaja": "Metsähallitus", "tapa": "virallinen", "lahde": "https://www.luontoon.fi/en/trails/the-pielpajarvi-wilderness-church-trail-inari-10637-en", "luettu": "2026-12-08" },
   "ina-aurora": { "jarjestaja": "Arctic Guides", "tapa": "gyg-tuote", "gygTuote": "t863793", "gygTarjoaja": "Arctic Guides Oy", "lahde": "https://www.arcticguides.fi/", "luettu": "2026-12-08" },
   "ina-berry-foraging": { "jarjestaja": "", "tapa": "selaus", "luettu": "2026-12-08" },
