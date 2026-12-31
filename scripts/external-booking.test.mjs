@@ -75,6 +75,13 @@ test('the price on the card: one traveller pays his share of a sum only when the
   assert.deepEqual(from([['Ryhmä', 60000]], 'group'), { cents: 60000, per: 'group' });
   // A child's price is not "from" while an adult has one; no price, no line.
   assert.deepEqual(from([['Aikuinen', 12900], ['Lapsi 4–11 v', 6900]]), { cents: 12900, per: 'person' });
+  // 31.12.2026: the company picks whom a price is for; a senior's and a student's price is not the adult's
+  const picked = [{ label: 'Pikkulapsi 0–3 v', cents: 0, who: 'infant' }, { label: 'Lapsi 4–15 v', cents: 13900, who: 'child' }, { label: 'Opiskelija', cents: 18900, who: 'student' }, { label: 'Eläkeläinen 65 vuotta täyttänyt', cents: 19900, who: 'senior' }, { label: 'Aikuinen 16 vuotta täyttänyt', cents: 21900, who: 'adult' }];
+  assert.deepEqual(fromPrice(lib.pricesOf(picked), 'person'), { cents: 21900, per: 'person' });
+  // a family's price names children, but the row says itself that it is no child's
+  const family = [{ label: 'Koko ryhmä', cents: 90000, who: 'other' }, { label: 'Perhe (2 aikuista ja 2 lasta)', cents: 40000, who: 'other' }];
+  assert.deepEqual(fromPrice(lib.pricesOf(family), 'group'), { cents: 40000, per: 'group' });
+  assert.deepEqual(from([['Pikkulapsi', 3000], ['Aikuinen', 12900]]), { cents: 12900, per: 'person' });
   assert.equal(from([]), null);
   const rows = parseBooking(answer({ product: { prices: [{ label: 'Tuplakelkka kahdelle yhteensä (18+)', cents: 36000 }, { label: 'Aikuinen', cents: 20000 }] } }), 'fi');
   assert.deepEqual(rows.prices.map((r) => r.each), [18000, null]);
