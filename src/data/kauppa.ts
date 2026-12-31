@@ -73,7 +73,6 @@ export const KAUPPA_RETKET: readonly KauppaRetki[] = [
   { id: '300556', nimi: 'Porotila ja rekiajelu', lajit: ['reindeer'], paikat: ['rovaniemi'], kesto: h(2.5), kuka: 'Arctic Circle Snowmobile Park', kk: LUMI },
   { id: '1106609', nimi: 'Poroajelu, välipala ja satuhetki', lajit: ['reindeer'], paikat: ['ruka'], kesto: h(2), kuka: 'Lammintupa', kk: POHJOINEN },
   { id: '908250', nimi: 'Vierailu porotilalla', lajit: ['reindeer'], paikat: ['tornio'], kesto: h(2), kuka: 'Sea Lapland Safaris' },
-  { id: '1303463', nimi: 'Saamelaisperheen porotila ja lounas', lajit: ['reindeer', 'culture'], paikat: ['inari'], kesto: h(4), kuka: 'Finntation' },
   { id: '805244', nimi: 'Revontulet ja pororeki', lajit: ['reindeer', 'aurora'], paikat: ['saariselka'], kesto: h(2.5), kuka: 'Kuukkeli ja Lapponia Tours', kk: POHJOINEN },
   { id: '301148', nimi: 'Porot, huskyt ja Joulupukin Pajakylä', lajit: ['reindeer', 'husky', 'culture'], paikat: ['rovaniemi'], kesto: h(6), kuka: 'Arctic Circle Snowmobile Park', kk: LUMI },
 

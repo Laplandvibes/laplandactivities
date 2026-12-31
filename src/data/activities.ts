@@ -765,7 +765,7 @@ export const activities: Activity[] = [
   {
     id: 'ina-sami-experience',
     title: 'Sámi Reindeer Herding',
-    operator: 'Finntation',
+    operator: '',
     destination: 'Inari',
     destinationSlug: 'inari',
     category: 'Animal Experiences',
@@ -1488,7 +1488,6 @@ export const GYG_PRODUCT: Record<string, string> = {
   // Inari
   // 🔴 ina-lake-cruise ei ole täällä: kortti kuvaa Visit Inarin risteilyä, ja sen entinen rivi
   // t1073872 oli toisen järjestäjän yksityinen veneretki (4 h, 595 €). Ks. PARTNER_SITE.
-  'ina-sami-experience':  'inari-l245909/inari-sami-reindeer-herding-family-workshop-visitlunch-t1303463',      // [catalog] Sámi Reindeer Herding Workshop & Visit
   'ina-aurora':            'ivalo-l187030/inariivalo-aurora-hunting-tour-by-car-with-warm-drinks-t863793',       // [catalog] Inari/Ivalo: Aurora Hunting Tour
   // Ruka / Kuusamo
   'ruk-snowmobile':        'ruka-l192178/ruka-4h-snowmobile-safari-with-snack-and-campfire-t1107299',            // [dest] 4 h Snowmobile Safari
@@ -1523,6 +1522,8 @@ export const GYG_BROWSE: Record<string, string> = {
   // Inarissa ei melonta- eikä marjastustuotetta katalogissa
   'ina-midnight-kayak':         GYG_SLUG.inari,
   'ina-berry-foraging':         GYG_SLUG.inari,
+  // Poroperheen työpaja t1303463 poistui myynnistä: tuotesivu avautuu Inarin listaan (luettu kolmesti 31.12.2026)
+  'ina-sami-experience':        GYG_SLUG.inari,
   // Korouoma on Posiossa; jääkiipeilytuote vain Pyhätunturilla (väärä paikka)
   'ruk-ice-climbing':           GYG_SLUG.posio,
   // Tornionjoen lohelle ei GYG-tuotetta

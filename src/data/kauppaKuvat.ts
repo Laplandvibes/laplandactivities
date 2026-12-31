@@ -28,7 +28,6 @@ export const KAUPPA_KUVAT: Record<string, string> = {
   '300556': '/images/activities/winter/reindeer-sleds-inari.webp',
   '1106609': '/images/retket/poro-rekiajelu-ruka.webp',
   '908250': '/images/retket/poro-aitauksessa.webp',
-  '1303463': '/images/activities/winter/reindeer-farm-inari.webp',
   '805244': '/images/heroes/slider-05-reindeer-lavvu.webp',
   '301148': '/images/activities/winter/reindeer-snowfall.webp',
   '509765': '/images/activities/winter/snowmobile-ruka-lake.webp',
