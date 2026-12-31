@@ -347,7 +347,7 @@ const fr: SectionCopy = {
   },
   relatedSites: {
     kicker: 'Nos autres sites',
-    h2: 'Planifiez le reste de votre voyage arctique',
+    h2: 'Et pour le reste du voyage ?',
     lead: 'Sur ces sites, vous trouvez un hébergement et plus d’informations.',
     links: [
       { pre: 'Si vous voulez faire du traîneau à chiens, lisez le', anchor: "guide des safaris en traîneau à huskies", post: '. Il compare les fermes et les prix.' },

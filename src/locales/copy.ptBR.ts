@@ -386,7 +386,7 @@ const ptBR: SectionCopy = {
   },
   relatedSites: {
     kicker: 'Nossos outros sites',
-    h2: 'Planeje o resto da sua viagem ártica',
+    h2: 'Do que mais você precisa para a viagem?',
     lead: 'Nestes sites você encontra hospedagem e mais informações.',
     links: [
       { pre: 'Se quiser andar de trenó com huskies, leia o', anchor: "guia de safáris com huskies", post: '. Ele compara canis e preços.' },

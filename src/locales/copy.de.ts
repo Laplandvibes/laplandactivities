@@ -386,7 +386,7 @@ const de: SectionCopy = {
   },
   relatedSites: {
     kicker: 'Unsere anderen Websites',
-    h2: 'Planen Sie den Rest Ihrer Arktis-Reise',
+    h2: 'Was brauchen Sie noch für die Reise?',
     lead: 'Auf diesen Websites finden Sie Unterkünfte und weitere Informationen.',
     links: [
       { pre: 'Wenn Sie Huskyschlitten fahren möchten, lesen Sie unseren', anchor: "Guide für Husky-Safaris", post: '. Er vergleicht Farmen und Preise.' },

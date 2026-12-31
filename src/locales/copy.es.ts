@@ -386,7 +386,7 @@ const es: SectionCopy = {
   },
   relatedSites: {
     kicker: 'Nuestros otros sitios',
-    h2: 'Planifique el resto de su viaje ártico',
+    h2: '¿Qué más necesita para el viaje?',
     lead: 'En estos sitios encontrará alojamiento y más información.',
     links: [
       { pre: 'Si quiere ir en trineo de huskies, lea la', anchor: "guía de safaris con huskies", post: '. En ella se comparan granjas y precios.' },

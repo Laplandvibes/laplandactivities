@@ -386,7 +386,7 @@ const zhCN: SectionCopy = {
   },
   relatedSites: {
     kicker: '我们的其他网站',
-    h2: '规划您北极之旅的其余部分',
+    h2: '旅途还需要什么？',
     lead: '在这些网站可以找到住宿和更多信息。',
     links: [
       { pre: '想乘哈士奇雪橇，请阅读', anchor: "哈士奇雪橇指南", post: '。文中比较了各家犬舍和价格。' },

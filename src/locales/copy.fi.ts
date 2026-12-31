@@ -391,7 +391,7 @@ const fi: SectionCopy = {
   },
   relatedSites: {
     kicker: 'Muut sivustomme',
-    h2: 'Suunnittele loputkin Lapin-reissustasi',
+    h2: 'Mitä muuta matkalle?',
     lead: 'Näiltä sivustoilta löydät majoituksen ja lisää tietoa.',
     links: [
       { pre: 'Jos haluat ajaa huskyilla, lue', anchor: "opas huskysafareihin", post: '. Siinä vertaillaan tiloja ja hintoja.' },

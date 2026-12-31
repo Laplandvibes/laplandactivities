@@ -146,7 +146,7 @@ const en: SectionCopy = {
   },
   relatedSites: {
     kicker: 'Our other sites',
-    h2: 'Plan the rest of your Arctic trip',
+    h2: 'What else do you need for your trip?',
     lead: 'These sites help you find a place to stay and more information.',
     links: [
       { pre: 'If you want to go husky sledding, read the', anchor: "husky safari guide", post: '. It compares farms and prices.' },
