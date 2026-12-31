@@ -143,26 +143,33 @@ export function travellersOf(label: string): number | null {
 
 /** A child's or a young person's price row, by its words or an age range that stays under 18 (the app's rule, lib/showcase.ts). */
 const YOUNG_WORD =
-  /(?:^|[^\p{L}])(?:laps\p{L}*|lasten|lasta|nuor\p{L}*|juniori\p{L}*|vauva\p{L}*|taaper\p{L}*|child\p{L}*|kids?|infants?|toddlers?|baby|babies|youths?|teen\p{L}*|juniors?)(?![\p{L}])/iu;
+  /(?:^|[^\p{L}])(?:(?:pikku)?laps\p{L}*|lasten|lasta|nuor\p{L}*|juniori\p{L}*|vauva\p{L}*|taaper\p{L}*|child\p{L}*|kids?|infants?|toddlers?|baby|babies|youths?|teen\p{L}*|juniors?)(?![\p{L}])/iu;
 const YOUNG_AGE = /\d{1,2}\s*\p{Pd}\s*(\d{1,2})\s*(?:-?\s*v(?:uot\p{L}*)?\.?|years?|yrs?)(?![\p{L}])/iu;
 const isYoung = (label: string): boolean => {
   const age = YOUNG_AGE.exec(label);
   return YOUNG_WORD.test(label) || (!!age && Number(age[1]) < 18);
 };
+/** Whom a row is for: the company's own choice in the portal (`who`, 31.12.2026) before the words of its label. */
+const YOUNG_WHO = ["infant", "child", "youth"];
+const forYoung = (r: { label: string; who?: string }): boolean => (r.who ? YOUNG_WHO.includes(r.who) : isYoung(r.label));
 
 /**
  * True when one price covers adults and children: the row is for one traveller, its age limit is under 18 ("8+") and the company
  * has no separate price row for children. Checked against the company's live calendar 18.12.2026.
  */
-export function samePriceForAll(label: string, rows: readonly { label: string }[]): boolean {
+export function samePriceForAll(label: string, rows: readonly { label: string; who?: string }[]): boolean {
   const limit = /(\d{1,2})\s*\+/.exec(label);
-  return !!limit && Number(limit[1]) < 18 && travellersOf(label) === 1 && !rows.some((r) => isYoung(r.label));
+  return !!limit && Number(limit[1]) < 18 && travellersOf(label) === 1 && !rows.some(forYoung);
 }
 
-/** The lowest price an adult pays. `rows` carry the company's own labels, never the translated ones. */
-export function fromPrice(rows: readonly { label: string; cents: number }[], pricing: unknown): FromPrice | null {
-  const adults = rows.filter((r) => !isYoung(r.label));
-  const use = (adults.length > 0 ? adults : rows).filter((r) => r.cents > 0);
+/**
+ * The lowest price an adult pays. `rows` carry the company's own labels, never the translated ones. A row the company picked as
+ * a senior's or a student's is a reduced price and counts only when there is no adult's (the portal's rule).
+ */
+export function fromPrice(rows: readonly { label: string; cents: number; who?: string }[], pricing: unknown): FromPrice | null {
+  const grown = rows.filter((r) => !forYoung(r));
+  const adults = grown.filter((r) => r.who !== "senior" && r.who !== "student");
+  const use = (adults.length > 0 ? adults : grown.length > 0 ? grown : rows).filter((r) => r.cents > 0);
   if (use.length === 0) return null;
   const least = (list: number[]) => Math.min(...list);
   if (pricing === "group") return { cents: least(use.map((r) => r.cents)), per: "group" };
@@ -173,12 +180,15 @@ export function fromPrice(rows: readonly { label: string; cents: number }[], pri
   return shares.length > 0 ? { cents: least(shares), per: "person" } : { cents: least(use.map((r) => r.cents)), per: null };
 }
 
-/** The price rows that are whole: a label and a sum in cents. */
-export const pricesOf = (v: unknown): { label: string; cents: number }[] =>
+/** `other`: no age group, such as a family's or a sled's price. */
+const WHO = ["person", "adult", "senior", "student", "other", ...YOUNG_WHO];
+/** The price rows that are whole: a label and a sum in cents, and whom it is for when the company picked it. */
+export const pricesOf = (v: unknown): { label: string; cents: number; who?: string }[] =>
   (Array.isArray(v) ? v : []).flatMap((x) => {
-    const r = x as { label?: unknown; cents?: unknown } | null;
+    const r = x as { label?: unknown; cents?: unknown; who?: unknown } | null;
+    const who = WHO.find((w) => w === r?.who);
     const label = text(r?.label, 60);
-    return label && typeof r?.cents === "number" && Number.isInteger(r.cents) && r.cents >= 0 ? [{ label, cents: r.cents }] : [];
+    return label && typeof r?.cents === "number" && Number.isInteger(r.cents) && r.cents >= 0 ? [{ label, cents: r.cents, ...(who ? { who } : {}) }] : [];
   }).slice(0, 8);
 
 /** "Opastus, varustus (haalari, kintaat) ja kuvat." → its items: a comma inside brackets does not cut, nor does the end stop stay. */
