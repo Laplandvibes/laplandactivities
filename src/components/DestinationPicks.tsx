@@ -1,7 +1,7 @@
 import { ExternalLink } from 'lucide-react';
 import { gygHref } from '../shared/gyg/picks';
 import type { GygPick, GygLocale } from '../shared/gyg/picks';
-import { picksForDestination, PICKS_CHECKED } from '../data/destinationPicks';
+import { picksForDestination, picksChecked } from '../data/destinationPicks';
 import { useLang, useHtmlLang } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
 import { KUMPPANILINKKI } from '../i18n/kumppanilinkki';
@@ -47,9 +47,9 @@ const kesto = (d: string, lang: string) => (PISTEKIELET.has(lang) ? d.replace(/,
  * päivän, jona jokainen tuote avattiin. Päivä on UTC-merkkijono, joten lukija lännessä ei
  * näe edellistä päivää.
  */
-const checkedOn = (locale: string) =>
+const checkedOn = (locale: string, slug: string) =>
   new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
-    .format(new Date(`${PICKS_CHECKED}T00:00:00Z`));
+    .format(new Date(`${picksChecked(slug)}T00:00:00Z`));
 
 export default function DestinationPicks({ slug, place }: { slug: string; place: string }) {
   const lang = useLang();
@@ -72,7 +72,7 @@ export default function DestinationPicks({ slug, place }: { slug: string; place:
         <div className="mb-7 sm:mb-9 text-center lg:text-left">
           <p className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase">{c.kicker}</p>
           <h2 className="font-heading text-3xl sm:text-4xl lv-head tracking-wide mt-1 text-balance">{c.h2(rows.length, place)}</h2>
-          <p className="text-snow/70 text-sm sm:text-base leading-relaxed mt-2 max-w-2xl mx-auto lg:mx-0 max-sm:text-left">{c.lede(checkedOn(locale))}</p>
+          <p className="text-snow/70 text-sm sm:text-base leading-relaxed mt-2 max-w-2xl mx-auto lg:mx-0 max-sm:text-left">{c.lede(checkedOn(locale, slug))}</p>
         </div>
 
         {/* Kolme korttia täyttää rivin: neljän palstan jaossa oikea reuna jäi tyhjäksi (Levi, Inari) */}
