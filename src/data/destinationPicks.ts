@@ -82,6 +82,12 @@ import type { GygPick } from '../shared/gyg/picks';
  */
 /** Päivä, jona jokainen alla oleva rivi avattiin selaimessa (näytetään lukijalle). */
 export const PICKS_CHECKED = '2026-10-18';
+/** Paikkakunnat, joiden jokainen poiminta luettiin myynnissä olevaksi uudemmassa tarkistuksessa (retkihinnat/luku-20261231.txt).
+ *  Rovaniemi puuttuu, koska t751631 ei ollut mukana. Päivä vaihtuu vain, kun paikkakunnan kaikki retket on avattu. */
+const UUDEMPI_TARKISTUS: Readonly<Record<string, string>> = Object.fromEntries(
+  ['levi', 'yllas', 'saariselka', 'inari', 'posio', 'tornio', 'ruka'].map((k) => [k, '2026-12-31']),
+);
+export const picksChecked = (slug: string): string => UUDEMPI_TARKISTUS[slug] ?? PICKS_CHECKED;
 
 export const DESTINATION_PICKS: Record<string, GygPick[]> = {
   rovaniemi: [
