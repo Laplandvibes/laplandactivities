@@ -62,7 +62,7 @@ const fi: KauppaCopy = {
   lahin: 'Näillä valinnoilla ei löytynyt retkeä. Tässä ovat lähimmät, kun {x} jätetään pois.',
   luovuttu: { max: 'hintaraja', time: 'kesto', month: 'kuukausi', place: 'paikka', kind: 'laji' }, ja: 'ja',
   hintarajasta: 'Mukana ovat vain retket, joiden hinnan olemme lukeneet.',
-  lisatieto: { ajat: 'Ajat itse', lounas: 'Lounas mukana', juoma: 'Kuuma juoma', grilli: 'Grilliruoka', aamiainen: 'Aamiainen', haku: 'Nouto hotellilta', kuljetus: 'Kuljetus mukana', alle7: 'Alle 7 v ilmaiseksi', paiva: 'Koko päivän lippu' }, ikaraja: 'Ikäraja {n} v',
+  lisatieto: { ajat: 'Ajat itse', lounas: 'Lounas mukana', juoma: 'Kuuma juoma', grilli: 'Grilliruoka', aamiainen: 'Aamiainen', haku: 'Nouto hotellilta', kuljetus: 'Kuljetus mukana', alle7: 'Alle 7 v ilmaiseksi', paiva: 'Koko päivä' }, ikaraja: 'Ikäraja {n} v',
   alkaen: 'alkaen', henkilo: '/ henkilö', valitseKesto: 'Valitse kesto',
   varaa: 'Varaa', katsoHinta: 'Katso hinta ja\u00A0varaa', varaaNimi: 'Varaa GetYourGuidessa, {nimi}', kumppanilinkki: 'Mainoslinkki',
   omatOtsikko: 'Suoraan paikallisilta yrityksiltä', omatJohdanto: 'Varaat retken järjestävältä yritykseltä. LaplandVibes on tarkistanut jokaisen retken.', muutOtsikko: 'Kumppanien retket',
