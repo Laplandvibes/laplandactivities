@@ -4,14 +4,18 @@
 .kp :is(a, button, select):focus-visible { outline: 3px solid var(--ev-pinkki, #DB2777); outline-offset: 2px; }
 
 /* ── Yläosa: kuva yläpalkin alla, otsikko kuvan päällä ── */
-/* Valoisa yläosa (Vesa 1.1.2027, sama kuva kuin sovelluksen Aktiviteeteissa). Puhelimella otsikko on taivaalla ja retkeilijät sen alla;
-   sininen sävy on vain otsikon takana. Tietokoneella teksti on vaalealla pinnalla ja kuva näkyy sen vieressä ilman häivytystä mustaan. */
-.kp-yla { position: relative; padding-top: 67px; background: #D5E4F5; }
-.kp-yla img { position: absolute; inset: 67px 0 0; width: 100%; height: calc(100% - 67px); object-fit: cover; object-position: 72% 96%; filter: brightness(1.1) saturate(1.05); }
-.kp-yla::after { content: ""; position: absolute; inset: 67px 0 auto; height: 126px; background: linear-gradient(180deg, rgb(0 47 108 / .72) 0, rgb(0 47 108 / .62) 64px, rgb(0 47 108 / 0) 100%); }
-.kp-yla > div { position: relative; z-index: 1; padding-block: 14px 148px; color: #fff; }
-.kp-yla h1 { font-family: var(--font-body); font-size: clamp(25px, 7.3vw, 34px); font-weight: 780; line-height: 1.06; letter-spacing: -.034em; text-wrap: balance; text-shadow: 0 2px 14px rgb(4 20 48 / .55); }
-.kp-yla p { margin-top: 5px; max-width: 80ch; font-size: 16px; font-weight: 550; line-height: 1.35; text-wrap: pretty; text-shadow: 0 1px 10px rgb(4 20 48 / .7); }
+/* --kp-kuva-k = valokuvan koko korkeus (3:2). Kuvassa kaari on 5–16 %, koirat 52–64,5 % ja reen köysi 78 % alkaen. Yläosa näyttää kuvan
+   kaaresta koirien alle, ja haku alkaa 8 px koirien alapuolelta. Alin viidennes (köysi ja reen nimi) jää aina piiloon. */
+.kp-yla { --kp-kuva-k: max(400px, 68vw); --kp-alku: .02; --kp-peitto: 54px; position: relative; height: calc(75px + (.645 - var(--kp-alku)) * var(--kp-kuva-k) + var(--kp-peitto)); color: #fff; }
+.kp-kuva { position: absolute; inset: 67px 0 0; overflow: hidden; background: #0A2552; -webkit-mask-image: linear-gradient(#000 calc(100% - 46px), transparent); mask-image: linear-gradient(#000 calc(100% - 46px), transparent); }
+.kp-kuva img { position: absolute; top: calc(-1 * var(--kp-alku) * var(--kp-kuva-k)); left: calc(50% - .75 * var(--kp-kuva-k)); width: calc(1.5 * var(--kp-kuva-k)); max-width: none; height: var(--kp-kuva-k); object-fit: cover; }
+/* Tummansininen sävy vain otsikon kohdalla, kaaren ja koirien välissä. */
+.kp-kuva::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(0 47 108 / 0) 0, rgb(0 47 108 / .12) 17%, rgb(0 47 108 / .5) 31%, rgb(0 47 108 / .6) 60%, rgb(0 47 108 / 0) 73%); }
+.kp-yla > .ev-sisus { position: absolute; z-index: 1; left: 0; right: 0; bottom: calc(var(--kp-peitto) + 8px + .125 * var(--kp-kuva-k) + 6px); }
+.kp-yla h1 { font-family: var(--font-body); max-width: 10.1em; font-size: clamp(31px, 8.9vw, 42px); font-weight: 780; line-height: 1.03; letter-spacing: -.036em; text-wrap: balance; text-shadow: 0 2px 14px rgb(4 20 48 / .5); }
+.kp-yla p { text-shadow: 0 1px 10px rgb(4 20 48 / .7); }
+.kp-rivi { margin-top: 5px; font-size: clamp(18px, 4.9vw, 22px); font-weight: 680; line-height: 1.2; letter-spacing: -.02em; }
+.kp-johdanto { display: none; }
 
 /* Listasivulla ei ole kuvaa: otsikko ja haku ovat heti yläpalkin alla. */
 .kp--lista { padding-top: 67px; }
@@ -21,7 +25,7 @@
 .kp-listaots p { margin-top: 5px; font-size: 16.5px; line-height: 1.45; text-wrap: pretty; }
 
 /* ── Haku ── */
-.kp-haku { position: relative; z-index: 2; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: -24px; padding: 10px; border: 1.5px solid #9DB4D2; border-radius: 20px; background: #fff; box-shadow: 0 2px 4px rgb(0 47 108 / .08), 0 24px 40px -24px rgb(0 47 108 / .6); }
+.kp-haku { position: relative; z-index: 2; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: -54px; padding: 10px; border: 1.5px solid #9DB4D2; border-radius: 20px; background: #fff; box-shadow: 0 2px 4px rgb(0 47 108 / .08), 0 24px 40px -24px rgb(0 47 108 / .6); }
 .kp-kentta { position: relative; min-width: 0; height: 54px; border: 1.5px solid #9DB4D2; border-radius: 13px; background: #F4F8FD; }
 .kp-kentta[data-valittu] { border-color: #002F6C; background: #E4EDF8; }
 .kp-kentta label { position: absolute; left: 12px; top: 5px; font-size: 14px; font-weight: 600; line-height: 1.2; color: #334155; pointer-events: none; }
@@ -132,23 +136,23 @@
 @media (min-width: 768px) {
   .kp-kentta svg, .kp-jarjestys svg { right: 11px; width: 32px; height: 32px; padding: 8px; border-radius: 10px; }
   .kp-jarjestys svg { right: 7px; }
-  .kp-yla > div { padding-block: 24px 220px; }
-  .kp-yla h1 { font-size: 42px; }
-  .kp-yla p { font-size: 18px; }
-  .kp-haku { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: -40px; padding: 14px; }
+  .kp-yla { --kp-kuva-k: max(540px, 68vw); --kp-peitto: 60px; }
+  .kp-yla h1 { max-width: none; font-size: 46px; }
+  .kp-rivi { font-size: 24px; }
+  .kp-haku { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: -60px; padding: 14px; }
   .kp-lajit button { width: 116px; }
 }
-/* Tietokoneella kuva on otsikon vieressä oikealla ja vaalenee tekstin pintaan. */
+/* Tietokoneella kuva on iso ja oikeassa reunassa, ja otsikko on sen vasemmalla puolella. Kuvan korkeus tulee näytön korkeudesta, jotta haku,
+   lajit ja ensimmäisten korttien yläreuna mahtuvat samaan ruutuun (455 px = yläpalkki, haku, lajit, Mitä tänään ja tulosrivi). */
 @media (min-width: 1024px) {
-  .kp-yla { overflow: hidden; }
-  .kp-yla img { left: auto; right: max(0px, 50% - var(--ev-max) / 2 - 56px); width: min(62%, 1040px); object-position: 50% 92%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 22%); mask-image: linear-gradient(90deg, transparent, #000 22%); }
-  .kp-yla::after { display: none; }
-  .kp-yla > div { display: grid; align-content: center; min-height: 300px; padding-block: 26px 70px; color: #0F172A; }
-  .kp-yla h1, .kp-yla p { max-width: 11.5em; text-shadow: none; }
-  .kp-yla h1 { color: #002F6C; }
-  .kp-yla p { max-width: 25em; }
-  .kp-yla h1 { font-size: 46px; }
-  .kp-haku { grid-template-columns: minmax(0, 1.12fr) repeat(3, minmax(0, 1fr)) auto; gap: 10px; margin-top: -44px; padding: 14px; }
+  .kp-yla { --kp-alku: .07; --kp-kuva-k: clamp(600px, min(58.7vw, (100vh - 455px) / .575), 1500px); --kp-kuva-k: clamp(600px, min(58.7vw, (100svh - 455px) / .575), 1500px); --kp-peitto: 48px; }
+  .kp-kuva img { left: auto; right: 0; }
+  .kp-kuva::after { --kp-alue: calc(100vw - 1.5 * var(--kp-kuva-k)); background: linear-gradient(90deg, #0A2552 0, #0A2552 var(--kp-alue), rgb(6 28 66 / .78) calc(var(--kp-alue) + .2 * var(--kp-kuva-k)), rgb(6 28 66 / .4) calc(var(--kp-alue) + .46 * var(--kp-kuva-k)), rgb(6 28 66 / 0) calc(var(--kp-alue) + .68 * var(--kp-kuva-k))); }
+  .kp-yla > .ev-sisus { top: 67px; bottom: var(--kp-peitto); display: grid; align-content: center; }
+  .kp-yla h1 { max-width: 10.1em; font-size: clamp(50px, .105 * var(--kp-kuva-k), 104px); line-height: 1.01; }
+  .kp-rivi { margin-top: 12px; font-size: clamp(23px, .042 * var(--kp-kuva-k), 42px); color: #DCE9F7; }
+  .kp-johdanto { display: block; max-width: 24em; margin-top: 14px; font-size: clamp(18px, .024 * var(--kp-kuva-k), 23px); font-weight: 550; line-height: 1.4; }
+  .kp-haku { grid-template-columns: minmax(0, 1.12fr) repeat(3, minmax(0, 1fr)) auto; gap: 10px; margin-top: -48px; padding: 14px; }
   .kp-kentta { height: 60px; }
   .kp-kentta label { top: 9px; left: 15px; }
   .kp-kentta select { padding: 24px 50px 6px 15px; font-size: 16.5px; }
@@ -174,17 +178,13 @@
   .kp-lajit { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 11px; }
   .kp-lajit span { letter-spacing: -.03em; }
   .kp-lajit img { height: 68px; }
-  .kp-yla > div { min-height: 340px; padding-block: 34px 82px; }
-  .kp-yla h1 { font-size: 54px; }
-  .kp-yla p { font-size: 20px; }
+  .kp-yla { --kp-peitto: 52px; }
   .kp-haku { margin-top: -52px; padding: 16px; gap: 12px; }
   .kp-listaots h1 { font-size: 58px; }
   .kp-ruudukko { gap: 20px; }
 }
 @media (min-width: 1680px) {
-  .kp-yla > div { min-height: 400px; padding-block: 46px 100px; }
-  .kp-yla h1 { font-size: 64px; }
-  .kp-yla p { font-size: 22px; }
+  .kp-yla { --kp-peitto: 62px; --kp-kuva-k: clamp(600px, min(58.7vw, (100vh - 500px) / .575), 1500px); --kp-kuva-k: clamp(600px, min(58.7vw, (100svh - 500px) / .575), 1500px); }
   .kp-haku { margin-top: -62px; padding: 18px; }
   .kp--lista .kp-haku { margin-top: 20px; }
   .kp-listaots h1 { font-size: 66px; }
@@ -206,5 +206,3 @@
 .kp-oppaat .ev-nuoli { color: #002F6C; }
 @media (min-width: 640px) { .kp-oppaat { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } .kp-oppaat li:last-child:nth-child(odd) { grid-column: 1 / -1; } }
 @media (min-width: 1024px) { .kp-oppaat { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; } .kp-oppaat li:last-child:nth-child(odd) { grid-column: auto; } .kp-oppaat a { grid-template-columns: 132px minmax(0, 1fr) auto; gap: 18px; padding-right: 20px; font-size: 19px; } .kp-oppaat img { width: 132px; height: 88px; } }
-/* Yli 1400 px:llä kuva loppuu ennen näytön reunaa, joten myös oikea reuna vaalenee. */
-@media (min-width: 1400px) { .kp-yla img { -webkit-mask-image: linear-gradient(90deg, transparent, #000 22%, #000 84%, transparent); mask-image: linear-gradient(90deg, transparent, #000 22%, #000 84%, transparent); } }

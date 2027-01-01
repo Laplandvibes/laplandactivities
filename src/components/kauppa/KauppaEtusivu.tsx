@@ -1,5 +1,6 @@
 import { COPY } from '../../locales/copy';
 import type { KauppaCopy } from '../../locales/kauppa';
+import { currentSeason } from '../../i18n/seasonWords';
 import { useLang } from '../../i18n/useLang';
 import { useKauppa } from '../../lib/useKauppa';
 import HeroSlider from '../HeroSlider';
@@ -17,11 +18,14 @@ export default function KauppaEtusivu({ t }: { t: KauppaCopy }) {
   return (
     <>
     <section className="kp" id="retket" lang={lang}>
-      <header className="kp-yla" data-lv-tp-tausta="hero">
-        <HeroSlider kauppa />
+      {/* Vesa 1.1.2027 ohjaajan paikalta otetusta kuvasta: "hero kuva pitää säilyttää, se on niin hieno tuossa alussa". Kaari ja koirat näkyvät
+          joka leveydellä, ja haku alkaa vasta koirien alapuolelta (mitat: kauppa.css, --kp-kuva-k). */}
+      <header className="kp-yla">
+        <div className="kp-kuva" data-lv-tp-tausta="hero"><HeroSlider /></div>
         <div className="ev-sisus">
           <h1>{COPY[lang].hero.h1}</h1>
-          <p><span className="max-sm:hidden">{t.leadAlku} </span>{sido(t.lead)}</p>
+          {currentSeason() === 'winter' && <p className="kp-rivi">{COPY[lang].hero.sledLine}</p>}
+          <p className="kp-johdanto">{t.leadAlku} {sido(t.lead)}</p>
         </div>
       </header>
       <div className="ev-sisus">

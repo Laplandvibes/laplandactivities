@@ -40,26 +40,10 @@ const S = {
   // 23.12.2026: kuva on otettu rekikoirien ohjaajan paikalta, jotta katsoja tuntee olevansa itse kyydissä. Kuusamo 17.3.2015.
   // Kohta 25 % pitää koirat irti napeista 1024 px:n näytöllä, leveämmillä kuva täyttää koko leveyden. Alareunan kuudesosa (köysi ja reen nimi) jää pois.
   driver:    { src: '/images/heroes/husky-sled-driver.webp', alt: 'Husky team pulling a sled across open snow in Kuusamo, seen from the driver’s position', fallback: HERO.huskyAurora, iso: '25% 40%', leve: '50% 24%', avif: true, korkeus: '120%' },
-  // 1.1.2027: retkikaupan talvikuva. Valoisa ja avara, ja ihminen on tekemässä. Sama kuva on sovelluksen Aktiviteetit-näkymässä ja
-  // /nayteikkuna-sivulla, joka ohjataan kauppaan. Rajaus on kauppa.css:ssä (.kp-yla img).
-  retki:     { src: '/images/heroes/retkeilijat-iivaara.webp', alt: 'Two hikers with a sled and a dog among snow-laden spruces at Iivaara, Kuusamo', fallback: HERO.snowyForest, iso: '72% 84%', avif: true },
 };
 
 // Kuvien altit sivun kielellä (gate:a11y-nimet 24.10.2026); englanti on avain ja oletus.
 const ALT_I18N: Record<string, Record<string, string>> = {
-  "Two hikers with a sled and a dog among snow-laden spruces at Iivaara, Kuusamo": {
-    "fi": "Kaksi retkeilijää, ahkio ja koira lumisten kuusten keskellä Iivaaralla Kuusamossa",
-    "sv": "Två vandrare med pulka och hund bland snötyngda granar vid Iivaara i Kuusamo",
-    "de": "Zwei Wanderer mit Zugschlitten und Hund zwischen tief verschneiten Fichten am Iivaara, Kuusamo",
-    "es": "Dos excursionistas con un trineo y un perro entre píceas cargadas de nieve en Iivaara, Kuusamo",
-    "fr": "Deux randonneurs avec une pulka et un chien parmi des épicéas chargés de neige à Iivaara, Kuusamo",
-    "it": "Due escursionisti con una slitta e un cane tra abeti carichi di neve a Iivaara, Kuusamo",
-    "nl": "Twee wandelaars met een slee en een hond tussen besneeuwde sparren bij Iivaara, Kuusamo",
-    "pt-BR": "Dois caminhantes com um trenó e um cachorro entre abetos carregados de neve em Iivaara, Kuusamo",
-    "ja": "クーサモのイーヴァーラ、雪をまとったトウヒの間をそりと犬と歩く二人のハイカー",
-    "ko": "쿠사모 이바라, 눈 덮인 가문비나무 사이를 썰매와 개와 함께 걷는 두 명의 하이커",
-    "zh-CN": "库萨莫伊瓦拉，两名徒步者带着雪橇和狗走在积雪的云杉之间",
-  },
   "Autumn ruska colours on the Hetta–Pallas hiking trail, Enontekiö": {
     "fi": "Ruskan värit Hetta–Pallas-vaellusreitillä Enontekiöllä",
     "sv": "Höstens ruskafärger längs vandringsleden Hetta–Pallas i Enontekis",
@@ -116,11 +100,9 @@ const ALT_I18N: Record<string, Record<string, string>> = {
 
 const KUVA: Record<ReturnType<typeof currentSeason>, Slide> = { winter: S.driver, spring: S.ruka, summer: S.hike, autumn: S.ruska };
 
-/** `kauppa`: retkikaupan yläosa, jolla on talvella oma kuva. */
-export default function HeroSlider({ kauppa = false }: { kauppa?: boolean }) {
+export default function HeroSlider() {
   const lang = useLang();
-  const kausi = currentSeason();
-  const s: Slide = kauppa && kausi === 'winter' ? S.retki : KUVA[kausi];
+  const s = KUVA[currentSeason()];
   // Koko = ikkunan leveys. Sama arvo on index.html:n LV-HERO-PRELOAD-lohkossa, muuten puhelin lataisi kuvan kahteen kertaan.
   const koot = respImg(s.src, 'hero');
   return (

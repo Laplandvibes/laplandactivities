@@ -70,7 +70,7 @@ export const KAUPPA_KUVAT: Record<string, string> = {
   '183797': '/images/retket/korouoma-retkeilija.webp',
   '1100044': '/images/retket/lommoltunturi-aamu.webp',
   '800450': '/images/retket/saariselka-metsa.webp',
-  '1167711': '/images/heroes/inari-winter-lake.webp',
+  '1167711': '/images/retket/retkeilijat-tykkymetsassa.webp',
   '521039': '/images/retket/riisitunturi-hiihtajat.webp',
   '97059': '/images/retket/hiihtaja-tunturin-laella.webp',
   '195392': '/images/retket/pilkkija-jaalla.webp',

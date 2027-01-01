@@ -117,7 +117,6 @@ export const RESPONSIVE_WIDTHS: Record<string, { full: number; small: number[] }
   "/images/categories/summer.webp": { full: 1920, small: [768, 1280] },
   "/images/heroes/husky-sled-day.webp": { full: 1920, small: [768, 1280] },
   "/images/heroes/husky-sled-driver.webp": { full: 2560, small: [768, 1280, 1920] },
-  "/images/heroes/retkeilijat-iivaara.webp": { full: 2560, small: [768, 1280, 1920] },
   "/images/heroes/inari-autumn-lake.webp": { full: 1920, small: [768, 1280] },
   "/images/heroes/inari-summer-lake.webp": { full: 1920, small: [768, 1280] },
   "/images/heroes/inari-winter-lake.webp": { full: 1920, small: [768, 1280] },

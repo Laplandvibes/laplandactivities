@@ -254,7 +254,7 @@ const fi: SectionCopy = {
   },
   hero: {
     h1: "Lapin aktiviteetit ja safarit.",
-    sledLine: "Aja rekeä itse.",
+    sledLine: "Tartu rekeen, sinä ohjaat.",
     eyebrowWinter: "Talvi Suomen Lapissa",
     leadWinter: "Huskyjä, moottorikelkkoja, revontulia ja saunoja. Retken järjestää paikallinen yritys.",
     eyebrow: 'Kesä Suomen Lapissa',

@@ -498,7 +498,6 @@ const FOCAL: Record<string, string> = {
   '/images/activities/winter/snowmobile-saariselka.webp': 'center 43%',
   '/images/activities/winter/snowshoe-forest.webp': 'center 41%',
   '/images/heroes/husky-sled-day.webp': 'center 41%',
-  '/images/heroes/retkeilijat-iivaara.webp': '72% 84%', // retkeilijät ja ahkio näkyvät haun yläpuolella
   '/images/heroes/husky-sled-driver.webp': '46% 40%', // hansikas, reen kahva ja koirat näkyvät puhelimessakin
   '/images/heroes/slider-08-ruska-hetta-pallas.webp': 'center 39%',
   '/images/hotels/boutique-hotel-rovaniemi.webp': 'center 41%',
