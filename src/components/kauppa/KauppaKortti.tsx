@@ -55,18 +55,16 @@ export default function KauppaKortti({ retki, t, sid, laji, iso }: {
       kuka={retki.kuka ? `${paikka}, ${retki.kuka}` : paikka}
       tiedot={tiedot}
       lisa={kestot ? (
-        <>
-          <div className="kp-mitat" role="group" aria-label={t.valitseKesto}>
-            {kestot.map((k) => (
-              <AffiliateCTA key={k.id} partner="activities" sid={`${sid}_t${k.id}`} destination={`-t${k.id}`} aria-label={k.hinta ? `${varaa(k.kesto)}, ${euro(k.hinta.euroa)}` : varaa(k.kesto)}>
-                <b>{k.kesto}</b>{k.hinta && <span>{euro(k.hinta.euroa)}</span>}
-              </AffiliateCTA>
-            ))}
-          </div>
-          <p>{t.kumppanilinkki}</p>
-        </>
-      ) : t.kumppanilinkki}
-      hinta={hinta && { ennen: hinta.alkaen ? t.alkaen : undefined, arvo: euro(hinta.euroa), jalkeen: t.henkilo }}
+        <div className="kp-mitat" role="group" aria-label={t.valitseKesto}>
+          {kestot.map((k) => (
+            <AffiliateCTA key={k.id} partner="activities" sid={`${sid}_t${k.id}`} destination={`-t${k.id}`} aria-label={k.hinta ? `${varaa(k.kesto)}, ${euro(k.hinta.euroa)}` : varaa(k.kesto)}>
+              <b>{k.kesto}</b>{k.hinta && <span>{euro(k.hinta.euroa)}</span>}
+            </AffiliateCTA>
+          ))}
+        </div>
+      ) : !hinta && t.kumppanilinkki}
+      // Merkintä on hinnan rivillä, joten se ei vie korteista omaa riviä (Hero 1.1.2027). Listan yllä lukee sama kokonaisena lauseena.
+      hinta={hinta && { ennen: hinta.alkaen ? `${t.kumppanilinkki}, ${t.alkaen}` : t.kumppanilinkki, arvo: euro(hinta.euroa), jalkeen: t.henkilo }}
       nappi={
         <AffiliateCTA partner="activities" sid={`${sid}_t${paa?.id ?? retki.id}`} destination={`-t${paa?.id ?? retki.id}`} className="rk-nappi" aria-label={varaa(paa?.kesto)}>
           {hinta ? t.varaa : t.katsoHinta}

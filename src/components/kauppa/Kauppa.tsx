@@ -73,7 +73,7 @@ export default function KauppaTulokset({ kauppa, t, sivu }: { kauppa: Kauppa; t:
       {lahin && <p className="kp-lahin" role="status">{lahinTeksti}</p>}
       {v.max !== null && !lahin && <p className="kp-pieni">{t.hintarajasta}</p>}
 
-      {omat.length > 0 && <p className="kp-pieni kp-peruste">{t.omatEnsin}</p>}
+      <p className="kp-pieni kp-peruste">{omat.length > 0 ? t.omatEnsin : t.muutJohdanto}</p>
       {/* Vesa 1.1.2027: yritysten omat retket ovat aina ensin ja isoina, muut listana. Ilman omia retkiä muut ovat isoja kortteja. */}
       {omat.length > 0 ? (
         <>

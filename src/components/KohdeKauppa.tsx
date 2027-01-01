@@ -148,7 +148,8 @@ export default function KohdeKauppa({ slug }: { slug: string }) {
             ))}
           </div>
 
-          {omat.length > 0 && <><p className="kp-pieni kp-peruste">{t.omatEnsin}</p><OmatEnsin trips={omat} t={t} sid={`dest_${slug}`} paikka={false} /></>}
+          <p className="kp-pieni kp-peruste">{omat.length > 0 ? t.omatEnsin : t.muutJohdanto}</p>
+          {omat.length > 0 && <OmatEnsin trips={omat} t={t} sid={`dest_${slug}`} paikka={false} />}
           {omat.length > 0 ? <MuutRetket retket={nakyy.map((k) => k.tuote!)} t={t} sid={`dest_${slug}`} paikka={false} puhelin={kaikki ? undefined : PUHELIMELLA} /> : nytKaudella.length > 0 && <div className="kp-ruudukko">{nakyy.map((k, i) => kortti(k, i, nakyy.length, kaikki || nytKaudella.length <= PUHELIMELLA ? Infinity : PUHELIMELLA))}</div>}
           {!kaikki && nytKaudella.length > PUHELIMELLA && (
             <p className={nytKaudella.length > ENSIN ? 'kp-lisaa' : 'kp-lisaa sm:hidden'}>
