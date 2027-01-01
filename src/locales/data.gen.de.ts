@@ -14,7 +14,7 @@ const d: LangData = {
     },
     "animals": {
       "name": "Tiererlebnisse",
-      "description": "Husky-Schlittenfahrten, Besuche auf Rentierfarmen, Beobachtung wilder Bären und Eisbären im Zoo von Ranua. Begegnungen mit den faszinierenden Tieren der Arktis."
+      "description": "Mit Huskys fahren, eine Rentierfarm besuchen, Bären aus der Hütte beobachten und Eisbären im Wildpark Ranua sehen."
     },
     "northern-lights": {
       "name": "Nordlichter",
@@ -30,7 +30,7 @@ const d: LangData = {
     },
     "culture": {
       "name": "Kultur und Erbe",
-      "description": "Sámi-Museen, das Weihnachtsmanndorf, Eishotels, Goldwaschen, Amethystminen und das faszinierende Erbe der Arktis."
+      "description": "Sámi-Museum Siida, Weihnachtsmanndorf, Schneehotel, Arktikum, Goldwaschen und die Amethystmine in Luosto."
     },
     "summer": {
       "name": "Sommerabenteuer",

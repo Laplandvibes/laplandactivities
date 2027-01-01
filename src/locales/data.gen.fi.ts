@@ -14,7 +14,7 @@ const d: LangData = {
     },
     "animals": {
       "name": "Eläinkokemukset",
-      "description": "Huskyajeluja, porotilavierailuja, villien karhujen tarkkailua ja jääkarhuja Ranuan eläinpuistossa. Tapaa arktisen luonnon uskomattomat eläimet."
+      "description": "Aja huskyilla, vieraile porotilalla, katsele karhuja kojusta ja näe jääkarhut Ranuan eläinpuistossa."
     },
     "northern-lights": {
       "name": "Revontulet",
@@ -30,7 +30,7 @@ const d: LangData = {
     },
     "culture": {
       "name": "Kulttuuri ja perintö",
-      "description": "Saamelaismuseoita, Joulupukin Pajakylä, jäähotelleja, kullanhuuhdontaa, ametistikaivoksia ja kiehtovaa arktista perintöä."
+      "description": "Saamelaismuseo Siida, Joulupukin Pajakylä, lumihotelli, Arktikum, kullanhuuhdonta ja Luoston ametistikaivos."
     },
     "summer": {
       "name": "Kesäseikkailut",

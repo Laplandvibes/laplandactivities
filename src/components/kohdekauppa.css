@@ -21,11 +21,6 @@
 .kk-nahtavaa span > span, .kk-muut span > span { margin-top: 4px; font-size: 15.5px; line-height: 1.42; color: #1E293B; text-wrap: pretty; }
 .kk-nahtavaa i { display: inline-flex; align-items: center; gap: 7px; margin-top: auto; padding-top: 9px; font-size: 15.5px; font-style: normal; font-weight: 680; color: #002F6C; text-decoration: underline; text-decoration-color: #9DB4D2; text-underline-offset: 4px; }
 .kk-nahtavaa i svg { width: 16px; height: 16px; }
-.kk-opas { display: grid; gap: 14px; font-family: var(--font-body); color: #0F172A; }
-.kk-opas > section { padding: 20px 18px; border: 1.5px solid #9DB4D2; border-radius: 22px; background: #fff; box-shadow: 0 2px 4px rgb(0 47 108 / .07), 0 24px 40px -26px rgb(0 47 108 / .5); }
-.kk-opas h3 { font-family: var(--font-body); font-size: 21px; font-weight: 740; line-height: 1.18; letter-spacing: -.024em; }
-.kk-opas p { margin-top: 9px; font-size: 16.5px; line-height: 1.55; text-wrap: pretty; }
-.kk-opas p + h3 { margin-top: 20px; }
 @media (min-width: 640px) { .kk-napit .lvy-nappi { flex: none; } .kk-nahtavaa, .kk-muut { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (min-width: 1024px) {
   .kk-retket { padding-top: 22px; }
@@ -33,8 +28,6 @@
   .kk-nahtavaa a, .kk-muut a { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; }
   .kk-nahtavaa img, .kk-muut img { height: clamp(150px, 12vw, 220px); }
   .kk-nahtavaa a > span, .kk-muut a > span { padding: 15px 16px 17px; }
-  .kk-opas { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
-  .kk-opas > section { padding: 26px; }
 }
 /* Kuusi on kolme ja kolme. Kaksi tai kolme nähtävyyttä täyttää rivin. Kaksi ovat leveitä, joten kuva on tekstin vieressä. */
 @media (min-width: 1024px) {
@@ -43,7 +36,7 @@
   .kk-nahtavaa:has(> :last-child:nth-child(2)) a { grid-template: minmax(200px, auto) / 42% minmax(0, 1fr); }
   .kk-nahtavaa:has(> :last-child:nth-child(2)) img { height: 100%; }
 }
-@media (min-width: 1680px) { .kk-opas p { font-size: 18px; } .kk-opas h3 { font-size: 25px; } .kk-nahtavaa b, .kk-muut b { font-size: 20px; } .kk-nahtavaa span > span, .kk-muut span > span { font-size: 16.5px; } }
+@media (min-width: 1680px) { .kk-nahtavaa b, .kk-muut b { font-size: 20px; } .kk-nahtavaa span > span, .kk-muut span > span { font-size: 16.5px; } }
 
 /* Kohteen neljä riviä kuvakkeineen: puhelimella allekkain, tietokoneella kaksi ja kaksi. */
 .kk-rivit { display: grid; margin: 0; padding: 0; overflow: hidden; list-style: none; border: 1.5px solid #9DB4D2; border-radius: 22px; background: #fff; box-shadow: 0 2px 4px rgb(0 47 108 / .07), 0 24px 40px -26px rgb(0 47 108 / .5); font-family: var(--font-body); color: #0F172A; }
@@ -59,6 +52,13 @@
   .kk-rivit li:nth-child(2) { border-top: 0; }
   .kk-rivit li:nth-child(even) { border-left: 1px solid #DCE7F3; }
 }
+@media (min-width: 1024px) {
+  .kk-rivit--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .kk-rivit--3 li:nth-child(n) { border-top: 0; border-left: 1px solid #DCE7F3; }
+  .kk-rivit--3 li:first-child { border-left: 0; }
+}
+@media (min-width: 900px) and (max-width: 1023.98px) { .kk-rivit--3 li:nth-child(3) { grid-column: 1 / -1; } }
+.kk-rivit .kk-rivit-linkki { margin-top: 10px; }
 @media (min-width: 1680px) { .kk-rivit h3 { font-size: 20px; } .kk-rivit p { font-size: 18px; } }
 .kk-nahtavaa em { margin-top: 7px; font-size: 15.5px; font-style: normal; font-weight: 720; color: #002F6C; }
 .kk-kumppani { margin-top: 16px; }

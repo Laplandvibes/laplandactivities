@@ -33,9 +33,9 @@ import LajiOpas from './LajiOpas';
 import PhotoCredit from './PhotoCredit';
 import SplitHero from './SplitHero';
 import { maaraTeksti, tulosOtsikko } from './kauppa/apu';
+import { LajiRivit } from './kauppa/KohdeRivit';
 import Nahtavaa from './kauppa/Nahtavaa';
 import RetkiLista from './kauppa/RetkiLista';
-import { sidoLuvut } from './osat/apu';
 import { OsionOtsikko } from './osat/osat';
 import './kauppa/kauppa.css';
 import './kohdekauppa.css';
@@ -153,11 +153,7 @@ export default function LajiKauppa({ slug }: { slug: string }) {
         <section className="ev-osio">
           <div className="ev-sisus">
             <OsionOtsikko otsikko={guide.chooseTitle} />
-            <div className="kk-opas">
-              <section><h3>{t.opas.valinta}</h3><p>{sidoLuvut(guide.choosing)}</p></section>
-              <section><h3>{t.opas.milloin}</h3><p>{sidoLuvut(guide.whenToGo)}</p></section>
-              <section><h3>{t.opas.mukaan}</h3><p>{sidoLuvut(guide.bring)}</p>{VARUSTEET[slug] && <p><GiftsGearLink lang={lang} label={VARUSTEET[slug]} surface={`category_bring_${slug}`} /></p>}</section>
-            </div>
+            <LajiRivit guide={guide} t={t} lisa={VARUSTEET[slug] && <p className="kk-rivit-linkki"><GiftsGearLink lang={lang} label={VARUSTEET[slug]} surface={`category_bring_${slug}`} /></p>} />
           </div>
         </section>
       )}
