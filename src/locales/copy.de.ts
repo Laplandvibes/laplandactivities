@@ -328,7 +328,7 @@ const de: SectionCopy = {
     stayNearbyDesc: "Glas-Iglus, Hütten und Hotels.",
     compareHotels: "Unterkünfte vergleichen",
     rentCar: 'Mietwagen',
-    rentCarDesc: 'Ab den Flughäfen Rovaniemi, Kittilä, Ivalo und Kemi. Winterreifen sind im Preis enthalten.',
+    rentCarDesc: 'Ab den Flughäfen Rovaniemi, Kittilä, Ivalo und Kemi.',
     findBestPrice: 'Preise vergleichen',
     disclaimer: 'Auf dieser Seite gibt es Partnerlinks. Wir erhalten eine Provision, wenn Sie darüber buchen. Der Preis ist für Sie derselbe.',
   },

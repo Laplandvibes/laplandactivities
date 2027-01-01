@@ -328,7 +328,7 @@ const es: SectionCopy = {
     stayNearbyDesc: "Iglús de cristal, cabañas y hoteles.",
     compareHotels: "Comparar alojamientos",
     rentCar: 'Alquilar coche',
-    rentCarDesc: 'Desde los aeropuertos de Rovaniemi, Kittilä, Ivalo y Kemi. Los neumáticos de invierno están incluidos en el precio.',
+    rentCarDesc: 'Desde los aeropuertos de Rovaniemi, Kittilä, Ivalo y Kemi.',
     findBestPrice: 'Comparar precios',
     disclaimer: 'En esta página hay enlaces de socios. Recibimos una comisión si reserva desde ellos. Usted paga el mismo precio.',
   },

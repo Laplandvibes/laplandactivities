@@ -328,7 +328,7 @@ const zhCN: SectionCopy = {
     stayNearbyDesc: "玻璃冰屋、小屋和酒店。",
     compareHotels: "比较住宿",
     rentCar: '租车',
-    rentCarDesc: '在罗瓦涅米、基蒂莱、伊瓦洛和凯米机场取车。费用包含冬季轮胎。',
+    rentCarDesc: '在罗瓦涅米、基蒂莱、伊瓦洛和凯米机场取车。',
     findBestPrice: '比较价格',
     disclaimer: '本页含有合作伙伴链接。如果通过这些链接预订，我们会获得佣金。您支付的价格不变。',
   },

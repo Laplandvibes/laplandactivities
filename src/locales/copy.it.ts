@@ -309,7 +309,7 @@ const it: SectionCopy = {
     browseTours: 'Sfogli i tour',
     stayNearby: 'Alloggio vicino', stayNearbyDesc: "Iglù di vetro, baite e hotel.",
     compareHotels: "Confronta gli alloggi",
-    rentCar: 'Noleggi un\'auto', rentCarDesc: 'Dagli aeroporti di Rovaniemi, Kittilä, Ivalo e Kemi. Le gomme invernali sono incluse nel prezzo.',
+    rentCar: 'Noleggi un\'auto', rentCarDesc: 'Dagli aeroporti di Rovaniemi, Kittilä, Ivalo e Kemi.',
     findBestPrice: 'Confronta i prezzi',
     disclaimer: 'In questa pagina ci sono link di partner. Riceviamo una commissione se prenota da questi link. Per Lei il prezzo è lo stesso.',
   },

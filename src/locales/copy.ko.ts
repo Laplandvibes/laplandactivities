@@ -309,7 +309,7 @@ const ko: SectionCopy = {
     browseTours: '투어 둘러보기',
     stayNearby: '인근 숙소', stayNearbyDesc: "글래스 이글루, 오두막, 호텔이 있습니다.",
     compareHotels: "숙소 비교",
-    rentCar: '렌터카', rentCarDesc: '로바니에미, 키틸래, 이발로, 케미 공항에서 빌립니다. 겨울용 타이어가 요금에 포함됩니다.',
+    rentCar: '렌터카', rentCarDesc: '로바니에미, 키틸래, 이발로, 케미 공항에서 빌립니다.',
     findBestPrice: '가격 비교',
     disclaimer: '이 페이지에는 제휴 링크가 있습니다. 이 링크로 예약하시면 저희가 수수료를 받습니다. 내시는 가격은 같습니다.',
   },

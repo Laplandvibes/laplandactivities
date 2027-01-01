@@ -328,7 +328,7 @@ const ja: SectionCopy = {
     stayNearbyDesc: "グラスイグルー、コテージ、ホテル。",
     compareHotels: "宿泊先を比較",
     rentCar: 'レンタカー',
-    rentCarDesc: 'ロヴァニエミ、キッティラ、イヴァロ、ケミの空港で借りられます。冬用タイヤは料金に含まれます。',
+    rentCarDesc: 'ロヴァニエミ、キッティラ、イヴァロ、ケミの空港で借りられます。',
     findBestPrice: '料金を比較',
     disclaimer: 'このページには提携リンクがあります。リンクから予約していただくと、私たちに手数料が入ります。お支払いいただく料金は同じです。',
   },

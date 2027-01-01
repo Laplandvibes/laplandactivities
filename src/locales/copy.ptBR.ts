@@ -328,7 +328,7 @@ const ptBR: SectionCopy = {
     stayNearbyDesc: "Iglus de vidro, cabanas e hotéis.",
     compareHotels: "Comparar hospedagens",
     rentCar: 'Alugue um carro',
-    rentCarDesc: 'Nos aeroportos de Rovaniemi, Kittilä, Ivalo e Kemi. Os pneus de inverno estão incluídos no preço.',
+    rentCarDesc: 'Nos aeroportos de Rovaniemi, Kittilä, Ivalo e Kemi.',
     findBestPrice: 'Comparar preços',
     disclaimer: 'Esta página tem links de parceiros. Recebemos uma comissão se você reservar por eles. O preço para você é o mesmo.',
   },

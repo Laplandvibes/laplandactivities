@@ -88,7 +88,7 @@ const sv: SectionCopy = {
     stayNearbyDesc: "Glasigloer, stugor och hotell.",
     compareHotels: "Jämför boenden",
     rentCar: 'Hyr bil',
-    rentCarDesc: 'Från flygplatserna i Rovaniemi, Kittilä, Ivalo och Kemi. Vinterdäck ingår i priset.',
+    rentCarDesc: 'Från flygplatserna i Rovaniemi, Kittilä, Ivalo och Kemi.',
     findBestPrice: 'Jämför priser',
     disclaimer: 'Den här sidan har partnerlänkar. Vi får provision om du bokar via dem. Priset är detsamma för dig.',
   },

@@ -328,7 +328,7 @@ const fi: SectionCopy = {
     stayNearbyDesc: "Lasi-igluja, mökkejä ja hotelleja.",
     compareHotels: "Vertaile majoituksia",
     rentCar: 'Vuokraa auto',
-    rentCarDesc: 'Rovaniemen, Kittilän, Ivalon ja Kemin lentoasemilta. Talvirenkaat kuuluvat hintaan.',
+    rentCarDesc: 'Rovaniemen, Kittilän, Ivalon ja Kemin lentoasemilta.',
     findBestPrice: 'Vertaa hintoja',
     disclaimer: 'Tällä sivulla on kumppanilinkkejä. Saamme palkkion, jos varaat niistä. Hinta on sinulle sama.',
   },

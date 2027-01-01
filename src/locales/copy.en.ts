@@ -88,7 +88,7 @@ const en: SectionCopy = {
     stayNearbyDesc: "Glass igloos, cabins and hotels.",
     compareHotels: "Compare places to stay",
     rentCar: 'Rent a car',
-    rentCarDesc: 'From Rovaniemi, Kittilä, Ivalo and Kemi airports. Winter tyres are included.',
+    rentCarDesc: 'From Rovaniemi, Kittilä, Ivalo and Kemi airports.',
     findBestPrice: 'Compare prices',
     disclaimer: 'This page has partner links. We get a commission if you book through them. The price is the same for you.',
   },
