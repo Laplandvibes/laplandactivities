@@ -40,6 +40,8 @@ export interface KauppaCopy {
   sijat: Record<KauppaPaikka | 'lappi', { missa: string; minne: string; kenen: string }>;
   lista: { title: string; description: string; h1: string; lead: string };
   oppaat: { otsikko: string; johdanto: string };
+  /** Kategoriasivun oppaan kolme kohtaa. */
+  opas: { valinta: string; milloin: string; mukaan: string };
   tanaan: TanaanTekstit;
   /** Mitä tänään -osion otsikko, kun vapaat lähdöt ovat huomenna tai myöhemmin, ja lause paikasta, josta lähtöjä ei lueta. */
   mitaHuomenna: string; seuraavatVapaat: string; vapaana: { yksi: string; monta: string }; eiLahtoja: string;
@@ -108,6 +110,7 @@ const fi: KauppaCopy = {
     h1: 'Retket Lapissa',
     lead: 'Rajaa retket lajin, paikan, kuukauden ja hinnan mukaan.',
   },
+  opas: { valinta: 'Näin valitset', milloin: 'Milloin kannattaa lähteä?', mukaan: 'Ota mukaan' },
   oppaat: { otsikko: 'Oppaat lajeittain', johdanto: 'Lue ennen varausta, mitä retkellä tapahtuu ja milloin sinne kannattaa lähteä.' },
   tanaan: TANAAN_FI,
   mitaHuomenna: 'Mitä huomenna?', seuraavatVapaat: 'Seuraavat vapaat retket',

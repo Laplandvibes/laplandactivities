@@ -45,6 +45,9 @@ export interface CategoryGuide {
    * (Vesa 1.1.2027 kappaleista: "mikä funktio, mikä on tavoite tässä?"). Tekstit ovat täällä, jotta hakukone ja lukija saavat samat.
    */
   kortit?: Record<string, { nimi: string; lause: string; lapset?: string; vaaditaan?: string; nappi: string; /** Listan otsikko ja napin {x}, kun laji on valittu. */ retkia: { yksi: string; monta: string } }>;
+  /** Paikat, joihin pääsee ilman retkeä (data/lajiKauppa.ts, `paikat`). */
+  paikatOtsikko?: string;
+  paikatJohdanto?: string;
   kysymykset?: Record<string, { q: string; a: string }>;
   saat?: readonly string[];
   otat?: readonly string[];

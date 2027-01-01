@@ -4,6 +4,7 @@ import { ArrowLeft } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { categories, getCategoryBySlug } from '../data/categories';
 import { categoryGuide } from '../data/guideI18n';
+import { CATEGORY_VIDEO } from '../data/heroVideo';
 import { focalFor, imageForCategory } from '../data/images';
 import { KAUPPA_PAIKAT, type KauppaPaikka } from '../data/kauppa';
 import { KAUPPA_SUOSIO } from '../data/kauppaSuosio';
@@ -24,15 +25,24 @@ import { localizeCategory } from '../locales/data';
 import { kauppaCopy } from '../locales/kauppa';
 import { gygAvailable } from '../shared/gyg/picks';
 import Valitsin from '../shared/valitsin/Valitsin';
+import { AppPromoAurora } from './AppPromo';
 import { ChoiceList } from './CategoryChoice';
+import GiftsGearLink, { type GearLabel } from './GiftsGearLink';
+import { ListanJalkeen, OppaanJalkeen } from './LajinMainokset';
 import LajiOpas from './LajiOpas';
 import PhotoCredit from './PhotoCredit';
 import SplitHero from './SplitHero';
 import { maaraTeksti } from './kauppa/apu';
+import Nahtavaa from './kauppa/Nahtavaa';
 import RetkiLista from './kauppa/RetkiLista';
+import { sidoLuvut } from './osat/apu';
 import { OsionOtsikko } from './osat/osat';
 import './kauppa/kauppa.css';
 import './kohdekauppa.css';
+
+/** Varustehylly (laplandgifts.com/gear) lajeille, joiden ota mukaan -kohta puhuu vaatteista. */
+const VARUSTEET: Record<string, GearLabel> = { animals: 'layersGloves', 'northern-lights': 'cold', 'winter-sports': 'slopes' };
+const vieritaOsaan = (id: string) => document.getElementById(id)?.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
 
 /**
  * Kategoriasivu kaupan retkilistalla (Hero 1.1.2027, kohta K). Osiot ja tavoitteet:
@@ -59,10 +69,10 @@ export default function LajiKauppa({ slug }: { slug: string }) {
   const kortti = (r: (typeof tuotteet)[number]) => tuoteKortti(r, alinHinta(r, nyt)?.euroa ?? null, KAUPPA_SUOSIO.indexOf(r.id) < 0 ? KAUPPA_SUOSIO.length : KAUPPA_SUOSIO.indexOf(r.id));
   const omat = omatKortit(tripsOfCategory(own, slug));
   const ryhmat = LAJI_RYHMAT[slug];
-  /** Yrityksen oma retki kuuluu ryhmään lajinsa mukaan: moottorikelkka on sivun ensimmäinen ryhmä, muut näkyvät vain ilman rajausta. */
+  /** Yrityksen oma retki kuuluu ryhmään lajinsa mukaan. Jos mikään ryhmä ei ole sen lajia, se näkyy vain ilman rajausta. */
   const kuuluu = (avain: string | null) => [
-    ...omat.filter((k) => avain === null || (avain === 'kelkka' && k.lajit.includes('snowmobile')) || (avain === 'pilkki' && k.lajit.includes('fishing'))),
-    ...tuotteet.filter((r) => avain === null || ryhmat.find((g) => g.avain === avain)!.mukana(r)).map(kortti),
+    ...omat.filter((k) => avain === null || ryhmat.find((g) => g.avain === avain)!.omat?.some((l) => k.lajit.includes(l))),
+    ...tuotteet.filter((r) => avain === null || ryhmat.find((g) => g.avain === avain)!.mukana?.(r)).map(kortti),
   ];
   const maara = (avain: string) => kuuluu(avain).length;
   const rajatut = kuuluu(ryhma);
@@ -70,11 +80,13 @@ export default function LajiKauppa({ slug }: { slug: string }) {
   const nimi = ryhma ? guide?.kortit?.[ryhma]?.retkia : undefined;
   const otsikko = `${maaraTeksti(nimi ?? t.retkia, kortit.length, locale)} ${t.sijat[paikka ?? 'lappi'].missa}`;
 
+  const paikat = ryhmat.flatMap((g) => g.paikat ?? []);
   const valitse = (avain: string) => {
+    if (ryhmat.find((g) => g.avain === avain)?.paikat) { vieritaOsaan('paikat'); return; }
     setRyhma(avain);
     setPaikka(null);
     trackEvent('shop_kind', { kind: avain, page: slug });
-    document.getElementById('retket')?.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
+    vieritaOsaan('retket');
   };
 
   const kuva = imageForCategory(slug);
@@ -93,7 +105,7 @@ export default function LajiKauppa({ slug }: { slug: string }) {
       </Helmet>
 
       <SplitHero
-        image={kuva} alt={kategoria.name} title={tavuta(categoryH1(kategoria.name, lang, kategoria.slug), lang)}
+        image={kuva} video={CATEGORY_VIDEO[slug]} alt={kategoria.name} title={tavuta(categoryH1(kategoria.name, lang, kategoria.slug), lang)}
         above={<Link to={to('/categories')} className="lv-tap mb-3 inline-flex items-center gap-1 text-sm text-snow/70 transition-colors hover:text-snow"><ArrowLeft className="h-4 w-4 text-vibe-pink" /> {c.allCategoriesNav}</Link>}
       >
         <p className="mt-3 max-w-[34em] text-base leading-relaxed text-snow text-pretty sm:text-lg sm:leading-normal">{kategoria.description}</p>
@@ -101,7 +113,7 @@ export default function LajiKauppa({ slug }: { slug: string }) {
           question={CHOICES[lang].q[slug]} onPick={valitse}
           items={ryhmat.flatMap((g) => {
             const k = guide?.kortit?.[g.avain];
-            return k ? [{ choice: { key: g.avain, ids: [], img: g.kuva, at: g.at, zoom: g.zoom }, label: k.nimi, sub: k.lause, count: maaraTeksti(t.retkia, maara(g.avain), locale) }] : [];
+            return k ? [{ choice: { key: g.avain, ids: [], img: g.kuva, at: g.at, zoom: g.zoom }, label: k.nimi, sub: k.lause, count: g.paikat ? maaraTeksti(k.retkia, g.paikat.length, locale) : maaraTeksti(t.retkia, maara(g.avain), locale) }] : [];
           })}
         />
       </SplitHero>
@@ -122,7 +134,32 @@ export default function LajiKauppa({ slug }: { slug: string }) {
         </div>
       </section>
 
-      {guide?.kortit && <LajiOpas slug={slug} guide={guide} valitse={valitse} maara={maara} />}
+      {slug === 'northern-lights' && <section className="ev-osio"><div className="ev-sisus"><AppPromoAurora placement="category_northern_lights_feed" /></div></section>}
+      <ListanJalkeen slug={slug} />
+
+      {guide && paikat.length > 0 && (
+        <section className="ev-osio" id="paikat">
+          <div className="ev-sisus">
+            <OsionOtsikko otsikko={guide.paikatOtsikko ?? ''} johdanto={guide.paikatJohdanto} />
+            <Nahtavaa idt={paikat} t={t} />
+          </div>
+        </section>
+      )}
+
+      {guide?.saat ? <LajiOpas slug={slug} guide={guide} valitse={valitse} maara={maara} /> : guide && (
+        <section className="ev-osio">
+          <div className="ev-sisus">
+            <OsionOtsikko otsikko={guide.chooseTitle} />
+            <div className="kk-opas">
+              <section><h3>{t.opas.valinta}</h3><p>{sidoLuvut(guide.choosing)}</p></section>
+              <section><h3>{t.opas.milloin}</h3><p>{sidoLuvut(guide.whenToGo)}</p></section>
+              <section><h3>{t.opas.mukaan}</h3><p>{sidoLuvut(guide.bring)}</p>{VARUSTEET[slug] && <p><GiftsGearLink lang={lang} label={VARUSTEET[slug]} surface={`category_bring_${slug}`} /></p>}</section>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {!guide?.saat && <OppaanJalkeen slug={slug} />}
 
       <section className="ev-osio">
         <div className="ev-sisus">

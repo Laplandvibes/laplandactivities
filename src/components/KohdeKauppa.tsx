@@ -1,15 +1,14 @@
 import { useState, type CSSProperties } from 'react';
 import { Helmet } from 'react-helmet-async';
-import { ArrowDown, ArrowLeft, ExternalLink, MapPin } from 'lucide-react';
+import { ArrowDown, ArrowLeft, MapPin } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { KAUPPA_LAJIT, KAUPPA_PAIKAT, KAUPPA_RETKET, type KauppaLaji } from '../data/kauppa';
 import { KAUPPA_SUOSIO } from '../data/kauppaSuosio';
 import { LAJIKUVAT } from '../data/kauppaKuvat';
-import { getActivityById } from '../data/activities';
 import { hotelsQueryForDestination } from '../data/affiliate';
 import { destinations, getDestinationBySlug } from '../data/destinations';
 import { destinationGuide } from '../data/guideI18n';
-import { focalFor, imageForActivity, imageForDestination, muutKohteet } from '../data/images';
+import { focalFor, imageForDestination, muutKohteet } from '../data/images';
 import { NAHTAVAA, TALVEN_YLAKUVA } from '../data/kohdeNahtavaa';
 import { currentSeasonBucket } from '../i18n/seasonWords';
 import { useHtmlLang, useLang, useLocalePath } from '../i18n/useLang';
@@ -22,7 +21,7 @@ import { respImg } from '../lib/respImg';
 import { alinHinta } from '../lib/useKauppa';
 import { useOwnTrips } from '../lib/useOwnTrips';
 import { COPY } from '../locales/copy';
-import { localizeActivity, localizeDestination } from '../locales/data';
+import { localizeDestination } from '../locales/data';
 import { kauppaCopy } from '../locales/kauppa';
 import { gygAvailable } from '../shared/gyg/picks';
 import AffiliateCTA from './AffiliateCTA';
@@ -30,6 +29,7 @@ import BookingCTA from './BookingCTA';
 import PhotoCredit from './PhotoCredit';
 import SplitHero from './SplitHero';
 import { maaraTeksti } from './kauppa/apu';
+import Nahtavaa from './kauppa/Nahtavaa';
 import RetkiLista from './kauppa/RetkiLista';
 import { sidoLuvut } from './osat/apu';
 import { OsionOtsikko } from './osat/osat';
@@ -70,10 +70,7 @@ export default function KohdeKauppa({ slug }: { slug: string }) {
   const ylakuva = (currentSeasonBucket() === 'winter' && TALVEN_YLAKUVA[slug]) || imageForDestination(slug);
   const sivu = `https://laplandactivities.fi${to(`/destinations/${slug}`)}`.replace(/\/?$/, '/');
   const kuvaus = destinationMetaDescription(kohde.slug, kohde.description, lang);
-  const nahtavaa = (NAHTAVAA[slug] ?? []).flatMap((x) => {
-    const a = getActivityById(x.id);
-    return a ? [{ ...x, a: localizeActivity(a, lang), kuva: x.kuva ?? imageForActivity(a) }] : [];
-  });
+  const nahtavaa = (NAHTAVAA[slug] ?? []).map((x) => x.id);
   const vinkit = c.tipsByDestination[slug] ?? [];
   const muut = muutKohteet(slug, destinations.map((d) => d.slug), [ylakuva]).map((s) => localizeDestination(getDestinationBySlug(s)!, lang));
   const otsikko = `${maaraTeksti(laji ? t.lajinRetkia[laji] : t.retkia, osumat.length, locale)} ${sijat.missa}`;
@@ -131,17 +128,7 @@ export default function KohdeKauppa({ slug }: { slug: string }) {
         <section className="ev-osio" id="nahtavaa">
           <div className="ev-sisus">
             <OsionOtsikko otsikko={lause(t.kohde.nahtavaa)} johdanto={lause(t.kohde.nahtavaaJohdanto)} />
-            <ul className="kk-nahtavaa">
-              {nahtavaa.map(({ id, osoite, a, kuva }) => (
-                <li key={id}>
-                  <a href={osoite} target="_blank" rel="noopener" data-umami-event={`nahtavaa_${id}`}>
-                    <img src={kuva} {...respImg(kuva, 'card')} alt="" width={600} height={400} loading="lazy" decoding="async" style={{ objectPosition: focalFor(kuva) }} />
-                    <PhotoCredit src={kuva} />
-                    <span><b>{a.title}</b><span>{sidoLuvut(a.description)}</span><i>{t.kohde.sivulle} <ExternalLink aria-hidden="true" /></i></span>
-                  </a>
-                </li>
-              ))}
-            </ul>
+            <Nahtavaa idt={nahtavaa} t={t} />
           </div>
         </section>
       )}

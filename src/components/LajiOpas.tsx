@@ -21,7 +21,7 @@ const LUETTU = '2027-01-01';
 
 /** Ryhmän lyhin ja pisin kesto, halvin hinta ja kausi, jos se ei ole nyt käynnissä. Päivien mittaiset vaellukset eivät kerro lajin kestosta. */
 function tiedot(g: LajiRyhma, locale: string, kuu: number) {
-  const r = KAUPPA_RETKET.filter(g.mukana);
+  const r = KAUPPA_RETKET.filter((x) => g.mukana?.(x));
   const kestot = r.flatMap((x) => x.kestot?.map((k) => k.min) ?? x.kesto ?? []).filter((m) => m < 1440);
   const hinnat = r.flatMap((x) => (x.kestot?.map((k) => k.id) ?? [x.id]).flatMap((id) => retkenHinta(id)?.euroa ?? []));
   const kk = r.flatMap((x) => (x.kk ? [x.kk] : []));
