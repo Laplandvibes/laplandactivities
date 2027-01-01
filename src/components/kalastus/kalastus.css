@@ -207,12 +207,12 @@
 .kl-paikat > div { padding-block: 12px; border-top: 1px solid #D5E2F0; }
 .kl-paikat dt { font-size: 19px; font-weight: 800; line-height: 1.3; }
 .kl-jarvet .ev-nappi { margin-top: auto; align-self: stretch; min-height: 60px; }
-@media (min-width: 1024px) { .kl-pari { grid-template-columns: repeat(2, minmax(0, 1fr)); } .kl-pari article > .kl-kuva { height: 380px; } .kl-pari article > div:last-child { padding: 32px 34px; } .kl-jarvet .ev-nappi { align-self: flex-start; margin-bottom: 25px; } }
+@media (min-width: 1024px) { .kl-pilkki .kl-luvut { flex: 0 1 132px; min-height: 84px; } .kl-pilkki .kl-napit { margin-top: 0; } .kl-pilkki .kl-varoitus { flex: 1 0 auto; align-items: center; } .kl-pari { grid-template-columns: repeat(2, minmax(0, 1fr)); } .kl-pari article > .kl-kuva { height: 380px; } .kl-pari article > div:last-child { padding: 32px 34px; } .kl-jarvet .ev-nappi { align-self: flex-start; margin-bottom: 25px; } }
 
 /* ── Norja ── */
 .kl-vesi--meri { background: linear-gradient(180deg, #B9D3EA, #DCE9F7 80%); }
 .kl-koti .kl-vesi { justify-content: center; text-align: center; }
-.kl-koti .kl-vesi b { display: block; font-size: 84px; font-weight: 800; line-height: 1; letter-spacing: -.055em; color: #002F6C; white-space: nowrap; }
+.kl-koti .kl-vesi b { display: block; font-size: 84px; font-weight: 800; line-height: 1.16; letter-spacing: -.055em; color: #002F6C; white-space: nowrap; }
 .kl-koti .kl-vesi span { font-size: 18px; font-weight: 700; }
 
 /* ── Auto ja pakkaaminen ── */
