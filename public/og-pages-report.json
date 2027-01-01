@@ -431,5 +431,91 @@
         "samaKuinKesa": true
       }
     }
+  },
+  "fishing-fi": {
+    "route": "/fishing",
+    "line": "Kalastus Lapissa ja Jäämerellä",
+    "kieli": "fi",
+    "kaudet": {
+      "summer": {
+        "hero": "/images/activities/summer/salmon-fishing.webp",
+        "bytes": 125969,
+        "sha256": "dab16dc173f6af0e910c18dd4deae9c43c0c5953ee2cdfab13dd34980073b1f9",
+        "heroSha": "0d94ba542a85bc7a",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 22652,
+        "inkBox": [
+          382,
+          21,
+          816,
+          185
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 3.27,
+        "accentMed": 3.28,
+        "whiteP10": 11.69,
+        "whiteMed": 11.81,
+        "mean": 136.7,
+        "centerSq": 132.3,
+        "photoRegion": 78.2,
+        "photoRegionRef": 78.2,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "logoH": 44,
+          "ts": 49,
+          "tagW": 392,
+          "riveja": 2,
+          "fits": true
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": []
+      },
+      "winter": {
+        "hero": "/images/activities/summer/salmon-fishing.webp",
+        "bytes": 125969,
+        "sha256": "dab16dc173f6af0e910c18dd4deae9c43c0c5953ee2cdfab13dd34980073b1f9",
+        "heroSha": "0d94ba542a85bc7a",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 22652,
+        "inkBox": [
+          382,
+          21,
+          816,
+          185
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 3.27,
+        "accentMed": 3.28,
+        "whiteP10": 11.69,
+        "whiteMed": 11.81,
+        "mean": 136.7,
+        "centerSq": 132.3,
+        "photoRegion": 78.2,
+        "photoRegionRef": 78.2,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "logoH": 44,
+          "ts": 49,
+          "tagW": 392,
+          "riveja": 2,
+          "fits": true
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": [],
+        "samaKuinKesa": true
+      }
+    }
   }
 }
