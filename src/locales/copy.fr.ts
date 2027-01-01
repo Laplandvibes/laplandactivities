@@ -33,11 +33,11 @@ const fr: SectionCopy = {
       stories: [
         {
           title: 'Trop peu de saumons dans le Teno',
-          body: 'Le Teno était autrefois l’un des plus grands fleuves à saumon du monde. Le saumon a tellement diminué que la Finlande et la Norvège ont interdit sa pêche en 2021. L’interdiction est en vigueur au moins jusqu’au 31 décembre 2026. On peut pêcher l’ombre et le corégone avec un permis.',
+          body: 'Le Teno était autrefois l’un des plus grands fleuves à saumon du monde. Le saumon a tellement diminué que la Finlande et la Norvège ont interdit sa pêche en 2021. L’interdiction a été maintenue à l’été 2026. Les règles de l’été 2027 ne sont pas encore décidées. À l’été 2026, on pouvait pêcher l’ombre et le corégone avec un permis.',
         },
         {
           title: 'Le saumon rose n’a pas sa place ici',
-          body: 'Le saumon rose est un poisson du Pacifique. Il a été introduit en Russie dans les années 1950 et remonte maintenant le Teno et le Näätämö les années impaires. En Finlande, c’est une espèce exotique nuisible. Si vous prenez un saumon rose, ne le relâchez pas. Déclarez votre prise.',
+          body: 'Le saumon rose est un poisson du Pacifique. Il a été introduit en Russie dans les années 1950 et remonte maintenant le Teno et le Näätämö les années impaires. En Finlande, c’est une espèce exotique. Si vous prenez un saumon rose, ne le relâchez pas. Déclarez votre prise.',
         },
         {
           title: 'Le crabe royal a gagné la Norvège',
@@ -62,15 +62,15 @@ const fr: SectionCopy = {
       cards: [
         {
           name: 'Tornio–Muonio–Könkämäeno',
-          badge: 'Saumon autorisé en 2026',
-          body: 'C’est le meilleur endroit pour le saumon tant que cette pêche est fermée sur le Teno. Le fleuve suit la frontière entre la Finlande et la Suède. Il y a de bons endroits à Pello, Kolari, Muonio et Enontekiö. À l’été 2026, on pouvait pêcher le saumon du 8 juin au 15 août.',
+          badge: 'Règles 2027 à venir',
+          body: 'À l’été 2026, on pouvait pêcher le saumon ici alors que c’était interdit sur le Teno. Le fleuve suit la frontière entre la Finlande et la Suède. Il y a de bons endroits à Pello, Kolari, Muonio et Enontekiö. À l’été 2026, on pouvait pêcher le saumon du 8 juin au 15 août.',
           crNote: 'Relâchez toutes les truites. Quand vous avez pris deux saumons, arrêtez de pêcher le saumon.',
           officialLabel: 'Acheter un permis, eräluvat.fi zone 2502',
         },
         {
           name: 'Teno / Tana',
-          badge: 'Saumon interdit en 2026',
-          body: 'La pêche au saumon est interdite au moins jusqu’au 31 décembre 2026. À l’été 2026, on pouvait pêcher l’ombre, le corégone et la truite à la mouche. Le permis coûtait 20 € par jour. Achetez-le uniquement sur tenonkalaluvat.fi.',
+          badge: 'Règles 2027 à venir',
+          body: 'Les règles de l’été 2027 ne sont pas encore décidées. À l’été 2026, la pêche au saumon était interdite, mais on pouvait pêcher l’ombre, le corégone et la truite à la mouche. Le permis coûtait 20 € par jour. Achetez-le uniquement sur tenonkalaluvat.fi.',
           crNote: 'Vous n’avez pas le droit de garder un saumon ou un omble chevalier. Si vous prenez un saumon par accident, relâchez-le aussitôt.',
           officialLabel: 'Acheter un permis, tenonkalaluvat.fi',
         },
@@ -90,7 +90,7 @@ const fr: SectionCopy = {
         },
         {
           name: 'Simojoki',
-          badge: 'Saumon autorisé en 2026',
+          badge: 'Saumon et truite',
           body: 'Une rivière à saumon du sud de la Laponie. Vous pouvez garder par jour un saumon et au maximum trois salmonidés en tout. En été, la pêche est interdite du lundi 19 h au mardi 19 h. En automne, la rivière est fermée du 1er septembre au 30 novembre.',
           crNote: 'Ne gardez que ce que vous mangez. Relâchez le reste.',
           officialLabel: 'Lire les règles, simojoki.com',
@@ -121,12 +121,12 @@ const fr: SectionCopy = {
         { label: "Fermeture hebdomadaire", text: "Du dimanche 19 h au lundi 19 h." },
         { label: "16–25 août", text: "Utilisez uniquement une mouche ou un leurre et un hameçon sans ardillon. Relâchez aussitôt tout saumon de plus de 65 cm." },
         { label: "Truite", text: "Relâchez toutes les truites, vivantes ou mortes." },
-        { label: "Ombre", text: "Au moins 30 cm au nord et 35 cm au sud du 67e parallèle." },
+        { label: "Ombre", text: "Au moins 35 cm sur tout le fleuve. Pêche interdite du 1er avril au 31 mai." },
         { label: "Depuis un bateau", text: "Quatre cannes au maximum. La gaffe est interdite." },
         { label: "Déclaration de capture", text: "Faites la déclaration dans les 14 jours. Indiquez aussi les poissons que vous avez relâchés." },
         { label: "Permis", text: "Il vous faut le permis de la zone 2502 et la redevance nationale de pêche." },
       ],
-      verifyLine: 'Ces règles datent de l’été 2026. Les nouvelles règles sont fixées au printemps. Vérifiez-les sur eräluvat.fi avant le voyage.',
+      verifyLine: 'Ces règles ont été établies pour l’été 2026 et sont en vigueur jusqu’au 31 mai 2027. Les règles de l’été 2027 sont fixées au printemps. Vérifiez-les sur eräluvat.fi avant le voyage.',
       ctaStay: 'Voir les hébergements à Pello',
     },
     iceFishing: {
@@ -154,15 +154,15 @@ const fr: SectionCopy = {
     },
     teno: {
       title: 'Le Teno, en détail',
-      body: 'Le Teno forme la frontière entre la Finlande et la Norvège. La pêche au saumon y est interdite depuis 2021, et la décision est prise chaque année. L’interdiction est en vigueur au moins jusqu’au 31 décembre 2026.',
-      whatYouCan: 'À l’été 2026, on pouvait pêcher l’ombre, le corégone et la truite à la mouche du 10 juin au 20 août. Le permis coûtait 20 € par jour pour un adulte et 10 € pour les moins de 18 ans. Il fallait aussi payer la redevance nationale de pêche.',
+      body: 'Le Teno forme la frontière entre la Finlande et la Norvège. La pêche au saumon y est interdite depuis 2021, et la décision est prise chaque année. Il n’y a pas encore de décision pour l’été 2027. Consultez tenonkalatalousalue.fi avant le voyage.',
+      whatYouCan: 'À l’été 2026, on pouvait pêcher l’ombre, le corégone et la truite à la mouche du 10 juin au 10 août, et jusqu’au 20 août dans des zones indiquées à part. Le permis coûtait 20 € par jour pour un adulte et 10 € pour les moins de 18 ans. Il fallait aussi payer la redevance nationale de pêche.',
       warnThirdParty: 'Achetez le permis uniquement sur tenonkalaluvat.fi. Un permis acheté ailleurs n’est pas valable.',
     },
     norway: {
       title: 'Pêche en mer et crabe royal en Norvège',
       seaBody: 'En Norvège, vous pouvez pêcher gratuitement en mer à la canne ou à la ligne à main. Les filets et les casiers sont interdits. Il est interdit de vendre ses prises. Le cabillaud doit mesurer au moins 44 cm au large et 55 cm près de la côte. Le flétan doit mesurer au moins 84 cm, et un flétan de plus de 2 mètres doit être relâché. Restez à 100 mètres des fermes piscicoles et portez un gilet de sauvetage.',
       exportTitle: 'Rapporter le poisson chez soi',
-      exportBody: "Vous pouvez manger le poisson en Norvège. Vous ne pouvez le rapporter chez vous que si vous avez pêché avec une entreprise enregistrée. En 2026, la limite est de 15 kg, deux fois par an. À partir du 1er janvier 2027, la limite est de 10 kg, deux fois par an. Vous ne pouvez pas emporter un poisson trophée en plus de la limite. L’entreprise vous donne un document pour la frontière. Il faut avoir au moins 12 ans pour pêcher.",
+      exportBody: "Vous pouvez manger le poisson en Norvège. Vous ne pouvez le rapporter chez vous que si vous avez pêché avec une entreprise enregistrée. La limite est de 10 kg, deux fois par an. Vous ne pouvez pas emporter un poisson trophée en plus de la limite. L’entreprise vous donne un document pour la frontière. Il faut avoir au moins 12 ans pour pêcher.",
       crabTitle: 'Crabe royal uniquement avec un guide',
       crabBody: 'Les visiteurs n’ont pas le droit de pêcher eux-mêmes le crabe royal. Réservez une sortie auprès d’une entreprise agréée. Il y en a à Kirkenes et dans le Varanger. Le guide vous dit quelle taille de crabe on peut prendre.',
       cta: 'Voir les sorties au crabe royal',
@@ -198,8 +198,8 @@ const fr: SectionCopy = {
           a: 'Non, si vous pêchez avec une seule canne sur un lac ordinaire. La pêche blanche est interdite dans les rapides et dans les zones fermées. Pour un filet ou plusieurs cannes, il vous faut un permis.',
         },
         {
-          q: 'Puis-je pêcher le saumon sur le Teno en 2026 ?',
-          a: 'Non. La pêche au saumon était interdite toute l’année. On pouvait pêcher l’ombre, le corégone et la truite avec un permis qui coûtait 20 € par jour. Les règles pour 2027 sont fixées au printemps.',
+          q: 'Puis-je pêcher le saumon sur le Teno en 2027 ?',
+          a: 'Ce n’est pas encore décidé. À l’été 2026, la pêche au saumon était interdite, et la Finlande et la Norvège l’avaient décidé au printemps. Consultez les règles de 2027 sur tenonkalatalousalue.fi avant le voyage.',
         },
         {
           q: 'Combien de saumons puis-je garder sur le Tornio ?',
@@ -207,7 +207,7 @@ const fr: SectionCopy = {
         },
         {
           q: 'Puis-je rapporter ma prise depuis la Norvège ?',
-          a: "Oui, si vous avez pêché avec une entreprise enregistrée. En 2026, la limite est de 15 kg, deux fois par an, et à partir du 1er janvier 2027 elle est de 10 kg. Vous ne pouvez pas passer la frontière avec du poisson que vous avez pêché par vos propres moyens.",
+          a: "Oui, si vous avez pêché avec une entreprise enregistrée. La limite est de 10 kg, deux fois par an. Vous ne pouvez pas passer la frontière avec du poisson de mer que vous avez pêché par vos propres moyens.",
         },
         {
           q: 'Puis-je capturer le crabe royal moi-même ?',
@@ -219,7 +219,7 @@ const fr: SectionCopy = {
         },
         {
           q: 'Où puis-je pêcher le saumon en Laponie ?',
-          a: 'Sur le Tornio et le Simojoki. À l’été 2026, la pêche était ouverte sur le Tornio du 8 juin au 15 août. Le Teno est fermé à la pêche au saumon. Vérifiez les nouvelles règles avant le voyage.',
+          a: 'Sur le Tornio et le Simojoki. À l’été 2026, la pêche était ouverte sur le Tornio du 8 juin au 15 août. Le Teno était alors fermé à la pêche au saumon. Vérifiez les nouvelles règles avant le voyage.',
         },
         {
           q: 'Pourquoi la taille minimale change-t-elle selon l’endroit ?',

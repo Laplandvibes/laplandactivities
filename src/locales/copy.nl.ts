@@ -33,11 +33,11 @@ const nl: SectionCopy = {
       stories: [
         {
           title: "Te weinig zalm in de Teno",
-          body: "De Teno was vroeger een van de grootste zalmrivieren ter wereld. De zalm ging zo sterk achteruit dat Finland en Noorwegen het vissen op zalm in 2021 verboden. Het verbod geldt zeker tot en met 31 december 2026. Op vlagzalm en marene mag u met een vergunning vissen.",
+          body: "De Teno was vroeger een van de grootste zalmrivieren ter wereld. De zalm ging zo sterk achteruit dat Finland en Noorwegen het vissen op zalm in 2021 verboden. Het verbod gold ook in de zomer van 2026. De regels voor de zomer van 2027 zijn nog niet vastgesteld. Op vlagzalm en marene mocht u in de zomer van 2026 met een vergunning vissen.",
         },
         {
           title: "Roze zalm hoort hier niet thuis",
-          body: "De roze zalm is een vis uit de Stille Oceaan. Hij is in de jaren 1950 naar Rusland gebracht en zwemt nu in oneven jaren de Teno en de Näätämö op. In Finland is het een schadelijke invasieve soort. Vangt u een roze zalm, zet hem dan niet terug. Meld uw vangst.",
+          body: "De roze zalm is een vis uit de Stille Oceaan. Hij is in de jaren 1950 naar Rusland gebracht en zwemt nu in oneven jaren de Teno en de Näätämö op. In Finland is het een uitheemse soort. Vangt u een roze zalm, zet hem dan niet terug. Meld uw vangst.",
         },
         {
           title: "Koningskrab verspreidde zich naar Noorwegen",
@@ -62,15 +62,15 @@ const nl: SectionCopy = {
       cards: [
         {
           name: "Tornio–Muonio–Könkämäeno",
-          badge: "Zalm open 2026",
-          body: "Dit is de beste plek voor zalm zolang de Teno gesloten is voor zalmvissers. De rivier ligt op de grens tussen Finland en Zweden. Goede plekken vindt u in Pello, Kolari, Muonio en Enontekiö. In de zomer van 2026 mocht u van 8 juni tot en met 15 augustus op zalm vissen.",
+          badge: "Regels voor 2027 volgen",
+          body: "In de zomer van 2026 mocht u hier op zalm vissen, terwijl dat in de Teno verboden was. De rivier ligt op de grens tussen Finland en Zweden. Goede plekken vindt u in Pello, Kolari, Muonio en Enontekiö. In de zomer van 2026 mocht u van 8 juni tot en met 15 augustus op zalm vissen.",
           crNote: "Zet elke forel terug. Hebt u twee zalmen gevangen, stop dan met vissen op zalm.",
           officialLabel: "Vergunning kopen, eräluvat.fi gebied 2502",
         },
         {
           name: "Teno / Tana",
-          badge: "Zalm gesloten 2026",
-          body: "Vissen op zalm is zeker tot en met 31 december 2026 verboden. In de zomer van 2026 mocht u met de vlieg vissen op vlagzalm, marene en forel. De vergunning kostte € 20 per dag. Koop die alleen op tenonkalaluvat.fi.",
+          badge: "Regels voor 2027 volgen",
+          body: "De regels voor de zomer van 2027 zijn nog niet vastgesteld. In de zomer van 2026 was vissen op zalm verboden, maar met de vlieg mocht u op vlagzalm, marene en forel vissen. De vergunning kostte € 20 per dag. Koop die alleen op tenonkalaluvat.fi.",
           crNote: "U mag geen zalm of riddervis houden. Vangt u per ongeluk een zalm, zet die dan meteen terug.",
           officialLabel: "Vergunning kopen, tenonkalaluvat.fi",
         },
@@ -90,7 +90,7 @@ const nl: SectionCopy = {
         },
         {
           name: "Simojoki",
-          badge: "Zalm open 2026",
+          badge: "Zalm en forel",
           body: "Een zalmrivier in het zuiden van Lapland. Per dag mag u één zalm en in totaal hoogstens drie zalmachtigen houden. In de zomer is vissen verboden van maandag 19.00 uur tot dinsdag 19.00 uur. In de herfst is de rivier gesloten van 1 september tot en met 30 november.",
           crNote: "Houd alleen wat u opeet. Zet de rest terug.",
           officialLabel: "Regels lezen, simojoki.com",
@@ -121,12 +121,12 @@ const nl: SectionCopy = {
         { label: "Wekelijkse sluiting", text: "Van zondag 19.00 uur tot maandag 19.00 uur." },
         { label: "16–25 aug", text: "Gebruik alleen een vlieg of kunstaas en een haak zonder weerhaak. Zet een zalm van meer dan 65 cm meteen terug." },
         { label: "Forel", text: "Zet elke forel terug, levend of dood." },
-        { label: "Vlagzalm", text: "In het noorden minstens 30 cm en ten zuiden van de 67e breedtegraad 35 cm." },
+        { label: "Vlagzalm", text: "Op de hele rivier minstens 35 cm. Beschermd van 1 april tot en met 31 mei." },
         { label: "Vanuit een boot", text: "Hoogstens vier hengels. Een landingshaak is verboden." },
         { label: "Vangstmelding", text: "Doe de melding binnen 14 dagen. Meld ook de vissen die u hebt teruggezet." },
         { label: "Vergunningen", text: "U hebt de vergunning voor gebied 2502 nodig en moet de nationale visheffing betalen." },
       ],
-      verifyLine: "Deze regels golden in de zomer van 2026. Nieuwe regels worden in het voorjaar vastgesteld. Controleer ze voor uw reis op eräluvat.fi.",
+      verifyLine: "Deze regels zijn gemaakt voor de zomer van 2026 en gelden tot en met 31 mei 2027. De regels voor de zomer van 2027 worden in het voorjaar vastgesteld. Controleer ze voor uw reis op eräluvat.fi.",
       ctaStay: "Bekijk verblijven in Pello",
     },
     iceFishing: {
@@ -154,15 +154,15 @@ const nl: SectionCopy = {
     },
     teno: {
       title: "De Teno, in detail",
-      body: "De Teno vormt de grens tussen Finland en Noorwegen. Vissen op zalm is sinds 2021 verboden, en daarover wordt elk jaar opnieuw besloten. Het verbod geldt zeker tot en met 31 december 2026.",
-      whatYouCan: "In de zomer van 2026 mocht u van 10 juni tot en met 20 augustus met de vlieg vissen op vlagzalm, marene en forel. De vergunning kostte € 20 per dag voor volwassenen en € 10 per dag voor jongeren onder 18 jaar. Daarnaast was de nationale visheffing nodig.",
+      body: "De Teno vormt de grens tussen Finland en Noorwegen. Vissen op zalm is sinds 2021 verboden, en daarover wordt elk jaar opnieuw besloten. Voor de zomer van 2027 is er nog geen besluit. Kijk voor uw reis op tenonkalatalousalue.fi.",
+      whatYouCan: "In de zomer van 2026 mocht u van 10 juni tot en met 10 augustus met de vlieg vissen op vlagzalm, marene en forel, en in apart aangegeven gebieden tot en met 20 augustus. De vergunning kostte € 20 per dag voor volwassenen en € 10 per dag voor jongeren onder 18 jaar. Daarnaast was de nationale visheffing nodig.",
       warnThirdParty: "Koop de vergunning alleen op tenonkalaluvat.fi. Een vergunning die u ergens anders koopt, is niet geldig.",
     },
     norway: {
       title: "Zeevissen en koningskrab in Noorwegen",
       seaBody: "In Noorwegen mag u op zee gratis vissen met een hengel of een handlijn. Netten en korven mag u niet gebruiken. Uw vangst mag u niet verkopen. Kabeljauw moet op open zee minstens 44 cm zijn en dicht bij de kust minstens 55 cm. Heilbot moet minstens 84 cm zijn, en een heilbot van meer dan 2 meter moet u terugzetten. Blijf 100 meter uit de buurt van viskwekerijen en draag een reddingsvest.",
       exportTitle: "Vis mee naar huis nemen",
-      exportBody: "U mag de vis in Noorwegen opeten. U mag hem alleen mee naar huis nemen als u met een geregistreerd bedrijf hebt gevist. In 2026 is de limiet 15 kg, twee keer per jaar. Vanaf 1 januari 2027 is de limiet 10 kg, twee keer per jaar. Een trofeevis mag niet boven op de limiet mee. Het bedrijf geeft u een document voor de grens. Wie vist, moet minstens 12 jaar oud zijn.",
+      exportBody: "U mag de vis in Noorwegen opeten. U mag hem alleen mee naar huis nemen als u met een geregistreerd bedrijf hebt gevist. De limiet is 10 kg, twee keer per jaar. Een trofeevis mag niet boven op de limiet mee. Het bedrijf geeft u een document voor de grens. Wie vist, moet minstens 12 jaar oud zijn.",
       crabTitle: "Koningskrab alleen met een gids",
       crabBody: "Als reiziger mag u niet zelf koningskrab vangen. Boek een tocht bij een bedrijf met een vergunning. Die vindt u in Kirkenes en Varanger. De gids vertelt welk formaat krabben u mag meenemen.",
       cta: "Bekijk koningskrabtochten",
@@ -198,8 +198,8 @@ const nl: SectionCopy = {
           a: "Nee, niet als u met één hengel op een gewoon meer vist. In stroomversnellingen en in gesloten gebieden mag u niet ijsvissen. Voor een net of meer hengels hebt u een vergunning nodig.",
         },
         {
-          q: "Mag ik in 2026 op zalm vissen in de Teno?",
-          a: "Nee. Vissen op zalm was het hele jaar verboden. Op vlagzalm, marene en forel mocht u vissen met een vergunning van € 20 per dag. De regels voor 2027 worden in het voorjaar vastgesteld.",
+          q: "Mag ik in 2027 op zalm vissen in de Teno?",
+          a: "Dat is nog niet besloten. In de zomer van 2026 was vissen op zalm verboden, en Finland en Noorwegen besloten dat in het voorjaar. Kijk voor uw reis naar de regels voor 2027 op tenonkalatalousalue.fi.",
         },
         {
           q: "Hoeveel zalm mag ik meenemen uit de Tornio?",
@@ -207,7 +207,7 @@ const nl: SectionCopy = {
         },
         {
           q: "Mag ik mijn vangst meenemen naar huis vanuit Noorwegen?",
-          a: "Ja, als u met een geregistreerd bedrijf hebt gevist. In 2026 is de limiet 15 kg, twee keer per jaar, en vanaf 1 januari 2027 is die 10 kg. Vis die u op eigen houtje hebt gevangen, mag u niet mee over de grens nemen.",
+          a: "Ja, als u met een geregistreerd bedrijf hebt gevist. De limiet is 10 kg, twee keer per jaar. Zeevis die u op eigen houtje hebt gevangen, mag u niet mee over de grens nemen.",
         },
         {
           q: "Mag ik zelf koningskrab vangen?",
@@ -219,7 +219,7 @@ const nl: SectionCopy = {
         },
         {
           q: "Waar kan ik in Lapland op zalm vissen?",
-          a: "Op de Tornio en de Simojoki. In de zomer van 2026 mocht u op de Tornio vissen van 8 juni tot en met 15 augustus. De Teno is gesloten voor zalmvissers. Controleer de nieuwe regels voor uw reis.",
+          a: "Op de Tornio en de Simojoki. In de zomer van 2026 mocht u op de Tornio vissen van 8 juni tot en met 15 augustus. De Teno was toen gesloten voor zalmvissers. Controleer de nieuwe regels voor uw reis.",
         },
         {
           q: "Waarom is de minimummaat niet overal gelijk?",

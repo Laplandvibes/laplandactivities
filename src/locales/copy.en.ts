@@ -507,11 +507,11 @@ const en: SectionCopy = {
       stories: [
         {
           title: 'Too few salmon in the Teno',
-          body: 'The Teno used to be one of the biggest salmon rivers in the world. Salmon declined so much that Finland and Norway banned salmon fishing in 2021. The ban is in force until at least 31 December 2026. You can fish for grayling and whitefish with a permit.',
+          body: 'The Teno used to be one of the biggest salmon rivers in the world. Salmon declined so much that Finland and Norway banned salmon fishing in 2021. The ban continued in summer 2026. The rules for summer 2027 have not been decided yet. In summer 2026 you could fish for grayling and whitefish with a permit.',
         },
         {
           title: 'Pink salmon does not belong here',
-          body: 'Pink salmon is a Pacific fish. It was brought to Russia in the 1950s and now swims up the Teno and Näätämö rivers in odd years. In Finland it is a harmful invasive species. If you catch one, do not release it. Report your catch.',
+          body: 'Pink salmon is a Pacific fish. It was brought to Russia in the 1950s and now swims up the Teno and Näätämö rivers in odd years. In Finland it is an alien species. If you catch one, do not release it. Report your catch.',
         },
         {
           title: 'King crab spread to Norway',
@@ -536,15 +536,15 @@ const en: SectionCopy = {
       cards: [
         {
           name: 'Tornio–Muonio–Könkämäeno',
-          badge: 'Salmon open 2026',
-          body: 'You can fish for salmon here while it is banned on the Teno. The river is on the border between Finland and Sweden. Pello, Kolari, Muonio and Enontekiö have good spots. In summer 2026 salmon fishing was open from 8 June to 15 August.',
+          badge: 'Rules for 2027 to come',
+          body: 'In summer 2026 you could fish for salmon here while it was banned on the Teno. The river is on the border between Finland and Sweden. Pello, Kolari, Muonio and Enontekiö have good spots. In summer 2026 salmon fishing was open from 8 June to 15 August.',
           crNote: 'Release every trout. When you have caught two salmon, stop fishing for salmon.',
           officialLabel: 'Buy a permit, eräluvat.fi area 2502',
         },
         {
           name: 'Teno / Tana',
-          badge: 'Salmon closed 2026',
-          body: 'Salmon fishing is banned until at least 31 December 2026. In summer 2026 you could fly fish for grayling, whitefish and trout. The permit cost €20 a day. Buy it only at tenonkalaluvat.fi.',
+          badge: 'Rules for 2027 to come',
+          body: 'The rules for summer 2027 have not been decided yet. In summer 2026 salmon fishing was banned, but you could fly fish for grayling, whitefish and trout. The permit cost €20 a day. Buy it only at tenonkalaluvat.fi.',
           crNote: 'You may not keep salmon or Arctic char. If you catch a salmon by accident, release it at once.',
           officialLabel: 'Buy a permit, tenonkalaluvat.fi',
         },
@@ -564,8 +564,8 @@ const en: SectionCopy = {
         },
         {
           name: 'Simojoki',
-          badge: 'Salmon open 2026',
-          body: 'A salmon river in southern Lapland. Per day you can keep one salmon and no more than three salmonids in total. In summer fishing is banned from Monday 19:00 to Tuesday 19:00. In autumn the river is closed from 1 September to 30 November.',
+          badge: 'Salmon & trout',
+          body: 'A salmon river in southern Lapland. You can keep one salmon a day and no more than three salmonids in total. In summer fishing is banned from Monday 19:00 to Tuesday 19:00. In autumn the river is closed from 1 September to 30 November.',
           crNote: 'Keep only what you eat. Release the rest.',
           officialLabel: 'Read the rules, simojoki.com',
         },
@@ -595,12 +595,12 @@ const en: SectionCopy = {
         { label: "Weekly closure", text: "From Sunday 19:00 to Monday 19:00." },
         { label: "16–25 Aug", text: "Use only a fly or a lure and a barbless hook. Release a salmon over 65 cm at once." },
         { label: "Trout", text: "Release every trout, alive or dead." },
-        { label: "Grayling", text: "At least 30 cm in the north and 35 cm south of 67°N." },
+        { label: "Grayling", text: "At least 35 cm on the whole river. Protected 1 April–31 May." },
         { label: "From a boat", text: "No more than four rods. You may not use a gaff." },
         { label: "Catch report", text: "Report within 14 days. Include the fish you released." },
         { label: "Permits", text: "You need the area 2502 permit and the national fee." },
       ],
-      verifyLine: 'These rules are from summer 2026. New rules are set in spring. Check them at eräluvat.fi before your trip.',
+      verifyLine: 'These rules were made for summer 2026 and are in force until 31 May 2027. The rules for summer 2027 are set in spring. Check them at eräluvat.fi before your trip.',
       ctaStay: 'See places to stay in Pello',
     },
     iceFishing: {
@@ -628,15 +628,15 @@ const en: SectionCopy = {
     },
     teno: {
       title: 'The Teno, in detail',
-      body: 'The Teno is the border between Finland and Norway. Salmon fishing has been banned since 2021, and the decision is made every year. The ban is in force until at least 31 December 2026.',
-      whatYouCan: 'In summer 2026 you could fly fish for grayling, whitefish and trout from 10 June to 20 August. The permit cost €20 a day for adults and €10 for under-18s. The national fee was also needed.',
+      body: 'The Teno is the border between Finland and Norway. Salmon fishing has been banned since 2021, and the decision is made every year. There is no decision for summer 2027 yet. Check tenonkalatalousalue.fi before your trip.',
+      whatYouCan: 'In summer 2026 you could fly fish for grayling, whitefish and trout from 10 June to 10 August, and until 20 August in separately marked areas. The permit cost €20 a day for adults and €10 for under-18s. The national fee was also needed.',
       warnThirdParty: 'Buy the permit only at tenonkalaluvat.fi. Permits from other sites are not valid.',
     },
     norway: {
       title: 'Sea fishing and king crab across the border in Norway',
       seaBody: 'In Norway you can fish at sea for free with a rod or a hand line. You may not use nets or pots. You may not sell your catch. Cod must be at least 44 cm at sea and 55 cm near the coast. Halibut must be at least 84 cm, and halibut over 2 metres must be released. Stay 100 metres from fish farms and wear a life jacket.',
       exportTitle: 'Can you take the fish home',
-      exportBody: 'You can eat the fish in Norway. You may take it home only if you fished with a registered company. In 2026 the limit is 15 kg twice a year. From 1 January 2027 the limit is 10 kg twice a year. You cannot take a trophy fish on top of the limit. The company gives you a document for the border. You must be at least 12 years old.',
+      exportBody: 'You can eat the fish in Norway. You may take it home only if you fished with a registered company. The limit is 10 kg twice a year. You cannot take a trophy fish on top of the limit. The company gives you a document for the border. You must be at least 12 years old.',
       crabTitle: 'King crab only with a guide',
       crabBody: 'Visitors may not catch king crab on their own. Book a trip with a licensed company. They are in Kirkenes and Varanger. The guide tells you which crabs you can keep.',
       cta: 'See king crab trips',
@@ -672,8 +672,8 @@ const en: SectionCopy = {
           a: 'No, if you ice fish with one rod on an ordinary lake. You may not ice fish in rapids or closed areas. For a net or several rods you need a permit.',
         },
         {
-          q: 'Can I fish for salmon on the Teno in 2026?',
-          a: 'No. Salmon fishing was banned all year. You could fish for grayling, whitefish and trout with a permit that cost €20 a day. The rules for 2027 are decided in spring.',
+          q: 'Can I fish for salmon on the Teno in 2027?',
+          a: 'It has not been decided yet. Salmon fishing was banned in summer 2026, and Finland and Norway made that decision in spring. Check the 2027 rules at tenonkalatalousalue.fi before your trip.',
         },
         {
           q: 'How many salmon can I keep on the Tornio?',
@@ -681,7 +681,7 @@ const en: SectionCopy = {
         },
         {
           q: 'Can I bring my catch home from Norway?',
-          a: 'Yes, if you fished with a registered company. In 2026 the limit is 15 kg twice a year, and from 1 January 2027 it is 10 kg. You may not take fish you caught on your own across the border.',
+          a: 'Yes, if you fished with a registered company. The limit is 10 kg twice a year. You may not take sea fish you caught on your own across the border.',
         },
         {
           q: 'Can I catch king crab myself?',
@@ -693,7 +693,7 @@ const en: SectionCopy = {
         },
         {
           q: 'Where can I fish for salmon in Lapland?',
-          a: 'On the Tornionjoki and the Simojoki. In summer 2026 the Tornionjoki was open from 8 June to 15 August. Salmon fishing is banned on the Teno. Check the new rules before your trip.',
+          a: 'On the Tornionjoki and the Simojoki. In summer 2026 the Tornionjoki was open from 8 June to 15 August. Salmon fishing was banned on the Teno then. Check the new rules before your trip.',
         },
         {
           q: 'Why does the minimum size vary?',

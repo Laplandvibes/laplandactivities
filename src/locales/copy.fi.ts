@@ -33,11 +33,11 @@ const fi: SectionCopy = {
       stories: [
         {
           title: 'Tenossa lohta on liian vähän',
-          body: 'Teno oli aiemmin yksi maailman suurimmista lohijoista. Lohi väheni niin paljon, että Suomi ja Norja kielsivät lohen kalastuksen vuonna 2021. Kielto on voimassa ainakin 31.12.2026 asti. Harjusta ja siikaa saa kalastaa luvalla.',
+          body: 'Teno oli aiemmin yksi maailman suurimmista lohijoista. Lohi väheni niin paljon, että Suomi ja Norja kielsivät lohen kalastuksen vuonna 2021. Kielto jatkui kesällä 2026. Kesän 2027 säännöistä ei ole vielä päätetty. Harjusta ja siikaa sai kesällä 2026 kalastaa luvalla.',
         },
         {
           title: 'Kyttyrälohi ei kuulu tänne',
-          body: 'Kyttyrälohi on Tyynenmeren kala. Se tuotiin Venäjälle 1950-luvulla ja nousee nyt Tenoon ja Näätämöön parittomina vuosina. Suomessa se on haitallinen vieraslaji. Jos saat kyttyrälohen, älä päästä sitä takaisin. Ilmoita saaliista.',
+          body: 'Kyttyrälohi on Tyynenmeren kala. Se tuotiin Venäjälle 1950-luvulla ja nousee nyt Tenoon ja Näätämöön parittomina vuosina. Suomessa se on vieraslaji. Jos saat kyttyrälohen, älä päästä sitä takaisin. Ilmoita saaliista.',
         },
         {
           title: 'Kuningasrapu levisi Norjaan',
@@ -62,15 +62,15 @@ const fi: SectionCopy = {
       cards: [
         {
           name: 'Tornio–Muonio–Könkämäeno',
-          badge: 'Lohi auki 2026',
-          body: 'Täällä saat kalastaa lohta, kun Tenolla se on kielletty. Joki on Suomen ja Ruotsin rajalla. Hyviä paikkoja on Pellossa, Kolarissa, Muoniossa ja Enontekiöllä. Kesällä 2026 lohta sai kalastaa 8.6.–15.8.',
+          badge: 'Vuoden 2027 säännöt tulossa',
+          body: 'Täällä sai kesällä 2026 kalastaa lohta, kun Tenolla se oli kielletty. Joki on Suomen ja Ruotsin rajalla. Hyviä paikkoja on Pellossa, Kolarissa, Muoniossa ja Enontekiöllä. Kesällä 2026 lohta sai kalastaa 8.6.–15.8.',
           crNote: 'Päästä jokainen taimen takaisin. Kun olet saanut kaksi lohta, lopeta lohen kalastus.',
           officialLabel: 'Osta lupa, eräluvat.fi alue 2502',
         },
         {
           name: 'Teno / Tana',
-          badge: 'Lohi kiinni 2026',
-          body: 'Lohen kalastus on kielletty ainakin 31.12.2026 asti. Harjusta, siikaa ja taimenta sai kesällä 2026 kalastaa perholla. Lupa maksoi 20 € päivässä. Osta se vain sivulta tenonkalaluvat.fi.',
+          badge: 'Vuoden 2027 säännöt tulossa',
+          body: 'Kesän 2027 säännöistä ei ole vielä päätetty. Kesällä 2026 lohen kalastus oli kielletty, mutta harjusta, siikaa ja taimenta sai kalastaa perholla. Lupa maksoi 20 € päivässä. Osta se vain sivulta tenonkalaluvat.fi.',
           crNote: 'Lohta ja rautua ei saa pitää. Jos saat lohen vahingossa, päästä se heti.',
           officialLabel: 'Osta lupa, tenonkalaluvat.fi',
         },
@@ -90,8 +90,8 @@ const fi: SectionCopy = {
         },
         {
           name: 'Simojoki',
-          badge: 'Lohi auki 2026',
-          body: 'Lohijoki Lapin eteläosassa. Saat pitää päivässä yhden lohen ja yhteensä enintään kolme lohikalaa. Kesällä kalastus on kielletty maanantaista klo 19 tiistaihin klo 19. Syksyllä joki on kiinni 1.9.–30.11.',
+          badge: 'Lohi ja taimen',
+          body: 'Lohijoki Lapin eteläosassa. Saat pitää yhden lohen päivässä ja yhteensä enintään kolme lohikalaa. Kesällä kalastus on kielletty maanantaista klo 19 tiistaihin klo 19. Syksyllä joki on kiinni 1.9.–30.11.',
           crNote: 'Ota vain se, minkä syöt. Päästä muut takaisin.',
           officialLabel: 'Lue säännöt, simojoki.com',
         },
@@ -121,12 +121,12 @@ const fi: SectionCopy = {
         { label: "Viikkorauha", text: "Sunnuntaista klo 19 maanantaihin klo 19." },
         { label: "16.–25.8.", text: "Käytä vain perhoa tai viehettä ja väkäsetöntä koukkua. Päästä yli 65 cm:n lohi heti." },
         { label: "Taimen", text: "Päästä jokainen taimen, elävä tai kuollut." },
-        { label: "Harjus", text: "Pohjoisessa vähintään 30 cm ja 67. leveyspiirin eteläpuolella 35 cm." },
+        { label: "Harjus", text: "Vähintään 35 cm koko joella. Rauhoitettu 1.4.–31.5." },
         { label: "Veneestä", text: "Enintään neljä vapaa. Kalahakaa ei saa käyttää." },
         { label: "Saalisilmoitus", text: "Tee ilmoitus 14 päivän kuluessa. Ilmoita myös kalat, jotka päästit." },
         { label: "Luvat", text: "Tarvitset alueen 2502 luvan ja kalastonhoitomaksun." },
       ],
-      verifyLine: 'Nämä säännöt ovat kesältä 2026. Uudet säännöt päätetään keväällä. Tarkista ne sivulta eräluvat.fi ennen matkaa.',
+      verifyLine: 'Nämä säännöt tehtiin kesälle 2026, ja ne ovat voimassa 31.5.2027 asti. Kesän 2027 säännöt päätetään keväällä. Tarkista ne sivulta eräluvat.fi ennen matkaa.',
       ctaStay: 'Katso majoitukset Pellossa',
     },
     iceFishing: {
@@ -154,15 +154,15 @@ const fi: SectionCopy = {
     },
     teno: {
       title: 'Teno tarkemmin',
-      body: 'Teno on Suomen ja Norjan raja. Lohen kalastus on ollut kielletty vuodesta 2021, ja asiasta päätetään joka vuosi. Kielto on voimassa ainakin 31.12.2026 asti.',
-      whatYouCan: 'Kesällä 2026 harjusta, siikaa ja taimenta sai kalastaa perholla 10.6.–20.8. Lupa maksoi aikuiselta 20 € ja alle 18-vuotiaalta 10 € päivässä. Lisäksi tarvittiin kalastonhoitomaksu.',
+      body: 'Teno on Suomen ja Norjan raja. Lohen kalastus on ollut kielletty vuodesta 2021, ja asiasta päätetään joka vuosi. Kesän 2027 päätöstä ei ole vielä tehty. Katso se ennen matkaa sivulta tenonkalatalousalue.fi.',
+      whatYouCan: 'Kesällä 2026 harjusta, siikaa ja taimenta sai kalastaa perholla 10.6.–10.8. ja erikseen merkityillä alueilla 20.8. asti. Lupa maksoi aikuiselta 20 € ja alle 18-vuotiaalta 10 € päivässä. Lisäksi tarvittiin kalastonhoitomaksu.',
       warnThirdParty: 'Osta lupa vain sivulta tenonkalaluvat.fi. Muualta ostettu lupa ei kelpaa.',
     },
     norway: {
       title: 'Merikalastus ja kuningasrapu Norjan puolella',
       seaBody: 'Norjassa saat kalastaa merellä maksutta vavalla tai käsisiimalla. Verkkoja ja mertoja et saa käyttää. Saalista ei saa myydä. Turskan on oltava vähintään 44 cm avomerellä ja 55 cm lähellä rantaa. Pallaksen on oltava vähintään 84 cm, ja yli 2 metrin pallas on päästettävä. Pysy 100 metrin päässä kalankasvattamoista ja käytä pelastusliiviä.',
       exportTitle: 'Saako kalan viedä kotiin',
-      exportBody: 'Saat syödä kalan Norjassa. Kotiin saat viedä sen vain, jos kalastit rekisteröidyn yrityksen kanssa. Vuonna 2026 raja on 15 kg kaksi kertaa vuodessa. 1.1.2027 alkaen raja on 10 kg kaksi kertaa vuodessa. Palkintokalaa ei saa viedä rajan lisäksi. Yritys antaa sinulle paperin rajaa varten. Kalastajan on oltava vähintään 12-vuotias.',
+      exportBody: 'Saat syödä kalan Norjassa. Kotiin saat viedä sen vain, jos kalastit rekisteröidyn yrityksen kanssa. Raja on 10 kg kaksi kertaa vuodessa. Palkintokalaa ei saa viedä rajan lisäksi. Yritys antaa sinulle paperin rajaa varten. Kalastajan on oltava vähintään 12-vuotias.',
       crabTitle: 'Kuningasrapuja vain oppaan kanssa',
       crabBody: 'Matkailija ei saa pyytää kuningasrapua itse. Varaa retki yritykseltä, jolla on lupa. Niitä on Kirkkoniemessä ja Varangissa. Opas kertoo, minkä kokoisia rapuja saa ottaa.',
       cta: 'Katso kuningasrapuretket',
@@ -198,8 +198,8 @@ const fi: SectionCopy = {
           a: 'Et tarvitse, jos pilkit yhdellä vavalla tavallisella järvellä. Koskessa ja kielletyillä alueilla et saa pilkkiä. Verkkoon ja moneen vapaan tarvitset luvan.',
         },
         {
-          q: 'Voinko kalastaa lohta Tenolla vuonna 2026?',
-          a: 'Et voinut. Lohen kalastus oli kielletty koko vuoden. Harjusta, siikaa ja taimenta sai kalastaa luvalla, joka maksoi 20 € päivässä. Vuoden 2027 säännöt päätetään keväällä.',
+          q: 'Voinko kalastaa lohta Tenolla vuonna 2027?',
+          a: 'Sitä ei ole vielä päätetty. Kesällä 2026 lohen kalastus oli kielletty, ja silloin Suomi ja Norja tekivät päätöksen keväällä. Katso vuoden 2027 säännöt sivulta tenonkalatalousalue.fi ennen matkaa.',
         },
         {
           q: 'Kuinka monta lohta saan pitää Tornionjoella?',
@@ -207,7 +207,7 @@ const fi: SectionCopy = {
         },
         {
           q: 'Voinko tuoda saaliini kotiin Norjasta?',
-          a: 'Voit, jos kalastit rekisteröidyn yrityksen kanssa. Vuonna 2026 raja on 15 kg kaksi kertaa vuodessa ja 1.1.2027 alkaen 10 kg. Itse pyydettyä kalaa ei saa viedä rajan yli.',
+          a: 'Voit, jos kalastit rekisteröidyn yrityksen kanssa. Raja on 10 kg kaksi kertaa vuodessa. Omin päin pyydettyä merikalaa ei saa viedä rajan yli.',
         },
         {
           q: 'Voinko pyytää kuningasrapua itse?',
@@ -219,7 +219,7 @@ const fi: SectionCopy = {
         },
         {
           q: 'Missä voin kalastaa lohta Lapissa?',
-          a: 'Tornionjoella ja Simojoella. Kesällä 2026 Tornionjoella sai kalastaa 8.6.–15.8. Tenolla lohta ei saa kalastaa. Tarkista uudet säännöt ennen matkaa.',
+          a: 'Tornionjoella ja Simojoella. Kesällä 2026 Tornionjoella sai kalastaa 8.6.–15.8. Tenolla lohen kalastus oli silloin kielletty. Tarkista uudet säännöt ennen matkaa.',
         },
         {
           q: 'Miksi alamitta on eri paikoissa eri?',

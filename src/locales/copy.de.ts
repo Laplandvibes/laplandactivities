@@ -33,11 +33,11 @@ const de: SectionCopy = {
       stories: [
         {
           title: 'Im Teno gibt es zu wenig Lachs',
-          body: 'Der Teno war früher einer der größten Lachsflüsse der Welt. Der Lachs ging so stark zurück, dass Finnland und Norwegen das Lachsangeln 2021 verboten. Das Verbot gilt mindestens bis zum 31. Dezember 2026. Auf Äsche und Felchen dürfen Sie mit Genehmigung angeln.',
+          body: 'Der Teno war früher einer der größten Lachsflüsse der Welt. Der Lachs ging so stark zurück, dass Finnland und Norwegen das Lachsangeln 2021 verboten. Das Verbot galt auch im Sommer 2026. Die Regeln für den Sommer 2027 stehen noch nicht fest. Auf Äsche und Felchen durfte man im Sommer 2026 mit Genehmigung angeln.',
         },
         {
           title: 'Der Buckellachs gehört nicht hierher',
-          body: 'Der Buckellachs ist ein Fisch aus dem Pazifik. Er wurde in den 1950er-Jahren nach Russland gebracht. Heute steigt er in ungeraden Jahren in den Teno und den Näätämö auf. In Finnland ist er eine schädliche invasive Art. Wenn Sie einen Buckellachs fangen, setzen Sie ihn nicht zurück. Melden Sie den Fang.',
+          body: 'Der Buckellachs ist ein Fisch aus dem Pazifik. Er wurde in den 1950er-Jahren nach Russland gebracht. Heute steigt er in ungeraden Jahren in den Teno und den Näätämö auf. In Finnland ist er eine gebietsfremde Art. Wenn Sie einen Buckellachs fangen, setzen Sie ihn nicht zurück. Melden Sie den Fang.',
         },
         {
           title: 'Die Königskrabbe kam bis nach Norwegen',
@@ -62,15 +62,15 @@ const de: SectionCopy = {
       cards: [
         {
           name: 'Tornio–Muonio–Könkämäeno',
-          badge: 'Lachs offen 2026',
-          body: 'Das ist der beste Ort für Lachs, solange der Teno für Lachs gesperrt ist. Der Fluss liegt an der Grenze zwischen Finnland und Schweden. Gute Stellen gibt es in Pello, Kolari, Muonio und Enontekiö. Im Sommer 2026 durfte man vom 8. Juni bis 15. August auf Lachs angeln.',
+          badge: 'Regeln für 2027 folgen',
+          body: 'Im Sommer 2026 durfte man hier auf Lachs angeln, während der Teno für Lachs gesperrt war. Der Fluss liegt an der Grenze zwischen Finnland und Schweden. Gute Stellen gibt es in Pello, Kolari, Muonio und Enontekiö. Im Sommer 2026 durfte man vom 8. Juni bis 15. August auf Lachs angeln.',
           crNote: 'Setzen Sie jede Forelle zurück. Wenn Sie zwei Lachse gefangen haben, beenden Sie das Lachsangeln.',
           officialLabel: 'Genehmigung kaufen, eräluvat.fi Gebiet 2502',
         },
         {
           name: 'Teno / Tana',
-          badge: 'Lachs gesperrt 2026',
-          body: 'Das Lachsangeln ist mindestens bis zum 31. Dezember 2026 verboten. Im Sommer 2026 durfte man mit der Fliege auf Äsche, Felchen und Forelle fischen. Die Genehmigung kostete 20 € pro Tag. Kaufen Sie sie nur auf tenonkalaluvat.fi.',
+          badge: 'Regeln für 2027 folgen',
+          body: 'Die Regeln für den Sommer 2027 stehen noch nicht fest. Im Sommer 2026 war das Lachsangeln verboten, mit der Fliege durfte man aber auf Äsche, Felchen und Forelle fischen. Die Genehmigung kostete 20 € pro Tag. Kaufen Sie sie nur auf tenonkalaluvat.fi.',
           crNote: 'Lachs und Seesaibling dürfen Sie nicht behalten. Wenn Sie versehentlich einen Lachs fangen, setzen Sie ihn sofort zurück.',
           officialLabel: 'Genehmigung kaufen, tenonkalaluvat.fi',
         },
@@ -90,8 +90,8 @@ const de: SectionCopy = {
         },
         {
           name: 'Simojoki',
-          badge: 'Lachs offen 2026',
-          body: 'Ein Lachsfluss im Süden Lapplands. Pro Tag dürfen Sie einen Lachs und insgesamt höchstens drei Lachsfische behalten. Im Sommer ist das Angeln von Montag 19 Uhr bis Dienstag 19 Uhr verboten. Im Herbst ist der Fluss vom 1. September bis 30. November gesperrt.',
+          badge: 'Lachs & Forelle',
+          body: 'Ein Lachsfluss im Süden Lapplands. Pro Tag dürfen Sie einen Lachs und insgesamt höchstens drei Lachsfische behalten. Im Sommer ist das Angeln von Montag 19 Uhr bis Dienstag 19 Uhr verboten. Im Herbst ist der Fluss vom 1. September bis 30. November gesperrt.',
           crNote: 'Behalten Sie nur, was Sie essen. Setzen Sie die übrigen Fische zurück.',
           officialLabel: 'Regeln lesen, simojoki.com',
         },
@@ -121,12 +121,12 @@ const de: SectionCopy = {
         { label: "Wöchentliche Sperre", text: "Von Sonntag 19 Uhr bis Montag 19 Uhr." },
         { label: "16.–25.8.", text: "Verwenden Sie nur Fliege oder Kunstköder und einen Haken ohne Widerhaken. Setzen Sie Lachse über 65 cm sofort zurück." },
         { label: "Forelle", text: "Setzen Sie jede Forelle zurück, ob lebend oder tot." },
-        { label: "Äsche", text: "Im Norden mindestens 30 cm, südlich des 67. Breitengrads 35 cm." },
+        { label: "Äsche", text: "Am ganzen Fluss mindestens 35 cm. Geschützt vom 1. April bis 31. Mai." },
         { label: "Vom Boot", text: "Höchstens vier Ruten. Ein Gaff ist verboten." },
         { label: "Fangmeldung", text: "Melden Sie den Fang innerhalb von 14 Tagen. Geben Sie auch die Fische an, die Sie zurückgesetzt haben." },
         { label: "Genehmigungen", text: "Sie brauchen die Genehmigung für Gebiet 2502 und müssen die staatliche Fischereiabgabe zahlen." },
       ],
-      verifyLine: 'Diese Regeln galten im Sommer 2026. Neue Regeln werden im Frühjahr festgelegt. Prüfen Sie sie vor der Reise auf eräluvat.fi.',
+      verifyLine: 'Diese Regeln wurden für den Sommer 2026 erlassen und gelten bis zum 31. Mai 2027. Die Regeln für den Sommer 2027 werden im Frühjahr festgelegt. Prüfen Sie sie vor der Reise auf eräluvat.fi.',
       ctaStay: 'Unterkünfte in Pello ansehen',
     },
     iceFishing: {
@@ -154,15 +154,15 @@ const de: SectionCopy = {
     },
     teno: {
       title: 'Der Teno im Detail',
-      body: 'Der Teno ist die Grenze zwischen Finnland und Norwegen. Das Lachsangeln ist seit 2021 verboten, und darüber wird jedes Jahr entschieden. Das Verbot gilt mindestens bis zum 31. Dezember 2026.',
-      whatYouCan: 'Im Sommer 2026 durfte man vom 10. Juni bis 20. August mit der Fliege auf Äsche, Felchen und Forelle fischen. Die Genehmigung kostete für Erwachsene 20 € pro Tag und für Personen unter 18 Jahren 10 € pro Tag. Dazu kam die staatliche Fischereiabgabe.',
+      body: 'Der Teno ist die Grenze zwischen Finnland und Norwegen. Das Lachsangeln ist seit 2021 verboten, und darüber wird jedes Jahr entschieden. Für den Sommer 2027 gibt es noch keine Entscheidung. Prüfen Sie vor der Reise tenonkalatalousalue.fi.',
+      whatYouCan: 'Im Sommer 2026 durfte man vom 10. Juni bis 10. August mit der Fliege auf Äsche, Felchen und Forelle fischen, in gesondert markierten Bereichen bis zum 20. August. Die Genehmigung kostete für Erwachsene 20 € pro Tag und für Personen unter 18 Jahren 10 € pro Tag. Dazu kam die staatliche Fischereiabgabe.',
       warnThirdParty: 'Kaufen Sie die Genehmigung nur auf tenonkalaluvat.fi. Eine Genehmigung von anderswo ist nicht gültig.',
     },
     norway: {
       title: 'Meeresangeln und Königskrabbe in Norwegen',
       seaBody: 'In Norwegen dürfen Sie im Meer kostenlos mit Rute oder Handleine angeln. Netze und Reusen dürfen Sie nicht benutzen. Den Fang dürfen Sie nicht verkaufen. Ein Dorsch muss auf offener See mindestens 44 cm lang sein und in Küstennähe mindestens 55 cm. Ein Heilbutt muss mindestens 84 cm lang sein. Ist er länger als 2 Meter, müssen Sie ihn zurücksetzen. Halten Sie 100 Meter Abstand zu Fischfarmen und tragen Sie eine Rettungsweste.',
       exportTitle: 'Darf der Fisch mit nach Hause',
-      exportBody: 'In Norwegen dürfen Sie den Fisch essen. Mit nach Hause nehmen dürfen Sie ihn nur, wenn Sie mit einem registrierten Unternehmen geangelt haben. Im Jahr 2026 sind 15 kg erlaubt, zweimal im Jahr. Ab dem 1. Januar 2027 sind es 10 kg, ebenfalls zweimal im Jahr. Ein Trophäenfisch darf nicht zusätzlich mitgenommen werden. Das Unternehmen gibt Ihnen ein Dokument für die Grenze. Wer angelt, muss mindestens 12 Jahre alt sein.',
+      exportBody: 'In Norwegen dürfen Sie den Fisch essen. Mit nach Hause nehmen dürfen Sie ihn nur, wenn Sie mit einem registrierten Unternehmen geangelt haben. Erlaubt sind 10 kg, zweimal im Jahr. Ein Trophäenfisch darf nicht zusätzlich mitgenommen werden. Das Unternehmen gibt Ihnen ein Dokument für die Grenze. Wer angelt, muss mindestens 12 Jahre alt sein.',
       crabTitle: 'Königskrabben nur mit Guide',
       crabBody: 'Reisende dürfen Königskrabben nicht selbst fangen. Buchen Sie eine Tour bei einem Unternehmen mit Lizenz. Solche Anbieter gibt es in Kirkenes und Varanger. Der Guide sagt Ihnen, welche Größe die Krabben haben müssen.',
       cta: 'Königskrabbentouren ansehen',
@@ -198,8 +198,8 @@ const de: SectionCopy = {
           a: 'Nein, wenn Sie mit einer Rute auf einem gewöhnlichen See eisangeln. In Stromschnellen und in Sperrgebieten dürfen Sie nicht eisangeln. Für Netze und mehrere Ruten brauchen Sie eine Genehmigung.',
         },
         {
-          q: 'Darf ich 2026 im Teno auf Lachs angeln?',
-          a: 'Nein. Das Lachsangeln war das ganze Jahr verboten. Auf Äsche, Felchen und Forelle durfte man mit einer Genehmigung fischen, die 20 € pro Tag kostete. Die Regeln für 2027 werden im Frühjahr festgelegt.',
+          q: 'Darf ich 2027 im Teno auf Lachs angeln?',
+          a: 'Das ist noch nicht entschieden. Im Sommer 2026 war das Lachsangeln verboten, und Finnland und Norwegen hatten das im Frühjahr entschieden. Prüfen Sie die Regeln für 2027 vor der Reise auf tenonkalatalousalue.fi.',
         },
         {
           q: 'Wie viele Lachse darf ich am Tornio behalten?',
@@ -207,7 +207,7 @@ const de: SectionCopy = {
         },
         {
           q: 'Darf ich meinen Fang aus Norwegen mit nach Hause nehmen?',
-          a: 'Ja, wenn Sie mit einem registrierten Unternehmen geangelt haben. Im Jahr 2026 sind 15 kg erlaubt, zweimal im Jahr, und ab dem 1. Januar 2027 sind es 10 kg. Fisch, den Sie auf eigene Faust gefangen haben, dürfen Sie nicht über die Grenze mitnehmen.',
+          a: 'Ja, wenn Sie mit einem registrierten Unternehmen geangelt haben. Erlaubt sind 10 kg, zweimal im Jahr. Meeresfisch, den Sie auf eigene Faust gefangen haben, dürfen Sie nicht über die Grenze mitnehmen.',
         },
         {
           q: 'Darf ich Königskrabben selbst fangen?',
@@ -219,7 +219,7 @@ const de: SectionCopy = {
         },
         {
           q: 'Wo kann ich in Lappland auf Lachs angeln?',
-          a: 'Am Tornio und am Simojoki. Im Sommer 2026 durfte man am Tornio vom 8. Juni bis 15. August angeln. Der Teno ist für Lachs gesperrt. Prüfen Sie die neuen Regeln vor der Reise.',
+          a: 'Am Tornio und am Simojoki. Im Sommer 2026 durfte man am Tornio vom 8. Juni bis 15. August angeln. Der Teno war damals für Lachs gesperrt. Prüfen Sie die neuen Regeln vor der Reise.',
         },
         {
           q: 'Warum ist das Mindestmaß nicht überall gleich?',
