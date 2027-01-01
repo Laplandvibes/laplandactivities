@@ -17,13 +17,13 @@ export default function KauppaEtusivu({ t }: { t: KauppaCopy }) {
   return (
     <>
     <section className="kp" id="retket" lang={lang}>
-      <div className="kp-yla" data-lv-tp-tausta="hero">
+      <header className="kp-yla" data-lv-tp-tausta="hero">
         <HeroSlider kauppa />
         <div className="ev-sisus">
           <h1>{COPY[lang].hero.h1}</h1>
           <p><span className="max-sm:hidden">{t.leadAlku} </span>{sido(t.lead)}</p>
         </div>
-      </div>
+      </header>
       <div className="ev-sisus">
         <KauppaHaku kauppa={kauppa} t={t} sivu="etusivu" />
         <LajiLaatat kauppa={kauppa} t={t} />
