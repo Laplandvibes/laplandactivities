@@ -27,7 +27,7 @@ export interface KauppaCopy {
   /** Kortin toinen tietoruutu (data/retkiTiedot.ts). Enintään noin 14 merkkiä, jotta se mahtuu puhelimen kapeaan korttiin. */
   lisatieto: Record<Lisasana, string>; ikaraja: string;
   alkaen: string; henkilo: string; valitseKesto: string;
-  varaa: string; katsoHinta: string; varaaNimi: string; kumppanilinkki: string;
+  varaa: string; katsoHinta: string; varaaNimi: string; valitsePaiva: string; aikuinen: string; kumppanilinkki: string;
   /** Omat retket ensin, muut listana, järjestyksen peruste ja kutsu yritykselle (Vesa 1.1.2027). */
   omatJohdanto: string; vastaa24: string; muutOtsikko: string; muutJohdanto: string; katso: string; omatEnsin: string; kutsu: string; kutsuLinkki: string;
   lisaa: string; kaikki: string;
@@ -69,7 +69,7 @@ const fi: KauppaCopy = {
   hintarajasta: 'Mukana ovat vain retket, joiden hinnan olemme lukeneet.',
   lisatieto: { ajat: 'Ajat itse', lounas: 'Lounas mukana', juoma: 'Kuuma juoma', grilli: 'Grilliruoka', aamiainen: 'Aamiainen', haku: 'Nouto hotellilta', kuljetus: 'Kuljetus mukana', alle7: 'Alle 7 v ilmaiseksi', paiva: 'Koko päivä' }, ikaraja: 'Ikäraja {n} v',
   alkaen: 'alkaen', henkilo: '/ henkilö', valitseKesto: 'Valitse kesto',
-  varaa: 'Varaa', katsoHinta: 'Katso hinta ja\u00A0varaa', varaaNimi: 'Varaa GetYourGuidessa, {nimi}', kumppanilinkki: 'Mainoslinkki',
+  varaa: 'Varaa', katsoHinta: 'Katso hinta ja\u00A0varaa', varaaNimi: 'Valitse päivä GetYourGuidessa, {nimi}', valitsePaiva: 'Valitse päivä', aikuinen: 'aikuinen', kumppanilinkki: 'Mainoslinkki',
   omatJohdanto: 'Yritys myy ja järjestää retken itse.', vastaa24: 'Vastaus 24 tunnissa.', muutOtsikko: 'Muita retkiä', muutJohdanto: 'Varaus GetYourGuidessa. Mainoslinkkejä.', katso: 'Katso',
   omatEnsin: 'Suoraan yritykseltä varattavat näkyvät ensin.', kutsu: 'Järjestätkö retkiä täällä?', kutsuLinkki: 'Tuo retkesi listan alkuun',
   lisaa: 'Näytä lisää retkiä', kaikki: 'Näytä kaikki {n} retkeä',

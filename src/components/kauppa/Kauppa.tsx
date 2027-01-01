@@ -3,39 +3,22 @@ import { ArrowRight, ChevronDown } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useHtmlLang, useLocalePath } from '../../i18n/useLang';
 import { trackEvent } from '../../lib/analytics';
-import { JARJESTYKSET, rajattu, type Jarjestys, type Kauppakortti, type Valinnat } from '../../lib/kauppa';
+import { JARJESTYKSET, rajattu, type Jarjestys } from '../../lib/kauppa';
 import type { Kauppa } from '../../lib/useKauppa';
 import type { KauppaCopy } from '../../locales/kauppa';
-import KauppaKortti from './KauppaKortti';
+import KauppaRuudukko from './KauppaRuudukko';
 import { MuutRetket, OmatEnsin, TuoRetkesi } from './MuutRetket';
 import Valitsin from '../../shared/valitsin/Valitsin';
 import Yhteistyossa from '../Yhteistyossa';
 import { maaraTeksti } from './apu';
-import { solu } from './ruudukko';
 
 /** Montako korttia näkyy ensin. Etusivulla loput ovat napin takana omalla sivullaan, listasivulla nappi jatkaa samaa listaa. */
-const ENSIN = { etusivu: 12, lista: 24 } as const;
+const ENSIN = { etusivu: 8, lista: 12 } as const;
 /** Kun yrityksillä on omia retkiä, ne ovat isoina ensin ja etusivulla on muista vain lyhyt lista. */
 const ETUSIVUN_OMAT = 6;
 const ETUSIVUN_RIVIT = 8;
-/** Puhelimella etusivun ruudukossa on neljä riviä, jotta sivu ei veny. */
-const PUHELIMELLA = 8;
-
-/** `puhelin` = montako korttia näkyy alle 640 px leveällä. */
-function Ruudukko({ kortit, valinnat, t, sid, puhelin = kortit.length }: { kortit: readonly Kauppakortti[]; valinnat: Valinnat; t: KauppaCopy; sid: string; puhelin?: number }) {
-  return (
-    <div className="kp-ruudukko">
-      {kortit.map((k, i) => {
-        const { luokka, iso } = solu(i, kortit.length);
-        return (
-          <div key={k.avain} className={i >= puhelin ? `${luokka} max-sm:hidden` : luokka}>
-            <KauppaKortti retki={k.tuote!} t={t} sid={sid} laji={valinnat.kind} iso={iso} />
-          </div>
-        );
-      })}
-    </div>
-  );
-}
+/** Puhelimella kortti on ruudun levyinen, joten niitä näkyy vähemmän (sääntö 53). */
+const PUHELIMELLA = 5;
 
 /** Tulokset: tulos sanoina, valintojen tyhjennys ja järjestys samalla rivillä korttien yläpuolella. Valinnat tehdään vain haussa. */
 export default function KauppaTulokset({ kauppa, t, sivu }: { kauppa: Kauppa; t: KauppaCopy; sivu: 'etusivu' | 'lista' }) {
@@ -80,7 +63,7 @@ export default function KauppaTulokset({ kauppa, t, sivu }: { kauppa: Kauppa; t:
           <OmatEnsin trips={omat} t={t} sid={sid} />
           <MuutRetket retket={muut.map((k) => k.tuote!)} t={t} sid={sid} />
         </>
-      ) : <Ruudukko kortit={muut} valinnat={v} t={t} sid={sid} puhelin={sivu === 'etusivu' && muut.length === ENSIN.etusivu ? PUHELIMELLA : undefined} />}
+      ) : <KauppaRuudukko retket={muut.map((k) => k.tuote!)} t={t} sid={sid} puhelin={sivu === 'etusivu' ? PUHELIMELLA : undefined} />}
 
       {sivu === 'etusivu' ? (
         <p className="kp-lisaa">

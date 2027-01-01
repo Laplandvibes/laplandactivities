@@ -8,6 +8,7 @@ import { durationText, euroText } from '../lib/externalBooking';
 import { tripHref, type OwnTrip } from '../lib/ownTrips';
 import { RETKET } from '../locales/retket';
 import { VARAA } from '../locales/varaa';
+import Varauskortti, { type VarauskortinHinta, type VarauskortinTieto } from '../shared/varauskortti/Varauskortti';
 import './omatretket.css';
 
 /**
@@ -15,7 +16,7 @@ import './omatretket.css';
  * affiliate links: the company is the seller and is named on the card, and the button opens the booking page of this site.
  * Vesa 1.1.2027: these always come first and everything else is visibly second ("nostaa arvoa olla meidän mukana").
  */
-export function OwnTripCard({ trip, placement, showPlace = true, heading: Otsikko = 'h3' }: {
+export function OwnTripCard({ trip, placement, showPlace = true, heading = 'h3' }: {
   trip: OwnTrip; placement: string; showPlace?: boolean;
   /** The level of the card's heading, one below the heading of its section. */
   heading?: 'h3' | 'h4';
@@ -31,53 +32,39 @@ export function OwnTripCard({ trip, placement, showPlace = true, heading: Otsikk
   const kuva = eiLataudu ? varakuva : trip.image;
   // Two facts: how long, and how old one must be. Without an age limit the card tells the season.
   const month = (m: number) => new Intl.DateTimeFormat(locale, { month: 'short' }).format(new Date(2026, m - 1, 15));
-  const facts: { icon: 'clock' | 'age' | 'season'; name: string; value: string }[] = [];
-  if (trip.durationMinutes !== null) facts.push({ icon: 'clock', name: v.factDuration, value: durationText(trip.durationMinutes, locale) });
-  if (trip.minAge !== null) facts.push({ icon: 'age', name: '', value: `${v.factAge} ${v.ageYears.replace('{n}', String(trip.minAge))}` });
-  else if (trip.seasonFrom !== null && trip.seasonTo !== null) facts.push({ icon: 'season', name: t.when, value: `${month(trip.seasonFrom)}–${month(trip.seasonTo)}` });
+  const facts: VarauskortinTieto[] = [];
+  if (trip.durationMinutes !== null) facts.push({ ikoni: 'kello', nimi: v.factDuration, arvo: durationText(trip.durationMinutes, locale) });
+  if (trip.minAge !== null) facts.push({ ikoni: 'ika', arvo: `${v.factAge} ${v.ageYears.replace('{n}', String(trip.minAge))}` });
+  else if (trip.seasonFrom !== null && trip.seasonTo !== null) facts.push({ ikoni: 'kausi', nimi: t.when, arvo: `${month(trip.seasonFrom)}–${month(trip.seasonTo)}` });
   // The legal form is on the booking page with the business ID; the card says the name people know.
   const company = trip.company.replace(/ (Oy|Ab|Ltd|Tmi|Ky)$/, '');
-  const [fromBefore = '', fromAfter = ''] = v.fromOnly.split('{price}');
+  const prices: VarauskortinHinta[] = [];
+  if (trip.fromCents !== null) {
+    const euro = euroText(trip.fromCents, locale);
+    prices.push(trip.per === null ? { arvo: v.fromOnly.replace('{price}', euro) } : { arvo: euro, alla: trip.per === 'group' ? t.group : t.adult });
+    if (trip.child) prices.push({ arvo: euroText(trip.child.cents, locale), alla: trip.child.ages ? t.childAges.replace('{ages}', trip.child.ages) : t.child });
+  }
   return (
-    <article className="or-kortti" data-own-trip={trip.id}>
-      <div className="or-kuva">{kuva && <img src={kuva} alt="" width={800} height={500} loading="lazy" decoding="async" onError={eiLataudu ? undefined : () => setEiLataudu(true)} />}</div>
-      <div className="or-levy">
-        <p className="or-merkki">{t.direct}</p>
-        <Otsikko lang={trip.textLang}>{trip.title}</Otsikko>
-        <p className="or-kuka"><span data-own-trip-company>{company}</span>{showPlace && `, ${trip.dest}`}</p>
-        {facts.length > 0 && (
-          <ul className="or-tiedot">
-            {facts.map((f) => <li key={f.icon}><svg viewBox="0 0 24 24" aria-hidden="true">{IKONIT[f.icon]}</svg>{f.name && <span className="sr-only">{f.name} </span>}{f.value}</li>)}
-          </ul>
-        )}
-        {trip.fromCents !== null && (
-          <div className="or-hinnat">
-            <p>
-              <b>{trip.per === null && fromBefore && <small>{fromBefore.trim()} </small>}{euroText(trip.fromCents, locale)}{trip.per === null && fromAfter.trim() && <small> {fromAfter.trim()}</small>}</b>
-              {trip.per !== null && <span>{trip.per === 'group' ? t.group : t.adult}</span>}
-            </p>
-            {trip.child && <p><b>{euroText(trip.child.cents, locale)}</b><span>{trip.child.ages ? t.childAges.replace('{ages}', trip.child.ages) : t.child}</span></p>}
-          </div>
-        )}
+    <Varauskortti
+      data-own-trip={trip.id}
+      kuva={kuva ? { src: kuva, onError: eiLataudu ? undefined : () => setEiLataudu(true) } : null}
+      merkki={t.direct} nimi={trip.title} nimenKieli={trip.textLang} otsikko={heading}
+      kuka={<><span data-own-trip-company>{company}</span>{showPlace && `, ${trip.dest}`}</>}
+      tiedot={facts} hinnat={prices}
+      nappi={
         <a
           href={tripHref(trip, lang, to, placement)}
           {...(trip.booking !== 'external' ? { target: '_blank', rel: 'noopener' } : {})}
           onClick={() => trackEvent('own_trip_open', { placement, category: trip.category, mode: trip.booking })}
           aria-label={`${v.pickDay}, ${trip.title}`}
-          className="or-nappi"
+          className="vk-nappi"
         >
           {v.pickDay}
         </a>
-      </div>
-    </article>
+      }
+    />
   );
 }
-
-const IKONIT = {
-  clock: <><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3.5 2" /></>,
-  age: <><circle cx="9" cy="7.5" r="3.2" /><path d="M3.5 20v-1.5a5.5 5.5 0 0 1 11 0V20" /><circle cx="17.5" cy="11.5" r="2.2" /><path d="M17.5 16.2a3.6 3.6 0 0 1 3.3 3.6V20" /></>,
-  season: <><rect x="4" y="5.5" width="16" height="14.5" rx="2.5" /><path d="M4 10.5h16M8.5 3v4M15.5 3v4" /></>,
-};
 
 /** The framed section: heading, one line and the cards. Nothing at all while there are none. */
 export function OwnTripSection({ trips, placement, showPlace, lead, heading: Otsikko = 'h2', phone, className = '', children }: {
@@ -97,7 +84,7 @@ export function OwnTripSection({ trips, placement, showPlace, lead, heading: Ots
       <p className="or-johdanto">{lead ?? t.lead}</p>
       <div className="or-kortit">
         {trips.map((trip, i) => (
-          <div key={trip.id} className={phone !== undefined && i >= phone ? 'max-md:hidden' : undefined}>
+          <div key={trip.id} className={phone !== undefined && i >= phone ? 'vk-solu max-md:hidden' : 'vk-solu'}>
             <OwnTripCard trip={trip} placement={placement} showPlace={showPlace} heading={Otsikko === 'h2' ? 'h3' : 'h4'} />
           </div>
         ))}

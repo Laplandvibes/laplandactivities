@@ -20,12 +20,6 @@
 .tn-kortit::-webkit-scrollbar { display: none; }
 .tn-kortit > * { flex: none; width: min(82%, 330px); scroll-snap-align: start; }
 .tn-kortit[data-maara="1"] > * { width: 100%; }
-.tn-kortit .rk-laji { background: #DB2777; box-shadow: 0 3px 10px -3px rgb(110 10 55 / .7); color: #fff; }
-.tn-kortit .rk-kuva { aspect-ratio: 16 / 9; }
-.tn-kortit .rk-nimi { margin: 0 0 auto; }
-.tn-kortit .rk-tiedot svg { display: none; }
-.tn-kortit .rk-tiedot b { font-size: 16.5px; }
-.tn-kortit .rk-tiedot small { font-size: 13.5px; }
 .tn-syy { font-size: 15px; line-height: 1.4; color: #0F172A; text-wrap: pretty; }
 .tn-syy b { font-weight: 720; }
 .tn-merkinta { margin-top: 4px !important; font-size: 13.5px; }

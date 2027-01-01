@@ -17,7 +17,7 @@ export default function LajiLaatat({ kauppa, t }: { kauppa: Kauppa; t: KauppaCop
           key={l} type="button" aria-pressed={v.kind === l}
           onClick={() => { aseta({ kind: v.kind === l ? null : l }); trackEvent('shop_kind', { kind: l }); }}
         >
-          <img src={LAJIKUVAT[l]} {...respImg(LAJIKUVAT[l], 'card')} sizes="200px" alt="" width={200} height={133} decoding="async" style={{ objectPosition: focalFor(LAJIKUVAT[l]) }} />
+          <img src={LAJIKUVAT[l]} {...respImg(LAJIKUVAT[l], 'card')} sizes="200px" alt="" width={200} height={133} loading="eager" style={{ objectPosition: focalFor(LAJIKUVAT[l]) }} />
           <PhotoCredit src={LAJIKUVAT[l]} />
           <span>{t.laji[l]}</span>
         </button>

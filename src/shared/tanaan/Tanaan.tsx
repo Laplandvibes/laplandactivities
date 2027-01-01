@@ -1,13 +1,13 @@
 import { useState, type ImgHTMLAttributes, type ReactNode } from 'react';
-import Retkikortti, { type RetkiTieto } from '../retkikortti/Retkikortti';
+import Varauskortti, { type VarauskortinTieto } from '../varauskortti/Varauskortti';
 import { TANAAN_PAIKAT, type TanaanPaikka, type TanaanVastaus } from './retket.ts';
 import { lahinPaikka, suomenPaiva, valitse, type Ehdotus, type Paikka } from './saannot.ts';
 import type { TanaanTekstit } from './tekstit.ts';
 import { euroa, isolla, kello, kesto, kilometrit, lampotila, maara } from './muotoilut.ts';
 import './tanaan.css';
 
-/** Mitä kortti näyttää retkestä: kutsujan omat kuva, nimi, järjestäjä ja varausnappi (luokka rk-nappi). */
-export interface TanaanKortti { nimi: string; kuka: string; kuva: ImgHTMLAttributes<HTMLImageElement>; kuvanPaalla?: ReactNode; nappi: ReactNode; /** Pieni merkintä kortin alaosaan, esimerkiksi Kumppanilinkki. */ merkinta?: string }
+/** Mitä kortti näyttää retkestä: kutsujan omat kuva, nimi, järjestäjä ja varausnappi (luokka vk-nappi). */
+export interface TanaanKortti { nimi: string; kuka: string; kuva: ImgHTMLAttributes<HTMLImageElement>; kuvanPaalla?: ReactNode; nappi: ReactNode; /** Hinnan viereen: kenen kautta varataan ja mainoksen merkintä. */ myyja?: ReactNode }
 
 function syyLause(e: Ehdotus, t: TanaanTekstit, locale: string): string {
   if (e.syy === 'edullisin') return t.halvin;
@@ -96,19 +96,18 @@ export default function Tanaan({ tieto, tila, nyt, t, locale, paikka: aloitus, k
             const k = kortti(e.retki.id, e.lahto.pv, e.hinta !== null);
             if (!k) return null;
             const syy = syyLause(e, t, locale);
-            const tiedot: RetkiTieto[] = [
-              { ikoni: 'kello', nimi: paiva(e), arvo: t.klo.replace('{x}', kello(e.lahto.klo, locale)) },
-              { ikoni: 'ika', nimi: e.lahto.paikkoja === null ? t.paikkoja : t.vapaana, arvo: e.lahto.paikkoja === null ? t.tilaa : maara(t.paikkaa, e.lahto.paikkoja, locale) },
+            const tiedot: VarauskortinTieto[] = [
+              { ikoni: 'kello', arvo: `${paiva(e)} ${t.klo.replace('{x}', kello(e.lahto.klo, locale))}` },
+              { ikoni: 'paikat', nimi: e.lahto.paikkoja === null ? t.paikkoja : t.vapaana, arvo: e.lahto.paikkoja === null ? t.tilaa : maara(t.paikkaa, e.lahto.paikkoja, locale) },
             ];
             return (
-              <li key={e.retki.id}>
-                <Retkikortti
+              <li key={e.retki.id} className="vk-solu">
+                <Varauskortti
                   data-tanaan-syy={e.syy}
-                  className="rk--koko lv-vaalea"
                   kuva={k.kuva} kuvanPaalla={k.kuvanPaalla}
-                  laji={t.syy[e.syy]} nimi={k.nimi} kuka={k.kuka} tiedot={tiedot}
-                  lisa={<>{syy && <p className="tn-syy"><b>{syy}</b></p>}<p className="tn-syy">{t.kestoJaMatka.replace('{x}', kesto(e.retki.kesto, locale)).replace('{matka}', matka(e))}</p>{(k.merkinta || e.hinta === null) && <p className="tn-merkinta">{[e.hinta === null && t.hintaVaraussivulla, k.merkinta].filter(Boolean).join(' ')}</p>}</>}
-                  hinta={e.hinta === null ? null : { arvo: euroa(e.hinta, locale), jalkeen: t.henkilo }}
+                  merkki={t.syy[e.syy]} nimi={k.nimi} kuka={k.kuka} tiedot={tiedot}
+                  lisa={<>{syy && <p className="tn-syy"><b>{syy}</b></p>}<p className="tn-syy">{t.kestoJaMatka.replace('{x}', kesto(e.retki.kesto, locale)).replace('{matka}', matka(e))}</p>{e.hinta === null && <p className="tn-merkinta">{t.hintaVaraussivulla}</p>}</>}
+                  hinnat={e.hinta === null ? [] : [{ arvo: euroa(e.hinta, locale), alla: t.henkilo.replace(/^\/\s*/, '') }]} myyja={k.myyja}
                   nappi={k.nappi}
                 />
               </li>

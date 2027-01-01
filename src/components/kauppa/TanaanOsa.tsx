@@ -17,6 +17,7 @@ import { valitse } from '../../shared/tanaan/saannot';
 import { useTanaan } from '../../shared/tanaan/useTanaan';
 import AffiliateCTA from '../AffiliateCTA';
 import PhotoCredit from '../PhotoCredit';
+import Myyja from './Myyja';
 import { sido } from '../osat/apu';
 
 const OSOITE = '/api/tanaan';
@@ -44,8 +45,8 @@ export default function TanaanOsa({ t, haettu }: { t: KauppaCopy; haettu: Valinn
       nimi: tavuta(sido(r.nimi), lang), kuka: r.kuka ? `${paikka}, ${r.kuka}` : paikka,
       kuva: { src: kuva, ...respImg(kuva, 'card'), sizes: '(min-width: 1024px) 440px, (min-width: 768px) 33vw, 330px', alt: '', style: { objectPosition: focalFor(kuva) } },
       kuvanPaalla: <PhotoCredit src={kuva} />,
-      nappi: <AffiliateCTA partner="activities" sid={`shop_today_t${id}`} destination={`-t${id}`} query={{ date_from: pv, date_to: pv }} className="rk-nappi" aria-label={t.varaaNimi.replace('{nimi}', r.nimi)}>{hinta ? t.varaa : t.katsoHinta}</AffiliateCTA>,
-      merkinta: t.kumppanilinkki,
+      nappi: <AffiliateCTA partner="activities" sid={`shop_today_t${id}`} destination={`-t${id}`} query={{ date_from: pv, date_to: pv }} className="vk-nappi" aria-label={t.varaaNimi.replace('{nimi}', r.nimi)}>{hinta ? t.valitsePaiva : t.katsoHinta}</AffiliateCTA>,
+      myyja: <Myyja t={t} />,
     };
   };
   return (

@@ -1,7 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import { Link, useSearchParams } from 'react-router-dom';
 import { OwnTripCard } from '../components/OwnTrips';
-import { listanSolu } from '../lib/taysiRivi';
 import { LIST_AD } from '../data/listAd';
 import { useHtmlLang, useLang, useLocalePath } from '../i18n/useLang';
 import { inPlace } from '../lib/finnishPlace';
@@ -104,7 +103,7 @@ export default function LocalToursPage() {
             <>
               <div className="vr-kortit">
                 {shown.map((trip, i) => (
-                  <div key={trip.id} className={listanSolu(i, shown.length)}>
+                  <div key={trip.id} className={`vk-solu ${shown.length % 2 === 1 && i === shown.length - 1 ? 'md:col-span-6' : 'md:col-span-3'}`}>
                     <OwnTripCard trip={trip} placement="local_tours" showPlace={!place} />
                   </div>
                 ))}

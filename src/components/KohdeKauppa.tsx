@@ -14,7 +14,7 @@ import { NAHTAVAA, TALVEN_YLAKUVA } from '../data/kohdeNahtavaa';
 import { currentSeasonBucket } from '../i18n/seasonWords';
 import { useHtmlLang, useLang, useLocalePath } from '../i18n/useLang';
 import { trackEvent } from '../lib/analytics';
-import { EI_VALINTOJA, JARJESTYKSET, jarjesta, kaudella, omatKortit, suodata, tuoteKortti, type Jarjestys, type Kauppakortti } from '../lib/kauppa';
+import { EI_VALINTOJA, JARJESTYKSET, jarjesta, kaudella, omatKortit, suodata, tuoteKortti, type Jarjestys } from '../lib/kauppa';
 import { tripsOfDestination } from '../lib/ownTrips';
 import { destinationMetaDescription } from '../lib/pageMeta';
 import { destinationTitle } from '../lib/pageTitles';
@@ -33,17 +33,16 @@ import PhotoCredit from './PhotoCredit';
 import SplitHero from './SplitHero';
 import Yhteistyossa from './Yhteistyossa';
 import { maaraTeksti } from './kauppa/apu';
-import KauppaKortti from './kauppa/KauppaKortti';
+import KauppaRuudukko from './kauppa/KauppaRuudukko';
 import { MuutRetket, OmatEnsin, TuoRetkesi } from './kauppa/MuutRetket';
-import { solu } from './kauppa/ruudukko';
 import { sidoLuvut } from './osat/apu';
 import { OsionOtsikko } from './osat/osat';
 import './kauppa/kauppa.css';
 import './kohdekauppa.css';
 
-/** Ensin näkyy kolme riviä tietokoneella ja neljä puhelimella. Nappi avaa loput samaan kohtaan. */
-const ENSIN = 12;
-const PUHELIMELLA = 8;
+/** Ensin näkyy neljä riviä tietokoneella ja viisi korttia puhelimella. Nappi avaa loput samaan kohtaan. */
+const ENSIN = 8;
+const PUHELIMELLA = 5;
 
 /**
  * Kohdesivu kaupan korteilla (Hero 1.1.2027, Vesan palaute Rovaniemestä: "todella epälooginen hero alaosio"). Osiot ja tavoitteet:
@@ -83,10 +82,6 @@ export default function KohdeKauppa({ slug }: { slug: string }) {
   const muulloin = jarjesta(muutKortit.filter((k) => !kaudella(k.kk, kuu)), jarj, laji);
   const lajit = KAUPPA_LAJIT.map((l) => ({ l, n: kortit.filter((k) => k.lajit.includes(l)).length })).filter((x) => x.n > 0);
   const nakyy = kaikki ? nytKaudella : nytKaudella.slice(0, ENSIN);
-  const kortti = (k: Kauppakortti, i: number, n: number, puhelin: number) => {
-    const { luokka, iso } = solu(i, n);
-    return <div key={k.avain} className={i >= puhelin ? `${luokka} max-sm:hidden` : luokka}><KauppaKortti retki={k.tuote!} t={t} sid={`dest_${slug}`} laji={laji} iso={iso} /></div>;
-  };
 
   const ylakuva = (currentSeasonBucket() === 'winter' && TALVEN_YLAKUVA[slug]) || imageForDestination(slug);
   const sivu = `https://laplandactivities.fi${to(`/destinations/${slug}`)}`.replace(/\/?$/, '/');
@@ -140,7 +135,7 @@ export default function KohdeKauppa({ slug }: { slug: string }) {
           <div className="kp-lajit" role="group" aria-label={t.lajit} style={{ '--n': lajit.length } as CSSProperties}>
             {lajit.map(({ l, n }) => (
               <button key={l} type="button" aria-pressed={laji === l} onClick={() => { setLaji(laji === l ? null : l); setKaikki(false); trackEvent('shop_kind', { kind: l, page: slug }); }}>
-                <img src={LAJIKUVAT[l]} {...respImg(LAJIKUVAT[l], 'card')} sizes="200px" alt="" width={200} height={133} decoding="async" style={{ objectPosition: focalFor(LAJIKUVAT[l]) }} />
+                <img src={LAJIKUVAT[l]} {...respImg(LAJIKUVAT[l], 'card')} sizes="200px" alt="" width={200} height={133} loading="eager" style={{ objectPosition: focalFor(LAJIKUVAT[l]) }} />
                 <PhotoCredit src={LAJIKUVAT[l]} />
                 <span>{t.laji[l]}</span>{' '}
                 <small>{n}</small>
@@ -150,7 +145,7 @@ export default function KohdeKauppa({ slug }: { slug: string }) {
 
           <p className="kp-pieni kp-peruste">{omat.length > 0 ? t.omatEnsin : t.muutJohdanto}</p>
           {omat.length > 0 && <OmatEnsin trips={omat} t={t} sid={`dest_${slug}`} paikka={false} />}
-          {omat.length > 0 ? <MuutRetket retket={nakyy.map((k) => k.tuote!)} t={t} sid={`dest_${slug}`} paikka={false} puhelin={kaikki ? undefined : PUHELIMELLA} /> : nytKaudella.length > 0 && <div className="kp-ruudukko">{nakyy.map((k, i) => kortti(k, i, nakyy.length, kaikki || nytKaudella.length <= PUHELIMELLA ? Infinity : PUHELIMELLA))}</div>}
+          {omat.length > 0 ? <MuutRetket retket={nakyy.map((k) => k.tuote!)} t={t} sid={`dest_${slug}`} paikka={false} puhelin={kaikki ? undefined : PUHELIMELLA} /> : nytKaudella.length > 0 && <KauppaRuudukko retket={nakyy.map((k) => k.tuote!)} t={t} sid={`dest_${slug}`} puhelin={kaikki || nytKaudella.length <= PUHELIMELLA ? undefined : PUHELIMELLA} />}
           {!kaikki && nytKaudella.length > PUHELIMELLA && (
             <p className={nytKaudella.length > ENSIN ? 'kp-lisaa' : 'kp-lisaa sm:hidden'}>
               <button type="button" className="lvy-nappi lvy-nappi--sini" onClick={() => setKaikki(true)}>{t.kohde.naytaKaikki.replace('{n}', String(nytKaudella.length))} <ChevronDown aria-hidden="true" /></button>
@@ -160,7 +155,7 @@ export default function KohdeKauppa({ slug }: { slug: string }) {
           {muulloin.length > 0 && omat.length === 0 && (
             <>
               <h3 className="kp-muut">{kuu >= 5 && kuu <= 10 ? t.kohde.talvella : t.kohde.kesalla}</h3>
-              <div className="kp-ruudukko">{muulloin.map((k, i) => kortti(k, i, muulloin.length, Infinity))}</div>
+              <KauppaRuudukko retket={muulloin.map((k) => k.tuote!)} t={t} sid={`dest_${slug}`} />
             </>
           )}
           {omat.length === 0 && muutKortit.length > 0 && <Yhteistyossa kumppanit={['getyourguide']} />}

@@ -3,7 +3,7 @@ import { useLocalePath } from '../../i18n/useLang';
 import { useKauppa } from '../../lib/useKauppa';
 import type { KauppaCopy } from '../../locales/kauppa';
 import { Nuoli, OsionOtsikko } from '../osat/osat';
-import KauppaKortti from './KauppaKortti';
+import KauppaRuudukko from './KauppaRuudukko';
 import { MuutRetket, OmatEnsin } from './MuutRetket';
 import './kauppa.css';
 
@@ -29,9 +29,7 @@ export default function KauppaPoiminta({ t, otsikko, sid, omatYlla = false }: {
             <MuutRetket retket={muut.slice(0, 4)} t={t} sid={sid} />
           </>
         ) : (
-          <div className="kp-ruudukko">
-            {muut.slice(0, 4).map((r) => <div key={r.id} className="col-span-6 xl:col-span-3"><KauppaKortti retki={r} t={t} sid={sid} /></div>)}
-          </div>
+          <KauppaRuudukko retket={muut.slice(0, 4)} t={t} sid={sid} />
         )}
       </div>
     </section>
