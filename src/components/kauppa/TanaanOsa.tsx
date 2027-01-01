@@ -3,9 +3,8 @@ import { Link } from 'react-router-dom';
 import { KAUPPA_RETKET } from '../../data/kauppa';
 import { KAUPPA_KUVAT, KUVA_RAJAUS } from '../../data/kauppaKuvat';
 import { TOINEN_KUVA } from '../../data/tanaanKuvat';
-import { useHtmlLang, useLang, useLocalePath } from '../../i18n/useLang';
+import { useHtmlLang, useLocalePath } from '../../i18n/useLang';
 import { rajattuKuva } from '../../lib/rajattuKuva';
-import { tavuta } from '../../lib/tavut';
 import type { KauppaCopy } from '../../locales/kauppa';
 import Tanaan, { type TanaanKortti } from '../../shared/tanaan/Tanaan';
 import { euroa, maara } from '../../shared/tanaan/muotoilut';
@@ -29,7 +28,6 @@ const paivanOtsikko = (v: { tanaan: number; huomenna: number }, t: KauppaCopy, l
  * suoraan ja ehdotetaan lähintä, ja liian kaukana osio jää pois.
  */
 export default function TanaanOsa({ t, haettu }: { t: KauppaCopy; haettu: Valinnat }) {
-  const lang = useLang();
   const locale = useHtmlLang();
   const to = useLocalePath();
   const { tieto, tila, nyt } = useTanaan(OSOITE);
@@ -43,7 +41,7 @@ export default function TanaanOsa({ t, haettu }: { t: KauppaCopy; haettu: Valinn
     const paikka = paikkaTeksti(r, t)!;
     const nimi = retkenNimi(r, t);
     return {
-      nimi: tavuta(sido(nimi), lang), kuka: r.kuka ? `${r.kuka}${t.pilkku}${paikka}` : paikka,
+      nimi: sido(nimi), kuka: r.kuka ? `${r.kuka}${t.pilkku}${paikka}` : paikka,
       kuva: rajattuKuva(kuva, TOINEN_KUVA[id] ? undefined : KUVA_RAJAUS[id], 440, '330px'),
       kuvanPaalla: <PhotoCredit src={kuva} />,
       nappi: <AffiliateCTA partner="activities" sid={`shop_today_t${id}`} destination={`-t${id}`} query={{ date_from: pv, date_to: pv }} className="vk-nappi" aria-label={t.varaaNimi.replace('{nimi}', nimi)}>{hinta ? t.varaa : t.katsoHinta}</AffiliateCTA>,

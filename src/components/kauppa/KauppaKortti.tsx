@@ -1,10 +1,9 @@
 import type { KauppaPaikka, KauppaRetki } from '../../data/kauppa';
 import { KAUPPA_KUVAT, KUVA_RAJAUS } from '../../data/kauppaKuvat';
 import { LISATIETO_IKONI, RETKI_LISATIETO } from '../../data/retkiTiedot';
-import { useHtmlLang, useLang } from '../../i18n/useLang';
+import { useHtmlLang } from '../../i18n/useLang';
 import { alinHinta, retkenHinta } from '../../lib/useKauppa';
 import { rajattuKuva } from '../../lib/rajattuKuva';
-import { tavuta } from '../../lib/tavut';
 import type { KauppaCopy } from '../../locales/kauppa';
 import { euroa } from '../../shared/tanaan/muotoilut';
 import Varauskortti, { type VarauskortinTieto } from '../../shared/varauskortti/Varauskortti';
@@ -26,7 +25,6 @@ export default function KauppaKortti({ retki, t, sid, kohde }: {
   /** Kohdesivun oma paikka, jota kortti ei toista. */
   kohde?: KauppaPaikka;
 }) {
-  const lang = useLang();
   const locale = useHtmlLang();
   const euro = (n: number) => euroa(n, locale);
   const hinta = alinHinta(retki);
@@ -48,7 +46,7 @@ export default function KauppaKortti({ retki, t, sid, kohde }: {
       data-kauppa={retki.id}
       kuva={rajattuKuva(kuva, KUVA_RAJAUS[retki.id], 330)}
       kuvanPaalla={<PhotoCredit src={kuva} />}
-      nimi={tavuta(sido(nimi), lang)}
+      nimi={sido(nimi)}
       kuka={[retki.kuka, paikka].filter(Boolean).join(t.pilkku) || undefined}
       tiedot={tiedot}
       lisa={kestot && (

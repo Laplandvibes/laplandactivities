@@ -117,7 +117,7 @@ a.rk-laji:hover { text-decoration: underline; text-underline-offset: 3px; }
   .rk--lyhyt .rk-laji { left: 7px; top: 7px; max-width: calc(100% - 14px); min-height: 26px; padding: 3px 9px; }
   .rk--lyhyt .rk-levy { padding: 11px 11px 8px; }
   .rk--lyhyt .rk-nimi, .rk--lyhyt .rk-nimi:has(.rk-teksti) { margin: 0; }
-  .rk--lyhyt h3 { font-size: 17px; line-height: 1.22; letter-spacing: -.018em; hyphens: auto; hyphenate-limit-chars: 12 4 4; }
+  .rk--lyhyt h3 { font-size: 17px; line-height: 1.22; letter-spacing: -.018em; }
   .rk--lyhyt .rk-kuka { margin-top: 2px !important; }
   .rk--lyhyt .rk-hinta { min-height: 0; padding: 8px; }
   .rk--lyhyt .rk-nappi { padding: 0 6px; font-size: 15px; }

@@ -9,6 +9,12 @@ import PhotoCredit from './PhotoCredit';
  * fur). The photo has a frame of its own, so its subject shows whole at every width, and no text or shade lies on it: text on the
  * left, photo on the right; below 1024 px the photo comes first. Model: OpenBot Shared/korjaukset-20261218/malli/elaimet.html.
  */
+/** Otsikkoa ei tavuteta, joten pitkä sana ("Noorderlichttochten") pienentää kirjainta, kunnes se mahtuu palstaan. Merkki on noin 0,49 em. */
+const pitkanSananKoko = (title: ReactNode) => {
+  const pisin = typeof title === 'string' ? Math.max(...title.split(/[\s-]+/).map((s) => s.length)) : 0;
+  return pisin > 13 ? { fontSize: `min(calc(100cqi / ${(pisin * 0.49).toFixed(2)}), 3.9rem)` } : undefined;
+};
+
 export default function SplitHero({ image, alt, video, title, above, matala = false, children }: {
   image: string;
   alt: string;
@@ -43,9 +49,9 @@ export default function SplitHero({ image, alt, video, title, above, matala = fa
           </div>
           <PhotoCredit src={image} />
         </div>
-        <div className="min-w-0 lg:order-1">
+        <div className="min-w-0 [container-type:inline-size] lg:order-1">
           {above}
-          <h1 className="font-heading lv-head text-[3.1rem] leading-[0.98] tracking-wide text-balance sm:text-6xl lg:text-[4.75rem]">{title}</h1>
+          <h1 className="font-heading lv-head text-[3.1rem] leading-[0.98] tracking-wide text-balance sm:text-6xl lg:text-[4.75rem]" style={pitkanSananKoko(title)}>{title}</h1>
           {children}
         </div>
       </div>

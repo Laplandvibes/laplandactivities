@@ -271,7 +271,7 @@ const fi: SectionCopy = {
     allCategoriesDesc: 'Yhdeksän aihetta',
     huskyReindeer: "Husky- ja porosafarit",
     huskyReindeerDesc: "Ajele reellä tai käy tilalla",
-    snowmobileTours: "Moottori­kelkka­safarit",
+    snowmobileTours: "Moottorikelkkasafarit",
     snowmobileToursDesc: "Opas ajaa edellä",
     summerAdventures: "Kesäretket",
     summerAdventuresDesc: "Vaellusta, melontaa ja kalastusta",

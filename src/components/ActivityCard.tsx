@@ -23,7 +23,6 @@ import './kauppa/muutretket.css';
 import { KORTIN_PAIKKA } from '../data/kortinPaikka';
 import { kortinTeksti } from '../lib/virkkeet';
 import { sido } from '../shared/ruutu';
-import { tavuta } from '../lib/tavut';
 
 /** Kuvaus kokonaisina virkkeinä. Pitkän tekstin loput aukeavat kortista, ja koko teksti on aina sivulla. */
 function Kuvaus({ teksti, lisaa, nimi }: { teksti: string; lisaa: string; nimi: string }) {
@@ -170,7 +169,7 @@ export default function ActivityCard({ activity: rawActivity, image, levea, lyhy
       kuva={omaKuva ? { src: img, ...respImg(img, levea ? 'half' : 'card'), alt: activity.title, height: 600 } : null}
       kuvanPaalla={omaKuva && <PhotoCredit src={img} />}
       laji={<Link to={to(`/categories/${activity.categorySlug}`)} className="rk-laji">{activity.category}</Link>}
-      nimi={lyhyt ? tavuta(activity.title, lang) : activity.title}
+      nimi={activity.title}
       kuka={paikanSivu ? <Link to={to(`/destinations/${paikanSivu}`)}>{paikanNimi}</Link> : paikanNimi}
       teksti={<Kuvaus teksti={activity.description} lisaa={COPY[lang].fishing.readMore} nimi={activity.title} />}
       // [LV-LUOTTAMUS] 5.12.2026: tarkistetulla kortilla ruutujen tilalla on faktapaneeli (järjestäjän omalta sivulta luetut

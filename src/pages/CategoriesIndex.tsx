@@ -1,6 +1,5 @@
 import { Helmet } from 'react-helmet-async';
 import { TAYSI_RUUDUKKO_SM, taysiRivi } from '../lib/taysiRivi';
-import { tavuta } from '../lib/tavut';
 import { categories } from '../data/categories';
 import { getActivitiesByCategory } from '../data/activities';
 import { imageForCategory } from '../data/images';
@@ -38,7 +37,7 @@ export default function CategoriesIndex() {
       <main className="pt-16 pb-12 bg-deep-night min-h-screen">
         <PageBreadcrumb />
         <section className="px-4 sm:px-6 xl:px-8 max-w-screen-2xl mx-auto pt-8">
-          <SivunOtsikko otsikko={tavuta(c.h1, lang)} johdanto={c.lead} />
+          <SivunOtsikko otsikko={c.h1} johdanto={c.lead} />
 
           <HakemistoKortti
             vaaka heti className="mb-6" koko="hero"

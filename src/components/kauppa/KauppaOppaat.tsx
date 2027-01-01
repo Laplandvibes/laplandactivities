@@ -4,7 +4,6 @@ import { focalFor, imageForCategory } from '../../data/images';
 import { useLang, useLocalePath } from '../../i18n/useLang';
 import { localizeCategory } from '../../locales/data';
 import { respImg } from '../../lib/respImg';
-import { tavuta } from '../../lib/tavut';
 import PhotoCredit from '../PhotoCredit';
 import { Nuoli, OsionOtsikko } from '../osat/osat';
 
@@ -24,7 +23,7 @@ export default function KauppaOppaat({ otsikko, johdanto }: { otsikko: string; j
                 <Link to={to(`/categories/${c.slug}`)}>
                   <img src={kuva} {...respImg(kuva, 'card')} sizes="160px" alt="" width={160} height={107} loading="lazy" decoding="async" style={{ objectPosition: focalFor(kuva) }} />
                   <PhotoCredit src={kuva} />
-                  <span>{tavuta(localizeCategory(c, lang).name, lang)}</span>
+                  <span>{localizeCategory(c, lang).name}</span>
                   <Nuoli />
                 </Link>
               </li>

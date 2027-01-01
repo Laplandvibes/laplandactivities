@@ -1,5 +1,4 @@
 import { respImg } from '../lib/respImg';
-import { tavuta } from '../lib/tavut';
 import { TAYSI_RUUDUKKO, taysiRivi } from '../lib/taysiRivi';
 import { Fragment, useState, type ReactNode } from 'react';
 import { Helmet } from 'react-helmet-async';
@@ -207,8 +206,8 @@ export default function Home() {
                       otsikon yläriville asti; häivytys vain yläpehmusteessa (pt-10 / sm:pt-12). */}
                   <div className="absolute inset-x-0 bottom-0 p-3 sm:p-6 pt-8 sm:pt-12 lv-scrim-kortti">
                     <h3 className={`font-heading text-snow tracking-wide group-hover:text-vibe-pink transition-colors ${
-                      isBig ? 'text-base leading-tight sm:text-2xl lg:text-4xl' : 'text-base leading-tight sm:text-2xl'
-                    }`}>{tavuta(cat.name, lang)}</h3>
+                      isBig ? 'text-base leading-tight sm:text-2xl lg:text-4xl' : 'text-base leading-tight max-sm:text-[clamp(13px,3.75vw,16px)] max-sm:tracking-[-.03em] sm:text-2xl'
+                    }`}>{cat.name}</h3>
                     {!kauppa && <p className="max-sm:hidden text-snow/80 text-[0.875rem] mt-1">{count} {c.activitiesLabel}</p>}
                   </div>
                 </Link>

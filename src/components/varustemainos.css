@@ -38,3 +38,5 @@
 .vm-lisaksi { display: grid; gap: 8px; margin: 16px 2px 0; padding: 0; list-style: none; font-size: 16.5px; line-height: 1.38; }
 .vm .vm-lisaksi li { position: relative; display: block; padding: 0 0 0 24px; border: 0; border-radius: 0; background: none; text-align: left; text-wrap: pretty; }
 .vm-lisaksi li::before { content: ""; position: absolute; left: 4px; top: .5em; width: 9px; height: 9px; border-radius: 50%; background: #DB2777; }
+/* "Merinofroteesukat" mahtuu puhelimella yhdelle riville ilman tavuviivaa. */
+@media (max-width: 429.98px) { .vm h3 { font-size: 16px; letter-spacing: -.025em; } }

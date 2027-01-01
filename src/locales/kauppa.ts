@@ -144,10 +144,10 @@ const loaders: Record<Exclude<Lang, 'fi'>, () => Promise<{ default: KauppaTeksti
   ko: () => import('./kauppa/ko'), fr: () => import('./kauppa/fr'), it: () => import('./kauppa/it'), nl: () => import('./kauppa/nl'), sv: () => import('./kauppa/sv'),
 };
 /**
- * Kielet, joilla kauppa on julki. Vesa 1.1.2027 "kauppa kyllä": ensin suomeksi, muut 11 kieltä perässä. Muilla kielillä sivut ovat
- * entiset. Kieli avataan lisäämällä se tähän ja reitin /tours riville `locales` (scripts/routes.json).
+ * Kielet, joilla kauppa on julki (Vesa 1.1.2027 "kauppa kyllä", Hero: kaikki 12 kerralla). Luettelosta poistettu kieli palaa entisiin
+ * sivuihin. Silloin reitille /tours tarvitaan luettelo `locales` (scripts/routes.json), jotta tyhjää sivua ei rakenneta.
  */
-export const KAUPAN_KIELET: readonly Lang[] = ['fi'];
+export const KAUPAN_KIELET: readonly Lang[] = ['fi', 'en', 'de', 'ja', 'es', 'pt-BR', 'zh-CN', 'ko', 'fr', 'it', 'nl', 'sv'];
 export const isKauppaLoaded = (lang: Lang): boolean => KAUPPA[lang] !== undefined || !KAUPAN_KIELET.includes(lang);
 export async function loadKauppa(lang: Lang): Promise<void> {
   if (lang === 'fi' || KAUPPA[lang] || !KAUPAN_KIELET.includes(lang)) return;

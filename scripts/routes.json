@@ -501,9 +501,6 @@
   },
   {
     "path": "/tours",
-    "locales": [
-      "fi"
-    ],
     "fallbackTitle": "Tours in Lapland. Compare husky, reindeer and aurora tours",
     "fallbackTitleByLang": {
       "fi": "Retket Lapissa. Vertaa husky-, poro- ja revontuliretkiä",

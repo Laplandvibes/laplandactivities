@@ -16,7 +16,6 @@ import { tripsOfCategory } from '../lib/ownTrips';
 import { categoryMetaDescription } from '../lib/pageMeta';
 import { categoryH1, categoryTitle } from '../lib/pageTitles';
 import { respImg } from '../lib/respImg';
-import { tavuta } from '../lib/tavut';
 import { alinHinta } from '../lib/useKauppa';
 import { useOwnTrips } from '../lib/useOwnTrips';
 import { CHOICES } from '../locales/categoryChoices';
@@ -108,7 +107,7 @@ export default function LajiKauppa({ slug }: { slug: string }) {
       </Helmet>
 
       <SplitHero
-        image={kuva} video={CATEGORY_VIDEO[slug]} alt={kategoria.name} title={tavuta(categoryH1(kategoria.name, lang, kategoria.slug), lang)}
+        image={kuva} video={CATEGORY_VIDEO[slug]} alt={kategoria.name} title={categoryH1(kategoria.name, lang, kategoria.slug)}
         above={<Link to={to('/categories')} className="lv-tap mb-3 inline-flex items-center gap-1 text-sm text-snow/70 transition-colors hover:text-snow"><ArrowLeft className="h-4 w-4 text-vibe-pink" /> {c.allCategoriesNav}</Link>}
       >
         <p className="mt-3 max-w-[34em] text-base leading-relaxed text-snow text-pretty sm:text-lg sm:leading-normal">{kategoria.description}</p>

@@ -33,7 +33,7 @@
 .ev-osio :is(a, button, summary, input):focus-visible { outline: 3px solid var(--ev-pinkki); outline-offset: 3px; }
 
 /* Sivuston yhteinen automaattitavutus katkaisi tasatut otsikot keskeltä (Skandina-vische Lebensruhe, 390 px). */
-.ev-osio :is(h2, h3) { hyphens: manual; overflow-wrap: anywhere; }
+.ev-osio :is(h2, h3) { overflow-wrap: break-word; }
 
 /* ── Osion otsikko: aina sama ── */
 .ev-ots { display: flex; flex-direction: column; align-items: center; gap: 18px; margin-bottom: 26px; text-align: center; }
