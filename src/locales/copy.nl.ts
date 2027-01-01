@@ -347,7 +347,7 @@ const nl: SectionCopy = {
   },
   relatedSites: {
     kicker: 'Onze andere sites',
-    h2: 'Plan de rest van uw arctische reis',
+    h2: 'Wat hebt u nog nodig voor uw reis?',
     lead: 'Op deze sites vindt u een verblijf en meer informatie.',
     links: [
       { pre: 'Als u met husky’s op pad wilt, lees dan de', anchor: "gids voor huskysafari's", post: '. Daarin worden huskyfarms en prijzen vergeleken.' },

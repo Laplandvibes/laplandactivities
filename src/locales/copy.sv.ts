@@ -146,7 +146,7 @@ const sv: SectionCopy = {
   },
   relatedSites: {
     kicker: 'Våra andra webbplatser',
-    h2: 'Planera resten av din arktiska resa',
+    h2: 'Vad behöver du mer till resan?',
     lead: 'På de här webbplatserna hittar du boende och mer information.',
     links: [
       { pre: 'Om du vill köra hundspann kan du läsa vår', anchor: "guide till hundspannssafari", post: '. Den jämför gårdar och priser.' },

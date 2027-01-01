@@ -347,7 +347,7 @@ const it: SectionCopy = {
   },
   relatedSites: {
     kicker: 'I nostri altri siti',
-    h2: 'Pianifichi il resto del Suo viaggio artico',
+    h2: 'Che altro serve per il viaggio?',
     lead: 'Su questi siti trova un alloggio e altre informazioni.',
     links: [
       { pre: 'Se vuole andare in slitta con gli husky, legga la', anchor: "guida ai safari con gli husky", post: '. Mette a confronto fattorie e prezzi.' },

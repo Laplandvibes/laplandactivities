@@ -40,12 +40,12 @@ import { RETKET } from '../locales/retket';
 // Sibling LaplandVibes ecosystem sites linked from the home page, index-aligned
 // to COPY[lang].relatedSites.links. These are OUR OWN sites — plain in-content
 // links with rel="noopener" (NOT affiliate rel attributes).
-/** Neljä ensimmäistä ovat kuvakortteja (Vesa 18.12.2026: "on jäänyt vähän mietintä kesken että mitä ja miksi"), kuvaton linkki on niiden alla. */
-const RELATED_SITES: { host: string; url: string; kuva?: string; /** Kun sivulla on retkikauppa, jonka kortissa sama kuva jo on. */ kaupanKuva?: string }[] = [
+/** Jokainen on kuvakortti (Vesa 18.12.2026: "on jäänyt vähän mietintä kesken että mitä ja miksi"), ja linkki vie lukijan kieliselle sivulle. */
+const RELATED_SITES: { host: string; url: string; kuva: string; /** Kun sivulla on retkikauppa, jonka kortissa sama kuva jo on. */ kaupanKuva?: string }[] = [
   { host: 'laplandhuskysafaris', url: 'https://laplandhuskysafaris.com', kuva: '/images/heroes/slider-01-husky-aurora.webp' },
   { host: 'laplandsnowmobile', url: 'https://laplandsnowmobile.com', kuva: '/images/activities/winter/snowmobile-ruka-lake.webp', kaupanKuva: '/images/activities/winter/snowmobile-river.webp' },
   { host: 'laplandskiresorts', url: 'https://laplandskiresorts.com', kuva: '/images/heroes/ski-resort-winter.webp' },
-  { host: 'laplandnature', url: 'https://laplandnature.com' },
+  { host: 'laplandnature', url: 'https://laplandnature.com', kuva: '/images/activities/northern-lights/aurora-enontekio-hetta.webp' },
   { host: 'laplandstays', url: 'https://laplandstays.com', kuva: '/images/hotels/winter-cabin.webp' },
 ];
 /** Oppaan avaava nappi: sama teksti kuin hubin etusivulla (laplandvibes locales home.json browseLabel). */
@@ -119,7 +119,7 @@ const PUHELIMELLA = 4;
 /** Poiminnoista näkyy kuusi ensimmäistä ja nappi, joka avaa loput kaikilla leveyskuvilla (Hero 20.12.2026, sääntö 53). */
 const POIMINTOJA = 6;
 /** Kuvat, jotka näkyvät jo muualla etusivulla (yläosa, talviosio, oppaat): aktiviteettikortti saa niistä eri kuvan. */
-const MUUALLA_SIVULLA = [...SLIDERIN_KUVAT, ...KAUSIKUVAT, ...KAUSIKAISTAN_KUVAT, ...RELATED_SITES.flatMap((s) => s.kuva ?? []), ...destinations.map((d) => imageForDestination(d.slug))];
+const MUUALLA_SIVULLA = [...SLIDERIN_KUVAT, ...KAUSIKUVAT, ...KAUSIKAISTAN_KUVAT, ...RELATED_SITES.map((s) => s.kuva), ...destinations.map((d) => imageForDestination(d.slug))];
 
 // Per-question links to the pages that back each FAQ answer (Vesa 2026-07-07:
 // FAQ answers must point to our own supporting content). Labels reuse the
@@ -390,18 +390,17 @@ export default function Home() {
       <section id="related-sites" className="ev-osio">
         <div className="ev-sisus">
           <OsionOtsikko otsikko={rs.h2} />
-          <ul className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4">
+          <ul className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-5">
             {rs.links.map((link, i) => {
               const site = RELATED_SITES[i];
-              if (!site?.kuva) return null;
               return (
-                <li key={site.host}>
+                <li key={site.host} className="max-lg:last:col-span-2">
                   <a
-                    href={site.url}
+                    href={`${site.url}${to('/').replace(/\/?$/, '/')}`}
                     target="_blank"
                     rel="noopener"
                     onClick={() => trackEvent('hub_click', { destination: site.host, placement: 'home_related_sites' })}
-                    className={`${LAATTA} flex-col`}
+                    className={`${LAATTA} flex-col ${i === rs.links.length - 1 ? 'max-lg:[&>div:first-child]:aspect-[5/2]' : ''}`}
                   >
                     <Kuvalaatta kuva={(kauppa && site.kaupanKuva) || site.kuva} alt="" nimi={isolla(link.anchor)}>
                       <span className="mt-auto pt-3"><span className="lvy-nappi lvy-nappi--sini w-full !min-h-[46px] !px-3 !py-2">{AVAA_OPAS[lang]}</span></span>
@@ -411,23 +410,6 @@ export default function Home() {
               );
             })}
           </ul>
-          {rs.links.map((link, i) => {
-            const site = RELATED_SITES[i];
-            if (!site || site.kuva) return null;
-            return (
-              <p key={site.host} className="mt-4 sm:mt-6">
-                <a
-                  href={site.url}
-                  target="_blank"
-                  rel="noopener"
-                  onClick={() => trackEvent('hub_click', { destination: site.host, placement: 'home_related_sites' })}
-                  className="inline-flex min-h-[48px] items-center gap-2 text-base font-semibold text-[#002F6C] underline decoration-[#9DB4D2] decoration-2 underline-offset-[6px] hover:decoration-[#002F6C]"
-                >
-                  {isolla(link.anchor)} <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </a>
-              </p>
-            );
-          })}
         </div>
       </section>
     ),
