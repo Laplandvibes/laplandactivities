@@ -55,7 +55,7 @@ export function MuutRetket({ retket, t, sid, kohde, otsikko, puhelin = Infinity 
     <section className="mr">
       <h3>{otsikko ?? t.muutOtsikko}</h3>
       {!otsikko && <p>{t.muutJohdanto}</p>}
-      <ol>{retket.map((r, i) => <Rivi key={r.id} retki={r} t={t} sid={sid} kohde={kohde} luokka={i >= puhelin ? 'max-sm:hidden' : undefined} />)}</ol>
+      <ol>{retket.map((r, i) => <Rivi key={r.id} retki={r} t={t} sid={sid} kohde={kohde} luokka={i >= puhelin ? 'mr-piilo' : undefined} />)}</ol>
     </section>
   );
 }

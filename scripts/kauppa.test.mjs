@@ -168,7 +168,7 @@ test('Mitä tänään -osan kuvat eivät ole etusivun korteissa', () => {
 
 // Hero 1.1.2027: osio näytti huomaamatta Rovaniemen lähdöt, kun haussa oli paikka, josta lähtöjä ei lueta.
 test('Mitä tänään seuraa haun paikkaa ja kuukautta, eikä väärän paikan lähtöjä näytetä sanomatta siitä', async () => {
-  const { tanaanNayta, kokoLappi } = await import('../src/lib/tanaanKauppa.ts');
+  const { tanaanNayta, kokoLappi, eiTietoa } = await import('../src/lib/tanaanKauppa.ts');
   const nyt = Date.parse('2027-01-01T14:00:00Z');
   assert.deepEqual(tanaanNayta('levi', null, nyt), { tila: 'paikka', paikka: 'levi' });
   assert.deepEqual(tanaanNayta('pyha-luosto', null, nyt), { tila: 'paikka', paikka: 'pyha' });
@@ -185,6 +185,11 @@ test('Mitä tänään seuraa haun paikkaa ja kuukautta, eikä väärän paikan l
   const k = kokoLappi(v, nyt);
   assert.equal(k.tanaan, 0);
   assert.equal(k.huomenna, 2);
+  // Kun tietoa ei saada tai se on vanhaa, osio on piilossa. Haun ajan se näkyy.
+  assert.equal(eiTietoa('haetaan', null, nyt), false);
+  assert.equal(eiTietoa('virhe', null, nyt), true);
+  assert.equal(eiTietoa('valmis', v, nyt), false);
+  assert.equal(eiTietoa('valmis', v, nyt + 30 * 60_000), true);
 });
 
 test('kortin toinen tieto koskee oikeaa retkeä ja mahtuu puhelimen kapeaan korttiin', async () => {

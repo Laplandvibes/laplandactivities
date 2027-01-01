@@ -34,6 +34,13 @@ export function tanaanNayta(haettu: KauppaPaikka | null, kuukausi: number | null
   return lahin.km <= EHDOTUS_KM ? { tila: 'lahin', paikka: lahin.k } : { tila: 'piilo' };
 }
 
+/**
+ * Lähtöjä ei saatu luettua, tai viimeksi luetut ovat vanhoja. Silloin osio ja yläosan rivi ovat piilossa (Hero 1.1.2027), eikä sivu
+ * väitä, ettei vapaita paikkoja ole.
+ */
+export const eiTietoa = (tila: 'haetaan' | 'valmis' | 'virhe', v: TanaanVastaus | null, nyt: number): boolean =>
+  tila !== 'haetaan' && !(v !== null && nyt - Date.parse(v.luettu) <= RAJAT.luettuMin * 60_000);
+
 /** Vapaat lähdöt tänään ja huomenna kaikista paikoista. Samat ehdot kuin korteilla (saannot.ts), mutta ilman etäisyyttä. */
 export function kokoLappi(v: TanaanVastaus | null, nyt: number): { tanaan: number; huomenna: number; halvin: number | null } {
   if (!v || !(nyt - Date.parse(v.luettu) <= RAJAT.luettuMin * 60_000)) return { tanaan: 0, huomenna: 0, halvin: null };

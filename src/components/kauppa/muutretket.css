@@ -13,6 +13,8 @@
 .mr li > i { grid-column: 2; font-size: 16px; font-style: normal; font-weight: 700; white-space: nowrap; }
 .mr li > a { grid-column: 3; display: inline-flex; align-items: center; min-height: 28px; font-size: 15px; font-weight: 700; color: #002F6C; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
 .mr li > a::after { content: ""; position: absolute; inset: 0; }
+/* Puhelimen loput rivit napin takana. Tailwindin max-sm:hidden hävisi yllä olevalle display: grid -riville. */
+@media (max-width: 639.98px) { .mr li.mr-piilo { display: none; } }
 .mr li:hover b { text-decoration: underline; text-decoration-color: #9DB4D2; text-underline-offset: 3px; }
 .mr li > a:focus-visible { outline: 3px solid #DB2777; outline-offset: 2px; }
 @media (min-width: 900px) {

@@ -52,7 +52,7 @@ export const TANAAN_FI: TanaanTekstit = {
   syy: { edullisin: 'Edullisin', saa: 'Sopii tähän säähän', lapset: 'Lasten kanssa', ensin: 'Lähtee ensin' },
   halvin: 'Halvin vapaa retki',
   kaikenikaisille: 'Sopii kaikenikäisille',
-  ikaraja: 'Ikäraja {n} vuotta',
+  ikaraja: 'Ikäraja {n} v',
   tyyni: 'Tyyntä ja {x}', eiTuulta: 'Ei kovaa tuulta, {x}', selkea: 'Selkeää ja {x}', pakkanen: 'Kova pakkanen, {x}', tuuli: 'Tuulta {n} m/s ja {x}', tuuliMetsa: 'Tuulta {n} m/s, reitti on metsän suojassa',
   sade: 'Lunta tai vettä luvassa, {x}', revontulet: 'Revontulien mahdollisuus {n} %',
   pakkasta: { yksi: '{n} aste pakkasta', monta: '{n} astetta pakkasta' }, lamminta: { yksi: '{n} aste lämmintä', monta: '{n} astetta lämmintä' }, nolla: 'nolla astetta',

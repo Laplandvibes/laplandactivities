@@ -10,7 +10,7 @@ import type { KauppaCopy } from '../../locales/kauppa';
 import Tanaan, { type TanaanKortti } from '../../shared/tanaan/Tanaan';
 import { euroa, maara } from '../../shared/tanaan/muotoilut';
 import { TANAAN_PAIKAT } from '../../shared/tanaan/retket';
-import { kokoLappi, tanaanNayta } from '../../lib/tanaanKauppa';
+import { eiTietoa, kokoLappi, tanaanNayta } from '../../lib/tanaanKauppa';
 import type { Valinnat } from '../../lib/kauppa';
 import { valitse } from '../../shared/tanaan/saannot';
 import { useTanaan } from '../../shared/tanaan/useTanaan';
@@ -33,7 +33,7 @@ export default function TanaanOsa({ t, haettu }: { t: KauppaCopy; haettu: Valinn
   const to = useLocalePath();
   const { tieto, tila, nyt } = useTanaan(OSOITE);
   const nayta = tanaanNayta(haettu.place, haettu.month, nyt);
-  if (nayta.tila === 'piilo') return null;
+  if (nayta.tila === 'piilo' || eiTietoa(tila, tieto, nyt)) return null;
   const tekstit = { ...t.tanaan, otsikko: paivanOtsikko(valitse(tieto, TANAAN_PAIKAT[nayta.paikka], nyt), t, tieto !== null) };
   const kortti = (id: string, pv: string, hinta: boolean): TanaanKortti | null => {
     const r = KAUPPA_RETKET.find((x) => x.id === id || x.kestot?.some((k) => k.id === id));
@@ -41,7 +41,7 @@ export default function TanaanOsa({ t, haettu }: { t: KauppaCopy; haettu: Valinn
     const kuva = KAUPPA_KUVAT[TOINEN_KUVA[id] ?? id];
     const paikka = r.missa ?? t.paikka[r.paikat[0]];
     return {
-      nimi: tavuta(sido(r.nimi), lang), kuka: r.kuka ? `${paikka}, ${r.kuka}` : paikka,
+      nimi: tavuta(sido(r.nimi), lang), kuka: r.kuka ? `${r.kuka}, ${paikka}` : paikka,
       kuva: rajattuKuva(kuva, TOINEN_KUVA[id] ? undefined : KUVA_RAJAUS[id], 440, '330px'),
       kuvanPaalla: <PhotoCredit src={kuva} />,
       nappi: <AffiliateCTA partner="activities" sid={`shop_today_t${id}`} destination={`-t${id}`} query={{ date_from: pv, date_to: pv }} className="vk-nappi" aria-label={t.varaaNimi.replace('{nimi}', r.nimi)}>{hinta ? t.varaa : t.katsoHinta}</AffiliateCTA>,
@@ -64,9 +64,9 @@ export default function TanaanOsa({ t, haettu }: { t: KauppaCopy; haettu: Valinn
 /** Rivi haun alla: montako vapaata lähtöä on tänään tai huomenna. Vie osaan samalla sivulla. */
 export function TanaanNosto({ t, haettu }: { t: KauppaCopy; haettu: Valinnat }) {
   const locale = useHtmlLang();
-  const { tieto, nyt } = useTanaan(OSOITE);
+  const { tieto, tila, nyt } = useTanaan(OSOITE);
   const nayta = tanaanNayta(haettu.place, haettu.month, nyt);
-  if (nayta.tila === 'piilo') return null;
+  if (nayta.tila === 'piilo' || eiTietoa(tila, tieto, nyt)) return null;
   const v = nayta.tila === 'kaikki' ? kokoLappi(tieto, nyt) : valitse(tieto, TANAAN_PAIKAT[nayta.paikka], nyt);
   const n = v.tanaan || v.huomenna;
   const teksti = n > 0 && v.halvin !== null

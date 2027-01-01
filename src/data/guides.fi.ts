@@ -96,9 +96,9 @@ const guides: Guides = {
       covers: 'Vertaa hintaa, kestoa ja vaatimuksia, ja valitse omasi.',
       kortit: {
         kelkka: { nimi: 'Moottorikelkka', lause: 'Ajat itse oppaan perässä metsään tai tunturiin.', lapset: 'Lapset 4–12 v oppaan reessä', vaaditaan: 'Ajaja 18 v, B-ajokortti', nappi: 'Katso {x}', retkia: { yksi: '{n} kelkkaretki', monta: '{n} kelkkaretkeä' } },
-        pilkki: { nimi: 'Pilkkiminen', lause: 'Opas kairaa avannon ja keittää kahvit nuotiolla.', lapset: 'Rovaniemellä 4 v alkaen', vaaditaan: 'Kalastuslupaa ei tarvita', nappi: 'Katso {x}', retkia: { yksi: '{n} pilkkiretki', monta: '{n} pilkkiretkeä' } },
-        murtaja: { nimi: 'Jäänmurtaja ja kellunta', lause: 'Pelastuspuvussa kellut jäiden keskellä kuivana.', lapset: 'Rovaniemellä 14 v alkaen', vaaditaan: 'Risteilyllä kelluja yli 140 cm', nappi: 'Katso {x}', retkia: { yksi: '{n} retki jäiden keskelle', monta: '{n} retkeä jäiden keskelle' } },
-        putous: { nimi: 'Korouoman jääputoukset', lause: 'Kävelet rotkoon, jonka seinillä putoukset ovat jäässä.', lapset: '8 v alkaen', vaaditaan: 'Kävelyä noin 5 km', nappi: 'Katso {x}', retkia: { yksi: '{n} retki jääputouksille', monta: '{n} retkeä jääputouksille' } },
+        pilkki: { nimi: 'Pilkkiminen', lause: 'Opas kairaa avannon ja keittää kahvit nuotiolla.', lapset: 'Rovaniemellä ikäraja 4 v', vaaditaan: 'Kalastuslupaa ei tarvita', nappi: 'Katso {x}', retkia: { yksi: '{n} pilkkiretki', monta: '{n} pilkkiretkeä' } },
+        murtaja: { nimi: 'Jäänmurtaja ja kellunta', lause: 'Pelastuspuvussa kellut jäiden keskellä kuivana.', lapset: 'Rovaniemellä ikäraja 14 v', vaaditaan: 'Risteilyllä kelluja yli 140 cm', nappi: 'Katso {x}', retkia: { yksi: '{n} retki jäiden keskelle', monta: '{n} retkeä jäiden keskelle' } },
+        putous: { nimi: 'Korouoman jääputoukset', lause: 'Kävelet rotkoon, jonka seinillä putoukset ovat jäässä.', lapset: 'Ikäraja 8 v', vaaditaan: 'Kävelyä noin 5 km', nappi: 'Katso {x}', retkia: { yksi: '{n} retki jääputouksille', monta: '{n} retkeä jääputouksille' } },
         karting: { nimi: 'Jääkarting', lause: 'Ajat nastarenkailla jäisellä radalla.', lapset: 'Levillä yli 145, Rovaniemellä 150 cm', vaaditaan: 'Ajokorttia ei tarvita', nappi: 'Katso {x}', retkia: { yksi: '{n} jääkarting', monta: '{n} jääkartingretkeä' } },
       },
       whenToGo: '',

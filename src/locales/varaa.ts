@@ -141,7 +141,7 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     payTo: "Maksat varatessa, myyjä on {company}",
     factDuration: "Kesto",
     factAge: "Ikäraja",
-    ageYears: "{n} vuotta",
+    ageYears: "{n} v",
     factPlace: "Lähtöpaikka",
     factGuide: "Opastus",
     shortTitle: "Retki lyhyesti",
