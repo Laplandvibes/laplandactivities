@@ -63,7 +63,7 @@ test('a trip shows on its place and on the page of its kind, and a place without
   assert.equal(tripsOfDestination(at('Levi'), 'levi').length, 1);
   assert.equal(tripsOfDestination(at('Luosto'), 'pyha-luosto').length, 1);
   assert.equal(tripsOfDestination(at('Kuusamo'), 'ruka').length, 1);
-  // Old Pine (Keminmaa) on Tornion, Haaparannan ja Kemin sivulla: Keminmaa on niiden välissä.
+  // Keminmaan yritys on Tornion, Haaparannan ja Kemin sivulla: Keminmaa on niiden välissä.
   assert.equal(tripsOfDestination(at('Keminmaa'), 'tornio').length, 1);
   for (const slug of ['levi', 'rovaniemi', 'inari', '']) assert.equal(tripsOfDestination(at('Kilpisjärvi'), slug).length, 0);
   assert.equal(tripsOfDestination(at('constructor'), 'levi').length, 0);
