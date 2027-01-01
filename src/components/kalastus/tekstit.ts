@@ -99,7 +99,7 @@ const fi: KalastusTekstit = {
     ],
   },
   kausi: {
-    otsikko: 'Milloin mitäkin saa kalastaa',
+    otsikko: 'Milloin mitäkin saa kalastaa?',
     johdanto: 'Valitse kuukausi, jolloin olet Lapissa.',
     kuukaudet: ['Tammikuu', 'Helmikuu', 'Maaliskuu', 'Huhtikuu', 'Toukokuu', 'Kesäkuu', 'Heinäkuu', 'Elokuu', 'Syyskuu', 'Lokakuu', 'Marraskuu', 'Joulukuu'],
     kuukaudessa: ['Tammikuussa', 'Helmikuussa', 'Maaliskuussa', 'Huhtikuussa', 'Toukokuussa', 'Kesäkuussa', 'Heinäkuussa', 'Elokuussa', 'Syyskuussa', 'Lokakuussa', 'Marraskuussa', 'Joulukuussa'],
