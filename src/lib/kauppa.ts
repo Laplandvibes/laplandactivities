@@ -166,7 +166,7 @@ export function hae(kortit: readonly Kauppakortti[], v: Valinnat): { osumat: Kau
 /** Portaalin paikat ja lajit samoiksi kuin kaupan valinnat. Paikka, jota kaupassa ei ole, löytyy ilman paikkavalintaa. */
 const OMA_PAIKKA: Record<string, KauppaPaikka> = {
   Rovaniemi: 'rovaniemi', Levi: 'levi', 'Ylläs': 'yllas', 'Saariselkä': 'saariselka', Inari: 'inari', Ivalo: 'inari', Ruka: 'ruka', Kuusamo: 'ruka',
-  Posio: 'posio', Tornio: 'tornio', Kemi: 'tornio', 'Pyhä': 'pyha-luosto', Luosto: 'pyha-luosto', 'Kilpisjärvi': 'kilpisjarvi',
+  Posio: 'posio', Tornio: 'tornio', Kemi: 'tornio', Keminmaa: 'tornio', Kolari: 'yllas', 'Kittilä': 'levi', 'Pyhä': 'pyha-luosto', Luosto: 'pyha-luosto', 'Kilpisjärvi': 'kilpisjarvi',
 };
 export function omaKortti(t: OwnTrip, sija: number): Kauppakortti {
   const laji: KauppaLaji = t.category === 'hiking' || t.category === 'paddling' || t.category === 'other' ? 'nature' : t.category;

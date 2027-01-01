@@ -20,7 +20,7 @@ export type TripCategory = (typeof TRIP_CATEGORIES)[number];
 /** The portal's places that have a page of their own here. A trip elsewhere (Kilpisjärvi, Muonio…) is on the trips page. */
 const PLACE_PAGE: Record<string, string> = {
   Rovaniemi: "rovaniemi", Levi: "levi", "Ylläs": "yllas", "Saariselkä": "saariselka", Inari: "inari", Ruka: "ruka", Kuusamo: "ruka",
-  Posio: "posio", Tornio: "tornio", "Pyhä": "pyha-luosto", Luosto: "pyha-luosto", "Kemijärvi": "kemijarvi",
+  Posio: "posio", Tornio: "tornio", Kemi: "tornio", Keminmaa: "tornio", Ivalo: "inari", Kolari: "yllas", "Kittilä": "levi", "Pyhä": "pyha-luosto", Luosto: "pyha-luosto", "Kemijärvi": "kemijarvi",
 };
 
 /** The site's category page of a trip's kind; a kind without one (`other`) is on the trips page only. */

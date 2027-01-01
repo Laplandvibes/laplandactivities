@@ -110,6 +110,9 @@ test('omat retket ovat aina ensin, järjestyksestä riippumatta', () => {
   assert.equal(hae([...kortit, oma()], v({ place: 'kilpisjarvi' })).osumat[0].avain, 'aaaaaaaa-1');
   assert.deepEqual(oma({ category: 'hiking', dest: 'Muonio' }).lajit, ['nature']);
   assert.deepEqual(oma({ dest: 'Muonio' }).paikat, []);
+  // Kohdesivu ja haku vievät saman yrityksen retken samaan paikkaan.
+  assert.deepEqual(oma({ dest: 'Keminmaa' }).paikat, ['tornio']);
+  assert.equal(hae([...kortit, oma({ dest: 'Keminmaa', category: 'husky' })], v({ place: 'tornio', kind: 'husky', sort: 'price' })).osumat[0].avain, 'aaaaaaaa-1');
 });
 
 test('tyhjää listaa ei näytetä, ja sivu tietää, mistä valinnasta luovuttiin', () => {
