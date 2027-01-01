@@ -37,7 +37,7 @@ const ptBR: SectionCopy = {
         },
         {
           title: "O salmão-rosa não é daqui",
-          body: "O salmão-rosa é um peixe do Pacífico. Ele foi levado para a Rússia na década de 1950 e agora sobe o Teno e o Näätämö nos anos ímpares. Na Finlândia, é uma espécie invasora nociva. Se pescar um salmão-rosa, não solte. Informe a captura.",
+          body: "O salmão-rosa é um peixe do Pacífico. Ele foi levado para a Rússia na década de 1950 e agora sobe o Teno e o Näätämö nos anos ímpares. Na Finlândia, é uma espécie exótica. Se pescar um salmão-rosa, não solte. Informe a captura.",
         },
         {
           title: "O caranguejo-real se espalhou até a Noruega",
@@ -121,7 +121,7 @@ const ptBR: SectionCopy = {
         { label: "Fechamento semanal", text: "Das 19h de domingo às 19h de segunda-feira." },
         { label: "16–25/8", text: "Use só mosca ou isca artificial e um anzol sem farpa. Solte na hora qualquer salmão com mais de 65 cm." },
         { label: "Truta", text: "Solte todas as trutas, vivas ou mortas." },
-        { label: "Tímalo", text: "No mínimo 30 cm no norte e 35 cm ao sul do paralelo 67. Pesca proibida de 1º de abril a 31 de maio." },
+        { label: "Tímalo", text: "No mínimo 35 cm em todo o rio. Pesca proibida de 1º de abril a 31 de maio." },
         { label: "De barco", text: "No máximo quatro varas. O bicheiro é proibido." },
         { label: "Declaração de captura", text: "Envie a declaração em até 14 dias. Inclua também os peixes que você soltou." },
         { label: "Licenças", text: "Você precisa da licença da área 2502 e de pagar a taxa nacional de pesca." },

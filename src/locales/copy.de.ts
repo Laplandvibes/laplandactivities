@@ -37,7 +37,7 @@ const de: SectionCopy = {
         },
         {
           title: 'Der Buckellachs gehört nicht hierher',
-          body: 'Der Buckellachs ist ein Fisch aus dem Pazifik. Er wurde in den 1950er-Jahren nach Russland gebracht. Heute steigt er in ungeraden Jahren in den Teno und den Näätämö auf. In Finnland ist er eine schädliche invasive Art. Wenn Sie einen Buckellachs fangen, setzen Sie ihn nicht zurück. Melden Sie den Fang.',
+          body: 'Der Buckellachs ist ein Fisch aus dem Pazifik. Er wurde in den 1950er-Jahren nach Russland gebracht. Heute steigt er in ungeraden Jahren in den Teno und den Näätämö auf. In Finnland ist er eine gebietsfremde Art. Wenn Sie einen Buckellachs fangen, setzen Sie ihn nicht zurück. Melden Sie den Fang.',
         },
         {
           title: 'Die Königskrabbe kam bis nach Norwegen',
@@ -121,7 +121,7 @@ const de: SectionCopy = {
         { label: "Wöchentliche Sperre", text: "Von Sonntag 19 Uhr bis Montag 19 Uhr." },
         { label: "16.–25.8.", text: "Verwenden Sie nur Fliege oder Kunstköder und einen Haken ohne Widerhaken. Setzen Sie Lachse über 65 cm sofort zurück." },
         { label: "Forelle", text: "Setzen Sie jede Forelle zurück, ob lebend oder tot." },
-        { label: "Äsche", text: "Im Norden mindestens 30 cm, südlich des 67. Breitengrads 35 cm. Geschützt vom 1. April bis 31. Mai." },
+        { label: "Äsche", text: "Am ganzen Fluss mindestens 35 cm. Geschützt vom 1. April bis 31. Mai." },
         { label: "Vom Boot", text: "Höchstens vier Ruten. Ein Gaff ist verboten." },
         { label: "Fangmeldung", text: "Melden Sie den Fang innerhalb von 14 Tagen. Geben Sie auch die Fische an, die Sie zurückgesetzt haben." },
         { label: "Genehmigungen", text: "Sie brauchen die Genehmigung für Gebiet 2502 und müssen die staatliche Fischereiabgabe zahlen." },

@@ -511,7 +511,7 @@ const en: SectionCopy = {
         },
         {
           title: 'Pink salmon does not belong here',
-          body: 'Pink salmon is a Pacific fish. It was brought to Russia in the 1950s and now swims up the Teno and Näätämö rivers in odd years. In Finland it is a harmful invasive species. If you catch one, do not release it. Report your catch.',
+          body: 'Pink salmon is a Pacific fish. It was brought to Russia in the 1950s and now swims up the Teno and Näätämö rivers in odd years. In Finland it is an alien species. If you catch one, do not release it. Report your catch.',
         },
         {
           title: 'King crab spread to Norway',
@@ -595,7 +595,7 @@ const en: SectionCopy = {
         { label: "Weekly closure", text: "From Sunday 19:00 to Monday 19:00." },
         { label: "16–25 Aug", text: "Use only a fly or a lure and a barbless hook. Release a salmon over 65 cm at once." },
         { label: "Trout", text: "Release every trout, alive or dead." },
-        { label: "Grayling", text: "At least 30 cm in the north and 35 cm south of 67°N. Protected 1 April–31 May." },
+        { label: "Grayling", text: "At least 35 cm on the whole river. Protected 1 April–31 May." },
         { label: "From a boat", text: "No more than four rods. You may not use a gaff." },
         { label: "Catch report", text: "Report within 14 days. Include the fish you released." },
         { label: "Permits", text: "You need the area 2502 permit and the national fee." },

@@ -37,7 +37,7 @@ const fi: SectionCopy = {
         },
         {
           title: 'Kyttyrälohi ei kuulu tänne',
-          body: 'Kyttyrälohi on Tyynenmeren kala. Se tuotiin Venäjälle 1950-luvulla ja nousee nyt Tenoon ja Näätämöön parittomina vuosina. Suomessa se on haitallinen vieraslaji. Jos saat kyttyrälohen, älä päästä sitä takaisin. Ilmoita saaliista.',
+          body: 'Kyttyrälohi on Tyynenmeren kala. Se tuotiin Venäjälle 1950-luvulla ja nousee nyt Tenoon ja Näätämöön parittomina vuosina. Suomessa se on vieraslaji. Jos saat kyttyrälohen, älä päästä sitä takaisin. Ilmoita saaliista.',
         },
         {
           title: 'Kuningasrapu levisi Norjaan',
@@ -121,7 +121,7 @@ const fi: SectionCopy = {
         { label: "Viikkorauha", text: "Sunnuntaista klo 19 maanantaihin klo 19." },
         { label: "16.–25.8.", text: "Käytä vain perhoa tai viehettä ja väkäsetöntä koukkua. Päästä yli 65 cm:n lohi heti." },
         { label: "Taimen", text: "Päästä jokainen taimen, elävä tai kuollut." },
-        { label: "Harjus", text: "Pohjoisessa vähintään 30 cm ja 67. leveyspiirin eteläpuolella 35 cm. Rauhoitettu 1.4.–31.5." },
+        { label: "Harjus", text: "Vähintään 35 cm koko joella. Rauhoitettu 1.4.–31.5." },
         { label: "Veneestä", text: "Enintään neljä vapaa. Kalahakaa ei saa käyttää." },
         { label: "Saalisilmoitus", text: "Tee ilmoitus 14 päivän kuluessa. Ilmoita myös kalat, jotka päästit." },
         { label: "Luvat", text: "Tarvitset alueen 2502 luvan ja kalastonhoitomaksun." },

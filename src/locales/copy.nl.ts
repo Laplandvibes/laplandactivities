@@ -37,7 +37,7 @@ const nl: SectionCopy = {
         },
         {
           title: "Roze zalm hoort hier niet thuis",
-          body: "De roze zalm is een vis uit de Stille Oceaan. Hij is in de jaren 1950 naar Rusland gebracht en zwemt nu in oneven jaren de Teno en de Näätämö op. In Finland is het een schadelijke invasieve soort. Vangt u een roze zalm, zet hem dan niet terug. Meld uw vangst.",
+          body: "De roze zalm is een vis uit de Stille Oceaan. Hij is in de jaren 1950 naar Rusland gebracht en zwemt nu in oneven jaren de Teno en de Näätämö op. In Finland is het een uitheemse soort. Vangt u een roze zalm, zet hem dan niet terug. Meld uw vangst.",
         },
         {
           title: "Koningskrab verspreidde zich naar Noorwegen",
@@ -121,7 +121,7 @@ const nl: SectionCopy = {
         { label: "Wekelijkse sluiting", text: "Van zondag 19.00 uur tot maandag 19.00 uur." },
         { label: "16–25 aug", text: "Gebruik alleen een vlieg of kunstaas en een haak zonder weerhaak. Zet een zalm van meer dan 65 cm meteen terug." },
         { label: "Forel", text: "Zet elke forel terug, levend of dood." },
-        { label: "Vlagzalm", text: "In het noorden minstens 30 cm en ten zuiden van de 67e breedtegraad 35 cm. Beschermd van 1 april tot en met 31 mei." },
+        { label: "Vlagzalm", text: "Op de hele rivier minstens 35 cm. Beschermd van 1 april tot en met 31 mei." },
         { label: "Vanuit een boot", text: "Hoogstens vier hengels. Een landingshaak is verboden." },
         { label: "Vangstmelding", text: "Doe de melding binnen 14 dagen. Meld ook de vissen die u hebt teruggezet." },
         { label: "Vergunningen", text: "U hebt de vergunning voor gebied 2502 nodig en moet de nationale visheffing betalen." },

@@ -37,7 +37,7 @@ const fr: SectionCopy = {
         },
         {
           title: 'Le saumon rose n’a pas sa place ici',
-          body: 'Le saumon rose est un poisson du Pacifique. Il a été introduit en Russie dans les années 1950 et remonte maintenant le Teno et le Näätämö les années impaires. En Finlande, c’est une espèce exotique nuisible. Si vous prenez un saumon rose, ne le relâchez pas. Déclarez votre prise.',
+          body: 'Le saumon rose est un poisson du Pacifique. Il a été introduit en Russie dans les années 1950 et remonte maintenant le Teno et le Näätämö les années impaires. En Finlande, c’est une espèce exotique. Si vous prenez un saumon rose, ne le relâchez pas. Déclarez votre prise.',
         },
         {
           title: 'Le crabe royal a gagné la Norvège',
@@ -121,7 +121,7 @@ const fr: SectionCopy = {
         { label: "Fermeture hebdomadaire", text: "Du dimanche 19 h au lundi 19 h." },
         { label: "16–25 août", text: "Utilisez uniquement une mouche ou un leurre et un hameçon sans ardillon. Relâchez aussitôt tout saumon de plus de 65 cm." },
         { label: "Truite", text: "Relâchez toutes les truites, vivantes ou mortes." },
-        { label: "Ombre", text: "Au moins 30 cm au nord et 35 cm au sud du 67e parallèle. Pêche interdite du 1er avril au 31 mai." },
+        { label: "Ombre", text: "Au moins 35 cm sur tout le fleuve. Pêche interdite du 1er avril au 31 mai." },
         { label: "Depuis un bateau", text: "Quatre cannes au maximum. La gaffe est interdite." },
         { label: "Déclaration de capture", text: "Faites la déclaration dans les 14 jours. Indiquez aussi les poissons que vous avez relâchés." },
         { label: "Permis", text: "Il vous faut le permis de la zone 2502 et la redevance nationale de pêche." },

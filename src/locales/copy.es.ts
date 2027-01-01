@@ -37,7 +37,7 @@ const es: SectionCopy = {
         },
         {
           title: 'El salmón rosado no es de aquí',
-          body: 'El salmón rosado es un pez del Pacífico. Se llevó a Rusia en la década de 1950 y ahora remonta el Teno y el Näätämö en los años impares. En Finlandia es una especie invasora dañina. Si pesca un salmón rosado, no lo suelte. Comunique la captura.',
+          body: 'El salmón rosado es un pez del Pacífico. Se llevó a Rusia en la década de 1950 y ahora remonta el Teno y el Näätämö en los años impares. En Finlandia es una especie exótica. Si pesca un salmón rosado, no lo suelte. Comunique la captura.',
         },
         {
           title: 'El cangrejo real se extendió a Noruega',
@@ -121,7 +121,7 @@ const es: SectionCopy = {
         { label: "Cierre semanal", text: "Del domingo a las 19:00 al lunes a las 19:00." },
         { label: "16–25 ago", text: "Use solo mosca o señuelo y un anzuelo sin arponcillo. Suelte de inmediato los salmones de más de 65 cm." },
         { label: "Trucha", text: "Suelte todas las truchas, vivas o muertas." },
-        { label: "Tímalo", text: "Al menos 30 cm en el norte y 35 cm al sur del paralelo 67. Vedado del 1 de abril al 31 de mayo." },
+        { label: "Tímalo", text: "Al menos 35 cm en todo el río. Vedado del 1 de abril al 31 de mayo." },
         { label: "Desde una embarcación", text: "Cuatro cañas como máximo. El bichero está prohibido." },
         { label: "Parte de capturas", text: "Presente el parte en un plazo de 14 días. Incluya también los peces que haya soltado." },
         { label: "Permisos", text: "Necesita el permiso de la zona 2502 y pagar la tasa nacional de pesca." },
