@@ -430,3 +430,20 @@ test('sama hinta aikuisille ja lapsille sanotaan vain, kun rivi on yhdelle, ikä
   assert.equal(samePriceForAll(kids[0].label, kids), false);
   assert.equal(samePriceForAll('Osallistuja', [{ label: 'Osallistuja' }]), false);
 });
+
+test('a trip of the portal\'s own calendar: framed in this site\'s address, and only the portal\'s own messages are read', () => {
+  const { parsePortalBooking, portalFrameUrl, portalHeight, portalMessage } = lib;
+  const raw = { product: { id: ID, booking: 'request', title: 'Huskysafari', lang: 'fi' }, texts: { de: { title: 'Huskysafari auf Deutsch' } } };
+  assert.deepEqual(parsePortalBooking(raw, 'de'), { id: ID, title: 'Huskysafari auf Deutsch', mode: 'request' });
+  assert.equal(parsePortalBooking(raw, 'fi').title, 'Huskysafari');
+  for (const booking of ['off', 'external', undefined]) assert.equal(parsePortalBooking({ product: { ...raw.product, booking } }, 'fi'), null);
+  assert.equal(portalFrameUrl(ID, entryOf('?src=hub&site=laplandactivities.fi&sid=act_home'), 'pt-BR'), `${PORTAL_ORIGIN}/varaa/${ID}?lang=pt&src=hub&site=laplandactivities.fi&sid=act_home`);
+  assert.equal(portalFrameUrl(ID, entryOf(''), 'zh-CN'), `${PORTAL_ORIGIN}/varaa/${ID}?lang=zh&src=hub&site=laplandactivities.fi`);
+  assert.deepEqual(portalMessage(PORTAL_ORIGIN, { type: 'lv-varaus:height', height: 1234.2 }), { type: 'height', height: 1234.2 });
+  assert.deepEqual(portalMessage(PORTAL_ORIGIN, { type: 'lv-varaus:done', status: '<b>' }), { type: 'done', status: 'unknown' });
+  for (const [o, d] of [['https://evil.test', { type: 'lv-varaus:close' }], [PORTAL_ORIGIN, 'lv-varaus:close'], [PORTAL_ORIGIN, { type: 'lv-varaus:height', height: -1 }]]) assert.equal(portalMessage(o, d), null);
+  assert.deepEqual([portalHeight(10), portalHeight(1234.2), portalHeight(1e9)], [480, 1235, 12000]);
+  const csp = readFileSync(new URL('../public/_headers', import.meta.url), 'utf8').match(/frame-src [^;]*widgets\.bokun[^;]*/g);
+  assert.equal(csp.length, 2);
+  for (const c of csp) assert.ok(c.includes(PORTAL_ORIGIN));
+});

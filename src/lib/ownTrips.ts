@@ -119,12 +119,11 @@ export const tripsOfDestination = (trips: readonly OwnTrip[], slug: string): Own
 export const tripsOfCategory = (trips: readonly OwnTrip[], slug: string): OwnTrip[] => trips.filter((t) => CATEGORY_PAGE[t.category] === slug);
 
 /**
- * Where a card's button goes. A trip sold in the company's own system opens this site's booking page (a full page load: that page has
- * a security policy of its own); any other opens the portal's booking window. `src` is `hub`, the portal's word for a LaplandVibes
- * site, and `site` says which one, so the company's report tells where the booking came from.
+ * Where a card's button goes: this site's booking page, for every trip (Hero 1.1.2027, choice A). The page frames the company's own
+ * booking system or the portal's calendar. A full page load, because that page has a security policy of its own. `src` is `hub`, the
+ * portal's word for a LaplandVibes site, and `site` says which one, so the company's report tells where the booking came from.
  */
-export function tripHref(t: Pick<OwnTrip, "id" | "booking">, siteLang: string, localePath: (p: string) => string, placement: string): string {
+export function tripHref(t: Pick<OwnTrip, "id">, localePath: (p: string) => string, placement: string): string {
   const query = `src=hub&site=laplandactivities.fi&sid=${encodeURIComponent(`act_${placement}`.toLowerCase().replace(/[^a-z0-9_]/g, "_").slice(0, 60))}`;
-  if (t.booking === "external") return `${localePath(`/varaa/${t.id}`)}?${query}`;
-  return `${PORTAL_ORIGIN}/varaa/${encodeURIComponent(t.id)}?lang=${PORTAL_LANG[siteLang] ?? "en"}&${query}`;
+  return `${localePath(`/varaa/${encodeURIComponent(t.id)}`)}?${query}`;
 }

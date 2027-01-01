@@ -58,8 +58,7 @@ export function OwnTripCard({ trip, placement, showPlace = true, heading = 'h3' 
       tiedot={facts} hinnat={prices}
       nappi={
         <a
-          href={tripHref(trip, lang, to, placement)}
-          {...(trip.booking !== 'external' ? { target: '_blank', rel: 'noopener' } : {})}
+          href={tripHref(trip, to, placement)}
           onClick={() => trackEvent('own_trip_open', { placement, category: trip.category, mode: trip.booking })}
           aria-label={`${v.pickDay}, ${trip.title}`}
           className="vk-nappi"

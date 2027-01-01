@@ -86,10 +86,10 @@ test('what can be done now comes first; a season may run over the new year', () 
   assert.deepEqual(inOrder([a, b], 7).map((x) => x.id), ['kesä', 'talvi']);
 });
 
-test('the button: this site\'s booking page in the reader language, or the portal\'s window; the report says which site and page', () => {
+test('the button: this site\'s booking page in the reader language for every trip; the report says which site and page', () => {
   const fi = (p) => `/fi${p}`;
-  assert.equal(tripHref({ id: ID, booking: 'external' }, 'fi', fi, 'dest_pyha-luosto'), `/fi/varaa/${ID}?src=hub&site=laplandactivities.fi&sid=act_dest_pyha_luosto`);
-  assert.equal(tripHref({ id: ID, booking: 'request' }, 'pt-BR', fi, 'home'), `${P}/varaa/${ID}?lang=pt&src=hub&site=laplandactivities.fi&sid=act_home`);
+  assert.equal(tripHref({ id: ID }, fi, 'dest_pyha-luosto'), `/fi/varaa/${ID}?src=hub&site=laplandactivities.fi&sid=act_dest_pyha_luosto`);
+  assert.equal(tripHref({ id: ID }, (p) => `/br${p}`, 'home'), `/br/varaa/${ID}?src=hub&site=laplandactivities.fi&sid=act_home`);
 });
 
 test('the texts: twelve languages, every key filled, the placeholders kept, every kind named', async () => {
