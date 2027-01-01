@@ -91,9 +91,16 @@ const FISHING_IMG = {
 // osioilla, joihin ne vievät (pilkki, ensimmäinen jokikortti, kuningasrapu), joten sama kuva näkyi
 // sivulla kahdesti. Laatoilla on nyt omat kuvat, joita ei käytetä muualla tällä sivulla.
 const CHOOSER_IMG = {
-  ice: '/images/activities/fishing/pilkkija-auringossa.webp',
-  rivers: '/images/activities/fishing/perhokalastaja-kayla.webp',
+  ice: '/images/activities/fishing/fishing-ice.webp',
+  rivers: '/images/activities/fishing/kukkolankoski.webp',
   norway: '/images/activities/fishing/fishing-kingcrab-2.webp',
+};
+// Uusi ulkoasu: valoisat kuvat, joissa ihminen kalastaa. Pilkkijät Rovaniemeltä, perhokalastaja
+// Kuusamosta ja kuningasrapu Kirkkoniemestä. Muut kielet pitävät vanhat kuvat, kunnes ulkoasu vaihtuu.
+const CHOOSER_IMG_UUSI = {
+  ice: '/images/activities/fishing/pilkkijat-rovaniemi.webp',
+  rivers: '/images/activities/fishing/perhokalastaja-kayla.webp',
+  norway: '/images/activities/fishing/kuningasrapu-kirkkoniemi.webp',
 };
 
 
@@ -290,12 +297,12 @@ export default function FishingPage() {
           <p className={`${EYEBROW} mb-3 text-center lg:text-left`}>{c.chooser.kicker}</p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             {([
-              { href: '#ice', img: CHOOSER_IMG.ice, title: c.chooser.ice, sub: c.chooser.iceSub },
-              { href: '#rivers', img: CHOOSER_IMG.rivers, title: c.chooser.rivers, sub: c.chooser.riversSub },
-              { href: '#norway', img: CHOOSER_IMG.norway, title: c.chooser.norway, sub: c.chooser.norwaySub },
+              { href: '#ice', img: (uusi ? CHOOSER_IMG_UUSI : CHOOSER_IMG).ice, title: c.chooser.ice, sub: c.chooser.iceSub },
+              { href: '#rivers', img: (uusi ? CHOOSER_IMG_UUSI : CHOOSER_IMG).rivers, title: c.chooser.rivers, sub: c.chooser.riversSub },
+              { href: '#norway', img: (uusi ? CHOOSER_IMG_UUSI : CHOOSER_IMG).norway, title: c.chooser.norway, sub: c.chooser.norwaySub },
             ] as const).map((t) => (
               <a key={t.href} href={t.href} className="group rounded-2xl overflow-hidden bg-white border border-[#9DB4D2] shadow-[0_24px_48px_-26px_rgba(15,23,42,0.5)] hover:border-vibe-pink/50 transition-colors flex flex-col">
-                <div className="relative h-28 sm:h-40 overflow-hidden">
+                <div className={uusi ? 'relative aspect-video md:aspect-[3/2] overflow-hidden' : 'relative h-28 sm:h-40 overflow-hidden'}>
                   <img src={t.img} {...respImg(t.img, 'card')} alt="" aria-hidden="true" loading="lazy" decoding="async" width="1600" height="900" className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" style={{ objectPosition: focalFor(t.img) }} />
                   <PhotoCredit src={t.img} />
                 </div>

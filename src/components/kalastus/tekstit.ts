@@ -67,7 +67,7 @@ const fi: KalastusTekstit = {
     otsikko: 'Ensin maksu ja lupa, sitten vapa veteen',
     maksu: {
       nimi: 'Kalastonhoitomaksu',
-      kenelle: 'Tarvitset tämän, jos kalastat vieheellä, olet täyttänyt 18 vuotta ja synnyit vuonna 1959 tai myöhemmin.',
+      kenelle: 'Tarvitset tämän, jos kalastat vieheellä, olet täyttänyt 18 vuotta ja syntynyt vuonna 1959 tai myöhemmin.',
       hinnat: [['6 €', 'vuorokausi'], ['16 €', 'viikko'], ['47 €', 'vuosi']],
       nappi: 'Osta kalastonhoitomaksu', hinta: 'alkaen 6 €',
     },
