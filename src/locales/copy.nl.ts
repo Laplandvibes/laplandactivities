@@ -309,7 +309,7 @@ const nl: SectionCopy = {
     browseTours: 'Bekijk tours',
     stayNearby: 'Overnachten in de buurt', stayNearbyDesc: "Glazen iglo’s, hutten en hotels.",
     compareHotels: "Accommodaties vergelijken",
-    rentCar: 'Auto huren', rentCarDesc: 'Vanaf de luchthavens van Rovaniemi, Kittilä, Ivalo en Kemi. Winterbanden zijn bij de prijs inbegrepen.',
+    rentCar: 'Auto huren', rentCarDesc: 'Vanaf de luchthavens van Rovaniemi, Kittilä, Ivalo en Kemi.',
     findBestPrice: 'Prijzen vergelijken',
     disclaimer: "Deze pagina bevat advertentielinks.",
   },

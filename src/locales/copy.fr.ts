@@ -309,7 +309,7 @@ const fr: SectionCopy = {
     browseTours: 'Voir les excursions',
     stayNearby: 'Hébergement à proximité', stayNearbyDesc: "Igloos de verre, chalets et hôtels.",
     compareHotels: "Comparer les hébergements",
-    rentCar: 'Louer une voiture', rentCarDesc: 'Depuis les aéroports de Rovaniemi, Kittilä, Ivalo et Kemi. Les pneus d’hiver sont compris dans le prix.',
+    rentCar: 'Louer une voiture', rentCarDesc: 'Depuis les aéroports de Rovaniemi, Kittilä, Ivalo et Kemi.',
     findBestPrice: 'Comparer les prix',
     disclaimer: "Cette page contient des liens publicitaires.",
   },
