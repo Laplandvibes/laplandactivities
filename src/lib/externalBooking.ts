@@ -191,6 +191,17 @@ export const pricesOf = (v: unknown): { label: string; cents: number; who?: stri
     return label && typeof r?.cents === "number" && Number.isInteger(r.cents) && r.cents >= 0 ? [{ label, cents: r.cents, ...(who ? { who } : {}) }] : [];
   }).slice(0, 8);
 
+/** A child's price and the ages it covers ("4–11") as the company's own label says them; null when the label has no ages. */
+export interface ChildPrice { cents: number; ages: string | null }
+/** The card's second price: the company's row for a child, else its first young person's row. An infant's and a free row are not shown. */
+export function childPrice(rows: readonly { label: string; cents: number; who?: string }[]): ChildPrice | null {
+  const young = rows.filter((r) => forYoung(r) && r.who !== "infant" && r.cents > 0 && travellersOf(r.label) === 1);
+  const row = young.find((r) => r.who === "child") ?? young[0];
+  if (!row) return null;
+  const ages = /(\d{1,2})\s*\p{Pd}\s*(\d{1,2})/u.exec(row.label);
+  return { cents: row.cents, ages: ages ? `${ages[1]}–${ages[2]}` : null };
+}
+
 /** "Opastus, varustus (haalari, kintaat) ja kuvat." → its items: a comma inside brackets does not cut, nor does the end stop stay. */
 export function includedItems(value: string | null): string[] {
   if (!value) return [];

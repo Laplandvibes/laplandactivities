@@ -72,7 +72,7 @@ export default function DestinationsIndex() {
       </main>
 
       {kauppa
-        ? <KauppaPoiminta t={kauppa} otsikko={c.gygTitle} sid="shop_destinations" />
+        ? <KauppaPoiminta t={kauppa} otsikko={c.gygTitle} sid="shop_destinations" omatYlla />
         : <GetYourGuideWidget locationId="2652" cmpTag="laplandactivities-destinations-auto" title={c.gygTitle} />}
       <BookingCTA sidTag="destinations_index" />
     </>

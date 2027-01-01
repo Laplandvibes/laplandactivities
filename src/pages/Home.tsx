@@ -18,6 +18,7 @@ import { RETKET_KUMPPANILLA } from '../i18n/yhteistyossa';
 import { KAUSIKAISTAN_KUVAT } from '../data/kausikuvat';
 import HomeAdSlots, { MainPartnerBanner } from '../shared/HomeAdSlots';
 import { AD_SLOTS } from '../data/adSlots';
+import { mainoksena } from '../components/mainospaikka';
 import type { KauppaLaji } from '../data/kauppa';
 import { categories } from '../data/categories';
 import { destinations } from '../data/destinations';
@@ -360,7 +361,7 @@ export default function Home() {
         </div>
       </section>
     ),
-    kumppani: <HomeAdSlots config={AD_SLOTS} locale={lang} surface="light" wide className="ev-osio ak-mainos" />,
+    kumppani: <HomeAdSlots config={{ ...AD_SLOTS, cards: AD_SLOTS.cards?.map((p) => mainoksena(p, lang)) as typeof AD_SLOTS.cards }} locale={lang} surface="light" wide className="ev-osio ak-mainos" />,
     appi: (
       <section className="ev-osio ev-sovellus">
         <div className="ev-sisus"><AppPromoHero /></div>

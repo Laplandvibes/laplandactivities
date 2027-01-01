@@ -19,6 +19,8 @@ export interface KauppaCopy {
   /** Tuloksen otsikko: laji sanana, kuukausi lauseessa ({kk}) sekä kesto ja hinta rajana ({x}). */
   lajinRetkia: Record<KauppaLaji, { yksi: string; monta: string }>; kuussa: string; kestoRajana: string; hintaRajana: string;
   tyhjenna: string; lajit: string;
+  /** Valintapaneelit (shared/valitsin): otsikot kysymyksinä, sulkeminen ja nappi, jossa {x} on tulos. */
+  kysy: { mita: string; missa: string; milloin: string; kesto: string; hinta: string }; sulje: string; naytaX: string; naytaLahimmat: string;
   /** Kun tarkkoja osumia ei ole. */
   lahin: string; luovuttu: Record<Luovuttu, string>; ja: string;
   hintarajasta: string;
@@ -26,7 +28,8 @@ export interface KauppaCopy {
   lisatieto: Record<Lisasana, string>; ikaraja: string;
   alkaen: string; henkilo: string; valitseKesto: string;
   varaa: string; katsoHinta: string; varaaNimi: string; kumppanilinkki: string;
-  omatOtsikko: string; omatJohdanto: string; muutOtsikko: string;
+  /** Omat retket ensin, muut listana, järjestyksen peruste ja kutsu yritykselle (Vesa 1.1.2027). */
+  vastaa24: string; muutOtsikko: string; muutJohdanto: string; katso: string; omatEnsin: string; kutsu: string; kutsuLinkki: string;
   lisaa: string; kaikki: string;
   /** Napit muilta sivuilta kauppaan. Teksti sanoo, mitä avautuu. */
   katsoRetket: string; katsoPaikanRetket: string; kohde: { johdanto: string; kesalla: string; talvella: string; naytaKaikki: string; nahtavaa: string; nahtavaaJohdanto: string; sivulle: string; ennenMatkaa: string; milloin: string; perille: string; yot: string; vinkit: string }; muitaAktiviteetteja: string; joistaValita: string;
@@ -59,13 +62,16 @@ const fi: KauppaCopy = {
   },
   kuussa: '{kk}ssa', kestoRajana: 'kesto {x}', hintaRajana: 'hinta enintään {x}\u00A0€',
   tyhjenna: 'Tyhjennä valinnat', lajit: 'Valitse retken laji',
+  kysy: { mita: 'Mitä haluat tehdä?', missa: 'Minne olet menossa?', milloin: 'Milloin tulet?', kesto: 'Kuinka pitkä retki?', hinta: 'Paljonko retki saa maksaa?' },
+  sulje: 'Sulje', naytaX: 'Näytä {x}', naytaLahimmat: 'Näytä lähimmät retket',
   lahin: 'Näillä valinnoilla ei löytynyt retkeä. Tässä ovat lähimmät, kun {x} jätetään pois.',
   luovuttu: { max: 'hintaraja', time: 'kesto', month: 'kuukausi', place: 'paikka', kind: 'laji' }, ja: 'ja',
   hintarajasta: 'Mukana ovat vain retket, joiden hinnan olemme lukeneet.',
   lisatieto: { ajat: 'Ajat itse', lounas: 'Lounas mukana', juoma: 'Kuuma juoma', grilli: 'Grilliruoka', aamiainen: 'Aamiainen', haku: 'Nouto hotellilta', kuljetus: 'Kuljetus mukana', alle7: 'Alle 7 v ilmaiseksi', paiva: 'Koko päivä' }, ikaraja: 'Ikäraja {n} v',
   alkaen: 'alkaen', henkilo: '/ henkilö', valitseKesto: 'Valitse kesto',
   varaa: 'Varaa', katsoHinta: 'Katso hinta ja\u00A0varaa', varaaNimi: 'Varaa GetYourGuidessa, {nimi}', kumppanilinkki: 'Mainoslinkki',
-  omatOtsikko: 'Suoraan paikallisilta yrityksiltä', omatJohdanto: 'Varaat retken järjestävältä yritykseltä. LaplandVibes on tarkistanut jokaisen retken.', muutOtsikko: 'Kumppanien retket',
+  vastaa24: 'Yritys vastaa 24 tunnissa.', muutOtsikko: 'Muita retkiä', muutJohdanto: 'Varaus GetYourGuidessa. Mainoslinkkejä.', katso: 'Katso',
+  omatEnsin: 'Suoraan yritykseltä varattavat näkyvät ensin.', kutsu: 'Järjestätkö retkiä täällä?', kutsuLinkki: 'Tuo retkesi listan alkuun',
   lisaa: 'Näytä lisää retkiä', kaikki: 'Näytä kaikki {n} retkeä',
   katsoRetket: 'Katso retket {missa}', katsoPaikanRetket: 'Katso {kenen} retket',
   kohde: {

@@ -210,6 +210,16 @@ export default function CategoryPage() {
           <OwnTrips trips={ownShown} total={own.length} placement={`cat_${slug}`} max={chosen ? ownShown.length : 3} className="mb-14" />
           {acts.length === 0 ? (
             <p className="text-snow/80">{c.comingSoon}</p>
+          ) : kauppa && ownShown.length > 0 ? (
+            // Vesa 1.1.2027: yritysten omat retket ovat isoina ensin, muut kevyenä listana niiden alla.
+            <>
+              <section className="mr">
+                <h2 data-valittu={chosen ? true : undefined} tabIndex={-1} className="outline-none">{kauppa.muutOtsikko}</h2>
+                <ol>{ordered.filter((a) => !chosen || chosen.choice.ids.includes(a.id)).map((a) => <ActivityCard key={a.id} activity={a} image={imgFor(a.id)} rivi />)}</ol>
+              </section>
+              <OwnTrips trips={ownBelow} total={own.length} placement={`cat_${slug}_muut`} max={3} className="mt-14" />
+              {auroraFeed && <div className="mt-10">{auroraUnit('lvap-r', '')}</div>}
+            </>
           ) : chosen ? (
             <>
               <h2 data-valittu tabIndex={-1} className="font-heading text-3xl sm:text-4xl lv-head tracking-wide mb-8 text-center lg:text-left text-balance outline-none">{chosen.label}</h2>

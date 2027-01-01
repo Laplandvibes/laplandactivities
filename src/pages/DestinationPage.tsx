@@ -19,6 +19,7 @@ import { LAATTA } from '../components/Kuvalaatta';
 import DestinationPicks from '../components/DestinationPicks';
 import PartnerSlot from '../shared/PartnerSlot';
 import { DESTINATION_PARTNERS } from '../data/adSlots';
+import { mainoksena } from '../components/mainospaikka';
 import { useLang, useLocalePath } from '../i18n/useLang';
 import { destinationTitle } from '../lib/pageTitles';
 import { destinationMetaDescription } from '../lib/pageMeta';
@@ -54,6 +55,7 @@ function YleinenKohdesivu() {
   const acts = getActivitiesByDestination(slug || '');
   const guide = destinationGuide(slug || '', lang);
   const own = useOwnTrips(lang).trips;
+  const [showAll, setShowAll] = useState(false);
 
   if (!destination) {
     return (
@@ -103,7 +105,6 @@ function YleinenKohdesivu() {
   // 18.10.2026 (Vesa: "eikö tämä osio ole aivan liian alhaalla?"): puhelimella ja tabletilla Rovaniemen 16 korttia
   // veivät ~7 500 px ennen Miksi-osiota. Alle 1024 px näytetään ensin kuusi, loput napista; kortit ovat silti
   // HTML:ssä (piilotettu vain CSS:llä), joten hakukone ja esirenderöinti näkevät ne. Tietokoneella ennallaan.
-  const [showAll, setShowAll] = useState(false);
   const FIRST = 6;
   // Myyty kumppanikortti koko leveydeltä ensimmäisen aktiviteetin jälkeen (Sámi Village 26.10.2026). DOM-järjestys
   // ratkaisee vain puhelimen: grid-flow-row-dense täyttää ylärivin muilla korteilla isommilla näytöillä, joten
@@ -250,7 +251,7 @@ function YleinenKohdesivu() {
                       <div className="col-span-full" data-destination-partner>
                         {/* Vaalea kortti tummalla sivulla: maksettu paikka erottuu, eikä tumma paneeli tee siitä
                             raskasta (Vesa 23.10. Visit Inarin korteista: "liian tummaa … tunkkasen näköinen"). */}
-                        <PartnerSlot partner={soldPartner} variant="card" layout="wide" surface="light" locale={lang} />
+                        <PartnerSlot partner={mainoksena(soldPartner, lang)} variant="card" layout="wide" surface="light" locale={lang} />
                       </div>
                     )}
                   </Fragment>

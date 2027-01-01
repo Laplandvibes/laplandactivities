@@ -40,6 +40,15 @@ test('a trip is read in the reader language, with the price an adult pays', () =
   assert.deepEqual([two.fromCents, two.per], [15000, 'person']);
 });
 
+test("the child's price and its ages come from the company's own rows, and a group's price has none", () => {
+  assert.deepEqual(read()[0].child, { cents: 9000, ages: '4–11' });
+  const child = (prices, over = {}) => read({ prices, ...over })[0].child;
+  assert.equal(child([{ label: 'Aikuinen', cents: 20500 }]), null);
+  assert.equal(child([{ label: 'Aikuinen', cents: 20500 }, { label: 'Lapsi alle 4 v', cents: 0 }]), null);
+  assert.deepEqual(child([{ label: 'Aikuinen', cents: 20500, who: 'adult' }, { label: 'Nuori 12-17 v', cents: 15000, who: 'youth' }, { label: 'Lapsi', cents: 9000, who: 'child' }]), { cents: 9000, ages: null });
+  assert.equal(child([{ label: 'Ryhmä', cents: 50000 }, { label: 'Lapsi 4–11 v', cents: 9000 }], { pricing: 'group' }), null);
+});
+
 test('only a whole, bookable trip with a seller and a picture of the portal is listed', () => {
   for (const bad of [{ booking: 'off' }, { booking: 'x' }, { images: [] }, { images: ['https://evil.example/media/products/a.jpg'] }, { images: [`${P}/media/products/../../x.jpg`] },
     { company: { name: 'Yritys Oy', businessId: null } }, { company: null }, { category: 'golf' }, { title: ' ' }, { id: '../x' }]) {
@@ -89,6 +98,7 @@ test('the texts: twelve languages, every key filled, the placeholders kept, ever
     for (const c of TRIP_CATEGORIES) assert.ok(t.cat[c]?.trim(), `${lang}.${c}`);
     for (const [k, v] of Object.entries(t)) if (typeof v === 'string') { assert.ok(v.trim(), `${lang}.${k}`); assert.doesNotMatch(v, /—/, `${lang}.${k}`); }
     assert.match(t.all, /\{n\}/, lang); assert.match(t.perPerson, /\{price\}/, lang); assert.match(t.perGroup, /\{price\}/, lang); assert.match(t.bookAria, /\{title\}/, lang);
+    assert.match(t.childAges, /\{ages\}/, lang); assert.match(t.show, /\{x\}/, lang);
   }
 });
 

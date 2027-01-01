@@ -1,0 +1,63 @@
+/* VALITSIN: kenttä ja paneeli. Mitat ja värit mallista Shared/rivitys-20270101/malli-varauskortti/valikko.html. Fontti on sivuston oma.
+   Kentän koon ja paikan antaa sivuston oma luokka. 768 px on sama raja kuin Valitsin.tsx:n LEVEA. */
+.va-kentta { position: relative; display: block; width: 100%; min-width: 0; margin: 0; padding: 0; border: 1.5px solid #9DB4D2; border-radius: 13px; background: #F4F8FD; font-family: inherit; text-align: left; color: #0F172A; cursor: pointer; transition: border-color .15s, background .15s; }
+.va-kentta:hover, .va-kentta[aria-expanded="true"] { border-color: #002F6C; background: #fff; }
+.va-kentta:active { background: #DCE9F7; }
+.va-kentta[data-valittu] { border-color: #002F6C; background: #E4EDF8; }
+.va-kentta:focus-visible { outline: 3px solid #DB2777; outline-offset: 2px; }
+.va-kentta .va-nimi { position: absolute; left: 12px; top: 5px; font-size: 14px; font-weight: 600; line-height: 1.2; color: #334155; }
+.va-kentta .va-arvo { display: block; overflow: hidden; padding: 21px 37px 4px 12px; font-size: 16px; font-weight: 700; line-height: 1.5; letter-spacing: -.025em; text-overflow: ellipsis; white-space: nowrap; }
+.va-kentta > svg { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); width: 28px; height: 28px; padding: 6px; border-radius: 9px; background: #DCE9F7; color: #002F6C; stroke-width: 2.4; pointer-events: none; }
+.va-kentta[aria-expanded="true"] > svg { background: #002F6C; color: #fff; }
+.va-piilo { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.va-lukittu { overflow: hidden; }
+.va-paneeli { position: fixed; inset: auto 0 0; width: 100%; max-width: none; max-height: min(92vh, 92dvh); margin: 0; padding: 0; overflow: hidden; border: 0; border-radius: 26px 26px 0 0; background: #fff; color: #0F172A; font-family: inherit; text-align: left; }
+.va-paneeli[open] { display: flex; animation: va-ylos .28s cubic-bezier(.22, 1, .36, 1); }
+.va-paneeli::backdrop { background: rgb(0 26 61 / .55); animation: va-esiin .2s; }
+@keyframes va-ylos { from { transform: translateY(100%); } }
+@keyframes va-esiin { from { opacity: 0; } }
+.va-sisus { display: flex; flex: 1; flex-direction: column; min-width: 0; min-height: 0; }
+.va-sisus :is(h2, p) { margin: 0; padding: 0; }
+.va-sisus > header { position: relative; display: flex; flex: none; align-items: center; justify-content: space-between; gap: 14px; padding: 21px 18px 8px; touch-action: none; }
+.va-sisus > header::before { content: ""; position: absolute; left: 50%; top: 10px; width: 44px; height: 5px; margin-left: -22px; border-radius: 9px; background: #9DB4D2; }
+.va-sisus h2 { font-family: inherit; font-size: 24px; font-weight: 760; line-height: 1.15; letter-spacing: -.02em; color: #0F172A; text-wrap: balance; }
+.va-sulje { flex: none; min-height: 44px; margin: 0 -8px 0 0; padding: 0 8px; border: 0; border-radius: 10px; background: none; font-family: inherit; font-size: 16px; font-weight: 700; line-height: 1.2; color: #002F6C; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.va-sulje:hover { background: #E4EDF8; }
+.va-kohdat { display: grid; flex: 1 1 auto; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 6px 18px 10px; -webkit-overflow-scrolling: touch; }
+.va-kohdat[data-palstat="2"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.va-kohdat[data-palstat="1"] { grid-template-columns: minmax(0, 1fr); }
+.va-kohta { min-width: 0; min-height: 54px; margin: 0; padding: 4px 6px; border: 1.5px solid #9DB4D2; border-radius: 14px; background: #fff; font-family: inherit; font-size: 16px; font-weight: 650; line-height: 1.2; letter-spacing: -.01em; text-align: center; color: #0F172A; cursor: pointer; transition: border-color .12s, background .12s; }
+.va-kohta--koko { grid-column: 1 / -1; min-height: 50px; }
+.va-kohta:hover:not(:disabled) { border-color: #002F6C; background: #E4EDF8; }
+.va-kohta:active:not(:disabled) { background: #C9DCF2; }
+.va-kohta[aria-pressed="true"], .va-kohta[aria-pressed="true"]:hover { border-color: #002F6C; background: #002F6C; color: #fff; }
+.va-kohta:disabled { border-color: #D5E0EE; border-style: dashed; background: #F4F8FD; color: #6B7A90; cursor: not-allowed; }
+.va-kohta--kuva { display: flex; flex-direction: column; overflow: hidden; padding: 0 0 8px; font-size: 14.5px; letter-spacing: -.025em; }
+.va-kuva { position: relative; display: block; flex: none; width: 100%; height: 62px; margin-bottom: 7px; overflow: hidden; background: #DCE4EE; }
+.va-kuva > img { display: block; width: 100%; max-width: none; height: 100%; object-fit: cover; }
+.va-kohta:disabled .va-kuva > img { opacity: .45; }
+.va-alas { flex: none; padding: 10px 18px calc(18px + env(safe-area-inset-bottom)) !important; }
+.va-alas button { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 54px; padding: 6px 18px; border: 0; border-radius: 999px; background: #DB2777; font-family: inherit; font-size: 18px; font-weight: 700; line-height: 1.2; color: #fff; cursor: pointer; }
+.va-alas button:hover { background: #BE185D; }
+.va-alas button:active { background: #9D174D; }
+.va-paneeli :is(.va-kohta, .va-sulje, .va-alas button):focus-visible { outline: 3px solid #DB2777; outline-offset: 2px; }
+.va-alas button:focus-visible { outline-color: #002F6C; }
+.va-sisus:not(:has(.va-alas)) .va-kohdat { padding-bottom: calc(18px + env(safe-area-inset-bottom)); }
+@media (min-width: 420px) and (max-width: 767.98px) { .va-kuva { height: 84px; } .va-kohta--kuva { font-size: 16px; } }
+@media (min-width: 768px) {
+  .va-paneeli--alla { position: absolute; inset: auto; max-height: none; border: 1.5px solid #9DB4D2; border-radius: 20px; box-shadow: 0 24px 50px -18px rgb(0 47 108 / .55); scroll-margin: 16px; }
+  .va-paneeli--alla[open] { animation: va-esiin .14s; }
+  .va-paneeli--alla::backdrop { background: rgb(0 26 61 / .14); }
+  .va-sisus > header { padding: 12px 18px 4px; touch-action: auto; }
+  .va-sisus > header::before { display: none; }
+  .va-sisus h2 { font-size: 21px; }
+  .va-kohdat:has(.va-kohta--kuva) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .va-kohta--kuva { font-size: 15.5px; }
+  .va-kuva { height: 78px; }
+  .va-alas { padding-bottom: 18px !important; }
+}
+/* Matala ruutu, esimerkiksi puhelin vaaka-asennossa: kolme riviä kuutta. */
+@media (max-height: 460px) and (max-width: 1023.98px) { .va-kohdat { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+@media (prefers-reduced-motion: reduce) { .va-paneeli[open], .va-paneeli::backdrop { animation: none; } }
+html:lang(ko) .va-paneeli { word-break: keep-all; }

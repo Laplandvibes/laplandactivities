@@ -34,12 +34,18 @@ import { PagePhotoCredits } from './components/PhotoCredit';
 import { isBookingPath } from './lib/externalBooking';
 import { VALINTA_AVAIMET } from './lib/kauppa';
 
+/**
+ * Sivut, joilla retkeä valitaan: etusivu, retkilistat, kohteet, lajit ja kalastus. Uutiskirjeikkuna ei aukea niillä, ja kirjeen tilaus on
+ * omana osionaan sivun lopussa (Vesa 1.1.2027 etusivusta heti evästeiden jälkeen: "ärsyttävä ja painoin x").
+ */
+const VALINTASIVU = /^(?:\/(?:fi|de|ja|es|br|cn|kr|fr|it|nl|sv))?(?:\/(?:(?:tours|local-tours|destinations|categories|fishing)(?:\/.*)?)?)?$/;
+
 function ConsumerNudges() {
   const { pathname } = useLocation();
   if (isBookingPath(pathname)) return null;
   return (
     <>
-      <NewsletterPopup />
+      {!VALINTASIVU.test(pathname) && <NewsletterPopup />}
       <AppPromoNudge />
     </>
   );

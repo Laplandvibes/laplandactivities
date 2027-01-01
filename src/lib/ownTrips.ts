@@ -8,7 +8,7 @@
  *
  * Plain functions with one relative import, so `node --test scripts/own-trips.test.mjs` reads this file as it is.
  */
-import { PORTAL_LANG, PORTAL_ORIGIN, fromPrice, pricesOf } from "./externalBooking.ts";
+import { PORTAL_LANG, PORTAL_ORIGIN, childPrice, fromPrice, pricesOf, type ChildPrice } from "./externalBooking.ts";
 
 export const TRIPS_URL = `${PORTAL_ORIGIN}/api/public/activities`;
 
@@ -47,6 +47,8 @@ export interface OwnTrip {
   fromCents: number | null;
   /** Whose price it is; null when the company's label does not say it surely. */
   per: "person" | "group" | null;
+  /** The child's own price; null when the company has given none or the price is the group's. */
+  child: ChildPrice | null;
   image: string;
   company: string;
   booking: "instant" | "confirm" | "request" | "external";
@@ -81,7 +83,8 @@ export function parseTrips(body: unknown, siteLang: string, portal: string = POR
     const trLang = own === r.lang ? null : str(texts?.[own]?.title, 200) ? own : str(en?.title, 200) ? "en" : null;
     const tr = trLang ? texts?.[trLang] : undefined;
     const trTitle = str(tr?.title, 200);
-    const from = fromPrice(pricesOf(r.prices), r.pricing);
+    const rows = pricesOf(r.prices);
+    const from = fromPrice(rows, r.pricing);
     out.push({
       id, category, dest,
       title: trTitle ?? title,
@@ -93,6 +96,7 @@ export function parseTrips(body: unknown, siteLang: string, portal: string = POR
       seasonTo: int(r.seasonTo, 1, 12),
       fromCents: from?.cents ?? null,
       per: from?.per ?? null,
+      child: from?.per === "person" ? childPrice(rows) : null,
       image, company, booking,
     });
   }

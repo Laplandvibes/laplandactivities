@@ -6,14 +6,18 @@ import { trackEvent } from '../../lib/analytics';
 import { JARJESTYKSET, rajattu, type Jarjestys, type Kauppakortti, type Valinnat } from '../../lib/kauppa';
 import type { Kauppa } from '../../lib/useKauppa';
 import type { KauppaCopy } from '../../locales/kauppa';
-import { OwnTripCard } from '../OwnTrips';
 import KauppaKortti from './KauppaKortti';
+import { MuutRetket, OmatEnsin, TuoRetkesi } from './MuutRetket';
+import Valitsin from '../../shared/valitsin/Valitsin';
 import Yhteistyossa from '../Yhteistyossa';
 import { maaraTeksti } from './apu';
 import { solu } from './ruudukko';
 
 /** Montako korttia näkyy ensin. Etusivulla loput ovat napin takana omalla sivullaan, listasivulla nappi jatkaa samaa listaa. */
 const ENSIN = { etusivu: 12, lista: 24 } as const;
+/** Kun yrityksillä on omia retkiä, ne ovat isoina ensin ja etusivulla on muista vain lyhyt lista. */
+const ETUSIVUN_OMAT = 6;
+const ETUSIVUN_RIVIT = 8;
 /** Puhelimella etusivun ruudukossa on neljä riviä, jotta sivu ei veny. */
 const PUHELIMELLA = 8;
 
@@ -25,7 +29,7 @@ function Ruudukko({ kortit, valinnat, t, sid, puhelin = kortit.length }: { korti
         const { luokka, iso } = solu(i, kortit.length);
         return (
           <div key={k.avain} className={i >= puhelin ? `${luokka} max-sm:hidden` : luokka}>
-            {k.oma ? <OwnTripCard trip={k.oma} lengths={k.omat} placement={sid} showPlace wide={{ md: false, lg: false }} /> : <KauppaKortti retki={k.tuote!} t={t} sid={sid} laji={valinnat.kind} iso={iso} />}
+            <KauppaKortti retki={k.tuote!} t={t} sid={sid} laji={valinnat.kind} iso={iso} />
           </div>
         );
       })}
@@ -41,8 +45,8 @@ export default function KauppaTulokset({ kauppa, t, sivu }: { kauppa: Kauppa; t:
   // Lista alkaa alusta, kun valinnat vaihtuvat.
   const [lisaa, setLisaa] = useState<{ kysely: string; n: number }>({ kysely: kauppa.kysely, n: 0 });
   const n = ENSIN[sivu] + (lisaa.kysely === kauppa.kysely ? lisaa.n : 0);
-  const omat = osumat.filter((k) => k.oma);
-  const muut = osumat.filter((k) => !k.oma).slice(0, Math.max(n - omat.length, 4));
+  const omat = osumat.flatMap((k) => (k.oma ? [k.oma] : [])).slice(0, sivu === 'etusivu' ? ETUSIVUN_OMAT : undefined);
+  const muut = osumat.filter((k) => k.tuote).slice(0, omat.length > 0 && sivu === 'etusivu' ? ETUSIVUN_RIVIT : n);
   const naytetaan = omat.length + muut.length;
   // Otsikko sanoo tuloksen sanoina: "6 huskyretkeä Levillä helmikuussa". Kesto ja hinta ovat omalla rivillään sen alla.
   const kuukausi = v.month === null ? '' : t.kuussa.replace('{kk}', new Intl.DateTimeFormat(locale, { month: 'long' }).format(new Date(2026, v.month - 1, 15)));
@@ -61,26 +65,22 @@ export default function KauppaTulokset({ kauppa, t, sivu }: { kauppa: Kauppa; t:
           {rajat && <p>{rajat.charAt(0).toLocaleUpperCase(locale) + rajat.slice(1)}</p>}
         </div>
         {rajattu(v) && <button type="button" className="kp-tyhjenna" onClick={() => aseta({ kind: null, place: null, month: null, time: null, max: null })}>{t.tyhjenna}</button>}
-        <div className="kp-jarjestys">
-          <label htmlFor="kp-jarjestys">{t.jarjestys}</label>
-          <select id="kp-jarjestys" value={v.sort} onChange={(e) => { aseta({ sort: e.target.value as Jarjestys }); trackEvent('shop_sort', { sort: e.target.value }); }}>
-            {JARJESTYKSET.map((j) => <option key={j} value={j}>{t.jarj[j]}</option>)}
-          </select>
-          <ChevronDown aria-hidden="true" />
-        </div>
+        <Valitsin
+          luokka="kp-jarjestys" piilonimi heti nimi={t.jarjestys} otsikko={t.jarjestys} sulje={t.sulje} palstat={1} arvo={v.sort}
+          kohdat={JARJESTYKSET.map((x) => ({ arvo: x, nimi: t.jarj[x] }))} vaihda={(x) => { aseta({ sort: x as Jarjestys }); trackEvent('shop_sort', { sort: x }); }}
+        />
       </div>
       {lahin && <p className="kp-lahin" role="status">{lahinTeksti}</p>}
       {v.max !== null && !lahin && <p className="kp-pieni">{t.hintarajasta}</p>}
 
-      {omat.length > 0 && (
-        <section className="kp-omat" aria-labelledby="kp-omat-h">
-          <h3 id="kp-omat-h">{t.omatOtsikko}</h3>
-          <p>{t.omatJohdanto}</p>
-          <Ruudukko kortit={omat} valinnat={v} t={t} sid={sid} />
-        </section>
-      )}
-      {omat.length > 0 && muut.length > 0 && <h3 className="kp-muut">{t.muutOtsikko}</h3>}
-      <Ruudukko kortit={muut} valinnat={v} t={t} sid={sid} puhelin={sivu === 'etusivu' && muut.length === ENSIN.etusivu ? PUHELIMELLA : undefined} />
+      {omat.length > 0 && <p className="kp-pieni kp-peruste">{t.omatEnsin}</p>}
+      {/* Vesa 1.1.2027: yritysten omat retket ovat aina ensin ja isoina, muut listana. Ilman omia retkiä muut ovat isoja kortteja. */}
+      {omat.length > 0 ? (
+        <>
+          <OmatEnsin trips={omat} t={t} sid={sid} />
+          <MuutRetket retket={muut.map((k) => k.tuote!)} t={t} sid={sid} />
+        </>
+      ) : <Ruudukko kortit={muut} valinnat={v} t={t} sid={sid} puhelin={sivu === 'etusivu' && muut.length === ENSIN.etusivu ? PUHELIMELLA : undefined} />}
 
       {sivu === 'etusivu' ? (
         <p className="kp-lisaa">
@@ -91,8 +91,9 @@ export default function KauppaTulokset({ kauppa, t, sivu }: { kauppa: Kauppa; t:
           <button type="button" className="lvy-nappi lvy-nappi--sini" onClick={() => setLisaa({ kysely: kauppa.kysely, n })}>{t.lisaa} <ChevronDown aria-hidden="true" /></button>
         </p>
       )}
-      {muut.length > 0 && <Yhteistyossa kumppanit={['getyourguide']} />}
+      {omat.length === 0 && muut.length > 0 && <Yhteistyossa kumppanit={['getyourguide']} />}
       {luettu && <p className="kp-pieni kp-alaviite">{t.alaviite.replace('{pvm}', luettu)}</p>}
+      <TuoRetkesi t={t} />
     </div>
   );
 }

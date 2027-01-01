@@ -15,7 +15,6 @@ const { TOINEN_KUVA } = await import(juuri('src/data/tanaanKuvat.ts'));
 const { TANAAN_RETKET } = await import(juuri('src/shared/tanaan/retket.ts'));
 const { GYG_AIKUINEN, GYG_KORTTI, GYG_TARKISTETTU, GYG_VAIHTELEE } = await import(juuri('src/shared/tanaan/gygHinnat.ts'));
 const { EI_VALINTOJA, HINTA_VOIMASSA_PV, hae, hinnatVoimassa, jarjesta, kaudella, kestoluokka, kirjoitaValinnat, lueValinnat, omaKortti, suodata, tuoteKortti, omatKortit } = await import(juuri('src/lib/kauppa.ts'));
-const { nimiIlmanMittaa, samatRetket } = await import(juuri('src/lib/samaRetki.ts'));
 
 const HINNAT = { 462526: 63, 300556: 87, 404948: 35, 654057: 145, 495459: 95, 790865: 179, 195392: 89, 1120706: 135 };
 const kortit = KAUPPA_RETKET.map((r) => tuoteKortti(r, HINNAT[r.id] ?? null, KAUPPA_SUOSIO.indexOf(r.id)));
@@ -134,27 +133,12 @@ test('Mitä tänään -osan varaussivun hinta on sama kuin kaupassa, kun hinta e
   for (const [id, euroa] of Object.entries(GYG_AIKUINEN)) if (!GYG_VAIHTELEE.has(id)) assert.equal(GYG_KORTTI[id], euroa, id);
 });
 
-test('nimi ilman mittaa on sama retki', () => {
-  for (const n of ['Huskyajelu 15 min', 'Huskyajelu, 30 minuuttia', 'Huskyajelu (1 tunti)', '30 minuutin huskyajelu', 'Tunnin huskyajelu', 'Puolen tunnin huskyajelu', 'Huskyajelu 1,5 h', 'Huskyajelu 2–3 tuntia', 'Huskyajelu 5 km']) assert.equal(nimiIlmanMittaa(n), 'Huskyajelu', n);
-  assert.equal(nimiIlmanMittaa('Husky ride 15 minutes'), 'Husky ride');
-  assert.equal(nimiIlmanMittaa('Safari 3 tunturin yli'), 'Safari 3 tunturin yli');
-  assert.equal(nimiIlmanMittaa('Yötön yö 24 asteessa'), 'Yötön yö 24 asteessa');
-  assert.equal(nimiIlmanMittaa('Lumikenkäretki'), 'Lumikenkäretki');
-});
-
-test('saman yrityksen sama retki eri mittaisina on yksi kortti, jossa on alin hinta', () => {
-  const r = (id, title, durationMinutes, fromCents, yli = {}) => omaRetki({ id, title, durationMinutes, fromCents, category: 'husky', dest: 'Rovaniemi', ...yli });
-  const kolme = [r('c', 'Huskyajelu 60 min', 60, 18900), r('a', 'Huskyajelu 15 min', 15, 8900), r('b', 'Huskyajelu 30 min', 30, 12900)];
-  const [k, ...muut] = omatKortit(kolme);
-  assert.equal(muut.length, 0);
-  assert.deepEqual([k.avain, k.hinta, k.kestot, k.kesto, k.omat.map((o) => o.id)], ['a', 89, [15, 30, 60], [15, 60], ['a', 'b', 'c']]);
-  // Haku löytää kortin jokaisella kestolla.
-  const pitka = omatKortit([r('a', 'Huskysafari 1 h', 60, 9900), r('b', 'Huskysafari 4 h', 240, 19900)])[0];
-  assert.deepEqual(['short', 'half', 'day'].map((time) => suodata([pitka], v({ time })).length), [1, 1, 0]);
-  // Eri yritys, laji, paikka, hintatapa tai kausi, sama kesto kahdesti tai puuttuva kesto: omat kortit.
-  for (const yli of [{ company: 'Toinen Oy' }, { category: 'reindeer' }, { dest: 'Levi' }, { per: 'group' }, { seasonFrom: 12 }, { durationMinutes: 15 }, { durationMinutes: null }, { title: 'Porotila 30 min' }]) {
-    assert.equal(samatRetket([kolme[1], { ...kolme[2], ...yli }]).length, 2, JSON.stringify(yli));
-  }
+test('yrityksen retken jokainen kesto on oma korttinsa omalla hinnallaan', () => {
+  const r = (id, durationMinutes, fromCents) => omaRetki({ id, title: `Huskysafari, ${durationMinutes} min ajoa`, durationMinutes, fromCents, category: 'husky', dest: 'Rovaniemi' });
+  const k = omatKortit([r('a', 30, 12500), r('b', 60, 17900)]);
+  assert.deepEqual(k.map((x) => [x.avain, x.hinta, x.kesto]), [['a', 125, [30, 30]], ['b', 179, [60, 60]]]);
+  // Hinnan mukaan lajiteltuna halvempi kumppanin retki ei ohita omaa, ja omat ovat keskenään halvimmasta alkaen.
+  assert.deepEqual(jarjesta([...kortit, k[1], k[0]], 'price').slice(0, 2).map((x) => x.avain), ['a', 'b']);
 });
 
 test('kumppanin sama retki eri mittaisina löytyy kummallakin kestolla', () => {

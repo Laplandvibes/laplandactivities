@@ -6,7 +6,6 @@
 import { GYG_TARKISTETTU } from '../shared/tanaan/gygHinnat.ts';
 import { KAUPPA_LAJIT, KAUPPA_PAIKAT, type KauppaLaji, type KauppaPaikka, type KauppaRetki } from '../data/kauppa.ts';
 import type { OwnTrip } from './ownTrips.ts';
-import { samatRetket } from './samaRetki.ts';
 
 export const KESTOT = ['short', 'half', 'day'] as const;
 export type KestoValinta = (typeof KESTOT)[number];
@@ -57,7 +56,7 @@ export function kirjoitaValinnat(v: Valinnat, pohja: URLSearchParams = new URLSe
 }
 export const rajattu = (v: Valinnat): boolean => v.kind !== null || v.place !== null || v.month !== null || v.time !== null || v.max !== null;
 
-/** Yksi kortti: paikallisen yrityksen oma retki tai kumppanin tuote. Haku ja järjestys kysyvät vain näitä. */
+/** Yksi kortti: yrityksen oma retki tai kumppanin tuote. Haku ja järjestys kysyvät vain näitä. */
 export interface Kauppakortti {
   avain: string;
   lajit: readonly KauppaLaji[];
@@ -72,8 +71,6 @@ export interface Kauppakortti {
   /** Pienempi on suositumpi. */
   sija: number;
   oma: OwnTrip | null;
-  /** Oma retki eri mittaisina, lyhin ensin. Tyhjä, kun mittoja on yksi. */
-  omat: readonly OwnTrip[];
   tuote: KauppaRetki | null;
 }
 
@@ -177,20 +174,13 @@ export function omaKortti(t: OwnTrip, sija: number): Kauppakortti {
   return {
     avain: t.id, lajit: [laji], paikat: paikka ? [paikka] : [], kesto: t.durationMinutes === null ? null : [t.durationMinutes, t.durationMinutes], kestot: null,
     kk: t.seasonFrom === null || t.seasonTo === null ? null : [t.seasonFrom, t.seasonTo],
-    hinta: t.fromCents === null ? null : t.fromCents / 100, sija, oma: t, omat: [], tuote: null,
+    hinta: t.fromCents === null ? null : t.fromCents / 100, sija, oma: t, tuote: null,
   };
 }
-/** Paikallisten yritysten retket kortteina. Sama retki eri mittaisina on yksi kortti, jonka hinta on alin. */
-export function omatKortit(trips: readonly OwnTrip[]): Kauppakortti[] {
-  return samatRetket(trips).map((ryhma, i) => {
-    if (ryhma.length === 1) return omaKortti(ryhma[0], i);
-    const halvin = ryhma.reduce((a, b) => ((b.fromCents ?? Infinity) < (a.fromCents ?? Infinity) ? b : a));
-    const kestot = ryhma.map((t) => t.durationMinutes!);
-    return { ...omaKortti(halvin, i), kesto: [kestot[0], kestot[kestot.length - 1]], kestot, omat: ryhma };
-  });
-}
+/** Yritysten omat retket kortteina: jokainen kesto on oma korttinsa, koska sillä on oma hintansa (Heron malli 1.1.2027). */
+export const omatKortit = (trips: readonly OwnTrip[]): Kauppakortti[] => trips.map(omaKortti);
 export function tuoteKortti(r: KauppaRetki, hinta: number | null, sija: number): Kauppakortti {
-  return { avain: `t${r.id}`, lajit: r.lajit, paikat: r.paikat, kesto: r.kesto ?? null, kestot: r.kestot?.map((k) => k.min) ?? null, kk: r.kk ?? null, hinta, sija, oma: null, omat: [], tuote: r };
+  return { avain: `t${r.id}`, lajit: r.lajit, paikat: r.paikat, kesto: r.kesto ?? null, kestot: r.kestot?.map((k) => k.min) ?? null, kk: r.kk ?? null, hinta, sija, oma: null, tuote: r };
 }
 
 /** Kategoriasivun nappi avaa retkilistan näillä valinnoilla. */

@@ -27,11 +27,8 @@
 
 /* ── Haku ── */
 .kp-haku { position: relative; z-index: 2; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: -54px; padding: 10px; border: 1.5px solid #9DB4D2; border-radius: 20px; background: #fff; box-shadow: 0 2px 4px rgb(0 47 108 / .08), 0 24px 40px -24px rgb(0 47 108 / .6); }
-.kp-kentta { position: relative; min-width: 0; height: 54px; border: 1.5px solid #9DB4D2; border-radius: 13px; background: #F4F8FD; }
-.kp-kentta[data-valittu] { border-color: #002F6C; background: #E4EDF8; }
-.kp-kentta label { position: absolute; left: 12px; top: 5px; font-size: 14px; font-weight: 600; line-height: 1.2; color: #334155; pointer-events: none; }
-.kp-kentta select { width: 100%; height: 100%; padding: 21px 37px 4px 12px; border: 0; border-radius: 12px; background: transparent; appearance: none; font: 700 16px/1.25 var(--font-body); letter-spacing: -.025em; color: #0F172A; text-overflow: ellipsis; cursor: pointer; }
-.kp-kentta svg, .kp-jarjestys svg { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); width: 28px; height: 28px; padding: 6px; border-radius: 9px; background: #DCE9F7; color: #002F6C; stroke-width: 2.4; pointer-events: none; }
+/* Kentän ulkoasu ja paneeli ovat verkoston yhteiset (shared/valitsin). Täällä on vain koko. */
+.va-kentta.kp-kentta { height: 54px; }
 .kp-hae.kp-hae { min-height: 54px; padding: 6px 8px; border-radius: 13px; font-size: 16.5px; letter-spacing: -.02em; white-space: nowrap; }
 @media (max-width: 419.98px) { .kp-hae.kp-hae { gap: 5px; } .kp-hae.kp-hae svg { width: 15px; height: 15px; } }
 
@@ -64,9 +61,8 @@
 .kp-palkki:not(:has(> .kp-tyhjenna)) > .kp-jarjestys { grid-column: 1 / -1; justify-self: start; }
 .kp-palkki h2 { font-family: var(--font-body); font-size: 24px; font-weight: 780; line-height: 1.12; letter-spacing: -.03em; color: #0F172A; text-wrap: balance; }
 .kp-palkki p { margin-top: 3px; font-size: 16px; line-height: 1.4; color: #334155; }
-.kp-jarjestys { position: relative; }
-.kp-jarjestys label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-.kp-jarjestys select { height: 44px; padding: 0 46px 0 14px; border: 1.5px solid #9DB4D2; border-radius: 12px; background: #fff; appearance: none; font: 650 15.5px/1.2 var(--font-body); color: #0F172A; cursor: pointer; }
+.va-kentta.kp-jarjestys { width: auto; height: 44px; border-radius: 12px; background: #fff; }
+.va-kentta.kp-jarjestys .va-arvo { padding: 0 46px 0 14px; font-size: 15.5px; font-weight: 650; line-height: 41px; letter-spacing: 0; }
 .kp-tyhjenna { justify-self: start; min-height: 44px; padding: 0; border: 0; background: none; font: 650 16px/1.2 var(--font-body); color: #002F6C; text-decoration: underline; text-decoration-color: #9DB4D2; text-underline-offset: 4px; cursor: pointer; }
 .kp-tyhjenna:hover { text-decoration-color: #002F6C; }
 .kp-lahin { margin-top: 12px; padding: 12px 16px; border: 1.5px solid #9DB4D2; border-left: 5px solid #DB2777; border-radius: 12px; background: #fff; font-size: 16.5px; line-height: 1.45; text-wrap: pretty; }
@@ -94,11 +90,10 @@
 .kp-mitat + p { margin-top: 10px; }
 .kp-lisaa .lvy-nappi { min-height: 54px; padding-inline: 30px; font-size: 17px; }
 
-/* Paikallisten yritysten omat retket ovat omassa kehyksessään, eivät kumppanien korttien seassa. */
-.kp-omat { margin-top: 16px; padding: 18px 12px 14px; border: 1.5px solid #9DB4D2; border-radius: 24px; background: #fff; box-shadow: var(--ev-varjo-iso); }
-.kp-omat > h3, .kp-muut { font-family: var(--font-body); font-size: 22px; font-weight: 760; line-height: 1.15; letter-spacing: -.028em; color: #0F172A; }
-.kp-omat > p { margin-top: 5px; max-width: 70ch; font-size: 16px; line-height: 1.5; }
-.kp-muut { margin-top: 26px; }
+/* Yritysten omat retket (omatretket.css) ja järjestyksen peruste niiden yllä. */
+.kp-omat { margin-top: 12px; }
+.kp-tulokset > .kp-peruste, .kk-retket .kp-peruste { margin-top: 10px; }
+.kp-muut { margin-top: 26px; font-family: var(--font-body); font-size: 22px; font-weight: 760; line-height: 1.15; letter-spacing: -.028em; color: #0F172A; }
 
 /* Puhelin: kaksi korttia rinnakkain, hinta ja nappi allekkain. Sama järjestys kuin isolla kortilla. */
 @media (max-width: 639.98px) {
@@ -129,11 +124,9 @@
 }
 @media (min-width: 640px) {
   .kp-ruudukko { gap: 16px; margin-top: 16px; }
-  .kp-omat { padding: 24px 22px 22px; }
 }
 @media (min-width: 768px) {
-  .kp-kentta svg, .kp-jarjestys svg { right: 11px; width: 32px; height: 32px; padding: 8px; border-radius: 10px; }
-  .kp-jarjestys svg { right: 7px; }
+  .va-kentta.kp-kentta > svg { right: 11px; width: 32px; height: 32px; padding: 8px; border-radius: 10px; }
   .kp-yla { --kp-kuva-k: max(540px, 68vw); --kp-peitto: 60px; }
   .kp-yla h1 { max-width: none; font-size: 46px; }
   .kp-rivi { font-size: 24px; }
@@ -150,9 +143,9 @@
   .kp-yla h1 { max-width: 10.1em; font-size: clamp(50px, .14 * var(--kp-nakyy), 104px); line-height: 1.01; }
   .kp-rivi { margin-top: 12px; font-size: clamp(23px, .056 * var(--kp-nakyy), 42px); }
   .kp-haku { gap: 10px; margin-top: -48px; padding: 14px; }
-  .kp-kentta { height: 60px; }
-  .kp-kentta label { top: 9px; left: 15px; }
-  .kp-kentta select { padding: 24px 50px 6px 15px; font-size: 16.5px; }
+  .va-kentta.kp-kentta { height: 60px; }
+  .va-kentta.kp-kentta .va-nimi { top: 9px; left: 15px; }
+  .va-kentta.kp-kentta .va-arvo { padding: 25px 50px 4px 15px; font-size: 16.5px; }
   .kp-hae.kp-hae { min-height: 60px; padding-inline: 20px; font-size: 17px; }
   .kp-lajit { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); margin: 16px 0 0; padding: 0; overflow: visible; }
   .kp-lajit button { width: auto; }
@@ -188,9 +181,9 @@
   .kp--lista .kp-haku { margin-top: 20px; }
   .kp-listaots h1 { font-size: 66px; }
   .kp-listaots p { font-size: 20px; }
-  .kp-kentta { height: 66px; }
-  .kp-kentta label { top: 11px; font-size: 14px; }
-  .kp-kentta select { padding-top: 27px; font-size: 18px; }
+  .va-kentta.kp-kentta { height: 66px; }
+  .va-kentta.kp-kentta .va-nimi { top: 11px; }
+  .va-kentta.kp-kentta .va-arvo { padding-top: 28px; font-size: 18px; }
   .kp-hae.kp-hae { min-height: 66px; min-width: 236px; font-size: 19px; }
   .kp-lajit img { height: 78px; }
   .kp-lajit span { padding: 8px 1px 10px; font-size: 14.5px; letter-spacing: -.025em; }
