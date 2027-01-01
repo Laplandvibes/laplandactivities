@@ -179,9 +179,10 @@ function Alamitat({ t }: { t: KalastusTekstit['mitat'] }) {
   );
 }
 
-/* ── Kausi: valittu kuukausi ja koko vuosi samassa kuvassa ── */
+/* ── Kausi: valittu kuukausi kalakortteina, koko vuosi omana kaavionaan ── */
 type Tila = 'auki' | 'paras' | 'kiinni' | 'odottaa';
 type Jakso = [alkuKk: number, alkuPv: number, loppuKk: number, loppuPv: number, tila: Tila];
+const TENO_KUVA = '/images/activities/fishing/teno-valley.webp';
 const VUOSI: { id: KausiId; kala?: string; jaksot: Jakso[] }[] = [
   { id: 'pilkki', jaksot: [[1, 1, 4, 30, 'paras']] },
   { id: 'muut', kala: 'hauki', jaksot: [[1, 1, 12, 31, 'auki']] },
@@ -193,59 +194,96 @@ const VUOSI: { id: KausiId; kala?: string; jaksot: Jakso[] }[] = [
 ];
 const PV = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
 const kohta = (kk: number, pv: number) => ((kk - 1 + pv / PV[kk - 1]) / 12) * 100;
-function Kausi({ t }: { t: NonNullable<KalastusTekstit['kausi']> }) {
-  const [nyt] = useState(() => new Date().getMonth());
-  const [kk, setKk] = useState(nyt);
-  const auki: string[] = [], kiinni: string[] = [], odottaa: string[] = [];
-  for (const r of VUOSI) {
-    const o = t.rivit[r.id];
-    const tilat = r.jaksot.filter((j) => j[0] <= kk + 1 && j[2] >= kk + 1).map((j) => j[4]);
-    if (tilat.includes('odottaa')) odottaa.push(`${o.nimi}. ${o.selite}`);
-    else if (tilat.includes('kiinni')) { kiinni.push(o.kiinni); if (o.osittain) auki.push(o.osittain); }
-    else if (tilat.length) auki.push(o.auki);
-  }
-  const ryhma = (luokka: string, Ikoni: typeof Check, otsikko: string, l: string[]) => l.length > 0 && (
-    <div className={`kl-ryhma ${luokka}`}><h4><Ikoni aria-hidden="true" />{otsikko}</h4><ul>{l.map((x) => <li key={x}>{sidoLuvut(x)}</li>)}</ul></div>
+/** Kuukauden kaikki tilat yhdellä kaaviorivillä: kesäkuussa lohella on sekä kiinni että odottaa. */
+const tilat = (id: KausiId, kk: number) => VUOSI.find((v) => v.id === id)!.jaksot.filter((j) => j[0] <= kk && j[2] >= kk).map((j) => j[4]);
+/** Joulu–maaliskuu, huhti–toukokuu, kesä–elokuu ja syys–marraskuu. Näitä kuvia ei käytetä muualla sivulla. */
+const KAUSIKUVA = {
+  talvi: { kuva: '/images/activities/fishing/pilkkija-avannolla.webp', kohta: '62% 100%' },
+  kevat: { kuva: '/images/activities/fishing/pilkkijat-kemijoki.webp', kohta: '0% 50%' },
+  kesa: { kuva: '/images/activities/adventure/kitkajoki-rapids.webp', kohta: '50% 42%' },
+  syksy: { kuva: '/images/activities/adventure/kevo-river-frost.webp', kohta: '86% 50%' },
+};
+const vuodenaika = (kk: number) => (kk === 12 || kk < 4 ? 'talvi' : kk < 6 ? 'kevat' : kk < 9 ? 'kesa' : 'syksy');
+
+function Kausi({ t, mitat }: { t: KalastusTekstit['kausi']; mitat: KalastusTekstit['mitat'] }) {
+  const [i, setI] = useState(() => new Date().getMonth());
+  const kk = i + 1, nimi = t.kuukaudessa[i], kuva = KAUSIKUVA[vuodenaika(kk)];
+  const mitta = (id: LajiId) => { const m = mitat.lajit[id].mitat; return m.length ? t.mitta.replace('{cm}', m.map((x) => x.cm).join(` ${t.tai} `)) : mitat.eiMittaa; };
+  const osa = (['harjus', 'taimen', 'siika'] as const).filter((id) => tilat(id, kk).includes('kiinni'));
+  const saat: { id: LajiId; teksti: string }[] = (['hauki', 'ahven', 'kuha', 'harjus', 'taimen', 'siika'] as const).filter((id) => !(osa as readonly string[]).includes(id)).map((id) => ({ id, teksti: mitta(id) }));
+  // Lohi nousee jokiin kesällä. Simojoella sitä saa kalastaa elokuun loppuun, Tornionjoen päivät päätetään keväällä.
+  if (kk >= 6 && kk <= 8) saat.push({ id: 'lohi', teksti: t.simojoella });
+  const lohi = tilat('lohi', kk).includes('odottaa'), syksy = kk >= 9 && kk <= 11;
+  const joet = [
+    { avain: 'lohi', kala: 'lohi', teksti: syksy ? t.lohiJoissa : t.lohiTornio },
+    { avain: 'teno', kala: '', teksti: t.teno },
+  ];
+  const rivit = (luokka: string, Ikoni: typeof Check, otsikko: string, l: { avain: string; kala: string; teksti: [string, string] }[]) => l.length > 0 && (
+    <div className={`kl-ryhma ${luokka}`}>
+      <h3><Ikoni aria-hidden="true" />{otsikko}</h3>
+      <ul>{l.map((x) => (
+        <li key={x.avain}>
+          {x.kala ? <img src={KALAT[x.kala].src} alt="" width={KALAT[x.kala].w} height={KALAT[x.kala].h} loading="lazy" decoding="async" /> : <img className="kl-paikkakuva" src={TENO_KUVA} {...respImg(TENO_KUVA, 'card')} alt="" width="1600" height="1067" loading="lazy" decoding="async" />}
+          <p><b>{x.teksti[0]}</b><span>{sidoLuvut(x.teksti[1])}</span></p>
+        </li>
+      ))}</ul>
+    </div>
   );
   return (
     <section id="kausi" className="ev-osio kl-osio" data-osa="kausi">
       <div className="ev-sisus">
-        <OsionOtsikko otsikko={t.otsikko} johdanto={t.johdanto} />
-        <div className="ev-paneeli kl-kausi">
-          <div className="kl-valittu" aria-live="polite">
-            <div className="kl-kk"><h3>{t.kuukaudessa[kk]}</h3><p>{sidoLuvut(t.vinkit[kk])}</p></div>
-            <div className="kl-ryhmat">{ryhma('kl-r-auki', Check, t.auki, auki)}{ryhma('kl-r-odottaa', Clock, t.odottaa, odottaa)}{ryhma('kl-r-kiinni', X, t.kiinni, kiinni)}</div>
-          </div>
-          <div className="kl-vuosi" style={{ '--kk': kk } as React.CSSProperties}>
-            <div className="kl-kuut" role="group" aria-label={t.johdanto}>
-              {t.kirjaimet.map((k, i) => (
-                <button key={i} type="button" aria-pressed={i === kk} aria-label={i === nyt ? `${t.kuukaudet[i]}, ${t.nyt}` : t.kuukaudet[i]} onClick={() => setKk(i)}>
-                  <span className="kl-kk-lyhyt">{k}</span><span className="kl-kk-pitka">{t.kuukaudet[i].slice(0, -3)}</span>
-                </button>
-              ))}
-            </div>
-            <ul className="kl-rivit">
-              {VUOSI.map((r) => {
-                const o = t.rivit[r.id];
-                return (
-                  <li key={r.id}>
-                    <div className="kl-rivi-nimi">
-                      {r.kala ? <img src={KALAT[r.kala].src} alt="" width={KALAT[r.kala].w} height={KALAT[r.kala].h} loading="lazy" decoding="async" /> : r.id === 'pilkki' ? <i><Snowflake aria-hidden="true" /></i> : <i><MapPin aria-hidden="true" /></i>}
-                      <p><b>{o.nimi}</b><span>{sidoLuvut(o.selite)}</span></p>
-                    </div>
-                    <div className="kl-rata" aria-hidden="true">
-                      {r.jaksot.map((j) => { const a = kohta(j[0], j[1] - 1), b = kohta(j[2], j[3]); return <i key={j.join()} className={`kl-${j[4]}`} style={{ left: `${a}%`, width: `${b - a}%` }} />; })}
-                    </div>
-                  </li>
-                );
-              })}
-            </ul>
-            <i className="kl-pylvas" aria-hidden="true" />
-          </div>
-          <ul className="kl-merkit">{(['paras', 'auki', 'kiinni', 'odottaa'] as const).map((m) => <li key={m}><i className={`kl-${m}`} aria-hidden="true" />{t.merkit[m]}</li>)}</ul>
+        <div aria-live="polite"><OsionOtsikko otsikko={t.otsikko.replace('{kk}', nimi.charAt(0).toLowerCase() + nimi.slice(1))} /></div>
+        <div className="kl-kuut" role="group" aria-label={t.valitse}>
+          {t.lyhyet.map((l, n) => <button key={l} type="button" aria-pressed={n === i} aria-label={t.kuukaudessa[n]} onClick={() => setI(n)}>{l}</button>)}
         </div>
+        <div className="ev-paneeli kl-kausi">
+          <div className="kl-kausikuva">
+            <Kuva key={kuva.kuva} src={kuva.kuva} alt="" kohta={kuva.kohta} />
+            <div><b>{nimi}</b><p>{sidoLuvut(t.vinkit[i])}</p></div>
+          </div>
+          <div className="kl-kausi-teksti">
+            <div className="kl-ryhma kl-r-auki">
+              <h3><Check aria-hidden="true" />{t.saat}</h3>
+              <ul className={`kl-luvalliset kl-n${saat.length}`}>{saat.map(({ id, teksti }) => (
+                <li key={id}><i><img src={KALAT[id].src} alt="" width={KALAT[id].w} height={KALAT[id].h} loading="lazy" decoding="async" /></i><b>{mitat.lajit[id].nimi}</b><span>{sidoLuvut(teksti)}</span></li>
+              ))}</ul>
+            </div>
+            {rivit('kl-r-paikka', MapPin, t.paikka, osa.map((id) => ({ avain: id, kala: id, teksti: [mitat.lajit[id].nimi, t.osittain[id]] })))}
+            {lohi ? rivit('kl-r-odottaa', Clock, t.odottaa, joet) : rivit('kl-r-kiinni', X, t.et, joet)}
+          </div>
+        </div>
+        <Vuosi t={t} />
       </div>
     </section>
+  );
+}
+/** Koko vuosi. Puhelimella kaavio avataan napauttamalla, leveällä ruudulla se on valmiiksi auki. */
+function Vuosi({ t }: { t: KalastusTekstit['kausi'] }) {
+  const [auki] = useState(() => typeof window !== 'undefined' && window.innerWidth >= 900);
+  return (
+    <details className="ev-paneeli kl-vuosi" open={auki}>
+      <summary><h3>{t.vuosi.otsikko}</h3><ChevronDown aria-hidden="true" /></summary>
+      <div>
+        <div className="kl-vuosikuut" aria-hidden="true">{t.lyhyet.map((l, n) => <span key={l}><i>{n + 1}</i><b>{l}</b></span>)}</div>
+        <ul className="kl-rivit">
+          {VUOSI.map((r) => {
+            const o = t.vuosi.rivit[r.id];
+            return (
+              <li key={r.id}>
+                <div className="kl-rivi-nimi">
+                  {r.kala ? <img src={KALAT[r.kala].src} alt="" width={KALAT[r.kala].w} height={KALAT[r.kala].h} loading="lazy" decoding="async" /> : r.id === 'pilkki' ? <i><Snowflake aria-hidden="true" /></i> : <img className="kl-paikkakuva" src={TENO_KUVA} {...respImg(TENO_KUVA, 'card')} alt="" width="1600" height="1067" loading="lazy" decoding="async" />}
+                  <p><b>{o.nimi}</b><span>{sidoLuvut(o.selite)}</span></p>
+                </div>
+                <div className="kl-rata" aria-hidden="true">
+                  {r.jaksot.map((j) => { const a = kohta(j[0], j[1] - 1), b = kohta(j[2], j[3]); return <i key={j.join()} className={`kl-${j[4]}`} style={{ left: `${a}%`, width: `${b - a}%` }} />; })}
+                </div>
+              </li>
+            );
+          })}
+        </ul>
+        <ul className="kl-merkit">{(['paras', 'auki', 'kiinni', 'odottaa'] as const).map((m) => <li key={m}><i className={`kl-${m}`} aria-hidden="true" />{t.vuosi.merkit[m]}</li>)}</ul>
+      </div>
+    </details>
   );
 }
 
@@ -431,7 +469,7 @@ export default function KalastusSisalto({ t }: { t: KalastusTekstit }) {
     <main className="kl">
       <Heratys t={t.heratys} />
       <Alamitat t={t.mitat} />
-      {t.kausi && <Kausi t={t.kausi} />}
+      <Kausi t={t.kausi} mitat={t.mitat} />
       <Joet t={t.joet} k={t.kuvat} paikat={t.paikat} />
       <TalviJaJarvet t={t.talviJaJarvet} k={t.kuvat} />
       <Norja t={t.norja} k={t.kuvat} />

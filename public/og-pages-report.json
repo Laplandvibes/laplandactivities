@@ -263,80 +263,78 @@
     "line": "Ice holes, salmon rivers, king crab",
     "kaudet": {
       "summer": {
-        "hero": "/images/activities/summer/salmon-fishing.webp",
-        "bytes": 133175,
-        "sha256": "afea06c098544e7913d17918b73acca6fdd91bd8e7845508ccc854562684863a",
-        "heroSha": "0d94ba542a85bc7a",
-        "bandH": 168,
-        "photoPct": 73.3,
-        "ink": 22230,
+        "hero": "/images/activities/summer/perhokalastaja-kaylankoski.webp",
+        "bytes": 219045,
+        "sha256": "83c2ce3d39b7f5b5a0ca7c0970467c7009644d3662be062a52c1d9d800236474",
+        "heroSha": "b1b59e438e90c5ff",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 22580,
         "inkBox": [
-          314,
-          28,
-          885,
-          132
+          382,
+          21,
+          816,
+          185
         ],
         "sanamerkki": "virallinen",
         "safe": true,
         "palkki": "yla",
         "xVapaa": true,
-        "accentP10": 5.06,
-        "accentMed": 5.06,
-        "whiteP10": 17.08,
-        "whiteMed": 17.08,
-        "mean": 67.7,
-        "centerSq": 77.2,
-        "photoRegion": 77.6,
-        "photoRegionRef": 77.6,
+        "accentP10": 3.27,
+        "accentMed": 3.28,
+        "whiteP10": 11.69,
+        "whiteMed": 11.81,
+        "mean": 150.2,
+        "centerSq": 142.8,
+        "photoRegion": 100.5,
+        "photoRegionRef": 100.5,
         "overlayPixels": 0,
         "maxDiff": 0,
         "fit": {
-          "size": 74,
-          "lines": 1,
-          "ts": 30,
-          "tagW": 466,
-          "fits": true,
-          "bandH": 168
+          "logoH": 44,
+          "ts": 49,
+          "tagW": 402,
+          "riveja": 2,
+          "fits": true
         },
         "contrastOk": true,
         "zeroOverlay": true,
         "errors": []
       },
       "winter": {
-        "hero": "/images/activities/summer/salmon-fishing.webp",
-        "bytes": 133175,
-        "sha256": "afea06c098544e7913d17918b73acca6fdd91bd8e7845508ccc854562684863a",
-        "heroSha": "0d94ba542a85bc7a",
-        "bandH": 168,
-        "photoPct": 73.3,
-        "ink": 22230,
+        "hero": "/images/activities/summer/perhokalastaja-kaylankoski.webp",
+        "bytes": 219045,
+        "sha256": "83c2ce3d39b7f5b5a0ca7c0970467c7009644d3662be062a52c1d9d800236474",
+        "heroSha": "b1b59e438e90c5ff",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 22580,
         "inkBox": [
-          314,
-          28,
-          885,
-          132
+          382,
+          21,
+          816,
+          185
         ],
         "sanamerkki": "virallinen",
         "safe": true,
         "palkki": "yla",
         "xVapaa": true,
-        "accentP10": 5.06,
-        "accentMed": 5.06,
-        "whiteP10": 17.08,
-        "whiteMed": 17.08,
-        "mean": 67.7,
-        "centerSq": 77.2,
-        "photoRegion": 77.6,
-        "photoRegionRef": 77.6,
+        "accentP10": 3.27,
+        "accentMed": 3.28,
+        "whiteP10": 11.69,
+        "whiteMed": 11.81,
+        "mean": 150.2,
+        "centerSq": 142.8,
+        "photoRegion": 100.5,
+        "photoRegionRef": 100.5,
         "overlayPixels": 0,
         "maxDiff": 0,
         "fit": {
-          "size": 74,
-          "lines": 1,
-          "ts": 30,
-          "tagW": 466,
-          "fits": true,
-          "bandH": 168
+          "logoH": 44,
+          "ts": 49,
+          "tagW": 402,
+          "riveja": 2,
+          "fits": true
         },
         "contrastOk": true,
         "zeroOverlay": true,
@@ -515,6 +513,466 @@
         "zeroOverlay": true,
         "errors": [],
         "samaKuinKesa": true
+      }
+    }
+  },
+  "fishing-sv": {
+    "route": "/fishing",
+    "line": "Fiske i Lappland och Norra ishavet",
+    "kieli": "sv",
+    "kaudet": {
+      "winter": {
+        "hero": "/images/activities/summer/perhokalastaja-kaylankoski.webp",
+        "bytes": 219447,
+        "sha256": "10b78690186121aabeab2d65f08ab13a118a8e092e591f7514b7e7ed25493e33",
+        "heroSha": "b1b59e438e90c5ff",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 23198,
+        "inkBox": [
+          382,
+          21,
+          816,
+          176
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 3.27,
+        "accentMed": 3.28,
+        "whiteP10": 11.69,
+        "whiteMed": 11.81,
+        "mean": 150,
+        "centerSq": 142.5,
+        "photoRegion": 100.5,
+        "photoRegionRef": 100.5,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "logoH": 44,
+          "ts": 49,
+          "tagW": 406,
+          "riveja": 2,
+          "fits": true
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": []
+      }
+    }
+  },
+  "fishing-fr": {
+    "route": "/fishing",
+    "line": "Pêche en Laponie et dans l’océan Arctique",
+    "kieli": "fr",
+    "kaudet": {
+      "winter": {
+        "hero": "/images/activities/summer/perhokalastaja-kaylankoski.webp",
+        "bytes": 222800,
+        "sha256": "7571c2ffd003af87edcf2b05c9c19ba91fcbf01f795858f6eff5ab51402aa4e1",
+        "heroSha": "b1b59e438e90c5ff",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 26022,
+        "inkBox": [
+          352,
+          21,
+          848,
+          185
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 3.27,
+        "accentMed": 3.28,
+        "whiteP10": 11.67,
+        "whiteMed": 11.79,
+        "mean": 149.4,
+        "centerSq": 141.2,
+        "photoRegion": 100.5,
+        "photoRegionRef": 100.5,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "logoH": 44,
+          "ts": 49,
+          "tagW": 498,
+          "riveja": 2,
+          "fits": true
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": []
+      }
+    }
+  },
+  "fishing-de": {
+    "route": "/fishing",
+    "line": "Angeln in Lappland & im Nordmeer",
+    "kieli": "de",
+    "kaudet": {
+      "winter": {
+        "hero": "/images/activities/summer/perhokalastaja-kaylankoski.webp",
+        "bytes": 219402,
+        "sha256": "498d713e63569e33624c7b3eba9d5fd9d458faa58a2a17538d60cccf171762f1",
+        "heroSha": "b1b59e438e90c5ff",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 23451,
+        "inkBox": [
+          380,
+          21,
+          818,
+          176
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 3.27,
+        "accentMed": 3.28,
+        "whiteP10": 11.69,
+        "whiteMed": 11.81,
+        "mean": 150,
+        "centerSq": 142.3,
+        "photoRegion": 100.5,
+        "photoRegionRef": 100.5,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "logoH": 44,
+          "ts": 49,
+          "tagW": 440,
+          "riveja": 2,
+          "fits": true
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": []
+      }
+    }
+  },
+  "fishing-it": {
+    "route": "/fishing",
+    "line": "Pesca in Lapponia e nell’oceano Artico",
+    "kieli": "it",
+    "kaudet": {
+      "winter": {
+        "hero": "/images/activities/summer/perhokalastaja-kaylankoski.webp",
+        "bytes": 220723,
+        "sha256": "4cf947110cb6bafaabd5ee66a59cfde9684ff207a75fba866047cb8558f980e2",
+        "heroSha": "b1b59e438e90c5ff",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 24342,
+        "inkBox": [
+          376,
+          21,
+          826,
+          176
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 3.27,
+        "accentMed": 3.28,
+        "whiteP10": 11.69,
+        "whiteMed": 11.81,
+        "mean": 149.8,
+        "centerSq": 141.9,
+        "photoRegion": 100.5,
+        "photoRegionRef": 100.5,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "logoH": 44,
+          "ts": 49,
+          "tagW": 454,
+          "riveja": 2,
+          "fits": true
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": []
+      }
+    }
+  },
+  "fishing-nl": {
+    "route": "/fishing",
+    "line": "Vissen in Lapland en de Noordelijke IJszee",
+    "kieli": "nl",
+    "kaudet": {
+      "winter": {
+        "hero": "/images/activities/summer/perhokalastaja-kaylankoski.webp",
+        "bytes": 224481,
+        "sha256": "642fa1e47c5e5b442ac69dff16e9a26ab7d2354731d4818faa1f7f7175e61aca",
+        "heroSha": "b1b59e438e90c5ff",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 26889,
+        "inkBox": [
+          350,
+          21,
+          850,
+          185
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 3.27,
+        "accentMed": 3.28,
+        "whiteP10": 11.67,
+        "whiteMed": 11.79,
+        "mean": 149.2,
+        "centerSq": 140.8,
+        "photoRegion": 100.5,
+        "photoRegionRef": 100.5,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "logoH": 44,
+          "ts": 49,
+          "tagW": 501,
+          "riveja": 2,
+          "fits": true
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": []
+      }
+    }
+  },
+  "fishing-es": {
+    "route": "/fishing",
+    "line": "Pesca en Laponia y el océano Ártico",
+    "kieli": "es",
+    "kaudet": {
+      "winter": {
+        "hero": "/images/activities/summer/perhokalastaja-kaylankoski.webp",
+        "bytes": 219951,
+        "sha256": "6f88f75c80e9177cfbab964be6f5d5bb57ea417816c5f34e1e505e82637873a0",
+        "heroSha": "b1b59e438e90c5ff",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 23148,
+        "inkBox": [
+          382,
+          21,
+          816,
+          185
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 3.27,
+        "accentMed": 3.28,
+        "whiteP10": 11.69,
+        "whiteMed": 11.81,
+        "mean": 150.1,
+        "centerSq": 142.5,
+        "photoRegion": 100.5,
+        "photoRegionRef": 100.5,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "logoH": 44,
+          "ts": 49,
+          "tagW": 413,
+          "riveja": 2,
+          "fits": true
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": []
+      }
+    }
+  },
+  "fishing-pt-br": {
+    "route": "/fishing",
+    "line": "Pesca na Lapônia e no Oceano Ártico",
+    "kieli": "pt-BR",
+    "kaudet": {
+      "winter": {
+        "hero": "/images/activities/summer/perhokalastaja-kaylankoski.webp",
+        "bytes": 220268,
+        "sha256": "b36a310f1d876a187ecd94fa35bc2265473b620a7747ba9c7830b569ca58a0da",
+        "heroSha": "b1b59e438e90c5ff",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 23587,
+        "inkBox": [
+          382,
+          21,
+          817,
+          176
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 3.27,
+        "accentMed": 3.28,
+        "whiteP10": 11.69,
+        "whiteMed": 11.81,
+        "mean": 149.9,
+        "centerSq": 142.3,
+        "photoRegion": 100.5,
+        "photoRegionRef": 100.5,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "logoH": 44,
+          "ts": 49,
+          "tagW": 436,
+          "riveja": 2,
+          "fits": true
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": []
+      }
+    }
+  },
+  "fishing-ja": {
+    "route": "/fishing",
+    "line": "ラップランドと北極海の釣り",
+    "kieli": "ja",
+    "kaudet": {
+      "winter": {
+        "hero": "/images/activities/summer/perhokalastaja-kaylankoski.webp",
+        "bytes": 218145,
+        "sha256": "f62e9056e0c604ae1e587335bf92d7d239e2f6b2eda1c6cb911bb8980e10bb36",
+        "heroSha": "b1b59e438e90c5ff",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 16477,
+        "inkBox": [
+          314,
+          47,
+          880,
+          152
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 3.25,
+        "accentMed": 3.25,
+        "whiteP10": 11.69,
+        "whiteMed": 11.79,
+        "mean": 151.7,
+        "centerSq": 145.6,
+        "photoRegion": 100.5,
+        "photoRegionRef": 100.5,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "logoH": 44,
+          "ts": 45,
+          "tagW": 585,
+          "riveja": 1,
+          "fits": true
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": []
+      }
+    }
+  },
+  "fishing-ko": {
+    "route": "/fishing",
+    "line": "라플란드와 북극해에서 즐기는 낚시",
+    "kieli": "ko",
+    "kaudet": {
+      "winter": {
+        "hero": "/images/activities/summer/perhokalastaja-kaylankoski.webp",
+        "bytes": 221906,
+        "sha256": "7da81d50755bc0a166e23675143a53c33898f380feba10b94b8fc496dfad35ba",
+        "heroSha": "b1b59e438e90c5ff",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 20014,
+        "inkBox": [
+          380,
+          21,
+          818,
+          179
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 3.27,
+        "accentMed": 3.28,
+        "whiteP10": 11.69,
+        "whiteMed": 11.89,
+        "mean": 150.7,
+        "centerSq": 143.8,
+        "photoRegion": 100.5,
+        "photoRegionRef": 100.5,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "logoH": 44,
+          "ts": 44,
+          "tagW": 449,
+          "riveja": 2,
+          "fits": true
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": []
+      }
+    }
+  },
+  "fishing-zh-cn": {
+    "route": "/fishing",
+    "line": "拉普兰与北冰洋钓鱼指南",
+    "kieli": "zh-CN",
+    "kaudet": {
+      "winter": {
+        "hero": "/images/activities/summer/perhokalastaja-kaylankoski.webp",
+        "bytes": 223033,
+        "sha256": "b30f0ccd308cbe31da46b3a7b7fc5fdbaa0dbf053f3d8ba41cf2bd6f84cc4df1",
+        "heroSha": "b1b59e438e90c5ff",
+        "vari": "vaalea",
+        "photoPct": 60.8,
+        "ink": 25950,
+        "inkBox": [
+          303,
+          41,
+          895,
+          157
+        ],
+        "sanamerkki": "virallinen",
+        "safe": true,
+        "palkki": "yla",
+        "xVapaa": true,
+        "accentP10": 3.25,
+        "accentMed": 3.27,
+        "whiteP10": 11.69,
+        "whiteMed": 11.79,
+        "mean": 149.3,
+        "centerSq": 141.1,
+        "photoRegion": 100.5,
+        "photoRegionRef": 100.5,
+        "overlayPixels": 0,
+        "maxDiff": 0,
+        "fit": {
+          "logoH": 44,
+          "ts": 54,
+          "tagW": 594,
+          "riveja": 1,
+          "fits": true
+        },
+        "contrastOk": true,
+        "zeroOverlay": true,
+        "errors": []
       }
     }
   }

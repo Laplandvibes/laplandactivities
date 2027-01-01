@@ -24,14 +24,20 @@ export interface KalastusTekstit {
     muistaOtsikko: string;
     muista: { otsikko: string; teksti: string; linkki: string }[];
   };
-  /** Kieli ilman kausitekstejä näyttää sivun ilman kausiosiota. */
-  kausi?: {
-    otsikko: string; johdanto: string; kuukaudet: string[]; kuukaudessa: string[]; kirjaimet: string[];
-    nyt: string; auki: string; kiinni: string; odottaa: string;
+  kausi: {
+    /** {kk} korvataan kuukaudella, esimerkiksi "tammikuussa". */
+    otsikko: string;
+    kuukaudessa: string[]; lyhyet: string[]; valitse: string;
     /** Yksi lause kuukaudesta: mitä silloin kannattaa tehdä. */
     vinkit: string[];
-    rivit: Record<KausiId, { nimi: string; selite: string; auki: string; kiinni: string; osittain: string }>;
-    merkit: { auki: string; paras: string; kiinni: string; odottaa: string };
+    saat: string; paikka: string; odottaa: string; et: string;
+    /** {cm} korvataan alamitalla, ja kaksi mittaa yhdistetään sanalla `tai`. */
+    mitta: string; tai: string;
+    /** Kala, jota saa kalastaa vain osassa paikoista: missä saa ja missä ei. */
+    osittain: { harjus: string; taimen: string; siika: string };
+    simojoella: string;
+    lohiTornio: [string, string]; lohiJoissa: [string, string]; teno: [string, string];
+    vuosi: { otsikko: string; rivit: Record<KausiId, { nimi: string; selite: string }>; merkit: { auki: string; paras: string; kiinni: string; odottaa: string } };
   };
   joet: {
     otsikko: string; johdanto: string;

@@ -80,11 +80,12 @@
     "appendSiteName": false,
     "copyKey": "fishing",
     "ogImage": "/og/fishing.jpg",
-    "ogImageByLang": { "fi": "/og/fishing-fi.jpg" },
+    "ogImageByLang": { "fi": "/og/fishing-fi.jpg", "sv": "/og/fishing-sv.jpg", "de": "/og/fishing-de.jpg", "fr": "/og/fishing-fr.jpg", "es": "/og/fishing-es.jpg", "it": "/og/fishing-it.jpg", "nl": "/og/fishing-nl.jpg", "pt-BR": "/og/fishing-pt-br.jpg", "ja": "/og/fishing-ja.jpg", "ko": "/og/fishing-ko.jpg", "zh-CN": "/og/fishing-zh-cn.jpg" },
     "ogCard": {
       "hero": "/images/activities/summer/perhokalastaja-kaylankoski.webp",
       "line": "Ice holes, salmon rivers, king crab",
-      "lineFi": "Kalastus Lapissa ja Jäämerellä"
+      "lineFi": "Kalastus Lapissa ja Jäämerellä",
+      "lines": { "sv": "Fiske i Lappland och Norra ishavet", "de": "Angeln in Lappland & im Nordmeer", "fr": "Pêche en Laponie et dans l’océan Arctique", "es": "Pesca en Laponia y el océano Ártico", "it": "Pesca in Lapponia e nell’oceano Artico", "nl": "Vissen in Lapland en de Noordelijke IJszee", "pt-BR": "Pesca na Lapônia e no Oceano Ártico", "ja": "ラップランドと北極海の釣り", "ko": "라플란드와 북극해에서 즐기는 낚시", "zh-CN": "拉普兰与北冰洋钓鱼指南" }
     }
   },
   {
