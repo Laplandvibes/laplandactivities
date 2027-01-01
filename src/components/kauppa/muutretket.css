@@ -9,6 +9,7 @@
 .mr-nimi { grid-column: 2 / 4; min-width: 0; }
 .mr-nimi b { display: block; font-size: 16px; font-weight: 650; line-height: 1.25; text-wrap: pretty; }
 .mr-nimi span { display: block; margin-top: 1px; font-size: 14.5px; line-height: 1.35; color: #334155; text-wrap: pretty; }
+.mr-nimi em { font-style: normal; white-space: nowrap; }
 .mr li > i { grid-column: 2; font-size: 16px; font-style: normal; font-weight: 700; white-space: nowrap; }
 .mr li > a { grid-column: 3; display: inline-flex; align-items: center; min-height: 28px; font-size: 15px; font-weight: 700; color: #002F6C; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
 .mr li > a::after { content: ""; position: absolute; inset: 0; }

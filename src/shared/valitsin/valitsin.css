@@ -12,7 +12,7 @@
 .va-piilo { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 .va-lukittu { overflow: hidden; }
-.va-paneeli { position: fixed; inset: auto 0 0; width: 100%; max-width: none; max-height: min(92vh, 92dvh); margin: 0; padding: 0; overflow: hidden; border: 0; border-radius: 26px 26px 0 0; background: #fff; color: #0F172A; font-family: inherit; text-align: left; }
+.va-paneeli { position: fixed; inset: auto 0 0; width: 100%; max-width: none; max-height: min(92vh, 92dvh); margin: 0; padding: 0; overflow: hidden; border: 0; border-radius: 26px 26px 0 0; outline: 0; background: #fff; color: #0F172A; font-family: inherit; text-align: left; }
 .va-paneeli[open] { display: flex; animation: va-ylos .28s cubic-bezier(.22, 1, .36, 1); }
 .va-paneeli::backdrop { background: rgb(0 26 61 / .55); animation: va-esiin .2s; }
 @keyframes va-ylos { from { transform: translateY(100%); } }
@@ -24,7 +24,7 @@
 .va-sisus h2 { font-family: inherit; font-size: 24px; font-weight: 760; line-height: 1.15; letter-spacing: -.02em; color: #0F172A; text-wrap: balance; }
 .va-sulje { flex: none; min-height: 44px; margin: 0 -8px 0 0; padding: 0 8px; border: 0; border-radius: 10px; background: none; font-family: inherit; font-size: 16px; font-weight: 700; line-height: 1.2; color: #002F6C; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .va-sulje:hover { background: #E4EDF8; }
-.va-kohdat { display: grid; flex: 1 1 auto; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 6px 18px 10px; -webkit-overflow-scrolling: touch; }
+.va-kohdat { display: grid; flex: 1 1 auto; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: max-content; gap: 9px; min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 6px 18px 10px; -webkit-overflow-scrolling: touch; }
 .va-kohdat[data-palstat="2"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .va-kohdat[data-palstat="1"] { grid-template-columns: minmax(0, 1fr); }
 .va-kohta { min-width: 0; min-height: 54px; margin: 0; padding: 4px 6px; border: 1.5px solid #9DB4D2; border-radius: 14px; background: #fff; font-family: inherit; font-size: 16px; font-weight: 650; line-height: 1.2; letter-spacing: -.01em; text-align: center; color: #0F172A; cursor: pointer; transition: border-color .12s, background .12s; }
@@ -46,6 +46,7 @@
 .va-paneeli :is(.va-kohta, .va-sulje, .va-alas button):focus-visible { outline: 3px solid #DB2777; outline-offset: 2px; }
 .va-alas button:focus-visible { outline-color: #002F6C; }
 .va-sisus:not(:has(.va-alas)) .va-kohdat { padding-bottom: calc(18px + env(safe-area-inset-bottom)); }
+@media (max-width: 379.98px) { .va-kohta--kuva { font-size: 13.5px; letter-spacing: -.035em; } }
 @media (min-width: 420px) and (max-width: 767.98px) { .va-kuva { height: 84px; } .va-kohta--kuva { font-size: 16px; } }
 @media (min-width: 768px) {
   .va-paneeli--alla { position: absolute; inset: auto; max-height: none; border: 1.5px solid #9DB4D2; border-radius: 20px; box-shadow: 0 24px 50px -18px rgb(0 47 108 / .55); scroll-margin: 16px; }
