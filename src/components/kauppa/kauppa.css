@@ -5,17 +5,18 @@
 
 /* ── Yläosa: kuva yläpalkin alla, otsikko kuvan päällä ── */
 /* --kp-kuva-k = valokuvan koko korkeus (3:2). Kuvassa kaari on 5–16 %, koirat 52–64,5 % ja reen köysi 78 % alkaen. Yläosa näyttää kuvan
-   kaaresta koirien alle, ja haku alkaa 8 px koirien alapuolelta. Alin viidennes (köysi ja reen nimi) jää aina piiloon. */
-.kp-yla { --kp-kuva-k: max(400px, 68vw); --kp-alku: .02; --kp-peitto: 54px; position: relative; height: calc(75px + (.645 - var(--kp-alku)) * var(--kp-kuva-k) + var(--kp-peitto)); color: #fff; }
-.kp-kuva { position: absolute; inset: 67px 0 0; overflow: hidden; background: #0A2552; -webkit-mask-image: linear-gradient(#000 calc(100% - 46px), transparent); mask-image: linear-gradient(#000 calc(100% - 46px), transparent); }
-.kp-kuva img { position: absolute; top: calc(-1 * var(--kp-alku) * var(--kp-kuva-k)); left: calc(50% - .75 * var(--kp-kuva-k)); width: calc(1.5 * var(--kp-kuva-k)); max-width: none; height: var(--kp-kuva-k); object-fit: cover; }
+   kaaresta koirien alle, ja haku alkaa 8 px koirien alapuolelta. Alin viidennes (köysi ja reen nimi) jää aina piiloon.
+   --kp-nakyy = montako pikseliä kuvasta näkyy haun yläpuolella. Kuva on aina koko ikkunan levyinen (Vesa 1.1.2027 kapeasta kaistasta:
+   "heroo kuva ja yläosio ei ole paras tälläisenään, jotenkin navigaatiokin hukkuu"), ja valkoinen viiva erottaa sen yläpalkista. */
+.kp-yla { --kp-kuva-k: max(400px, 68vw); --kp-nakyy: calc(.625 * var(--kp-kuva-k)); --kp-peitto: 54px; position: relative; height: calc(79px + var(--kp-nakyy) + var(--kp-peitto)); color: #fff; }
+.kp-kuva { position: absolute; inset: 67px 0 0; overflow: hidden; border-top: 4px solid #fff; background: #C9D6E6; -webkit-mask-image: linear-gradient(#000 calc(100% - 46px), transparent); mask-image: linear-gradient(#000 calc(100% - 46px), transparent); }
+.kp-kuva img { position: absolute; top: calc(var(--kp-nakyy) - .645 * var(--kp-kuva-k)); left: calc(50% - .75 * var(--kp-kuva-k)); width: calc(1.5 * var(--kp-kuva-k)); max-width: none; height: var(--kp-kuva-k); object-fit: cover; }
 /* Tummansininen sävy vain otsikon kohdalla, kaaren ja koirien välissä. */
-.kp-kuva::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(0 47 108 / 0) 0, rgb(0 47 108 / .12) 17%, rgb(0 47 108 / .5) 31%, rgb(0 47 108 / .6) 60%, rgb(0 47 108 / 0) 73%); }
+.kp-kuva::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(0 47 108 / 0) 0, rgb(0 47 108 / .12) 17%, rgb(0 47 108 / .36) 31%, rgb(0 47 108 / .5) 60%, rgb(0 47 108 / 0) 73%); }
 .kp-yla > .ev-sisus { position: absolute; z-index: 1; left: 0; right: 0; bottom: calc(var(--kp-peitto) + 8px + .125 * var(--kp-kuva-k) + 6px); }
 .kp-yla h1 { font-family: var(--font-body); max-width: 10.1em; font-size: clamp(31px, 8.9vw, 42px); font-weight: 780; line-height: 1.03; letter-spacing: -.036em; text-wrap: balance; text-shadow: 0 2px 14px rgb(4 20 48 / .5); }
 .kp-yla p { text-shadow: 0 1px 10px rgb(4 20 48 / .7); }
 .kp-rivi { margin-top: 5px; font-size: clamp(18px, 4.9vw, 22px); font-weight: 680; line-height: 1.2; letter-spacing: -.02em; }
-.kp-johdanto { display: none; }
 
 /* Listasivulla ei ole kuvaa: otsikko ja haku ovat heti yläpalkin alla. */
 .kp--lista { padding-top: 67px; }
@@ -142,16 +143,15 @@
   .kp-haku { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: -60px; padding: 14px; }
   .kp-lajit button { width: 116px; }
 }
-/* Tietokoneella kuva on iso ja oikeassa reunassa, ja otsikko on sen vasemmalla puolella. Kuvan korkeus tulee näytön korkeudesta, jotta haku,
-   lajit ja ensimmäisten korttien yläreuna mahtuvat samaan ruutuun (455 px = yläpalkki, haku, lajit, Mitä tänään ja tulosrivi). */
+/* Tietokoneella kuva ulottuu reunasta reunaan ja otsikko on vasemmalla taivaalla. Näkyvä osa on 52 % kuvasta: käsi, kaari ja koirat. Matalalla
+   näytöllä sitä on vähemmän, jotta haku ja lajit mahtuvat ensimmäiseen ruutuun (275 px = yläpalkki, haku ja lajit). */
 @media (min-width: 1024px) {
-  .kp-yla { --kp-alku: .07; --kp-kuva-k: clamp(600px, min(58.7vw, (100vh - 455px) / .575), 1500px); --kp-kuva-k: clamp(600px, min(58.7vw, (100svh - 455px) / .575), 1500px); --kp-peitto: 48px; }
-  .kp-kuva img { left: auto; right: 0; }
-  .kp-kuva::after { --kp-alue: calc(100vw - 1.5 * var(--kp-kuva-k)); background: linear-gradient(90deg, #0A2552 0, #0A2552 var(--kp-alue), rgb(6 28 66 / .78) calc(var(--kp-alue) + .2 * var(--kp-kuva-k)), rgb(6 28 66 / .4) calc(var(--kp-alue) + .46 * var(--kp-kuva-k)), rgb(6 28 66 / 0) calc(var(--kp-alue) + .68 * var(--kp-kuva-k))); }
-  .kp-yla > .ev-sisus { top: 67px; bottom: var(--kp-peitto); display: grid; align-content: center; }
-  .kp-yla h1 { max-width: 10.1em; font-size: clamp(50px, .105 * var(--kp-kuva-k), 104px); line-height: 1.01; }
-  .kp-rivi { margin-top: 12px; font-size: clamp(23px, .042 * var(--kp-kuva-k), 42px); color: #DCE9F7; }
-  .kp-johdanto { display: block; max-width: 24em; margin-top: 14px; font-size: clamp(18px, .024 * var(--kp-kuva-k), 23px); font-weight: 550; line-height: 1.4; }
+  .kp-yla { --kp-kuva-k: 66.67vw; --kp-nakyy: max(400px, min(34.67vw, 100vh - 275px)); --kp-nakyy: max(400px, min(34.67vw, 100svh - 275px)); --kp-peitto: 48px; }
+  /* Sävy vain otsikon takana taivaalla. Lumi, koirat ja oikea puoli ovat kuvan omissa väreissä. */
+  .kp-kuva::after { bottom: auto; height: calc(var(--kp-nakyy) - .1 * var(--kp-kuva-k)); background: linear-gradient(90deg, rgb(3 30 74 / .46) 0, rgb(3 30 74 / .43) 36%, rgb(3 30 74 / 0) 60%); -webkit-mask-image: linear-gradient(#000 74%, transparent); mask-image: linear-gradient(#000 74%, transparent); }
+  .kp-yla > .ev-sisus { top: 71px; bottom: calc(var(--kp-peitto) + 8px + .15 * var(--kp-kuva-k)); display: grid; align-content: center; }
+  .kp-yla h1 { max-width: 10.1em; font-size: clamp(50px, .14 * var(--kp-nakyy), 104px); line-height: 1.01; }
+  .kp-rivi { margin-top: 12px; font-size: clamp(23px, .056 * var(--kp-nakyy), 42px); }
   .kp-haku { grid-template-columns: minmax(0, 1.12fr) repeat(3, minmax(0, 1fr)) auto; gap: 10px; margin-top: -48px; padding: 14px; }
   .kp-kentta { height: 60px; }
   .kp-kentta label { top: 9px; left: 15px; }
@@ -184,7 +184,7 @@
   .kp-ruudukko { gap: 20px; }
 }
 @media (min-width: 1680px) {
-  .kp-yla { --kp-peitto: 62px; --kp-kuva-k: clamp(600px, min(58.7vw, (100vh - 500px) / .575), 1500px); --kp-kuva-k: clamp(600px, min(58.7vw, (100svh - 500px) / .575), 1500px); }
+  .kp-yla { --kp-peitto: 62px; }
   .kp-haku { margin-top: -62px; padding: 18px; }
   .kp--lista .kp-haku { margin-top: 20px; }
   .kp-listaots h1 { font-size: 66px; }

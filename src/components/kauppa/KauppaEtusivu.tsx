@@ -4,7 +4,6 @@ import { currentSeason } from '../../i18n/seasonWords';
 import { useLang } from '../../i18n/useLang';
 import { useKauppa } from '../../lib/useKauppa';
 import HeroSlider from '../HeroSlider';
-import { sido } from '../osat/apu';
 import KauppaTulokset from './Kauppa';
 import KauppaHaku from './KauppaHaku';
 import LajiLaatat from './LajiLaatat';
@@ -25,7 +24,6 @@ export default function KauppaEtusivu({ t }: { t: KauppaCopy }) {
         <div className="ev-sisus">
           <h1>{COPY[lang].hero.h1}</h1>
           {currentSeason() === 'winter' && <p className="kp-rivi">{COPY[lang].hero.sledLine}</p>}
-          <p className="kp-johdanto">{t.leadAlku} {sido(t.lead)}</p>
         </div>
       </header>
       <div className="ev-sisus">

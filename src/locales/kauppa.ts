@@ -9,7 +9,6 @@ import { TANAAN_FI, type TanaanTekstit } from '../shared/tanaan/tekstit';
  */
 export interface KauppaCopy {
   /** Alku näkyy vain tabletista ylöspäin, jotta puhelimella on yksi rivi. */
-  leadAlku: string; lead: string;
   mita: string; missa: string; milloin: string; hinta: string;
   kaikkiLajit: string; kokoLappi: string; milloinVain: string; eiRajaa: string;
   nayta: { yksi: string; monta: string };
@@ -35,7 +34,6 @@ export interface KauppaCopy {
 }
 
 const fi: KauppaCopy = {
-  leadAlku: 'Lapin retket samassa paikassa.', lead: 'Valitse sopiva ja varaa heti.',
   mita: 'Mitä', missa: 'Missä', milloin: 'Milloin', hinta: 'Hinta enintään',
   kaikkiLajit: 'Kaikki retket', kokoLappi: 'Koko Lappi', milloinVain: 'Milloin vain', eiRajaa: 'Ei ylärajaa',
   nayta: { yksi: 'Näytä {n} retki', monta: 'Näytä {n} retkeä' },
