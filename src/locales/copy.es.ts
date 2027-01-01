@@ -33,7 +33,7 @@ const es: SectionCopy = {
       stories: [
         {
           title: 'En el Teno hay muy poco salmón',
-          body: 'El Teno fue uno de los mayores ríos salmoneros del mundo. El salmón disminuyó tanto que Finlandia y Noruega prohibieron su pesca en 2021. La prohibición sigue en vigor al menos hasta el 31 de diciembre de 2026. Con permiso se puede pescar tímalo y corégono.',
+          body: 'El Teno fue uno de los mayores ríos salmoneros del mundo. El salmón disminuyó tanto que Finlandia y Noruega prohibieron su pesca en 2021. La prohibición continuó en el verano de 2026. Las normas del verano de 2027 todavía no se han decidido. En el verano de 2026 se podía pescar tímalo y corégono con permiso.',
         },
         {
           title: 'El salmón rosado no es de aquí',
@@ -62,15 +62,15 @@ const es: SectionCopy = {
       cards: [
         {
           name: 'Tornio–Muonio–Könkämäeno',
-          badge: 'Salmón abierto 2026',
-          body: 'Es el mejor lugar para el salmón mientras su pesca esté cerrada en el Teno. El río está en la frontera entre Finlandia y Suecia. Hay buenos sitios en Pello, Kolari, Muonio y Enontekiö. En el verano de 2026 se podía pescar salmón del 8 de junio al 15 de agosto.',
+          badge: 'Normas de 2027 pendientes',
+          body: 'En el verano de 2026 aquí se podía pescar salmón mientras en el Teno estaba prohibido. El río está en la frontera entre Finlandia y Suecia. Hay buenos sitios en Pello, Kolari, Muonio y Enontekiö. En el verano de 2026 se podía pescar salmón del 8 de junio al 15 de agosto.',
           crNote: 'Suelte todas las truchas. Cuando haya sacado dos salmones, deje de pescar salmón.',
           officialLabel: 'Comprar permiso, eräluvat.fi zona 2502',
         },
         {
           name: 'Teno / Tana',
-          badge: 'Salmón cerrado 2026',
-          body: 'La pesca de salmón está prohibida al menos hasta el 31 de diciembre de 2026. En el verano de 2026 se podía pescar tímalo, corégono y trucha con mosca. El permiso costaba 20 € al día. Cómprelo solo en tenonkalaluvat.fi.',
+          badge: 'Normas de 2027 pendientes',
+          body: 'Las normas del verano de 2027 todavía no se han decidido. En el verano de 2026 la pesca de salmón estaba prohibida, pero se podía pescar tímalo, corégono y trucha con mosca. El permiso costaba 20 € al día. Cómprelo solo en tenonkalaluvat.fi.',
           crNote: 'No está permitido quedarse con salmones ni con salvelinos. Si pesca un salmón por accidente, suéltelo de inmediato.',
           officialLabel: 'Comprar permiso, tenonkalaluvat.fi',
         },
@@ -90,7 +90,7 @@ const es: SectionCopy = {
         },
         {
           name: 'Simojoki',
-          badge: 'Salmón abierto 2026',
+          badge: 'Salmón y trucha',
           body: 'Un río salmonero en el sur de Laponia. Cada día puede quedarse con un salmón y con un máximo de tres salmónidos en total. En verano la pesca está prohibida desde el lunes a las 19:00 hasta el martes a las 19:00. En otoño el río está cerrado del 1 de septiembre al 30 de noviembre.',
           crNote: 'Quédese solo con lo que vaya a comer. Suelte el resto.',
           officialLabel: 'Leer las normas, simojoki.com',
@@ -121,12 +121,12 @@ const es: SectionCopy = {
         { label: "Cierre semanal", text: "Del domingo a las 19:00 al lunes a las 19:00." },
         { label: "16–25 ago", text: "Use solo mosca o señuelo y un anzuelo sin arponcillo. Suelte de inmediato los salmones de más de 65 cm." },
         { label: "Trucha", text: "Suelte todas las truchas, vivas o muertas." },
-        { label: "Tímalo", text: "Al menos 30 cm en el norte y 35 cm al sur del paralelo 67." },
+        { label: "Tímalo", text: "Al menos 30 cm en el norte y 35 cm al sur del paralelo 67. Vedado del 1 de abril al 31 de mayo." },
         { label: "Desde una embarcación", text: "Cuatro cañas como máximo. El bichero está prohibido." },
         { label: "Parte de capturas", text: "Presente el parte en un plazo de 14 días. Incluya también los peces que haya soltado." },
         { label: "Permisos", text: "Necesita el permiso de la zona 2502 y pagar la tasa nacional de pesca." },
       ],
-      verifyLine: 'Estas normas son del verano de 2026. Las nuevas se fijan en primavera. Compruébelas en eräluvat.fi antes del viaje.',
+      verifyLine: 'Estas normas se hicieron para el verano de 2026 y siguen en vigor hasta el 31 de mayo de 2027. Las del verano de 2027 se fijan en primavera. Compruébelas en eräluvat.fi antes del viaje.',
       ctaStay: 'Ver alojamientos en Pello',
     },
     iceFishing: {
@@ -154,15 +154,15 @@ const es: SectionCopy = {
     },
     teno: {
       title: 'El Teno, en detalle',
-      body: 'El Teno es la frontera entre Finlandia y Noruega. La pesca de salmón está prohibida desde 2021, y se decide cada año. La prohibición sigue en vigor al menos hasta el 31 de diciembre de 2026.',
-      whatYouCan: 'En el verano de 2026 se podía pescar tímalo, corégono y trucha con mosca del 10 de junio al 20 de agosto. El permiso costaba 20 € al día para adultos y 10 € para menores de 18 años. Además había que pagar la tasa nacional de pesca.',
+      body: 'El Teno es la frontera entre Finlandia y Noruega. La pesca de salmón está prohibida desde 2021, y se decide cada año. Para el verano de 2027 todavía no hay decisión. Consulte tenonkalatalousalue.fi antes del viaje.',
+      whatYouCan: 'En el verano de 2026 se podía pescar tímalo, corégono y trucha con mosca del 10 de junio al 10 de agosto, y hasta el 20 de agosto en zonas señaladas aparte. El permiso costaba 20 € al día para adultos y 10 € para menores de 18 años. Además había que pagar la tasa nacional de pesca.',
       warnThirdParty: 'Compre el permiso solo en tenonkalaluvat.fi. Un permiso comprado en otro sitio no vale.',
     },
     norway: {
       title: 'Pesca de mar y cangrejo real en Noruega',
       seaBody: 'En Noruega puede pescar gratis en el mar con caña o con línea de mano. No puede usar redes ni nasas. Está prohibido vender la captura. El bacalao debe medir al menos 44 cm en mar abierto y 55 cm cerca de la costa. El fletán debe medir al menos 84 cm, y los de más de 2 metros hay que soltarlos. Manténgase a 100 metros de las piscifactorías y use chaleco salvavidas.',
       exportTitle: 'Cuándo se puede llevar el pescado a casa',
-      exportBody: 'Puede comer el pescado en Noruega. Solo puede llevárselo a casa si pescó con una empresa registrada. En 2026 el límite es de 15 kg dos veces al año. A partir del 1 de enero de 2027 el límite es de 10 kg dos veces al año. No puede llevarse un pez trofeo además del límite. La empresa le da un documento para la frontera. Para pescar hay que tener al menos 12 años.',
+      exportBody: 'Puede comer el pescado en Noruega. Solo puede llevárselo a casa si pescó con una empresa registrada. El límite es de 10 kg dos veces al año. No puede llevarse un pez trofeo además del límite. La empresa le da un documento para la frontera. Para pescar hay que tener al menos 12 años.',
       crabTitle: 'Cangrejo real solo con guía',
       crabBody: 'Los viajeros no pueden capturar cangrejo real por su cuenta. Reserve una salida con una empresa autorizada. Las hay en Kirkenes y Varanger. El guía le dirá qué tamaño de cangrejo se puede capturar.',
       cta: 'Ver salidas de cangrejo real',
@@ -198,8 +198,8 @@ const es: SectionCopy = {
           a: 'No, si pesca con una sola caña en un lago normal. En los rápidos y en las zonas cerradas no se puede pescar en hielo. Para usar red o varias cañas necesita un permiso.',
         },
         {
-          q: '¿Puedo pescar salmón en el Teno en 2026?',
-          a: 'No. La pesca de salmón estuvo prohibida todo el año. Se podía pescar tímalo, corégono y trucha con un permiso que costaba 20 € al día. Las normas de 2027 se fijan en primavera.',
+          q: '¿Puedo pescar salmón en el Teno en 2027?',
+          a: 'Todavía no está decidido. En el verano de 2026 la pesca de salmón estaba prohibida, y Finlandia y Noruega lo decidieron en primavera. Consulte las normas de 2027 en tenonkalatalousalue.fi antes del viaje.',
         },
         {
           q: '¿Cuántos salmones puedo quedarme en el Tornio?',
@@ -207,7 +207,7 @@ const es: SectionCopy = {
         },
         {
           q: '¿Puedo llevarme mi captura a casa desde Noruega?',
-          a: 'Sí, si pescó con una empresa registrada. En 2026 el límite es de 15 kg dos veces al año, y a partir del 1 de enero de 2027 es de 10 kg. No puede pasar la frontera con pescado que haya capturado por su cuenta.',
+          a: 'Sí, si pescó con una empresa registrada. El límite es de 10 kg dos veces al año. No puede pasar la frontera con pescado de mar que haya capturado por su cuenta.',
         },
         {
           q: '¿Puedo capturar cangrejo real yo mismo?',
@@ -219,7 +219,7 @@ const es: SectionCopy = {
         },
         {
           q: '¿Dónde puedo pescar salmón en Laponia?',
-          a: 'En el Tornio y en el Simojoki. En el verano de 2026 se podía pescar en el Tornio del 8 de junio al 15 de agosto. El Teno está cerrado a la pesca de salmón. Compruebe las nuevas normas antes del viaje.',
+          a: 'En el Tornio y en el Simojoki. En el verano de 2026 se podía pescar en el Tornio del 8 de junio al 15 de agosto. El Teno estaba entonces cerrado a la pesca de salmón. Compruebe las nuevas normas antes del viaje.',
         },
         {
           q: '¿Por qué la talla mínima cambia según el lugar?',

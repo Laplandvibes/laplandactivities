@@ -52,14 +52,14 @@ const OFFICIAL = {
 // (Lodging is resolved by the Worker: Sembo for fi, Trip.com elsewhere.)
 // status = tilamerkin väri (auki vihreä, kiinni punainen, muu neutraali). Luetaan tästä
 // eikä käännetystä merkkitekstistä, jotta väri on sama kaikilla 12 kielellä.
-const RIVER_META = [
-  { href: OFFICIAL.tornioArea, ss: 'Pello', sid: 'fishing_river_tornionjoki', status: 'open' },
-  { href: OFFICIAL.tenoLuvat, ss: 'Nuorgam', sid: 'fishing_river_teno', status: 'closed' },
+const RIVER_META: readonly { href: string; ss: string; sid: string; status: 'open' | 'closed' | 'info' }[] = [
+  { href: OFFICIAL.tornioArea, ss: 'Pello', sid: 'fishing_river_tornionjoki', status: 'info' },
+  { href: OFFICIAL.tenoLuvat, ss: 'Nuorgam', sid: 'fishing_river_teno', status: 'info' },
   { href: OFFICIAL.ounasArea, ss: 'Rovaniemi', sid: 'fishing_river_ounasjoki', status: 'info' },
   { href: OFFICIAL.ivaloArea, ss: 'Inari', sid: 'fishing_river_ivalojoki', status: 'info' },
-  { href: OFFICIAL.simojoki, ss: 'Kemi', sid: 'fishing_river_simojoki', status: 'open' },
+  { href: OFFICIAL.simojoki, ss: 'Kemi', sid: 'fishing_river_simojoki', status: 'info' },
   { href: OFFICIAL.permits, ss: 'Saariselkä', sid: 'fishing_river_wilderness', status: 'info' },
-] as const;
+];
 
 // 2.0 (19.9.2026): jokikortin oma valokuva — järjestys = copy.fishing.rivers.cards.
 // Tornionjoki Karungista (Methem, CC BY 4.0, 1.10.2026), muut Wikimedia Commons oikeasta joesta
@@ -200,7 +200,7 @@ export default function FishingPage() {
     mainEntityOfPage: pageUrl,
     image: heroImgAbs,
     datePublished: '2026-07-11T00:00:00+03:00',
-    dateModified: '2026-07-11T00:00:00+03:00',
+    dateModified: '2027-01-01T00:00:00+02:00',
     inLanguage: lang,
     author: { '@type': 'Organization', name: 'LaplandActivities', url: 'https://laplandactivities.fi' },
     publisher: {

@@ -507,7 +507,7 @@ const sv: SectionCopy = {
       stories: [
         {
           title: 'För lite lax i Teno',
-          body: 'Teno var tidigare en av världens största laxälvar. Laxen minskade så mycket att Finland och Norge förbjöd laxfisket år 2021. Förbudet gäller åtminstone till och med den 31 december 2026. Harr och sik får du fiska med tillstånd.',
+          body: 'Teno var tidigare en av världens största laxälvar. Laxen minskade så mycket att Finland och Norge förbjöd laxfisket år 2021. Förbudet fortsatte sommaren 2026. Reglerna för sommaren 2027 är inte beslutade än. Sommaren 2026 fick man fiska harr och sik med tillstånd.',
         },
         {
           title: 'Puckellaxen hör inte hemma här',
@@ -536,15 +536,15 @@ const sv: SectionCopy = {
       cards: [
         {
           name: 'Tornio–Muonio–Könkämäeno',
-          badge: 'Laxfiske öppet 2026',
-          body: 'Det här är den bästa platsen för lax när Teno är stängd för laxfiske. Älven går längs gränsen mellan Finland och Sverige. Bra platser finns i Pello, Kolari, Muonio och Enontekiö. Sommaren 2026 fick man fiska lax 8 juni–15 augusti.',
+          badge: 'Reglerna för 2027 kommer',
+          body: 'Sommaren 2026 fick man fiska lax här när Teno var stängd för laxfiske. Älven går längs gränsen mellan Finland och Sverige. Bra platser finns i Pello, Kolari, Muonio och Enontekiö. Sommaren 2026 fick man fiska lax 8 juni–15 augusti.',
           crNote: 'Släpp tillbaka all öring. När du har fått två laxar slutar du fiska lax.',
           officialLabel: 'Köp tillstånd, eräluvat.fi område 2502',
         },
         {
           name: 'Teno / Tana',
-          badge: 'Laxfiske stängt 2026',
-          body: 'Laxfisket är förbjudet åtminstone till och med den 31 december 2026. Sommaren 2026 fick man flugfiska efter harr, sik och öring. Tillståndet kostade 20 € per dag. Köp det bara på tenonkalaluvat.fi.',
+          badge: 'Reglerna för 2027 kommer',
+          body: 'Reglerna för sommaren 2027 är inte beslutade än. Sommaren 2026 var laxfisket förbjudet, men man fick flugfiska efter harr, sik och öring. Tillståndet kostade 20 € per dag. Köp det bara på tenonkalaluvat.fi.',
           crNote: 'Du får inte behålla lax eller röding. Om du får en lax av misstag släpper du den genast.',
           officialLabel: 'Köp tillstånd, tenonkalaluvat.fi',
         },
@@ -564,7 +564,7 @@ const sv: SectionCopy = {
         },
         {
           name: 'Simojoki',
-          badge: 'Laxfiske öppet 2026',
+          badge: 'Lax och öring',
           body: 'En laxälv i södra Lappland. Per dag får du behålla en lax och sammanlagt högst tre laxfiskar. På sommaren är fisket förbjudet från måndag kl. 19 till tisdag kl. 19. På hösten är älven stängd 1 september–30 november.',
           crNote: 'Ta bara det du äter upp. Släpp tillbaka resten.',
           officialLabel: 'Läs reglerna, simojoki.com',
@@ -595,12 +595,12 @@ const sv: SectionCopy = {
         { label: "Veckostopp", text: "Från söndag kl. 19 till måndag kl. 19." },
         { label: "16–25/8", text: "Använd bara fluga eller drag och en krok utan hullingar. Släpp genast tillbaka lax över 65 cm." },
         { label: "Öring", text: "Släpp tillbaka all öring, levande eller död." },
-        { label: "Harr", text: "I norr minst 30 cm och söder om 67:e breddgraden 35 cm." },
+        { label: "Harr", text: "I norr minst 30 cm och söder om 67:e breddgraden 35 cm. Fredad 1 april–31 maj." },
         { label: "Från båt", text: "Högst fyra spön. Huggkrok är förbjuden." },
         { label: "Fångstrapport", text: "Lämna rapporten inom 14 dagar. Ta också med de fiskar du har släppt tillbaka." },
         { label: "Tillstånd", text: "Du behöver tillstånd för område 2502 och måste betala fiskevårdsavgiften." },
       ],
-      verifyLine: 'De här reglerna gällde sommaren 2026. Nya regler bestäms på våren. Kontrollera dem på eräluvat.fi före resan.',
+      verifyLine: 'De här reglerna gjordes för sommaren 2026 och gäller till och med den 31 maj 2027. Reglerna för sommaren 2027 bestäms på våren. Kontrollera dem på eräluvat.fi före resan.',
       ctaStay: 'Se boenden i Pello',
     },
     iceFishing: {
@@ -628,15 +628,15 @@ const sv: SectionCopy = {
     },
     teno: {
       title: 'Teno, i detalj',
-      body: 'Teno är gränsen mellan Finland och Norge. Laxfisket har varit förbjudet sedan 2021, och frågan avgörs varje år. Förbudet gäller åtminstone till och med den 31 december 2026.',
-      whatYouCan: 'Sommaren 2026 fick man flugfiska efter harr, sik och öring 10 juni–20 augusti. Tillståndet kostade 20 € per dag för vuxna och 10 € per dag för den som var under 18 år. Dessutom måste man betala fiskevårdsavgiften.',
+      body: 'Teno är gränsen mellan Finland och Norge. Laxfisket har varit förbjudet sedan 2021, och frågan avgörs varje år. Något beslut för sommaren 2027 finns inte än. Kontrollera tenonkalatalousalue.fi före resan.',
+      whatYouCan: 'Sommaren 2026 fick man flugfiska efter harr, sik och öring 10 juni–10 augusti och på särskilt utmärkta områden till den 20 augusti. Tillståndet kostade 20 € per dag för vuxna och 10 € per dag för den som var under 18 år. Dessutom måste man betala fiskevårdsavgiften.',
       warnThirdParty: 'Köp tillståndet bara på tenonkalaluvat.fi. Ett tillstånd från någon annan sida gäller inte.',
     },
     norway: {
       title: 'Havsfiske och kungskrabba i Norge',
       seaBody: 'I Norge får du fiska gratis på havet med spö eller handlina. Du får inte använda nät eller tinor. Fångsten får inte säljas. En torsk måste vara minst 44 cm på öppet hav och 55 cm nära kusten. En hälleflundra måste vara minst 84 cm, och en hälleflundra över 2 meter måste släppas tillbaka. Håll 100 meters avstånd till fiskodlingar och använd räddningsväst.',
       exportTitle: 'Får man ta hem fisken',
-      exportBody: 'Du får äta fisken i Norge. Du får ta hem den bara om du fiskade med ett registrerat företag. År 2026 är gränsen 15 kg två gånger per år. Från den 1 januari 2027 är gränsen 10 kg två gånger per år. En troféfisk får inte tas med utöver gränsen. Företaget ger dig ett dokument att visa vid gränsen. Den som fiskar måste vara minst 12 år.',
+      exportBody: 'Du får äta fisken i Norge. Du får ta hem den bara om du fiskade med ett registrerat företag. Gränsen är 10 kg två gånger per år. En troféfisk får inte tas med utöver gränsen. Företaget ger dig ett dokument att visa vid gränsen. Den som fiskar måste vara minst 12 år.',
       crabTitle: 'Kungskrabba bara med guide',
       crabBody: 'Turister får inte fånga kungskrabba på egen hand. Boka en tur hos ett företag som har tillstånd. Sådana finns i Kirkenes och Varanger. Guiden berättar hur stora krabbor man får ta.',
       cta: 'Se kungskrabbsturer',
@@ -672,8 +672,8 @@ const sv: SectionCopy = {
           a: 'Nej, inte om du pimplar med ett spö på en vanlig sjö. I forsar och på förbjudna områden får du inte pimpla. För nät och flera spön behöver du tillstånd.',
         },
         {
-          q: 'Kan jag fiska lax i Teno 2026?',
-          a: 'Nej. Laxfisket var förbjudet hela året. Harr, sik och öring fick man fiska med ett tillstånd som kostade 20 € per dag. Reglerna för 2027 bestäms på våren.',
+          q: 'Kan jag fiska lax i Teno 2027?',
+          a: 'Det är inte beslutat än. Sommaren 2026 var laxfisket förbjudet, och då fattade Finland och Norge beslutet på våren. Kontrollera reglerna för 2027 på tenonkalatalousalue.fi före resan.',
         },
         {
           q: 'Hur många laxar får jag behålla i Torneälven?',
@@ -681,7 +681,7 @@ const sv: SectionCopy = {
         },
         {
           q: 'Kan jag ta med min fångst hem från Norge?',
-          a: 'Ja, om du fiskade med ett registrerat företag. År 2026 är gränsen 15 kg två gånger per år, och från den 1 januari 2027 är den 10 kg. Fisk som du har fångat på egen hand får du inte ta med över gränsen.',
+          a: 'Ja, om du fiskade med ett registrerat företag. Gränsen är 10 kg två gånger per år. Havsfisk som du har fångat på egen hand får du inte ta med över gränsen.',
         },
         {
           q: 'Kan jag fånga kungskrabba själv?',
@@ -693,7 +693,7 @@ const sv: SectionCopy = {
         },
         {
           q: 'Var kan jag fiska lax i Lappland?',
-          a: 'I Torneälven och Simojoki. Sommaren 2026 fick man fiska i Torneälven 8 juni–15 augusti. Teno är stängd för laxfiske. Kontrollera de nya reglerna före resan.',
+          a: 'I Torneälven och Simojoki. Sommaren 2026 fick man fiska i Torneälven 8 juni–15 augusti. Teno var då stängd för laxfiske. Kontrollera de nya reglerna före resan.',
         },
         {
           q: 'Varför är minimimåttet olika på olika platser?',
