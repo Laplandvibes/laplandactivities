@@ -29,7 +29,7 @@ export interface KauppaCopy {
   alkaen: string; henkilo: string; valitseKesto: string;
   varaa: string; katsoHinta: string; varaaNimi: string; kumppanilinkki: string;
   /** Omat retket ensin, muut listana, järjestyksen peruste ja kutsu yritykselle (Vesa 1.1.2027). */
-  vastaa24: string; muutOtsikko: string; muutJohdanto: string; katso: string; omatEnsin: string; kutsu: string; kutsuLinkki: string;
+  omatJohdanto: string; vastaa24: string; muutOtsikko: string; muutJohdanto: string; katso: string; omatEnsin: string; kutsu: string; kutsuLinkki: string;
   lisaa: string; kaikki: string;
   /** Napit muilta sivuilta kauppaan. Teksti sanoo, mitä avautuu. */
   katsoRetket: string; katsoPaikanRetket: string; kohde: { johdanto: string; kesalla: string; talvella: string; naytaKaikki: string; nahtavaa: string; nahtavaaJohdanto: string; sivulle: string; ennenMatkaa: string; milloin: string; perille: string; yot: string; vinkit: string }; muitaAktiviteetteja: string; joistaValita: string;
@@ -62,7 +62,7 @@ const fi: KauppaCopy = {
   },
   kuussa: '{kk}ssa', kestoRajana: 'kesto {x}', hintaRajana: 'hinta enintään {x}\u00A0€',
   tyhjenna: 'Tyhjennä valinnat', lajit: 'Valitse retken laji',
-  kysy: { mita: 'Mitä haluat tehdä?', missa: 'Minne olet menossa?', milloin: 'Milloin tulet?', kesto: 'Kuinka pitkä retki?', hinta: 'Paljonko retki saa maksaa?' },
+  kysy: { mita: 'Mitä haluat tehdä?', missa: 'Minne olet menossa?', milloin: 'Milloin tulet?', kesto: 'Kuinka pitkä retki?', hinta: 'Mihin hintaan?' },
   sulje: 'Sulje', naytaX: 'Näytä {x}', naytaLahimmat: 'Näytä lähimmät retket',
   lahin: 'Näillä valinnoilla ei löytynyt retkeä. Tässä ovat lähimmät, kun {x} jätetään pois.',
   luovuttu: { max: 'hintaraja', time: 'kesto', month: 'kuukausi', place: 'paikka', kind: 'laji' }, ja: 'ja',
@@ -70,7 +70,7 @@ const fi: KauppaCopy = {
   lisatieto: { ajat: 'Ajat itse', lounas: 'Lounas mukana', juoma: 'Kuuma juoma', grilli: 'Grilliruoka', aamiainen: 'Aamiainen', haku: 'Nouto hotellilta', kuljetus: 'Kuljetus mukana', alle7: 'Alle 7 v ilmaiseksi', paiva: 'Koko päivä' }, ikaraja: 'Ikäraja {n} v',
   alkaen: 'alkaen', henkilo: '/ henkilö', valitseKesto: 'Valitse kesto',
   varaa: 'Varaa', katsoHinta: 'Katso hinta ja\u00A0varaa', varaaNimi: 'Varaa GetYourGuidessa, {nimi}', kumppanilinkki: 'Mainoslinkki',
-  vastaa24: 'Yritys vastaa 24 tunnissa.', muutOtsikko: 'Muita retkiä', muutJohdanto: 'Varaus GetYourGuidessa. Mainoslinkkejä.', katso: 'Katso',
+  omatJohdanto: 'Yritys myy ja järjestää retken itse.', vastaa24: 'Vastaus 24 tunnissa.', muutOtsikko: 'Muita retkiä', muutJohdanto: 'Varaus GetYourGuidessa. Mainoslinkkejä.', katso: 'Katso',
   omatEnsin: 'Suoraan yritykseltä varattavat näkyvät ensin.', kutsu: 'Järjestätkö retkiä täällä?', kutsuLinkki: 'Tuo retkesi listan alkuun',
   lisaa: 'Näytä lisää retkiä', kaikki: 'Näytä kaikki {n} retkeä',
   katsoRetket: 'Katso retket {missa}', katsoPaikanRetket: 'Katso {kenen} retket',

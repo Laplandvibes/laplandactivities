@@ -1,14 +1,13 @@
 import { KAUPPA_KUVAT } from '../../data/kauppaKuvat';
 import { focalFor } from '../../data/images';
 import type { KauppaRetki } from '../../data/kauppa';
-import { useHtmlLang, useLang } from '../../i18n/useLang';
+import { useHtmlLang } from '../../i18n/useLang';
 import type { OwnTrip } from '../../lib/ownTrips';
 import { PORTAL_ORIGIN } from '../../lib/externalBooking';
 import { alinHinta } from '../../lib/useKauppa';
 import { respImg } from '../../lib/respImg';
 import type { KauppaCopy } from '../../locales/kauppa';
 import { euroa } from '../../shared/tanaan/muotoilut';
-import { RETKET } from '../../locales/retket';
 import AffiliateCTA from '../AffiliateCTA';
 import { OwnTripSection } from '../OwnTrips';
 import PhotoCredit from '../PhotoCredit';
@@ -21,9 +20,8 @@ import './muutretket.css';
  * vahvistuksella: portaali antaa yritykselle 24 tuntia vastata.
  */
 export function OmatEnsin({ trips, t, sid, paikka = true }: { trips: readonly OwnTrip[]; t: KauppaCopy; sid: string; paikka?: boolean }) {
-  const lead = RETKET[useLang()].lead;
   const vastaa = trips.every((x) => x.booking === 'request' || x.booking === 'confirm');
-  return <OwnTripSection trips={trips} placement={sid} heading="h3" showPlace={paikka} lead={vastaa ? `${lead} ${t.vastaa24}` : lead} className="kp-omat" />;
+  return <OwnTripSection trips={trips} placement={sid} heading="h3" showPlace={paikka} lead={vastaa ? `${t.omatJohdanto} ${t.vastaa24}` : t.omatJohdanto} className="kp-omat" />;
 }
 
 /** Yksi kumppanin retki listan rivinä: pieni kuva, nimi, yritys ja kesto, hinta ja Katso. Koko rivi on linkki juuri tähän retkeen. */
@@ -37,7 +35,7 @@ function Rivi({ retki, t, sid, paikka, luokka }: { retki: KauppaRetki; t: Kauppa
   return (
     <li data-kauppa={retki.id} className={luokka}>
       <div className="mr-kuva"><img src={kuva} {...respImg(kuva, 'card')} sizes="90px" alt="" width={120} height={80} loading="lazy" decoding="async" style={{ objectPosition: focalFor(kuva) }} /><PhotoCredit src={kuva} /></div>
-      <div className="mr-nimi"><b>{sido(retki.nimi)}</b><span>{[missa, retki.kuka, kesto].filter(Boolean).join(', ')}</span></div>
+      <div className="mr-nimi"><b>{sido(retki.nimi)}</b><span>{[missa, retki.kuka].filter(Boolean).join(', ')}{kesto && <>, <em>{kesto}</em></>}</span></div>
       {hinta && <i>{hinta.alkaen && `${t.alkaen} `}{euroa(hinta.euroa, locale)}</i>}
       <AffiliateCTA partner="activities" sid={`${sid}_t${halvin}`} destination={`-t${halvin}`} aria-label={`${t.katso}, ${retki.nimi}`}>{t.katso}</AffiliateCTA>
     </li>

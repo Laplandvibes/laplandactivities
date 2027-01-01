@@ -61,7 +61,7 @@ export default function Valitsin({ nimi, otsikko, kohdat, arvo, vaihda, kaikki, 
   const avaa = () => {
     const d = ikkuna.current;
     const r = nappi.current?.getBoundingClientRect();
-    if (!d || !r || d.open) return;
+    if (!d || !r || auki) return;
     valittu.current = null;
     if (window.matchMedia(LEVEA).matches) {
       const leveys = Math.max(r.width, kohdat.some((k) => k.kuva) ? 620 : heti ? 240 : 460);
@@ -74,12 +74,16 @@ export default function Valitsin({ nimi, otsikko, kohdat, arvo, vaihda, kaikki, 
       document.documentElement.classList.add('va-lukittu');
     }
     setAuki(true);
-    d.showModal();
-    d.querySelector<HTMLElement>('[aria-pressed="true"]:not(:disabled)')?.focus({ preventScroll: true });
   };
 
-  // Tietokoneella paneeli voi jatkua ruudun alareunan yli: sivu vierii sen verran, että nappi näkyy.
-  useEffect(() => { if (auki && paikka) ikkuna.current?.scrollIntoView({ block: 'nearest', behavior: 'instant' }); }, [auki, paikka]);
+  // Avataan vasta, kun sisältö on piirretty: kohdistus menee valittuun kohtaan, ja tietokoneella sivu vierii sen verran, että nappi näkyy.
+  useEffect(() => {
+    const d = ikkuna.current;
+    if (!auki || !d || d.open) return;
+    d.showModal();
+    d.querySelector<HTMLElement>('[aria-pressed="true"]:not(:disabled)')?.focus({ preventScroll: true });
+    if (paikka) d.scrollIntoView({ block: 'nearest', behavior: 'instant' });
+  }, [auki, paikka]);
 
   useEffect(() => {
     if (!auki) return;

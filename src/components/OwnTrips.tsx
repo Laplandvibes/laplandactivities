@@ -33,7 +33,7 @@ export function OwnTripCard({ trip, placement, showPlace = true, heading: Otsikk
   const month = (m: number) => new Intl.DateTimeFormat(locale, { month: 'short' }).format(new Date(2026, m - 1, 15));
   const facts: { icon: 'clock' | 'age' | 'season'; name: string; value: string }[] = [];
   if (trip.durationMinutes !== null) facts.push({ icon: 'clock', name: v.factDuration, value: durationText(trip.durationMinutes, locale) });
-  if (trip.minAge !== null) facts.push({ icon: 'age', name: v.factAge, value: v.ageYears.replace('{n}', String(trip.minAge)) });
+  if (trip.minAge !== null) facts.push({ icon: 'age', name: '', value: `${v.factAge} ${v.ageYears.replace('{n}', String(trip.minAge))}` });
   else if (trip.seasonFrom !== null && trip.seasonTo !== null) facts.push({ icon: 'season', name: t.when, value: `${month(trip.seasonFrom)}–${month(trip.seasonTo)}` });
   // The legal form is on the booking page with the business ID; the card says the name people know.
   const company = trip.company.replace(/ (Oy|Ab|Ltd|Tmi|Ky)$/, '');
@@ -47,7 +47,7 @@ export function OwnTripCard({ trip, placement, showPlace = true, heading: Otsikk
         <p className="or-kuka"><span data-own-trip-company>{company}</span>{showPlace && `, ${trip.dest}`}</p>
         {facts.length > 0 && (
           <ul className="or-tiedot">
-            {facts.map((f) => <li key={f.icon}><svg viewBox="0 0 24 24" aria-hidden="true">{IKONIT[f.icon]}</svg><span className="sr-only">{f.name} </span>{f.value}</li>)}
+            {facts.map((f) => <li key={f.icon}><svg viewBox="0 0 24 24" aria-hidden="true">{IKONIT[f.icon]}</svg>{f.name && <span className="sr-only">{f.name} </span>}{f.value}</li>)}
           </ul>
         )}
         {trip.fromCents !== null && (

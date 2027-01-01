@@ -18,7 +18,7 @@ test('valitsin: nuoli omassa ruudussa irti reunasta, teksti loppuu ennen sitä, 
   const css = readFileSync(src + 'shared/valitsin/valitsin.css', 'utf8');
   assert.match(css, /\.va-kentta > svg \{ position: absolute; right: 8px;[^}]*width: 28px; height: 28px;/);
   assert.match(css, /\.va-kentta \.va-arvo \{[^}]*padding: 21px 37px 4px 12px;/);
-  assert.match(css, /@media \(min-width: 768px\) \{\n {2}\.va-paneeli--alla/);
+  assert.match(css, /@media \(min-width: 768px\) \{\r?\n {2}\.va-paneeli--alla/);
   assert.match(readFileSync(src + 'shared/valitsin/Valitsin.tsx', 'utf8'), /LEVEA = '\(min-width: 768px\)'/);
 });
 

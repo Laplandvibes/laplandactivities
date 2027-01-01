@@ -29,6 +29,8 @@
 .va-kohdat[data-palstat="1"] { grid-template-columns: minmax(0, 1fr); }
 .va-kohta { min-width: 0; min-height: 54px; margin: 0; padding: 4px 6px; border: 1.5px solid #9DB4D2; border-radius: 14px; background: #fff; font-family: inherit; font-size: 16px; font-weight: 650; line-height: 1.2; letter-spacing: -.01em; text-align: center; color: #0F172A; cursor: pointer; transition: border-color .12s, background .12s; }
 .va-kohta--koko { grid-column: 1 / -1; min-height: 50px; }
+/* Pariton määrä kahdessa palstassa: viimeinen täyttää rivin. Ensimmäinen kohta on koko rivin levyinen. */
+.va-kohdat[data-palstat="2"] > .va-kohta:last-child:nth-child(even) { grid-column: 1 / -1; }
 .va-kohta:hover:not(:disabled) { border-color: #002F6C; background: #E4EDF8; }
 .va-kohta:active:not(:disabled) { background: #C9DCF2; }
 .va-kohta[aria-pressed="true"], .va-kohta[aria-pressed="true"]:hover { border-color: #002F6C; background: #002F6C; color: #fff; }
