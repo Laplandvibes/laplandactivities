@@ -1,7 +1,9 @@
 import type { SectionCopy } from './types'
+import uusi from './kalastus/ja'
 
 const ja: SectionCopy = {
   fishing: {
+    uusi,
     chooser: { kicker: '楽しみ方を選ぶ', ice: 'アイスフィッシング', iceSub: '無料で、許可も必要ありません。アイスドリルと短い竿を持って来てください。', rivers: 'サーモンとグレイリングの川', riversSub: '許可が必要です。2026年夏、サケ釣りはトルニオ川ではできましたが、テノ川では禁止でした。', norway: '海とタラバガニ', norwaySub: '海では自分で釣りができます。タラバガニ漁は、ガイドと一緒の場合だけです。' },
     metaTitle: 'ラップランドと北極海の釣り',
     metaDescription: '氷上の穴釣りは無料、トルニオ川などのサケの川は許可が必要、タラバガニはノルウェーでガイド同行です。規則、料金、公式の許可申請リンクをまとめました。',

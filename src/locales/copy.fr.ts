@@ -1,7 +1,9 @@
 import type { SectionCopy } from './types'
+import uusi from './kalastus/fr'
 
 const fr: SectionCopy = {
   fishing: {
+    uusi,
     chooser: { kicker: 'Choisissez votre pêche', ice: 'Pêche sur glace', iceSub: 'C’est gratuit et vous n’avez pas besoin de permis. Prenez une tarière et une canne courte.', rivers: 'Rivières à saumon et à ombre', riversSub: 'Il vous faut un permis. À l’été 2026, on pouvait pêcher le saumon sur le Tornio, mais pas sur le Teno.', norway: 'Mer et crabe royal', norwaySub: 'En mer, vous pouvez pêcher par vos propres moyens. Le crabe royal se pêche uniquement avec un guide.' },
     metaTitle: "Pêche en Laponie et en Arctique",
     metaDescription: "La pêche blanche est gratuite, les rivières à saumon comme le Tornio exigent un permis et le crabe royal se pêche en Norvège avec un guide. Règles et tarifs.",

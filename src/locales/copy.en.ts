@@ -1,4 +1,5 @@
 import type { SectionCopy } from './types'
+import uusi from './kalastus/en'
 
 const en: SectionCopy = {
   nav: {
@@ -476,6 +477,7 @@ const en: SectionCopy = {
     }
   },
   fishing: {
+    uusi,
     chooser: { kicker: 'Pick your way', ice: 'Ice fishing', iceSub: 'It is free and you do not need a permit. Bring a drill and a short rod.', rivers: 'Salmon & grayling rivers', riversSub: 'You need a permit. In summer 2026 salmon fishing was open on the Tornionjoki and closed on the Teno.', norway: 'Sea & king crab', norwaySub: 'At sea you can fish on your own. King crab only with a guide.' },
     metaTitle: 'Fishing in Lapland & the Arctic Ocean',
     metaDescription: "Ice fishing is free, salmon rivers like the Tornio need a permit, and king crab is caught in Norway with a guide. Rules, fees and official permit links.",

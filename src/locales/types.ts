@@ -1,3 +1,4 @@
+import type { KalastusTekstit } from '../components/kalastus/tekstit';
 type Tip = { tip: string; icon: string };
 type TipsMap = Record<string, Tip[]>;
 type SeasonItem = { name: string; months: string; blurb: string; temp: string };
@@ -305,6 +306,8 @@ export type SectionCopy = {
     };
   };
   fishing: {
+    /** Uuden kalastussivun tekstit, src/locales/kalastus/<kieli>.ts. */
+    uusi?: KalastusTekstit;
     metaTitle: string;
     metaDescription: string;
     /** Visible "regulations change yearly — verify before fishing" banner line. */

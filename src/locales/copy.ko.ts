@@ -1,7 +1,9 @@
 import type { SectionCopy } from './types'
+import uusi from './kalastus/ko'
 
 const ko: SectionCopy = {
   fishing: {
+    uusi,
     chooser: { kicker: '방법을 고르세요', ice: '얼음낚시', iceSub: '무료이고 허가도 필요 없습니다. 얼음 드릴과 짧은 낚싯대를 챙기세요.', rivers: '연어와 그레일링 강', riversSub: '허가가 필요합니다. 2026년 여름에 토르니오강에서는 연어를 낚을 수 있었지만 테노강에서는 낚을 수 없었습니다.', norway: '바다와 킹크랩', norwaySub: '바다에서는 직접 낚시할 수 있습니다. 킹크랩은 가이드와 함께할 때만 잡을 수 있습니다.' },
     metaTitle: "라플란드와 북극해에서 즐기는 낚시",
     metaDescription: "얼음낚시는 무료, 토르니오강 같은 연어 강은 허가가 필요하고 킹크랩은 노르웨이에서 가이드와 함께 잡습니다. 규정, 요금, 공식 허가 링크를 정리했습니다.",

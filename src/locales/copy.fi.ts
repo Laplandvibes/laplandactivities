@@ -1,7 +1,9 @@
 import type { SectionCopy } from './types'
+import uusi from './kalastus/fi'
 
 const fi: SectionCopy = {
   fishing: {
+    uusi,
     chooser: { kicker: 'Valitse tapasi', ice: 'Pilkkiminen', iceSub: 'Ei maksa mitään, etkä tarvitse lupaa. Ota kaira ja lyhyt vapa.', rivers: 'Lohi- ja harjusjoet', riversSub: 'Tarvitset luvan. Tornionjoella sai kalastaa lohta kesällä 2026, Tenolla ei.', norway: 'Meri ja kuningasrapu', norwaySub: 'Merellä saat kalastaa itse. Kuningasrapuja pyydetään vain oppaan kanssa.' },
     metaTitle: 'Kalastus Lapissa ja Jäämerellä',
     metaDescription: 'Pilkkiminen on ilmaista, lohijokiin kuten Tornionjokeen tarvitset luvan ja kuningasrapua pyydetään Norjassa oppaan kanssa. Säännöt, maksut ja lupalinkit.',

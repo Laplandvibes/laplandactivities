@@ -19,7 +19,6 @@ import PhotoCredit from '../components/PhotoCredit';
 import { withReferral } from '../lib/referral';
 import { Erotinrivi, erotinOsat } from '../shared/Erotin';
 import KalastusSisalto from '../components/kalastus/KalastusSisalto';
-import { KALASTUS } from '../components/kalastus/tekstit';
 
 // Direct official licence/regulation links — plain <a>, never affiliate.
 const OFFICIAL = {
@@ -194,7 +193,7 @@ export default function FishingPage() {
   const to = useLocalePath();
   const c = COPY[lang].fishing;
   /** Uusi asettelu (1.1.2027) kielillä, joilla sen tekstit ovat valmiit. Muut kielet näkevät entisen. */
-  const uusi = KALASTUS[lang];
+  const uusi = c.uusi;
   const compareHotels = COPY[lang].bookingCta.compareHotels;
   const pageUrl = `https://laplandactivities.fi${to('/fishing')}`.replace(/\/?$/, '/');
   // Dedicated guide hero (the iconic fly-fisher). The /categories/fishing grid uses

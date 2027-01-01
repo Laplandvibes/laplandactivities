@@ -1,7 +1,9 @@
 import type { SectionCopy } from './types'
+import uusi from './kalastus/zhCN'
 
 const zhCN: SectionCopy = {
   fishing: {
+    uusi,
     chooser: { kicker: '选择您的方式', ice: '冰钓', iceSub: '不花钱，也不需要许可。请带冰钻和短鱼竿。', rivers: '鲑鱼与茴鱼河流', riversSub: '需要许可。2026 年夏季，托尔尼奥河可以钓三文鱼，泰诺河不可以。', norway: '海钓与帝王蟹', norwaySub: '在海上可以自己钓鱼。帝王蟹只能跟向导一起捕。' },
     metaTitle: "拉普兰与北冰洋钓鱼指南",
     metaDescription: "冰钓免费，托尔尼奥河等三文鱼河需要许可证，帝王蟹则要在挪威由向导带领捕捞。这里汇总相关规定、费用和官方许可链接，出发前请先查看。",

@@ -1,7 +1,9 @@
 import type { SectionCopy } from './types'
+import uusi from './kalastus/es'
 
 const es: SectionCopy = {
   fishing: {
+    uusi,
     chooser: { kicker: 'Elija su modalidad', ice: 'Pesca en hielo', iceSub: 'Es gratis y no necesita permiso. Lleve una barrena y una caña corta.', rivers: 'Ríos de salmón y tímalo', riversSub: 'Necesita permiso. En el verano de 2026 se podía pescar salmón en el Tornio, pero no en el Teno.', norway: 'Mar y cangrejo real', norwaySub: 'En el mar puede pescar por su cuenta. El cangrejo real solo se pesca con guía.' },
     metaTitle: 'Pesca en Laponia y el océano Ártico',
     metaDescription: "La pesca en hielo es gratuita, los ríos salmoneros como el Tornio exigen permiso y el cangrejo real se pesca en Noruega con guía. Normas, tasas y enlaces.",

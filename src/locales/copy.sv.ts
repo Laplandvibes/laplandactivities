@@ -1,4 +1,5 @@
 import type { SectionCopy } from './types'
+import uusi from './kalastus/sv'
 
 const sv: SectionCopy = {
   nav: {
@@ -476,6 +477,7 @@ const sv: SectionCopy = {
     }
   },
   fishing: {
+    uusi,
     chooser: { kicker: 'Välj hur du vill fiska', ice: 'Pimpelfiske', iceSub: 'Det kostar ingenting och du behöver inget tillstånd. Ta med isborr och ett kort spö.', rivers: 'Lax- och harrälvar', riversSub: 'Du behöver tillstånd. Sommaren 2026 fick man fiska lax i Torneälven, men inte i Teno.', norway: 'Hav och kungskrabba', norwaySub: 'På havet får du fiska på egen hand. Kungskrabba fångar man bara med guide.' },
     metaTitle: 'Fiske i Lappland och Norra ishavet',
     metaDescription: 'Pimpelfiske är gratis, laxälvar som Torneälven kräver tillstånd och kungskrabba fångas i Norge med guide. Regler, avgifter och officiella tillståndslänkar.',

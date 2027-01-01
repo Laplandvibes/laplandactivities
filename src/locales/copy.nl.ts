@@ -1,7 +1,9 @@
 import type { SectionCopy } from './types'
+import uusi from './kalastus/nl'
 
 const nl: SectionCopy = {
   fishing: {
+    uusi,
     chooser: { kicker: 'Kies uw manier', ice: 'IJsvissen', iceSub: 'Het kost niets en u hebt geen vergunning nodig. Neem een ijsboor en een korte hengel mee.', rivers: 'Zalm- en vlagzalmrivieren', riversSub: 'U hebt een vergunning nodig. In de zomer van 2026 mocht u in de Tornio op zalm vissen, in de Teno niet.', norway: 'Zee en koningskrab', norwaySub: 'Op zee mag u zelf vissen. Koningskrab vangt u alleen met een gids.' },
     metaTitle: "IJsvissen en zalmvissen in Fins Lapland",
     metaDescription: "IJsvissen is gratis, voor zalmrivieren zoals de Tornio is een vergunning nodig en koningskrab vangt u in Noorwegen met gids. Regels, tarieven en links.",

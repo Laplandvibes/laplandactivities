@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
-import { AlertTriangle, Anchor, Backpack, Car, Check, ChevronDown, Clock, Fish, MapPin, Snowflake, Sun, X } from 'lucide-react';
+import { AlertTriangle, Anchor, ArrowDown, ArrowUp, Bug, Check, ChevronDown, ClipboardCheck, Clock, Coffee, Drill, Fish, FishingHook, FishingRod, Map as Kartta, MapPin, Ruler, Shirt, Snowflake, Sun, Waves, X } from 'lucide-react';
 import AffiliateCTA from '../AffiliateCTA';
 import PhotoCredit from '../PhotoCredit';
 import { Kysymykset, Nuoli, OsionOtsikko } from '../osat/osat';
@@ -10,7 +10,7 @@ import { focalFor } from '../../data/images';
 import { withReferral } from '../../lib/referral';
 import { useLang, useLocalePath } from '../../i18n/useLang';
 import { COPY } from '../../locales/copy';
-import { KALASTUS, type KalastusTekstit, type KausiId, type LajiId, type Mitta, type RantaId } from './tekstit';
+import type { KalastusTekstit, KausiId, LajiId, Mitta, RantaId } from './tekstit';
 import './kalastus.css';
 
 /** Luku ja yksikkö sekä päiväväli (8.6.–25.8.) ja kellonaika pysyvät yhdellä rivillä (sääntö 143). */
@@ -45,6 +45,29 @@ const LINKIT = {
   ivalojoki: 'https://www.eraluvat.fi/kohteet/1581-ivalojoki-toloskoski-appisjokisuu-1203',
   simojoki: 'https://simojoki.com/kalastusluvat/osta-kalastuslupa/',
 } as const;
+/** Lähdeluettelon osoitteet samassa järjestyksessä kuin nimet kielitiedostoissa. */
+const LAHTEET = [
+  'https://www.eraluvat.fi/kalastus/kalastonhoitomaksu',
+  'https://www.eraluvat.fi/kalastus/kalastusluvat',
+  'https://www.eraluvat.fi/kalastus/kalastajan-tietopankki/pyyntimitat-ja-rauhoitusajat',
+  'https://www.finlex.fi/fi/lainsaadanto/2015/1360',
+  'https://vapaa-ajankalastaja.fi/app/uploads/2024/06/kartta_rauhoitusajat-ja-pyyntimitat.pdf',
+  'https://valtioneuvosto.fi/-/1410837/tulevana-kesana-tornionjoella-sallitaan-edelleen-enintaan-kahden-lohen-saalis-kalastajaa-kohden',
+  'https://www.eraluvat.fi/kohteet/2502-tornionjoki-muonionjoki-konkamaeno-896',
+  'https://valtioneuvosto.fi/-/1410837/tenolla-ei-kalasteta-lohta-tanakaan-kesana-mutta-muun-kalan-pyyntiin-paasee',
+  'https://www.tenonkalatalousalue.fi/saadokset/',
+  'https://www.eraluvat.fi/kohteet/1581-ivalojoki-toloskoski-appisjokisuu-1203',
+  'https://www.eraluvat.fi/kohteet/1504-inarijarvi-1185',
+  'https://ounasjoenkalatalousalue.fi/ounasjoen-kalastusluvat/',
+  'https://simojoki.com/tietoa/kalastussaannot/',
+  'https://valtioneuvosto.fi/-/1410837/vapaa-ajankalastajille-tiettyjen-saalislajien-ilmoitusvelvollisuus-vuoden-2025-alusta-lukien',
+  'https://vieraslajit.fi/lajit/MX.52999',
+  'https://www.fiskeridir.no/english/sea-angling-in-norway/regulations',
+  'https://www.fiskeridir.no/english/sea-angling-in-norway/export-quota',
+  'https://www.fiskeridir.no/Turistfiske/Turistfiske-etter-kongekrabbe',
+  'https://lovdata.no/dokument/SF/forskrift/2021-12-23-3910/KAPITTEL_10',
+  'https://www.toll.no/en/goods/fish/quota',
+];
 const LAJIT: LajiId[] = ['lohi', 'taimen', 'harjus', 'nieria', 'kuha', 'siika', 'hauki', 'ahven'];
 /** Kortin kuva, lupalinkki ja lähin majoituspaikka. Seurannan tunnukset ovat samat kuin ennen. */
 const JOET: { id: RantaId; kuva: string; linkki: string; paikka: string; sid: string }[] = [
@@ -66,7 +89,7 @@ function Kuva({ src, alt, koko = 'half', kohta }: { src: string; alt: string; ko
   return <div className="kl-kuva"><img src={src} {...respImg(src, koko)} alt={alt} loading="lazy" decoding="async" width="1600" height="1067" style={{ objectPosition: kohta ?? focalFor(src) }} /><PhotoCredit src={src} /></div>;
 }
 function Kumppani() {
-  return <small className="kl-kumppani">{KALASTUS[useLang()]?.mainoslinkki}</small>;
+  return <small className="kl-kumppani">{COPY[useLang()].fishing.uusi?.mainoslinkki}</small>;
 }
 
 /* ── Herätys ── */
@@ -114,12 +137,12 @@ function Sentit({ mitat }: { mitat: Mitta[] }) {
   return <dl className="kl-sentit">{mitat.map((m) => <div key={m.missa}><dd>{m.cm}<small>{'\u00a0'}cm</small></dd><dt>{m.missa}</dt></div>)}</dl>;
 }
 function Alamitat({ t }: { t: KalastusTekstit['mitat'] }) {
-  const linkit = [LINKIT.kartta, LINKIT.omakala, LINKIT.kyttyralohi];
+  const muista = [[LINKIT.kartta, Kartta], [LINKIT.omakala, ClipboardCheck], [LINKIT.kyttyralohi, Fish]] as const;
   return (
     <section id="mitat" className="ev-osio kl-osio" data-osa="alamitat">
       <div className="ev-sisus">
         <OsionOtsikko otsikko={t.otsikko} johdanto={t.johdanto} />
-        <dl className="kl-raja">{t.raja.map(([a, b]) => <div key={a}><dt>{a}</dt><dd>{b}</dd></div>)}</dl>
+        <dl className="kl-raja">{t.raja.map(([a, b], i) => { const Nuolet = i ? ArrowDown : ArrowUp; return <div key={a}><dt><Nuolet aria-hidden="true" />{a}</dt><dd>{b}</dd></div>; })}</dl>
         <ul className="kl-kalat">
           {LAJIT.map((id) => {
             const l = t.lajit[id];
@@ -139,12 +162,16 @@ function Alamitat({ t }: { t: KalastusTekstit['mitat'] }) {
           })}
         </ul>
         <ul className="kl-muista" aria-label={t.muistaOtsikko}>
-          {t.muista.map((m, i) => (
-            <li key={m.otsikko}>
-              <h3>{m.otsikko}</h3><p>{m.teksti}</p>
-              {m.linkki && <Ulos href={linkit[i]} className="ev-linkki">{m.linkki}<Nuoli suunta="ulos" /></Ulos>}
-            </li>
-          ))}
+          {t.muista.map((m, i) => {
+            const [osoite, Ikoni] = muista[i];
+            return (
+              <li key={m.otsikko}>
+                <i className="kl-ikoni"><Ikoni aria-hidden="true" /></i>
+                <div><h3>{m.otsikko}</h3><p>{sidoLuvut(m.teksti)}</p></div>
+                <Ulos href={osoite} className="ev-nappi ev-nappi--toinen">{m.linkki}<Nuoli suunta="ulos" /></Ulos>
+              </li>
+            );
+          })}
         </ul>
       </div>
     </section>
@@ -165,7 +192,7 @@ const VUOSI: { id: KausiId; kala?: string; jaksot: Jakso[] }[] = [
 ];
 const PV = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
 const kohta = (kk: number, pv: number) => ((kk - 1 + pv / PV[kk - 1]) / 12) * 100;
-function Kausi({ t }: { t: KalastusTekstit['kausi'] }) {
+function Kausi({ t }: { t: NonNullable<KalastusTekstit['kausi']> }) {
   const [nyt] = useState(() => new Date().getMonth());
   const [kk, setKk] = useState(nyt);
   const auki: string[] = [], kiinni: string[] = [], odottaa: string[] = [];
@@ -222,9 +249,9 @@ function Kausi({ t }: { t: KalastusTekstit['kausi'] }) {
 }
 
 /* ── Joet ── */
-function Joet({ t, k }: { t: KalastusTekstit['joet']; k: KalastusTekstit['kuvat'] }) {
+function Joet({ t, k, paikat }: { t: KalastusTekstit['joet']; k: KalastusTekstit['kuvat']; paikat: KalastusTekstit['paikat'] }) {
   const majoitus = (paikka: string, sid: string, luokka: string) => (
-    <AffiliateCTA partner="hotels" sid={sid} destination={paikka} className={luokka}><MapPin aria-hidden="true" />{t.majoitus.replace('{paikka}', paikka)}</AffiliateCTA>
+    <AffiliateCTA partner="hotels" sid={sid} destination={paikka} className={luokka}><MapPin aria-hidden="true" />{t.majoitus.replace('{paikka}', paikat?.[paikka] ?? paikka)}</AffiliateCTA>
   );
   return (
     <section id="rivers" className="ev-osio kl-osio" data-osa="joet">
@@ -251,12 +278,14 @@ function Joet({ t, k }: { t: KalastusTekstit['joet']; k: KalastusTekstit['kuvat'
               <p className="kl-merkki"><Clock aria-hidden="true" />{t.teno.merkki}</p>
               <h3>{t.teno.nimi}</h3>
               <p>{t.teno.teksti}</p>
-              <dl className="kl-saannot kl-saannot--iso">{t.teno.kohdat.map(([a, b]) => <div key={a}><dt>{a}</dt><dd>{sidoLuvut(b)}</dd></div>)}</dl>
+              <dl className="kl-luvut">{t.teno.luvut.map(([a, b]) => <div key={b}><dd>{sidoLuvut(a)}</dd><dt>{b}</dt></div>)}</dl>
+              <dl className="kl-saannot">{t.teno.kohdat.map(([a, b], i) => (
+                <div key={a}><dt>{a}</dt><dd>{sidoLuvut(b)}{i === t.teno.kohdat.length - 1 && <Ulos href={LINKIT.tenoKauppa} className="ev-linkki kl-rivilinkki">{t.teno.kauppa}<Nuoli suunta="ulos" /></Ulos>}</dd></div>
+              ))}</dl>
               <div className="kl-napit">
                 <Ulos href={LINKIT.tenoSaannot} className="ev-nappi">{t.teno.saannot}<Nuoli suunta="ulos" /></Ulos>
                 <span>{majoitus('Nuorgam', 'fishing_river_teno', 'ev-nappi ev-nappi--toinen')}<Kumppani /></span>
               </div>
-              <Ulos href={LINKIT.tenoKauppa} className="ev-linkki kl-napit-alla">{t.teno.kauppa}<Nuoli suunta="ulos" /></Ulos>
             </div>
           </article>
         </div>
@@ -281,6 +310,12 @@ function Joet({ t, k }: { t: KalastusTekstit['joet']; k: KalastusTekstit['kuvat'
 }
 
 /* ── Pilkkiminen ja järvet ── */
+/** Inarijärven Ukonkivi, Hetan kirkko Ounasjärven jäältä ja järvi Levitunturilta. Samassa järjestyksessä kuin tekstit. */
+const JARVET = [
+  { kuva: '/images/heroes/inari-summer-lake.webp', kohta: '50% 55%' },
+  { kuva: '/images/activities/northern-lights/aurora-enontekio-hetta.webp', kohta: '48% 78%' },
+  { kuva: '/images/heroes/levi-summer-fell.webp', kohta: '100% 72%' },
+];
 function TalviJaJarvet({ t, k }: { t: KalastusTekstit['talviJaJarvet']; k: KalastusTekstit['kuvat'] }) {
   const to = useLocalePath();
   return (
@@ -291,7 +326,7 @@ function TalviJaJarvet({ t, k }: { t: KalastusTekstit['talviJaJarvet']; k: Kalas
           <div>
             <h2>{t.pilkki.otsikko}</h2><p>{t.pilkki.teksti}</p>
             <dl className="kl-luvut">{t.pilkki.luvut.map(([a, b]) => <div key={b}><dd className={a.length > 7 ? 'kl-pitka' : undefined}>{sidoLuvut(a)}</dd><dt>{b}</dt></div>)}</dl>
-            <div className="kl-varoitus"><AlertTriangle aria-hidden="true" /><p><b>{t.pilkki.jaaOtsikko}</b> {t.pilkki.jaa}</p></div>
+            <div className="kl-varoitus"><AlertTriangle aria-hidden="true" /><p><b>{t.pilkki.jaaOtsikko}</b>{t.pilkki.jaa}</p></div>
             <div className="kl-napit"><span>
               <AffiliateCTA partner="activities" sid="fishing_ice_rovaniemi" destination="rovaniemi-l2653/rovaniemi-ice-fishing-experience-t195392" className="ev-nappi ev-nappi--teko kl-iso">{t.pilkki.nappi}<Nuoli /></AffiliateCTA>
               <Kumppani />
@@ -302,7 +337,7 @@ function TalviJaJarvet({ t, k }: { t: KalastusTekstit['talviJaJarvet']; k: Kalas
           <Kuva src="/images/activities/summer/lake-cruise.webp" alt={k.jarvi} />
           <div>
             <h2>{t.jarvet.otsikko}</h2><p>{t.jarvet.teksti}</p>
-            <dl className="kl-paikat">{t.jarvet.paikat.map(([a, b]) => <div key={a}><dt>{a}</dt><dd>{b}</dd></div>)}</dl>
+            <dl className="kl-paikat">{t.jarvet.paikat.map(([a, b], i) => <div key={a}><Kuva src={JARVET[i].kuva} alt="" koko="card" kohta={JARVET[i].kohta} /><dt>{a}</dt><dd>{b}</dd></div>)}</dl>
             <Link to={to('/categories/fishing')} className="ev-nappi ev-nappi--toinen kl-iso">{t.jarvet.nappi}<Nuoli /></Link>
           </div>
         </article>
@@ -337,7 +372,7 @@ function Norja({ t, k }: { t: KalastusTekstit['norja']; k: KalastusTekstit['kuva
           ))}
           <li className="kl-kala kl-koti">
             <div className="kl-vesi kl-vesi--meri"><p><b>{sidoLuvut(t.koti.luku)}</b><span>{t.koti.selite}</span></p></div>
-            <div className="kl-kala-teksti"><h3>{t.koti.otsikko}</h3><p className="kl-lisa">{sidoLuvut(t.koti.teksti)}</p></div>
+            <div className="kl-kala-teksti"><h3>{t.koti.otsikko}</h3><div className="kl-ehdot"><p>{t.koti.johdanto}</p><ul>{t.koti.ehdot.map((e) => <li key={e}><Check aria-hidden="true" />{sidoLuvut(e)}</li>)}</ul></div></div>
           </li>
         </ul>
       </div>
@@ -346,30 +381,41 @@ function Norja({ t, k }: { t: KalastusTekstit['norja']; k: KalastusTekstit['kuva
 }
 
 /* ── Auto ja pakkaaminen ── */
-const AUTO_SID: Record<string, string> = { RVN: 'fishing_getting_there', KTT: 'fishing_getting_there_ktt', IVL: 'fishing_getting_there_ivl' };
+/** Lentoaseman mukaan: Jätkänkynttilä Rovaniemellä, tie Äkäslompolossa ja Inarijärvi Ivalon pohjoispuolella. */
+const AUTOT: Record<string, { sid: string; kuva: string; kohta: string }> = {
+  RVN: { sid: 'fishing_getting_there', kuva: '/images/heroes/rovaniemi-winter-village.webp', kohta: '72% 50%' },
+  KTT: { sid: 'fishing_getting_there_ktt', kuva: '/images/heroes/yllas-winter-road.webp', kohta: '50% 70%' },
+  IVL: { sid: 'fishing_getting_there_ivl', kuva: '/images/heroes/inari-autumn-lake.webp', kohta: '50% 60%' },
+};
 function Matka({ t }: { t: KalastusTekstit['matka'] }) {
-  const lista = (Ikoni: typeof Sun, otsikko: string, l: string[]) => <div><h4><Ikoni aria-hidden="true" />{otsikko}</h4><ul>{l.map((x) => <li key={x}><Check aria-hidden="true" />{x}</li>)}</ul></div>;
+  const pakkaa = (Ikoni: typeof Sun, otsikko: string, l: string[], ikonit: (typeof Sun)[], kuva: string, kohta: string) => (
+    <article className="ev-paneeli">
+      <Kuva src={kuva} alt="" koko="card" kohta={kohta} />
+      <div>
+        <h3><Ikoni aria-hidden="true" />{otsikko}</h3>
+        <ul>{l.map((x, i) => { const I = ikonit[i]; return <li key={x}><I aria-hidden="true" />{x}</li>; })}</ul>
+      </div>
+    </article>
+  );
   return (
     <section className="ev-osio kl-osio" data-osa="matka">
       <div className="ev-sisus">
         <OsionOtsikko otsikko={t.otsikko} johdanto={t.autoVinkki} />
-        <div className="ev-paneeli kl-matka">
-          <div className="kl-autot">
-            <ul>
-              {t.auto.map(([koodi, paikka, joet]) => (
-                <li key={koodi}>
-                  <Car aria-hidden="true" />
-                  <p><b>{paikka}</b><span>{joet}</span></p>
-                  <AffiliateCTA partner="discovercars" sid={AUTO_SID[koodi]} destination={koodi} aria-label={`${t.autoNappi}, ${paikka}`} className="ev-nappi ev-nappi--teko">{t.autoNappi}</AffiliateCTA>
-                </li>
-              ))}
-            </ul>
-            <Kumppani />
-          </div>
-          <div className="kl-pakkaa">
-            <h3><Backpack aria-hidden="true" />{t.pakkaa}</h3>
-            <div>{lista(Sun, t.kesa, t.kesaLista)}{lista(Snowflake, t.talvi, t.talviLista)}</div>
-          </div>
+        <ul className="kl-autot">
+          {t.auto.map(([koodi, paikka, joet]) => (
+            <li key={koodi} className="ev-kortti">
+              <Kuva src={AUTOT[koodi].kuva} alt="" koko="card" kohta={AUTOT[koodi].kohta} />
+              <div><h3>{paikka}</h3><p>{joet}</p></div>
+              <span>
+                <AffiliateCTA partner="discovercars" sid={AUTOT[koodi].sid} destination={koodi} aria-label={`${t.autoNappi}, ${paikka}`} className="ev-nappi ev-nappi--teko">{t.autoNappi}</AffiliateCTA>
+                <Kumppani />
+              </span>
+            </li>
+          ))}
+        </ul>
+        <div className="kl-pakkaa">
+          {pakkaa(Sun, t.kesa, t.kesaLista, [Waves, Bug, FishingRod, Ruler], '/images/activities/fishing/fishing-river.webp', '75% 60%')}
+          {pakkaa(Snowflake, t.talvi, t.talviLista, [Drill, FishingHook, Shirt, Coffee], '/images/activities/fishing/ice-fishing-hole.webp', '45% 50%')}
         </div>
       </div>
     </section>
@@ -384,8 +430,8 @@ export default function KalastusSisalto({ t }: { t: KalastusTekstit }) {
     <main className="kl">
       <Heratys t={t.heratys} />
       <Alamitat t={t.mitat} />
-      <Kausi t={t.kausi} />
-      <Joet t={t.joet} k={t.kuvat} />
+      {t.kausi && <Kausi t={t.kausi} />}
+      <Joet t={t.joet} k={t.kuvat} paikat={t.paikat} />
       <TalviJaJarvet t={t.talviJaJarvet} k={t.kuvat} />
       <Norja t={t.norja} k={t.kuvat} />
       <Matka t={t.matka} />
@@ -401,7 +447,7 @@ export default function KalastusSisalto({ t }: { t: KalastusTekstit }) {
           <details className="kl-lahteet">
             <summary>{t.lahteet.otsikko} ({t.lahteet.lista.length})<ChevronDown aria-hidden="true" /></summary>
             <p>{t.lahteet.tarkistettu}</p>
-            <ul>{t.lahteet.lista.map(([n, u]) => <li key={u}><Ulos href={u} className="">{n}</Ulos></li>)}</ul>
+            <ul>{t.lahteet.lista.map((n, i) => <li key={n}><Ulos href={LAHTEET[i]} className="">{n}</Ulos></li>)}</ul>
           </details>
         </div>
       </section>

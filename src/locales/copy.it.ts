@@ -1,7 +1,9 @@
 import type { SectionCopy } from './types'
+import uusi from './kalastus/it'
 
 const it: SectionCopy = {
   fishing: {
+    uusi,
     chooser: { kicker: 'Scelga come pescare', ice: 'Pesca sul ghiaccio', iceSub: 'È gratis e non serve un permesso. Porti una trivella e una canna corta.', rivers: 'Fiumi di salmone e temolo', riversSub: 'Serve un permesso. Nell’estate 2026 si poteva pescare il salmone sul Tornio, ma non sul Teno.', norway: 'Mare e granchio reale', norwaySub: 'In mare può pescare per conto Suo. Il granchio reale si pesca solo con una guida.' },
     metaTitle: 'Pesca in Lapponia e nell\'oceano Artico',
     metaDescription: "La pesca sul ghiaccio è gratuita, i fiumi da salmone come il Tornio richiedono un permesso e il granchio reale si pesca in Norvegia con guida. Regole e costi.",

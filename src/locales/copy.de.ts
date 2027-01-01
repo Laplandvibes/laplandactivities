@@ -1,7 +1,9 @@
 import type { SectionCopy } from './types'
+import uusi from './kalastus/de'
 
 const de: SectionCopy = {
   fishing: {
+    uusi,
     chooser: { kicker: 'Wählen Sie Ihre Angelart', ice: 'Eisangeln', iceSub: 'Es kostet nichts, und Sie brauchen keine Genehmigung. Nehmen Sie einen Eisbohrer und eine kurze Rute mit.', rivers: 'Lachs- und Äschenflüsse', riversSub: 'Sie brauchen eine Genehmigung. Im Sommer 2026 durfte man am Tornio auf Lachs angeln, am Teno nicht.', norway: 'Meer und Königskrabbe', norwaySub: 'Auf dem Meer dürfen Sie auf eigene Faust angeln. Königskrabben fängt man nur mit Guide.' },
     metaTitle: 'Angeln in Lappland & im Nordmeer',
     metaDescription: 'Eisangeln ist kostenlos, Lachsflüsse wie der Tornio brauchen eine Genehmigung, Königskrabben fängt man in Norwegen mit Guide. Regeln, Gebühren und Links.',
