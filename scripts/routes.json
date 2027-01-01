@@ -501,15 +501,34 @@
   },
   {
     "path": "/tours",
-    "locales": [
-      "fi"
-    ],
-    "fallbackTitle": "Lapland tours in one list",
+    "fallbackTitle": "Tours in Lapland. Compare husky, reindeer and aurora tours",
     "fallbackTitleByLang": {
-      "fi": "Retket Lapissa. Vertaa husky-, poro- ja revontuliretkiä"
+      "fi": "Retket Lapissa. Vertaa husky-, poro- ja revontuliretkiä",
+      "en": "Tours in Lapland. Compare husky, reindeer and aurora tours",
+      "de": "Touren in Lappland. Husky-, Rentier- und Polarlichttouren vergleichen",
+      "ja": "ラップランドのツアー。ハスキー、トナカイ、オーロラを比較",
+      "es": "Excursiones en Laponia. Compare huskies, renos y auroras",
+      "pt-BR": "Passeios na Lapônia. Compare huskies, renas e aurora boreal",
+      "zh-CN": "拉普兰行程。比较哈士奇、驯鹿和极光行程",
+      "ko": "라플란드 투어. 허스키, 순록, 오로라 투어 비교",
+      "fr": "Excursions en Laponie. Comparez huskies, rennes et aurores",
+      "it": "Escursioni in Lapponia. Confronti husky, renne e aurora",
+      "nl": "Tochten in Lapland. Vergelijk husky-, rendier- en noorderlichttochten",
+      "sv": "Turer i Lappland. Jämför husky-, ren- och norrskensturer"
     },
     "fallbackDescriptionByLang": {
-      "fi": "Selaa Lapin retkiä ja rajaa ne lajin, paikan, kuukauden ja hinnan mukaan. Huskyt, porot, moottorikelkat, revontulet ja kalastus samassa listassa."
+      "fi": "Selaa Lapin retkiä ja rajaa ne lajin, paikan, kuukauden ja hinnan mukaan. Huskyt, porot, moottorikelkat, revontulet ja kalastus samassa listassa.",
+      "en": "Browse tours in Lapland by type, place, month and price. Huskies, reindeer, snowmobiles, northern lights and fishing in one list.",
+      "de": "Touren in Lappland nach Art, Ort, Monat und Preis finden. Huskys, Rentiere, Schneemobile, Polarlichter und Angeln in einer Liste.",
+      "ja": "種類、場所、月、価格からラップランドのツアーを探せます。ハスキー、トナカイ、スノーモービル、オーロラ、釣りを1つのリストに。",
+      "es": "Busque excursiones en Laponia por tipo, lugar, mes y precio. Huskies, renos, motos de nieve, auroras boreales y pesca en una sola lista.",
+      "pt-BR": "Encontre passeios na Lapônia por tipo, lugar, mês e preço. Huskies, renas, motos de neve, aurora boreal e pesca em uma só lista.",
+      "zh-CN": "按类型、地点、月份和价格查找拉普兰行程。哈士奇、驯鹿、雪地摩托、极光和钓鱼都在一个列表中。",
+      "ko": "종류, 장소, 월, 가격으로 라플란드 투어를 찾아보세요. 허스키, 순록, 스노모빌, 오로라, 낚시를 한 목록에서 볼 수 있습니다.",
+      "fr": "Trouvez une excursion en Laponie par type, lieu, mois et prix. Huskies, rennes, motoneige, aurores boréales et pêche dans une seule liste.",
+      "it": "Trovi escursioni in Lapponia per tipo, luogo, mese e prezzo. Husky, renne, motoslitte, aurora boreale e pesca in un solo elenco.",
+      "nl": "Zoek tochten in Lapland op soort, plaats, maand en prijs. Husky’s, rendieren, sneeuwscooters, noorderlicht en vissen in één lijst.",
+      "sv": "Hitta turer i Lappland efter typ, plats, månad och pris. Huskyer, renar, snöskoter, norrsken och fiske i samma lista."
     },
     "appendSiteName": false,
     "robots": "noindex, follow",
@@ -521,7 +540,8 @@
       "focus": "50% 88%",
       "line": "All Lapland tours in one list",
       "lineFi": "Lapin retket samassa listassa"
-    }
+    },
+    "fallbackDescription": "Browse tours in Lapland by type, place, month and price. Huskies, reindeer, snowmobiles, northern lights and fishing in one list."
   },
   {
     "path": "/local-tours",

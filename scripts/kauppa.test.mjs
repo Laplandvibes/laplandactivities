@@ -230,3 +230,15 @@ test('otsikon sanajärjestys ja lähtöpaikka ovat kielen omat', async () => {
   assert.equal(kestoTeksti([135, 135], 'ja-JP'), '2時間15分');
   assert.equal(kestoTeksti([135, 135], 'fi-FI').replace(/\u00a0/g, ' '), '2 h 15 min');
 });
+
+test('retkilistalla on oma HTML jokaisella kielellä, samalla otsikolla kuin sivulla', async () => {
+  const { readFileSync } = await import('node:fs');
+  const d = JSON.parse(readFileSync(new URL('../scripts/routes.json', import.meta.url), 'utf8'));
+  const r = (Array.isArray(d) ? d : d.routes).find((x) => x.path === '/tours');
+  assert.equal(r.locales, undefined);
+  for (const [l, f] of Object.entries({ en: 'en', de: 'de', ja: 'ja', es: 'es', 'pt-BR': 'ptBR', 'zh-CN': 'zhCN', ko: 'ko', fr: 'fr', it: 'it', nl: 'nl', sv: 'sv' })) {
+    const t = (await import(`../src/locales/kauppa/${f}.ts`)).default;
+    assert.equal(r.fallbackTitleByLang[l], t.lista.title, l);
+    assert.equal(r.fallbackDescriptionByLang[l], t.lista.description, l);
+  }
+});

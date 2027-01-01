@@ -6,9 +6,9 @@ const t: KauppaTekstit = {
  "missa": "Où",
  "milloin": "Quand",
  "hinta": "Prix maximum",
- "kaikkiLajit": "Toutes les excursions",
- "kokoLappi": "Toute la Laponie",
- "milloinVain": "N’importe quand",
+ "kaikkiLajit": "Toutes",
+ "kokoLappi": "Laponie",
+ "milloinVain": "Toute date",
  "eiRajaa": "Sans limite",
  "nayta": {
   "yksi": "Voir {n} excursion",
@@ -27,7 +27,7 @@ const t: KauppaTekstit = {
  },
  "kesto": "Durée",
  "kestot": {
-  "all": "Toutes les durées",
+  "all": "Toutes",
   "short": "2 h maximum",
   "half": "2–5 h",
   "day": "Plus de 5 h"

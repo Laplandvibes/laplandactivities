@@ -166,7 +166,7 @@ const t: KauppaTekstit = {
  "laji": {
   "husky": "Husky",
   "reindeer": "Rendieren",
-  "snowmobile": "Sneeuwscooter",
+  "snowmobile": "Scooters",
   "aurora": "Noorderlicht",
   "snowshoe": "Sneeuwschoen",
   "skiing": "Langlaufen",
