@@ -139,6 +139,8 @@ export function categoryGuide(slug: string, lang: Lang): CategoryGuide | undefin
   const loc = REGISTRY[lang]?.categories?.[slug];
   if (!loc) return base;
   return {
+    // Valintakortit, listat ja kysymykset ovat vain kielellä, jolla ne on kirjoitettu.
+    ...loc,
     coversTitle: loc.coversTitle || base.coversTitle,
     covers: loc.covers || base.covers,
     whenToGo: loc.whenToGo || base.whenToGo,

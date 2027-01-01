@@ -70,7 +70,7 @@ export function TanaanNosto({ t, haettu }: { t: KauppaCopy; haettu: Valinnat }) 
   const v = nayta.tila === 'kaikki' ? kokoLappi(tieto, nyt) : valitse(tieto, TANAAN_PAIKAT[nayta.paikka], nyt);
   const n = v.tanaan || v.huomenna;
   const teksti = n > 0 && v.halvin !== null
-    ? maara(v.tanaan > 0 ? t.tanaan.nostoTanaan : t.tanaan.nostoHuomenna, n, locale).replace('{paikka}', nayta.tila === 'kaikki' ? t.sijat.lappi.missa : t.tanaan.paikat[nayta.paikka].missa).replace('{x}', euroa(v.halvin, locale))
+    ? maara(t.vapaana, n, locale).replace('{paikka}', nayta.tila === 'kaikki' ? t.sijat.lappi.missa : t.tanaan.paikat[nayta.paikka].missa).replace('{x}', euroa(v.halvin, locale))
     : t.tanaan.nosto;
   return (
     <a href="#tanaan" className="kp-tanaan">

@@ -24,8 +24,8 @@ const VAATTEET: readonly Vaate[] = [
     ],
   },
   {
-    nimi: 'Merinofroteesukat', syy: 'Kaikki yritykset eivät anna villasukkia.', kuva: '/images/ads/so-merinosukat.webp', w: 315, h: 420,
-    linkit: [{ sku: 'merinofrotee', teksti: 'Merinofroteesukat', hinta: 8.9, url: 'https://scandinavianoutdoor.fi/greengo/vaatteet/sukat/merinovillasukat/jar-x-merinofrotee/' }],
+    nimi: 'Merinofrotee\u00ADsukat', syy: 'Kaikki yritykset eivät anna villasukkia.', kuva: '/images/ads/so-merinosukat.webp', w: 315, h: 420,
+    linkit: [{ sku: 'merinofrotee', teksti: 'Merinofrotee\u00ADsukat', hinta: 8.9, url: 'https://scandinavianoutdoor.fi/greengo/vaatteet/sukat/merinovillasukat/jar-x-merinofrotee/' }],
   },
   {
     nimi: 'Villalapaset', syy: 'Hyvä varapari, jos hanskat kastuvat.', kuva: '/images/ads/so-villalapaset-rajattu.webp', w: 300, h: 300,

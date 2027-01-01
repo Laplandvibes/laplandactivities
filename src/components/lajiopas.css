@@ -11,7 +11,8 @@
 .lo-kortit dt { color: #475569; }
 .lo-kortit dd { margin: 0; font-weight: 640; text-wrap: pretty; }
 .lo-kortit .lvy-nappi { width: 100%; margin-top: auto; }
-.lo-kortit small { margin-top: 7px; font-size: 14px; text-align: center; color: #475569; }
+.lo-kortit small { margin: auto 0 6px; font-size: 14px; text-align: center; color: #475569; }
+.lo-kortit small + .lvy-nappi { margin-top: 0; }
 .lo-lahde { margin-top: 15px; font-size: 15px; line-height: 1.5; color: #334155; text-wrap: pretty; }
 .lo-varusteet { display: grid; gap: 16px; }
 .lo-lista { display: flex; flex-direction: column; overflow: hidden; border: 1.5px solid #9DB4D2; border-radius: 22px; background: #fff; box-shadow: 0 2px 4px rgb(0 47 108 / .07), 0 24px 40px -26px rgb(0 47 108 / .55); }

@@ -14,6 +14,7 @@ import ActivityCard from '../components/ActivityCard';
 import BookingCTA from '../components/BookingCTA';
 import Newsletter from '../components/Newsletter';
 import AffiliateCTA from '../components/AffiliateCTA';
+import { RETKET_KUMPPANILLA } from '../i18n/yhteistyossa';
 import { KAUSIKAISTAN_KUVAT } from '../data/kausikuvat';
 import HomeAdSlots, { MainPartnerBanner } from '../shared/HomeAdSlots';
 import { AD_SLOTS } from '../data/adSlots';
@@ -246,7 +247,7 @@ export default function Home() {
         <div className="ev-sisus">
           <OsionOtsikko otsikko={c.featuredH2}>
             <AffiliateCTA partner="activities" sid="featured_browse_all" destination="lappi-suomi-l2652" className="ev-linkki">
-              {c.seeAllTours}<Nuoli />
+              {RETKET_KUMPPANILLA[lang]}<Nuoli suunta="ulos" />
             </AffiliateCTA>
           </OsionOtsikko>
 

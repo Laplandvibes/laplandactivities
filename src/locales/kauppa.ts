@@ -36,7 +36,7 @@ export interface KauppaCopy {
   oppaat: { otsikko: string; johdanto: string };
   tanaan: TanaanTekstit;
   /** Mitä tänään -osion otsikko, kun vapaat lähdöt ovat huomenna tai myöhemmin, ja lause paikasta, josta lähtöjä ei lueta. */
-  mitaHuomenna: string; seuraavatVapaat: string; eiLahtoja: string;
+  mitaHuomenna: string; seuraavatVapaat: string; vapaana: { yksi: string; monta: string }; eiLahtoja: string;
   /** Tuisku eläinten sivulla: kehote omaan listaan. */
   tuisku: { teksti: string; nappi: string; huom: string };
 }
@@ -96,6 +96,7 @@ const fi: KauppaCopy = {
   oppaat: { otsikko: 'Oppaat lajeittain', johdanto: 'Lue ennen varausta, mitä retkellä tapahtuu ja milloin sinne kannattaa lähteä.' },
   tanaan: TANAAN_FI,
   mitaHuomenna: 'Mitä huomenna?', seuraavatVapaat: 'Seuraavat vapaat retket',
+  vapaana: { yksi: '{paikka} {n}\u00A0vapaa lähtö, hinta\u00A0{x}', monta: '{paikka} {n}\u00A0vapaata lähtöä alkaen\u00A0{x}' },
   eiLahtoja: 'Emme näe vapaita lähtöjä {missa}. Lähin paikka, josta näemme ne, on {lahin}.',
   tuisku: { teksti: 'Vertaa huskyretkien hintoja ja varaa heti.', nappi: 'Katso huskyretket', huom: 'Tuisku on LaplandVibesin tekoälyhahmo.' },
 };

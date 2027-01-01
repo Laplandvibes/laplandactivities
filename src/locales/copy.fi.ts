@@ -668,7 +668,7 @@ const fi: SectionCopy = {
     },
     "page": {
       "metaTitle": "Miten vertailemme Lapin retkiä, lähteet ja lukupäivät",
-      "metaDescription": "Tarkistetun retken luvut on luettu järjestäjän omalta sivulta, ja lukupäivä näkyy. Mitä ”ei kerrottu” tarkoittaa, miten järjestys syntyy ja miksi hinta joskus puuttuu.",
+      "metaDescription": "Tarkistetun retken luvut on luettu järjestäjän omalta sivulta, ja lukupäivä näkyy. Mitä ”ei kerrottu” tarkoittaa ja miksi hinta joskus puuttuu.",
       "breadcrumb": "Miten vertailemme",
       "eyebrow": "Näin teemme sen",
       "h1": "Miten vertailemme retkiä",

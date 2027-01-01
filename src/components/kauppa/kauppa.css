@@ -61,6 +61,7 @@
 .kp-palkki { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 8px 14px; margin-top: 15px; }
 .kp-palkki > div:first-child { grid-column: 1 / -1; }
 .kp-palkki > .kp-jarjestys { grid-column: 2; }
+.kp-palkki:not(:has(> .kp-tyhjenna)) > .kp-jarjestys { grid-column: 1 / -1; justify-self: start; }
 .kp-palkki h2 { font-family: var(--font-body); font-size: 24px; font-weight: 780; line-height: 1.12; letter-spacing: -.03em; color: #0F172A; text-wrap: balance; }
 .kp-palkki p { margin-top: 3px; font-size: 16px; line-height: 1.4; color: #334155; }
 .kp-jarjestys { position: relative; }
@@ -204,4 +205,4 @@
 .kp-oppaat .ev-nuoli { color: #002F6C; }
 @media (min-width: 640px) { .kp-oppaat { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } .kp-oppaat li:last-child:nth-child(odd) { grid-column: 1 / -1; } }
 @media (min-width: 1024px) { .kp-oppaat { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; } .kp-oppaat li:last-child:nth-child(odd) { grid-column: auto; } .kp-oppaat a { grid-template-columns: 132px minmax(0, 1fr) auto; gap: 18px; padding-right: 20px; font-size: 19px; } .kp-oppaat img { width: 132px; height: 88px; } }
-.kp-lahin--tanaan { margin: 0 0 16px; }
+#tanaan .kp-lahin--tanaan { margin: 14px 0 16px; padding: 12px 16px; font-size: 16.5px; line-height: 1.45; }

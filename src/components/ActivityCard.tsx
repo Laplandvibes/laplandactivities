@@ -79,7 +79,8 @@ export default function ActivityCard({ activity: rawActivity, image, levea, lyhy
   const gygSid = `card_${gyg.kind === 'product' ? 'book' : 'browse'}_${rawActivity.id}`.slice(0, 50).replace(/-/g, '_');
 
   const kauppa = kauppaCopy(lang);
-  const kaupanPaikka = KAUPPA_PAIKAT.find((p) => p === rawActivity.destinationSlug);
+  const oikeaPaikka = KORTIN_PAIKKA[rawActivity.id]?.slug ?? rawActivity.destinationSlug;
+  const kaupanPaikka = KAUPPA_PAIKAT.find((p) => p === oikeaPaikka);
   /** Kaupan kielellä napin takana ovat saman lajin retket tältä paikkakunnalta. Muilla kielillä SelaaRetkia kirjoittaa tekstin itse. */
   const paikanRetket = kauppa ? kauppa.katsoRetket.replace('{missa}', kauppa.sijat[kaupanPaikka ?? 'lappi'].missa) : c.browseTours;
 

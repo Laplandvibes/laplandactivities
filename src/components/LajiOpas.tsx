@@ -76,18 +76,20 @@ export default function LajiOpas({ slug, guide, valitse, maara }: { slug: string
                     <dl>{rivit.map(([a, v]) => <div key={a}><dt>{OTSIKOT[a]}</dt><dd>{sidoLuvut(v!)}</dd></div>)}</dl>
                     {k.kohde.tyyppi === 'kauppa' && valinnat ? <Link to={`${to('/tours')}/?${kirjoitaValinnat(valinnat)}`} className="lvy-nappi" data-umami-event={sid}>{teksti}</Link>
                       : k.kohde.tyyppi === 'sivu' ? <button type="button" className="lvy-nappi" data-umami-event={sid} onClick={() => valitse((k.kohde as { valinta: string }).valinta)}>{teksti}</button>
-                      : k.kohde.tyyppi === 'varaus' ? <><AffiliateCTA partner="activities" sid={sid} destination={`-t${k.kohde.id}`} className="lvy-nappi">{teksti}</AffiliateCTA><small>{KUMPPANILINKKI[lang]}</small></> : null}
+                      : k.kohde.tyyppi === 'varaus' ? <><small>{KUMPPANILINKKI[lang]}</small><AffiliateCTA partner="activities" sid={sid} destination={`-t${k.kohde.id}`} className="lvy-nappi">{teksti}</AffiliateCTA></> : null}
                   </div>
                 </li>
               );
             })}
           </ul>
-          <p className="lo-lahde">Ikärajat ja vaatimukset on luettu järjestäjien sivuilta {new Intl.DateTimeFormat(locale).format(new Date(`${LUETTU}T12:00:00Z`))}. Yrityksillä on eroja, joten tarkista ne ennen varausta.</p>
+          <p className="lo-lahde">{guide.whenToGo} Ikärajat ja vaatimukset on luettu järjestäjien sivuilta {new Intl.DateTimeFormat(locale).format(new Date(`${LUETTU}T12:00:00Z`))}. Yrityksillä on eroja, joten tarkista ne ennen varausta.</p>
         </div>
       </section>
 
       <section className="ev-osio lo">
-        <div className="ev-sisus lo-varusteet">
+        <div className="ev-sisus">
+          <OsionOtsikko otsikko={guide.chooseTitle} johdanto={guide.choosing} />
+          <div className="lo-varusteet">
           <div className="lo-lista">
             <img src="/images/retket/husky-ajaja-oranssi.webp" {...respImg('/images/retket/husky-ajaja-oranssi.webp', 'half')} alt="Kaksi ihmistä haalareissa koiravaljakon kyydissä" width={1280} height={853} loading="lazy" decoding="async" />
             <PhotoCredit src="/images/retket/husky-ajaja-oranssi.webp" />
@@ -98,6 +100,7 @@ export default function LajiOpas({ slug, guide, valitse, maara }: { slug: string
             </div>
           </div>
           <VarusteMainos tiivis sid={`category_${slug}_gear`} onCtaClick={(k, s, url) => trackAffiliateClick(k, `ad_unit:${s}`, url)} />
+          </div>
         </div>
       </section>
 

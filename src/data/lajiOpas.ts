@@ -24,7 +24,7 @@ export const LAJI_OPAS: Record<string, readonly LajiKortti[]> = {
   adventure: [
     { avain: 'kelkka', kuva: '/images/activities/winter/snowmobile-saariselka.webp', ids: kelkat, kohde: { tyyppi: 'kauppa', valinnat: { kind: 'snowmobile' } } },
     { avain: 'karting', kuva: '/images/retket/jaarata-aurattu.webp', ids: ['311913', '495459'], kohde: { tyyppi: 'sivu', valinta: 'karting' } },
-    { avain: 'pilkki', kuva: '/images/retket/pilkkija-jaalla.webp', ids: ['195392', '468799', '539112', '865688', '1187391'], kohde: { tyyppi: 'sivu', valinta: 'pilkki' } },
+    { avain: 'pilkki', kuva: '/images/retket/pilkkija-jaalla.webp', ids: ['195392', '468799', '539112', '865688', '1187391'], kohde: { tyyppi: 'kauppa', valinnat: { kind: 'fishing' } } },
     { avain: 'murtaja', kuva: '/images/retket/sampo-ilta-aurinko.webp', ids: ['504004', '727868', '727384'], kohde: { tyyppi: 'kauppa', valinnat: { kind: 'ice', place: 'tornio' } } },
     { avain: 'putous', kuva: '/images/activities/adventure/korouoma-frozen.webp', ids: ['349531', '495118', '462678', '830206'], kohde: { tyyppi: 'kauppa', valinnat: { kind: 'nature', place: 'posio', month: 2 } } },
     { avain: 'lumihotelli', kuva: '/images/activities/culture/ice-architecture.webp', ids: ['1074394'], kohde: { tyyppi: 'varaus', id: '1074394' }, kesto: 'Yksi yö' },
