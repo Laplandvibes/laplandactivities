@@ -277,9 +277,10 @@ test('myyty kumppanipaikka on myös uudella kohdesivulla', () => {
 
 test('sovelluskortti odottaa retkilistan loppua, ja hiihtokeskusten korteissa on talvi', async () => {
   const lue = (p) => readFileSync(new URL(`../${p}`, import.meta.url), 'utf8');
-  const { listaOhi } = await import('../src/lib/retkilistaOhi.ts').catch(() => ({ listaOhi: null }));
-  if (listaOhi) assert.deepEqual([listaOhi(null, 800), listaOhi(399, 800), listaOhi(400, 800), listaOhi(5000, 800)], [true, true, false, false]);
-  assert.match(lue('src/components/AppPromo.tsx'), /if \(!useRetkilistaOhi\(\)\) return null;/);
+  const koodi = lue('src/lib/retkilistaOhi.ts');
+  for (const x of ['#retket', '[data-retkilista]', '#yopaikka-ja-auto', 'a[rel~="sponsored"]', '.mj-kortti', '[data-hahmo-ad]']) assert.ok(koodi.includes(x), x);
+  assert.match(lue('src/components/BookingCTA.tsx'), /id="yopaikka-ja-auto"[^]*mj-kortti/);
+  assert.match(lue('src/components/AppPromo.tsx'), /if \(!ohi\) return null;[^]*tiella \? \{ visibility: 'hidden' \}/);
   for (const p of ['src/pages/ToursPage.tsx', 'src/pages/LocalToursPage.tsx']) assert.match(lue(p), /data-retkilista/, p);
   for (const p of ['src/components/KohdeKauppa.tsx', 'src/components/LajiKauppa.tsx']) assert.match(lue(p), /id="retket"/, p);
   const nahtavaa = lue('src/data/kohdeNahtavaa.ts');
