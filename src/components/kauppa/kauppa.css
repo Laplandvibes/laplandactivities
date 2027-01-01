@@ -206,3 +206,6 @@
 @media (min-width: 640px) { .kp-oppaat { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } .kp-oppaat li:last-child:nth-child(odd) { grid-column: 1 / -1; } }
 @media (min-width: 1024px) { .kp-oppaat { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; } .kp-oppaat li:last-child:nth-child(odd) { grid-column: auto; } .kp-oppaat a { grid-template-columns: 132px minmax(0, 1fr) auto; gap: 18px; padding-right: 20px; font-size: 19px; } .kp-oppaat img { width: 132px; height: 88px; } }
 #tanaan .kp-lahin--tanaan { margin: 14px 0 16px; padding: 12px 16px; font-size: 16.5px; line-height: 1.45; }
+/* Kaksi tietoa: kesto on lyhyt, toinen tieto sanoja, joten toinen ruutu on leveämpi ja teksti pysyy yhdellä rivillä. */
+@media (min-width: 640px) { .kp-ruudukko .rk-tiedot:has(> div + div) { grid-template-columns: minmax(0, .68fr) minmax(0, 1.32fr); } }
+@media (min-width: 640px) and (max-width: 1679.98px) { .kp-ruudukko .rk-tiedot > div:not(:only-child) svg { display: none; } }

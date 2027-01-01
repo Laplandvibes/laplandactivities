@@ -71,7 +71,7 @@ const fi: KauppaCopy = {
   kohde: {
     johdanto: 'Tekemistä {missa} joka päivälle. Kaikki {kenen} aktiviteetit ja hinnat ovat samassa listassa.', kesalla: 'Kesällä', talvella: 'Talvella', naytaKaikki: 'Näytä kaikki {n} retkeä',
     nahtavaa: 'Nähtävää {missa}', nahtavaaJohdanto: '{kenen} nähtävyydet, joihin pääset ilman retkeä.', sivulle: 'Avaa paikan oma sivu',
-    ennenMatkaa: 'Mitä tehdä {missa} ja milloin', milloin: 'Talvi ja kesä', perille: 'Perille ja liikkumaan', yot: 'Kuinka monta yötä', vinkit: 'Vinkit paikan päälle',
+    ennenMatkaa: 'Mitä tehdä {missa} ja milloin', milloin: 'Talvi ja kesä', perille: 'Perille ja liikkumaan', yot: 'Montako yötä riittää?', vinkit: 'Vinkit paikan päälle',
   }, muitaAktiviteetteja: 'Selaa muita aktiviteetteja', joistaValita: '{x}, joista valita',
   alaviite: 'Hinnat on katsottu GetYourGuidesta {pvm}, eikä niissä ole mukana tarjouksia. Varaat retken siellä ja näet lopullisen hinnan ja vapaat ajat ennen maksua. Kuva näyttää retken lajin, ei aina samaa retkeä.',
   laji: {
