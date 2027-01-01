@@ -30,3 +30,9 @@
   .lo-lista > img { flex: 1 1 260px; min-height: 260px; height: 0; }
 }
 @media (min-width: 1680px) { .lo h3 { font-size: 25px; } .lo-kortit img { height: 270px; } .lo-kortit > li > div { padding: 20px 22px 22px; } .lo-kortit p { font-size: 17.5px; } .lo-kortit dl > div { grid-template-columns: 120px minmax(0, 1fr); font-size: 17px; } .lo-lista ul { font-size: 18px; } }
+/* Puhelimella kortit ovat sormella vieritettävä rivi, josta seuraava kortti kurkistaa: kuusi korttia allekkain veisi neljä näytöllistä. */
+@media (max-width: 639.98px) {
+  .lo-kortit { display: flex; gap: 12px; margin-inline: calc(-1 * var(--ev-reuna)); padding: 2px var(--ev-reuna) 26px; overflow-x: auto; scrollbar-width: none; scroll-snap-type: x mandatory; scroll-padding-left: var(--ev-reuna); }
+  .lo-kortit::-webkit-scrollbar { display: none; }
+  .lo-kortit > li { flex: none; width: 84%; scroll-snap-align: start; }
+}
