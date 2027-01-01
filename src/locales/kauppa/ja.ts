@@ -6,8 +6,8 @@ const t: KauppaTekstit = {
  "missa": "場所",
  "milloin": "時期",
  "hinta": "上限価格",
- "kaikkiLajit": "すべてのツアー",
- "kokoLappi": "ラップランド全域",
+ "kaikkiLajit": "すべて",
+ "kokoLappi": "全域",
  "milloinVain": "いつでも",
  "eiRajaa": "上限なし",
  "nayta": {

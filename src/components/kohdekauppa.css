@@ -9,6 +9,8 @@
 .kk-retket .kp-lajit small { position: absolute; top: 5px; right: 5px; min-width: 24px; padding: 2px 6px; border-radius: 8px; background: #fff; box-shadow: 0 1px 4px rgb(0 20 60 / .4); font-size: 14px; font-weight: 750; line-height: 1.3; color: #002F6C; }
 .kk-retket .kp-muut { margin-top: 34px; font-size: 26px; }
 @media (min-width: 1024px) and (max-width: 1239.98px) { .kk-retket .kp-lajit { display: flex; overflow-x: auto; } .kk-retket .kp-lajit button { width: 116px; } .kk-retket .kp-lajit button:nth-child(n + 11) { display: block; } }
+/* Yksitoista lajia rivissä: pitkä nimi (Sneeuwscooter, Ghiaccio e neve) mahtuu ruutuun. */
+@media (min-width: 1240px) and (max-width: 1439.98px) { .kk-retket .kp-lajit button > span { font-size: 12.5px; } }
 @media (min-width: 1240px) { .kk-retket .kp-lajit { grid-template-columns: repeat(var(--n), minmax(0, 168px)); } .kk-retket .kp-lajit button:nth-child(n + 11) { display: block; } }
 .kk-nahtavaa, .kk-muut { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; font-family: var(--font-body); color: #0F172A; }
 .kk-nahtavaa a, .kk-muut a { display: grid; grid-template-columns: 116px minmax(0, 1fr); height: 100%; overflow: hidden; border: 1.5px solid #9DB4D2; border-radius: 18px; background: #fff; box-shadow: 0 2px 4px rgb(0 47 108 / .07), 0 20px 32px -24px rgb(0 47 108 / .55); color: inherit; text-decoration: none; transition: border-color .18s ease; }
