@@ -1,3 +1,4 @@
+import { pitkaSana } from '../../lib/pitkaSana';
 import type { HTMLAttributes, ImgHTMLAttributes, ReactNode } from 'react';
 import './retkikortti.css';
 
@@ -56,7 +57,7 @@ export default function Retkikortti({ kuva, kuvanPaalla, laji, nimi, nimenKieli,
       </div>
       <div className="rk-levy">
         <div className="rk-nimi">
-          <h3 lang={nimenKieli}>{nimi}</h3>
+          <h3 lang={nimenKieli} {...pitkaSana(nimi)}>{nimi}</h3>
           {kuka && <p className="rk-kuka">{kuka}</p>}
           {arvio && <p className="rk-arvio">{arvio}</p>}
           {teksti && <p className="rk-teksti">{teksti}</p>}

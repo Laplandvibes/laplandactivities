@@ -796,3 +796,6 @@ html:lang(ja) .lv-light { word-break: auto-phrase; line-break: strict; overflow-
   .lvap .lvap-lockup { justify-content: flex-start; }
   .lvap .lvap-lead { margin-left: 0; margin-right: 0; }
 }
+
+/* Pitkä sana kahden palstan kortissa puhelimella (lib/pitkaSana.ts): palsta on 50vw - 52px ja lihavoitu merkki enintään 0,57 em. */
+@media (max-width: 639.98px) { h3.pitka-sana.pitka-sana.pitka-sana { font-size: min(17px, calc((50vw - 52px) / (var(--sana) * .57))); letter-spacing: -.03em; } }

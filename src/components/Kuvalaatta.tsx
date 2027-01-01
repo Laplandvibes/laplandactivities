@@ -1,3 +1,4 @@
+import { pitkaSana } from '../lib/pitkaSana';
 import type { ReactNode } from 'react';
 import { focalFor } from '../data/images';
 import { respImg } from '../lib/respImg';
@@ -35,7 +36,7 @@ export default function Kuvalaatta({ kuva, alt, nimi, taso = 'h3', rivi = false,
       </div>
       {!oma && <PhotoCredit src={kuva} />}
       <div className={`flex min-w-0 flex-1 flex-col ${rivi ? 'px-3.5 py-3 max-sm:justify-center' : 'p-3.5 sm:p-4'}`}>
-        <Nimi className="font-body text-[17px] font-bold leading-snug text-[#0F172A] text-balance [overflow-wrap:break-word] max-sm:leading-[1.22]">{nimi}</Nimi>
+        <Nimi style={rivi ? undefined : pitkaSana(nimi)?.style} className={`${rivi ? '' : pitkaSana(nimi)?.className ?? ''} font-body text-[17px] font-bold leading-snug text-[#0F172A] text-balance [overflow-wrap:break-word] max-sm:leading-[1.22]`}>{nimi}</Nimi>
         {children}
       </div>
     </>
