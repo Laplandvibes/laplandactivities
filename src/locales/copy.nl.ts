@@ -287,7 +287,7 @@ const nl: SectionCopy = {
     h2: (n, place) => `${['', '', '', 'Drie', 'Vier', 'Vijf', 'Zes'][n] || n} gecontroleerde excursies in ${place}`,
     lede: (date) => `Op ${date} hebben we de pagina van elke tour geopend om te controleren of die nog wordt aangeboten. Prijs en vrije data staan op de pagina van de partner, dus noemen we ze hier niet.`,
     cta: "Bekijk beschikbaarheid",
-    disclosure: "Wij ontvangen een commissie als u via de link boekt. Voor u blijft de prijs gelijk.",
+    disclosure: "Deze pagina bevat advertentielinks.",
   },
   hotelsStrip: {
     kicker: 'Waar overnachten', h2: "Overnachten in Lapland",
@@ -311,7 +311,7 @@ const nl: SectionCopy = {
     compareHotels: "Accommodaties vergelijken",
     rentCar: 'Auto huren', rentCarDesc: 'Vanaf de luchthavens van Rovaniemi, Kittilä, Ivalo en Kemi. Winterbanden zijn bij de prijs inbegrepen.',
     findBestPrice: 'Prijzen vergelijken',
-    disclaimer: 'Op deze pagina staan partnerlinks. Wij ontvangen een commissie als u via zo’n link boekt. Voor u blijft de prijs gelijk.',
+    disclaimer: "Deze pagina bevat advertentielinks.",
   },
   newsletter: {
     eyebrow: 'De #LaplandVibes-nieuwsbrief', h2: 'U hoort wanneer u tours het best kunt boeken',
@@ -477,7 +477,7 @@ const nl: SectionCopy = {
   },
   about: {
     metaTitle: "Wie ik ben en hoe ik tours in Lapland kies",
-    metaDescription: "Ik ben Vesa Pesola en ik maak LaplandActivities. Ik leg uit hoe tours in Lapland op de site komen, hoe u boekt en wanneer ik commissie krijg.",
+    metaDescription: "Ik ben Vesa Pesola en ik maak LaplandActivities. Ik leg uit hoe tours in Lapland op de site komen, hoe u boekt en wat ik vooraf controleer.",
     eyebrow: "Over de website",
     h1: "Wie er achter LaplandActivities zit",
     lead: "Op deze site ziet u wat er in Lapland te doen is en bij wie u een tour kunt boeken.",
@@ -488,9 +488,6 @@ const nl: SectionCopy = {
       "Elke tour heeft een bij naam genoemde organisator en is te boeken. Daarnaast toon ik gratis openbare plekken, zoals nationale parken.",
       "Ik controleer van elke tour het seizoen, de duur en de inhoud op de pagina van de organisator of van GetYourGuide voordat ik die hier plaats.",
     ],
-    earnH2: "Waar ik aan verdien",
-    earnBody: "Als u via mijn link boekt bij GetYourGuide, Sembo, Lomarengas, Trip.com of DiscoverCars, krijg ik commissie. U betaalt dezelfde prijs als op de eigen site van de partner. Een bedrijf kan ook advertentieruimte kopen, en advertenties zijn als zodanig gemarkeerd. De commissie bepaalt niet de volgorde van de tours.",
-    earnLocal: "Als u via mijn site de tour van een lokaal bedrijf boekt, betaalt dat bedrijf mij commissie.",
     notH2: "Wat ik niet doe",
     notItems: [
       "Ik organiseer en verkoop zelf geen tours. De boekings- en annuleringsvoorwaarden komen van de organisator of de boekingsdienst.",
@@ -506,7 +503,7 @@ const nl: SectionCopy = {
     ],
     contactH2: "Neem contact op",
     contactBody: "Of u nu reiziger, organisator van tours of partner bent, schrijf naar info@laplandvibes.com. Ik antwoord in het Fins of Engels.",
-    termsLead: "De volledige toelichting op partnerlinks en onze redactionele uitgangspunten staan in onze",
+    termsLead: "Onze redactionele uitgangspunten en de uitleg over advertentielinks staan in onze",
     termsLink: "gebruiksvoorwaarden",
     termsAfter: ".",
     backHome: "Terug naar home",
@@ -629,18 +626,10 @@ const nl: SectionCopy = {
         },
         {
           "q": "Hoe komt de volgorde tot stand?",
-          "a": "Eerst komen de tours van dit seizoen. De commissie heeft geen invloed op de volgorde.",
+          "a": "Eerst komen de tours van dit seizoen.",
           "body": [
             "De redactie bepaalt in welke volgorde de tours staan.",
             "Een betaalde kaart is gemarkeerd als partner. Die staat altijd na de eerste tour."
-          ]
-        },
-        {
-          "q": "Hoe verdienen wij geld?",
-          "a": "Wij ontvangen een commissie als u via onze link boekt.",
-          "body": [
-            "GetYourGuide betaalt de commissie. U betaalt dezelfde prijs als ieder ander.",
-            "De commissie verandert niets aan de cijfers en ook niet aan wat wij schrijven."
           ]
         }
       ],

@@ -217,8 +217,8 @@ test('the page texts: twelve languages, every key filled, the placeholders kept,
       assert.deepEqual(ph(copy[k]), ph(VARAA.en[k]), `${lang}.${k}`);
     }
     for (const k of ['sellerBody', 'privacy']) assert.match(copy[k], /\{system\}/, `${lang}.${k}`);
-    // 31.12.2026: palkkio kerrotaan minämuodossa lukijan kielellä ("Saamme yritykseltä palkkion"), ei yhtiön nimellä.
-    assert.match(copy.commission, /palkkio|commission|commissie|commissione|Provision|provision|手数料|comisi[oó]n|comissão|佣金|수수료/, `${lang}.commission`);
+    // 1.1.2027 (sääntö 144): kuluttajalle ei kerrota palkkiosta. Sivulla on lyhyt merkintä (shared/mainosmerkinta.ts).
+    for (const k of keys) assert.doesNotMatch(copy[k], /palkkio|commission|commissie|provision|手数料|comisi[oó]n|comissão|佣金|수수료/i, `${lang}.${k}`);
   }
 });
 

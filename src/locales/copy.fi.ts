@@ -301,7 +301,7 @@ const fi: SectionCopy = {
     h2: (n, place) => `${['', '', '', 'Kolme', 'Neljä', 'Viisi', 'Kuusi'][n] || n} tarkistettua retkeä ${place}`,
     lede: (date) => `Jokainen näistä retkistä oli myynnissä ${date.replace('. ', '.\u00a0')}. Hinnan ja vapaat ajat näet kumppanin sivulta.`,
     cta: "Katso saatavuus",
-    disclosure: "Saamme palkkion, jos varaat linkistä. Hinta on sinulle sama.",
+    disclosure: "Sivulla on mainoslinkkejä.",
   },
   hotelsStrip: {
     kicker: 'Missä yöpyä',
@@ -330,7 +330,7 @@ const fi: SectionCopy = {
     rentCar: 'Vuokraa auto',
     rentCarDesc: 'Rovaniemen, Kittilän, Ivalon ja Kemin lentoasemilta. Talvirenkaat kuuluvat hintaan.',
     findBestPrice: 'Vertaa hintoja',
-    disclaimer: 'Tällä sivulla on kumppanilinkkejä. Saamme palkkion, jos varaat niistä. Hinta on sinulle sama.',
+    disclaimer: "Sivulla on mainoslinkkejä.",
   },
   newsletter: {
     eyebrow: '#LaplandVibes-uutiskirje',
@@ -559,7 +559,7 @@ const fi: SectionCopy = {
   // teksti on minä-muodossa (SAANNOT.md kohta 61). Lähde: Sisältöstrategin tarkistettu luonnos, Shared/korjaukset-20261218/tietoa-sivu.
   about: {
     metaTitle: "Kuka olen ja miten valitsen Lapin retket",
-    metaDescription: "Olen Vesa Pesola ja teen LaplandActivitiesia. Kerron, miten Lapin retket päätyvät sivustolle, miten ne varataan ja mistä saan palkkion.",
+    metaDescription: "Olen Vesa Pesola ja teen LaplandActivitiesia. Kerron, miten Lapin retket päätyvät sivustolle, miten ne varataan ja mitä tarkistan ensin.",
     eyebrow: "Tietoa sivustosta",
     h1: "Kuka tekee LaplandActivitiesin",
     lead: "Tältä sivustolta näet, mitä Lapissa voi tehdä ja keneltä retken voi varata.",
@@ -570,9 +570,6 @@ const fi: SectionCopy = {
       "Retkellä on nimetty järjestäjä, ja sen voi varata. Lisäksi näytän ilmaisia julkisia kohteita, kuten kansallispuistoja.",
       "Tarkistan jokaisen retken kauden, keston ja sisällön järjestäjän tai GetYourGuiden sivulta, ennen kuin lisään sen tänne.",
     ],
-    earnH2: "Mistä saan rahaa",
-    earnBody: "Kun varaat linkkini kautta GetYourGuidesta, Sembosta, Lomarenkaalta, Trip.comista tai DiscoverCarsista, saan palkkion. Hinta on sinulle sama kuin kumppanin omalla sivulla. Yritys voi myös ostaa mainospaikan, ja mainokset on merkitty. Palkkio ei määrää retkien järjestystä.",
-    earnLocal: "Kun varaat paikallisen yrityksen retken sivustoni kautta, yritys maksaa minulle palkkion.",
     notH2: "Mitä en tee",
     notItems: [
       "En järjestä enkä myy retkiä. Varaus- ja peruutusehdot tulevat järjestäjältä tai varauspalvelulta.",
@@ -588,8 +585,8 @@ const fi: SectionCopy = {
     ],
     contactH2: "Ota yhteyttä",
     contactBody: "Olitpa matkailija, retken järjestäjä tai kumppani, kirjoita osoitteeseen info@laplandvibes.com. Vastaan suomeksi tai englanniksi.",
-    termsLead: "Täysi kumppanilinkkiseloste ja toimitukselliset periaatteet löytyvät",
-    termsLink: "käyttöehdoista",
+    termsLead: "Toimitukselliset periaatteet ja mainoslinkkien selitys ovat",
+    termsLink: "käyttöehdoissa",
     termsAfter: ".",
     backHome: "Takaisin etusivulle",
     methodLink: "Näin vertailen retkiä",
@@ -671,7 +668,7 @@ const fi: SectionCopy = {
     },
     "page": {
       "metaTitle": "Miten vertailemme Lapin retkiä, lähteet ja lukupäivät",
-      "metaDescription": "Tarkistetun retken luvut on luettu järjestäjän omalta sivulta, ja lukupäivä näkyy. Mitä ”ei kerrottu” tarkoittaa, miten järjestys syntyy ja mistä saamme rahaa.",
+      "metaDescription": "Tarkistetun retken luvut on luettu järjestäjän omalta sivulta, ja lukupäivä näkyy. Mitä ”ei kerrottu” tarkoittaa, miten järjestys syntyy ja miksi hinta joskus puuttuu.",
       "breadcrumb": "Miten vertailemme",
       "eyebrow": "Näin teemme sen",
       "h1": "Miten vertailemme retkiä",
@@ -711,18 +708,10 @@ const fi: SectionCopy = {
         },
         {
           "q": "Miten järjestys syntyy?",
-          "a": "Ensin tulevat tämän kauden retket. Palkkio ei vaikuta järjestykseen.",
+          "a": "Ensin tulevat tämän kauden retket.",
           "body": [
             "Toimitus päättää, missä järjestyksessä retket näkyvät.",
             "Maksettu kortti on merkitty kumppaniksi. Sen paikka on aina ensimmäisen retken jälkeen."
-          ]
-        },
-        {
-          "q": "Mistä saamme rahaa?",
-          "a": "Saamme palkkion, kun varaat linkistämme.",
-          "body": [
-            "Palkkion maksaa GetYourGuide. Sinä maksat saman hinnan kuin muutkin.",
-            "Palkkio ei muuta lukuja eikä sitä, mitä kirjoitamme."
           ]
         }
       ],

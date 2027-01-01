@@ -4,7 +4,7 @@ import type { Lang } from '../i18n/useLang';
  * [LV-ULKOINEN-VARAUS] The texts of the booking page /varaa/<id> (src/pages/ExternalBookingPage.tsx), 12 languages.
  * {system} is the company's booking system ("Bókun"), {title} the activity, {d} a duration, {place} a meeting point,
  * {id} the company's business ID. The page says who sells (the company, never LaplandVibes), that the payment is the
- * company's, what the booking engine stores and where the traveller's details go, and that LaplandVibes is paid a commission.
+ * company's, what the booking engine stores and where the traveller's details go. The page carries the short advertising label (shared/mainosmerkinta.ts).
  */
 export interface VaraaCopy {
   metaTitle: string;
@@ -25,7 +25,6 @@ export interface VaraaCopy {
   loading: string;
   privacy: string;
   cookieLink: string;
-  commission: string;
   failed: string;
   reload: string;
   /** FareHarbor's calendar did not start inside the frame (a browser that blocks third-party cookies): what happened, and the button that opens it in a tab of its own. */
@@ -78,7 +77,6 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     loading: 'Loading the booking calendar…',
     privacy: 'The calendar is loaded from {system} only when you open it. It stores a cookie in your browser that the booking needs in order to work. The details you enter go to the company and to {system}, not to LaplandVibes.',
     cookieLink: 'Cookie policy',
-    commission: 'We get a commission from the company when you book on this page.',
     failed: 'The calendar did not open. Reload the page or try again in a moment.',
     reload: 'Reload the page',
     blockedBody: 'The calendar did not open. Your browser is probably blocking cookies the calendar needs.',
@@ -124,7 +122,6 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     loading: 'Varauskalenteri latautuu…',
     privacy: 'Kalenteri ladataan {system}-palvelusta vasta, kun avaat sen. Se tallentaa selaimeesi evästeen, jota varaus tarvitsee toimiakseen. Antamasi tiedot menevät yritykselle ja {system}-palvelulle, eivät LaplandVibesille.',
     cookieLink: 'Evästeseloste',
-    commission: 'Saamme yritykseltä palkkion, kun varaat tällä sivulla.',
     failed: 'Kalenteri ei auennut. Lataa sivu uudelleen tai yritä hetken päästä.',
     reload: 'Lataa sivu uudelleen',
     blockedBody: 'Kalenteri ei auennut. Selaimesi estää luultavasti evästeet, joita kalenteri tarvitsee.',
@@ -170,7 +167,6 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     loading: 'Der Buchungskalender wird geladen …',
     privacy: 'Der Kalender wird erst dann von {system} geladen, wenn Sie ihn öffnen. Er speichert in Ihrem Browser ein Cookie, das für die Buchung erforderlich ist. Ihre Angaben gehen an das Unternehmen und an {system}, nicht an LaplandVibes.',
     cookieLink: 'Cookie-Richtlinie',
-    commission: 'Wir erhalten vom Unternehmen eine Provision, wenn Sie auf dieser Seite buchen.',
     failed: 'Der Kalender ließ sich nicht öffnen. Laden Sie die Seite neu oder versuchen Sie es in einem Moment noch einmal.',
     reload: 'Seite neu laden',
     blockedBody: 'Der Kalender ließ sich nicht öffnen. Ihr Browser blockiert wahrscheinlich Cookies, die der Kalender braucht.',
@@ -216,7 +212,6 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     loading: '予約カレンダーを読み込んでいます…',
     privacy: 'カレンダーは、開いたときにはじめて{system}から読み込まれます。予約に必要なクッキーがブラウザーに保存されます。入力した情報は事業者と{system}に送られ、LaplandVibesには送られません。',
     cookieLink: 'クッキーポリシー',
-    commission: 'このページで予約していただくと、私たちはこの会社から手数料を受け取ります。',
     failed: 'カレンダーを開けませんでした。ページを再読み込みするか、しばらくしてからもう一度お試しください。',
     reload: 'ページを再読み込み',
     blockedBody: 'カレンダーを開けませんでした。カレンダーに必要なクッキーを、ブラウザがブロックしている可能性が高いです。',
@@ -262,7 +257,6 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     loading: 'Cargando el calendario de reservas…',
     privacy: 'El calendario se carga desde {system} solo cuando usted lo abre. Guarda en su navegador una cookie necesaria para que la reserva funcione. Los datos que introduzca van a la empresa y a {system}, no a LaplandVibes.',
     cookieLink: 'Política de cookies',
-    commission: 'La empresa nos paga una comisión cuando usted reserva en esta página.',
     failed: 'El calendario no se ha abierto. Recargue la página o vuelva a intentarlo dentro de un momento.',
     reload: 'Recargar la página',
     blockedBody: 'El calendario no se ha abierto. Es probable que su navegador bloquee las cookies que el calendario necesita.',
@@ -308,7 +302,6 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     loading: 'Carregando o calendário de reservas…',
     privacy: 'O calendário é carregado do {system} somente quando você o abre. Ele salva no seu navegador um cookie de que a reserva precisa para funcionar. Os dados que você informar vão para a empresa e para o {system}, não para o LaplandVibes.',
     cookieLink: 'Política de cookies',
-    commission: 'Recebemos uma comissão da empresa quando você reserva nesta página.',
     failed: 'O calendário não abriu. Recarregue a página ou tente de novo daqui a pouco.',
     reload: 'Recarregar a página',
     blockedBody: 'O calendário não abriu. É provável que seu navegador esteja bloqueando os cookies de que o calendário precisa.',
@@ -354,7 +347,6 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     loading: '正在加载预订日历…',
     privacy: '只有在您打开日历时，才会从 {system} 加载日历。它会在您的浏览器中保存一个预订正常运行所必需的 Cookie。您填写的信息将发送给商家和 {system}，而不是 LaplandVibes。',
     cookieLink: 'Cookie 政策',
-    commission: '您在本页预订时，我们会从该公司获得佣金。',
     failed: '日历未能打开。请刷新页面，或稍后再试。',
     reload: '刷新页面',
     blockedBody: '日历未能打开。您的浏览器很可能阻止了日历所需的 Cookie。',
@@ -400,7 +392,6 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     loading: '예약 캘린더를 불러오는 중…',
     privacy: '캘린더는 사용자가 열 때에만 {system}에서 불러옵니다. 예약이 작동하는 데 필요한 쿠키가 브라우저에 저장됩니다. 입력한 정보는 LaplandVibes가 아니라 업체와 {system}에 전달됩니다.',
     cookieLink: '쿠키 정책',
-    commission: '이 페이지에서 예약하시면 저희가 업체에서 수수료를 받습니다.',
     failed: '캘린더를 불러오지 못했습니다. 페이지를 새로 고치거나 잠시 후 다시 시도해 주세요.',
     reload: '페이지 새로 고침',
     blockedBody: '캘린더를 불러오지 못했습니다. 브라우저가 캘린더에 필요한 쿠키를 차단하고 있을 가능성이 높습니다.',
@@ -446,7 +437,6 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     loading: 'Chargement du calendrier de réservation…',
     privacy: 'Le calendrier n’est chargé depuis {system} que lorsque vous l’ouvrez. Il enregistre dans votre navigateur un cookie nécessaire au bon fonctionnement de la réservation. Les informations que vous saisissez vont à l’entreprise et à {system}, pas à LaplandVibes.',
     cookieLink: 'Politique relative aux cookies',
-    commission: 'L’entreprise nous verse une commission quand vous réservez sur cette page.',
     failed: 'Le calendrier ne s’est pas ouvert. Rechargez la page ou réessayez dans un instant.',
     reload: 'Recharger la page',
     blockedBody: 'Le calendrier ne s’est pas ouvert. Votre navigateur bloque probablement des cookies dont le calendrier a besoin.',
@@ -492,7 +482,6 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     loading: 'Caricamento del calendario delle prenotazioni…',
     privacy: 'Il calendario viene caricato da {system} solo quando lo apre. Salva nel Suo browser un cookie necessario perché la prenotazione funzioni. I dati che inserisce vanno all’azienda e a {system}, non a LaplandVibes.',
     cookieLink: 'Informativa sui cookie',
-    commission: 'L’azienda ci paga una commissione quando Lei prenota da questa pagina.',
     failed: 'Il calendario non si è aperto. Ricarichi la pagina o riprovi tra poco.',
     reload: 'Ricarichi la pagina',
     blockedBody: 'Il calendario non si è aperto. Probabilmente il Suo browser blocca i cookie necessari al calendario.',
@@ -538,7 +527,6 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     loading: 'De boekingskalender wordt geladen…',
     privacy: 'De kalender wordt pas van {system} geladen wanneer u hem opent. Hij plaatst in uw browser een cookie die nodig is om de boeking te laten werken. De gegevens die u invult, gaan naar het bedrijf en naar {system}, niet naar LaplandVibes.',
     cookieLink: 'Cookiebeleid',
-    commission: 'Wij ontvangen een commissie van het bedrijf als u op deze pagina boekt.',
     failed: 'De kalender is niet geladen. Laad de pagina opnieuw of probeer het zo meteen nog eens.',
     reload: 'Pagina opnieuw laden',
     blockedBody: 'De kalender is niet geladen. Waarschijnlijk blokkeert uw browser cookies die de kalender nodig heeft.',
@@ -584,7 +572,6 @@ export const VARAA: Record<Lang, VaraaCopy> = {
     loading: 'Bokningskalendern laddas …',
     privacy: 'Kalendern laddas från {system} först när du öppnar den. Den sparar en cookie i din webbläsare som bokningen behöver för att fungera. Uppgifterna du fyller i går till företaget och till {system}, inte till LaplandVibes.',
     cookieLink: 'Cookiepolicy',
-    commission: 'Vi får provision från företaget när du bokar på den här sidan.',
     failed: 'Kalendern gick inte att öppna. Ladda om sidan eller försök igen om en stund.',
     reload: 'Ladda om sidan',
     blockedBody: 'Kalendern gick inte att öppna. Din webbläsare blockerar troligen cookies som kalendern behöver.',

@@ -287,7 +287,7 @@ const ko: SectionCopy = {
     h2: (n, place) => `${place}에서 확인한 투어 ${n}가지`,
     lede: (date) => `${date}에 각 투어의 페이지를 열어 지금도 판매 중인지 확인했습니다. 가격과 예약 가능 여부는 제휴사 페이지에서 바뀌므로 여기에는 적지 않습니다.`,
     cta: "예약 가능 확인",
-    disclosure: "링크로 예약하시면 저희가 수수료를 받습니다. 내시는 가격은 같습니다.",
+    disclosure: "이 페이지에는 광고 링크가 있습니다.",
   },
   hotelsStrip: {
     kicker: '어디에 묵을지', h2: "라플란드 숙소",
@@ -311,7 +311,7 @@ const ko: SectionCopy = {
     compareHotels: "숙소 비교",
     rentCar: '렌터카', rentCarDesc: '로바니에미, 키틸래, 이발로, 케미 공항에서 빌립니다. 겨울용 타이어가 요금에 포함됩니다.',
     findBestPrice: '가격 비교',
-    disclaimer: '이 페이지에는 제휴 링크가 있습니다. 이 링크로 예약하시면 저희가 수수료를 받습니다. 내시는 가격은 같습니다.',
+    disclaimer: "이 페이지에는 광고 링크가 있습니다.",
   },
   newsletter: {
     eyebrow: '#LaplandVibes 뉴스레터', h2: '언제 투어를 예약하면 좋은지 알려 드립니다',
@@ -480,7 +480,7 @@ const ko: SectionCopy = {
   },
   about: {
     metaTitle: "제 소개와 라플란드 투어를 고르는 방법",
-    metaDescription: "LaplandActivities를 만드는 Vesa Pesola입니다. 투어가 실리는 과정, 예약 방법, 수수료 받는 방식을 설명합니다.",
+    metaDescription: "LaplandActivities를 만드는 Vesa Pesola입니다. 투어가 실리는 과정, 예약 방법, 싣기 전에 확인하는 내용을 설명합니다.",
     eyebrow: "사이트 소개",
     h1: "LaplandActivities를 만드는 사람",
     lead: "이 사이트에서는 라플란드에서 무엇을 할 수 있는지, 어느 업체에서 투어를 예약할 수 있는지 볼 수 있습니다.",
@@ -491,9 +491,6 @@ const ko: SectionCopy = {
       "투어에는 이름이 명시된 운영사가 있고 예약이 가능해야 합니다. 이 밖에 국립공원처럼 누구나 무료로 갈 수 있는 곳도 소개합니다.",
       "투어를 여기에 올리기 전에 시즌, 소요 시간, 구성을 운영사나 GetYourGuide 페이지에서 제가 하나하나 확인합니다.",
     ],
-    earnH2: "제가 수익을 얻는 방식",
-    earnBody: "제 링크를 통해 GetYourGuide, Sembo, Lomarengas, Trip.com 또는 DiscoverCars에서 예약하시면 저는 수수료를 받습니다. 가격은 해당 파트너 사이트에서 예약할 때와 같습니다. 업체는 광고 자리를 구매할 수도 있으며, 광고에는 광고임을 표시합니다. 수수료가 투어의 노출 순서를 정하지는 않습니다.",
-    earnLocal: "제 사이트를 통해 현지 업체의 투어를 예약하시면 그 업체가 저에게 수수료를 지급합니다.",
     notH2: "제가 하지 않는 일",
     notItems: [
       "저는 투어를 직접 운영하거나 판매하지 않습니다. 예약 및 취소 조건은 운영사나 예약 서비스가 정합니다.",
@@ -509,7 +506,7 @@ const ko: SectionCopy = {
     ],
     contactH2: "문의하기",
     contactBody: "여행자든 투어 운영사든 파트너든 info@laplandvibes.com으로 메일을 보내 주세요. 핀란드어나 영어로 답해 드립니다.",
-    termsLead: "제휴 링크 고지 전문과 편집 원칙은",
+    termsLead: "편집 원칙과 광고 링크에 대한 설명은",
     termsLink: "이용약관",
     termsAfter: "에서 확인하실 수 있습니다.",
     backHome: "홈으로",
@@ -632,18 +629,10 @@ const ko: SectionCopy = {
         },
         {
           "q": "순서는 어떻게 정하나요?",
-          "a": "이번 시즌 투어가 먼저 나옵니다. 수수료는 순서에 영향을 주지 않습니다.",
+          "a": "이번 시즌 투어가 먼저 나옵니다.",
           "body": [
             "투어가 나오는 순서는 편집팀이 정합니다.",
             "돈을 받고 싣는 카드에는 파트너 표시가 있습니다. 이 카드는 항상 첫 번째 투어 다음에 나옵니다."
-          ]
-        },
-        {
-          "q": "수익은 어떻게 얻나요?",
-          "a": "저희 링크로 예약하시면 저희가 수수료를 받습니다.",
-          "body": [
-            "수수료는 GetYourGuide가 냅니다. 내시는 가격은 다른 사람과 같습니다.",
-            "수수료 때문에 수치나 글의 내용이 바뀌지는 않습니다."
           ]
         }
       ],

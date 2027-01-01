@@ -26,6 +26,8 @@ export interface KauppaCopy {
   alaviite: string;
   laji: Record<KauppaLaji, string>;
   paikka: Record<KauppaPaikka, string>;
+  /** Paikan nimi lauseessa: missä, minne ja kenen. Avain lappi on koko alue. */
+  sijat: Record<KauppaPaikka | 'lappi', { missa: string; minne: string; kenen: string }>;
   lista: { title: string; description: string; h1: string; lead: string };
   oppaat: { otsikko: string; johdanto: string };
   tanaan: TanaanTekstit;
@@ -45,7 +47,7 @@ const fi: KauppaCopy = {
   luovuttu: { max: 'hintaraja', time: 'kesto', month: 'kuukausi', place: 'paikka', kind: 'laji' }, ja: 'ja',
   hintarajasta: 'Mukana ovat vain retket, joiden hinnan olemme lukeneet.',
   alkaen: 'alkaen', henkilo: '/ henkilö', valitseKesto: 'Valitse kesto',
-  varaa: 'Varaa', katsoHinta: 'Katso hinta ja\u00A0varaa', varaaNimi: 'Varaa GetYourGuidessa, {nimi}', kumppanilinkki: 'Kumppanilinkki',
+  varaa: 'Varaa', katsoHinta: 'Katso hinta ja\u00A0varaa', varaaNimi: 'Varaa GetYourGuidessa, {nimi}', kumppanilinkki: 'Mainoslinkki',
   omatOtsikko: 'Suoraan paikallisilta yrityksiltä', omatJohdanto: 'Varaat retken järjestävältä yritykseltä. LaplandVibes on tarkistanut jokaisen retken.', muutOtsikko: 'Kumppanien retket',
   lisaa: 'Näytä lisää retkiä', kaikki: 'Näytä kaikki {n} retkeä',
   alaviite: 'Hinnat on katsottu GetYourGuidesta {pvm}, eikä niissä ole mukana tarjouksia. Varaat retken siellä ja näet lopullisen hinnan ja vapaat ajat ennen maksua. Kuva näyttää retken lajin, ei aina samaa retkeä.',
@@ -56,6 +58,20 @@ const fi: KauppaCopy = {
   paikka: {
     rovaniemi: 'Rovaniemi', levi: 'Levi', yllas: 'Ylläs', saariselka: 'Saariselkä', inari: 'Inari', ruka: 'Ruka', posio: 'Posio', tornio: 'Tornio ja Kemi',
     'pyha-luosto': 'Pyhä ja Luosto', kilpisjarvi: 'Kilpisjärvi', kirkkoniemi: 'Kirkkoniemi',
+  },
+  sijat: {
+    lappi: { missa: 'Lapissa', minne: 'Lappiin', kenen: 'Lapin' },
+    rovaniemi: { missa: 'Rovaniemellä', minne: 'Rovaniemelle', kenen: 'Rovaniemen' },
+    levi: { missa: 'Levillä', minne: 'Leville', kenen: 'Levin' },
+    yllas: { missa: 'Ylläksellä', minne: 'Ylläkselle', kenen: 'Ylläksen' },
+    saariselka: { missa: 'Saariselällä', minne: 'Saariselälle', kenen: 'Saariselän' },
+    inari: { missa: 'Inarissa', minne: 'Inariin', kenen: 'Inarin' },
+    ruka: { missa: 'Rukalla', minne: 'Rukalle', kenen: 'Rukan' },
+    posio: { missa: 'Posiolla', minne: 'Posiolle', kenen: 'Posion' },
+    tornio: { missa: 'Torniossa ja Kemissä', minne: 'Tornioon ja Kemiin', kenen: 'Tornion ja Kemin' },
+    'pyha-luosto': { missa: 'Pyhällä ja Luostolla', minne: 'Pyhälle ja Luostolle', kenen: 'Pyhän ja Luoston' },
+    kilpisjarvi: { missa: 'Kilpisjärvellä', minne: 'Kilpisjärvelle', kenen: 'Kilpisjärven' },
+    kirkkoniemi: { missa: 'Kirkkoniemessä', minne: 'Kirkkoniemeen', kenen: 'Kirkkoniemen' },
   },
   lista: {
     title: 'Retket Lapissa. Vertaa husky-, poro- ja revontuliretkiä',

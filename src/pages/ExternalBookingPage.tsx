@@ -4,6 +4,7 @@ import { Helmet } from 'react-helmet-async';
 import { Link, useLocation, useParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, Clock, MapPin, MessageCircle, UserRound, X } from 'lucide-react';
 import { useHtmlLang, useLang, useLocalePath } from '../i18n/useLang';
+import { MAINOSMERKINTA } from '../shared/mainosmerkinta';
 import { VARAA, fill } from '../locales/varaa';
 import {
   PORTAL_ORIGIN, bokunFunnelStep, bokunLoaderUrl, durationText, euroText, entryOf, fareharborCalendarReady, fareharborFrameUrl, fareharborTabUrl, isBookingPath,
@@ -439,7 +440,7 @@ export default function ExternalBookingPage() {
           <dd>{fill(t.sellerBody, { system: booking.systemName })}</dd>
         </div>
       </dl>
-      <p className="vr-pieni">{t.notSeller} {t.commission}</p>
+      <p className="vr-pieni">{t.notSeller} {MAINOSMERKINTA[lang].sivulla}</p>
       <p className="vr-pieni">
         {fill(t.privacy, { system: booking.systemName })}{' '}
         <Link to={cookieHref}>{t.cookieLink}</Link>

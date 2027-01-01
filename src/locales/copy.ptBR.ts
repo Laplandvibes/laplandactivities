@@ -301,7 +301,7 @@ const ptBR: SectionCopy = {
     h2: (n, place) => `${['', '', '', 'Três', 'Quatro', 'Cinco', 'Seis'][n] || n} passeios conferidos em ${place}`,
     lede: (date) => `Em ${date}, abrimos a página de cada passeio para confirmar que continua à venda. Preço e datas livres ficam na página do parceiro, por isso não os informamos aqui.`,
     cta: "Ver disponibilidade",
-    disclosure: "Recebemos uma comissão se você reservar pelo link. O preço para você é o mesmo.",
+    disclosure: "Esta página contém links publicitários.",
   },
   hotelsStrip: {
     kicker: 'Onde se hospedar',
@@ -330,7 +330,7 @@ const ptBR: SectionCopy = {
     rentCar: 'Alugue um carro',
     rentCarDesc: 'Nos aeroportos de Rovaniemi, Kittilä, Ivalo e Kemi. Os pneus de inverno estão incluídos no preço.',
     findBestPrice: 'Comparar preços',
-    disclaimer: 'Esta página tem links de parceiros. Recebemos uma comissão se você reservar por eles. O preço para você é o mesmo.',
+    disclaimer: "Esta página contém links publicitários.",
   },
   newsletter: {
     eyebrow: 'Newsletter #LaplandVibes',
@@ -538,7 +538,7 @@ const ptBR: SectionCopy = {
   },
   about: {
     metaTitle: "Quem sou e como escolho os passeios na Lapônia",
-    metaDescription: "Sou Vesa Pesola e faço o LaplandActivities. Explico como os passeios na Lapônia chegam ao site, como reservar e quando ganho comissão.",
+    metaDescription: "Sou Vesa Pesola e faço o LaplandActivities. Explico como os passeios na Lapônia chegam ao site, como reservar e o que confiro antes.",
     eyebrow: "Sobre o site",
     h1: "Quem está por trás do LaplandActivities",
     lead: "Neste site você vê o que fazer na Lapônia e com quem reservar cada passeio.",
@@ -549,9 +549,6 @@ const ptBR: SectionCopy = {
       "Cada passeio tem um organizador identificado e pode ser reservado. Também mostro lugares públicos gratuitos, como os parques nacionais.",
       "Confiro a temporada, a duração e o que está incluído em cada passeio na página do organizador ou do GetYourGuide antes de colocar o passeio aqui.",
     ],
-    earnH2: "Como ganho dinheiro",
-    earnBody: "Quando você reserva pelo meu link no GetYourGuide, Sembo, Lomarengas, Trip.com ou DiscoverCars, eu recebo uma comissão. O preço para você é o mesmo da página do próprio parceiro. As empresas também podem comprar um espaço publicitário, e os anúncios são identificados. A comissão não define a ordem dos passeios.",
-    earnLocal: "Quando você reserva pelo meu site o passeio de uma empresa local, é a empresa que me paga uma comissão.",
     notH2: "O que eu não faço",
     notItems: [
       "Não organizo nem vendo passeios. As condições de reserva e cancelamento são do organizador ou do serviço de reservas.",
@@ -567,7 +564,7 @@ const ptBR: SectionCopy = {
     ],
     contactH2: "Fale comigo",
     contactBody: "Se você viaja, organiza passeios ou quer ser parceiro, escreva para info@laplandvibes.com. Respondo em finlandês ou em inglês.",
-    termsLead: "A divulgação completa dos links de afiliados e nossos critérios editoriais estão nos",
+    termsLead: "Nossos critérios editoriais e a explicação dos links publicitários estão nos",
     termsLink: "termos de uso",
     termsAfter: ".",
     backHome: "Voltar ao início",
@@ -690,18 +687,10 @@ const ptBR: SectionCopy = {
         },
         {
           "q": "Como a ordem é definida?",
-          "a": "Primeiro vêm os passeios desta temporada. A comissão não influencia a ordem.",
+          "a": "Primeiro vêm os passeios desta temporada.",
           "body": [
             "Nossa equipe editorial decide em que ordem os passeios aparecem.",
             "Um cartão pago é marcado como parceiro. O lugar dele é sempre depois do primeiro passeio."
-          ]
-        },
-        {
-          "q": "Como ganhamos dinheiro?",
-          "a": "Recebemos uma comissão quando você reserva pelo nosso link.",
-          "body": [
-            "Quem paga a comissão é o GetYourGuide. Você paga o mesmo preço que os outros.",
-            "A comissão não muda os números nem o que escrevemos."
           ]
         }
       ],

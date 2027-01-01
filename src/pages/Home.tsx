@@ -1,22 +1,23 @@
 import { respImg } from '../lib/respImg';
 import { tavuta } from '../lib/tavut';
 import { TAYSI_RUUDUKKO, taysiRivi } from '../lib/taysiRivi';
-import type { SoTuote } from '../shared/ads/KampanjaKortti'
 import { Fragment, useState, type ReactNode } from 'react';
 import { Helmet } from 'react-helmet-async';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { ArrowRight, ChevronDown } from 'lucide-react';
 import Hero from '../components/Hero';
 import KauppaEtusivu from '../components/kauppa/KauppaEtusivu';
 import { kauppaCopy } from '../locales/kauppa';
+import { lueValinnat } from '../lib/kauppa';
+import { currentSeason } from '../i18n/seasonWords';
 import ActivityCard from '../components/ActivityCard';
 import BookingCTA from '../components/BookingCTA';
 import Newsletter from '../components/Newsletter';
 import AffiliateCTA from '../components/AffiliateCTA';
 import { KAUSIKAISTAN_KUVAT } from '../data/kausikuvat';
-import HotelsStrip from '../components/HotelsStrip';
 import HomeAdSlots, { MainPartnerBanner } from '../shared/HomeAdSlots';
 import { AD_SLOTS } from '../data/adSlots';
+import type { KauppaLaji } from '../data/kauppa';
 import { categories } from '../data/categories';
 import { destinations } from '../data/destinations';
 import { activities, getFeaturedActivities, getActivitiesByCategory, getActivitiesByDestination } from '../data/activities';
@@ -54,34 +55,6 @@ const AVAA_OPAS: Record<Lang, string> = {
   'zh-CN': '查看指南', ko: '가이드 보기', fr: 'Voir le guide', it: 'Apri la guida', nl: 'Bekijk de gids', sv: 'Utforska guiden',
 };
 const isolla = (t: string): string => t.charAt(0).toUpperCase() + t.slice(1);
-
-/** Scandinavian Outdoorin talvituotteet. Hinnat ja saatavuus luettu kaupan sivuilta 23.12.2026. */
-const SCANDINAVIANOUTDOOR_TUOTTEET: readonly SoTuote[] = [
-  {
-    sku: '7028567100516',
-    title: 'Merinopoolo',
-    meta: 'Devold, naisten',
-    price: 119.0,
-    url: 'https://scandinavianoutdoor.fi/devold/vaatteet/alus-ja-valiasut/merinovilla-alusasut/expedition-poolo-lady/?currency=EUR&delivery_country=FI&select-color=black&select-size=l',
-    image: '/images/ads/so-merinopoolo-rajattu.webp',
-  },
-  {
-    sku: '7028567100165',
-    title: 'Merino\u00adhousut',
-    meta: 'Devold, naisten',
-    price: 99.9,
-    url: 'https://scandinavianoutdoor.fi/devold/vaatteet/alus-ja-valiasut/merinovilla-alusasut/expedition-housut-lady/?currency=EUR&delivery_country=FI&select-color=black&select-size=l',
-    image: '/images/ads/so-merinohousut-rajattu.webp',
-  },
-  {
-    sku: '7332540711997',
-    title: 'Villalapaset',
-    meta: 'Hestra Basic Wool',
-    price: 44.9,
-    url: 'https://scandinavianoutdoor.fi/hestra/vaatteet/kasineet/basic-wool-mitt/?currency=EUR&delivery_country=FI&select-color=white&select-size=6',
-    image: '/images/ads/so-villalapaset-rajattu.webp',
-  },
-];
 
 const BCP47: Record<Lang, string> = {
   en: 'en-US', fi: 'fi-FI', de: 'de-DE', ja: 'ja-JP', es: 'es-ES',
@@ -132,7 +105,10 @@ const FAQ_LINKS: { route: string; label: 'categories' | 'destinations' | 'about'
   [{ route: '/destinations', label: 'destinations' }, { route: '/categories', label: 'categories' }], // 5 booking ahead
 ];
 
-type Osa = 'kategoriat' | 'omat' | 'gyg' | 'varusteet' | 'varaus' | 'poiminnat' | 'kaudet' | 'kohteet' | 'kumppani' | 'appi' | 'hotellit' | 'muut' | 'faq';
+/** Retket, joille yritys antaa haalarin. */
+const TALVEN_LAJIT: readonly KauppaLaji[] = ['husky', 'reindeer', 'snowmobile', 'aurora', 'snowshoe', 'ice'];
+
+type Osa = 'kategoriat' | 'omat' | 'gyg' | 'varusteet' | 'varaus' | 'poiminnat' | 'kaudet' | 'kohteet' | 'kumppani' | 'appi' | 'muut' | 'faq';
 /**
  * Etusivun järjestys. Heti heron alla on aina se, mitä lukija tuli hakemaan (Vesa 18.9.2026, "heti action"), eikä mainosta.
  * - Ilman omia retkiä: kategoriat ja niiden perässä varattavat GetYourGuide-retket ja varusteet (Vesa 3.8. ja 21.9.2026).
@@ -141,10 +117,10 @@ type Osa = 'kategoriat' | 'omat' | 'gyg' | 'varusteet' | 'varaus' | 'poiminnat' 
  * Varusteet (Scandinavian Outdoor) ja majoitus ja auto ovat yläpuoliskolla (Vesa 21.9. ja 13.11.2026), myyty kumppanikortti heti
  * sisällön perässä ja sovellusmainos sen jälkeen, ei sivun lopussa (Vesa 18.10.2026). Vain yksi GetYourGuide-upotus sivulla.
  */
-const JARJESTYS: readonly Osa[] = ['kategoriat', 'gyg', 'varusteet', 'varaus', 'poiminnat', 'kaudet', 'kohteet', 'kumppani', 'appi', 'hotellit', 'muut', 'faq'];
+const JARJESTYS: readonly Osa[] = ['kategoriat', 'gyg', 'varusteet', 'varaus', 'poiminnat', 'kaudet', 'kohteet', 'kumppani', 'appi', 'muut', 'faq'];
 /** Kun kielellä on retkikauppa, se on sivun alku: haku ja retket ensin, oppaat ja kohteet niiden alla, eikä retkiä listata toiseen kertaan. */
-const JARJESTYS_KAUPPA: readonly Osa[] = ['kategoriat', 'kohteet', 'varaus', 'varusteet', 'kaudet', 'kumppani', 'appi', 'hotellit', 'muut', 'faq'];
-const JARJESTYS_OMAT: readonly Osa[] = ['omat', 'kategoriat', 'varaus', 'varusteet', 'kaudet', 'kohteet', 'kumppani', 'appi', 'poiminnat', 'gyg', 'hotellit', 'muut', 'faq'];
+const JARJESTYS_KAUPPA: readonly Osa[] = ['kategoriat', 'kohteet', 'varaus', 'varusteet', 'kaudet', 'kumppani', 'appi', 'muut', 'faq'];
+const JARJESTYS_OMAT: readonly Osa[] = ['omat', 'kategoriat', 'varaus', 'varusteet', 'kaudet', 'kohteet', 'kumppani', 'appi', 'poiminnat', 'gyg', 'muut', 'faq'];
 
 export default function Home() {
   const lang = useLang();
@@ -154,6 +130,12 @@ export default function Home() {
   const faq = COPY[lang].faq;
   const own = useOwnTrips(lang).trips;
   const kauppa = kauppaCopy(lang);
+  const [haku] = useSearchParams();
+  /** Kaupan valinnat ovat osoitteessa, joten sivun muutkin osat seuraavat niitä. */
+  const valinnat = kauppa ? lueValinnat(haku) : null;
+  /** Haalari lainataan vain talven retkille. */
+  const talviretki = (valinnat?.month ? valinnat.month >= 11 || valinnat.month <= 4 : currentSeason() === 'winter')
+    && (!valinnat?.kind || TALVEN_LAJIT.includes(valinnat.kind));
   /** Kategorioiden otsikko on yläosan kääreessä vain vanhassa etusivussa ilman omia retkiä. */
   const otsikkoOsiossa = kauppa !== null || own.length > 0;
   const featured = getFeaturedActivities();
@@ -240,13 +222,11 @@ export default function Home() {
       </section>
     ),
     gyg: <GygPicks />,
-    varusteet: lang === 'fi' && (
+    varusteet: lang === 'fi' && talviretki && (
       <section className="ev-osio">
         <div className="ev-sisus">
           <VarusteMainos
             sid="home_activities_gear"
-            fetchedAt="2026-12-23"
-            items={SCANDINAVIANOUTDOOR_TUOTTEET}
             onCtaClick={(specKey, sid, url) => trackEvent('affiliate_click', { event_category: 'monetisation', event_label: specKey, affiliate_type: `ad_unit:${sid}`, outbound_url: url })}
           />
         </div>
@@ -258,6 +238,7 @@ export default function Home() {
         destinationSlug="lapland"
         hotelsQuery={hotelsQueryForDestination('lapland')}
         pickupIata="RVN"
+        paikka={valinnat?.place}
       />
     ),
     poiminnat: (
@@ -384,8 +365,6 @@ export default function Home() {
         <div className="ev-sisus"><AppPromoHero /></div>
       </section>
     ),
-    // Majoitus ja auto ovat alle 1024 px:n näytöllä kerran (varaus). Vasta työpöydällä majoitus näkyy myös isoina kuvina (Hero 20.12.2026).
-    hotellit: <HotelsStrip className="max-lg:hidden" />,
     muut: (
       <section id="related-sites" className="ev-osio">
         <div className="ev-sisus">

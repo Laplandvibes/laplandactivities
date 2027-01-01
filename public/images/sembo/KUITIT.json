@@ -31,5 +31,71 @@
     "alkupera": "hoteldeals public/images/sembo/kakslauttanen-2.webp",
     "haettu": "2026-09-11",
     "lisatty": "2026-09-19"
+  },
+  "/images/sembo/arcticTreeHouse-1.webp": {
+    "hotelli": "Arctic TreeHouse Hotel",
+    "alkupera": "hoteldeals public/images/sembo/arcticTreeHouse-1.webp",
+    "haettu": "2026-09-11",
+    "lisatty": "2027-01-01"
+  },
+  "/images/sembo/arcticSnowHotel-1.webp": {
+    "hotelli": "Arctic SnowHotel & Glass Igloos",
+    "alkupera": "hoteldeals public/images/sembo/arcticSnowHotel-1.webp",
+    "haettu": "2026-09-11",
+    "lisatty": "2027-01-01"
+  },
+  "/images/sembo/leviHotelSpa-1.webp": {
+    "hotelli": "Levi Hotel Spa",
+    "alkupera": "hoteldeals public/images/sembo/leviHotelSpa-1.webp",
+    "haettu": "2026-09-11",
+    "lisatty": "2027-01-01"
+  },
+  "/images/sembo/yllaskaltio-2.webp": {
+    "hotelli": "Lapland Hotels Ylläskaltio",
+    "alkupera": "hoteldeals public/images/sembo/yllaskaltio-2.webp",
+    "haettu": "2026-12-09",
+    "lisatty": "2027-01-01"
+  },
+  "/images/sembo/breakSokosLevi-1.webp": {
+    "hotelli": "Break Sokos Hotel Levi",
+    "alkupera": "hoteldeals public/images/sembo/breakSokosLevi-1.webp",
+    "haettu": "2026-12-09",
+    "lisatty": "2027-01-01"
+  },
+  "/images/sembo/kakslauttanen-4.webp": {
+    "hotelli": "Kakslauttanen Arctic Resort",
+    "alkupera": "hoteldeals public/images/sembo/kakslauttanen-4.webp",
+    "haettu": "2026-09-11",
+    "lisatty": "2027-01-01"
+  },
+  "/images/sembo/northernLightsVillage-4.webp": {
+    "hotelli": "Northern Lights Village Saariselkä",
+    "alkupera": "hoteldeals public/images/sembo/northernLightsVillage-4.webp",
+    "haettu": "2026-09-11",
+    "lisatty": "2027-01-01"
+  },
+  "/images/sembo/wildernessInari-1.webp": {
+    "hotelli": "Wilderness Hotel Inari & Igloos",
+    "alkupera": "hoteldeals public/images/sembo/wildernessInari-1.webp",
+    "haettu": "2026-12-09",
+    "lisatty": "2027-01-01"
+  },
+  "/images/sembo/hotelInari-2.webp": {
+    "hotelli": "Hotel Inari",
+    "alkupera": "hoteldeals public/images/sembo/hotelInari-2.webp",
+    "haettu": "2026-09-11",
+    "lisatty": "2027-01-01"
+  },
+  "/images/sembo/santasAurora-4.webp": {
+    "hotelli": "Santa's Hotel Aurora & Igloos",
+    "alkupera": "hoteldeals public/images/sembo/santasAurora-4.webp",
+    "haettu": "2026-09-11",
+    "lisatty": "2027-01-01"
+  },
+  "/images/sembo/hotelPyhatunturi-3.webp": {
+    "hotelli": "Hotel Pyhätunturi",
+    "alkupera": "hoteldeals public/images/sembo/hotelPyhatunturi-3.webp",
+    "haettu": "2026-12-09",
+    "lisatty": "2027-01-01"
   }
 }

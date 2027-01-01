@@ -1,10 +1,8 @@
 import type { Lang } from './useLang';
+import { MAINOSMERKINTA } from '../shared/mainosmerkinta';
 
 /**
- * Pieni sana varausnapin alla. Vesa 18.12.2026 (SAANNOT.md kohta 63): kumppanilinkeistä kertova lause on sivun alhaalla alatunnisteessa,
- * ei irrallaan kesken sivua. Sanat ovat samoja kuin sivuston entisissä selosteissa.
+ * Pieni sana varausnapin alla. Vesa 18.12.2026 (SAANNOT.md kohta 63): linkeistä kertova lause on sivun alhaalla alatunnisteessa,
+ * ei irrallaan kesken sivua. 1.1.2027 sana on Mainoslinkki (sääntö 144), ja se tulee verkoston yhteisestä tiedostosta.
  */
-export const KUMPPANILINKKI: Record<Lang, string> = {
-  en: 'Affiliate link', fi: 'Kumppanilinkki', de: 'Partnerlink', ja: 'アフィリエイトリンク', es: 'Enlace de afiliación', 'pt-BR': 'Link de afiliado',
-  'zh-CN': '联盟链接', ko: '제휴 링크', fr: 'Lien d’affiliation', it: 'Link di affiliazione', nl: 'Affiliatelink', sv: 'Affiliatelänk',
-};
+export const KUMPPANILINKKI = Object.fromEntries(Object.entries(MAINOSMERKINTA).map(([k, m]) => [k, m.linkki])) as Record<Lang, string>;
