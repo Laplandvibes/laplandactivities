@@ -4,10 +4,12 @@
 .kp :is(a, button, select):focus-visible { outline: 3px solid var(--ev-pinkki, #DB2777); outline-offset: 2px; }
 
 /* ── Yläosa: kuva yläpalkin alla, otsikko kuvan päällä ── */
-.kp-yla { position: relative; padding-top: 67px; background: #0B2A5B; }
-.kp-yla img { position: absolute; inset: 67px 0 0; width: 100%; height: calc(100% - 67px); object-fit: cover; object-position: 50% 46%; }
-.kp-yla::after { content: ""; position: absolute; inset: 67px 0 0; background: linear-gradient(90deg, rgb(4 20 48 / .84) 0%, rgb(4 20 48 / .62) 55%, rgb(4 20 48 / .3) 100%); }
-.kp-yla > div { position: relative; z-index: 1; padding-block: 14px 36px; color: #fff; }
+/* Valoisa yläosa (Vesa 1.1.2027, sama kuva kuin sovelluksen Aktiviteeteissa). Puhelimella otsikko on taivaalla ja retkeilijät sen alla;
+   sininen sävy on vain otsikon takana. Tietokoneella teksti on vaalealla pinnalla ja kuva näkyy sen vieressä ilman häivytystä mustaan. */
+.kp-yla { position: relative; padding-top: 67px; background: #D5E4F5; }
+.kp-yla img { position: absolute; inset: 67px 0 0; width: 100%; height: calc(100% - 67px); object-fit: cover; object-position: 72% 96%; filter: brightness(1.1) saturate(1.05); }
+.kp-yla::after { content: ""; position: absolute; inset: 67px 0 auto; height: 126px; background: linear-gradient(180deg, rgb(0 47 108 / .72) 0, rgb(0 47 108 / .62) 64px, rgb(0 47 108 / 0) 100%); }
+.kp-yla > div { position: relative; z-index: 1; padding-block: 14px 148px; color: #fff; }
 .kp-yla h1 { font-family: var(--font-body); font-size: clamp(25px, 7.3vw, 34px); font-weight: 780; line-height: 1.06; letter-spacing: -.034em; text-wrap: balance; text-shadow: 0 2px 14px rgb(4 20 48 / .55); }
 .kp-yla p { margin-top: 5px; max-width: 80ch; font-size: 16px; font-weight: 550; line-height: 1.35; text-wrap: pretty; text-shadow: 0 1px 10px rgb(4 20 48 / .7); }
 
@@ -130,18 +132,21 @@
 @media (min-width: 768px) {
   .kp-kentta svg, .kp-jarjestys svg { right: 11px; width: 32px; height: 32px; padding: 8px; border-radius: 10px; }
   .kp-jarjestys svg { right: 7px; }
-  .kp-yla > div { padding-block: 24px 58px; }
+  .kp-yla > div { padding-block: 24px 220px; }
   .kp-yla h1 { font-size: 42px; }
   .kp-yla p { font-size: 18px; }
   .kp-haku { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: -40px; padding: 14px; }
   .kp-lajit button { width: 116px; }
 }
-/* Tietokoneella kuva on otsikon vieressä oikealla ja häipyy palkin siniseen, joten koirat ja reki näkyvät matalassakin kaistassa. */
+/* Tietokoneella kuva on otsikon vieressä oikealla ja vaalenee tekstin pintaan. */
 @media (min-width: 1024px) {
   .kp-yla { overflow: hidden; }
-  .kp-yla img { left: auto; right: max(0px, 50% - var(--ev-max) / 2 - 56px); width: min(66%, 1080px); object-position: 50% 68%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 34%, #000 82%, transparent); mask-image: linear-gradient(90deg, transparent, #000 34%, #000 82%, transparent); }
-  .kp-yla::after { background: linear-gradient(90deg, #0B2A5B 28%, rgb(11 42 91 / .55) 46%, rgb(11 42 91 / .12) 66%, transparent 80%); }
-  .kp-yla > div { padding-block: 26px 62px; }
+  .kp-yla img { left: auto; right: max(0px, 50% - var(--ev-max) / 2 - 56px); width: min(62%, 1040px); object-position: 50% 92%; -webkit-mask-image: linear-gradient(90deg, transparent, #000 22%); mask-image: linear-gradient(90deg, transparent, #000 22%); }
+  .kp-yla::after { display: none; }
+  .kp-yla > div { display: grid; align-content: center; min-height: 300px; padding-block: 26px 70px; color: #0F172A; }
+  .kp-yla h1, .kp-yla p { max-width: 11.5em; text-shadow: none; }
+  .kp-yla h1 { color: #002F6C; }
+  .kp-yla p { max-width: 25em; }
   .kp-yla h1 { font-size: 46px; }
   .kp-haku { grid-template-columns: minmax(0, 1.12fr) repeat(3, minmax(0, 1fr)) auto; gap: 10px; margin-top: -44px; padding: 14px; }
   .kp-kentta { height: 60px; }
@@ -169,7 +174,7 @@
   .kp-lajit { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 11px; }
   .kp-lajit span { letter-spacing: -.03em; }
   .kp-lajit img { height: 68px; }
-  .kp-yla > div { padding-block: 34px 74px; }
+  .kp-yla > div { min-height: 340px; padding-block: 34px 82px; }
   .kp-yla h1 { font-size: 54px; }
   .kp-yla p { font-size: 20px; }
   .kp-haku { margin-top: -52px; padding: 16px; gap: 12px; }
@@ -177,7 +182,7 @@
   .kp-ruudukko { gap: 20px; }
 }
 @media (min-width: 1680px) {
-  .kp-yla > div { padding-block: 46px 92px; }
+  .kp-yla > div { min-height: 400px; padding-block: 46px 100px; }
   .kp-yla h1 { font-size: 64px; }
   .kp-yla p { font-size: 22px; }
   .kp-haku { margin-top: -62px; padding: 18px; }
@@ -201,3 +206,5 @@
 .kp-oppaat .ev-nuoli { color: #002F6C; }
 @media (min-width: 640px) { .kp-oppaat { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } .kp-oppaat li:last-child:nth-child(odd) { grid-column: 1 / -1; } }
 @media (min-width: 1024px) { .kp-oppaat { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; } .kp-oppaat li:last-child:nth-child(odd) { grid-column: auto; } .kp-oppaat a { grid-template-columns: 132px minmax(0, 1fr) auto; gap: 18px; padding-right: 20px; font-size: 19px; } .kp-oppaat img { width: 132px; height: 88px; } }
+/* Yli 1400 px:llä kuva loppuu ennen näytön reunaa, joten myös oikea reuna vaalenee. */
+@media (min-width: 1400px) { .kp-yla img { -webkit-mask-image: linear-gradient(90deg, transparent, #000 22%, #000 84%, transparent); mask-image: linear-gradient(90deg, transparent, #000 22%, #000 84%, transparent); } }

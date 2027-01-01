@@ -1,7 +1,9 @@
+import { useState } from 'react';
 import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useHtmlLang, useLang, useLocalePath } from '../i18n/useLang';
 import { trackEvent } from '../lib/analytics';
+import { LAJIKUVAT } from '../data/kauppaKuvat';
 import { durationText, euroText } from '../lib/externalBooking';
 import { tripHref, type OwnTrip } from '../lib/ownTrips';
 import { nimiIlmanMittaa } from '../lib/samaRetki';
@@ -27,6 +29,9 @@ export function OwnTripCard({ trip, lengths = [], placement, showPlace = true, w
   const to = useLocalePath();
   const t = RETKET[lang];
   const v = VARAA[lang];
+  // The company's own photograph did not load: the photograph of the kind, never an empty box with a broken picture (1.1.2027).
+  const [eiLataudu, setEiLataudu] = useState(false);
+  const varakuva = (LAJIKUVAT as Partial<Record<string, string>>)[trip.category] ?? null;
   const external = trip.booking !== 'external';
   const priceLine = trip.per === 'person' ? t.perPerson : trip.per === 'group' ? t.perGroup : v.fromOnly;
   const [priceBefore = '', priceAfter = ''] = priceLine.split('{price}');
@@ -46,7 +51,7 @@ export function OwnTripCard({ trip, lengths = [], placement, showPlace = true, w
     <Retkikortti
       data-own-trip={trip.id}
       className="rk--koko lv-vaalea"
-      kuva={{ src: trip.image }}
+      kuva={eiLataudu ? (varakuva ? { src: varakuva } : null) : { src: trip.image, onError: () => setEiLataudu(true) }}
       laji={t.cat[trip.category]}
       nimi={title}
       nimenKieli={trip.textLang}

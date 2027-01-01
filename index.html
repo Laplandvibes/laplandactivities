@@ -48,6 +48,7 @@
           var src = m >= 6 && m <= 8 ? '/images/heroes/slider-09-hike-saana.webp'
             : m >= 9 && m <= 10 ? '/images/heroes/slider-08-ruska-hetta-pallas.webp'
             : m === 5 ? '/images/heroes/slider-03-summer-hike.webp'
+            : /^\/fi\/?$/.test(location.pathname) ? '/images/heroes/retkeilijat-iivaara.webp' // retkikaupan kuva (HeroSlider kauppa)
             : '/images/heroes/husky-sled-driver.webp';
           var puhdas = src.replace(/[?#].*$/, '');
           var q = src.slice(puhdas.length);
