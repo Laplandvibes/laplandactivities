@@ -597,7 +597,7 @@ const t: KauppaTekstit = {
  "paikatTeksti": {
   "winter-sports": {
    "otsikko": "Las estaciones de esquí de Laponia",
-   "johdanto": "Las pistas abiertas, los forfaits y el alquiler están en la web de cada estación."
+   "johdanto": "Las pistas abiertas, los pases de esquí y el alquiler están en la web de cada estación."
   },
   "culture": {
    "otsikko": "Visitas por su cuenta",
