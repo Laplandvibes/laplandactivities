@@ -28,6 +28,8 @@ export interface KalastusTekstit {
   kausi: {
     otsikko: string; johdanto: string; kuukaudet: string[]; kuukaudessa: string[]; kirjaimet: string[];
     nyt: string; auki: string; kiinni: string; odottaa: string;
+    /** Yksi lause kuukaudesta: mitä silloin kannattaa tehdä. */
+    vinkit: string[];
     rivit: Record<KausiId, { nimi: string; selite: string; auki: string; kiinni: string; osittain: string }>;
     merkit: { auki: string; paras: string; kiinni: string; odottaa: string };
   };
@@ -55,6 +57,8 @@ export interface KalastusTekstit {
   };
   lisaa: { otsikko: string; retket: string; vedet: string; norja: string };
   lahteet: { otsikko: string; tarkistettu: string; lista: [string, string][] };
+  /** Lakisääteinen merkintä kumppanin napin vieressä (sääntö 144). */
+  mainoslinkki: string;
   kuvat: { pilkki: string; jarvi: string; rapu: string; tornio: string; teno: string; piirros: string };
 }
 
@@ -63,7 +67,7 @@ const fi: KalastusTekstit = {
     otsikko: 'Ensin maksu ja lupa, sitten vapa veteen',
     maksu: {
       nimi: 'Kalastonhoitomaksu',
-      kenelle: 'Tarvitset tämän, jos olet 18–69-vuotias ja kalastat vieheellä.',
+      kenelle: 'Tarvitset tämän, jos kalastat vieheellä, olet täyttänyt 18 vuotta ja synnyit vuonna 1959 tai myöhemmin.',
       hinnat: [['6 €', 'vuorokausi'], ['16 €', 'viikko'], ['47 €', 'vuosi']],
       nappi: 'Osta kalastonhoitomaksu', hinta: 'alkaen 6 €',
     },
@@ -74,11 +78,11 @@ const fi: KalastusTekstit = {
       nappi: 'Osta kalastuslupa', hinta: 'alkaen 15 € vuorokausi',
     },
     vapaaOtsikko: 'Hoitomaksua eivät maksa',
-    vapaa: ['Onkijat ja pilkkijät yhdellä vavalla', 'Alle 18-vuotiaat ja 70 täyttäneet', 'Vuonna 1958 tai aiemmin syntyneet'],
+    vapaa: ['Onkijat ja pilkkijät yhdellä vavalla', 'Alle 18-vuotiaat', 'Vuonna 1958 tai aiemmin syntyneet'],
   },
   mitat: {
     otsikko: 'Kalojen alamitat Lapissa',
-    johdanto: 'Mittaa kala leuan kärjestä pyrstön kärkeen. Jos se on lyhyempi kuin mitta, päästä se takaisin veteen. Pohjoisen ja etelän raja on 67. leveyspiiri.',
+    johdanto: 'Lapin kalat mitataan leuan kärjestä pyrstön kärkeen. Jos kala on mittaa lyhyempi, päästä se takaisin. Pohjoisen ja etelän raja on 67. leveyspiiri.',
     raja: [['Pohjoisessa', 'Inari, Utsjoki, Sodankylä, Kittilä ja Kolari'], ['Etelässä', 'Rovaniemi, Kemijärvi, Pello, Tornio ja Ranua']],
     eiMittaa: 'Ei alamittaa', rauhoitettu: 'Rauhoitettu', eiRauhoitusta: 'Auki koko vuoden',
     lajit: {
@@ -105,6 +109,20 @@ const fi: KalastusTekstit = {
     kuukaudessa: ['Tammikuussa', 'Helmikuussa', 'Maaliskuussa', 'Huhtikuussa', 'Toukokuussa', 'Kesäkuussa', 'Heinäkuussa', 'Elokuussa', 'Syyskuussa', 'Lokakuussa', 'Marraskuussa', 'Joulukuussa'],
     kirjaimet: ['T', 'H', 'M', 'H', 'T', 'K', 'H', 'E', 'S', 'L', 'M', 'J'],
     nyt: 'nyt', auki: 'Saat kalastaa', kiinni: 'Et saa kalastaa', odottaa: 'Ei vielä päätetty',
+    vinkit: [
+      'Pilkkikausi on käynnissä. Pue lämpimästi ja lähde päivän valoisimpaan aikaan.',
+      'Hyvä kuukausi pilkkiä. Päivä pitenee nopeasti.',
+      'Pilkkijän parasta aikaa. Jää kantaa, ja aurinko lämmittää jo.',
+      'Viimeinen hyvä pilkkikuukausi. Tarkista jää joka kerta.',
+      'Jäät lähtevät. Kalasta haukea ja ahventa järven rannalta.',
+      'Joet avautuvat. Tornionjoen lohikausi alkoi 8.6. kesällä 2026.',
+      'Lohijokien parasta aikaa. Ota hyttyskarkote mukaan.',
+      'Lohikausi loppuu Tornionjoella. Harjusta saa vielä kalastaa.',
+      'Joissa taimen ja lohi ovat rauhassa. Lähde järvelle.',
+      'Viimeinen kuukausi kalastaa haukea ja ahventa ennen jäitä.',
+      'Järvet jäätyvät. Odota, kunnes jää varmasti kestää.',
+      'Pilkkiminen alkaa, kun jää kestää. Lähde ensin oppaan kanssa.',
+    ],
     rivit: {
       pilkki: { nimi: 'Pilkkiminen', selite: 'Paras aika tammikuusta huhtikuuhun.', auki: 'Pilkillä järven jäältä', kiinni: '', osittain: '' },
       muut: { nimi: 'Hauki, ahven ja kuha', selite: 'Auki koko vuoden.', auki: 'Haukea, ahventa ja kuhaa', kiinni: '', osittain: '' },
@@ -124,7 +142,7 @@ const fi: KalastusTekstit = {
       teksti: 'Lohta sai kalastaa kesällä 2026 8.6.–25.8. Lupien myynti vuodelle 2027 alkaa arviolta huhtikuussa.',
       luvut: [['1', 'lohi päivässä'], ['2', 'lohta koko kesänä'], ['50 cm', 'lohen alamitta'], ['20 €', 'lupa vuorokaudeksi']],
       saannot: [
-        ['Viikkorauha', 'Ei lohta sunnuntaista klo 19 maanantaihin klo 19.'],
+        ['Viikkorauhoitus', 'Ei lohta sunnuntaista klo 19 maanantaihin klo 19.'],
         ['16.–25.8.', 'Vain väkäsetön koukku. Yli 65 cm:n lohi päästetään.'],
         ['Taimen', 'Jokainen taimen päästetään takaisin.'],
         ['Harjus', 'Vähintään 35 cm. Rauhoitettu 1.4.–31.5.'],
@@ -133,7 +151,7 @@ const fi: KalastusTekstit = {
     },
     teno: {
       nimi: 'Tenojoki', merkki: 'Kesän 2027 säännöistä ei ole vielä päätetty',
-      teksti: 'Suomi ja Norja sopivat säännöistä joka kevät. Lohen kalastus kiellettiin vuonna 2021, ja se oli kielletty myös kesällä 2026.',
+      teksti: 'Tenojoen lohi väheni niin paljon, että Suomi ja Norja kielsivät sen kalastuksen vuonna 2021. Kielto jatkui kesällä 2026, ja uusista säännöistä sovitaan joka kevät.',
       kohdat: [
         ['Kesä 2026', 'Harjusta, siikaa ja taimenta sai kalastaa perholla rannalta 10.6.–10.8. ja osassa jokea 20.8. asti.'],
         ['Lupa 2026', '20 € vuorokausi, alle 18-vuotiaalta 10 €.'],
@@ -144,7 +162,7 @@ const fi: KalastusTekstit = {
     muut: {
       ounasjoki: { nimi: 'Ounasjoki', kalat: 'Harjus ja taimen', teksti: 'Joki virtaa 300 kilometriä Enontekiöltä Rovaniemelle. Lupa maksaa 10 € vuorokausi.', nappi: 'Katso luvat' },
       ivalojoki: { nimi: 'Ivalojoki', kalat: 'Harjus ja taimen', teksti: 'Yläjuoksulla saa kalastaa 17.6.–31.8., mutta ei maanantaisin. Lupa maksaa 25 € vuorokausi.', nappi: 'Osta lupa' },
-      simojoki: { nimi: 'Simojoki', kalat: 'Lohi ja taimen', teksti: 'Saat pitää yhden lohen päivässä. Kesällä kalastus on kiinni maanantaista klo 19 tiistaihin klo 19.', nappi: 'Osta lupa' },
+      simojoki: { nimi: 'Simojoki', kalat: 'Lohi ja taimen', teksti: 'Saat pitää yhden lohen päivässä. Viikkorauhoitus on kesällä maanantaista klo 19 tiistaihin klo 19.', nappi: 'Osta lupa' },
       eramaa: { nimi: 'Erämaan joet', kalat: 'Harjus ja taimen', teksti: 'Lutto ja Suomujoki ovat kansallispuistossa. Perille kävellään, ja kalastaa saa vain perholla.', nappi: 'Osta lupa' },
     },
     majoitus: 'Majoitukset, {paikka}',
@@ -172,11 +190,11 @@ const fi: KalastusTekstit = {
     rapuNappi: 'Katso kuningasrapuretki', veneNappi: 'Veneretki kesällä',
     turska: { nimi: 'Turska', mitat: [{ cm: 44, missa: 'avomerellä' }, { cm: 55, missa: 'rannikolla' }], teksti: 'Raja kulkee neljän meripeninkulman päässä rannikosta.' },
     pallas: { nimi: 'Ruijanpallas', mitat: [{ cm: 84, missa: 'kaikkialla' }], teksti: 'Yli 2 metrin pallas päästetään takaisin.' },
-    koti: { otsikko: 'Kalaa kotiin', luku: '10 kg', selite: 'kaksi kertaa vuodessa', teksti: 'Vain, jos kalastit rekisteröidyn yrityksen kanssa. Pyydä yritykseltä todistus tullia varten. Ikäraja on 12 vuotta.' },
+    koti: { otsikko: 'Kalan tuonti Norjasta', luku: '10 kg', selite: 'kaksi kertaa vuodessa', teksti: 'Vain, jos kalastit rekisteröidyn yrityksen kanssa. Pyydä yritykseltä todistus tullia varten. Ikäraja on 12 vuotta.' },
     meri: 'Merellä saat kalastaa vavalla ja käsisiimalla ilman maksua. Pysy yli 100 metrin päässä kalankasvattamoista ja käytä pelastusliiviä.',
   },
   matka: {
-    otsikko: 'Perille ja mukaan',
+    otsikko: 'Auto ja varusteet',
     auto: [['RVN', 'Rovaniemi', 'Tornionjoki ja Simojoki'], ['KTT', 'Kittilä', 'Muonionjoki ja Ounasjoki'], ['IVL', 'Ivalo', 'Inari, Teno ja Kirkkoniemi']],
     autoNappi: 'Vuokraa auto', autoVinkki: 'Joet ovat kaukana lentoasemista. Jos ajat Norjaan, kerro siitä vuokraamolle etukäteen.',
     pakkaa: 'Pakkaa nämä',
@@ -209,6 +227,7 @@ const fi: KalastusTekstit = {
       ['Kalan vienti, Norjan tulli', 'https://www.toll.no/en/goods/fish/quota'],
     ],
   },
+  mainoslinkki: 'Mainoslinkki',
   kuvat: { pilkki: 'Pilkkijä pitelee lyhyttä vapaa avannon vieressä', jarvi: 'Kalastusvene laiturissa Inarijärvellä syksyllä', rapu: 'Kuningasrapu käsittelypöydällä Norjassa', tornio: 'Kalastaja Kukkolankosken rannalla Tornionjoella', teno: 'Tenojoki ja tunturit Utsjoella', piirros: 'Piirros' },
 };
 

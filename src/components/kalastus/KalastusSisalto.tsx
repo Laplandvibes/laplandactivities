@@ -8,10 +8,9 @@ import { sidoLuvut as sidoYksikot } from '../osat/apu';
 import { respImg } from '../../lib/respImg';
 import { focalFor } from '../../data/images';
 import { withReferral } from '../../lib/referral';
-import { KUMPPANILINKKI } from '../../i18n/kumppanilinkki';
 import { useLang, useLocalePath } from '../../i18n/useLang';
 import { COPY } from '../../locales/copy';
-import type { KalastusTekstit, KausiId, LajiId, Mitta, RantaId } from './tekstit';
+import { KALASTUS, type KalastusTekstit, type KausiId, type LajiId, type Mitta, type RantaId } from './tekstit';
 import './kalastus.css';
 
 /** Luku ja yksikkö sekä päiväväli (8.6.–25.8.) ja kellonaika pysyvät yhdellä rivillä (sääntö 143). */
@@ -67,7 +66,7 @@ function Kuva({ src, alt, koko = 'half', kohta }: { src: string; alt: string; ko
   return <div className="kl-kuva"><img src={src} {...respImg(src, koko)} alt={alt} loading="lazy" decoding="async" width="1600" height="1067" style={{ objectPosition: kohta ?? focalFor(src) }} /><PhotoCredit src={src} /></div>;
 }
 function Kumppani() {
-  return <small className="kl-kumppani">{KUMPPANILINKKI[useLang()]}</small>;
+  return <small className="kl-kumppani">{KALASTUS[useLang()]?.mainoslinkki}</small>;
 }
 
 /* ── Herätys ── */
@@ -186,8 +185,8 @@ function Kausi({ t }: { t: KalastusTekstit['kausi'] }) {
         <OsionOtsikko otsikko={t.otsikko} johdanto={t.johdanto} />
         <div className="ev-paneeli kl-kausi">
           <div className="kl-valittu" aria-live="polite">
-            <h3>{t.kuukaudessa[kk]}</h3>
-            <div>{ryhma('kl-r-auki', Check, t.auki, auki)}{ryhma('kl-r-odottaa', Clock, t.odottaa, odottaa)}{ryhma('kl-r-kiinni', X, t.kiinni, kiinni)}</div>
+            <div className="kl-kk"><h3>{t.kuukaudessa[kk]}</h3><p>{sidoLuvut(t.vinkit[kk])}</p></div>
+            <div className="kl-ryhmat">{ryhma('kl-r-auki', Check, t.auki, auki)}{ryhma('kl-r-odottaa', Clock, t.odottaa, odottaa)}{ryhma('kl-r-kiinni', X, t.kiinni, kiinni)}</div>
           </div>
           <div className="kl-vuosi" style={{ '--kk': kk } as React.CSSProperties}>
             <div className="kl-kuut" role="group" aria-label={t.johdanto}>
@@ -304,7 +303,7 @@ function TalviJaJarvet({ t, k }: { t: KalastusTekstit['talviJaJarvet']; k: Kalas
           <div>
             <h2>{t.jarvet.otsikko}</h2><p>{t.jarvet.teksti}</p>
             <dl className="kl-paikat">{t.jarvet.paikat.map(([a, b]) => <div key={a}><dt>{a}</dt><dd>{b}</dd></div>)}</dl>
-            <Link to={to('/categories/fishing')} className="ev-nappi ev-nappi--toinen">{t.jarvet.nappi}<Nuoli /></Link>
+            <Link to={to('/categories/fishing')} className="ev-nappi ev-nappi--toinen kl-iso">{t.jarvet.nappi}<Nuoli /></Link>
           </div>
         </article>
       </div>
@@ -324,7 +323,7 @@ function Norja({ t, k }: { t: KalastusTekstit['norja']; k: KalastusTekstit['kuva
             <h3>{t.rapuOtsikko}</h3><p>{t.rapu}</p>
             <div className="kl-napit">
               <AffiliateCTA partner="activities" sid="fishing_crab_kirkenes" destination="kirkenes-l97740/saariselka-king-crab-safari-to-kirkenes-with-lunch-t1158887" className="ev-nappi ev-nappi--teko kl-iso"><Anchor aria-hidden="true" />{t.rapuNappi}</AffiliateCTA>
-              <AffiliateCTA partner="activities" sid="fishing_crab_rib" destination="kirkenes-l97740/kirkenes-summer-king-crab-safari-by-rib-with-king-crab-meal-t1200620" className="ev-nappi ev-nappi--toinen">{t.veneNappi}</AffiliateCTA>
+              <AffiliateCTA partner="activities" sid="fishing_crab_rib" destination="kirkenes-l97740/kirkenes-summer-king-crab-safari-by-rib-with-king-crab-meal-t1200620" className="ev-nappi ev-nappi--toinen kl-iso">{t.veneNappi}</AffiliateCTA>
             </div>
             <Kumppani />
           </div>

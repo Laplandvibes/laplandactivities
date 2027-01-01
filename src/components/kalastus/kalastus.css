@@ -61,7 +61,7 @@
 .kl-kala { display: flex; flex-direction: column; overflow: hidden; border: 1px solid #9DB4D2; border-radius: 22px; background: #fff; box-shadow: var(--ev-varjo); }
 .kl-vesi { display: flex; flex-direction: column; align-items: stretch; height: 214px; padding: 12px 22px 18px; background: linear-gradient(180deg, #CFE2F4, #E6F0FA 78%); }
 .kl-piirros { display: block; flex: 1 1 0; min-height: 0; width: 100%; height: auto; object-fit: contain; filter: drop-shadow(0 10px 9px rgb(0 32 74 / .22)); }
-@media (max-width: 639.98px) { .kl-vesi { height: 196px; } .kl-vesi:not(:has(.kl-nauha)) { height: 148px; } .kl-pienet .kl-kuva { aspect-ratio: 21 / 9; } }
+@media (max-width: 639.98px) { .kl-pienet .kl-kuva { aspect-ratio: 21 / 9; } }
 /* Mittanauha: viiva joka sentti ja pitempi joka viides. Kuono on nollassa ja pyrstö alamitan kohdalla. */
 .kl-nauha { position: relative; flex: none; height: 30px; margin-top: 10px; border: 1.5px solid #002F6C; border-radius: 5px; background: #fff; }
 .kl-viivat, .kl-viivat5 { position: absolute; inset: 0 0 auto; }
@@ -99,6 +99,25 @@
   .kl-kalat--3 > .kl-koti .kl-lisa { grid-row: 3 / span 2; }
 }
 
+/* Puhelimella kaksi kalaa vierekkäin: mitta ja paikka samalla rivillä, mittanauhassa vain viiden sentin viivat. */
+@media (max-width: 639.98px) {
+  .kl-kalat:not(.kl-kalat--3) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .kl-kalat:not(.kl-kalat--3) .kl-vesi { height: 132px; padding: 8px 12px 12px; }
+  .kl-kalat:not(.kl-kalat--3) .kl-viivat { display: none; }
+  .kl-kalat:not(.kl-kalat--3) .kl-nauha { height: 26px; margin-top: 6px; }
+  .kl-kalat:not(.kl-kalat--3) .kl-kala { border-radius: 18px; }
+  .kl-kalat:not(.kl-kalat--3) .kl-kala-teksti > * { margin-inline: 12px !important; }
+  .kl-kalat:not(.kl-kalat--3) .kl-kala-teksti > h3 { padding-top: 12px; font-size: 21px; }
+  .kl-kalat:not(.kl-kalat--3) .kl-kala-teksti > :last-child { padding-bottom: 14px; }
+  .kl-kalat:not(.kl-kalat--3) .kl-sentit { grid-auto-flow: row; grid-auto-columns: auto; gap: 6px; margin-top: 4px !important; align-content: start; }
+  .kl-kalat:not(.kl-kalat--3) .kl-sentit dd { font-size: 34px; }
+  .kl-kalat:not(.kl-kalat--3) .kl-sentit small { font-size: 16px; }
+  .kl-kalat:not(.kl-kalat--3) .kl-sentit dt { margin-top: 1px; font-size: 15px; line-height: 1.25; }
+  .kl-kalat:not(.kl-kalat--3) .kl-eimittaa { min-height: 0; margin-top: 4px !important; font-size: 22px; line-height: 1.5; }
+  .kl-kalat:not(.kl-kalat--3) .kl-rauha { gap: 6px; margin-top: 10px !important; font-size: 15px; line-height: 1.3; }
+  .kl-kalat:not(.kl-kalat--3) .kl-lisa { margin-top: 8px !important; font-size: 15px; line-height: 1.4; }
+}
+
 /* ── Kausi ── */
 .kl-kausi { padding: 16px; }
 .kl-vuosi { --nimi: 0px; position: relative; }
@@ -128,8 +147,10 @@
 .kl-merkit li { display: flex; align-items: center; gap: 8px; }
 .kl-merkit i { flex: none; width: 26px; height: 16px; border-radius: 5px; }
 .kl-valittu { margin-bottom: 16px; padding: 20px 18px; border-radius: 18px; background: #E4EDF8; }
-.kl-valittu > h3 { margin: 0 0 14px; font-size: 30px; font-weight: 800; line-height: 1.1; letter-spacing: -.035em; }
-.kl-valittu > div { display: grid; gap: 12px; align-items: stretch; }
+.kl-kk { margin-bottom: 14px; }
+.kl-kk p { margin-top: 6px; font-size: 17.5px; line-height: 1.45; text-wrap: pretty; }
+.kl-kk h3 { margin: 0; font-size: 30px; font-weight: 800; line-height: 1.1; letter-spacing: -.035em; }
+.kl-ryhmat { display: grid; gap: 12px; align-items: stretch; }
 .kl-ryhma { padding: 16px 18px; border-radius: 14px; background: #fff; }
 .kl-ryhma h4 { display: flex; align-items: center; gap: 10px; margin: 0 0 8px; font-size: 18px; font-weight: 800; line-height: 1.25; }
 .kl-ryhma h4 svg { flex: none; width: 26px; height: 26px; padding: 5px; border-radius: 50%; color: #fff; stroke-width: 3.2; background: #047857; }
@@ -148,8 +169,8 @@
   .kl-rata { height: 28px; }
   .kl-kk-lyhyt { display: none; } .kl-kk-pitka { display: inline; }
   .kl-valittu { display: grid; grid-template-columns: 372px minmax(0, 1fr); align-items: center; gap: 28px; padding: 24px 28px; }
-  .kl-valittu > h3 { margin: 0; font-size: 44px; }
-  .kl-valittu > div { grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: minmax(0, 1fr); }
+  .kl-kk { margin: 0; } .kl-kk h3 { font-size: 44px; } .kl-kk p { margin-top: 12px; font-size: 19px; }
+  .kl-ryhmat { grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: minmax(0, 1fr); }
 }
 @media (min-width: 900px) and (max-width: 1279.98px) { .kl-vuosi { --nimi: 320px; } .kl-rivi-nimi > :is(img, i) { width: 72px; } .kl-kuut button { font-size: 14px; } .kl-valittu { grid-template-columns: 1fr; gap: 14px; } }
 
@@ -206,7 +227,7 @@
 .kl-varoitus svg { flex: none; width: 24px; height: 24px; color: #0F172A; }
 .kl-paikat > div { padding-block: 12px; border-top: 1px solid #D5E2F0; }
 .kl-paikat dt { font-size: 19px; font-weight: 800; line-height: 1.3; }
-.kl-jarvet .ev-nappi { margin-top: auto; align-self: stretch; min-height: 60px; }
+.kl-jarvet .ev-nappi { margin-top: auto; align-self: stretch; }
 @media (min-width: 1024px) { .kl-pilkki .kl-luvut { flex: 0 1 132px; min-height: 84px; } .kl-pilkki .kl-napit { margin-top: 0; } .kl-pilkki .kl-varoitus { flex: 1 0 auto; align-items: center; } .kl-pari { grid-template-columns: repeat(2, minmax(0, 1fr)); } .kl-pari article > .kl-kuva { height: 380px; } .kl-pari article > div:last-child { padding: 32px 34px; } .kl-jarvet .ev-nappi { align-self: flex-start; margin-bottom: 25px; } }
 
 /* ── Norja ── */

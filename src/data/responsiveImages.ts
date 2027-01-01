@@ -8,7 +8,7 @@
 // esimerkiksi kumppanin hero on 1600 px. Väärä leveysluku srcset-rivillä saisi
 // selaimen valitsemaan liian pienen tiedoston ja kuva näyttäisi sumealta.
 //
-// Kuvia joilla kopiot: 152
+// Kuvia joilla kopiot: 154
 export const RESPONSIVE_WIDTHS: Record<string, { full: number; small: number[] }> = {
   "/images/activities/adventure/ice-climbing.webp": { full: 1600, small: [768, 1280] },
   "/images/activities/adventure/kevo-river-frost.webp": { full: 1920, small: [768, 1280] },
@@ -48,8 +48,8 @@ export const RESPONSIVE_WIDTHS: Record<string, { full: number; small: number[] }
   "/images/activities/fishing/kukkolankoski.webp": { full: 1600, small: [768, 1280] },
   "/images/activities/fishing/luttojoki.webp": { full: 1600, small: [768, 1280] },
   "/images/activities/fishing/ounasjoki.webp": { full: 1600, small: [768, 1280] },
-  "/images/activities/fishing/perhokalastaja-akasjoki.webp": { full: 1200, small: [768] },
-  "/images/activities/fishing/pilkkija-jaalla.webp": { full: 1600, small: [768, 1280] },
+  "/images/activities/fishing/perhokalastaja-kayla.webp": { full: 1440, small: [768] },
+  "/images/activities/fishing/pilkkija-auringossa.webp": { full: 1600, small: [768, 1280] },
   "/images/activities/fishing/simojoki.webp": { full: 1600, small: [768, 1280] },
   "/images/activities/fishing/teno-valley.webp": { full: 1920, small: [768, 1280] },
   "/images/activities/food/campfire-salmon.webp": { full: 1600, small: [768, 1280] },
@@ -73,6 +73,7 @@ export const RESPONSIVE_WIDTHS: Record<string, { full: number; small: number[] }
   "/images/activities/summer/mtb-bikepark.webp": { full: 1600, small: [768, 1280] },
   "/images/activities/summer/oulanka-ruska-trail.webp": { full: 1600, small: [768, 1280] },
   "/images/activities/summer/pallas-fells.webp": { full: 1600, small: [768, 1280] },
+  "/images/activities/summer/perhokalastaja-kaylankoski.webp": { full: 1920, small: [768, 1280] },
   "/images/activities/summer/reindeer-kilpisjarvi.webp": { full: 1600, small: [768, 1280] },
   "/images/activities/summer/reindeer-saytsjarvi.webp": { full: 1600, small: [768, 1280] },
   "/images/activities/summer/riisitunturi-tykky.webp": { full: 1600, small: [768, 1280] },

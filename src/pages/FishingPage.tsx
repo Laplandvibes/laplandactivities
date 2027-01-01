@@ -91,8 +91,8 @@ const FISHING_IMG = {
 // osioilla, joihin ne vievät (pilkki, ensimmäinen jokikortti, kuningasrapu), joten sama kuva näkyi
 // sivulla kahdesti. Laatoilla on nyt omat kuvat, joita ei käytetä muualla tällä sivulla.
 const CHOOSER_IMG = {
-  ice: '/images/activities/fishing/pilkkija-jaalla.webp',
-  rivers: '/images/activities/fishing/perhokalastaja-akasjoki.webp',
+  ice: '/images/activities/fishing/pilkkija-auringossa.webp',
+  rivers: '/images/activities/fishing/perhokalastaja-kayla.webp',
   norway: '/images/activities/fishing/fishing-kingcrab-2.webp',
 };
 
@@ -193,7 +193,7 @@ export default function FishingPage() {
   // Dedicated guide hero (the iconic fly-fisher). The /categories/fishing grid uses
   // its own seasonal hero (see images.ts CATEGORY_HERO.fishing) so the two fishing
   // surfaces never share the same photo.
-  const heroImg = '/images/activities/summer/salmon-fishing.webp';
+  const heroImg = uusi ? '/images/activities/summer/perhokalastaja-kaylankoski.webp' : '/images/activities/summer/salmon-fishing.webp';
   const heroImgAbs = `https://laplandactivities.fi${heroImg}`;
 
   const articleLd = {
