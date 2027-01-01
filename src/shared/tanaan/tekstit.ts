@@ -75,7 +75,7 @@ export const TANAAN_FI: TanaanTekstit = {
     'Paikkaa tässä osassa ei voi ostaa.',
   ],
   henkilo: '/ henkilö', hintaVaraussivulla: 'Hinta näkyy varaussivulla.',
-  varaa: 'Varaa', varaaNimi: 'Varaa GetYourGuidessa, {nimi}', kumppanilinkki: 'Kumppanilinkki',
+  varaa: 'Varaa', varaaNimi: 'Varaa GetYourGuidessa, {nimi}', kumppanilinkki: 'Mainoslinkki',
   nosto: 'Kolme vapaata retkeä säähän, hintaan ja lapsille',
   nostoTanaan: { yksi: 'Tänään {paikka} {n}\u00A0vapaa lähtö, hinta\u00A0{x}', monta: 'Tänään {paikka} {n}\u00A0vapaata lähtöä alkaen\u00A0{x}' },
   nostoHuomenna: { yksi: 'Huomenna {paikka} {n}\u00A0vapaa lähtö, hinta\u00A0{x}', monta: 'Huomenna {paikka} {n}\u00A0vapaata lähtöä alkaen\u00A0{x}' },
