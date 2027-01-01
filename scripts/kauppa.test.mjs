@@ -201,3 +201,32 @@ test('kortin toinen tieto koskee oikeaa retkeä ja mahtuu puhelimen kapeaan kort
     if (typeof tieto === 'number') assert.ok(tieto > 0 && tieto <= 18, id);
   }
 });
+
+test('jokaisella kielellä on sama rakenne kuin englannilla, jokaisen retken nimi ja samat täyttökohdat', async () => {
+  const kielet = ['en', 'de', 'ja', 'es', 'ptBR', 'zhCN', 'ko', 'fr', 'it', 'nl', 'sv'];
+  const lue = async (k) => (await import(`../src/locales/kauppa/${k}.ts`)).default;
+  const avaimet = (o, p = '') => (o !== null && typeof o === 'object' ? Object.entries(o).flatMap(([k, v]) => avaimet(v, `${p}/${k}`)) : [p]);
+  const en = await lue('en');
+  for (const k of kielet) {
+    const t = await lue(k);
+    assert.deepEqual(avaimet(t).sort(), avaimet(en).sort(), k);
+    for (const r of KAUPPA_RETKET) assert.ok(t.nimet[r.id]?.trim(), `${k} ${r.id} ${r.nimi}`);
+    for (const m of new Set(KAUPPA_RETKET.flatMap((r) => (r.missa ? [r.missa.split(/, (?=lähtö )/)[0]] : [])))) assert.ok(t.missat[m], `${k} ${m}`);
+    for (const s of Object.values(t.nimet)) assert.ok(!/[–—·]| retki|safari[a-z]*lla\b/.test(s.replace(/\d–\d/g, '')), `${k} ${s}`);
+  }
+});
+
+test('otsikon sanajärjestys ja lähtöpaikka ovat kielen omat', async () => {
+  const { paikkaTeksti, tulosOtsikko, kestoTeksti } = await import('../src/components/kauppa/apu.ts');
+  const ja = (await import('../src/locales/kauppa/ja.ts')).default;
+  const en = (await import('../src/locales/kauppa/en.ts')).default;
+  const korouoma = KAUPPA_RETKET.find((r) => r.id === '349531');
+  assert.equal(tulosOtsikko(en, '12 husky tours', 'in Levi', 'in February'), '12 husky tours in Levi in February');
+  assert.equal(tulosOtsikko(ja, 'ハスキーツアー12件', 'レヴィの', '2月の'), '2月のレヴィのハスキーツアー12件');
+  assert.equal(paikkaTeksti(korouoma, en), 'Posio, from Rovaniemi');
+  assert.equal(paikkaTeksti(korouoma, en, 'rovaniemi'), 'Posio');
+  assert.equal(paikkaTeksti(korouoma, en, 'posio'), 'from Rovaniemi');
+  assert.equal(paikkaTeksti(KAUPPA_RETKET.find((r) => r.id === '462526'), en, 'rovaniemi'), null);
+  assert.equal(kestoTeksti([135, 135], 'ja-JP'), '2時間15分');
+  assert.equal(kestoTeksti([135, 135], 'fi-FI').replace(/\u00a0/g, ' '), '2 h 15 min');
+});

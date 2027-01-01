@@ -11,7 +11,7 @@ import AffiliateCTA from '../AffiliateCTA';
 import { OwnTripSection } from '../OwnTrips';
 import PhotoCredit from '../PhotoCredit';
 import { sido } from '../osat/apu';
-import { kestoTeksti, kestotTeksti, paikkaTeksti } from './apu';
+import { kestoTeksti, kestotTeksti, paikkaTeksti, retkenNimi } from './apu';
 import './muutretket.css';
 
 /**
@@ -28,15 +28,16 @@ function Rivi({ retki, t, sid, kohde, luokka }: { retki: KauppaRetki; t: KauppaC
   const locale = useHtmlLang();
   const hinta = alinHinta(retki);
   const kuva = KAUPPA_KUVAT[retki.id];
-  const missa = paikkaTeksti(retki, t.paikka, kohde);
-  const kesto = retki.kestot ? kestotTeksti(retki.kestot.map((k) => k.min), locale).join(', ') : retki.kesto && kestoTeksti(retki.kesto, locale);
+  const missa = paikkaTeksti(retki, t, kohde);
+  const nimi = retkenNimi(retki, t);
+  const kesto = retki.kestot ? kestotTeksti(retki.kestot.map((k) => k.min), locale).join(t.pilkku) : retki.kesto && kestoTeksti(retki.kesto, locale);
   const halvin = retki.kestot?.[0].id ?? retki.id;
   return (
     <li data-kauppa={retki.id} className={luokka}>
       <div className="mr-kuva"><img {...rajattuKuva(kuva, KUVA_RAJAUS[retki.id], 90, '90px')} alt="" width={120} height={80} loading="lazy" decoding="async" /><PhotoCredit src={kuva} /></div>
-      <div className="mr-nimi"><b>{sido(retki.nimi)}</b><span>{[retki.kuka, missa].filter(Boolean).join(', ')}{kesto && <>, <em>{kesto}</em></>}</span></div>
+      <div className="mr-nimi"><b>{sido(nimi)}</b><span>{[retki.kuka, missa].filter(Boolean).join(t.pilkku)}{kesto && <>{t.pilkku}<em>{kesto}</em></>}</span></div>
       {hinta && <i>{hinta.alkaen && `${t.alkaen} `}{euroa(hinta.euroa, locale)}</i>}
-      <AffiliateCTA partner="activities" sid={`${sid}_t${halvin}`} destination={`-t${halvin}`} aria-label={`${t.katso}, ${retki.nimi}`}>{t.katso}</AffiliateCTA>
+      <AffiliateCTA partner="activities" sid={`${sid}_t${halvin}`} destination={`-t${halvin}`} aria-label={`${t.katso}, ${nimi}`}>{t.katso}</AffiliateCTA>
     </li>
   );
 }

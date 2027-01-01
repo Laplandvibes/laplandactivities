@@ -3,9 +3,9 @@
  * varattavien retkien seassa (Hero 1.1.2027). Nimi, teksti ja kuva tulevat samasta rivistä kuin ennen (data/activities.ts ja
  * locales/data.gen.<kieli>.ts). `osoite` on paikan oma sivu lukijan kielellä, avattu 1.1.2027.
  */
-export const NAHTAVAA: Record<string, readonly { id: string; osoite: string; kuva?: string }[]> = {
+export const NAHTAVAA: Record<string, readonly { id: string; osoite: string; en?: string; kuva?: string }[]> = {
   rovaniemi: [
-    { id: 'rov-santa-village', osoite: 'https://santaclausvillage.info/fi/' },
+    { id: 'rov-santa-village', osoite: 'https://santaclausvillage.info/fi/', en: 'https://santaclausvillage.info/' },
     { id: 'rov-arktikum', osoite: 'https://arktikum.fi/' },
     { id: 'rov-santapark', osoite: 'https://santapark.fi/' },
     { id: 'rov-ounasvaara-ski', osoite: 'https://ounasvaara.fi/' },
@@ -19,7 +19,7 @@ export const NAHTAVAA: Record<string, readonly { id: string; osoite: string; kuv
     { id: 'yll-pallas-hike', osoite: 'https://www.luontoon.fi/fi/kohteet/pallas-yllastunturin-kansallispuisto' },
   ],
   saariselka: [
-    { id: 'saa-gold-panning', osoite: 'https://www.kultamuseo.fi/' },
+    { id: 'saa-gold-panning', osoite: 'https://www.kultamuseo.fi/', en: 'https://www.kultamuseo.fi/en/' },
     { id: 'saa-uk-national-park', osoite: 'https://www.luontoon.fi/fi/kohteet/urho-kekkosen-kansallispuisto' },
   ],
   inari: [
@@ -32,7 +32,7 @@ export const NAHTAVAA: Record<string, readonly { id: string; osoite: string; kuv
   ],
   posio: [
     { id: 'pos-riisitunturi', osoite: 'https://www.luontoon.fi/fi/kohteet/riisitunturin-kansallispuisto' },
-    { id: 'pos-korouoma', osoite: 'https://www.luontoon.fi/fi/kohteet/korouoma' },
+    { id: 'pos-korouoma', osoite: 'https://www.luontoon.fi/fi/kohteet/korouoma', en: 'https://www.luontoon.fi/en/destinations/korouoma' },
     { id: 'pos-pentik', osoite: 'https://www.pentik.com/' },
   ],
   tornio: [

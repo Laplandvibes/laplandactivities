@@ -1,12 +1,14 @@
+import type { CategoryGuide } from '../data/guideI18n';
 import type { Lang } from '../i18n/useLang';
 import type { KauppaLaji, KauppaPaikka } from '../data/kauppa';
 import type { Lisasana } from '../data/retkiTiedot';
 import type { Jarjestys, KestoValinta, Luovuttu } from '../lib/kauppa';
+import { KUMPPANILINKKI } from '../i18n/kumppanilinkki';
 import { TANAAN_FI, type TanaanTekstit } from '../shared/tanaan/tekstit';
 
 /**
- * Retkikaupan tekstit. Kieli, jolla niitä ei ole, näyttää entisen etusivun, joten puolikasta sivua ei synny: kun kielen tekstit
- * lisätään tähän, sen etusivu ja /tours vaihtuvat itsestään. {n} on määrä, {x} luettelo, {pvm} päivä ja {nimi} retken nimi.
+ * Retkikaupan tekstit. Suomi on tässä, muut kielet tiedostoissa locales/kauppa/<kieli>.ts, ja ne ladataan vain lukijan kielellä (App.tsx, CopyGate).
+ * {n} on määrä, {x} luettelo, {pvm} päivä ja {nimi} retken nimi.
  */
 export interface KauppaCopy {
   /** Alku näkyy vain tabletista ylöspäin, jotta puhelimella on yksi rivi. */
@@ -32,12 +34,20 @@ export interface KauppaCopy {
   omatJohdanto: string; vastaa24: string; muutOtsikko: string; muutJohdanto: string; katso: string; omatEnsin: string; kutsu: string; kutsuLinkki: string;
   lisaa: string; kaikki: string;
   /** Napit muilta sivuilta kauppaan. Teksti sanoo, mitä avautuu. */
-  katsoRetket: string; katsoPaikanRetket: string; kohde: { johdanto: string; kesalla: string; talvella: string; loputTalvella: { yksi: string; monta: string }; loputKesalla: { yksi: string; monta: string }; nahtavaa: string; nahtavaaJohdanto: string; sivulle: string; ennenMatkaa: string; milloin: string; perille: string; yot: string; vinkit: string }; muitaAktiviteetteja: string; joistaValita: string;
+  katsoRetket: string; katsoPaikanRetket: string; yovy: string; kohde: { johdanto: string; kesalla: string; talvella: string; loputTalvella: { yksi: string; monta: string }; loputKesalla: { yksi: string; monta: string }; nahtavaa: string; nahtavaaJohdanto: string; sivulle: string; ennenMatkaa: string; milloin: string; perille: string; yot: string; vinkit: string }; muitaAktiviteetteja: string; joistaValita: string;
   alaviite: string;
   laji: Record<KauppaLaji, string>;
   paikka: Record<KauppaPaikka, string>;
   /** Paikan nimi lauseessa: missä, minne ja kenen. Avain lappi on koko alue. */
   sijat: Record<KauppaPaikka | 'lappi', { missa: string; minne: string; kenen: string }>;
+  /** Otsikon sanajärjestys kielen mukaan: {x} on määrä, {missa} paikka ja {kk} kuukausi lauseessa. */
+  otsikko: string; otsikkoKk: string;
+  /** Lähtöpaikka kortissa ({p}) ja luettelon välimerkki. */
+  lahto: string; pilkku: string;
+  /** Muut kuin suomi: retken nimi tuotenumerolla ja data/kauppa.ts:n `missa` käännettynä. Suomenkieliset ovat datassa. */
+  nimet?: Record<string, string>; missat?: Record<string, string>;
+  /** Muut kuin suomi: kategoriasivun ryhmät (data/lajiKauppa.ts) ja paikkaosion otsikko. Suomenkieliset ovat data/guides.fi.ts:ssä. */
+  ryhmat?: Record<string, NonNullable<CategoryGuide['kortit']>>; paikatTeksti?: Record<string, { otsikko: string; johdanto: string }>;
   lista: { title: string; description: string; h1: string; lead: string };
   oppaat: { otsikko: string; johdanto: string };
   /** Kategoriasivun oppaan kolme kohtaa. */
@@ -75,7 +85,7 @@ const fi: KauppaCopy = {
   omatJohdanto: 'Yritys myy ja järjestää retken itse.', vastaa24: 'Vastaus 24 tunnissa.', muutOtsikko: 'Muita retkiä', muutJohdanto: 'Varaus GetYourGuidessa. Mainoslinkkejä.', katso: 'Katso',
   omatEnsin: 'Suoraan yritykseltä varattavat näkyvät ensin.', kutsu: 'Järjestätkö retkiä täällä?', kutsuLinkki: 'Tuo retkesi listan alkuun',
   lisaa: 'Näytä lisää retkiä', kaikki: 'Näytä kaikki {n} retkeä',
-  katsoRetket: 'Katso retket {missa}', katsoPaikanRetket: 'Katso {kenen} retket',
+  katsoRetket: 'Katso retket {missa}', katsoPaikanRetket: 'Katso {kenen} retket', yovy: 'Yövy {missa}',
   kohde: {
     johdanto: 'Valitse laji, niin näet vain ne retket.', kesalla: 'Kesällä', talvella: 'Talvella', loputTalvella: { yksi: 'Näytä vielä yksi talviretki', monta: 'Näytä loput {n} talviretkeä' }, loputKesalla: { yksi: 'Näytä vielä yksi kesäretki', monta: 'Näytä loput {n} kesäretkeä' },
     nahtavaa: 'Nähtävää {missa}', nahtavaaJohdanto: '{kenen} nähtävyydet, joihin pääset ilman retkeä.', sivulle: 'Avaa paikan oma sivu',
@@ -104,6 +114,7 @@ const fi: KauppaCopy = {
     kilpisjarvi: { missa: 'Kilpisjärvellä', minne: 'Kilpisjärvelle', kenen: 'Kilpisjärven' },
     kirkkoniemi: { missa: 'Kirkkoniemessä', minne: 'Kirkkoniemeen', kenen: 'Kirkkoniemen' },
   },
+  otsikko: '{x} {missa}', otsikkoKk: '{x} {missa} {kk}', lahto: 'lähtö {p}', pilkku: ', ',
   lista: {
     title: 'Retket Lapissa. Vertaa husky-, poro- ja revontuliretkiä',
     description: 'Selaa Lapin retkiä ja rajaa ne lajin, paikan, kuukauden ja hinnan mukaan. Huskyt, porot, moottorikelkat, revontulet ja kalastus samassa listassa.',
@@ -119,5 +130,17 @@ const fi: KauppaCopy = {
   tuisku: { teksti: 'Vertaa huskyretkien hintoja ja varaa heti.', nappi: 'Katso huskyretket', huom: 'Tuisku on LaplandVibesin tekoälyhahmo.' },
 };
 
+/** Kielitiedoston muoto: mainoslinkin sana tulee verkoston yhteisestä luettelosta (i18n/kumppanilinkki.ts). */
+export type KauppaTekstit = Omit<KauppaCopy, 'kumppanilinkki' | 'tanaan'> & { tanaan: Omit<TanaanTekstit, 'kumppanilinkki'> };
 const KAUPPA: Partial<Record<Lang, KauppaCopy>> = { fi };
+const loaders: Record<Exclude<Lang, 'fi'>, () => Promise<{ default: KauppaTekstit }>> = {
+  en: () => import('./kauppa/en'), de: () => import('./kauppa/de'), ja: () => import('./kauppa/ja'), es: () => import('./kauppa/es'), 'pt-BR': () => import('./kauppa/ptBR'), 'zh-CN': () => import('./kauppa/zhCN'),
+  ko: () => import('./kauppa/ko'), fr: () => import('./kauppa/fr'), it: () => import('./kauppa/it'), nl: () => import('./kauppa/nl'), sv: () => import('./kauppa/sv'),
+};
+export const isKauppaLoaded = (lang: Lang): boolean => KAUPPA[lang] !== undefined;
+export async function loadKauppa(lang: Lang): Promise<void> {
+  if (lang === 'fi' || KAUPPA[lang]) return;
+  const t = (await loaders[lang]()).default;
+  KAUPPA[lang] = { ...t, kumppanilinkki: KUMPPANILINKKI[lang], tanaan: { ...t.tanaan, kumppanilinkki: KUMPPANILINKKI[lang] } };
+}
 export const kauppaCopy = (lang: Lang): KauppaCopy | null => KAUPPA[lang] ?? null;

@@ -32,7 +32,7 @@ import { ListanJalkeen, OppaanJalkeen } from './LajinMainokset';
 import LajiOpas from './LajiOpas';
 import PhotoCredit from './PhotoCredit';
 import SplitHero from './SplitHero';
-import { maaraTeksti } from './kauppa/apu';
+import { maaraTeksti, tulosOtsikko } from './kauppa/apu';
 import Nahtavaa from './kauppa/Nahtavaa';
 import RetkiLista from './kauppa/RetkiLista';
 import { sidoLuvut } from './osat/apu';
@@ -41,7 +41,7 @@ import './kauppa/kauppa.css';
 import './kohdekauppa.css';
 
 /** Varustehylly (laplandgifts.com/gear) lajeille, joiden ota mukaan -kohta puhuu vaatteista. */
-const VARUSTEET: Record<string, GearLabel> = { animals: 'layersGloves', 'northern-lights': 'cold', 'winter-sports': 'slopes' };
+const VARUSTEET: Record<string, GearLabel> = { adventure: 'layersOverall', animals: 'layersGloves', 'northern-lights': 'cold', 'winter-sports': 'slopes' };
 const vieritaOsaan = (id: string) => document.getElementById(id)?.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
 
 /**
@@ -77,10 +77,11 @@ export default function LajiKauppa({ slug }: { slug: string }) {
   const maara = (avain: string) => kuuluu(avain).length;
   const rajatut = kuuluu(ryhma);
   const kortit = paikka ? rajatut.filter((k) => k.paikat.includes(paikka)) : rajatut;
-  const nimi = ryhma ? guide?.kortit?.[ryhma]?.retkia : undefined;
+  const ryhmanTeksti = guide?.kortit ?? t.ryhmat?.[slug];
+  const nimi = ryhma ? ryhmanTeksti?.[ryhma]?.retkia : undefined;
   // Rajattu laji sanoo jo paikkansa tai on Lapin ulkopuolella (kuningasravut Norjassa), joten Lapissa lukee vain koko listan otsikossa.
   const maaraSana = maaraTeksti(nimi ?? t.retkia, kortit.length, locale);
-  const otsikko = nimi && !paikka ? maaraSana : `${maaraSana} ${t.sijat[paikka ?? 'lappi'].missa}`;
+  const otsikko = nimi && !paikka ? maaraSana : tulosOtsikko(t, maaraSana, t.sijat[paikka ?? 'lappi'].missa);
 
   const paikat = ryhmat.flatMap((g) => g.paikat ?? []);
   const valitse = (avain: string) => {
@@ -114,7 +115,7 @@ export default function LajiKauppa({ slug }: { slug: string }) {
         <ChoiceList
           question={CHOICES[lang].q[slug]} onPick={valitse}
           items={ryhmat.flatMap((g) => {
-            const k = guide?.kortit?.[g.avain];
+            const k = ryhmanTeksti?.[g.avain];
             return k ? [{ choice: { key: g.avain, ids: [], img: g.kuva, at: g.at, zoom: g.zoom }, label: k.nimi, sub: k.lause, count: g.paikat ? maaraTeksti(k.retkia, g.paikat.length, locale) : maaraTeksti(t.retkia, maara(g.avain), locale) }] : [];
           })}
         />
@@ -142,7 +143,7 @@ export default function LajiKauppa({ slug }: { slug: string }) {
       {guide && paikat.length > 0 && (
         <section className="ev-osio" id="paikat">
           <div className="ev-sisus">
-            <OsionOtsikko otsikko={guide.paikatOtsikko ?? ''} johdanto={guide.paikatJohdanto} />
+            <OsionOtsikko otsikko={guide.paikatOtsikko ?? t.paikatTeksti?.[slug].otsikko ?? ''} johdanto={guide.paikatJohdanto ?? t.paikatTeksti?.[slug].johdanto} />
             <Nahtavaa idt={paikat} t={t} />
           </div>
         </section>

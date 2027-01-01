@@ -10,7 +10,7 @@ import KauppaRuudukko from './KauppaRuudukko';
 import { MuutRetket, OmatEnsin, TuoRetkesi } from './MuutRetket';
 import Valitsin from '../../shared/valitsin/Valitsin';
 import Yhteistyossa from '../Yhteistyossa';
-import { maaraTeksti } from './apu';
+import { maaraTeksti, tulosOtsikko } from './apu';
 
 /** Montako korttia näkyy ensin. Etusivulla loput ovat napin takana omalla sivullaan, listasivulla nappi jatkaa samaa listaa. */
 const ENSIN = { etusivu: 8, lista: 12 } as const;
@@ -33,10 +33,10 @@ export default function KauppaTulokset({ kauppa, t, sivu }: { kauppa: Kauppa; t:
   const naytetaan = omat.length + muut.length;
   // Otsikko sanoo tuloksen sanoina: "6 huskyretkeä Levillä helmikuussa". Kesto ja hinta ovat omalla rivillään sen alla.
   const kuukausi = v.month === null ? '' : t.kuussa.replace('{kk}', new Intl.DateTimeFormat(locale, { month: 'long' }).format(new Date(2026, v.month - 1, 15)));
-  const otsikko = [maaraTeksti(v.kind ? t.lajinRetkia[v.kind] : t.retkia, lahin ? 0 : osumat.length, locale), t.sijat[v.place ?? 'lappi'].missa, kuukausi].filter(Boolean).join(' ');
-  const rajat = [v.time && t.kestoRajana.replace('{x}', t.kestot[v.time].toLocaleLowerCase(locale)), v.max && t.hintaRajana.replace('{x}', String(v.max))].filter(Boolean).join(', ');
+  const otsikko = tulosOtsikko(t, maaraTeksti(v.kind ? t.lajinRetkia[v.kind] : t.retkia, lahin ? 0 : osumat.length, locale), t.sijat[v.place ?? 'lappi'].missa, kuukausi);
+  const rajat = [v.time && t.kestoRajana.replace('{x}', t.kestot[v.time].toLocaleLowerCase(locale)), v.max && t.hintaRajana.replace('{x}', String(v.max))].filter(Boolean).join(t.pilkku);
   const puuttuu = luovuttu.map((l) => t.luovuttu[l]);
-  const lahinTeksti = t.lahin.replace('{x}', puuttuu.length > 1 ? `${puuttuu.slice(0, -1).join(', ')} ${t.ja} ${puuttuu.at(-1)}` : puuttuu[0] ?? '');
+  const lahinTeksti = t.lahin.replace('{x}', puuttuu.length > 1 ? `${puuttuu.slice(0, -1).join(t.pilkku)}${t.pilkku === ', ' ? ` ${t.ja} ` : t.ja}${puuttuu.at(-1)}` : puuttuu[0] ?? '');
   const sid = sivu === 'etusivu' ? 'shop_home' : 'shop_list';
   const luettu = kauppa.hinnatLuettu && new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'numeric' }).format(new Date(`${kauppa.hinnatLuettu}T12:00:00Z`));
 

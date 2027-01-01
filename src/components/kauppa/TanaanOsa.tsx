@@ -16,6 +16,7 @@ import { valitse } from '../../shared/tanaan/saannot';
 import { useTanaan } from '../../shared/tanaan/useTanaan';
 import AffiliateCTA from '../AffiliateCTA';
 import PhotoCredit from '../PhotoCredit';
+import { paikkaTeksti, retkenNimi } from './apu';
 import Myyja from './Myyja';
 import { sido } from '../osat/apu';
 
@@ -39,12 +40,13 @@ export default function TanaanOsa({ t, haettu }: { t: KauppaCopy; haettu: Valinn
     const r = KAUPPA_RETKET.find((x) => x.id === id || x.kestot?.some((k) => k.id === id));
     if (!r) return null;
     const kuva = KAUPPA_KUVAT[TOINEN_KUVA[id] ?? id];
-    const paikka = r.missa ?? t.paikka[r.paikat[0]];
+    const paikka = paikkaTeksti(r, t)!;
+    const nimi = retkenNimi(r, t);
     return {
-      nimi: tavuta(sido(r.nimi), lang), kuka: r.kuka ? `${r.kuka}, ${paikka}` : paikka,
+      nimi: tavuta(sido(nimi), lang), kuka: r.kuka ? `${r.kuka}${t.pilkku}${paikka}` : paikka,
       kuva: rajattuKuva(kuva, TOINEN_KUVA[id] ? undefined : KUVA_RAJAUS[id], 440, '330px'),
       kuvanPaalla: <PhotoCredit src={kuva} />,
-      nappi: <AffiliateCTA partner="activities" sid={`shop_today_t${id}`} destination={`-t${id}`} query={{ date_from: pv, date_to: pv }} className="vk-nappi" aria-label={t.varaaNimi.replace('{nimi}', r.nimi)}>{hinta ? t.varaa : t.katsoHinta}</AffiliateCTA>,
+      nappi: <AffiliateCTA partner="activities" sid={`shop_today_t${id}`} destination={`-t${id}`} query={{ date_from: pv, date_to: pv }} className="vk-nappi" aria-label={t.varaaNimi.replace('{nimi}', nimi)}>{hinta ? t.varaa : t.katsoHinta}</AffiliateCTA>,
       myyja: <Myyja t={t} />,
     };
   };

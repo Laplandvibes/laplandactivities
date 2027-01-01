@@ -11,7 +11,7 @@ import Varauskortti, { type VarauskortinTieto } from '../../shared/varauskortti/
 import AffiliateCTA from '../AffiliateCTA';
 import PhotoCredit from '../PhotoCredit';
 import { sido } from '../osat/apu';
-import { kestoTeksti, kestotTeksti, paikkaTeksti } from './apu';
+import { kestoTeksti, kestotTeksti, paikkaTeksti, retkenNimi } from './apu';
 import Myyja from './Myyja';
 
 /**
@@ -31,11 +31,12 @@ export default function KauppaKortti({ retki, t, sid, kohde }: {
   const euro = (n: number) => euroa(n, locale);
   const hinta = alinHinta(retki);
   const kuva = KAUPPA_KUVAT[retki.id];
-  const paikka = paikkaTeksti(retki, t.paikka, kohde);
+  const paikka = paikkaTeksti(retki, t, kohde);
+  const nimi = retkenNimi(retki, t);
   const nimet = retki.kestot && kestotTeksti(retki.kestot.map((k) => k.min), locale);
   const kestot = retki.kestot?.map((k, i) => ({ id: k.id, kesto: nimet![i], hinta: retkenHinta(k.id) }));
   const paa = kestot?.find((k) => hinta && k.hinta?.euroa === hinta.euroa) ?? kestot?.[0];
-  const varaa = (kesto?: string) => t.varaaNimi.replace('{nimi}', kesto ? `${retki.nimi}, ${kesto}` : retki.nimi);
+  const varaa = (kesto?: string) => t.varaaNimi.replace('{nimi}', kesto ? `${nimi}, ${kesto}` : nimi);
   const tiedot: VarauskortinTieto[] = [];
   if (!kestot && retki.kesto) tiedot.push({ ikoni: 'kello', arvo: kestoTeksti(retki.kesto, locale) });
   const lisatieto = RETKI_LISATIETO[retki.id];
@@ -47,8 +48,8 @@ export default function KauppaKortti({ retki, t, sid, kohde }: {
       data-kauppa={retki.id}
       kuva={rajattuKuva(kuva, KUVA_RAJAUS[retki.id], 330)}
       kuvanPaalla={<PhotoCredit src={kuva} />}
-      nimi={tavuta(sido(retki.nimi), lang)}
-      kuka={[retki.kuka, paikka].filter(Boolean).join(', ') || undefined}
+      nimi={tavuta(sido(nimi), lang)}
+      kuka={[retki.kuka, paikka].filter(Boolean).join(t.pilkku) || undefined}
       tiedot={tiedot}
       lisa={kestot && (
         <div className="kp-mitat" role="group" aria-label={t.valitseKesto}>

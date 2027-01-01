@@ -28,7 +28,7 @@ import AffiliateCTA from './AffiliateCTA';
 import BookingCTA from './BookingCTA';
 import PhotoCredit from './PhotoCredit';
 import SplitHero from './SplitHero';
-import { maaraTeksti } from './kauppa/apu';
+import { maaraTeksti, tulosOtsikko } from './kauppa/apu';
 import Nahtavaa from './kauppa/Nahtavaa';
 import RetkiLista from './kauppa/RetkiLista';
 import { sidoLuvut } from './osat/apu';
@@ -73,7 +73,7 @@ export default function KohdeKauppa({ slug }: { slug: string }) {
   const nahtavaa = (NAHTAVAA[slug] ?? []).map((x) => x.id);
   const vinkit = c.tipsByDestination[slug] ?? [];
   const muut = muutKohteet(slug, destinations.map((d) => d.slug), [ylakuva]).map((s) => localizeDestination(getDestinationBySlug(s)!, lang));
-  const otsikko = `${maaraTeksti(laji ? t.lajinRetkia[laji] : t.retkia, osumat.length, locale)} ${sijat.missa}`;
+  const otsikko = tulosOtsikko(t, maaraTeksti(laji ? t.lajinRetkia[laji] : t.retkia, osumat.length, locale), sijat.missa);
 
   return (
     <>
@@ -98,7 +98,7 @@ export default function KohdeKauppa({ slug }: { slug: string }) {
         <p className="mt-2 flex items-center gap-2 text-base text-snow/90"><MapPin className="h-4 w-4 shrink-0 text-vibe-pink" aria-hidden="true" /> {kohde.access.split('(')[0].trim()}</p>
         <div className="kk-napit">
           <a href="#retket" className="lvy-nappi" data-umami-event={`hero_${slug}_lista`}>{lause(t.katsoPaikanRetket)} <ArrowDown aria-hidden="true" /></a>
-          <AffiliateCTA partner="hotels" sid={`hero_${slug}_hotels`} destination={hotelsQueryForDestination(slug)} className="lvy-nappi lvy-nappi--valko">{c.stayIn} {sijat.missa}</AffiliateCTA>
+          <AffiliateCTA partner="hotels" sid={`hero_${slug}_hotels`} destination={hotelsQueryForDestination(slug)} className="lvy-nappi lvy-nappi--valko">{lause(t.yovy)}</AffiliateCTA>
         </div>
       </SplitHero>
 

@@ -17,7 +17,8 @@ export default function Nahtavaa({ idt, t }: { idt: readonly string[]; t: Kauppa
   const paikat = idt.flatMap((id) => {
     const a = getActivityById(id);
     const oma = KAIKKI.find((x) => x.id === id);
-    const osoite = oma?.osoite ?? OFFICIAL_SITE[id];
+    // Suomeksi paikan suomenkielinen sivu, muilla kielillä englanninkielinen, jos sellainen on.
+    const osoite = (lang === 'fi' ? oma?.osoite : oma?.en ?? OFFICIAL_SITE[id]) ?? oma?.osoite ?? OFFICIAL_SITE[id];
     return a && osoite ? [{ id, osoite, kuva: oma?.kuva ?? imageForActivity(a), a: localizeActivity(a, lang) }] : [];
   });
   if (paikat.length === 0) return null;

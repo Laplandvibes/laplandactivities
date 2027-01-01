@@ -6,6 +6,7 @@ import { trackEvent } from '../lib/analytics';
 import { LAJIKUVAT } from '../data/kauppaKuvat';
 import { durationText, euroText } from '../lib/externalBooking';
 import { tripHref, type OwnTrip } from '../lib/ownTrips';
+import { kauppaCopy } from '../locales/kauppa';
 import { RETKET } from '../locales/retket';
 import { VARAA } from '../locales/varaa';
 import Varauskortti, { type VarauskortinHinta, type VarauskortinTieto } from '../shared/varauskortti/Varauskortti';
@@ -36,7 +37,7 @@ export function OwnTripCard({ trip, placement, showPlace = true, heading = 'h3' 
   const month = (m: number) => new Intl.DateTimeFormat(locale, { month: 'short' }).format(new Date(2026, m - 1, 15));
   const facts: VarauskortinTieto[] = [];
   if (trip.durationMinutes !== null) facts.push({ ikoni: 'kello', nimi: v.factDuration, arvo: durationText(trip.durationMinutes, locale) });
-  if (trip.minAge !== null) facts.push({ ikoni: 'ika', arvo: `${v.factAge} ${v.ageYears.replace('{n}', String(trip.minAge))}` });
+  if (trip.minAge !== null) facts.push({ ikoni: 'ika', arvo: kauppaCopy(lang)!.ikaraja.replace('{n}', String(trip.minAge)) });
   else if (trip.seasonFrom !== null && trip.seasonTo !== null) facts.push({ ikoni: 'kausi', nimi: t.when, arvo: `${month(trip.seasonFrom)}–${month(trip.seasonTo)}` });
   // The legal form is on the booking page with the business ID; the card says the name people know.
   const company = trip.company.replace(/ (Oy|Ab|Ltd|Tmi|Ky)$/, '');
