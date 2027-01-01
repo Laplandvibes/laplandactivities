@@ -10,7 +10,7 @@ const juuri = (p) => new URL(`../${p}`, import.meta.url).href;
 const polku = (p) => fileURLToPath(new URL(`../${p}`, import.meta.url));
 const { KAUPPA_LAJIT, KAUPPA_PAIKAT, KAUPPA_RETKET } = await import(juuri('src/data/kauppa.ts'));
 const { KAUPPA_SUOSIO } = await import(juuri('src/data/kauppaSuosio.ts'));
-const { KAUPPA_KUVAT } = await import(juuri('src/data/kauppaKuvat.ts'));
+const { KAUPPA_KUVAT, KUVA_RAJAUS } = await import(juuri('src/data/kauppaKuvat.ts'));
 const { TOINEN_KUVA } = await import(juuri('src/data/tanaanKuvat.ts'));
 const { TANAAN_RETKET } = await import(juuri('src/shared/tanaan/retket.ts'));
 const { GYG_AIKUINEN, GYG_KORTTI, GYG_TARKISTETTU, GYG_VAIHTELEE } = await import(juuri('src/shared/tanaan/gygHinnat.ts'));
@@ -59,7 +59,10 @@ test('jokaisella retkellä ja lajilla on oma kuva, joka on olemassa', async () =
   assert.deepEqual(kuvat.map((m) => m[1]).sort(), KAUPPA_RETKET.map((r) => r.id).sort());
   const tiedostot = [...s.matchAll(/'([^']+\.webp)'/g)].map((m) => m[1]);
   for (const t of tiedostot) assert.ok(existsSync(polku(`public${t}`)), `puuttuu: ${t}`);
-  assert.equal(new Set(tiedostot).size, tiedostot.length, 'sama kuva kahdessa paikassa');
+  // Jääkartingista on yksi luvallinen kuva, ja kumpikin kartingretki näyttää siitä eri kohdan (KUVA_RAJAUS).
+  const omat = tiedostot.filter((t) => t !== '/images/retket/jaakarting.webp');
+  assert.equal(new Set(omat).size, omat.length, 'sama kuva kahdessa paikassa');
+  assert.ok(tiedostot.length - omat.length === 2 && KUVA_RAJAUS['311913'].at !== KUVA_RAJAUS['495459'].at);
 });
 
 test('valinnat kulkevat osoitteessa edestakaisin, ja tuntematon arvo on sama kuin ei valintaa', () => {

@@ -18,7 +18,7 @@ const ENSIN = { etusivu: 8, lista: 12 } as const;
 const ETUSIVUN_OMAT = 6;
 const ETUSIVUN_RIVIT = 8;
 /** Puhelimella kortti on ruudun levyinen, joten niitä näkyy vähemmän (sääntö 53). */
-const PUHELIMELLA = 5;
+const PUHELIMELLA = 6;
 
 /** Tulokset: tulos sanoina, valintojen tyhjennys ja järjestys samalla rivillä korttien yläpuolella. Valinnat tehdään vain haussa. */
 export default function KauppaTulokset({ kauppa, t, sivu }: { kauppa: Kauppa; t: KauppaCopy; sivu: 'etusivu' | 'lista' }) {

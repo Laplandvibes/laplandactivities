@@ -1,88 +1,78 @@
-import { Link } from 'react-router-dom';
 import type { CategoryGuide } from '../data/guideI18n';
-import { HINTAKYSYMYS, LAJI_OPAS, LUETTU, type LajiKortti } from '../data/lajiOpas';
+import { LAJI_RYHMAT, lajinRetket, type LajiRyhma } from '../data/lajiKauppa';
 import { KAUPPA_RETKET } from '../data/kauppa';
-import { focalFor } from '../data/images';
-import { useHtmlLang, useLocalePath } from '../i18n/useLang';
-import { KUMPPANILINKKI } from '../i18n/kumppanilinkki';
-import { useLang } from '../i18n/useLang';
+import { useHtmlLang } from '../i18n/useLang';
+import { trackAffiliateClick } from '../lib/analytics';
+import { kaudella } from '../lib/kauppa';
+import { rajattuKuva } from '../lib/rajattuKuva';
 import { respImg } from '../lib/respImg';
-import { EI_VALINTOJA, kirjoitaValinnat, suodata, tuoteKortti } from '../lib/kauppa';
 import { retkenHinta } from '../lib/useKauppa';
 import { euroa } from '../shared/tanaan/muotoilut';
-import { kestoTeksti } from './kauppa/apu';
-import AffiliateCTA from './AffiliateCTA';
+import Varauskortti, { type VarauskortinHinta } from '../shared/varauskortti/Varauskortti';
+import { kestoTeksti, maaraTeksti } from './kauppa/apu';
 import PhotoCredit from './PhotoCredit';
 import VarusteMainos from './VarusteMainos';
 import { Kysymykset, OsionOtsikko } from './osat/osat';
 import { sidoLuvut } from './osat/apu';
-import { trackAffiliateClick } from '../lib/analytics';
 import './lajiopas.css';
 
-const OTSIKOT = { kesto: 'Kesto', hinta: 'Hinta alkaen', lapset: 'Lapset', vaaditaan: 'Vaaditaan', kausi: 'Kausi' };
-const KAUPAN_KORTIT = KAUPPA_RETKET.map((r) => tuoteKortti(r, null, 0));
+/** Ikärajat ja vaatimukset luettiin järjestäjien sivuilta (Shared/aktiviteettikauppa-20261225/lahteet-i). */
+const LUETTU = '2027-01-01';
 
-/** Pienin ja suurin kesto, halvin hinta ja pisin kausi kortin retkistä. */
-function tiedot(k: LajiKortti, locale: string) {
-  const r = KAUPPA_RETKET.filter((x) => k.ids.includes(x.id));
-  const min = Math.min(...r.flatMap((x) => x.kesto?.[0] ?? []));
-  const max = Math.max(...r.flatMap((x) => x.kesto?.[1] ?? []));
-  const hinnat = k.ids.flatMap((id) => retkenHinta(id)?.euroa ?? []);
+/** Ryhmän lyhin ja pisin kesto, halvin hinta ja kausi, jos se ei ole nyt käynnissä. Päivien mittaiset vaellukset eivät kerro lajin kestosta. */
+function tiedot(g: LajiRyhma, locale: string, kuu: number) {
+  const r = KAUPPA_RETKET.filter(g.mukana);
+  const kestot = r.flatMap((x) => x.kestot?.map((k) => k.min) ?? x.kesto ?? []).filter((m) => m < 1440);
+  const hinnat = r.flatMap((x) => (x.kestot?.map((k) => k.id) ?? [x.id]).flatMap((id) => retkenHinta(id)?.euroa ?? []));
   const kk = r.flatMap((x) => (x.kk ? [x.kk] : []));
   const nimi = (m: number) => new Intl.DateTimeFormat(locale, { month: 'long' }).format(new Date(2026, m - 1, 15));
-  // Kausi alkaa syksyllä, joten marraskuu on ennen joulukuuta ja huhtikuu maaliskuun jälkeen.
-  const alku = kk.length > 0 ? Math.min(...kk.map(([a]) => a)) : null;
-  const loppu = kk.length > 0 ? Math.max(...kk.map(([, b]) => b)) : null;
   return {
-    kesto: k.kesto ?? (Number.isFinite(min) ? kestoTeksti([min, max], locale) : null),
+    kesto: kestot.length > 0 ? kestoTeksti([Math.min(...kestot), Math.max(...kestot)], locale) : null,
     hinta: hinnat.length > 0 ? euroa(Math.min(...hinnat), locale) : null,
-    kausi: alku !== null && loppu !== null ? `${nimi(alku)}–${nimi(loppu)}` : null,
+    kausi: kk.length === r.length && !kk.some((k) => kaudella(k, kuu)) ? `Kausi ${nimi(Math.min(...kk.map(([a]) => a)))}–${nimi(Math.max(...kk.map(([, b]) => b)))}` : undefined,
   };
 }
 
 /**
- * Kategoriasivun apu valintaan: kortti lajia kohden, samat tiedot samassa järjestyksessä ja nappi kyseisiin retkiin. Sen alla
- * pakkauslista ja yksi varustemainos, ja lopuksi kysymykset, joilla sivulle tullaan hausta. Korvaa neljä tekstikappaletta
- * (Vesa 1.1.2027). Tällä hetkellä vain seikkailu suomeksi: muut kategoriat ja kielet vasta, kun Hero on kuitannut mallin.
+ * Kategoriasivun apu valintaan: kaupan kortti lajia kohden, hinta ja kesto isoina ja alla kenelle se sopii ja mitä vaaditaan (Hero
+ * 1.1.2027 viisirivisistä taulukoista: "Vesa on tänään hylännyt sellaiset kolme kertaa"). Nappi rajaa saman sivun listan. Sen alla mitä
+ * järjestäjältä saa ja mitä tuodaan itse, ja lopuksi kysymykset, joilla sivulle tullaan hausta.
  */
-export default function LajiOpas({ slug, guide, valitse, maara }: { slug: string; guide: CategoryGuide; /** Rajaa sivun listan yläosan valinnalla. */ valitse: (avain: string) => void; /** Montako korttia valinnan takana on. */ maara: (avain: string) => number }) {
-  const lang = useLang();
+export default function LajiOpas({ slug, guide, valitse, maara }: {
+  slug: string; guide: CategoryGuide;
+  /** Rajaa sivun listan ja vie siihen. */
+  valitse: (avain: string) => void;
+  /** Montako retkeä valinnan takana on. */
+  maara: (avain: string) => number;
+}) {
   const locale = useHtmlLang();
-  const to = useLocalePath();
-  const kortit = LAJI_OPAS[slug] ?? [];
-  const halvin = (HINTAKYSYMYS[slug] ?? []).flatMap((id) => retkenHinta(id)?.euroa ?? []);
+  const kuu = new Date().getMonth() + 1;
+  const halvin = lajinRetket(slug).filter((r) => r.lajit[0] === 'snowmobile').flatMap((r) => (r.kestot?.map((k) => k.id) ?? [r.id]).flatMap((id) => retkenHinta(id)?.euroa ?? []));
   return (
     <>
       <section className="ev-osio lo">
         <div className="ev-sisus">
           <OsionOtsikko otsikko={guide.coversTitle} johdanto={guide.covers} />
-          <ul className="lo-kortit">
-            {kortit.map((k) => {
-              const t = guide.kortit?.[k.avain];
+          <div className="lo-kortit">
+            {(LAJI_RYHMAT[slug] ?? []).map((g) => {
+              const t = guide.kortit?.[g.avain];
               if (!t) return null;
-              const { kesto, hinta, kausi } = tiedot(k, locale);
-              const rivit = ([['kesto', kesto], ['hinta', hinta], ['lapset', t.lapset], ['vaaditaan', t.vaaditaan], ['kausi', kausi]] as const).filter(([, v]) => v);
-              const valinnat = k.kohde.tyyppi === 'kauppa' ? { ...EI_VALINTOJA, ...k.kohde.valinnat } : null;
-              const n = valinnat ? suodata(KAUPAN_KORTIT, valinnat).length : k.kohde.tyyppi === 'sivu' ? maara(k.kohde.valinta) : 1;
-              const teksti = t.nappi.replace('{n}', String(n));
-              const sid = `cat_${slug}_valinta_${k.avain}`;
+              const { kesto, hinta, kausi } = tiedot(g, locale, kuu);
+              const hinnat: VarauskortinHinta[] = [...(hinta ? [{ ennen: 'alkaen', arvo: hinta, alla: 'aikuinen' }] : []), ...(kesto ? [{ arvo: kesto, alla: 'kesto' }] : [])];
               return (
-                <li key={k.avain}>
-                  <img src={k.kuva} {...respImg(k.kuva, 'card')} alt="" width={600} height={400} loading="lazy" decoding="async" style={{ objectPosition: focalFor(k.kuva) }} />
-                  <PhotoCredit src={k.kuva} />
-                  <div>
-                    <h3>{t.nimi}</h3>
-                    <p>{t.lause}</p>
-                    <dl>{rivit.map(([a, v]) => <div key={a}><dt>{OTSIKOT[a]}</dt><dd>{sidoLuvut(v!)}</dd></div>)}</dl>
-                    {k.kohde.tyyppi === 'kauppa' && valinnat ? <Link to={`${to('/tours')}/?${kirjoitaValinnat(valinnat)}`} className="lvy-nappi" data-umami-event={sid}>{teksti}</Link>
-                      : k.kohde.tyyppi === 'sivu' ? <button type="button" className="lvy-nappi" data-umami-event={sid} onClick={() => valitse((k.kohde as { valinta: string }).valinta)}>{teksti}</button>
-                      : k.kohde.tyyppi === 'varaus' ? <><small>{KUMPPANILINKKI[lang]}</small><AffiliateCTA partner="activities" sid={sid} destination={`-t${k.kohde.id}`} className="lvy-nappi">{teksti}</AffiliateCTA></> : null}
-                  </div>
-                </li>
+                <div key={g.avain} className="vk-solu">
+                  <Varauskortti
+                    className="lo-kortti" merkki={kausi} nimi={t.nimi} kuka={t.lause} hinnat={hinnat}
+                    kuva={rajattuKuva(g.kuva, g, 480)}
+                    kuvanPaalla={<PhotoCredit src={g.kuva} />}
+                    tiedot={[...(t.lapset ? [{ ikoni: 'ika' as const, arvo: t.lapset }] : []), ...(t.vaaditaan ? [{ ikoni: 'vaatimus' as const, arvo: t.vaaditaan }] : [])]}
+                    nappi={<button type="button" className="vk-nappi" data-umami-event={`cat_${slug}_valinta_${g.avain}`} onClick={() => valitse(g.avain)}>{t.nappi.replace('{x}', maaraTeksti(t.retkia, maara(g.avain), locale))}</button>}
+                  />
+                </div>
               );
             })}
-          </ul>
-          <p className="lo-lahde">{guide.whenToGo} Ikärajat ja vaatimukset on luettu järjestäjien sivuilta {new Intl.DateTimeFormat(locale).format(new Date(`${LUETTU}T12:00:00Z`))}. Yrityksillä on eroja, joten tarkista ne ennen varausta.</p>
+          </div>
+          <p className="lo-lahde">Ikärajat ja vaatimukset on luettu järjestäjien sivuilta {new Intl.DateTimeFormat(locale).format(new Date(`${LUETTU}T12:00:00Z`))}. Yrityksillä on eroja, joten tarkista ne ennen varausta.</p>
         </div>
       </section>
 
@@ -90,16 +80,12 @@ export default function LajiOpas({ slug, guide, valitse, maara }: { slug: string
         <div className="ev-sisus">
           <OsionOtsikko otsikko={guide.chooseTitle} johdanto={guide.choosing} />
           <div className="lo-varusteet">
-          <div className="lo-lista">
-            <img src="/images/retket/husky-ajaja-oranssi.webp" {...respImg('/images/retket/husky-ajaja-oranssi.webp', 'half')} alt="Kaksi ihmistä haalareissa koiravaljakon kyydissä" width={1280} height={853} loading="lazy" decoding="async" />
-            <PhotoCredit src="/images/retket/husky-ajaja-oranssi.webp" />
-            <div>
-              {([[guide.saatOtsikko, guide.saat], [guide.otatOtsikko, guide.otat]] as const).map(([h, l], i) => h && l && (
-                <div key={h} className={i === 0 ? 'lo-saat' : 'lo-otat'}><h3>{h}</h3><ul>{l.map((x) => <li key={x}>{x}</li>)}</ul></div>
-              ))}
+            <div className="lo-lista">
+              <img src="/images/retket/husky-ajaja-oranssi.webp" {...respImg('/images/retket/husky-ajaja-oranssi.webp', 'half')} alt="Kaksi ihmistä haalareissa koiravaljakon kyydissä" width={1280} height={853} loading="lazy" decoding="async" />
+              <PhotoCredit src="/images/retket/husky-ajaja-oranssi.webp" />
+              <div><h3>{guide.saatOtsikko}</h3><ul>{guide.saat?.map((x) => <li key={x}>{x}</li>)}</ul></div>
             </div>
-          </div>
-          <VarusteMainos tiivis sid={`category_${slug}_gear`} onCtaClick={(k, s, url) => trackAffiliateClick(k, `ad_unit:${s}`, url)} />
+            <VarusteMainos tiivis otsikko={guide.otatOtsikko} lisaksi={guide.otat} sid={`category_${slug}_gear`} onCtaClick={(k, s, url) => trackAffiliateClick(k, `ad_unit:${s}`, url)} />
           </div>
         </div>
       </section>

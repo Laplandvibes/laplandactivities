@@ -1,11 +1,10 @@
-import { KAUPPA_KUVAT } from '../../data/kauppaKuvat';
-import { focalFor } from '../../data/images';
+import { KAUPPA_KUVAT, KUVA_RAJAUS } from '../../data/kauppaKuvat';
 import type { KauppaRetki } from '../../data/kauppa';
 import { useHtmlLang } from '../../i18n/useLang';
 import type { OwnTrip } from '../../lib/ownTrips';
 import { PORTAL_ORIGIN } from '../../lib/externalBooking';
 import { alinHinta } from '../../lib/useKauppa';
-import { respImg } from '../../lib/respImg';
+import { rajattuKuva } from '../../lib/rajattuKuva';
 import type { KauppaCopy } from '../../locales/kauppa';
 import { euroa } from '../../shared/tanaan/muotoilut';
 import AffiliateCTA from '../AffiliateCTA';
@@ -34,7 +33,7 @@ function Rivi({ retki, t, sid, paikka, luokka }: { retki: KauppaRetki; t: Kauppa
   const halvin = retki.kestot?.[0].id ?? retki.id;
   return (
     <li data-kauppa={retki.id} className={luokka}>
-      <div className="mr-kuva"><img src={kuva} {...respImg(kuva, 'card')} sizes="90px" alt="" width={120} height={80} loading="lazy" decoding="async" style={{ objectPosition: focalFor(kuva) }} /><PhotoCredit src={kuva} /></div>
+      <div className="mr-kuva"><img {...rajattuKuva(kuva, KUVA_RAJAUS[retki.id], 90, '90px')} alt="" width={120} height={80} loading="lazy" decoding="async" /><PhotoCredit src={kuva} /></div>
       <div className="mr-nimi"><b>{sido(retki.nimi)}</b><span>{[missa, retki.kuka].filter(Boolean).join(', ')}{kesto && <>, <em>{kesto}</em></>}</span></div>
       {hinta && <i>{hinta.alkaen && `${t.alkaen} `}{euroa(hinta.euroa, locale)}</i>}
       <AffiliateCTA partner="activities" sid={`${sid}_t${halvin}`} destination={`-t${halvin}`} aria-label={`${t.katso}, ${retki.nimi}`}>{t.katso}</AffiliateCTA>

@@ -51,6 +51,7 @@ const RELATED_SITES: { host: string; url: string; kuva: string; /** Kun sivulla 
   { host: 'laplandnature', url: 'https://laplandnature.com', kuva: '/images/activities/northern-lights/aurora-enontekio-hetta.webp' },
   { host: 'laplandstays', url: 'https://laplandstays.com', kuva: '/images/hotels/winter-cabin.webp' },
 ];
+const KAUPAN_MUUT = ['laplandskiresorts', 'laplandnature', 'laplandstays'];
 /** Oppaan avaava nappi: sama teksti kuin hubin etusivulla (laplandvibes locales home.json browseLabel). */
 const AVAA_OPAS: Record<Lang, string> = {
   en: 'Explore the guide', fi: 'Avaa opas', de: 'Zum Guide', ja: 'ガイドを見る', es: 'Ver la guía', 'pt-BR': 'Ver o guia',
@@ -121,7 +122,7 @@ type Osa = 'kategoriat' | 'omat' | 'gyg' | 'varusteet' | 'varaus' | 'poiminnat' 
  */
 const JARJESTYS: readonly Osa[] = ['kategoriat', 'gyg', 'varusteet', 'varaus', 'poiminnat', 'kaudet', 'kohteet', 'kumppani', 'appi', 'muut', 'faq'];
 /** Kun kielellä on retkikauppa, se on sivun alku: haku ja retket ensin, oppaat ja kohteet niiden alla, eikä retkiä listata toiseen kertaan. */
-const JARJESTYS_KAUPPA: readonly Osa[] = ['kategoriat', 'kohteet', 'varaus', 'varusteet', 'kaudet', 'kumppani', 'appi', 'muut', 'faq'];
+const JARJESTYS_KAUPPA: readonly Osa[] = ['kategoriat', 'kohteet', 'varaus', 'varusteet', 'kumppani', 'appi', 'muut', 'faq'];
 const JARJESTYS_OMAT: readonly Osa[] = ['omat', 'kategoriat', 'varaus', 'varusteet', 'kaudet', 'kohteet', 'kumppani', 'appi', 'poiminnat', 'gyg', 'muut', 'faq'];
 
 export default function Home() {
@@ -273,8 +274,7 @@ export default function Home() {
       </section>
     ),
     kaudet: (
-      // Retkikaupassa kuukausi valitaan hausta, joten puhelimella kausiosio ei ole tarpeen ja sivu pysyy lyhyempänä.
-      <section id="seasons" className={kauppa ? 'ev-osio max-sm:hidden' : 'ev-osio'}>
+      <section id="seasons" className="ev-osio">
         <div className="ev-sisus">
           <OsionOtsikko otsikko={c.seasonsH2} johdanto={c.seasonsLead} />
 
@@ -371,17 +371,19 @@ export default function Home() {
       <section id="related-sites" className="ev-osio">
         <div className="ev-sisus">
           <OsionOtsikko otsikko={rs.h2} />
-          <ul className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-5">
+          <ul className={kauppa ? 'grid gap-3 sm:grid-cols-3 sm:gap-4' : 'grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-5'}>
             {rs.links.map((link, i) => {
               const site = RELATED_SITES[i];
+              // Kaupan sivulla husky- ja kelkkaretket ovat jo listassa, joten tilalla ovat vain ne oppaat, joita kaupassa ei ole (Hero 1.1.2027).
+              if (kauppa && !KAUPAN_MUUT.includes(site.host)) return null;
               return (
-                <li key={site.host} className="max-lg:last:col-span-2">
+                <li key={site.host} className={kauppa ? '' : 'max-lg:last:col-span-2'}>
                   <a
                     href={`${site.url}${to('/').replace(/\/?$/, '/')}`}
                     target="_blank"
                     rel="noopener"
                     onClick={() => trackEvent('hub_click', { destination: site.host, placement: 'home_related_sites' })}
-                    className={`${LAATTA} flex-col ${i === rs.links.length - 1 ? 'max-lg:[&>div:first-child]:aspect-[5/2]' : ''}`}
+                    className={`${LAATTA} flex-col ${i === rs.links.length - 1 && !kauppa ? 'max-lg:[&>div:first-child]:aspect-[5/2]' : ''}`}
                   >
                     <Kuvalaatta kuva={(kauppa && site.kaupanKuva) || site.kuva} alt="" nimi={isolla(link.anchor)}>
                       <span className="mt-auto pt-3"><span className="lvy-nappi lvy-nappi--sini w-full !min-h-[46px] !px-3 !py-2">{AVAA_OPAS[lang]}</span></span>

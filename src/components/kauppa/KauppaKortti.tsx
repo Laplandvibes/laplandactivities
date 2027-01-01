@@ -1,10 +1,9 @@
 import type { KauppaRetki } from '../../data/kauppa';
-import { KAUPPA_KUVAT } from '../../data/kauppaKuvat';
+import { KAUPPA_KUVAT, KUVA_RAJAUS } from '../../data/kauppaKuvat';
 import { LISATIETO_IKONI, RETKI_LISATIETO } from '../../data/retkiTiedot';
-import { focalFor } from '../../data/images';
 import { useHtmlLang, useLang } from '../../i18n/useLang';
 import { alinHinta, retkenHinta } from '../../lib/useKauppa';
-import { respImg } from '../../lib/respImg';
+import { rajattuKuva } from '../../lib/rajattuKuva';
 import { tavuta } from '../../lib/tavut';
 import type { KauppaCopy } from '../../locales/kauppa';
 import { euroa } from '../../shared/tanaan/muotoilut';
@@ -44,7 +43,7 @@ export default function KauppaKortti({ retki, t, sid }: {
   return (
     <Varauskortti
       data-kauppa={retki.id}
-      kuva={{ src: kuva, ...respImg(kuva, 'card'), sizes: '(min-width: 900px) 330px, 100vw', style: { objectPosition: focalFor(kuva) } }}
+      kuva={rajattuKuva(kuva, KUVA_RAJAUS[retki.id], 330)}
       kuvanPaalla={<PhotoCredit src={kuva} />}
       nimi={tavuta(sido(retki.nimi), lang)}
       kuka={retki.kuka ? `${retki.kuka}, ${paikka}` : paikka}

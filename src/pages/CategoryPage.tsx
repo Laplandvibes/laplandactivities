@@ -11,7 +11,8 @@ import { getCategoryBySlug, categories } from '../data/categories';
 import { getActivitiesByCategory } from '../data/activities';
 import ActivityCard from '../components/ActivityCard';
 import SelaaRetkia from '../components/SelaaRetkia';
-import LajiOpas from '../components/LajiOpas';
+import LajiKauppa from '../components/LajiKauppa';
+import { LAJI_RYHMAT } from '../data/lajiKauppa';
 import { kauppaCopy } from '../locales/kauppa';
 import AdUnit from '../shared/ads/AdUnit';
 import TuiskuMainos from '../components/HahmoMainos';
@@ -51,6 +52,13 @@ const GEAR_BY_CATEGORY: Record<string, GearLabel> = {
 };
 
 export default function CategoryPage() {
+  const { slug } = useParams<{ slug: string }>();
+  const lang = useLang();
+  // Kaupan kielellä kategorian lista on kaupan varattavista retkistä, kun ryhmät on tehty (data/lajiKauppa.ts).
+  return slug && LAJI_RYHMAT[slug] && kauppaCopy(lang) ? <LajiKauppa key={slug} slug={slug} /> : <YleinenKategoria />;
+}
+
+function YleinenKategoria() {
   const { slug } = useParams<{ slug: string }>();
   const lang = useLang();
   const to = useLocalePath();
@@ -288,8 +296,7 @@ export default function CategoryPage() {
           harvests the same record via routes.json, so crawler and reader get the
           same text in the same language. Before this the page carried only a
           20-word category description and read as thin in all 12 locales. */}
-      {guide?.kortit && slug && <LajiOpas slug={slug} guide={guide} valitse={(key) => choose(key, true)} maara={(key) => choices.find((x) => x.key === key)?.n ?? 0} />}
-      {guide && !guide.kortit && (
+      {guide && (
         <section className="py-12 sm:py-16 px-4 sm:px-6 xl:px-8 bg-deep-night border-b border-white/5">
           <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-6">
             <div className="lv-surface rounded-3xl p-6 sm:p-8">
@@ -353,7 +360,7 @@ export default function CategoryPage() {
           pyöriä ja Jopoja, mutta mainos lupasi sähkömaastopyöriä ja fatbikeja, ja
           Vesa: "aivan helvetin ruma ja yrityksen logot ja mitkään ei näy". Bear Kuusamo
           (maksettu paikka) pysyy animals-sivulla, nyt ruudukon JÄLKEEN. */}
-      {topicRail && !guide?.kortit && (
+      {topicRail && (
         <section className="pt-10 sm:pt-14 px-4 sm:px-6 xl:px-8 bg-deep-night">
           <div className="max-w-7xl mx-auto">
             <ProductRail

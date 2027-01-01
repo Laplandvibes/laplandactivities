@@ -93,22 +93,22 @@ const guides: Guides = {
   categories: {
     adventure: {
       coversTitle: 'Mikä seikkailu sopii sinulle?',
-      covers: 'Vertaa kestoa, hintaa ja vaatimuksia, ja valitse omasi.',
+      covers: 'Vertaa hintaa, kestoa ja vaatimuksia, ja valitse omasi.',
       kortit: {
-        kelkka: { nimi: 'Moottorikelkkasafari', lause: 'Ajat itse oppaan perässä metsään tai tunturiin.', lapset: '4–12-vuotiaat istuvat oppaan reessä', vaaditaan: 'Ajaja on täyttänyt 18 vuotta, ja hänellä on B-ajokortti', nappi: 'Katso {n} kelkkaretkeä' },
-        karting: { nimi: 'Jääkarting', lause: 'Jääkartingissa ajat nastarenkailla jäisellä radalla.', lapset: 'Ajaja on Levillä yli 145 cm ja Rovaniemellä yli 150 cm pitkä', vaaditaan: 'Ajokorttia ei tarvita', nappi: 'Katso {n} jääkartingretkeä' },
-        pilkki: { nimi: 'Pilkkiminen', lause: 'Opas kairaa avannon ja keittää kahvit nuotiolla.', lapset: 'Rovaniemellä vähintään 4-vuotiaat', vaaditaan: 'Kalastuslupaa ei tarvita', nappi: 'Katso {n} kalastusretkeä' },
-        murtaja: { nimi: 'Jäänmurtaja', lause: 'Jäänmurtaja rikkoo Perämeren jäätä, ja pääset kellumaan avantoon.', lapset: 'Kellumaan pääsee, kun pituutta on vähintään 140 cm', vaaditaan: 'Laivalla pitää päästä liikkumaan itse', nappi: 'Katso {n} jäänmurtajaretkeä' },
-        putous: { nimi: 'Korouoman jääputoukset', lause: 'Korouomassa kävelet rotkoon, jonka seinillä putoukset ovat jäässä.', lapset: 'Vähintään 8-vuotiaat', vaaditaan: 'Kävelyä noin 5 kilometriä', nappi: 'Katso Posion talviretket' },
-        lumihotelli: { nimi: 'Yö lumihotellissa', lause: 'Lumihotellissa nukut makuupussissa huoneessa, joka on tehty lumesta.', lapset: 'Ei suositella alle 5-vuotiaille', vaaditaan: 'Huoneessa on 0–5 astetta pakkasta', nappi: 'Katso vapaat yöt' },
+        kelkka: { nimi: 'Moottorikelkka', lause: 'Ajat itse oppaan perässä metsään tai tunturiin.', lapset: 'Lapset 4–12 v oppaan reessä', vaaditaan: 'Ajaja 18 v, B-ajokortti', nappi: 'Katso {x}', retkia: { yksi: '{n} kelkkaretki', monta: '{n} kelkkaretkeä' } },
+        pilkki: { nimi: 'Pilkkiminen', lause: 'Opas kairaa avannon ja keittää kahvit nuotiolla.', lapset: 'Rovaniemellä 4 v alkaen', vaaditaan: 'Kalastuslupaa ei tarvita', nappi: 'Katso {x}', retkia: { yksi: '{n} pilkkiretki', monta: '{n} pilkkiretkeä' } },
+        murtaja: { nimi: 'Jäänmurtaja ja kellunta', lause: 'Pelastuspuvussa kellut jäiden keskellä kuivana.', lapset: 'Rovaniemellä 14 v alkaen', vaaditaan: 'Risteilyllä kelluja yli 140 cm', nappi: 'Katso {x}', retkia: { yksi: '{n} retki jäiden keskelle', monta: '{n} retkeä jäiden keskelle' } },
+        putous: { nimi: 'Korouoman jääputoukset', lause: 'Kävelet rotkoon, jonka seinillä putoukset ovat jäässä.', lapset: '8 v alkaen', vaaditaan: 'Kävelyä noin 5 km', nappi: 'Katso {x}', retkia: { yksi: '{n} retki jääputouksille', monta: '{n} retkeä jääputouksille' } },
+        karting: { nimi: 'Jääkarting', lause: 'Ajat nastarenkailla jäisellä radalla.', lapset: 'Ajajan pituus yli 145 cm', vaaditaan: 'Ajokorttia ei tarvita', nappi: 'Katso {x}', retkia: { yksi: '{n} jääkarting', monta: '{n} jääkartingretkeä' } },
       },
-      whenToGo: 'Useimmat retket ovat marraskuusta huhtikuuhun, kun lunta ja jäätä on tarpeeksi. Koskea lasketaan kesällä Kitkajoella.',
-      chooseTitle: 'Pakkaa nämä mukaan',
+      whenToGo: '',
+      chooseTitle: 'Mitä retkelle puetaan?',
       choosing: 'Haalarin saat järjestäjältä, mutta lämpö riippuu siitä, mitä puet sen alle.',
       saatOtsikko: 'Saat järjestäjältä',
       saat: ['Lämpöhaalari', 'Talvikengät', 'Kypärä kelkkaretkelle', 'Usein käsineet ja villasukat'],
       otatOtsikko: 'Ota itse mukaan',
-      otat: ['Merinokerrasto', 'Fleece tai villapaita', 'Ohut pipo, joka mahtuu kypärän alle', 'Ajokortti, jos ajat kelkkaa', 'Puhelin sisätaskuun, sillä akku tyhjenee pakkasessa'],
+      // Merinokerrasto, sukat ja lapaset ovat saman laatikon tuotteina, joten ne eivät ole luettelossa.
+      otat: ['Fleece tai villapaita', 'Ohut pipo, joka mahtuu kypärän alle', 'Ajokortti, jos ajat kelkkaa', 'Puhelin sisätaskuun, sillä akku tyhjenee pakkasessa'],
       // Ota mukaan -tiedot ovat otat-listassa, joten kappaletta ei ole.
       bring: '',
       kysymykset: {

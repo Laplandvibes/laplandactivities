@@ -40,15 +40,15 @@ const VAATTEET: readonly Vaate[] = [
  * lahteet-d/LUE.md): kaikki antavat haalarin, kelkkaretkille kypärän, ja kaikilla oma kerrasto puetaan alle. Villasukissa ja
  * käsineissä on eroja. Ohjelma on Suomen kaupan, joten mainos näkyy vain suomeksi ja talviretkien yhteydessä (pages/Home.tsx).
  */
-export default function VarusteMainos({ sid, onCtaClick, tiivis = false }: { sid: string; /** Kapeassa palstassa vaatteet ovat riveinä myös tietokoneella. */ tiivis?: boolean; onCtaClick?: (kumppani: string, sid: string, href: string) => void }) {
+export default function VarusteMainos({ sid, onCtaClick, tiivis = false, otsikko, lisaksi }: { sid: string; /** Sivun oma otsikko, kun sivu kertoo itse, mitä haalarin alle puetaan. Silloin vastausta ei toisteta. */ otsikko?: string; /** Muut mukaan otettavat tavarat, joita ei myydä tässä. */ lisaksi?: readonly string[]; /** Kapeassa palstassa vaatteet ovat riveinä myös tietokoneella. */ tiivis?: boolean; onCtaClick?: (kumppani: string, sid: string, href: string) => void }) {
   const tuore = hintaTuore(LUETTU);
   const kaikki = `${sid}_all`;
   const kaikkiHref = linkki(kaikki, KERRASTOT);
   const klikki = (s: string, href: string) => () => onCtaClick?.('scandinavianoutdoor', s, href);
   return (
     <aside className={tiivis ? 'vm vm--tiivis' : 'vm'} aria-labelledby="vm-otsikko">
-      <h2 id="vm-otsikko">Mitä haalarin alle puetaan?</h2>
-      <p className="vm-vastaus">Haalarin saat retkeltä lainaksi, yleensä myös kengät. Nämä kolme tuot itse, jotta reessä istuessa ei tule kylmä. Kovalla pakkasella lisää väliin fleece tai villapaita.</p>
+      <h2 id="vm-otsikko">{otsikko ?? 'Mitä haalarin alle puetaan?'}</h2>
+      {!otsikko && <p className="vm-vastaus">Haalarin saat retkeltä lainaksi, yleensä myös kengät. Nämä kolme tuot itse, jotta reessä istuessa ei tule kylmä. Kovalla pakkasella lisää väliin fleece tai villapaita.</p>}
       <ol>
         {VAATTEET.map((v) => (
           <li key={v.nimi}>
@@ -67,7 +67,8 @@ export default function VarusteMainos({ sid, onCtaClick, tiivis = false }: { sid
           </li>
         ))}
       </ol>
-      {tuore && <p className="vm-summa">Merinosetti ja sukat maksavat yhteensä <b>{euroa(VAATTEET[0].linkit[0].hinta + VAATTEET[1].linkit[0].hinta)}</b></p>}
+      {lisaksi && <ul className="vm-lisaksi">{lisaksi.map((x) => <li key={x}>{x}</li>)}</ul>}
+      {tuore && !otsikko && <p className="vm-summa">Merinosetti ja sukat maksavat yhteensä <b>{euroa(VAATTEET[0].linkit[0].hinta + VAATTEET[1].linkit[0].hinta)}</b></p>}
       <a className="lvy-nappi vm-nappi" href={kaikkiHref} target="_blank" rel={REL} onClick={klikki(kaikki, kaikkiHref)}>Katso talven kerrastot</a>
       <Yhteistyossa kumppanit={['scandinavianoutdoor']} />
       <p className="vm-pieni">{tuore ? `Hinnat on luettu kaupan sivuilta ${lukupaiva(LUETTU, 'fi')}. ` : ''}{'Toimitus kestää Suomessa 2\u2060–\u20604\u00A0arkipäivää ja Pohjois-Suomeen noin viisi.'}</p>

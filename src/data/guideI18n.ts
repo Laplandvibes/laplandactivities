@@ -44,7 +44,7 @@ export interface CategoryGuide {
    * Valintakortit, pakkauslista ja kysymykset (components/LajiOpas.tsx). Kun nämä ovat, sivu näyttää ne eikä neljää tekstikappaletta
    * (Vesa 1.1.2027 kappaleista: "mikä funktio, mikä on tavoite tässä?"). Tekstit ovat täällä, jotta hakukone ja lukija saavat samat.
    */
-  kortit?: Record<string, { nimi: string; lause: string; lapset?: string; vaaditaan?: string; nappi: string }>;
+  kortit?: Record<string, { nimi: string; lause: string; lapset?: string; vaaditaan?: string; nappi: string; /** Listan otsikko ja napin {x}, kun laji on valittu. */ retkia: { yksi: string; monta: string } }>;
   kysymykset?: Record<string, { q: string; a: string }>;
   saat?: readonly string[];
   otat?: readonly string[];

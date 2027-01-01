@@ -34,10 +34,10 @@ export const KAUPPA_KUVAT: Record<string, string> = {
   '1107299': '/images/retket/kelkka-ja-hirsitalo.webp',
   '790865': '/images/activities/winter/snowmobile-saariselka.webp',
   '96006': '/images/heroes/slider-02-snowmobile-fells.webp',
-  '699161': '/images/retket/kelkka-rivi.webp',
+  '699161': '/images/retket/kelkat-jarvella.webp',
   '330931': '/images/retket/kelkka-ruka-metsa.webp',
   '54455': '/images/retket/kelkka-punainen.webp',
-  '527869': '/images/retket/kelkka-lumisade-inari.webp',
+  '527869': '/images/retket/kelkka-tykkypuut.webp',
   '404705': '/images/retket/kelkka-ja-reki.webp',
   '404689': '/images/retket/kelkka-jarvi-1.webp',
   '478499': '/images/retket/kelkka-jarvi-2.webp',
@@ -45,12 +45,12 @@ export const KAUPPA_KUVAT: Record<string, string> = {
   '997691': '/images/retket/kelkka-kylassa-illalla.webp',
   '1289642': '/images/retket/jarven-jaa-kevat.webp',
   '476219': '/images/retket/jaljet-jaalla.webp',
-  '1163689': '/images/retket/kelkkaura-metsassa.webp',
+  '1163689': '/images/retket/kelkkaryhma-metsassa.webp',
   '514130': '/images/retket/kelkka-ja-kota.webp',
   '516799': '/images/retket/kelkat-ja-tykkypuu.webp',
   '1139451': '/images/retket/kelkat-inarijarvi.webp',
   '788580': '/images/retket/tunturi-talvella.webp',
-  '606672': '/images/retket/iijarvi-tunturista.webp',
+  '606672': '/images/retket/kelkka-rivi.webp',
   '1385664': '/images/retket/erakamppa-talvella.webp',
   '1120706': '/images/retket/revontulet-pyorteet.webp',
   '672280': '/images/retket/revontulet-manty.webp',
@@ -73,11 +73,11 @@ export const KAUPPA_KUVAT: Record<string, string> = {
   '1167711': '/images/retket/retkeilijat-tykkymetsassa.webp',
   '521039': '/images/retket/riisitunturi-hiihtajat.webp',
   '97059': '/images/retket/hiihtaja-tunturin-laella.webp',
-  '195392': '/images/retket/pilkkija-jaalla.webp',
-  '468799': '/images/activities/fishing/ice-fishing-hole.webp',
-  '539112': '/images/activities/fishing/fishing-ice.webp',
-  '865688': '/images/retket/jaatynyt-jarvi.webp',
-  '1187391': '/images/retket/jarvi-lumisten-puiden-takana.webp',
+  '195392': '/images/retket/pilkkija-istuu.webp',
+  '468799': '/images/retket/pilkkija-jarvella.webp',
+  '539112': '/images/retket/pilkkijat-kala.webp',
+  '865688': '/images/retket/pilkkijat-keltaiset.webp',
+  '1187391': '/images/activities/fishing/ice-fishing-hole.webp',
   '896901': '/images/activities/fishing/fishing-ice-day.webp',
   '1158887': '/images/activities/fishing/fishing-kingcrab.webp',
   '1200620': '/images/retket/kuningasrapu-rannalla.webp',
@@ -100,8 +100,8 @@ export const KAUPPA_KUVAT: Record<string, string> = {
   '1391922': '/images/activities/culture/sami-heritage.webp',
   '1073428': '/images/activities/culture/amethyst.webp',
   '486232': '/images/retket/jaakellunta-kaksi.webp',
-  '311913': '/images/retket/jaarata-aurinko.webp',
-  '495459': '/images/retket/jaarata-aurattu.webp',
+  '311913': '/images/retket/jaakarting.webp',
+  '495459': '/images/retket/jaakarting.webp',
   '97086': '/images/retket/jaakellunta-joki.webp',
   '504004': '/images/retket/sampo-ilta-aurinko.webp',
   '727868': '/images/activities/winter/icebreaker-sampo.webp',
@@ -116,6 +116,17 @@ export const KAUPPA_KUVAT: Record<string, string> = {
   '388479': '/images/activities/summer/kayak-inari.webp',
   '1231030': '/images/retket/vesiputous-kesalla.webp',
   '1391700': '/images/retket/kanootit-jarvella.webp',
+};
+
+/**
+ * Rajaus, jolla laji ja ihminen näkyvät kortissa isona (Hero 1.1.2027). Kuvatiedosto on kokonainen, koska osa lisensseistä on CC BY-SA.
+ * Jääkartingista on vain yksi luvallinen kuva, joten kumpikin kartingretki näyttää siitä eri kohdan.
+ */
+export const KUVA_RAJAUS: Record<string, { at: string; zoom: number }> = {
+  '311913': { at: '42% 62%', zoom: 2.3 }, '495459': { at: '56% 62%', zoom: 3.4 },
+  '486232': { at: '0% 92%', zoom: 1.7 }, '97086': { at: '58% 86%', zoom: 2.1 }, '727384': { at: '78% 70%', zoom: 1.7 },
+  '830206': { at: '56% 60%', zoom: 1.8 }, '478499': { at: '78% 92%', zoom: 2.3 }, '404689': { at: '43% 62%', zoom: 2.3 },
+  '96006': { at: '60% 42%', zoom: 1.5 }, '865688': { at: '44% 60%', zoom: 2 },
 };
 
 /** Lajien kuvat haun alla. Eri kuvat kuin korteissa ja oppaiden laatoissa. */

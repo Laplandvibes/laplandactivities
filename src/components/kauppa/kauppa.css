@@ -58,6 +58,8 @@
 .kp-palkki { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 8px 14px; margin-top: 15px; }
 .kp-palkki > div:first-child { grid-column: 1 / -1; }
 .kp-palkki > .kp-jarjestys { grid-column: 2; }
+.kp-rajaimet { display: flex; flex-wrap: wrap; gap: 8px; }
+.kp-palkki:not(:has(> .kp-tyhjenna)) > .kp-rajaimet { grid-column: 1 / -1; }
 .kp-palkki:not(:has(> .kp-tyhjenna)) > .kp-jarjestys { grid-column: 1 / -1; justify-self: start; }
 .kp-palkki h2 { font-family: var(--font-body); font-size: 24px; font-weight: 780; line-height: 1.12; letter-spacing: -.03em; color: #0F172A; text-wrap: balance; }
 .kp-palkki p { margin-top: 3px; font-size: 16px; line-height: 1.4; color: #334155; }

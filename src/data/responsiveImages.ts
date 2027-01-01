@@ -8,7 +8,7 @@
 // esimerkiksi kumppanin hero on 1600 px. Väärä leveysluku srcset-rivillä saisi
 // selaimen valitsemaan liian pienen tiedoston ja kuva näyttäisi sumealta.
 //
-// Kuvia joilla kopiot: 240
+// Kuvia joilla kopiot: 248
 export const RESPONSIVE_WIDTHS: Record<string, { full: number; small: number[] }> = {
   "/images/activities/adventure/ice-climbing.webp": { full: 1600, small: [768, 1280] },
   "/images/activities/adventure/kevo-river-frost.webp": { full: 1920, small: [768, 1280] },
@@ -181,6 +181,7 @@ export const RESPONSIVE_WIDTHS: Record<string, { full: number; small: number[] }
   "/images/retket/husky-tarha-ja-reki.webp": { full: 1280, small: [768] },
   "/images/retket/husky-valjaissa-lumella.webp": { full: 1280, small: [768] },
   "/images/retket/husky-valjakko-tunturimetsassa.webp": { full: 1280, small: [768] },
+  "/images/retket/jaakarting.webp": { full: 2560, small: [768, 1280, 1920] },
   "/images/retket/jaakellunta-joki.webp": { full: 1280, small: [768] },
   "/images/retket/jaakellunta-kaksi.webp": { full: 1280, small: [768] },
   "/images/retket/jaakellunta-ryhma.webp": { full: 1280, small: [768] },
@@ -193,16 +194,20 @@ export const RESPONSIVE_WIDTHS: Record<string, { full: number; small: number[] }
   "/images/retket/kanootit-jarvella.webp": { full: 1280, small: [768] },
   "/images/retket/kelkat-inarijarvi.webp": { full: 1280, small: [768] },
   "/images/retket/kelkat-ja-tykkypuu.webp": { full: 1280, small: [768] },
+  "/images/retket/kelkat-jarvella.webp": { full: 1280, small: [768] },
   "/images/retket/kelkka-ja-hirsitalo.webp": { full: 1280, small: [768] },
   "/images/retket/kelkka-ja-kota.webp": { full: 1280, small: [768] },
   "/images/retket/kelkka-ja-reki.webp": { full: 1280, small: [768] },
   "/images/retket/kelkka-jarvi-1.webp": { full: 1280, small: [768] },
   "/images/retket/kelkka-jarvi-2.webp": { full: 1280, small: [768] },
+  "/images/retket/kelkka-kodalla.webp": { full: 1280, small: [768] },
   "/images/retket/kelkka-kylassa-illalla.webp": { full: 1280, small: [768] },
   "/images/retket/kelkka-lumisade-inari.webp": { full: 1280, small: [768] },
   "/images/retket/kelkka-punainen.webp": { full: 1280, small: [768] },
   "/images/retket/kelkka-rivi.webp": { full: 1280, small: [768] },
   "/images/retket/kelkka-ruka-metsa.webp": { full: 1280, small: [768] },
+  "/images/retket/kelkka-tykkypuut.webp": { full: 1280, small: [768] },
+  "/images/retket/kelkkaryhma-metsassa.webp": { full: 1280, small: [768] },
   "/images/retket/kelkkaura-metsassa.webp": { full: 1280, small: [768] },
   "/images/retket/korouoma-portaat.webp": { full: 1280, small: [768] },
   "/images/retket/korouoma-retkeilija.webp": { full: 1280, small: [768] },
@@ -217,7 +222,11 @@ export const RESPONSIVE_WIDTHS: Record<string, { full: number; small: number[] }
   "/images/retket/lumiukot-rovaniemi.webp": { full: 1280, small: [768] },
   "/images/retket/makkarat-nuotiolla.webp": { full: 1280, small: [768] },
   "/images/retket/nuotio-lumessa.webp": { full: 1280, small: [768] },
+  "/images/retket/pilkkija-istuu.webp": { full: 1280, small: [768] },
   "/images/retket/pilkkija-jaalla.webp": { full: 1280, small: [768] },
+  "/images/retket/pilkkija-jarvella.webp": { full: 1280, small: [768] },
+  "/images/retket/pilkkijat-kala.webp": { full: 1280, small: [768] },
+  "/images/retket/pilkkijat-keltaiset.webp": { full: 1280, small: [768] },
   "/images/retket/pilkkijat.webp": { full: 1280, small: [768] },
   "/images/retket/poro-aitauksessa.webp": { full: 1280, small: [768] },
   "/images/retket/poro-lumella.webp": { full: 1280, small: [768] },

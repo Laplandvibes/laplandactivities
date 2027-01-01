@@ -1,11 +1,10 @@
 import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { KAUPPA_RETKET } from '../../data/kauppa';
-import { KAUPPA_KUVAT } from '../../data/kauppaKuvat';
+import { KAUPPA_KUVAT, KUVA_RAJAUS } from '../../data/kauppaKuvat';
 import { TOINEN_KUVA } from '../../data/tanaanKuvat';
-import { focalFor } from '../../data/images';
 import { useHtmlLang, useLang, useLocalePath } from '../../i18n/useLang';
-import { respImg } from '../../lib/respImg';
+import { rajattuKuva } from '../../lib/rajattuKuva';
 import { tavuta } from '../../lib/tavut';
 import type { KauppaCopy } from '../../locales/kauppa';
 import Tanaan, { type TanaanKortti } from '../../shared/tanaan/Tanaan';
@@ -43,7 +42,7 @@ export default function TanaanOsa({ t, haettu }: { t: KauppaCopy; haettu: Valinn
     const paikka = r.missa ?? t.paikka[r.paikat[0]];
     return {
       nimi: tavuta(sido(r.nimi), lang), kuka: r.kuka ? `${paikka}, ${r.kuka}` : paikka,
-      kuva: { src: kuva, ...respImg(kuva, 'card'), sizes: '(min-width: 1024px) 440px, (min-width: 768px) 33vw, 330px', alt: '', style: { objectPosition: focalFor(kuva) } },
+      kuva: rajattuKuva(kuva, TOINEN_KUVA[id] ? undefined : KUVA_RAJAUS[id], 440, '330px'),
       kuvanPaalla: <PhotoCredit src={kuva} />,
       nappi: <AffiliateCTA partner="activities" sid={`shop_today_t${id}`} destination={`-t${id}`} query={{ date_from: pv, date_to: pv }} className="vk-nappi" aria-label={t.varaaNimi.replace('{nimi}', r.nimi)}>{hinta ? t.valitsePaiva : t.katsoHinta}</AffiliateCTA>,
       myyja: <Myyja t={t} />,

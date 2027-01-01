@@ -10,7 +10,7 @@ const d: LangData = {
     },
     "adventure": {
       "name": "Seikkailu",
-      "description": "Moottorikelkkasafareita, jääkartingia, jääkiipeilyä, koskenlaskua ja selviytymiskursseja. Adrenaliinia arktisessa erämaassa."
+      "description": "Aja moottorikelkkaa tai jääkartingia, pilki järven jäällä, kellu jäiden keskellä tai kävele Korouoman jääputouksille."
     },
     "animals": {
       "name": "Eläinkokemukset",

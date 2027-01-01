@@ -1,6 +1,6 @@
 import { useState, type CSSProperties } from 'react';
 import { Helmet } from 'react-helmet-async';
-import { ArrowDown, ArrowLeft, ChevronDown, ExternalLink, MapPin } from 'lucide-react';
+import { ArrowDown, ArrowLeft, ExternalLink, MapPin } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { KAUPPA_LAJIT, KAUPPA_PAIKAT, KAUPPA_RETKET, type KauppaLaji } from '../data/kauppa';
 import { KAUPPA_SUOSIO } from '../data/kauppaSuosio';
@@ -14,7 +14,7 @@ import { NAHTAVAA, TALVEN_YLAKUVA } from '../data/kohdeNahtavaa';
 import { currentSeasonBucket } from '../i18n/seasonWords';
 import { useHtmlLang, useLang, useLocalePath } from '../i18n/useLang';
 import { trackEvent } from '../lib/analytics';
-import { EI_VALINTOJA, JARJESTYKSET, jarjesta, kaudella, omatKortit, suodata, tuoteKortti, type Jarjestys } from '../lib/kauppa';
+import { EI_VALINTOJA, omatKortit, suodata, tuoteKortti } from '../lib/kauppa';
 import { tripsOfDestination } from '../lib/ownTrips';
 import { destinationMetaDescription } from '../lib/pageMeta';
 import { destinationTitle } from '../lib/pageTitles';
@@ -25,24 +25,16 @@ import { COPY } from '../locales/copy';
 import { localizeActivity, localizeDestination } from '../locales/data';
 import { kauppaCopy } from '../locales/kauppa';
 import { gygAvailable } from '../shared/gyg/picks';
-import { GYG_TARKISTETTU } from '../shared/tanaan/gygHinnat';
-import Valitsin from '../shared/valitsin/Valitsin';
 import AffiliateCTA from './AffiliateCTA';
 import BookingCTA from './BookingCTA';
 import PhotoCredit from './PhotoCredit';
 import SplitHero from './SplitHero';
-import Yhteistyossa from './Yhteistyossa';
 import { maaraTeksti } from './kauppa/apu';
-import KauppaRuudukko from './kauppa/KauppaRuudukko';
-import { MuutRetket, OmatEnsin, TuoRetkesi } from './kauppa/MuutRetket';
+import RetkiLista from './kauppa/RetkiLista';
 import { sidoLuvut } from './osat/apu';
 import { OsionOtsikko } from './osat/osat';
 import './kauppa/kauppa.css';
 import './kohdekauppa.css';
-
-/** Ensin näkyy neljä riviä tietokoneella ja viisi korttia puhelimella. Nappi avaa loput samaan kohtaan. */
-const ENSIN = 8;
-const PUHELIMELLA = 5;
 
 /**
  * Kohdesivu kaupan korteilla (Hero 1.1.2027, Vesan palaute Rovaniemestä: "todella epälooginen hero alaosio"). Osiot ja tavoitteet:
@@ -66,8 +58,6 @@ export default function KohdeKauppa({ slug }: { slug: string }) {
   const lause = (s: string) => s.replace('{missa}', sijat.missa).replace('{kenen}', sijat.kenen);
 
   const [laji, setLaji] = useState<KauppaLaji | null>(null);
-  const [jarj, setJarj] = useState<Jarjestys>('best');
-  const [kaikki, setKaikki] = useState(false);
   const [nyt] = useState(() => Date.now());
 
   const kortit = [...omatKortit(tripsOfDestination(own, slug)), ...suodata(
@@ -75,13 +65,7 @@ export default function KohdeKauppa({ slug }: { slug: string }) {
     { ...EI_VALINTOJA, place: paikka },
   )];
   const osumat = suodata(kortit, { ...EI_VALINTOJA, kind: laji });
-  const kuu = new Date(nyt).getMonth() + 1;
-  const omat = jarjesta(osumat.filter((k) => k.oma), jarj, laji).map((k) => k.oma!);
-  const muutKortit = osumat.filter((k) => k.tuote);
-  const nytKaudella = jarjesta(muutKortit.filter((k) => kaudella(k.kk, kuu)), jarj, laji);
-  const muulloin = jarjesta(muutKortit.filter((k) => !kaudella(k.kk, kuu)), jarj, laji);
   const lajit = KAUPPA_LAJIT.map((l) => ({ l, n: kortit.filter((k) => k.lajit.includes(l)).length })).filter((x) => x.n > 0);
-  const nakyy = kaikki ? nytKaudella : nytKaudella.slice(0, ENSIN);
 
   const ylakuva = (currentSeasonBucket() === 'winter' && TALVEN_YLAKUVA[slug]) || imageForDestination(slug);
   const sivu = `https://laplandactivities.fi${to(`/destinations/${slug}`)}`.replace(/\/?$/, '/');
@@ -92,7 +76,6 @@ export default function KohdeKauppa({ slug }: { slug: string }) {
   });
   const vinkit = c.tipsByDestination[slug] ?? [];
   const muut = muutKohteet(slug, destinations.map((d) => d.slug), [ylakuva]).map((s) => localizeDestination(getDestinationBySlug(s)!, lang));
-  const luettu = new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'numeric' }).format(new Date(`${GYG_TARKISTETTU}T12:00:00Z`));
   const otsikko = `${maaraTeksti(laji ? t.lajinRetkia[laji] : t.retkia, osumat.length, locale)} ${sijat.missa}`;
 
   return (
@@ -124,43 +107,22 @@ export default function KohdeKauppa({ slug }: { slug: string }) {
 
       <section id="retket" className="kp kk-retket">
         <div className="ev-sisus">
-          <div className="kp-palkki">
-            <div aria-live="polite"><h2>{otsikko}</h2><p>{lause(t.kohde.johdanto)}</p></div>
-            {laji && <button type="button" className="kp-tyhjenna" onClick={() => setLaji(null)}>{t.tyhjenna}</button>}
-            <Valitsin
-              luokka="kp-jarjestys" piilonimi heti nimi={t.jarjestys} otsikko={t.jarjestys} sulje={t.sulje} palstat={1} arvo={jarj}
-              kohdat={JARJESTYKSET.map((x) => ({ arvo: x, nimi: t.jarj[x] }))} vaihda={(x) => { setJarj(x as Jarjestys); trackEvent('shop_sort', { sort: x, page: slug }); }}
-            />
-          </div>
-          <div className="kp-lajit" role="group" aria-label={t.lajit} style={{ '--n': lajit.length } as CSSProperties}>
-            {lajit.map(({ l, n }) => (
-              <button key={l} type="button" aria-pressed={laji === l} onClick={() => { setLaji(laji === l ? null : l); setKaikki(false); trackEvent('shop_kind', { kind: l, page: slug }); }}>
-                <img src={LAJIKUVAT[l]} {...respImg(LAJIKUVAT[l], 'card')} sizes="200px" alt="" width={200} height={133} loading="eager" style={{ objectPosition: focalFor(LAJIKUVAT[l]) }} />
-                <PhotoCredit src={LAJIKUVAT[l]} />
-                <span>{t.laji[l]}</span>{' '}
-                <small>{n}</small>
-              </button>
-            ))}
-          </div>
-
-          <p className="kp-pieni kp-peruste">{omat.length > 0 ? t.omatEnsin : t.muutJohdanto}</p>
-          {omat.length > 0 && <OmatEnsin trips={omat} t={t} sid={`dest_${slug}`} paikka={false} />}
-          {omat.length > 0 ? <MuutRetket retket={nakyy.map((k) => k.tuote!)} t={t} sid={`dest_${slug}`} paikka={false} puhelin={kaikki ? undefined : PUHELIMELLA} /> : nytKaudella.length > 0 && <KauppaRuudukko retket={nakyy.map((k) => k.tuote!)} t={t} sid={`dest_${slug}`} puhelin={kaikki || nytKaudella.length <= PUHELIMELLA ? undefined : PUHELIMELLA} />}
-          {!kaikki && nytKaudella.length > PUHELIMELLA && (
-            <p className={nytKaudella.length > ENSIN ? 'kp-lisaa' : 'kp-lisaa sm:hidden'}>
-              <button type="button" className="lvy-nappi lvy-nappi--sini" onClick={() => setKaikki(true)}>{t.kohde.naytaKaikki.replace('{n}', String(nytKaudella.length))} <ChevronDown aria-hidden="true" /></button>
-            </p>
-          )}
-          {muulloin.length > 0 && omat.length > 0 && <MuutRetket retket={muulloin.map((k) => k.tuote!)} t={t} sid={`dest_${slug}`} paikka={false} otsikko={kuu >= 5 && kuu <= 10 ? t.kohde.talvella : t.kohde.kesalla} />}
-          {muulloin.length > 0 && omat.length === 0 && (
-            <>
-              <h3 className="kp-muut">{kuu >= 5 && kuu <= 10 ? t.kohde.talvella : t.kohde.kesalla}</h3>
-              <KauppaRuudukko retket={muulloin.map((k) => k.tuote!)} t={t} sid={`dest_${slug}`} />
-            </>
-          )}
-          {omat.length === 0 && muutKortit.length > 0 && <Yhteistyossa kumppanit={['getyourguide']} />}
-          <p className="kp-pieni kp-alaviite">{t.alaviite.replace('{pvm}', luettu)}</p>
-          <TuoRetkesi t={t} />
+          <RetkiLista
+            t={t} sid={`dest_${slug}`} sivu={slug} paikka={false} otsikko={otsikko} johdanto={lause(t.kohde.johdanto)} kortit={osumat} laji={laji} rajaus={laji ?? ''}
+            tyhjenna={laji ? () => setLaji(null) : undefined}
+            ruudut={
+              <div className="kp-lajit" role="group" aria-label={t.lajit} style={{ '--n': lajit.length } as CSSProperties}>
+                {lajit.map(({ l, n }) => (
+                  <button key={l} type="button" aria-pressed={laji === l} onClick={() => { setLaji(laji === l ? null : l); trackEvent('shop_kind', { kind: l, page: slug }); }}>
+                    <img src={LAJIKUVAT[l]} {...respImg(LAJIKUVAT[l], 'card')} sizes="200px" alt="" width={200} height={133} loading="eager" style={{ objectPosition: focalFor(LAJIKUVAT[l]) }} />
+                    <PhotoCredit src={LAJIKUVAT[l]} />
+                    <span>{t.laji[l]}</span>{' '}
+                    <small>{n}</small>
+                  </button>
+                ))}
+              </div>
+            }
+          />
           <p className="kp-lisaa"><Link to={`${to('/tours')}/`} className="lvy-nappi lvy-nappi--sini" data-umami-event={`dest_${slug}_muut_retket`}>{t.muitaAktiviteetteja}</Link></p>
         </div>
       </section>

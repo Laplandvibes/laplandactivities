@@ -8,7 +8,7 @@ import './varauskortti.css';
  * Vain ulkoasu: kutsuja hakee tiedot, muotoilee ne lukijan kielelle ja antaa napin valmiina linkkinä (luokka vk-nappi), joten linkit,
  * rel-määreet ja seuranta pysyvät kutsujan omina. Puuttuvaa tietoa ei piirretä tyhjänä. Kortin kehyksellä on luokka vk-solu.
  */
-export type VarauskortinIkoni = 'kello' | 'ika' | 'kausi' | 'ohjaa' | 'ruoka' | 'juoma' | 'haku' | 'paikat';
+export type VarauskortinIkoni = 'kello' | 'ika' | 'kausi' | 'ohjaa' | 'ruoka' | 'juoma' | 'haku' | 'paikat' | 'vaatimus';
 export interface VarauskortinTieto { ikoni: VarauskortinIkoni; /** Ruudunlukijalle, kun arvo ei yksin riitä. */ nimi?: string; arvo: string }
 export interface VarauskortinHinta { /** "alkaen" */ ennen?: string; arvo: string; /** Kenen hinta: aikuinen, lapsi 4–11 v, / henkilö. */ alla?: ReactNode }
 
@@ -20,6 +20,7 @@ const IKONIT: Record<VarauskortinIkoni, ReactNode> = {
   ruoka: <path d="M6.5 3.5v6a2.5 2.5 0 0 0 5 0v-6M9 12v8.5M9 3.5V9M17.5 20.5v-7M17.5 13.5c-2 0-2.5-2-2.5-4.5s1-5.5 2.5-5.5z" />,
   juoma: <path d="M5 9h11v6a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4zM16 10.5h1.5a2.5 2.5 0 0 1 0 5H16M8.5 3v2.5M12.5 3v2.5" />,
   haku: <><path d="M4 16.5v-9a2 2 0 0 1 2-2h9l4.5 5v6H4z" /><circle cx="8" cy="17" r="2" /><circle cx="16" cy="17" r="2" /><path d="M4 10.5h15" /></>,
+  vaatimus: <><rect x="3.5" y="5.5" width="17" height="13" rx="2.5" /><circle cx="8.8" cy="11" r="2" /><path d="M5.8 15.8a3.2 3.2 0 0 1 6 0M14.5 10h3M14.5 13.5h3" /></>,
   paikat: <path d="M4 8.5a1.5 1.5 0 0 0 1.5-1.5h13A1.5 1.5 0 0 0 20 8.5v2a1.5 1.5 0 0 0 0 3v2a1.5 1.5 0 0 0-1.5 1.5h-13A1.5 1.5 0 0 0 4 15.5v-2a1.5 1.5 0 0 0 0-3zM14 7.5v9" />,
 };
 
