@@ -448,9 +448,9 @@ function YleinenKohdesivu() {
                 <div className="flex flex-1 flex-col p-3 sm:p-4">
                   <h3 className="font-body text-[17px] font-bold leading-snug text-[#0F172A] sm:text-lg">{d.name}</h3>
                   <p className="mt-0.5 text-[0.9375rem] leading-snug text-[#0F172A]">{d.tagline}</p>
-                  <div className="mt-auto flex items-center gap-1 pt-2 text-[0.875rem] font-semibold text-[#002F6C]">
+                  {!kauppaCopy(lang) && <div className="mt-auto flex items-center gap-1 pt-2 text-[0.875rem] font-semibold text-[#002F6C]">
                     <MapPin className="w-3 h-3" /> {getActivitiesByDestination(d.slug).length} {c.activitiesShort}
-                  </div>
+                  </div>}
                 </div>
               </Link>
             ))}

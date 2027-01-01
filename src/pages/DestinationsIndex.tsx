@@ -50,7 +50,7 @@ export default function DestinationsIndex() {
               <HakemistoKortti
                 key={dest.slug} koko="half" heti={i === 0}
                 to={to(`/destinations/${dest.slug}`)} kuva={imageForDestination(dest.slug)} nimi={dest.name} lause={dest.tagline} kuvaus={dest.description} paikka={dest.access}
-                maara={`${getActivitiesByDestination(dest.slug).length} ${c.activitiesLabel}`} cta={c.explore}
+                maara={kauppa ? undefined : `${getActivitiesByDestination(dest.slug).length} ${c.activitiesLabel}`} cta={c.explore}
               />
             ))}
           </div>
@@ -60,7 +60,7 @@ export default function DestinationsIndex() {
               <HakemistoKortti
                 key={dest.slug} koko="card" className={taysiRivi(i, l.length).luokkaSm}
                 to={to(`/destinations/${dest.slug}`)} kuva={imageForDestination(dest.slug)} nimi={dest.name} lause={dest.tagline} paikka={dest.access}
-                maara={`${getActivitiesByDestination(dest.slug).length} ${c.activitiesLabel}`} cta={c.explore}
+                maara={kauppa ? undefined : `${getActivitiesByDestination(dest.slug).length} ${c.activitiesLabel}`} cta={c.explore}
               />
             ))}
           </div>

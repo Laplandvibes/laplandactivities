@@ -13,7 +13,7 @@ import { sidoLuvut } from './osat/apu';
  */
 export default function HakemistoKortti({ to, kuva, koko, nimi, paikka, lause, kuvaus, maara, cta, taso: Otsikko = 'h2', vaaka = false, heti = false, className = '' }: {
   to: string; kuva: string; koko: 'hero' | 'half' | 'card'; nimi: string;
-  /** Miten perille pääsee. */ paikka?: string; lause?: string; kuvaus?: string; maara: string; /** Puuttuu etusivulta, jossa koko kortti on linkki ja nuoli riittää. */ cta?: string; taso?: 'h2' | 'h3';
+  /** Miten perille pääsee. */ paikka?: string; lause?: string; kuvaus?: string; /** Ei kaupan kielellä: sivun retket tulevat kaupasta, ja vanha aktiviteettien määrä olisi eri luku kuin sivulla (Hero 1.1.2027). */ maara?: string; /** Puuttuu etusivulta, jossa koko kortti on linkki ja nuoli riittää. */ cta?: string; taso?: 'h2' | 'h3';
   vaaka?: boolean;
   /** Sivun ensimmäinen kuva: ladataan heti. */ heti?: boolean; className?: string;
 }) {
@@ -30,7 +30,7 @@ export default function HakemistoKortti({ to, kuva, koko, nimi, paikka, lause, k
         {kuvaus && <p className="mt-2 text-base leading-normal text-[#0F172A] [text-wrap:pretty]">{kuvaus}</p>}
         {paikka && <p className="mt-2 flex items-start gap-1.5 text-base leading-snug text-[#334155]"><MapPin className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" /><span className="[text-wrap:balance]">{sidoLuvut(paikka)}</span></p>}
         <div className={`flex flex-wrap items-center justify-between gap-x-4 gap-y-1 pt-4 ${vaaka ? 'md:justify-start md:gap-x-6' : 'mt-auto'}`}>
-          <span className="text-[0.9375rem] text-[#334155]">{maara}</span>
+          {maara && <span className="text-[0.9375rem] text-[#334155]">{maara}</span>}
           <span className="inline-flex items-center gap-1.5 text-base font-bold text-[#002F6C]">{cta} <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" aria-hidden="true" /></span>
         </div>
       </div>

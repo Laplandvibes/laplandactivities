@@ -43,7 +43,7 @@ export default function CategoriesIndex() {
           <HakemistoKortti
             vaaka heti className="mb-6" koko="hero"
             to={to(`/categories/${hero.slug}`)} kuva={imageForCategory(hero.slug)} nimi={hero.name} kuvaus={hero.description}
-            maara={`${heroCount} ${c.activitiesLabel}`} cta={c.exploreAdventures}
+            maara={kauppa ? undefined : `${heroCount} ${c.activitiesLabel}`} cta={c.exploreAdventures}
           />
 
           <div className={`${TAYSI_RUUDUKKO_SM} gap-6`}>
@@ -51,7 +51,7 @@ export default function CategoriesIndex() {
               <HakemistoKortti
                 key={cat.slug} koko="card" className={taysiRivi(i, l.length).luokkaSm}
                 to={to(`/categories/${cat.slug}`)} kuva={imageForCategory(cat.slug)} nimi={cat.name} kuvaus={cat.description}
-                maara={`${getActivitiesByCategory(cat.slug).length} ${c.activitiesLabel}`} cta={c.explore}
+                maara={kauppa ? undefined : `${getActivitiesByCategory(cat.slug).length} ${c.activitiesLabel}`} cta={c.explore}
               />
             ))}
           </div>

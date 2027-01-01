@@ -209,7 +209,7 @@ export default function Home() {
                     <h3 className={`font-heading text-snow tracking-wide group-hover:text-vibe-pink transition-colors ${
                       isBig ? 'text-base leading-tight sm:text-2xl lg:text-4xl' : 'text-base leading-tight sm:text-2xl'
                     }`}>{tavuta(cat.name, lang)}</h3>
-                    <p className="max-sm:hidden text-snow/80 text-[0.875rem] mt-1">{count} {c.activitiesLabel}</p>
+                    {!kauppa && <p className="max-sm:hidden text-snow/80 text-[0.875rem] mt-1">{count} {c.activitiesLabel}</p>}
                   </div>
                 </Link>
               );
@@ -322,7 +322,7 @@ export default function Home() {
               <HakemistoKortti
                 key={dest.slug} koko="half" taso="h3"
                 to={to(`/destinations/${dest.slug}`)} kuva={imageForDestination(dest.slug)} nimi={dest.name} lause={dest.tagline}
-                maara={`${getActivitiesByDestination(dest.slug).length} ${c.activitiesShort}`}
+                maara={kauppa ? undefined : `${getActivitiesByDestination(dest.slug).length} ${c.activitiesShort}`}
               />
               );
             })}

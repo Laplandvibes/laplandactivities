@@ -24,7 +24,7 @@
 .vk-nappi:focus-visible { outline: 3px solid #002F6C; outline-offset: 2px; }
 .vk-levy:not(:has(.vk-hinnat)) .vk-nappi { margin-top: 16px; }
 /* Kuva tekstin viereen, kun solu on tarpeeksi leveä. Kaksi korttia rinnakkain 900 px:stä, ja yksinäinen täyttää rivin. */
-@container vk-solu (min-width: 440px) {
+@container vk-solu (min-width: 500px) {
   .vk { flex-direction: row; }
   .vk-kuva { flex: none; width: 40%; aspect-ratio: auto; min-height: 272px; }
   .vk-levy { padding: 20px 22px; }
