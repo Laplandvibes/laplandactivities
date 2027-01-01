@@ -1,10 +1,9 @@
-name: Deploy to Cloudflare Pages
+name: Kaupan esikatselu (ei julkaise)
 
 on:
   push:
     branches:
-      - main
-      - staging
+      - koe-kauppa
 
 # One deploy at a time per branch. A push that arrives while a deploy is
 # running waits for it; if a newer push arrives meanwhile, the older waiting
@@ -85,19 +84,11 @@ jobs:
         run: echo "::warning::LV-portit ohitettu (LV_PORTIT_POIS='${{ vars.LV_PORTIT_POIS }}', lv-ops-haku='${{ steps.lvops.outcome }}')"
       # ─── /LV-PORTIT-CI ───────────────────────────────────────────────────────────────────
 
-      - name: Deploy to Cloudflare Pages (production)
-        if: github.ref == 'refs/heads/main'
-        uses: cloudflare/wrangler-action@v3
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy dist --project-name=laplandactivities
-
       - name: Deploy staging preview to Cloudflare Pages
-        if: github.ref == 'refs/heads/staging'
+        if: github.ref == 'refs/heads/koe-kauppa'
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: pages deploy dist --project-name=laplandactivities --branch=staging
+          command: pages deploy dist --project-name=laplandactivities --branch=kauppa-20270101
 
