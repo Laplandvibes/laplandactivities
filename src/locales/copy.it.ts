@@ -244,7 +244,7 @@ const it: SectionCopy = {
   },
   nav: {
     home: 'Home', destinations: 'Destinazioni', categories: 'Categorie', about: 'Chi siamo', fishing: 'Pesca',
-    bookCta: 'Sfogli i tour', bookCtaShort: 'Sfogli i tour', allDestinations: 'Tutte le destinazioni →', allCategories: 'Tutte le categorie →',
+    bookCta: 'Tutte le escursioni', bookCtaShort: 'Tutte le escursioni', allDestinations: 'Tutte le destinazioni →', allCategories: 'Tutte le categorie →',
   },
   hero: {
     h1: "Prenoti escursioni e attività in Lapponia.",

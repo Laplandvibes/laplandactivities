@@ -244,7 +244,7 @@ const ko: SectionCopy = {
   },
   nav: {
     home: '홈', destinations: '목적지', categories: '카테고리', about: '소개', fishing: '낚시',
-    bookCta: '투어 둘러보기', bookCtaShort: '투어 둘러보기', allDestinations: '모든 목적지 →', allCategories: '모든 카테고리 →',
+    bookCta: '모든 투어', bookCtaShort: '모든 투어', allDestinations: '모든 목적지 →', allCategories: '모든 카테고리 →',
   },
   hero: {
     h1: "핀란드 라플란드의 액티비티와 투어를 예약하세요.",

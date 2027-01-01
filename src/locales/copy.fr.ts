@@ -244,7 +244,7 @@ const fr: SectionCopy = {
   },
   nav: {
     home: 'Accueil', destinations: 'Destinations', categories: 'Catégories', about: 'À propos', fishing: 'Pêche',
-    bookCta: 'Voir les excursions', bookCtaShort: 'Voir les excursions', allDestinations: 'Toutes les destinations →', allCategories: 'Toutes les catégories →',
+    bookCta: 'Toutes les excursions', bookCtaShort: 'Toutes les excursions', allDestinations: 'Toutes les destinations →', allCategories: 'Toutes les catégories →',
   },
   hero: {
     h1: "Réservez des activités et des safaris en Laponie.",

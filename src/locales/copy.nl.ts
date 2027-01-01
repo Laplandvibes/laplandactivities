@@ -244,7 +244,7 @@ const nl: SectionCopy = {
   },
   nav: {
     home: 'Home', destinations: 'Bestemmingen', categories: 'Categorieën', about: 'Over ons', fishing: 'Vissen',
-    bookCta: 'Bekijk tours', bookCtaShort: 'Bekijk tours', allDestinations: 'Alle bestemmingen →', allCategories: 'Alle categorieën →',
+    bookCta: 'Alle tochten', bookCtaShort: 'Alle tochten', allDestinations: 'Alle bestemmingen →', allCategories: 'Alle categorieën →',
   },
   hero: {
     h1: "Boek activiteiten en excursies in Lapland.",
