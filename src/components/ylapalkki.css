@@ -19,6 +19,7 @@
 .yp .lv-navvasen :is(a, button):focus-visible { outline-color: #fff; }
 @media (min-width: 1280px) { .yp .lv-wm { font-size: 31px !important; } }
 @media (min-width: 1280px) and (max-width: 1439.98px) { .yp .lv-navrivi { column-gap: 12px; } .yp .lv-navvasen { padding-right: 36px; } }
+@media (min-width: 1280px) and (max-width: 1365.98px) { :is(html:lang(de), html:lang(fr)) .yp .lv-navrivi nav { margin-left: 20px; gap: 17px; } }
 @media (min-width: 1440px) { .yp .lv-wm { font-size: 36px !important; } }
 @media (min-width: 1720px) { .yp .lv-wm { font-size: 40px !important; } }
 /* Tabletti: logo heti Verkosto-napin vieressä kuten tietokoneella. */

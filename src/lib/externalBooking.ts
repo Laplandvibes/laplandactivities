@@ -191,6 +191,17 @@ export const pricesOf = (v: unknown): { label: string; cents: number; who?: stri
     return label && typeof r?.cents === "number" && Number.isInteger(r.cents) && r.cents >= 0 ? [{ label, cents: r.cents, ...(who ? { who } : {}) }] : [];
   }).slice(0, 8);
 
+/** A child's price and the ages it covers ("4–11") as the company's own label says them; null when the label has no ages. */
+export interface ChildPrice { cents: number; ages: string | null }
+/** The card's second price: the company's row for a child, else its first young person's row. An infant's and a free row are not shown. */
+export function childPrice(rows: readonly { label: string; cents: number; who?: string }[]): ChildPrice | null {
+  const young = rows.filter((r) => forYoung(r) && r.who !== "infant" && r.cents > 0 && travellersOf(r.label) === 1);
+  const row = young.find((r) => r.who === "child") ?? young[0];
+  if (!row) return null;
+  const ages = /(\d{1,2})\s*\p{Pd}\s*(\d{1,2})/u.exec(row.label);
+  return { cents: row.cents, ages: ages ? `${ages[1]}–${ages[2]}` : null };
+}
+
 /** "Opastus, varustus (haalari, kintaat) ja kuvat." → its items: a comma inside brackets does not cut, nor does the end stop stay. */
 export function includedItems(value: string | null): string[] {
   if (!value) return [];
@@ -415,3 +426,34 @@ export function bokunFunnelStep(origin: string, data: unknown): string | null {
   }
 }
 
+// ── A trip booked in the portal's own calendar, framed on this site's booking page (components/PortaalinVaraus.tsx) ──
+
+const PORTAL_MODES = ["request", "confirm", "instant"];
+/** The portal's answer is a trip that is booked in the portal's own calendar: its name for the page's title. */
+export function parsePortalBooking(raw: unknown, siteLang: string): { id: string; title: string; mode: string } | null {
+  const r = raw as { product?: Record<string, unknown>; texts?: Record<string, Record<string, unknown>> } | null;
+  const p = r?.product;
+  if (!p || typeof p.id !== "string" || typeof p.booking !== "string" || !PORTAL_MODES.includes(p.booking)) return null;
+  const title = text(r?.texts?.[PORTAL_LANG[siteLang] ?? "en"]?.title, 200) ?? text(p.title, 200);
+  return title ? { id: p.id, title, mode: p.booking } : null;
+}
+
+/** The framed page's address. `src=hub` tells the portal that the page around it has its own bar and way out. */
+export function portalFrameUrl(id: string, entry: BookingEntry, siteLang: string, portal: string = PORTAL_ORIGIN): string {
+  const q = [`lang=${PORTAL_LANG[siteLang] ?? "en"}`, `src=${entry.src === "app" ? "app" : "hub"}`, `site=${encodeURIComponent(entry.site ?? "laplandactivities.fi")}`];
+  if (entry.sid) q.push(`sid=${entry.sid}`);
+  return `${portal}/varaa/${encodeURIComponent(id)}?${q.join("&")}`;
+}
+
+export type PortalMessage = { type: "height"; height: number } | { type: "close" } | { type: "done"; status: string };
+/** The portal's three messages (its src/booking/frame.ts), from its own origin only. Anything else is null. */
+export function portalMessage(origin: string, data: unknown, portal: string = PORTAL_ORIGIN): PortalMessage | null {
+  if (origin !== portal || typeof data !== "object" || data === null) return null;
+  const m = data as { type?: unknown; height?: unknown; status?: unknown };
+  if (m.type === "lv-varaus:height" && typeof m.height === "number" && Number.isFinite(m.height) && m.height > 0) return { type: "height", height: m.height };
+  if (m.type === "lv-varaus:close") return { type: "close" };
+  if (m.type === "lv-varaus:done") return { type: "done", status: typeof m.status === "string" && /^[a-z_]{1,40}$/.test(m.status) ? m.status : "unknown" };
+  return null;
+}
+/** A height the page accepts: never so low that the form is cut, never endless. */
+export const portalHeight = (height: number): number => Math.min(12_000, Math.max(480, Math.ceil(height)));

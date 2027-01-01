@@ -246,7 +246,7 @@ const fr: SectionCopy = {
   },
   nav: {
     home: 'Accueil', destinations: 'Destinations', categories: 'Catégories', about: 'À propos', fishing: 'Pêche',
-    bookCta: 'Voir les excursions', bookCtaShort: 'Voir les excursions', allDestinations: 'Toutes les destinations →', allCategories: 'Toutes les catégories →',
+    bookCta: 'Toutes les excursions', bookCtaShort: 'Toutes les excursions', allDestinations: 'Toutes les destinations →', allCategories: 'Toutes les catégories →',
   },
   hero: {
     h1: "Réservez des activités et des safaris en Laponie.",
@@ -289,7 +289,7 @@ const fr: SectionCopy = {
     h2: (n, place) => `${['', '', '', 'Trois', 'Quatre', 'Cinq', 'Six'][n] || n} excursions vérifiées à ${place}`,
     lede: (date) => `Le ${date}, nous avons ouvert la page de chaque excursion pour vérifier qu'elle est toujours en vente. Le prix et les dates libres figurent sur la page du partenaire, nous ne les indiquons donc pas ici.`,
     cta: "Voir les disponibilités",
-    disclosure: "Nous recevons une commission si vous réservez via le lien. Le prix est le même pour vous.",
+    disclosure: "Cette page contient des liens publicitaires.",
   },
   hotelsStrip: {
     kicker: 'Où séjourner', h2: "Hébergement en Laponie",
@@ -311,9 +311,9 @@ const fr: SectionCopy = {
     browseTours: 'Voir les excursions',
     stayNearby: 'Hébergement à proximité', stayNearbyDesc: "Igloos de verre, chalets et hôtels.",
     compareHotels: "Comparer les hébergements",
-    rentCar: 'Louer une voiture', rentCarDesc: 'Depuis les aéroports de Rovaniemi, Kittilä, Ivalo et Kemi. Les pneus d’hiver sont compris dans le prix.',
+    rentCar: 'Louer une voiture', rentCarDesc: 'Depuis les aéroports de Rovaniemi, Kittilä, Ivalo et Kemi.',
     findBestPrice: 'Comparer les prix',
-    disclaimer: 'Cette page contient des liens partenaires. Nous recevons une commission si vous réservez via ces liens. Le prix est le même pour vous.',
+    disclaimer: "Cette page contient des liens publicitaires.",
   },
   newsletter: {
     eyebrow: 'La newsletter #LaplandVibes', h2: 'Sachez quand réserver vos excursions',
@@ -479,7 +479,7 @@ const fr: SectionCopy = {
   },
   about: {
     metaTitle: "Qui je suis et comment je choisis les excursions en Laponie",
-    metaDescription: "Je suis Vesa Pesola, de LaplandActivities. J'explique comment les excursions arrivent sur le site, comment réserver et quand je touche une commission.",
+    metaDescription: "Je suis Vesa Pesola, de LaplandActivities. J'explique comment les excursions arrivent sur le site, comment réserver et ce que je vérifie avant.",
     eyebrow: "À propos du site",
     h1: "Qui se cache derrière LaplandActivities",
     lead: "Ce site vous montre quoi faire en Laponie et auprès de qui réserver chaque excursion.",
@@ -490,9 +490,6 @@ const fr: SectionCopy = {
       "Chaque excursion a un organisateur identifié et peut être réservée. Je présente aussi des sites publics gratuits, comme les parcs nationaux.",
       "Je vérifie la saison, la durée et le contenu de chaque excursion sur la page de l'organisateur ou de GetYourGuide avant de l'ajouter ici.",
     ],
-    earnH2: "Comment je gagne de l'argent",
-    earnBody: "Quand vous réservez via mon lien chez GetYourGuide, Sembo, Lomarengas, Trip.com ou DiscoverCars, je touche une commission. Vous payez le même prix que sur le site du partenaire. Une entreprise peut aussi acheter un emplacement publicitaire, et les publicités sont signalées. La commission ne détermine pas l'ordre des excursions.",
-    earnLocal: "Quand vous réservez l'excursion d'une entreprise locale via mon site, c'est l'entreprise qui me verse une commission.",
     notH2: "Ce que je ne fais pas",
     notItems: [
       "Je n'organise ni ne vends d'excursions. Les conditions de réservation et d'annulation sont celles de l'organisateur ou du service de réservation.",
@@ -508,7 +505,7 @@ const fr: SectionCopy = {
     ],
     contactH2: "Me contacter",
     contactBody: "Que vous soyez voyageur, organisateur d'excursions ou partenaire, écrivez à info@laplandvibes.com. Je réponds en finnois ou en anglais.",
-    termsLead: "L'information complète sur les liens d'affiliation et nos principes éditoriaux figurent dans nos",
+    termsLead: "Nos principes éditoriaux et l'explication des liens publicitaires figurent dans nos",
     termsLink: "conditions d'utilisation",
     termsAfter: ".",
     backHome: "Retour à l'accueil",
@@ -631,18 +628,10 @@ const fr: SectionCopy = {
         },
         {
           "q": "Comment l'ordre est-il fixé ?",
-          "a": "Les excursions de la saison en cours viennent en premier. La commission n’influence pas l’ordre.",
+          "a": "Les excursions de la saison en cours viennent en premier.",
           "body": [
             "La rédaction décide dans quel ordre les excursions apparaissent.",
             "Une fiche payée porte la mention partenaire. Sa place est toujours après la première excursion."
-          ]
-        },
-        {
-          "q": "Comment gagnons-nous de l'argent ?",
-          "a": "Nous recevons une commission quand vous réservez via notre lien.",
-          "body": [
-            "C’est GetYourGuide qui paie la commission. Vous payez le même prix que tout le monde.",
-            "La commission ne change ni les chiffres ni ce que nous écrivons."
           ]
         }
       ],

@@ -92,10 +92,10 @@ const guides: Guides = {
   categories: {
     adventure: {
       coversTitle: 'Ce que signifie « aventure arctique » ici',
-      covers: "Les sorties en motoneige durent d’environ deux heures à une journée entière. Vous pouvez faire du karting sur un lac gelé, grimper sur une cascade gelée à Korouoma ou dormir dans un hôtel de neige. À Kemi, vous pouvez monter à bord d’un brise-glace. En été, vous pouvez descendre les rapides de la rivière Kitkajoki en raft.",
-      whenToGo: "La plupart des excursions ont lieu de novembre à mars, quand il y a assez de neige et de glace. Le rafting se pratique du printemps à l’automne. Les hôtels de neige ne sont ouverts qu’en hiver.",
+      covers: "Les sorties en motoneige durent d’environ deux heures à une journée entière. Vous pouvez faire du karting sur glace, pêcher sur un lac gelé et marcher jusqu’aux cascades gelées de Korouoma. À Kemi, vous montez à bord d’un brise-glace et flottez entre les glaces.",
+      whenToGo: "La plupart des excursions ont lieu de novembre à mars, quand il y a assez de neige et de glace. Le brise-glace navigue de décembre à avril.",
       chooseTitle: 'Choisir sa sortie aventure',
-      choosing: 'Choisissez d’abord la durée. Une sortie courte convient si vous n’avez jamais conduit de motoneige. Une longue sortie vous emmène plus loin. Le conducteur de la motoneige doit avoir un permis de conduire. Les enfants sont souvent assis dans le traîneau du guide. Pour l’escalade sur glace, un guide vous accompagne et le matériel est compris dans le prix, mais il vous faut une bonne condition physique.',
+      choosing: "Choisissez d’abord la durée. Une sortie courte convient si vous n’avez jamais conduit de motoneige. Une longue sortie vous emmène plus loin. Le conducteur de la motoneige doit avoir un permis de conduire. Les enfants sont souvent assis dans le traîneau du guide.",
       bring: "On vous donne une combinaison, des bottes, des gants et un casque. En dessous, portez des sous-vêtements en laine ou techniques et un haut chaud. Prenez un bonnet fin qui tient sous le casque. N’oubliez pas votre permis de conduire si vous conduisez. Gardez votre téléphone dans une poche intérieure, car la batterie se vide vite dans le froid.",
     },
     animals: {

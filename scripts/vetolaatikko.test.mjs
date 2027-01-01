@@ -1,32 +1,30 @@
-// SAANNOT.md kohta 64 (Vesa 18.12.2026: "tuo väkänen on liian oikealla, pitää korjata muistiin ettei aina tule sama ongelma"):
-// selaimen omaa nuolta ei käytetä, ja jokainen <select> on kentässä, jolla on yhteinen tyyli. Run: node --test scripts/vetolaatikko.test.mjs
+// SAANNOT.md kohta 147 (Vesa 1.1.2027 puhelimen omasta luettelosta: "valikko aukeaa rumasti"): haun ja varauksen valinnat ovat yhteisessä
+// valitsimessa (src/shared/valitsin), ei <select>-luettelossa. Kohta 64: nuoli on omassa ruudussaan irti reunasta. Run: node --test scripts/vetolaatikko.test.mjs
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 const src = fileURLToPath(new URL('../src/', import.meta.url));
-const tiedostot = readdirSync(src, { recursive: true }).map(String).filter((f) => f.endsWith('.tsx'));
 const ilmanKommentteja = (s) => s.replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*\/\/.*$/gm, '');
 
-test('jokainen vetolaatikko on vr-kentta-kentässä ja sillä on oma nuoli', () => {
-  let luettu = 0;
-  for (const f of tiedostot) {
-    const s = ilmanKommentteja(readFileSync(src + f, 'utf8'));
-    for (const m of s.matchAll(/<select\b/g)) {
-      luettu += 1;
-      const ennen = s.slice(0, m.index); const kentta = ennen.lastIndexOf('className="vr-kentta');
-      assert.ok(kentta >= 0 && !ennen.slice(kentta).includes('</div>'), `${f}: <select> ilman kenttää vr-kentta`);
-      assert.match(s.slice(m.index).split('</div>')[0], /<ChevronDown/, `${f}: oma nuoli puuttuu`);
-    }
-  }
-  assert.ok(luettu > 0, 'yhtään vetolaatikkoa ei luettu');
+test('sivuilla ei ole puhelimen omaa luetteloa', () => {
+  const tiedostot = readdirSync(src, { recursive: true }).map(String).filter((f) => f.endsWith('.tsx'));
+  assert.ok(tiedostot.length > 50);
+  for (const f of tiedostot) assert.doesNotMatch(ilmanKommentteja(readFileSync(src + f, 'utf8')), /<select\b/, f);
 });
 
-test('nuoli on 32 px ruudussa 11 px reunasta ja teksti loppuu ennen sitä', () => {
-  const css = readFileSync(src + 'styles/varaus.css', 'utf8');
-  assert.match(css, /\.vr-kentta select \{ appearance: none;/);
-  assert.match(css, /\.vr-kentta svg \{ position: absolute; right: 11px;[^}]*width: 32px; height: 32px;/);
-  const tilat = [...css.matchAll(/\.vr-kentta select \{[^}]*?padding(?:-right)?: (?:0 )?(\d+)px/g)].map((m) => Number(m[1]));
-  assert.ok(tilat.length >= 3 && tilat.every((x) => x >= 11 + 32), `tekstin tila nuolelle: ${tilat}`);
+test('valitsin: nuoli omassa ruudussa irti reunasta, teksti loppuu ennen sitä, ja ruudun raja on sama koodissa ja tyyleissä', () => {
+  const css = readFileSync(src + 'shared/valitsin/valitsin.css', 'utf8');
+  assert.match(css, /\.va-kentta > svg \{ position: absolute; right: 8px;[^}]*width: 28px; height: 28px;/);
+  assert.match(css, /\.va-kentta \.va-arvo \{[^}]*padding: 21px 37px 4px 12px;/);
+  assert.match(css, /@media \(min-width: 768px\) \{\r?\n {2}\.va-paneeli--alla/);
+  assert.match(readFileSync(src + 'shared/valitsin/Valitsin.tsx', 'utf8'), /LEVEA = '\(min-width: 768px\)'/);
+});
+
+test('uutiskirjeikkuna ei aukea sivuilla, joilla retkeä valitaan', () => {
+  const app = readFileSync(src + 'App.tsx', 'utf8');
+  const ehto = new RegExp(/const VALINTASIVU = \/(.+)\/;/.exec(app)[1]);
+  for (const p of ['/', '/fi', '/fi/', '/tours', '/fi/tours/', '/fi/local-tours', '/destinations', '/fi/destinations/rovaniemi/', '/de/categories/adventure', '/fi/fishing/']) assert.ok(ehto.test(p), p);
+  for (const p of ['/fi/about', '/about/', '/fi/bear-kuusamo/', '/privacy']) assert.ok(!ehto.test(p), p);
 });

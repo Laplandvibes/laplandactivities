@@ -6,7 +6,7 @@ const d: LangData = {
   "categories": {
     "adventure": {
       "name": "Avontuur",
-      "description": "Sneeuwscootersafari's, ijskarten, ijsklimmen, wildwaterraften en survivalcursussen. Adrenaline in de arctische wildernis."
+      "description": "Rij op een sneeuwscooter of ijskart, vis op een bevroren meer, drijf tussen het ijs of loop naar de ijsvallen van Korouoma."
     },
     "animals": {
       "name": "Dieren ontmoeten",
@@ -18,7 +18,7 @@ const d: LangData = {
     },
     "winter-sports": {
       "name": "Wintersport",
-      "description": "Skiën, langlaufen, snowboarden, fatbiken, sneeuwschoenwandelen en schaatsen. Liften vindt u op Ounasvaara, in Levi, Ylläs, Ruka, Pyhä en Suomu."
+      "description": "Ski in Levi, Ylläs, Ruka, Pyhä, Ounasvaara of Suomu. Met een gids gaat u langlaufen, sneeuwschoenwandelen of fatbiken."
     },
     "wellness": {
       "name": "Wellness en sauna",
@@ -30,11 +30,11 @@ const d: LangData = {
     },
     "summer": {
       "name": "Zomeravontuur",
-      "description": "Wandelen onder de middernachtzon, kajakken, raften, mountainbiken, vissen, bessen plukken en golf onder het eindeloze arctische daglicht."
+      "description": "Peddel, wandel met een gids in Korouoma of ga op koningskrab. In de nationale parken wandelt u gratis op eigen houtje."
     },
     "food": {
       "name": "Eten en drinken",
-      "description": "Dineren bij open vuur in een kota, met gids bessen en paddenstoelen plukken en marene uit de stroomversnelling Kukkolankoski. Eten in Lapland per seizoen."
+      "description": "Diner of proeverij bij het vuur, een driegangendiner, een ronde langs restaurants in Rovaniemi en koningskrab in Kirkenes."
     },
     "fishing": {
       "name": "Vissen en ijsvissen",

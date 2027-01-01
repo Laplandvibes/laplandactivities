@@ -1,374 +1,157 @@
-import { OsionOtsikko } from './osat/osat';
-import { useEffect, useState, type ReactNode } from 'react';
+import { useEffect, useState } from 'react';
 import AffiliateCTA from './AffiliateCTA';
-import Kuvalaatta, { LAATTA } from './Kuvalaatta';
+import PhotoCredit from './PhotoCredit';
+import Yhteistyossa from './Yhteistyossa';
+import { majoitusKumppanit } from '../i18n/yhteistyossa';
+import { OsionOtsikko } from './osat/osat';
+import { sido, sidoLuvut } from './osat/apu';
+import type { KauppaPaikka } from '../data/kauppa';
+import { PAIKAN_HAKU, PAIKAN_KENTTA, PAIKAN_MAJOITUKSET, YLEISET, type Hotelli } from '../data/majoitus';
+import { respImg } from '../lib/respImg';
 import { useLang, type Lang } from '../i18n/useLang';
-import { COPY } from '../locales/copy';
-import { sido } from '../shared/ruutu';
-import { KUMPPANILINKKI } from '../i18n/kumppanilinkki';
-
-const PIENI = 'mt-2 text-center max-sm:text-left text-[14px] leading-snug text-[#475569]';
+import { MAJOITUS } from '../locales/majoitus';
+import { kauppaCopy } from '../locales/kauppa';
+import './majoitus.css';
 
 /**
- * BookingCTA — "Tours picked? Next, a bed and a car".
- *
- * 1.12.2026 (Vesa: "Toteuta kaikki"): the band was three cards of text and a button each
- * (activities, lodging, car). The nightly sales-surface gate (scripts/audit_myyntipinnat.mjs)
- * failed it every night from 11.11.2026: no product, no picture, no price. The activities card
- * also repeated what the page above already sells (the home page puts this band right after the
- * bookable tours, 13.11.2026), so it is gone, and the two remaining cards show what the reader
- * actually books next:
- *   - Lodging: three hand-picked Lomarengas cabins in the three biggest activity hubs (Rovaniemi,
- *     Levi, Saariselkä). The facts on each card are read live from the Worker's `/_cabins?ids=`
- *     parse of the Lomarengas feed, never typed here; a cabin the feed no longer carries does not
- *     render and with fewer than two the row disappears. The ids are also checked nightly by
- *     scripts/audit_cabins_live.mjs in lv-ops: change both. Lomarengas' programme term: its NAME
- *     must be visible at the placement (the line under the row).
- *   - Car: the three car types a Lapland trip actually needs, each its own measurable click, and
- *     the four airports as pickup links (CLAUDE.md "Mainos rakennetaan sivun aiheesta käsin").
- * 18.12.2026 (Vesa: "tänne pitää laittaa autojen kuvat myös ja vähän parantaa yleistä ilmettä ammattimaisemmaksi"): real winter
- * photographs of the three car types instead of line icons, and the two panels are the same: three photo tiles, one pink button.
- * 🔴 The cars are photographs (Pexels, data/photoCredits.ts), never generated: a generated car grows plates and badges (carrental
- * 14.9.2026). The tile names the class, not the model in the picture.
- * The car-type links open the same DiscoverCars airport page; the type is the reader's reason,
- * the filter is on DiscoverCars' side. Car titles are skiresorts MapContextAd's native-read ones.
+ * Yöpaikka ja auto: yksi osio, jossa on kolme kuvallista yöpaikkaa ja auto lentoasemalta. Heron malli 1.1.2027
+ * (Shared/aktiviteettikauppa-20261225/malli-majoitus-auto-20270101), Vesa samana päivänä: "tarvitsee freshausta, pitäisi olla
+ * visuaalisempi, tekstit paremmin". Korvaa myös entisen toisen majoitusosion (HotelsStrip).
+ *   - Jokainen kuva on siitä kohteesta, johon linkki vie. Hotelli avautuu omalle sivulleen, mökki omalle sivulleen Lomarenkaalla.
+ *   - `paikka` on kaupan haussa valittu paikkakunta: otsikko, yöpaikat, napit ja lentoasema vaihtuvat sen mukaan.
+ *   - Kumppanin merkintä on majoituskortissa otsikon vieressä, koska Sembon ehdoissa se on ylimpänä.
+ *   - Klikkien tunnisteet ovat samat kuin ennen (bookcta_*, hotels_strip_*), jotta lukuja voi verrata vanhaan.
+ *   - Mökin tiedot luetaan Workerin /_cabins-osoitteesta. Mökki, jota syötteessä ei enää ole, jää pois.
  */
-
-type CarKey = 'suv' | 'wagon' | 'small';
-type Iata = 'RVN' | 'KTT' | 'IVL' | 'KEM';
-
-const CABIN_IDS: readonly string[] = [
-  '17439', // Villa Kesäranta, Rovaniemi — 5★, 95 m², 4 bedrooms
-  '17156', // Naava, Levi — 5★, 160 m², 3 bedrooms
-  '16388', // Waskooli Saaga, Saariselkä — 5★, 190 m², 4 bedrooms
-];
-
-const CAR_PHOTO: Record<CarKey, string> = { suv: '/images/cars/winter-suv.webp', wagon: '/images/cars/winter-estate.webp', small: '/images/cars/winter-small.webp' };
-const AIRPORTS: readonly Iata[] = ['RVN', 'KTT', 'IVL', 'KEM'];
-
-type TripCopy = {
-  heading: string;
-  blurb: string;
-  cabinsFrom: (date: string) => string;
-  sleeps: string;
-  bedrooms: string;
-  pickup: string;
-  car: Record<CarKey, { title: string; desc: string }>;
-  airport: Record<Iata, string>;
+type Iata = 'RVN' | 'KTT' | 'IVL' | 'KAO' | 'KEM';
+const KENTAT: readonly Exclude<Iata, 'KAO'>[] = ['RVN', 'KTT', 'IVL', 'KEM'];
+const KENTAN_NIMI: Partial<Record<Lang, Record<Iata, string>>> = {
+  ja: { RVN: 'ロヴァニエミ', KTT: 'キッティラ', IVL: 'イヴァロ', KAO: 'クーサモ', KEM: 'ケミ' },
+  ko: { RVN: '로바니에미', KTT: '키틸래', IVL: '이발로', KAO: '쿠사모', KEM: '케미' },
+  'zh-CN': { RVN: '罗瓦涅米', KTT: '基蒂莱', IVL: '伊瓦洛', KAO: '库萨莫', KEM: '凯米' },
 };
+const LATIN: Record<Iata, string> = { RVN: 'Rovaniemi', KTT: 'Kittilä', IVL: 'Ivalo', KAO: 'Kuusamo', KEM: 'Kemi' };
+const AUTOKUVA = '/images/cars/winter-suv.webp';
 
-const LATIN_AIRPORTS: Record<Iata, string> = { RVN: 'Rovaniemi', KTT: 'Kittilä', IVL: 'Ivalo', KEM: 'Kemi' };
+interface Mokki { id: string; name: string; img: string; slug: string; place: string; p?: number; pe?: number; sqm?: number | null }
 
-const TRIP: Record<Lang, TripCopy> = {
-  fi: {
-    heading: "Majoitus ja vuokra-auto Lapissa",
-    blurb: "Varaat mökin Lomarenkaalta ja auton DiscoverCarsilta. LaplandVibes ei järjestä matkoja. Teet sopimuksen suoraan yrityksen kanssa.",
-    cabinsFrom: (d) => `Mökit Lomarenkaalta, tiedot päivitetty ${d}`,
-    sleeps: 'Henkilöitä', bedrooms: 'Makuuhuoneita', pickup: 'Auton nouto lentokentältä',
-    car: {
-      suv: { title: 'Neliveto / SUV', desc: 'Tunturitiet ja safarien lähtöpaikat kylän ulkopuolella' },
-      wagon: { title: 'Farmari', desc: 'Talvivaatteet, sukset ja matkalaukut mahtuvat kyytiin' },
-      small: { title: 'Pieni auto', desc: 'Kentältä majoitukseen ja kylällä liikkumiseen' },
-    },
-    airport: LATIN_AIRPORTS,
-  },
-  en: {
-    heading: "Stays and car rental in Lapland",
-    blurb: "You book the cabin from Lomarengas and the car from DiscoverCars. LaplandVibes does not organise trips. Your contract is directly with the company.",
-    cabinsFrom: (d) => `Cabins from Lomarengas, details updated ${d}`,
-    sleeps: 'Guests', bedrooms: 'Bedrooms', pickup: 'Pick up your car at the airport',
-    car: {
-      suv: { title: '4×4 / SUV', desc: 'Fell roads and safari meeting points outside the village' },
-      wagon: { title: 'Estate', desc: 'Winter gear, skis and suitcases all fit in' },
-      small: { title: 'Small car', desc: 'Airport to your stay and around the village' },
-    },
-    airport: LATIN_AIRPORTS,
-  },
-  sv: {
-    heading: "Boende och hyrbil i Lappland",
-    blurb: "Du bokar stugan hos Lomarengas och bilen hos DiscoverCars. LaplandVibes arrangerar inga resor. Avtalet ingår du direkt med företaget.",
-    cabinsFrom: (d) => `Stugor från Lomarengas, uppgifter uppdaterade ${d}`,
-    sleeps: 'Gäster', bedrooms: 'Sovrum', pickup: 'Hämta bilen på flygplatsen',
-    car: {
-      suv: { title: 'Fyrhjulsdrift / SUV', desc: 'Fjällvägar och safariernas samlingsplatser utanför byn' },
-      wagon: { title: 'Kombi', desc: 'Vinterkläder, skidor och resväskor får plats' },
-      small: { title: 'Liten bil', desc: 'Från flygplatsen till boendet och runt i byn' },
-    },
-    airport: LATIN_AIRPORTS,
-  },
-  de: {
-    heading: "Unterkunft und Mietwagen in Lappland",
-    blurb: "Die Hütte buchen Sie bei Lomarengas, das Auto bei DiscoverCars. LaplandVibes veranstaltet keine Reisen. Den Vertrag schließen Sie direkt mit dem Unternehmen.",
-    cabinsFrom: (d) => `Hütten von Lomarengas, Angaben aktualisiert am ${d}`,
-    sleeps: 'Gäste', bedrooms: 'Schlafzimmer', pickup: 'Auto am Flughafen abholen',
-    car: {
-      suv: { title: 'Allrad / SUV', desc: 'Fjällstraßen und Safari-Treffpunkte außerhalb des Dorfes' },
-      wagon: { title: 'Kombi', desc: 'Winterkleidung, Ski und Koffer passen hinein' },
-      small: { title: 'Kleinwagen', desc: 'Vom Flughafen zur Unterkunft und im Dorf' },
-    },
-    airport: LATIN_AIRPORTS,
-  },
-  nl: {
-    heading: "Verblijf en huurauto in Lapland",
-    blurb: "U boekt de hut bij Lomarengas en de auto bij DiscoverCars. LaplandVibes organiseert geen reizen. U sluit de overeenkomst rechtstreeks met het bedrijf.",
-    cabinsFrom: (d) => `Hutten van Lomarengas, gegevens bijgewerkt op ${d}`,
-    sleeps: 'Gasten', bedrooms: 'Slaapkamers', pickup: 'Auto ophalen op de luchthaven',
-    car: {
-      suv: { title: '4×4 / SUV', desc: 'Fjällwegen en vertrekpunten van safari’s buiten het dorp' },
-      wagon: { title: 'Stationwagen', desc: 'Winterkleding, ski’s en koffers passen erin' },
-      small: { title: 'Kleine auto', desc: 'Van de luchthaven naar uw verblijf en door het dorp' },
-    },
-    airport: LATIN_AIRPORTS,
-  },
-  fr: {
-    heading: "Hébergement et voiture de location en Laponie",
-    blurb: "Vous réservez le chalet auprès de Lomarengas et la voiture auprès de DiscoverCars. LaplandVibes n’organise pas de voyages. Vous concluez le contrat directement avec l’entreprise.",
-    cabinsFrom: (d) => `Chalets proposés par Lomarengas, informations mises à jour le ${d}`,
-    sleeps: 'Voyageurs', bedrooms: 'Chambres', pickup: 'Retrait à l’aéroport',
-    car: {
-      suv: { title: '4×4 / SUV', desc: 'Routes de fjäll et points de départ des safaris hors du village' },
-      wagon: { title: 'Break', desc: 'Vêtements d’hiver, skis et valises tiennent dans le coffre' },
-      small: { title: 'Petite voiture', desc: 'De l’aéroport à l’hébergement et dans le village' },
-    },
-    airport: LATIN_AIRPORTS,
-  },
-  it: {
-    heading: "Alloggio e auto a noleggio in Lapponia",
-    blurb: "La baita si prenota da Lomarengas e l’auto da DiscoverCars. LaplandVibes non organizza viaggi. Lei conclude il contratto direttamente con l’azienda.",
-    cabinsFrom: (d) => `Baite di Lomarengas, dati aggiornati il ${d}`,
-    sleeps: 'Ospiti', bedrooms: 'Camere', pickup: 'Ritiro in aeroporto',
-    car: {
-      suv: { title: '4×4 / SUV', desc: 'Strade sui fjell e punti di ritrovo dei safari fuori dal villaggio' },
-      wagon: { title: 'Station wagon', desc: 'C’è posto per abbigliamento invernale, sci e valigie' },
-      small: { title: 'Auto piccola', desc: 'Dall’aeroporto all’alloggio e in paese' },
-    },
-    airport: LATIN_AIRPORTS,
-  },
-  es: {
-    heading: "Alojamiento y coche de alquiler en Laponia",
-    blurb: "Reserve la cabaña en Lomarengas y el coche en DiscoverCars. LaplandVibes no organiza viajes. El contrato lo hace directamente con la empresa.",
-    cabinsFrom: (d) => `Cabañas de Lomarengas, datos actualizados el ${d}`,
-    sleeps: 'Huéspedes', bedrooms: 'Dormitorios', pickup: 'Recogida en el aeropuerto',
-    car: {
-      suv: { title: '4×4 / SUV', desc: 'Carreteras de montaña y puntos de encuentro de safaris fuera del pueblo' },
-      wagon: { title: 'Familiar', desc: 'Caben la ropa de invierno, los esquís y las maletas' },
-      small: { title: 'Coche pequeño', desc: 'Del aeropuerto al alojamiento y por el pueblo' },
-    },
-    airport: LATIN_AIRPORTS,
-  },
-  'pt-BR': {
-    heading: "Hospedagem e carro alugado na Lapônia",
-    blurb: "Você reserva a cabana na Lomarengas e o carro na DiscoverCars. O LaplandVibes não organiza viagens. O contrato é feito direto com a empresa.",
-    cabinsFrom: (d) => `Cabanas da Lomarengas, dados atualizados em ${d}`,
-    sleeps: 'Hóspedes', bedrooms: 'Quartos', pickup: 'Retirada no aeroporto',
-    car: {
-      suv: { title: '4×4 / SUV', desc: 'Estradas nos montes e pontos de encontro de safáris fora da vila' },
-      wagon: { title: 'Perua', desc: 'Roupas de inverno, esquis e malas cabem no porta-malas' },
-      small: { title: 'Carro pequeno', desc: 'Do aeroporto à hospedagem e pela vila' },
-    },
-    airport: LATIN_AIRPORTS,
-  },
-  ja: {
-    heading: "ラップランドの宿泊とレンタカー",
-    blurb: "コテージはLomarengasで、車はDiscoverCarsで予約します。LaplandVibesは旅行を手配しません。契約は各社と直接結びます。",
-    cabinsFrom: (d) => `Lomarengasのコテージ（${d}更新）`,
-    sleeps: '定員', bedrooms: '寝室', pickup: '空港で受け取り',
-    car: {
-      suv: { title: '4WD / SUV', desc: '山道や、村の外にあるサファリの集合場所へ' },
-      wagon: { title: 'ワゴン', desc: '防寒着、スキー、スーツケースもまとめて積める' },
-      small: { title: 'コンパクトカー', desc: '空港から宿へ、村の中の移動に' },
-    },
-    airport: { RVN: 'ロヴァニエミ', KTT: 'キッティラ', IVL: 'イヴァロ', KEM: 'ケミ' },
-  },
-  ko: {
-    heading: "라플란드 숙소와 렌터카",
-    blurb: "오두막은 Lomarengas에서, 차는 DiscoverCars에서 예약합니다. LaplandVibes는 여행을 운영하지 않습니다. 계약은 해당 업체와 직접 맺습니다.",
-    cabinsFrom: (d) => `Lomarengas 제공 오두막, 정보는 ${d} 기준`,
-    sleeps: '인원', bedrooms: '침실', pickup: '공항에서 차량 인수',
-    car: {
-      suv: { title: '4륜 / SUV', desc: '산길, 마을 밖 사파리 집합 장소까지' },
-      wagon: { title: '왜건', desc: '겨울옷, 스키, 여행 가방까지 실을 수 있음' },
-      small: { title: '소형차', desc: '공항에서 숙소로, 마을 안 이동' },
-    },
-    airport: { RVN: '로바니에미', KTT: '키틸래', IVL: '이발로', KEM: '케미' },
-  },
-  'zh-CN': {
-    heading: "拉普兰住宿与租车",
-    blurb: "小屋在 Lomarengas 预订，车在 DiscoverCars 预订。LaplandVibes 不组织旅行。合同由您与相应公司直接签订。",
-    cabinsFrom: (d) => `Lomarengas 小屋，信息更新于 ${d}`,
-    sleeps: '可住人数', bedrooms: '卧室', pickup: '机场取车',
-    car: {
-      suv: { title: '四驱 / SUV', desc: '山路和村外的活动集合点' },
-      wagon: { title: '旅行车', desc: '冬装、滑雪板和行李箱都装得下' },
-      small: { title: '小型车', desc: '机场到住处，村内代步' },
-    },
-    airport: { RVN: '罗瓦涅米', KTT: '基蒂莱', IVL: '伊瓦洛', KEM: '凯米' },
-  },
-};
+/** Syötteessä nimi on niin kuin omistaja sen kirjoitti ("Villa kesäranta"). Erisnimi saa isot alkukirjaimet. */
+const nimeksi = (s: string) => s.replace(/(^|[\s-])(\p{Ll})/gu, (_, a: string, b: string) => a + b.toUpperCase());
+/** Lomarenkaalla on suomen- ja englanninkielinen sivu. Muut kielet saavat englanninkielisen. */
+const mokinSivu = (slug: string, lang: Lang) => (lang === 'fi' ? `https://www.lomarengas.fi/mokit/${slug}` : `https://www.lomarengas.fi/en/cottages/${slug}`);
 
-interface Cabin {
-  id: string;
-  name: string;
-  img: string;
-  slug: string;
-  place: string;
-  muni: string;
-  p?: number;
-  pe?: number;
-  br?: number;
-}
-
-/** The feed spells names as the owner typed them ("Villa kesäranta"); a proper name gets capitals. */
-const properName = (s: string) => s.replace(/(^|[\s-])(\p{Ll})/gu, (_, a: string, b: string) => a + b.toUpperCase());
-
-const feedDate = (iso: string, lang: Lang) => {
-  const d = new Date(iso);
-  if (Number.isNaN(d.getTime())) return '';
-  return new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : lang, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Europe/Helsinki' }).format(d);
-};
-
-/** Lomarengas has a Finnish and an English site; every other language gets the English page. */
-const cabinPage = (slug: string, lang: Lang) =>
-  lang === 'fi' ? `https://www.lomarengas.fi/mokit/${slug}` : `https://www.lomarengas.fi/en/cottages/${slug}`;
-
-function useCabins() {
-  const [cabins, setCabins] = useState<Cabin[] | null>(null);
-  const [updatedAt, setUpdatedAt] = useState('');
+/** null = haetaan. Virhe ja puuttuva mökki jättävät paikan pois. */
+function useMokit(ids: readonly string[]): Mokki[] | null {
+  const avain = ids.join(',');
+  const [tulos, setTulos] = useState<{ avain: string; mokit: Mokki[] } | null>(null);
   useEffect(() => {
-    let live = true;
-    fetch(`https://go.laplandvibes.com/_cabins?ids=${CABIN_IDS.join(',')}`)
+    if (!avain) return;
+    let elossa = true;
+    fetch(`https://go.laplandvibes.com/_cabins?ids=${avain}`)
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
-      .then((j: { updatedAt?: string; cabins?: Cabin[]; groups?: Record<string, Cabin[]> }) => {
-        if (!live) return;
-        const all = j.cabins ?? ([] as Cabin[]).concat(...Object.values(j.groups ?? {}));
-        const byId = new Map(all.map((x) => [String(x.id), x]));
-        setCabins(CABIN_IDS.map((id) => byId.get(id)).filter((x): x is Cabin => Boolean(x)));
-        setUpdatedAt(j.updatedAt || '');
+      .then((j: { cabins?: Mokki[] }) => {
+        if (!elossa) return;
+        const kartta = new Map((j.cabins ?? []).map((m) => [String(m.id), m]));
+        setTulos({ avain, mokit: avain.split(',').flatMap((id) => kartta.get(id) ?? []) });
       })
-      .catch(() => { if (live) setCabins([]); });
-    return () => { live = false; };
-  }, []);
-  return { cabins, updatedAt };
+      .catch(() => { if (elossa) setTulos({ avain, mokit: [] }); });
+    return () => { elossa = false; };
+  }, [avain]);
+  return !avain ? [] : tulos?.avain === avain ? tulos.mokit : null;
 }
+
+/** Entisten korttien tunnisteet säilyvät. Uusi kohde saa oman. */
+const VANHA_SID: Record<string, string> = { levin_iglut: 'hotels_strip_glass_igloo', levi_hotel_spa: 'hotels_strip_fell_resort', arctic_treehouse: 'hotels_strip_boutique', kakslauttanen: 'hotels_strip_smoke_sauna' };
 
 interface Props {
   destinationSlug?: string;
   hotelsQuery?: string;
   pickupIata?: string;
-  /**
-   * Sivutunniste sidiin. Ilman tätä 12 eri sivua (etusivu, molemmat indeksit,
-   * 9 kategoriasivua) laukoi identtistä `bookcta_*_lapland`-sidiä eikä
-   * analytiikka erottanut niitä toisistaan (auditti 2026-08-03).
-   * Oletus = destinationSlug, eli kohdesivut käyttäytyvät kuten ennenkin.
-   */
+  /** Sivutunniste klikkiin. Ilman sitä kaksitoista eri sivua lähetti saman tunnisteen (auditti 3.8.2026). */
   sidTag?: string;
-  /** Optional heading override (rare) */
-  heading?: string;
-  blurb?: string;
+  /** Kaupan haussa valittu paikkakunta. */
+  paikka?: KauppaPaikka | null;
 }
 
-export default function BookingCTA({
-  destinationSlug = 'lapland',
-  hotelsQuery = 'Lapland, Finland',
-  pickupIata = 'RVN',
-  sidTag,
-  heading,
-  blurb,
-}: Props) {
+export default function BookingCTA({ destinationSlug = 'lapland', hotelsQuery = 'Lapland, Finland', pickupIata = 'RVN', sidTag, paikka = null }: Props) {
   const tag = sidTag ?? destinationSlug;
   const lang = useLang();
-  const c = COPY[lang].bookingCta;
-  const t = TRIP[lang] ?? TRIP.en;
-  // Yhdysmerkillinen sana pysyy rivillä kokonaisena: 360 px:n puhelimella otsikko katkesi "vuokra- / auto Lapissa" (22.12.2026).
-  const ehyt = (s: string): string => (s.includes('<') ? s : s.replace(/\p{L}+-\p{L}+/gu, '<span style="white-space:nowrap">$&</span>'));
-  const hd = heading ?? t.heading;
-  const bb = blurb ?? t.blurb;
-  const { cabins, updatedAt } = useCabins();
-  const date = feedDate(updatedAt, lang);
-  // Ennen vastausta kolme samankokoista paikkaa, jotta sivu ei hyppää. Alle kahden mökin vastaus jättää rivin pois.
-  const showCabins = cabins === null || cabins.length >= 2;
-  const rivi = 'grid gap-2.5 sm:gap-3.5';
+  const t = MAJOITUS[lang];
+  const sijat = paikka && t.paikka ? kauppaCopy(lang)?.sijat[paikka] : undefined;
+  const p = sijat ? t.paikka : undefined;
+  const valikoima = (paikka && p && PAIKAN_MAJOITUKSET[paikka]) || YLEISET;
+  const mokit = useMokit(valikoima.mokit);
+  const kentta = (paikka && p ? PAIKAN_KENTTA[paikka] ?? 'RVN' : pickupIata) as Iata;
+  const hotellit: readonly Hotelli[] = valikoima.hotellit;
+  const maara = hotellit.length + (mokit?.length ?? valikoima.mokit.length);
+  const kumppanit = [...(hotellit.length > 0 || maara === 0 ? majoitusKumppanit(lang) : []), ...(valikoima.mokit.length > 0 ? (['lomarengas'] as const) : [])];
+  const otsikko = p && sijat ? p.otsikko.replace('{minne}', sijat.minne) : t.otsikko;
 
   return (
-    <section className="ev-osio">
+    <section className="ev-osio" id="yopaikka-ja-auto">
       <div className="ev-sisus">
-        <OsionOtsikko otsikko={<span dangerouslySetInnerHTML={{ __html: ehyt(hd) }} />} johdanto={bb} />
-
-        <div className="grid gap-5 lg:grid-cols-2 lg:gap-6">
-          <Paneeli otsikko={c.stayNearby} teksti={c.stayNearbyDesc}>
-            {showCabins && (
-              <ul className={`${rivi} max-sm:[&>li:nth-child(n+3)]:hidden ${cabins === null || cabins.length >= 3 ? 'sm:grid-cols-3' : 'sm:grid-cols-2'}`}>
-                {cabins === null ? CABIN_IDS.map((id) => <li key={id} aria-hidden="true" className="h-[94px] rounded-2xl bg-[#E4EDF8] sm:h-[220px]" />) : cabins.map((cab) => {
-                  const name = properName(cab.name);
-                  return (
-                    <li key={cab.id}>
-                      <AffiliateCTA partner="lomarengas" sid={`bookcta_cabin_${cab.id}_${tag}`} destination={cabinPage(cab.slug, lang)} className={`${LAATTA} sm:flex-col`}>
-                        <Kuvalaatta rivi oma kuva={cab.img} alt={`${name}, ${cab.place}`} nimi={<span translate="no">{name}</span>}>
-                          <p className="text-[15px] leading-snug" translate="no">{cab.place}</p>
-                          <p className="mt-1 flex flex-wrap gap-x-3.5 text-[15px] leading-snug">
-                            {cab.p ? <span>{t.sleeps} <b className="font-bold">{cab.p}{cab.pe ? `+${cab.pe}` : ''}</b></span> : null}{' '}
-                            {cab.br ? <span>{t.bedrooms} <b className="font-bold">{cab.br}</b></span> : null}
-                          </p>
-                        </Kuvalaatta>
-                      </AffiliateCTA>
-                    </li>
-                  );
-                })}
-              </ul>
-            )}
-            {showCabins && <p className="mb-4 mt-3 min-h-[1.4em] text-[14px] leading-snug">{date && sido(t.cabinsFrom(date)).replace(/(\d\.) (?=\p{Ll})/gu, '$1\u00A0')}</p>}
-            <AffiliateCTA partner="hotels" sid={`bookcta_hotels_${tag}`} destination={hotelsQuery} className="lvy-nappi mt-auto w-full">
-              {c.compareHotels}
-            </AffiliateCTA>
-            <p className={PIENI}>{KUMPPANILINKKI[lang]}</p>
-          </Paneeli>
-
-          <Paneeli otsikko={c.rentCar} teksti={c.rentCarDesc}>
-            <ul className={`${rivi} max-sm:[&>li:nth-child(n+3)]:hidden sm:grid-cols-3`}>
-              {(Object.keys(CAR_PHOTO) as CarKey[]).map((k) => (
-                <li key={k}>
-                  <AffiliateCTA partner="discovercars" sid={`bookcta_cars_${k}_${tag}`} destination={pickupIata} className={`${LAATTA} sm:flex-col`}>
-                    <Kuvalaatta rivi kuva={CAR_PHOTO[k]} alt="" nimi={t.car[k].title}>
-                      <p className="mt-0.5 text-[15px] leading-snug text-pretty">{t.car[k].desc}</p>
-                    </Kuvalaatta>
+        <OsionOtsikko otsikko={otsikko} johdanto={t.johdanto} />
+        <div className="mj">
+          <div className="mj-kortti mj-yo">
+            <div className="mj-ots">
+              <h3>{t.kysymys}</h3>
+              <Yhteistyossa kumppanit={kumppanit} malli="otsikko" />
+            </div>
+            <ul className="mj-paikat" data-maara={maara}>
+              {hotellit.map((h) => (
+                <li key={h.avain}>
+                  <AffiliateCTA
+                    partner="hotels" sid={`${VANHA_SID[h.avain] ?? `hotels_strip_${h.avain}`}${tag === 'home' ? '' : `_${tag}`}`}
+                    query={{ sembo_hotel: h.sembo[0], sembo_poly: h.sembo[1], ...(h.trip ? { trip_city: h.trip[0], trip_hotel: h.trip[1] } : { ss: h.haku }) }}
+                  >
+                    <img src={h.kuva} alt={h.nimi} width={640} height={427} loading="lazy" decoding="async" />
+                    <PhotoCredit src={h.kuva} />
+                    <span>
+                      <b translate="no">{h.nimi}</b>
+                      <span>{sidoLuvut(h.syy[lang] ?? h.syy.fi)}</span>
+                    </span>
+                  </AffiliateCTA>
+                </li>
+              ))}
+              {mokit === null ? valikoima.mokit.map((id) => <li key={id} className="mj-tyhja" aria-hidden="true" />) : mokit.map((m) => (
+                <li key={m.id}>
+                  <AffiliateCTA partner="lomarengas" sid={`bookcta_cabin_${m.id}_${tag}`} destination={mokinSivu(m.slug, lang)}>
+                    {/* Lomarenkaan leima on syötteen kuvan alareunassa, ja logo on jo otsikkorivillä: kuvasta näkyy yläosa (Hero 1.1.2027). */}
+                    <span className="mj-rajaus"><img src={m.img} alt={nimeksi(m.name)} width={600} height={400} loading="lazy" decoding="async" /></span>
+                    <span>
+                      <b translate="no">{nimeksi(m.name)}, {m.place}</b>
+                      {m.p && m.sqm ? <span>{sidoLuvut(t.mokki.replace('{n}', String(m.p + (m.pe ?? 0))).replace('{m}', String(m.sqm)))}</span> : null}
+                    </span>
                   </AffiliateCTA>
                 </li>
               ))}
             </ul>
-            <p className="mb-3 mt-3 flex flex-wrap items-center gap-x-3 text-[14px] leading-snug">
-              <span className="max-sm:basis-full">{t.pickup}</span>
-              {AIRPORTS.map((iata) => (
-                <AffiliateCTA
-                  key={iata}
-                  partner="discovercars"
-                  sid={`bookcta_cars_${iata.toLowerCase()}_${tag}`}
-                  destination={iata}
-                  className="inline-flex min-h-[44px] items-center text-[15px] font-semibold text-[#002F6C] underline decoration-[#9DB4D2] underline-offset-4 hover:decoration-[#002F6C] sm:min-h-[32px]"
-                >
-                  {t.airport[iata]}
-                </AffiliateCTA>
-              ))}
-            </p>
-            <AffiliateCTA partner="discovercars" sid={`bookcta_cars_${tag}`} destination={pickupIata} className="lvy-nappi mt-auto w-full">
-              {c.findBestPrice}
+            <AffiliateCTA partner="hotels" sid={`bookcta_hotels_${tag}`} destination={paikka && p ? PAIKAN_HAKU[paikka] : hotelsQuery} className="lvy-nappi mj-nappi">
+              {p && sijat ? p.kaikki.replace('{kenen}', sijat.kenen) : t.kaikki}
             </AffiliateCTA>
-            <p className={PIENI}>{KUMPPANILINKKI[lang]}</p>
-          </Paneeli>
-        </div>
+          </div>
 
+          <div className="mj-kortti mj-auto">
+            <img src={AUTOKUVA} {...respImg(AUTOKUVA, 'card')} alt="" width={600} height={400} loading="lazy" decoding="async" />
+            <PhotoCredit src={AUTOKUVA} />
+            <div>
+              <h3>{sido(p ? p.auto.replace('{kentta}', p.kentat[kentta]) : t.auto)}</h3>
+              <ul>{t.autoEdut.map((e) => <li key={e}>{e}</li>)}</ul>
+              {!p && (
+                <p className="mj-kentat">
+                  <span>{t.kentat}</span>
+                  {KENTAT.map((k) => (
+                    <AffiliateCTA key={k} partner="discovercars" sid={`bookcta_cars_${k.toLowerCase()}_${tag}`} destination={k}>{(KENTAN_NIMI[lang] ?? LATIN)[k]}</AffiliateCTA>
+                  ))}
+                </p>
+              )}
+              <AffiliateCTA partner="discovercars" sid={`bookcta_cars_${tag}`} destination={kentta} className="lvy-nappi lvy-nappi--sini mj-nappi">{t.autoNappi}</AffiliateCTA>
+              <Yhteistyossa kumppanit={['discovercars']} />
+            </div>
+          </div>
+        </div>
+        <p className="mj-ehto">{t.ehto}</p>
       </div>
     </section>
-  );
-}
-
-/** Majoitus ja auto ovat samanlaiset: otsikko, kolme kuvakorttia ja yksi pinkki nappi alareunassa. */
-function Paneeli({ otsikko, teksti, children }: { otsikko: string; teksti: string; children: ReactNode }) {
-  return (
-    <div className="flex flex-col rounded-[26px] border-[1.5px] border-[#9DB4D2] bg-white p-3.5 pb-4 text-[#0F172A] shadow-[0_2px_6px_rgb(0_47_108/0.08),0_34px_60px_-34px_rgb(0_47_108/0.55)] sm:p-6">
-      <h3 className="px-1 font-heading text-2xl leading-tight sm:px-0 sm:text-[28px]">{otsikko}</h3>
-      <p className="mb-4 mt-1.5 text-base leading-relaxed text-pretty max-sm:hidden">{teksti}</p>
-      <div className="h-3 sm:hidden" />
-      {children}
-    </div>
   );
 }

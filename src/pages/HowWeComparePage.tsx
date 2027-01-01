@@ -57,13 +57,14 @@ export default function HowWeComparePage() {
 
       <main className="pt-16 pb-20 bg-deep-night min-h-screen">
         <PageBreadcrumb />
-        <div className="max-w-3xl mx-auto px-4 sm:px-6 pt-8">
+        <div className="mx-auto max-w-3xl px-4 pt-8 sm:px-6 lg:max-w-screen-2xl xl:px-8">
           <p className="text-vibe-pink text-xs font-semibold tracking-[0.25em] uppercase mb-3 text-center lg:text-left">{p.eyebrow}</p>
           <h1 className="font-heading text-5xl sm:text-6xl text-snow tracking-wide mb-5 text-center lg:text-left text-balance">{p.h1}</h1>
-          <p className="text-snow/85 text-lg leading-relaxed mb-10 text-pretty">{p.lead}</p>
+          <p className="mb-10 max-w-[68ch] text-lg leading-relaxed text-snow/85 text-pretty">{p.lead}</p>
 
           {/* Jokainen kysymys omana korttinaan (Vesa 4.10.2026: listat ja tekstit kortteihin, ei suoraan pohjalle).
               Ensimmäisen vastauksen perässä oikea, avattu faktapaneeli: lukija näkee, miltä tarkistettu kortti näyttää. */}
+          <div className="lg:columns-2 lg:gap-6 lg:[&_section]:break-inside-avoid">
           {p.sections.map((s, i) => (
             <div key={s.q}>
               <section className="mb-6 rounded-2xl border border-white/10 bg-white/[0.04] p-5 sm:p-7">
@@ -74,7 +75,7 @@ export default function HowWeComparePage() {
                 ))}
               </section>
               {i === 0 && esimerkki && (
-                <div className="mb-6 rounded-2xl border border-white/15 bg-deep-night p-5 sm:p-7">
+                <div className="mb-6 rounded-2xl border border-white/15 bg-deep-night p-5 sm:p-7 lg:break-inside-avoid">
                   <p className="text-snow font-semibold text-lg leading-snug text-balance">{esimerkki.title}</p>
                   <p className="text-snow/75 text-base mb-4">{esimerkki.destName}</p>
                   <TrustFacts activityId={esimerkki.id} avoinna menetelmaLinkki={false} />
@@ -82,12 +83,13 @@ export default function HowWeComparePage() {
               )}
             </div>
           ))}
+          </div>
 
           {/* Tarkistetut retket: data, ei teksti. Linkki kohdesivulle, jossa kortti on. */}
-          <section className="mb-6 mt-12 rounded-2xl border border-white/10 bg-white/[0.04] p-5 sm:p-7">
+          <section className="mb-6 mt-12 rounded-2xl border border-white/10 bg-white/[0.04] p-5 sm:p-7 lg:mt-6">
             <h2 className="font-heading text-3xl text-snow tracking-wide mb-2 text-balance max-lg:text-center">{p.checkedH2}</h2>
             <p className="text-snow/80 text-base leading-relaxed mb-4 text-pretty">{p.checkedLead}</p>
-            <ul className="divide-y divide-white/10">
+            <ul className="divide-y divide-white/10 lg:columns-2 lg:gap-12 lg:[&>li]:break-inside-avoid">
               {checked.map((c) => (
                 <li key={c.id} className="py-3">
                   <Link

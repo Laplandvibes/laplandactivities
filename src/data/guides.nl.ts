@@ -92,10 +92,10 @@ const guides: Guides = {
   categories: {
     adventure: {
       coversTitle: 'Wat arctisch avontuur hier betekent',
-      covers: "U kunt een sneeuwscootertocht maken van een paar uur tot een hele dag. U kunt ijskarten op een bevroren meer, een bevroren waterval beklimmen in Korouoma of slapen in een sneeuwhotel. In Kemi kunt u aan boord van een ijsbreker. In de zomer kunt u raften op de Kitkajoki.",
-      whenToGo: 'De meeste tochten zijn er van november tot en met maart, als er genoeg sneeuw en ijs ligt. Raften kan van het voorjaar tot in de herfst. Sneeuwhotels zijn alleen in de winter open.',
+      covers: "U kunt een sneeuwscootertocht maken van een paar uur tot een hele dag. U kunt ijskarten, vissen op een bevroren meer en naar de bevroren watervallen van Korouoma lopen. In Kemi gaat u aan boord van een ijsbreker en drijft u tussen het ijs.",
+      whenToGo: "De meeste tochten zijn er van november tot en met maart, als er genoeg sneeuw en ijs ligt. De ijsbreker vaart van december tot april.",
       chooseTitle: 'De juiste avontuurtocht kiezen',
-      choosing: 'Kies eerst de lengte. Een korte tocht is geschikt als u nog nooit een sneeuwscooter hebt bestuurd. Op een lange tocht komt u verder. De bestuurder van de sneeuwscooter heeft een rijbewijs nodig. Kinderen zitten vaak in de slee van de gids. Bij ijsklimmen gaat er een gids mee en is de uitrusting bij de prijs inbegrepen, maar u hebt een goede conditie nodig.',
+      choosing: "Kies eerst de lengte. Een korte tocht is geschikt als u nog nooit een sneeuwscooter hebt bestuurd. Op een lange tocht komt u verder. De bestuurder van de sneeuwscooter heeft een rijbewijs nodig. Kinderen zitten vaak in de slee van de gids.",
       bring: "U krijgt een thermopak, laarzen, handschoenen en een helm. Draag daaronder onderkleding van wol of technische stof en een warme trui. Neem een dunne muts mee die onder de helm past. Vergeet uw rijbewijs niet als u zelf rijdt. Houd uw telefoon in een binnenzak, want in de kou is de accu snel leeg.",
     },
     animals: {

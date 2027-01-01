@@ -95,10 +95,10 @@ const guides: Guides = {
   categories: {
     adventure: {
       coversTitle: 'What Arctic adventure means here',
-      covers: "You can ride a snowmobile from a couple of hours to a full day. You can drive ice karts on a frozen lake, climb a frozen waterfall in Korouoma or sleep in a snow hotel. In Kemi you can board an icebreaker. In summer you can go rafting on the Kitkajoki river.",
-      whenToGo: 'Most trips run from November to March, when there is enough snow and ice. Rafting is from spring to autumn. Snow hotels are open only in winter.',
+      covers: "You can ride a snowmobile from a couple of hours to a full day. You can drive ice karts, fish on a frozen lake and walk to the frozen waterfalls of Korouoma. In Kemi you can board an icebreaker and float among the ice.",
+      whenToGo: "Most trips run from November to March, when there is enough snow and ice. The icebreaker sails from December to April.",
       chooseTitle: 'Choosing an adventure tour',
-      choosing: "Choose the length first. A short trip is good if you have not driven a snowmobile before. A long trip takes you further. The driver needs a driving licence. Children often sit in the guide's sled. On an ice climb there is a guide and equipment is included, but you need to be fit.",
+      choosing: "Choose the length first. A short trip is good if you have not driven a snowmobile before. A long trip takes you further. The driver needs a driving licence. Children often sit in the guide's sled.",
       bring: "You get overalls, boots, gloves and a helmet. Wear woollen or technical base layers and a warm top underneath. Bring a thin hat that fits under the helmet. Remember your driving licence if you drive. Keep your phone in an inside pocket, because the battery runs down fast in the cold.",
     },
     animals: {

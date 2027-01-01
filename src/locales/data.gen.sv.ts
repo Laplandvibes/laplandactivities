@@ -6,7 +6,7 @@ const d: LangData = {
   "categories": {
     "adventure": {
       "name": "Äventyr",
-      "description": "Snöskotersafarier, iskarting, isklättring, forsränning och överlevnadskurser. Få adrenalinet att pumpa i den arktiska vildmarken."
+      "description": "Kör snöskoter eller iskart, pimpla på en frusen sjö, flyt bland isen eller gå till isfallen i Korouoma."
     },
     "animals": {
       "name": "Djurupplevelser",
@@ -18,7 +18,7 @@ const d: LangData = {
     },
     "winter-sports": {
       "name": "Vintersport",
-      "description": "Utförsåkning, längdskidor, snowboard, fatbike, snöskor och skridskor. Liftar finns på Ounasvaara, Levi, Ylläs, Ruka, Pyhä och Suomu."
+      "description": "Åk utför i Levi, Ylläs, Ruka, Pyhä, Ounasvaara eller Suomu. Med guide åker du längdskidor, går på snöskor eller cyklar fatbike."
     },
     "wellness": {
       "name": "Wellness och bastu",
@@ -30,11 +30,11 @@ const d: LangData = {
     },
     "summer": {
       "name": "Sommaräventyr",
-      "description": "Vandring under midnattssolen, kajakpaddling, forsränning, mountainbike, fiske, bärplockning och golf under det oändliga arktiska dagsljuset."
+      "description": "Paddla, vandra i Korouoma med guide eller följ med och fånga kungskrabba. I nationalparkerna vandrar du gratis på egen hand."
     },
     "food": {
       "name": "Mat och dryck",
-      "description": "Middag vid öppen eld i en kåta, bär- och svampplockning med guide och sik från Kukkolaforsen. Matupplevelser i Lappland efter säsong."
+      "description": "Middag eller smakprov vid elden, en trerättersmiddag, en runda till Rovaniemis restauranger och kungskrabba i Kirkenes."
     },
     "fishing": {
       "name": "Fiske och pimpelfiske",

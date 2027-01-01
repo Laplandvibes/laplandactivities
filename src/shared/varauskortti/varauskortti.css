@@ -1,0 +1,44 @@
+/* VARAUSKORTTI: mitat ja värit Vesan hyväksymästä mallista (Shared/rivitys-20270101/malli-varauskortti). Fontti on sivuston oma. */
+.vk-solu { container: vk-solu / inline-size; min-width: 0; }
+.vk :is(h3, h4, p, ul) { margin: 0; padding: 0; }
+.vk { position: relative; display: flex; flex-direction: column; height: 100%; overflow: hidden; border: 1px solid #9DB4D2; border-radius: 20px; background: #fff; box-shadow: 0 12px 26px -16px rgb(0 47 108 / .44); color: #0F172A; font-family: var(--font-body); }
+.vk:hover { border-color: #002F6C; }
+.vk-kuva { position: relative; aspect-ratio: 16 / 10; overflow: hidden; background: #DCE4EE; }
+.vk-kuva img { position: absolute; inset: 0; width: 100%; max-width: none; height: 100%; object-fit: cover; }
+.vk-levy { display: flex; flex: 1; flex-direction: column; min-width: 0; padding: 16px 18px 18px; }
+.vk-levy .vk-merkki { align-self: flex-start; margin-bottom: 9px; padding: 4px 10px; border-radius: 8px; background: #002F6C; color: #fff; font-size: 14px; font-weight: 650; line-height: 1.35; }
+.vk-levy :is(h3, h4) { font-family: var(--font-body); font-size: 21px; font-weight: 740; line-height: 1.2; letter-spacing: -.015em; color: #0F172A; text-wrap: balance; overflow-wrap: break-word; }
+.vk-levy .vk-kuka { margin-top: 4px; font-size: 16px; font-weight: 600; line-height: 1.35; text-wrap: pretty; }
+.vk-levy .vk-tiedot { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 10px; list-style: none; font-size: 15px; font-weight: 600; line-height: 1.3; color: #002F6C; }
+.vk-tiedot li { display: flex; align-items: center; gap: 6px; white-space: nowrap; }
+.vk-tiedot svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+/* Hinta on aina heti napin yläpuolella: kun kortti venyy rivin korkeimman mukaan, tyhjä tila jää hinnan yläpuolelle. */
+.vk-levy > :has(+ .vk-hinnat) { margin-bottom: 14px; }
+.vk-hinnat { display: grid; grid-template-columns: 1fr 1fr; margin: auto 0 14px; padding-top: 12px; border-top: 1px solid #DCE7F3; }
+.vk-hinnat p:only-child { grid-column: 1 / -1; }
+.vk-hinnat p + p { padding-left: 18px; border-left: 1px solid #DCE7F3; }
+.vk-hinnat b { display: block; font-size: 28px; font-weight: 780; line-height: 1.05; letter-spacing: -.02em; color: #002F6C; white-space: nowrap; }
+.vk-hinnat small { font-size: 16px; font-weight: 600; letter-spacing: 0; }
+.vk-hinnat span { display: block; margin-top: 2px; font-size: 15px; line-height: 1.35; color: #3F5068; }
+.vk-nappi { display: flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 20px; border-radius: 999px; background: #DB2777; color: #fff; font-size: 17px; font-weight: 700; line-height: 1.2; text-align: center; }
+.vk-nappi:hover { background: #BE185D; color: #fff; }
+.vk-nappi::after { content: ""; position: absolute; inset: 0; }
+.vk-nappi:focus-visible { outline: 3px solid #002F6C; outline-offset: 2px; }
+.vk-levy:not(:has(.vk-hinnat)) .vk-nappi { margin-top: auto; }
+.vk-levy > :has(+ .vk-nappi):not(.vk-hinnat) { margin-bottom: 16px; }
+/* Kuva tekstin viereen, kun solu on tarpeeksi leveä. Kaksi korttia rinnakkain 900 px:stä, ja yksinäinen täyttää rivin. */
+@container vk-solu (min-width: 500px) {
+  .vk { flex-direction: row; }
+  .vk-kuva { flex: none; width: 40%; aspect-ratio: auto; min-height: 272px; }
+  .vk-levy { padding: 20px 22px; }
+}
+@container vk-solu (min-width: 760px) { .vk-kuva { width: 48%; min-height: 320px; } .vk-levy { justify-content: center; padding: 26px 30px; } .vk-levy :is(h3, h4) { font-size: 26px; } .vk-nappi { flex: none; } .vk-levy .vk-hinnat, .vk-levy:not(:has(.vk-hinnat)) .vk-nappi { margin-top: 0; } }
+.vk-paalla { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
+.vk-paalla > * { pointer-events: auto; }
+.vk-piilo { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.vk-lisa { position: relative; z-index: 2; margin-top: 12px; font-size: 15px; line-height: 1.4; color: #334155; }
+.vk-hinnat > * + div { display: flex; flex-direction: column; justify-content: center; padding-left: 18px; border-left: 1px solid #DCE7F3; }
+.vk-hinnat > div:only-child { grid-column: 1 / -1; }
+@media (min-width: 1680px) { .vk-kuva { min-height: 300px; } .vk-levy :is(h3, h4) { font-size: 23px; } }
+html:lang(ko) .vk { word-break: keep-all; }
+@media (prefers-reduced-motion: reduce) { .vk, .vk * { transition: none !important; } }

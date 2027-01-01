@@ -1,3 +1,4 @@
+import { RETKET_KUMPPANILLA } from '../i18n/yhteistyossa';
 import { Fragment } from 'react';
 import { ArrowRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
@@ -43,7 +44,7 @@ export default function Hero({ omiaRetkia = false }: {
             {omiaRetkia ? (
               <Link to={to('/local-tours')} className="lvy-nappi">{c.primaryCta} <ArrowRight aria-hidden="true" /></Link>
             ) : (
-              <AffiliateCTA partner="activities" sid="hero_browse_lapland" destination="lappi-suomi-l2652" className="lvy-nappi">{c.primaryCta} <ArrowRight aria-hidden="true" /></AffiliateCTA>
+              <AffiliateCTA partner="activities" sid="hero_browse_lapland" destination="lappi-suomi-l2652" className="lvy-nappi">{RETKET_KUMPPANILLA[lang]} <ArrowRight aria-hidden="true" /></AffiliateCTA>
             )}
             <Link to={to('/destinations')} className="yo-reuna">{c.secondaryCta}</Link>
           </div>

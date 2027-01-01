@@ -77,7 +77,7 @@ function isBuyButton(el: Element, r: DOMRect): boolean {
 }
 
 /**
- * Napin alla tai vieressä oleva lyhyt merkintä ("Kumppanilinkki", "Mainos"). Se kuuluu nappiin: lippu ei saa peittää kumpaakaan
+ * Napin alla tai vieressä oleva lyhyt merkintä ("Mainoslinkki", "Mainos"). Se kuuluu nappiin: lippu ei saa peittää kumpaakaan
  * (hubin Aja Lappiin, 1280 x 800, 22.12.2026). Merkintä on usein pelkkä span, joten se etsitään napin sisaruksista, ei tagin mukaan.
  */
 function buyNotes(el: Element, r: DOMRect): DOMRect[] {

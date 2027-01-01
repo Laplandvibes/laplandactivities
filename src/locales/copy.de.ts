@@ -80,14 +80,14 @@ const de: SectionCopy = {
           name: 'Ounasjoki',
           badge: 'Äsche & Forelle',
           body: 'Der Fluss fließt rund 300 km von Enontekiö nach Rovaniemi. Hier fangen Sie Äschen und Forellen, aber keinen Lachs. In den Stromschnellen dürfen Sie ohne Genehmigung weder angeln noch eisangeln. Sie müssen die staatliche Fischereiabgabe zahlen und brauchen eine Genehmigung von Metsähallitus.',
-          crNote: 'Die Forelle ist vom 1. September bis 30. November geschützt. Die Äsche ist im südlichen Teil des Flusses, südlich des 67. Breitengrads, vom 1. April bis 31. Mai geschützt.',
+          crNote: 'Die Forelle ist vom 1. September bis 30. November geschützt. Die Äsche ist im südlichen Teil des Flusses, südlich des 67. Breitengrads, vom 1. April bis 31. Mai geschützt.',
           officialLabel: 'Genehmigung kaufen, eräluvat.fi (Ounasjoki)',
         },
         {
           name: 'Ivalojoki',
           badge: 'Äsche & Forelle, montags gesperrt',
-          body: 'Der Fluss mündet in den Inarisee, und hier wird auch Gold gewaschen. Im Sommer 2026 durfte man zwischen Toloskoski und Appisjokisuu vom 17. Juni bis 31. August angeln. Montags war das Angeln verboten.',
-          crNote: 'Hat eine Forelle eine Fettflosse und ist sie kürzer als 50 cm, setzen Sie sie zurück. Die Forelle ist vom 1. September bis 30. November geschützt.',
+          body: 'Der Fluss mündet in den Inarisee, und hier wird auch Gold gewaschen. Im Sommer 2026 durfte man zwischen Toloskoski und Appisjokisuu vom 17. Juni bis 31. August angeln. Montags war das Angeln verboten.',
+          crNote: 'Hat eine Forelle eine Fettflosse und ist sie kürzer als 50 cm, setzen Sie sie zurück. Die Forelle ist vom 1. September bis 30. November geschützt.',
           officialLabel: 'Genehmigung kaufen, eräluvat.fi Gebiet 1581',
         },
         {
@@ -249,8 +249,8 @@ const de: SectionCopy = {
     destinations: 'Reiseziele',
     categories: 'Kategorien',
     about: 'Über uns', fishing: 'Angeln',
-    bookCta: 'Touren ansehen',
-    bookCtaShort: 'Touren ansehen',
+    bookCta: 'Alle Touren',
+    bookCtaShort: 'Alle Touren',
     allDestinations: 'Alle Reiseziele →',
     allCategories: 'Alle Kategorien →',
   },
@@ -303,7 +303,7 @@ const de: SectionCopy = {
     h2: (n, place) => `${['', '', '', 'Drei', 'Vier', 'Fünf', 'Sechs'][n] || n} geprüfte Touren in ${place}`,
     lede: (date) => `Am ${date} haben wir die Seite jeder Tour geöffnet und geprüft, ob sie noch angeboten wird. Preis und freie Termine stehen auf der Partnerseite, deshalb nennen wir sie hier nicht.`,
     cta: "Verfügbarkeit prüfen",
-    disclosure: "Wir erhalten eine Provision, wenn Sie über den Link buchen. Der Preis ist für Sie derselbe.",
+    disclosure: "Diese Seite enthält Werbelinks.",
   },
   hotelsStrip: {
     kicker: 'Wo Sie übernachten',
@@ -330,9 +330,9 @@ const de: SectionCopy = {
     stayNearbyDesc: "Glas-Iglus, Hütten und Hotels.",
     compareHotels: "Unterkünfte vergleichen",
     rentCar: 'Mietwagen',
-    rentCarDesc: 'Ab den Flughäfen Rovaniemi, Kittilä, Ivalo und Kemi. Winterreifen sind im Preis enthalten.',
+    rentCarDesc: 'Ab den Flughäfen Rovaniemi, Kittilä, Ivalo und Kemi.',
     findBestPrice: 'Preise vergleichen',
-    disclaimer: 'Auf dieser Seite gibt es Partnerlinks. Wir erhalten eine Provision, wenn Sie darüber buchen. Der Preis ist für Sie derselbe.',
+    disclaimer: "Diese Seite enthält Werbelinks.",
   },
   newsletter: {
     eyebrow: 'Der #LaplandVibes-Newsletter',
@@ -540,7 +540,7 @@ const de: SectionCopy = {
   },
   about: {
     metaTitle: "Wer ich bin und wie ich Lappland-Touren auswähle",
-    metaDescription: "Ich bin Vesa Pesola und mache LaplandActivities. Ich erkläre, wie Lappland-Touren auf die Seite kommen, wie man bucht und wann ich Provision erhalte.",
+    metaDescription: "Ich bin Vesa Pesola und mache LaplandActivities. Ich erkläre, wie Lappland-Touren auf die Seite kommen, wie man bucht und was ich vorher prüfe.",
     eyebrow: "Über die Website",
     h1: "Wer hinter LaplandActivities steht",
     lead: "Hier sehen Sie, was Sie in Lappland unternehmen und bei wem Sie eine Tour buchen können.",
@@ -551,9 +551,6 @@ const de: SectionCopy = {
       "Jede Tour hat einen namentlich genannten Veranstalter und ist buchbar. Außerdem zeige ich kostenlose öffentliche Ziele wie Nationalparks.",
       "Saison, Dauer und Inhalt jeder Tour prüfe ich auf der Seite des Veranstalters oder von GetYourGuide, bevor ich sie hier aufnehme.",
     ],
-    earnH2: "Womit ich Geld verdiene",
-    earnBody: "Wenn Sie über meinen Link bei GetYourGuide, Sembo, Lomarengas, Trip.com oder DiscoverCars buchen, erhalte ich eine Provision. Sie zahlen denselben Preis wie auf der Website des Partners. Unternehmen können auch Werbeplätze kaufen, und Anzeigen sind gekennzeichnet. Die Provision entscheidet nicht über die Reihenfolge der Touren.",
-    earnLocal: "Wenn Sie die Tour eines lokalen Unternehmens über meine Website buchen, zahlt mir das Unternehmen eine Provision.",
     notH2: "Was ich nicht mache",
     notItems: [
       "Ich veranstalte und verkaufe keine Touren. Die Buchungs- und Stornobedingungen stammen vom Veranstalter oder vom Buchungsdienst.",
@@ -569,7 +566,7 @@ const de: SectionCopy = {
     ],
     contactH2: "Kontakt",
     contactBody: "Ob Sie verreisen, Touren veranstalten oder Partner werden möchten, schreiben Sie an info@laplandvibes.com. Ich antworte auf Finnisch oder Englisch.",
-    termsLead: "Die vollständige Offenlegung der Partnerlinks und unsere redaktionellen Grundsätze finden Sie in unseren",
+    termsLead: "Unsere redaktionellen Grundsätze und die Erklärung der Werbelinks stehen in unseren",
     termsLink: "Nutzungsbedingungen",
     termsAfter: ".",
     backHome: "Zurück zur Startseite",
@@ -692,18 +689,10 @@ const de: SectionCopy = {
         },
         {
           "q": "Wie entsteht die Reihenfolge?",
-          "a": "Zuerst kommen die Touren der aktuellen Saison. Die Provision beeinflusst die Reihenfolge nicht.",
+          "a": "Zuerst kommen die Touren der aktuellen Saison.",
           "body": [
             "Die Redaktion entscheidet, in welcher Reihenfolge die Touren erscheinen.",
             "Eine bezahlte Karte ist als Partner gekennzeichnet. Sie steht immer nach der ersten Tour."
-          ]
-        },
-        {
-          "q": "Womit verdienen wir Geld?",
-          "a": "Wir erhalten eine Provision, wenn Sie über unseren Link buchen.",
-          "body": [
-            "GetYourGuide zahlt die Provision. Sie zahlen denselben Preis wie alle anderen.",
-            "Die Provision ändert weder die Zahlen noch das, was wir schreiben."
           ]
         }
       ],

@@ -15,7 +15,7 @@ export const categories: Category[] = [
   {
     slug: 'adventure',
     name: 'Adventure',
-    description: 'Snowmobile safaris, ice karting, ice climbing, river rafting, and survival courses. Get your adrenaline pumping in the Arctic wilderness.',
+    description: "Drive a snowmobile or an ice kart, fish on a frozen lake, float among the ice or walk to the icefalls of Korouoma.",
     // 🔴 Ikoni oli Bike, mutta kategoriassa EI OLE yhtaan pyorailyaktiviteettia:
     // 14 aktiviteettia, joista 13 talvea ja 1 koskenlasku (mitattu 21.9.2026).
     // Pyora lupasi jotain mita sivulla ei ole. Zap = adrenaliini, jota kuvaus lupaa.
@@ -42,7 +42,7 @@ export const categories: Category[] = [
   {
     slug: 'winter-sports',
     name: 'Winter Sports',
-    description: 'Downhill, cross-country, snowboarding, fat biking, snowshoeing and ice skating. Lifts run at Ounasvaara, Levi, Ylläs, Ruka, Pyhä and Suomu.',
+    description: "Ski the slopes of Levi, Ylläs, Ruka, Pyhä, Ounasvaara or Suomu. With a guide you can ski cross-country, snowshoe or ride a fat bike.",
     icon: Mountain,
     color: 'bg-cyan/10 text-cyan border-cyan/20',
     image: HERO.snowyForest,  // snowy forest sunlight, no text
@@ -66,7 +66,7 @@ export const categories: Category[] = [
   {
     slug: 'summer',
     name: 'Summer Adventures',
-    description: 'Midnight sun hiking, kayaking, river rafting, mountain biking, fishing, berry picking, and golf under the endless Arctic daylight.',
+    description: "Paddle, hike in Korouoma with a guide or go out to catch king crab. In the national parks you can hike on your own for free.",
     icon: Sun,
     color: 'bg-orange/10 text-orange border-orange/20',
     image: HERO.midnightSun,  // midnight-sun summer hike (was a winter aurora PNG)
@@ -74,7 +74,7 @@ export const categories: Category[] = [
   {
     slug: 'food',
     name: 'Food & Drink',
-    description: 'Dinner by an open fire in a kota, guided berry and mushroom foraging, and whitefish from the Kukkolankoski rapids. Food experiences in Lapland by season.',
+    description: "Dinner or tastings by the fire, a three-course dinner, a walk through Rovaniemi's restaurants and king crab in Kirkenes.",
     icon: Utensils,
     color: 'bg-pink/10 text-pink border-pink/20',
     image: MKT.campfireTripod,  // campfire cooking with tripod, no text

@@ -21,7 +21,7 @@ export const CHOICES: Record<Lang, ChoiceCopy> = {
       summer: 'Miten haluat viettää kesäpäivän?', fishing: 'Mitä haluat kalastaa?',
     },
     c: {
-      adventure: { snowmobile: ['Moottorikelkat', 'Safarit metsään ja tunturiin'], karting: ['Jääkarting', 'Vauhtia jäisellä radalla'], pilkki: ['Pilkkiminen', 'Oppaan kanssa järven jäälle'], ice: ['Jää ja lumi', 'Jäänmurtaja, jääputoukset ja lumihotelli'] },
+      adventure: { snowmobile: ['Moottorikelkat', 'Safarit metsään ja tunturiin'], karting: ['Jääkarting', 'Vauhtia jäisellä radalla'], pilkki: ['Pilkkiminen', 'Oppaan kanssa järven jäälle'], ice: ['Jää, lumi ja koski', 'Jäänmurtaja, jääputoukset, lumihotelli ja koskenlasku'] },
       animals: { husky: ['Huskyt', 'Valjakkoajelut ja kennelvierailut'], reindeer: ['Porot', 'Porotilat ja rekiajelut'], bear: ['Karhut', 'Ranuan eläinpuisto ja karhujen katselu'] },
       'northern-lights': { bus: ['Autolla tai bussilla', 'Opas etsii illan parhaan paikan'], snowshoes: ['Lumikengillä', 'Hiljaisessa metsässä, lopuksi nuotio'], sled: ['Moottorikelkalla', 'Iltasafari metsäreittejä pitkin'], camera: ['Kameran kanssa', 'Opas neuvoo kuvaamisessa tai kuvaa sinut'] },
       'winter-sports': { downhill: ['Laskettelu', 'Lapin hiihtokeskukset'], xc: ['Hiihto', 'Ladut Pallaksen maisemissa'], snowshoe: ['Lumikenkäily', 'Vanhan metsän hiljaisuudessa'], fatbike: ['Läskipyöräily', 'Leveillä renkailla lumisessa metsässä'] },
@@ -40,7 +40,7 @@ export const CHOICES: Record<Lang, ChoiceCopy> = {
       summer: 'How would you like to spend a summer day?', fishing: 'What would you like to catch?',
     },
     c: {
-      adventure: { snowmobile: ['Snowmobiles', 'Safaris into forests and fells'], karting: ['Ice karting', 'Speed on a frozen track'], pilkki: ['Ice fishing', 'Out on a frozen lake with a guide'], ice: ['Ice and snow', 'Icebreaker, icefalls and a snow hotel'] },
+      adventure: { snowmobile: ['Snowmobiles', 'Safaris into forests and fells'], karting: ['Ice karting', 'Speed on a frozen track'], pilkki: ['Ice fishing', 'Out on a frozen lake with a guide'], ice: ['Ice, snow and rapids', 'Icebreaker, icefalls, a snow hotel and rafting'] },
       animals: { husky: ['Huskies', 'Sled rides and kennel visits'], reindeer: ['Reindeer', 'Reindeer farms and sleigh rides'], bear: ['Bears', 'Ranua Wildlife Park and bear watching'] },
       'northern-lights': { bus: ['By car or bus', 'The guide looks for the best spot of the night'], snowshoes: ['On snowshoes', 'Through a silent forest to a campfire'], sled: ['By snowmobile', 'An evening safari on forest trails'], camera: ['With a camera', 'The guide helps you shoot or takes your photo'] },
       'winter-sports': { downhill: ['Downhill skiing', 'Lapland’s ski resorts'], xc: ['Cross-country skiing', 'Trails in the Pallas landscape'], snowshoe: ['Snowshoeing', 'In the quiet of an old forest'], fatbike: ['Fat biking', 'Wide tyres on a snowy forest trail'] },
@@ -59,7 +59,7 @@ export const CHOICES: Record<Lang, ChoiceCopy> = {
       summer: 'Hur vill du tillbringa en sommardag?', fishing: 'Vad vill du fiska?',
     },
     c: {
-      adventure: { snowmobile: ['Snöskoter', 'Safarier i skog och på fjäll'], karting: ['Iskarting', 'Fart på en isbana'], pilkki: ['Pimpelfiske', 'Med guide ut på sjöisen'], ice: ['Is och snö', 'Isbrytare, isfall och snöhotell'] },
+      adventure: { snowmobile: ['Snöskoter', 'Safarier i skog och på fjäll'], karting: ['Iskarting', 'Fart på en isbana'], pilkki: ['Pimpelfiske', 'Med guide ut på sjöisen'], ice: ['Is, snö och fors', 'Isbrytare, isfall, snöhotell och forsränning'] },
       animals: { husky: ['Huskyer', 'Slädturer och besök på hundgård'], reindeer: ['Renar', 'Rengårdar och slädturer'], bear: ['Björnar', 'Ranua djurpark och björnskådning'] },
       'northern-lights': { bus: ['Med bil eller buss', 'Guiden letar upp kvällens bästa plats'], snowshoes: ['På snöskor', 'Genom tyst skog till en lägereld'], sled: ['Med snöskoter', 'Kvällssafari längs skogsleder'], camera: ['Med kamera', 'Guiden hjälper dig att fota eller tar en bild på dig'] },
       'winter-sports': { downhill: ['Utförsåkning', 'Lapplands skidorter'], xc: ['Längdskidåkning', 'Spår i Pallaslandskapet'], snowshoe: ['Snöskovandring', 'I den gamla skogens tystnad'], fatbike: ['Fatbike', 'Breda däck i snöig skog'] },
@@ -78,7 +78,7 @@ export const CHOICES: Record<Lang, ChoiceCopy> = {
       summer: 'Wie möchten Sie einen Sommertag verbringen?', fishing: 'Was möchten Sie fangen?',
     },
     c: {
-      adventure: { snowmobile: ['Schneemobile', 'Safaris in Wald und Fjäll'], karting: ['Eiskarting', 'Tempo auf der Eisbahn'], pilkki: ['Eisangeln', 'Mit Guide auf den zugefrorenen See'], ice: ['Eis und Schnee', 'Eisbrecher, Eisfälle und Schneehotel'] },
+      adventure: { snowmobile: ['Schneemobile', 'Safaris in Wald und Fjäll'], karting: ['Eiskarting', 'Tempo auf der Eisbahn'], pilkki: ['Eisangeln', 'Mit Guide auf den zugefrorenen See'], ice: ['Eis, Schnee und Stromschnellen', 'Eisbrecher, Eisfälle, Schneehotel und Rafting'] },
       animals: { husky: ['Huskys', 'Schlittenfahrten und Besuche im Kennel'], reindeer: ['Rentiere', 'Rentierfarmen und Schlittenfahrten'], bear: ['Bären', 'Wildpark Ranua und Bärenbeobachtung'] },
       'northern-lights': { bus: ['Mit Auto oder Bus', 'Der Guide sucht den besten Platz des Abends'], snowshoes: ['Auf Schneeschuhen', 'Durch stillen Wald ans Lagerfeuer'], sled: ['Mit dem Schneemobil', 'Abendsafari auf Waldwegen'], camera: ['Mit Kamera', 'Der Guide hilft beim Fotografieren oder fotografiert Sie'] },
       'winter-sports': { downhill: ['Skifahren', 'Die Skigebiete Lapplands'], xc: ['Langlauf', 'Loipen in der Pallas-Landschaft'], snowshoe: ['Schneeschuhwandern', 'In der Stille eines alten Waldes'], fatbike: ['Fatbike', 'Mit breiten Reifen durch den Schneewald'] },
@@ -97,7 +97,7 @@ export const CHOICES: Record<Lang, ChoiceCopy> = {
       summer: 'Comment souhaitez-vous passer une journée d’été ?', fishing: 'Que souhaitez-vous pêcher ?',
     },
     c: {
-      adventure: { snowmobile: ['Motoneige', 'Safaris en forêt et sur les fjälls'], karting: ['Karting sur glace', 'De la vitesse sur une piste gelée'], pilkki: ['Pêche sur glace', 'Sur un lac gelé avec un guide'], ice: ['Glace et neige', 'Brise-glace, cascades gelées et hôtel de neige'] },
+      adventure: { snowmobile: ['Motoneige', 'Safaris en forêt et sur les fjälls'], karting: ['Karting sur glace', 'De la vitesse sur une piste gelée'], pilkki: ['Pêche sur glace', 'Sur un lac gelé avec un guide'], ice: ['Glace, neige et rapides', 'Brise-glace, cascades gelées, hôtel de neige et rafting'] },
       animals: { husky: ['Huskies', 'Balades en traîneau et visites de chenil'], reindeer: ['Rennes', 'Fermes de rennes et balades en traîneau'], bear: ['Ours', 'Parc animalier de Ranua et observation des ours'] },
       'northern-lights': { bus: ['En voiture ou en bus', 'Le guide cherche le meilleur endroit du soir'], snowshoes: ['En raquettes', 'Dans la forêt silencieuse, puis un feu de camp'], sled: ['En motoneige', 'Safari du soir sur les pistes forestières'], camera: ['Avec un appareil photo', 'Le guide vous conseille ou vous photographie'] },
       'winter-sports': { downhill: ['Ski alpin', 'Les stations de ski de Laponie'], xc: ['Ski de fond', 'Des pistes dans le paysage de Pallas'], snowshoe: ['Raquettes', 'Dans le silence d’une forêt ancienne'], fatbike: ['Fatbike', 'Pneus larges dans la forêt enneigée'] },
@@ -116,7 +116,7 @@ export const CHOICES: Record<Lang, ChoiceCopy> = {
       summer: '¿Cómo quiere pasar un día de verano?', fishing: '¿Qué quiere pescar?',
     },
     c: {
-      adventure: { snowmobile: ['Motos de nieve', 'Safaris por bosques y montes'], karting: ['Karting sobre hielo', 'Velocidad en una pista helada'], pilkki: ['Pesca en hielo', 'Con guía sobre un lago helado'], ice: ['Hielo y nieve', 'Rompehielos, cascadas heladas y hotel de nieve'] },
+      adventure: { snowmobile: ['Motos de nieve', 'Safaris por bosques y montes'], karting: ['Karting sobre hielo', 'Velocidad en una pista helada'], pilkki: ['Pesca en hielo', 'Con guía sobre un lago helado'], ice: ['Hielo, nieve y rápidos', 'Rompehielos, cascadas heladas, hotel de nieve y rafting'] },
       animals: { husky: ['Huskies', 'Paseos en trineo y visitas al criadero'], reindeer: ['Renos', 'Granjas de renos y paseos en trineo'], bear: ['Osos', 'Parque de Ranua y observación de osos'] },
       'northern-lights': { bus: ['En coche o autobús', 'El guía busca el mejor lugar de la noche'], snowshoes: ['Con raquetas', 'Por el bosque en silencio hasta la hoguera'], sled: ['En moto de nieve', 'Safari nocturno por pistas forestales'], camera: ['Con cámara', 'El guía le ayuda a fotografiar o le hace la foto'] },
       'winter-sports': { downhill: ['Esquí alpino', 'Las estaciones de esquí de Laponia'], xc: ['Esquí de fondo', 'Pistas en el paisaje de Pallas'], snowshoe: ['Raquetas de nieve', 'En el silencio de un bosque antiguo'], fatbike: ['Fatbike', 'Ruedas anchas por el bosque nevado'] },
@@ -135,7 +135,7 @@ export const CHOICES: Record<Lang, ChoiceCopy> = {
       summer: 'Come vuole passare una giornata d’estate?', fishing: 'Che cosa vuole pescare?',
     },
     c: {
-      adventure: { snowmobile: ['Motoslitte', 'Safari nei boschi e sui fjell'], karting: ['Karting su ghiaccio', 'Velocità su una pista ghiacciata'], pilkki: ['Pesca sul ghiaccio', 'Con la guida sul lago ghiacciato'], ice: ['Ghiaccio e neve', 'Rompighiaccio, cascate ghiacciate e hotel di neve'] },
+      adventure: { snowmobile: ['Motoslitte', 'Safari nei boschi e sui fjell'], karting: ['Karting su ghiaccio', 'Velocità su una pista ghiacciata'], pilkki: ['Pesca sul ghiaccio', 'Con la guida sul lago ghiacciato'], ice: ['Ghiaccio, neve e rapide', 'Rompighiaccio, cascate ghiacciate, hotel di neve e rafting'] },
       animals: { husky: ['Husky', 'Gite in slitta e visite al canile'], reindeer: ['Renne', 'Fattorie di renne e gite in slitta'], bear: ['Orsi', 'Parco di Ranua e osservazione degli orsi'] },
       'northern-lights': { bus: ['In auto o in autobus', 'La guida cerca il posto migliore della serata'], snowshoes: ['Con le ciaspole', 'Nel bosco silenzioso fino al falò'], sled: ['In motoslitta', 'Safari serale sui sentieri del bosco'], camera: ['Con la macchina fotografica', 'La guida la aiuta a fotografare o la ritrae'] },
       'winter-sports': { downhill: ['Sci alpino', 'Le stazioni sciistiche della Lapponia'], xc: ['Sci di fondo', 'Piste nel paesaggio di Pallas'], snowshoe: ['Ciaspole', 'Nel silenzio di un bosco antico'], fatbike: ['Fatbike', 'Ruote larghe nel bosco innevato'] },
@@ -154,7 +154,7 @@ export const CHOICES: Record<Lang, ChoiceCopy> = {
       summer: 'Hoe wilt u een zomerdag doorbrengen?', fishing: 'Wat wilt u vangen?',
     },
     c: {
-      adventure: { snowmobile: ['Sneeuwscooters', 'Safari’s door bos en fjäll'], karting: ['IJskarten', 'Snelheid op een ijsbaan'], pilkki: ['IJsvissen', 'Met een gids op het bevroren meer'], ice: ['IJs en sneeuw', 'IJsbreker, bevroren watervallen en sneeuwhotel'] },
+      adventure: { snowmobile: ['Sneeuwscooters', 'Safari’s door bos en fjäll'], karting: ['IJskarten', 'Snelheid op een ijsbaan'], pilkki: ['IJsvissen', 'Met een gids op het bevroren meer'], ice: ['IJs, sneeuw en wildwater', 'IJsbreker, bevroren watervallen, sneeuwhotel en raften'] },
       animals: { husky: ['Husky’s', 'Sledetochten en kennelbezoeken'], reindeer: ['Rendieren', 'Rendierboerderijen en sledetochten'], bear: ['Beren', 'Dierenpark Ranua en beren kijken'] },
       'northern-lights': { bus: ['Met auto of bus', 'De gids zoekt de beste plek van de avond'], snowshoes: ['Op sneeuwschoenen', 'Door stil bos naar een kampvuur'], sled: ['Met de sneeuwscooter', 'Avondsafari over bospaden'], camera: ['Met een camera', 'De gids helpt u fotograferen of maakt uw foto'] },
       'winter-sports': { downhill: ['Alpineskiën', 'De skigebieden van Lapland'], xc: ['Langlaufen', 'Loipes in het landschap van Pallas'], snowshoe: ['Sneeuwschoenwandelen', 'In de stilte van een oud bos'], fatbike: ['Fatbiken', 'Met brede banden door een besneeuwd bos'] },
@@ -173,7 +173,7 @@ export const CHOICES: Record<Lang, ChoiceCopy> = {
       summer: 'Como você quer passar um dia de verão?', fishing: 'O que você quer pescar?',
     },
     c: {
-      adventure: { snowmobile: ['Motos de neve', 'Safáris por florestas e montes'], karting: ['Kart no gelo', 'Velocidade em uma pista congelada'], pilkki: ['Pesca no gelo', 'Com guia sobre um lago congelado'], ice: ['Gelo e neve', 'Quebra-gelo, cachoeiras congeladas e hotel de neve'] },
+      adventure: { snowmobile: ['Motos de neve', 'Safáris por florestas e montes'], karting: ['Kart no gelo', 'Velocidade em uma pista congelada'], pilkki: ['Pesca no gelo', 'Com guia sobre um lago congelado'], ice: ['Gelo, neve e corredeiras', 'Quebra-gelo, cachoeiras congeladas, hotel de neve e rafting'] },
       animals: { husky: ['Huskies', 'Passeios de trenó e visitas ao canil'], reindeer: ['Renas', 'Fazendas de renas e passeios de trenó'], bear: ['Ursos', 'Parque de Ranua e observação de ursos'] },
       'northern-lights': { bus: ['De carro ou ônibus', 'O guia procura o melhor lugar da noite'], snowshoes: ['Com raquetes de neve', 'Pela floresta silenciosa até a fogueira'], sled: ['De moto de neve', 'Safári noturno por trilhas na floresta'], camera: ['Com câmera', 'O guia ajuda você a fotografar ou tira sua foto'] },
       'winter-sports': { downhill: ['Esqui alpino', 'As estações de esqui da Lapônia'], xc: ['Esqui cross-country', 'Pistas na paisagem de Pallas'], snowshoe: ['Raquetes de neve', 'No silêncio de uma floresta antiga'], fatbike: ['Fatbike', 'Pneus largos na floresta nevada'] },
@@ -192,7 +192,7 @@ export const CHOICES: Record<Lang, ChoiceCopy> = {
       summer: '夏の一日をどう過ごしますか？', fishing: '何を釣りたいですか？',
     },
     c: {
-      adventure: { snowmobile: ['スノーモービル', '森とフェルを走るサファリ'], karting: ['アイスカート', '氷のコースを疾走'], pilkki: ['氷上釣り', 'ガイドと凍った湖の上へ'], ice: ['氷と雪', '砕氷船、氷瀑、スノーホテル'] },
+      adventure: { snowmobile: ['スノーモービル', '森とフェルを走るサファリ'], karting: ['アイスカート', '氷のコースを疾走'], pilkki: ['氷上釣り', 'ガイドと凍った湖の上へ'], ice: ['氷と雪と急流', '砕氷船、氷瀑、スノーホテル、ラフティング'] },
       animals: { husky: ['ハスキー', '犬ぞりと犬舎の見学'], reindeer: ['トナカイ', 'トナカイ牧場とそり'], bear: ['クマ', 'ラヌア動物園とクマの観察'] },
       'northern-lights': { bus: ['車やバスで', 'ガイドがその夜の最適な場所を探します'], snowshoes: ['スノーシューで', '静かな森を歩き、最後は焚き火'], sled: ['スノーモービルで', '森の道を走る夜のサファリ'], camera: ['カメラと一緒に', 'ガイドが撮影を手伝うか、記念写真を撮ります'] },
       'winter-sports': { downhill: ['スキー、スノーボード', 'ラップランドのスキー場'], xc: ['クロスカントリースキー', 'パッラスの景色の中のコース'], snowshoe: ['スノーシュー', '古い森の静けさの中へ'], fatbike: ['ファットバイク', '太いタイヤで雪の森へ'] },
@@ -211,7 +211,7 @@ export const CHOICES: Record<Lang, ChoiceCopy> = {
       summer: '여름날을 어떻게 보내고 싶으신가요?', fishing: '무엇을 낚고 싶으신가요?',
     },
     c: {
-      adventure: { snowmobile: ['스노모빌', '숲과 산을 달리는 사파리'], karting: ['아이스 카트', '얼음 트랙에서 즐기는 속도'], pilkki: ['얼음낚시', '가이드와 함께 얼어붙은 호수로'], ice: ['얼음과 눈', '쇄빙선, 얼음 폭포, 스노 호텔'] },
+      adventure: { snowmobile: ['스노모빌', '숲과 산을 달리는 사파리'], karting: ['아이스 카트', '얼음 트랙에서 즐기는 속도'], pilkki: ['얼음낚시', '가이드와 함께 얼어붙은 호수로'], ice: ['얼음, 눈, 급류', '쇄빙선, 얼음 폭포, 스노 호텔, 래프팅'] },
       animals: { husky: ['허스키', '썰매 타기와 견사 방문'], reindeer: ['순록', '순록 농장과 썰매'], bear: ['곰', '라누아 동물원과 곰 관찰'] },
       'northern-lights': { bus: ['차나 버스로', '가이드가 그날 밤 가장 좋은 곳을 찾습니다'], snowshoes: ['스노슈로', '고요한 숲을 지나 모닥불까지'], sled: ['스노모빌로', '숲길을 달리는 저녁 사파리'], camera: ['카메라와 함께', '가이드가 촬영을 돕거나 사진을 찍어 줍니다'] },
       'winter-sports': { downhill: ['알파인 스키', '라플란드의 스키장'], xc: ['크로스컨트리 스키', '팔라스 풍경 속 코스'], snowshoe: ['스노슈잉', '오래된 숲의 고요 속으로'], fatbike: ['팻바이크', '넓은 타이어로 눈 덮인 숲을'] },
@@ -230,7 +230,7 @@ export const CHOICES: Record<Lang, ChoiceCopy> = {
       summer: '您想怎样度过夏日？', fishing: '您想钓什么？',
     },
     c: {
-      adventure: { snowmobile: ['雪地摩托', '穿越森林和山丘的旅程'], karting: ['冰上卡丁车', '在冰面赛道上飞驰'], pilkki: ['冰钓', '随向导走上结冰的湖面'], ice: ['冰与雪', '破冰船、冰瀑和雪屋酒店'] },
+      adventure: { snowmobile: ['雪地摩托', '穿越森林和山丘的旅程'], karting: ['冰上卡丁车', '在冰面赛道上飞驰'], pilkki: ['冰钓', '随向导走上结冰的湖面'], ice: ['冰、雪与急流', '破冰船、冰瀑、雪屋酒店和漂流'] },
       animals: { husky: ['哈士奇', '狗拉雪橇和犬舍参观'], reindeer: ['驯鹿', '驯鹿农场和雪橇'], bear: ['熊', '拉努阿野生动物园和观熊'] },
       'northern-lights': { bus: ['乘车或巴士', '向导寻找当晚最佳地点'], snowshoes: ['穿雪鞋', '穿过寂静森林，围坐篝火'], sled: ['骑雪地摩托', '沿林间小道的夜间旅程'], camera: ['带上相机', '向导指导拍摄或为您拍照'] },
       'winter-sports': { downhill: ['高山滑雪', '拉普兰的滑雪场'], xc: ['越野滑雪', 'Pallas风光中的雪道'], snowshoe: ['雪鞋徒步', '走进古老森林的寂静'], fatbike: ['胖胎自行车', '宽胎穿行雪林'] },

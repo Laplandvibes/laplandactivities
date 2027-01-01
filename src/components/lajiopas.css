@@ -1,0 +1,32 @@
+/* Apu valintaan kategoriasivulla (components/LajiOpas.tsx). Nimet alkavat lo-. */
+.lo { font-family: var(--font-body); color: #0F172A; }
+.lo-lahde { margin-top: 15px; font-size: 15px; line-height: 1.5; color: #334155; text-wrap: pretty; }
+.lo-varusteet { display: grid; gap: 16px; }
+.lo-lista { display: flex; flex-direction: column; overflow: hidden; border: 1.5px solid #9DB4D2; border-radius: 22px; background: #fff; box-shadow: 0 2px 4px rgb(0 47 108 / .07), 0 24px 40px -26px rgb(0 47 108 / .55); }
+.lo-lista > img { display: block; width: 100%; height: 210px; object-fit: cover; object-position: 62% 30%; }
+.lo-lista > div { padding: 18px 16px 20px; }
+.lo-lista ul { display: grid; gap: 7px; margin: 10px 0 0; padding: 0; list-style: none; font-size: 16.5px; line-height: 1.38; }
+.lo-lista li { position: relative; padding-left: 27px; text-wrap: pretty; }
+.lo-lista li::before { content: ""; position: absolute; left: 4px; top: .36em; width: 12px; height: 6.5px; border: solid #0B7A51; border-width: 0 0 2.5px 2.5px; transform: rotate(-45deg); }
+@media (min-width: 640px) { .lo-lista > div { padding: 22px 24px 24px; } .lo-lista > img { height: 280px; } }
+@media (min-width: 1024px) {
+  .lo-varusteet { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .lo-lista > img { flex: 1 1 260px; min-height: 260px; height: 0; }
+}
+.lo-lista h3 { font-family: var(--font-body); font-size: 24px; font-weight: 740; line-height: 1.15; letter-spacing: -.028em; color: #0F172A; }
+/* Opaskortti on kaupan kortti, jossa tiedot ovat kahdella omalla rivillä. Viisi korttia: kaksi riviä, ensin kaksi ja sitten kolme. */
+.lo-kortit { display: grid; gap: 18px; }
+.lo-kortti .vk-kuka { font-weight: 450; color: #334155; }
+.lo-kortti .vk-tiedot { order: 1; flex-direction: column; gap: 7px; margin-bottom: 14px; margin-top: 0; }
+.lo-kortti .vk-hinnat { margin: 12px 0 13px; }
+.lo-kortti .vk-nappi { order: 2; width: 100%; border: 0; font-family: inherit; cursor: pointer; }
+.lo-kortti .vk-hinnat b { font-size: 26px; }
+@media (min-width: 640px) { .lo-kortit { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 20px; } .lo-kortit > * { grid-column: span 3; } .lo-kortit > :last-child:nth-child(odd) { grid-column: 1 / -1; } }
+@media (min-width: 1100px) { .lo-kortit > :nth-child(n + 3) { grid-column: span 2; } .lo-kortit > :last-child:nth-child(5) { grid-column: span 2; } }
+/* Puhelimella opaskortit ovat sormella vieritettävä rivi, josta seuraava kurkistaa: viisi korttia allekkain veisi kolme näytöllistä. */
+@media (max-width: 639.98px) {
+  .lo-kortit { display: flex; gap: 12px; margin-inline: calc(-1 * var(--ev-reuna)); padding: 2px var(--ev-reuna) 24px; overflow-x: auto; scrollbar-width: none; scroll-snap-type: x mandatory; scroll-padding-left: var(--ev-reuna); }
+  .lo-kortit::-webkit-scrollbar { display: none; }
+  .lo-kortit > * { flex: none; width: 86%; scroll-snap-align: start; }
+}
+@media (max-width: 379.98px) { .lo-kortti .vk-tiedot li { white-space: normal; } }

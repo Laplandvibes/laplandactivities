@@ -1,6 +1,6 @@
 # LaplandActivities
 
-> Snowmobile safaris, husky sledding, aurora hunts, smoke saunas. Book hand-picked Lapland activities through trusted operators across Rovaniemi, Levi, Saariselkä and beyond.
+> Husky, reindeer, snowmobile, northern lights and fishing trips in Finnish Lapland and Kuusamo by place and by type. Local companies run the trips. Each trip is booked on the booking partner's page, which shows the final price and the free dates.
 
 ## Main pages
 
@@ -11,8 +11,8 @@
 - [Bear Kuusamo](https://laplandactivities.fi/bear-kuusamo): Guided hides for watching wild brown bears in the border forests of Kuusamo
 - [Rovaniemi](https://laplandactivities.fi/destinations/rovaniemi): Activities in Rovaniemi
 - [Levi](https://laplandactivities.fi/destinations/levi): Activities in Levi
-- [Northern lights](https://laplandactivities.fi/categories/northern-lights): Northern-lights tours and experiences
-- [About](https://laplandactivities.fi/about): About LaplandActivities
+- [Northern lights](https://laplandactivities.fi/categories/northern-lights): Northern lights tours by place
+- [About](https://laplandactivities.fi/about): Who makes the site, how trips are chosen and how the site earns
 
 ## Languages
 

@@ -9,18 +9,24 @@ import { getActivitiesByDestination } from '../data/activities';
 import { categories } from '../data/categories';
 import ActivityCard from '../components/ActivityCard';
 import AffiliateCTA from '../components/AffiliateCTA';
+import SelaaRetkia from '../components/SelaaRetkia';
+import { KAUPPA_PAIKAT } from '../data/kauppa';
 import { gygSlugForDestination, hotelsQueryForDestination, carsIataForDestination } from '../data/affiliate';
-import { imageForDestination, assignActivityImages, focalFor } from '../data/images';
+import { imageForDestination, assignActivityImages, focalFor, muutKohteet } from '../data/images';
 import SplitHero from '../components/SplitHero';
 import PhotoCredit from '../components/PhotoCredit';
 import { LAATTA } from '../components/Kuvalaatta';
 import DestinationPicks from '../components/DestinationPicks';
 import PartnerSlot from '../shared/PartnerSlot';
 import { DESTINATION_PARTNERS } from '../data/adSlots';
+import { mainoksena } from '../components/mainospaikka';
 import { useLang, useLocalePath } from '../i18n/useLang';
 import { destinationTitle } from '../lib/pageTitles';
 import { destinationMetaDescription } from '../lib/pageMeta';
 import { COPY } from '../locales/copy';
+import { kauppaCopy } from '../locales/kauppa';
+import KohdeKauppa from '../components/KohdeKauppa';
+import { UUDET_KOHDESIVUT } from '../data/kohdeNahtavaa';
 import { localizeDestination, localizeCategory } from '../locales/data';
 import { destinationGuide } from '../data/guideI18n';
 import { SEASON_WORD, SEASON_SECTIONS, currentSeason, inSeason as isInSeason, counterpartSeason } from '../i18n/seasonWords';
@@ -28,11 +34,20 @@ import OwnTrips from '../components/OwnTrips';
 import { useOwnTrips } from '../lib/useOwnTrips';
 import { tripsOfDestination } from '../lib/ownTrips';
 
+/** Kohdesivu. Kaupan kielellä uusi sivu (components/KohdeKauppa.tsx) niille kohteille, jotka on jo uusittu. */
 export default function DestinationPage() {
+  const { slug } = useParams<{ slug: string }>();
+  const lang = useLang();
+  return slug && UUDET_KOHDESIVUT.has(slug) && kauppaCopy(lang) ? <KohdeKauppa slug={slug} /> : <YleinenKohdesivu />;
+}
+
+function YleinenKohdesivu() {
   const { slug } = useParams<{ slug: string }>();
   const lang = useLang();
   const to = useLocalePath();
   const c = COPY[lang].destinationPage;
+  const kauppa = kauppaCopy(lang);
+  const kaupanPaikka = KAUPPA_PAIKAT.find((p) => p === slug);
   const sec = SEASON_SECTIONS[lang];
   const words = SEASON_WORD[lang];
   const rawDestination = getDestinationBySlug(slug || '');
@@ -40,6 +55,7 @@ export default function DestinationPage() {
   const acts = getActivitiesByDestination(slug || '');
   const guide = destinationGuide(slug || '', lang);
   const own = useOwnTrips(lang).trips;
+  const [showAll, setShowAll] = useState(false);
 
   if (!destination) {
     return (
@@ -89,7 +105,6 @@ export default function DestinationPage() {
   // 18.10.2026 (Vesa: "eikö tämä osio ole aivan liian alhaalla?"): puhelimella ja tabletilla Rovaniemen 16 korttia
   // veivät ~7 500 px ennen Miksi-osiota. Alle 1024 px näytetään ensin kuusi, loput napista; kortit ovat silti
   // HTML:ssä (piilotettu vain CSS:llä), joten hakukone ja esirenderöinti näkevät ne. Tietokoneella ennallaan.
-  const [showAll, setShowAll] = useState(false);
   const FIRST = 6;
   // Myyty kumppanikortti koko leveydeltä ensimmäisen aktiviteetin jälkeen (Sámi Village 26.10.2026). DOM-järjestys
   // ratkaisee vain puhelimen: grid-flow-row-dense täyttää ylärivin muilla korteilla isommilla näytöillä, joten
@@ -110,7 +125,8 @@ export default function DestinationPage() {
     const i = ordered.findIndex((a) => a.id === id);
     return i >= 0 ? orderedImgs[i] : undefined;
   };
-  const otherDestinations = destinations.filter((d) => d.slug !== slug).slice(0, 4).map((d) => localizeDestination(d, lang));
+  const otherDestinations = muutKohteet(slug || '', destinations.map((d) => d.slug), [heroImg, ...orderedImgs])
+    .map((s) => localizeDestination(getDestinationBySlug(s)!, lang));
 
   return (
     <>
@@ -151,14 +167,14 @@ export default function DestinationPage() {
           <MapPin className="h-4 w-4 shrink-0 text-vibe-pink" aria-hidden="true" /> {destination.access.split('(')[0].trim()}
         </p>
         <div className="mt-6 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-          <AffiliateCTA
-            partner="activities"
+          <SelaaRetkia
             sid={`hero_${slug}_browse`}
             destination={gygSlug}
+            valinnat={{ place: kaupanPaikka ?? null }}
             className="inline-flex items-center justify-center gap-2 bg-[#DB2777] hover:bg-[#BE185D] text-white px-6 py-3 rounded-full text-sm font-semibold transition-all shadow-lg shadow-vibe-pink/30"
           >
-            {c.bookActivitiesIn.replace('{dest}', destination.name)}
-          </AffiliateCTA>
+            {kauppa ? kauppa.katsoRetket.replace('{missa}', kauppa.sijat[kaupanPaikka ?? 'lappi'].missa) : c.bookActivitiesIn.replace('{dest}', destination.name)}
+          </SelaaRetkia>
           <AffiliateCTA
             partner="hotels"
             sid={`hero_${slug}_hotels`}
@@ -204,7 +220,7 @@ export default function DestinationPage() {
                 to={to(`/categories/${g.slug}`)}
                 className="inline-flex shrink-0 snap-start items-center justify-center gap-1.5 whitespace-nowrap px-3.5 py-2 sm:py-1.5 rounded-full text-[13px] sm:text-sm font-medium border border-white/15 bg-white/5 text-snow/80 hover:bg-vibe-pink/15 hover:border-vibe-pink/40 hover:text-snow transition-colors"
               >
-                <span>{g.name}{'\u00A0'}({g.activities.length})</span>
+                <span>{g.name}</span><span className="tabular-nums opacity-75">{g.activities.length}</span>
               </Link>
             ))}
           </div>
@@ -235,7 +251,7 @@ export default function DestinationPage() {
                       <div className="col-span-full" data-destination-partner>
                         {/* Vaalea kortti tummalla sivulla: maksettu paikka erottuu, eikä tumma paneeli tee siitä
                             raskasta (Vesa 23.10. Visit Inarin korteista: "liian tummaa … tunkkasen näköinen"). */}
-                        <PartnerSlot partner={soldPartner} variant="card" layout="wide" surface="light" locale={lang} />
+                        <PartnerSlot partner={mainoksena(soldPartner, lang)} variant="card" layout="wide" surface="light" locale={lang} />
                       </div>
                     )}
                   </Fragment>
@@ -248,7 +264,7 @@ export default function DestinationPage() {
                     onClick={() => setShowAll(true)}
                     className="lv-tap inline-flex w-full max-w-sm items-center justify-center gap-2 rounded-full border border-white/25 bg-white/10 px-6 py-3 text-sm font-semibold text-snow hover:bg-white/20 transition-colors"
                   >
-                    {c.allActivitiesKicker} ({inSeason.length + offSeason.length}) <ChevronDown className="w-4 h-4" aria-hidden="true" />
+                    {c.allActivitiesKicker} <span className="tabular-nums opacity-75">{inSeason.length + offSeason.length}</span> <ChevronDown className="w-4 h-4" aria-hidden="true" />
                   </button>
                 </div>
               )}
@@ -432,9 +448,9 @@ export default function DestinationPage() {
                 <div className="flex flex-1 flex-col p-3 sm:p-4">
                   <h3 className="font-body text-[17px] font-bold leading-snug text-[#0F172A] sm:text-lg">{d.name}</h3>
                   <p className="mt-0.5 text-[0.9375rem] leading-snug text-[#0F172A]">{d.tagline}</p>
-                  <div className="mt-auto flex items-center gap-1 pt-2 text-[0.875rem] font-semibold text-[#002F6C]">
+                  {!kauppaCopy(lang) && <div className="mt-auto flex items-center gap-1 pt-2 text-[0.875rem] font-semibold text-[#002F6C]">
                     <MapPin className="w-3 h-3" /> {getActivitiesByDestination(d.slug).length} {c.activitiesShort}
-                  </div>
+                  </div>}
                 </div>
               </Link>
             ))}

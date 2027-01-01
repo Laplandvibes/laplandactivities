@@ -316,51 +316,51 @@
   "/about": {
     "en": {
       "title": "Who I am and how I choose Lapland tours",
-      "description": "I'm Vesa Pesola and I run LaplandActivities. Here's how Lapland tours get onto the site, how you book them and how I earn commission."
+      "description": "I'm Vesa Pesola and I run LaplandActivities. Here's how Lapland tours get onto the site, how you book them and what I check first."
     },
     "fi": {
       "title": "Kuka olen ja miten valitsen Lapin retket",
-      "description": "Olen Vesa Pesola ja teen LaplandActivitiesia. Kerron, miten Lapin retket päätyvät sivustolle, miten ne varataan ja mistä saan palkkion."
+      "description": "Olen Vesa Pesola ja teen LaplandActivitiesia. Kerron, miten Lapin retket päätyvät sivustolle, miten ne varataan ja mitä tarkistan ensin."
     },
     "de": {
       "title": "Wer ich bin und wie ich Lappland-Touren auswähle",
-      "description": "Ich bin Vesa Pesola und mache LaplandActivities. Ich erkläre, wie Lappland-Touren auf die Seite kommen, wie man bucht und wann ich Provision erhalte."
+      "description": "Ich bin Vesa Pesola und mache LaplandActivities. Ich erkläre, wie Lappland-Touren auf die Seite kommen, wie man bucht und was ich vorher prüfe."
     },
     "ja": {
       "title": "私のこととラップランドのツアーの選び方",
-      "description": "LaplandActivitiesを運営するVesa Pesolaです。ツアーが掲載されるまでの流れ、予約方法、私が手数料を受け取る仕組みを説明します。"
+      "description": "LaplandActivitiesを運営するVesa Pesolaです。ツアーが掲載されるまでの流れ、予約方法、掲載前に確認していることを説明します。"
     },
     "es": {
       "title": "Quién soy y cómo elijo las excursiones en Laponia",
-      "description": "Soy Vesa Pesola y hago LaplandActivities. Explico cómo llegan las excursiones de Laponia al sitio, cómo se reservan y cuándo cobro comisión."
+      "description": "Soy Vesa Pesola y hago LaplandActivities. Explico cómo llegan las excursiones de Laponia al sitio, cómo se reservan y qué compruebo antes."
     },
     "pt-BR": {
       "title": "Quem sou e como escolho os passeios na Lapônia",
-      "description": "Sou Vesa Pesola e faço o LaplandActivities. Explico como os passeios na Lapônia chegam ao site, como reservar e quando ganho comissão."
+      "description": "Sou Vesa Pesola e faço o LaplandActivities. Explico como os passeios na Lapônia chegam ao site, como reservar e o que confiro antes."
     },
     "zh-CN": {
       "title": "我是谁，以及我如何挑选拉普兰行程",
-      "description": "我是Vesa Pesola，LaplandActivities的制作者。这里说明拉普兰行程如何上线、如何预订，以及我如何获得佣金。"
+      "description": "我是Vesa Pesola，LaplandActivities的制作者。这里说明拉普兰行程如何上线、如何预订，以及上线前我会核对什么。"
     },
     "ko": {
       "title": "제 소개와 라플란드 투어를 고르는 방법",
-      "description": "LaplandActivities를 만드는 Vesa Pesola입니다. 투어가 실리는 과정, 예약 방법, 수수료 받는 방식을 설명합니다."
+      "description": "LaplandActivities를 만드는 Vesa Pesola입니다. 투어가 실리는 과정, 예약 방법, 싣기 전에 확인하는 내용을 설명합니다."
     },
     "fr": {
       "title": "Qui je suis et comment je choisis les excursions en Laponie",
-      "description": "Je suis Vesa Pesola, de LaplandActivities. J'explique comment les excursions arrivent sur le site, comment réserver et quand je touche une commission."
+      "description": "Je suis Vesa Pesola, de LaplandActivities. J'explique comment les excursions arrivent sur le site, comment réserver et ce que je vérifie avant."
     },
     "it": {
       "title": "Chi sono e come scelgo le escursioni in Lapponia",
-      "description": "Sono Vesa Pesola, di LaplandActivities. Spiego come le escursioni in Lapponia arrivano sul sito, come si prenotano e quando ricevo una commissione."
+      "description": "Sono Vesa Pesola, di LaplandActivities. Spiego come le escursioni in Lapponia arrivano sul sito, come si prenotano e che cosa controllo prima."
     },
     "nl": {
       "title": "Wie ik ben en hoe ik tours in Lapland kies",
-      "description": "Ik ben Vesa Pesola en ik maak LaplandActivities. Ik leg uit hoe tours in Lapland op de site komen, hoe u boekt en wanneer ik commissie krijg."
+      "description": "Ik ben Vesa Pesola en ik maak LaplandActivities. Ik leg uit hoe tours in Lapland op de site komen, hoe u boekt en wat ik vooraf controleer."
     },
     "sv": {
       "title": "Vem jag är och hur jag väljer turer i Lappland",
-      "description": "Jag heter Vesa Pesola och driver LaplandActivities. Här berättar jag hur Lapplandsturer hamnar på sajten, hur de bokas och när jag får provision."
+      "description": "Jag heter Vesa Pesola och driver LaplandActivities. Här berättar jag hur Lapplandsturer hamnar på sajten, hur de bokas och vad jag kontrollerar först."
     }
   },
   "/fishing": {
@@ -720,7 +720,7 @@
     },
     "fi": {
       "title": "Miten vertailemme Lapin retkiä, lähteet ja lukupäivät",
-      "description": "Tarkistetun retken luvut on luettu järjestäjän omalta sivulta, ja lukupäivä näkyy. Mitä ”ei kerrottu” tarkoittaa, miten järjestys syntyy ja mistä saamme rahaa."
+      "description": "Tarkistetun retken luvut on luettu järjestäjän omalta sivulta, ja lukupäivä näkyy. Mitä ”ei kerrottu” tarkoittaa ja miksi hinta joskus puuttuu."
     },
     "de": {
       "title": "So vergleichen wir Touren in Lappland, Quellen und Stand",

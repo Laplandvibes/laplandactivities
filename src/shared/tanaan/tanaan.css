@@ -1,0 +1,64 @@
+/* MITÄ TÄNÄÄN? Oma kehys: vaalea jäänsininen pohja ja tummansininen reuna, jotta osa erottuu retkilistasta. Kortti on verkoston
+   yhteinen retkikortti. Kapealla palstalla kolme korttia on vieritettävässä rivissä, jossa seuraava kurkistaa reunasta. Mitat seuraavat osan omaa leveyttä,
+   koska sovelluksen palsta on kapea myös tietokoneella. Nimet alkavat tn-. */
+.tn-kehys { container: tn / inline-size; }
+.tn { padding: 20px 14px 16px; border: 1.5px solid #002F6C; border-radius: 26px; background: linear-gradient(180deg, #DCE9F7 0%, #F4F8FD 58%); box-shadow: 0 2px 4px rgb(0 47 108 / .08), 0 30px 50px -32px rgb(0 47 108 / .65); color: #0F172A; font-size: 16px; line-height: 1.5; }
+.tn :is(h2, p, ul) { margin: 0; padding: 0; list-style: none; }
+.tn h2 { font-family: inherit; font-size: 31px; font-weight: 790; line-height: 1.05; letter-spacing: -.035em; color: #0F172A; }
+.tn-yla { display: grid; gap: 14px; }
+.tn-yla p { margin-top: 7px; max-width: 62ch; font-size: 16.5px; line-height: 1.45; text-wrap: pretty; }
+.tn-paikat { display: flex; gap: 7px; margin-inline: -14px; padding: 2px 14px; overflow-x: auto; scrollbar-width: none; }
+.tn-paikat::-webkit-scrollbar { display: none; }
+.tn-paikat button { display: inline-flex; flex: none; align-items: center; gap: 6px; min-height: 44px; padding: 0 15px; border: 1.5px solid #6485AE; border-radius: 999px; background: #fff; font-family: inherit; font-size: 15.5px; font-weight: 700; line-height: 1.2; color: #002F6C; white-space: nowrap; cursor: pointer; }
+.tn-paikat button:hover { border-color: #002F6C; }
+.tn-paikat button[aria-pressed="true"] { border-color: #002F6C; background: #002F6C; color: #fff; }
+.tn-paikat svg { width: 18px; height: 18px; color: #DB2777; }
+.tn-paikat button[aria-pressed="true"] svg { color: #fff; }
+.tn :is(a, button, summary):focus-visible { outline: 3px solid #DB2777; outline-offset: 2px; }
+.tn-viesti { margin-top: 12px !important; padding: 11px 15px !important; border: 1.5px solid #9DB4D2; border-radius: 12px; background: #fff; }
+.tn-kortit { display: flex; gap: 12px; margin: 16px -14px 0 !important; padding: 2px 14px 14px !important; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-left: 14px; scrollbar-width: none; }
+.tn-kortit::-webkit-scrollbar { display: none; }
+.tn-kortit > * { flex: none; width: min(82%, 330px); scroll-snap-align: start; }
+.tn-kortit[data-maara="1"] > * { width: 100%; }
+.tn-syy { font-size: 15px; line-height: 1.4; color: #0F172A; text-wrap: pretty; }
+.tn-syy b { font-weight: 720; }
+.tn-merkinta { margin-top: 4px !important; font-size: 13.5px; }
+/* Kortin paikka, kun lähtöjä luetaan: sama korkeus ja sama kuvan ala kuin valmiissa kortissa, jotta sivu ei hyppää. */
+.tn-skeleton { height: 515px; border: 1.5px solid #9DB4D2; border-radius: 22px; background: #fff linear-gradient(#DCE4EE, #DCE4EE) top / 100% 150px no-repeat; }
+.tn-ei { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-top: 16px; padding: 18px; border: 1.5px solid #9DB4D2; border-radius: 18px; background: #fff; }
+.tn-saannot { border-top: 1px solid #B4C7DD; }
+.tn-saannot summary { display: flex; align-items: center; gap: 9px; min-height: 48px; list-style: none; font-weight: 700; color: #002F6C; cursor: pointer; }
+.tn-saannot summary::-webkit-details-marker { display: none; }
+.tn-saannot summary i { width: 9px; height: 9px; margin-top: -4px; border: solid #002F6C; border-width: 0 2.4px 2.4px 0; transform: rotate(45deg); }
+.tn-saannot[open] summary i { margin-top: 4px; transform: rotate(225deg); }
+.tn-saannot ul { display: grid; gap: 8px; padding-bottom: 14px; }
+.tn-saannot li { position: relative; padding-left: 19px; max-width: 90ch; text-wrap: pretty; }
+.tn-saannot li::before { content: ""; position: absolute; left: 0; top: .52em; width: 8px; height: 8px; border-radius: 50%; background: #DB2777; }
+.tn-pieni { font-size: 14.5px; color: #334155; text-wrap: pretty; }
+/* Kun paikan valinta on muualla, Lähelläni on otsikon rivillä oikealla. */
+.tn--yksi { position: relative; }
+.tn--yksi h2 { font-size: clamp(24px, 7.9cqi, 31px); line-height: 44px; }
+.tn--yksi .tn-yla p { margin-top: 3px; }
+@container tn (min-width: 320px) {
+  .tn--yksi .tn-paikat { position: absolute; right: 14px; top: 20px; margin: 0; padding: 0; }
+}
+@container tn (min-width: 640px) {
+  .tn { padding: 26px 26px 18px; border-radius: 30px; }
+  .tn h2 { font-size: 38px; }
+  .tn-paikat { flex-wrap: wrap; margin-inline: 0; padding: 0; overflow: visible; }
+  .tn-kortit { gap: 14px; margin-inline: -26px !important; padding-inline: 26px !important; scroll-padding-left: 26px; }
+  .tn-kortit > * { width: 300px; }
+  .tn--yksi h2 { font-size: 36px; }
+  .tn--yksi .tn-paikat { right: 26px; top: 26px; }
+}
+@container tn (min-width: 900px) {
+  .tn-skeleton { height: 548px; background-size: 100% 206px; }
+  .tn { padding: 34px 36px 22px; }
+  .tn h2 { font-size: 46px; }
+  .tn-yla { grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 32px; }
+  .tn-yla p { font-size: 18px; }
+  .tn-kortit { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin: 20px 0 0 !important; padding: 0 0 18px !important; overflow: visible; }
+  .tn-kortit > * { width: auto; }
+  .tn-kortit[data-maara="2"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tn-kortit[data-maara="1"] { grid-template-columns: minmax(0, 520px); }
+}

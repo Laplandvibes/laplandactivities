@@ -16,7 +16,7 @@ export default function Privacy() {
         <meta name="description" content={c.metaDescription} />
         <link rel="canonical" href={`https://laplandactivities.fi${path}`.replace(/\/?$/, '/')} />
       </Helmet>
-      <PrivacyContent siteName="LaplandActivities" lang={lang} />
+      <div className="ak-ehdot"><PrivacyContent siteName="LaplandActivities" lang={lang} /></div>
     </>
   );
 }

@@ -1,0 +1,15 @@
+/* YRITYSTEN OMAT RETKET: iso kortti omassa kehyksessään, aina ensin (Vesa 1.1.2027). Mitat ja värit mallista
+   Shared/rivitys-20270101/malli-varauskortti. Muut retket ovat kevyt lista (kauppa/muutretket.css), joten ero näkyy heti. */
+.or { padding: 20px 16px 18px; border: 1px solid #9DB4D2; border-radius: 26px; background: #fff; box-shadow: 0 18px 40px -26px #002f6c90; color: #0F172A; font-family: var(--font-body); }
+.or :is(h2, h3, h4, p, ul) { margin: 0; padding: 0; }
+.or-otsikko { font-family: var(--font-body); font-size: 26px; font-weight: 760; line-height: 1.15; letter-spacing: -.022em; color: #0F172A; text-wrap: balance; }
+.or .or-johdanto { max-width: 70ch; margin: 6px 0 16px; font-size: 16px; line-height: 1.45; color: #334155; text-wrap: pretty; }
+.or-kortit { display: grid; gap: 18px; }
+.or-kortit .vk { box-shadow: none; }
+@media (min-width: 900px) {
+  .or { padding: 28px; }
+  .or-otsikko { font-size: 32px; }
+  .or-kortit { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .or-kortit > div:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+html:lang(ko) .or { word-break: keep-all; }

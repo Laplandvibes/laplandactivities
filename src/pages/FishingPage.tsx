@@ -95,7 +95,7 @@ const CHOOSER_IMG = {
   norway: '/images/activities/fishing/fishing-kingcrab-2.webp',
 };
 // Uusi ulkoasu: valoisat kuvat, joissa ihminen kalastaa. Pilkkijät Rovaniemeltä, perhokalastaja
-// Kuusamosta ja kuningasrapu Kirkkoniemestä. Muut kielet pitävät vanhat kuvat, kunnes ulkoasu vaihtuu.
+// Kuusamosta ja kuningasrapu Kirkkoniemestä.
 const CHOOSER_IMG_UUSI = {
   ice: '/images/activities/fishing/pilkkijat-rovaniemi.webp',
   rivers: '/images/activities/fishing/perhokalastaja-kayla.webp',
@@ -187,6 +187,12 @@ const LUPALINKKI: Record<'fee' | 'permits' | 'sizes', Record<string, string>> = 
   sizes: { fi: 'Alamitat', en: 'Minimum sizes', sv: 'Minimimått', de: 'Mindestmaße', es: 'Tallas mínimas', fr: 'Tailles minimales', it: 'Misure minime', nl: 'Minimummaten', 'pt-BR': 'Tamanhos mínimos', ja: '最小サイズ', ko: '최소 크기', 'zh-CN': '最小尺寸' },
 };
 const lupaLinkki = (k: keyof typeof LUPALINKKI, lang: string) => `${LUPALINKKI[k][lang] ?? LUPALINKKI[k].en}, eräluvat.fi`;
+
+/** Vuokra-autonappien paikat omalla kirjoituksellaan. Lentokentän tunnus sulkeissa ei kerro lukijalle mitään. */
+const LENTOPAIKKA: Record<'KTT' | 'IVL', Partial<Record<string, string>>> = {
+  KTT: { ja: 'キッティラ', ko: '키틸래', 'zh-CN': '基蒂莱' },
+  IVL: { ja: 'イヴァロ', ko: '이발로', 'zh-CN': '伊瓦洛' },
+};
 
 export default function FishingPage() {
   const lang = useLang();
@@ -320,10 +326,10 @@ export default function FishingPage() {
 
       {uusi ? <KalastusSisalto t={uusi} /> : <>
       {/* VERIFY BANNER */}
-      <div className="bg-amber-500/10 border-y border-amber-400/30">
-        <div className="max-w-screen-2xl mx-auto px-4 sm:px-6 xl:px-8 py-3 flex items-start justify-center lg:justify-start gap-2.5">
-          <AlertTriangle className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" aria-hidden="true" />
-          <p className="text-amber-100/90 text-sm leading-relaxed">{c.verifyBanner}</p>
+      <div className="max-w-screen-2xl mx-auto px-4 sm:px-6 xl:px-8">
+        <div className="flex items-start gap-3 rounded-2xl border border-[#9DB4D2] bg-white px-4 py-3.5 sm:px-5">
+          <AlertTriangle className="w-5 h-5 text-[#002F6C] shrink-0 mt-0.5" aria-hidden="true" />
+          <p className="text-base leading-relaxed text-[#0F172A]">{c.verifyBanner}</p>
         </div>
       </div>
 
@@ -708,7 +714,7 @@ export default function FishingPage() {
                   destination="KTT"
                   className="inline-flex items-center gap-2 border border-snow/40 hover:border-snow text-snow px-5 py-2.5 rounded-full text-sm font-semibold transition-all"
                 >
-                  Kittilä (KTT)
+                  {LENTOPAIKKA.KTT[lang] ?? 'Kittilä'}
                 </AffiliateCTA>
                 <AffiliateCTA
                   partner="discovercars"
@@ -716,7 +722,7 @@ export default function FishingPage() {
                   destination="IVL"
                   className="inline-flex items-center gap-2 border border-snow/40 hover:border-snow text-snow px-5 py-2.5 rounded-full text-sm font-semibold transition-all"
                 >
-                  Ivalo (IVL)
+                  {LENTOPAIKKA.IVL[lang] ?? 'Ivalo'}
                 </AffiliateCTA>
               </div>
             </div>

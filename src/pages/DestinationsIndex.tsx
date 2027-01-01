@@ -5,6 +5,8 @@ import { getActivitiesByDestination } from '../data/activities';
 import { imageForDestination } from '../data/images';
 import BookingCTA from '../components/BookingCTA';
 import GetYourGuideWidget from '../components/GetYourGuideWidget';
+import KauppaPoiminta from '../components/kauppa/KauppaPoiminta';
+import { kauppaCopy } from '../locales/kauppa';
 import PageBreadcrumb from '../components/PageBreadcrumb';
 import HakemistoKortti from '../components/HakemistoKortti';
 import { OpasKortti, SivunOtsikko } from '../components/osat/osat';
@@ -17,6 +19,7 @@ import { useOwnTrips } from '../lib/useOwnTrips';
 
 export default function DestinationsIndex() {
   const lang = useLang();
+  const kauppa = kauppaCopy(lang);
   const to = useLocalePath();
   const c = COPY[lang].destinationsIndex;
   const localized = destinations.map((d) => localizeDestination(d, lang));
@@ -47,7 +50,7 @@ export default function DestinationsIndex() {
               <HakemistoKortti
                 key={dest.slug} koko="half" heti={i === 0}
                 to={to(`/destinations/${dest.slug}`)} kuva={imageForDestination(dest.slug)} nimi={dest.name} lause={dest.tagline} kuvaus={dest.description} paikka={dest.access}
-                maara={`${getActivitiesByDestination(dest.slug).length} ${c.activitiesLabel}`} cta={c.explore}
+                maara={kauppa ? undefined : `${getActivitiesByDestination(dest.slug).length} ${c.activitiesLabel}`} cta={c.explore}
               />
             ))}
           </div>
@@ -57,7 +60,7 @@ export default function DestinationsIndex() {
               <HakemistoKortti
                 key={dest.slug} koko="card" className={taysiRivi(i, l.length).luokkaSm}
                 to={to(`/destinations/${dest.slug}`)} kuva={imageForDestination(dest.slug)} nimi={dest.name} lause={dest.tagline} paikka={dest.access}
-                maara={`${getActivitiesByDestination(dest.slug).length} ${c.activitiesLabel}`} cta={c.explore}
+                maara={kauppa ? undefined : `${getActivitiesByDestination(dest.slug).length} ${c.activitiesLabel}`} cta={c.explore}
               />
             ))}
           </div>
@@ -68,7 +71,9 @@ export default function DestinationsIndex() {
         </section>
       </main>
 
-      <GetYourGuideWidget locationId="2652" cmpTag="laplandactivities-destinations-auto" title={c.gygTitle} />
+      {kauppa
+        ? <KauppaPoiminta t={kauppa} otsikko={c.gygTitle} sid="shop_destinations" omatYlla />
+        : <GetYourGuideWidget locationId="2652" cmpTag="laplandactivities-destinations-auto" title={c.gygTitle} />}
       <BookingCTA sidTag="destinations_index" />
     </>
   );

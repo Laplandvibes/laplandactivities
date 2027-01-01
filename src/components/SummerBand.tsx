@@ -1,3 +1,4 @@
+import { RETKET_KUMPPANILLA } from '../i18n/yhteistyossa';
 import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import AffiliateCTA from './AffiliateCTA';
@@ -72,7 +73,7 @@ export default function SummerBand() {
         </div>
 
         <div className="mt-5 flex flex-col items-center max-sm:items-start gap-1 sm:mt-8 sm:flex-row sm:justify-start sm:gap-7">
-          <AffiliateCTA partner="activities" sid={sectionSid} destination={sectionPath} className="lvy-nappi max-sm:w-full">{c.bookCta}</AffiliateCTA>
+          <AffiliateCTA partner="activities" sid={sectionSid} destination={sectionPath} className="lvy-nappi max-sm:w-full">{RETKET_KUMPPANILLA[lang]}</AffiliateCTA>
           <Link to={to(browseTo)} className="inline-flex min-h-[48px] items-center gap-2 text-base font-semibold text-[#002F6C] underline decoration-[#9DB4D2] decoration-2 underline-offset-[6px] hover:decoration-[#002F6C]">
             {c.browseCta} <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </Link>

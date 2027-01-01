@@ -258,8 +258,8 @@ export function ScandinavianOutdoorKortti({
           </a>
           <p className="lvm-pieni">
             {fresh
-              ? `Hinnat Scandinavian Outdoorin tuotetiedoista ${lukupaiva(fetchedAt, 'fi')}. Saamme palkkion ostosta linkin kautta.`
-              : 'Ajantasainen hinta ja koot näkyvät Scandinavian Outdoorin sivulla. Saamme palkkion ostosta linkin kautta.'}
+              ? `Hinnat Scandinavian Outdoorin tuotetiedoista ${lukupaiva(fetchedAt, 'fi')}. Mainoslinkki.`
+              : 'Ajantasainen hinta ja koot näkyvät Scandinavian Outdoorin sivulla. Mainoslinkki.'}
           </p>
         </div>
       </div>
@@ -289,7 +289,7 @@ const KAAMOS_FORTUM_COPY = {
     body: 'Vuokralla asuva tekee sähkösopimuksen yleensä itse. Fortumilla sen voi tehdä verkossa jo ennen muuttopäivää.',
     facts: ['Pörssisähkö tai kiinteä hinta', 'Toimitus koko Suomeen'] as const,
     cta: 'Katso Fortumin sopimukset',
-    disclosure: 'Kaamos on LaplandVibesin tekoälyhahmo. Saamme palkkion, jos teet sopimuksen linkin kautta.',
+    disclosure: 'Kaamos on LaplandVibesin tekoälyhahmo. Mainoslinkki.',
   },
   en: {
     aria: 'Ad, Fortum',
@@ -299,7 +299,7 @@ const KAAMOS_FORTUM_COPY = {
     body: 'Tenants in Finland usually arrange their own electricity. You can order from Fortum online in English once you have a Finnish personal identity code.',
     facts: ['Spot or fixed price', 'Anywhere in Finland'] as const,
     cta: 'See Fortum contracts',
-    disclosure: 'Kaamos is an AI character by LaplandVibes. We earn a commission if you sign up through this link.',
+    disclosure: 'Kaamos is an AI character by LaplandVibes. Advertising link.',
   },
 } as const
 

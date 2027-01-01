@@ -6,7 +6,7 @@ const d: LangData = {
   "categories": {
     "adventure": {
       "name": "探险",
-      "description": "雪地摩托探险之旅、冰上卡丁车、攀冰、河流漂流和野外生存课程。在北极荒野中感受肾上腺素飙升。"
+      "description": "驾驶雪地摩托或冰上卡丁车，在冰湖上钓鱼，漂浮在冰间，或步行前往科罗奥马冰瀑。"
     },
     "animals": {
       "name": "动物体验",
@@ -18,7 +18,7 @@ const d: LangData = {
     },
     "winter-sports": {
       "name": "冬季运动",
-      "description": "在拉普兰最好的滑雪场体验高山滑雪、越野滑雪、单板滑雪、胖胎自行车、雪鞋健行和滑冰。"
+      "description": "在莱维、于拉斯、鲁卡、皮哈、Ounasvaara或Suomu滑雪。跟随向导越野滑雪、穿雪鞋徒步或骑胖胎自行车。"
     },
     "wellness": {
       "name": "康养与桑拿",
@@ -30,11 +30,11 @@ const d: LangData = {
     },
     "summer": {
       "name": "夏季探险",
-      "description": "午夜阳光下的徒步、皮划艇、漂流、山地自行车、垂钓、采摘浆果，以及在无尽北极日光下的高尔夫。"
+      "description": "划船、随向导在科罗奥马徒步，或出海捕帝王蟹。国家公园可免费自行徒步。"
     },
     "food": {
       "name": "美食与饮品",
-      "description": "kota 餐厅、野外采食、采摘浆果、星空下的驯鹿晚餐，以及当地啤酒厂之旅。"
+      "description": "篝火旁的晚餐或品尝、三道式晚餐、罗瓦涅米餐厅漫步，以及希尔克内斯的帝王蟹。"
     },
     "fishing": {
       "name": "钓鱼与冰钓",

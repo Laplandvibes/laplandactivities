@@ -40,6 +40,19 @@ export interface CategoryGuide {
   chooseTitle: string;
   choosing: string;
   bring: string;
+  /**
+   * Valintakortit, pakkauslista ja kysymykset (components/LajiOpas.tsx). Kun nämä ovat, sivu näyttää ne eikä neljää tekstikappaletta
+   * (Vesa 1.1.2027 kappaleista: "mikä funktio, mikä on tavoite tässä?"). Tekstit ovat täällä, jotta hakukone ja lukija saavat samat.
+   */
+  kortit?: Record<string, { nimi: string; lause: string; lapset?: string; vaaditaan?: string; nappi: string; /** Listan otsikko ja napin {x}, kun laji on valittu. */ retkia: { yksi: string; monta: string } }>;
+  /** Paikat, joihin pääsee ilman retkeä (data/lajiKauppa.ts, `paikat`). */
+  paikatOtsikko?: string;
+  paikatJohdanto?: string;
+  kysymykset?: Record<string, { q: string; a: string }>;
+  saat?: readonly string[];
+  otat?: readonly string[];
+  saatOtsikko?: string;
+  otatOtsikko?: string;
 }
 
 /** Editorial lead for the two index pages (/destinations and /categories).
@@ -129,6 +142,8 @@ export function categoryGuide(slug: string, lang: Lang): CategoryGuide | undefin
   const loc = REGISTRY[lang]?.categories?.[slug];
   if (!loc) return base;
   return {
+    // Valintakortit, listat ja kysymykset ovat vain kielellä, jolla ne on kirjoitettu.
+    ...loc,
     coversTitle: loc.coversTitle || base.coversTitle,
     covers: loc.covers || base.covers,
     whenToGo: loc.whenToGo || base.whenToGo,

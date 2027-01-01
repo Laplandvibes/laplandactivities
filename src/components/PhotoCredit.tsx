@@ -126,14 +126,17 @@ export function PhotoCreditList() {
         <ChevronDown className="h-5 w-5 shrink-0 text-[#002F6C] transition-transform [details[open]_&]:rotate-180" aria-hidden="true" />
       </summary>
       <p className="mb-4 text-base leading-relaxed text-[#0F172A]">{LIST_LEAD[lang] ?? LIST_LEAD.en}</p>
-      <ul className="columns-1 gap-6 pb-5 text-[14px] leading-relaxed text-[#334155] sm:columns-2">
+      <ul className="columns-1 gap-6 pb-5 text-[14px] leading-relaxed text-[#334155] sm:columns-2 lg:columns-3">
         {entries.map(([src, c]) => (
           <li key={src} className="break-inside-avoid mb-1">
             <Erotinrivi as="span" osat={[
               <a href={c.pageUrl} target="_blank" rel="noopener" className="text-[#002F6C] hover:underline"><FileTitle title={c.title} /></a>,
               croppedLabel(c.title, lang),
               c.author,
-              <a href={c.licenseUrl} target="_blank" rel="license noopener" className="whitespace-nowrap hover:underline">{licenseLabel(c.license, lang)}</a>,
+              // "Tekijänoikeuksista vapaa" ei ole lisenssi, joten sillä ei ole osoitetta: tyhjä href avaisi saman sivun uudelleen.
+              c.licenseUrl
+                ? <a href={c.licenseUrl} target="_blank" rel="license noopener" className="whitespace-nowrap hover:underline">{licenseLabel(c.license, lang)}</a>
+                : licenseLabel(c.license, lang),
             ]} />
           </li>
         ))}

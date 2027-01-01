@@ -92,10 +92,10 @@ const guides: Guides = {
   categories: {
     adventure: {
       coversTitle: 'O que aventura ártica significa aqui',
-      covers: "Você pode andar de moto de neve por algumas horas ou por um dia inteiro. Pode dirigir um kart em um lago congelado, escalar uma cachoeira congelada em Korouoma ou dormir em um hotel de neve. Em Kemi, pode embarcar em um quebra-gelo. No verão, pode fazer rafting no rio Kitkajoki.",
-      whenToGo: 'A maioria dos passeios acontece de novembro a março, quando há neve e gelo suficientes. O rafting vai da primavera ao outono. Os hotéis de neve abrem só no inverno.',
+      covers: "Você pode andar de moto de neve por algumas horas ou por um dia inteiro. Pode dirigir um kart no gelo, pescar em um lago congelado e caminhar até as cachoeiras congeladas de Korouoma. Em Kemi, você embarca em um quebra-gelo e flutua entre o gelo.",
+      whenToGo: "A maioria dos passeios acontece de novembro a março, quando há neve e gelo suficientes. O quebra-gelo navega de dezembro a abril.",
       chooseTitle: 'Escolhendo um passeio de aventura',
-      choosing: 'Escolha primeiro a duração. Um passeio curto é uma boa opção se você nunca dirigiu uma moto de neve. Em um passeio longo, você vai mais longe. Quem dirige a moto de neve precisa de carteira de habilitação. As crianças costumam ir no trenó do guia. Na escalada no gelo há um guia e o equipamento está incluído no preço, mas você precisa de bom preparo físico.',
+      choosing: "Escolha primeiro a duração. Um passeio curto é uma boa opção se você nunca dirigiu uma moto de neve. Em um passeio longo, você vai mais longe. Quem dirige a moto de neve precisa de carteira de habilitação. As crianças costumam ir no trenó do guia.",
       bring: "Você recebe macacão, botas, luvas e capacete. Por baixo, use segunda pele de lã ou de tecido técnico e uma blusa quente. Leve um gorro fino que caiba sob o capacete. Não esqueça a carteira de habilitação se for dirigir. Guarde o celular em um bolso interno, porque a bateria acaba rápido no frio.",
     },
     animals: {

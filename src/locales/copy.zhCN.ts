@@ -249,8 +249,8 @@ const zhCN: SectionCopy = {
     destinations: '目的地',
     categories: '分类',
     about: '关于', fishing: '钓鱼',
-    bookCta: '浏览行程',
-    bookCtaShort: '浏览行程',
+    bookCta: '全部行程',
+    bookCtaShort: '全部行程',
     allDestinations: '全部目的地 →',
     allCategories: '全部分类 →',
   },
@@ -303,7 +303,7 @@ const zhCN: SectionCopy = {
     h2: (n, place) => `我们在${place}核实过的${n}个行程`,
     lede: (date) => `我们于${date}逐一打开各行程的页面，确认仍在销售。价格与可订日期以合作伙伴页面为准，因此不在此处标注。`,
     cta: "查看可订日期",
-    disclosure: "如果通过链接预订，我们会获得佣金。您支付的价格不变。",
+    disclosure: "本页面包含广告链接。",
   },
   hotelsStrip: {
     kicker: '住在哪里',
@@ -330,9 +330,9 @@ const zhCN: SectionCopy = {
     stayNearbyDesc: "玻璃冰屋、小屋和酒店。",
     compareHotels: "比较住宿",
     rentCar: '租车',
-    rentCarDesc: '在罗瓦涅米、基蒂莱、伊瓦洛和凯米机场取车。费用包含冬季轮胎。',
+    rentCarDesc: '在罗瓦涅米、基蒂莱、伊瓦洛和凯米机场取车。',
     findBestPrice: '比较价格',
-    disclaimer: '本页含有合作伙伴链接。如果通过这些链接预订，我们会获得佣金。您支付的价格不变。',
+    disclaimer: "本页面包含广告链接。",
   },
   newsletter: {
     eyebrow: '#LaplandVibes 通讯',
@@ -540,7 +540,7 @@ const zhCN: SectionCopy = {
   },
   about: {
     metaTitle: "我是谁，以及我如何挑选拉普兰行程",
-    metaDescription: "我是Vesa Pesola，LaplandActivities的制作者。这里说明拉普兰行程如何上线、如何预订，以及我如何获得佣金。",
+    metaDescription: "我是Vesa Pesola，LaplandActivities的制作者。这里说明拉普兰行程如何上线、如何预订，以及上线前我会核对什么。",
     eyebrow: "关于本站",
     h1: "LaplandActivities由谁制作",
     lead: "在本站可以看到在拉普兰能做什么，以及向谁预订行程。",
@@ -551,9 +551,6 @@ const zhCN: SectionCopy = {
       "收录的行程须有具名的运营方，并且确实可以预订。此外，我也展示国家公园等免费的公共景点。",
       "每个行程在收录之前，我都会在运营方或GetYourGuide的页面上核对季节、时长和内容。",
     ],
-    earnH2: "我的收入来源",
-    earnBody: "您通过我的链接在GetYourGuide、Sembo、Lomarengas、Trip.com或DiscoverCars预订，我会获得佣金。您支付的价格与合作方官网相同。公司也可以购买广告位，广告均有标注。佣金不决定行程的排列顺序。",
-    earnLocal: "您通过本站预订当地公司的行程时，由该公司向我支付佣金。",
     notH2: "我不做什么",
     notItems: [
       "我不组织也不销售行程。预订和取消条款由运营方或预订平台规定。",
@@ -569,7 +566,7 @@ const zhCN: SectionCopy = {
     ],
     contactH2: "联系我",
     contactBody: "无论您是旅行者、行程运营方还是合作伙伴，都请发邮件至info@laplandvibes.com。我用芬兰语或英语回复。",
-    termsLead: "完整的联盟链接披露和编辑准则见",
+    termsLead: "编辑准则和广告链接的说明见",
     termsLink: "使用条款",
     termsAfter: "。",
     backHome: "返回首页",
@@ -692,18 +689,10 @@ const zhCN: SectionCopy = {
         },
         {
           "q": "排序是如何决定的？",
-          "a": "当季的行程排在最前面。佣金不影响排序。",
+          "a": "当季的行程排在最前面。",
           "body": [
             "行程的显示顺序由编辑部决定。",
             "付费卡片会标明为合作伙伴。它的位置始终在第一个行程之后。"
-          ]
-        },
-        {
-          "q": "我们如何获得收入？",
-          "a": "您通过我们的链接预订时，我们会获得佣金。",
-          "body": [
-            "佣金由 GetYourGuide 支付。您支付的价格与其他人相同。",
-            "佣金不会改变数字，也不会改变我们写的内容。"
           ]
         }
       ],

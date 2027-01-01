@@ -8,8 +8,8 @@ const en: SectionCopy = {
     categories: 'Categories',
     about: 'About',
     fishing: 'Fishing',
-    bookCta: 'Browse tours',
-    bookCtaShort: 'Browse tours',
+    bookCta: 'All tours',
+    bookCtaShort: 'All tours',
     allDestinations: 'All destinations →',
     allCategories: 'All categories →',
   },
@@ -62,7 +62,7 @@ const en: SectionCopy = {
     h2: (n, place) => `${['', '', '', 'Three', 'Four', 'Five', 'Six'][n] || n} tours we checked in ${place}`,
     lede: (date) => `We opened the page of each trip on ${date} to make sure it is still on sale. Prices and free dates are on the partner's page, so we do not print them here.`,
     cta: "Check availability",
-    disclosure: "We get a commission if you book through the link. The price is the same for you.",
+    disclosure: "This page contains advertising links.",
   },
   hotelsStrip: {
     kicker: 'Where to stay',
@@ -89,9 +89,9 @@ const en: SectionCopy = {
     stayNearbyDesc: "Glass igloos, cabins and hotels.",
     compareHotels: "Compare places to stay",
     rentCar: 'Rent a car',
-    rentCarDesc: 'From Rovaniemi, Kittilä, Ivalo and Kemi airports. Winter tyres are included.',
+    rentCarDesc: 'From Rovaniemi, Kittilä, Ivalo and Kemi airports.',
     findBestPrice: 'Compare prices',
-    disclaimer: 'This page has partner links. We get a commission if you book through them. The price is the same for you.',
+    disclaimer: "This page contains advertising links.",
   },
   newsletter: {
     eyebrow: 'The #LaplandVibes newsletter',
@@ -299,7 +299,7 @@ const en: SectionCopy = {
   },
   about: {
     metaTitle: "Who I am and how I choose Lapland tours",
-    metaDescription: "I'm Vesa Pesola and I run LaplandActivities. Here's how Lapland tours get onto the site, how you book them and how I earn commission.",
+    metaDescription: "I'm Vesa Pesola and I run LaplandActivities. Here's how Lapland tours get onto the site, how you book them and what I check first.",
     eyebrow: "About the site",
     h1: "Who's behind LaplandActivities",
     lead: "On this site you can see what there is to do in Lapland and who you can book each tour with.",
@@ -310,9 +310,6 @@ const en: SectionCopy = {
       "Every tour has a named provider and can be booked. I also show free public places, such as national parks.",
       "I check each tour's season, duration and what's included on the provider's or GetYourGuide's page before I add it here.",
     ],
-    earnH2: "How I make money",
-    earnBody: "When you book through my link on GetYourGuide, Sembo, Lomarengas, Trip.com or DiscoverCars, I earn a commission. You pay the same price as on the partner's own site. Companies can also buy advertising space, and ads are labelled. Commission doesn't decide the order of the tours.",
-    earnLocal: "When you book a local company's tour through my site, the company pays me a commission.",
     notH2: "What I don't do",
     notItems: [
       "I don't organise or sell tours. Booking and cancellation terms come from the provider or the booking service.",
@@ -328,7 +325,7 @@ const en: SectionCopy = {
     ],
     contactH2: "Get in touch",
     contactBody: "Whether you're a traveller, a tour provider or a partner, write to info@laplandvibes.com. I reply in Finnish or English.",
-    termsLead: "The full affiliate disclosure and our editorial standards are in our",
+    termsLead: "Our editorial standards and the explanation of advertising links are in our",
     termsLink: "Terms of Use",
     termsAfter: ".",
     backHome: "Back to home",
@@ -451,18 +448,10 @@ const en: SectionCopy = {
         },
         {
           "q": "How is the order decided?",
-          "a": "Tours for this season come first. Our commission does not affect the order.",
+          "a": "Tours for this season come first.",
           "body": [
             "Our team decides the order of the tours.",
             "A paid card is marked as a partner. Its place is always after the first tour."
-          ]
-        },
-        {
-          "q": "How do you earn money?",
-          "a": "We get a commission when you book through our link.",
-          "body": [
-            "GetYourGuide pays the commission. You pay the same price as everyone else.",
-            "The commission does not change the figures or what we write."
           ]
         }
       ],

@@ -92,14 +92,38 @@ const guides: Guides = {
 
   categories: {
     adventure: {
-      coversTitle: 'Mitä arktinen seikkailu tässä tarkoittaa',
-      covers: "Voit ajaa moottorikelkalla parista tunnista koko päivään. Voit ajaa jääkartingia järven jäällä, kiivetä jäätyneellä putouksella Korouomassa tai nukkua lumihotellissa. Kemistä pääset jäänmurtajan kyytiin. Kesällä voit laskea koskea Kitkajoella.",
-      whenToGo: 'Useimmat retket ovat marraskuusta maaliskuuhun, kun lunta ja jäätä on tarpeeksi. Koskea lasketaan keväästä syksyyn. Lumihotellit ovat auki vain talvella.',
-      chooseTitle: 'Seikkailuretken valinta',
-      choosing: 'Valitse ensin pituus. Lyhyt retki sopii, jos et ole ajanut kelkkaa ennen. Pitkällä retkellä pääset kauemmas. Kelkan kuljettaja tarvitsee ajokortin. Lapset istuvat usein oppaan reessä. Jääkiipeilyssä opas on mukana ja varusteet kuuluvat hintaan, mutta tarvitset hyvän kunnon.',
-      bring: "Saat haalarin, saappaat, hanskat ja kypärän. Pue alle villainen tai tekninen aluskerrasto ja lämmin paita. Ota ohut pipo, joka mahtuu kypärän alle. Muista ajokortti, jos ajat itse. Pidä puhelin sisätaskussa, sillä akku loppuu kylmässä nopeasti.",
+      coversTitle: 'Mikä seikkailu sopii sinulle?',
+      covers: 'Vertaa hintaa, kestoa ja vaatimuksia, ja valitse omasi.',
+      kortit: {
+        kelkka: { nimi: 'Moottorikelkka', lause: 'Ajat itse oppaan perässä metsään tai tunturiin.', lapset: 'Lapset 4–12 v oppaan reessä', vaaditaan: 'Ajaja 18 v, B-ajokortti', nappi: 'Katso {x}', retkia: { yksi: '{n} kelkkaretki', monta: '{n} kelkkaretkeä' } },
+        pilkki: { nimi: 'Pilkkiminen', lause: 'Opas kairaa avannon ja keittää kahvit nuotiolla.', lapset: 'Rovaniemellä ikäraja 4 v', vaaditaan: 'Kalastuslupaa ei tarvita', nappi: 'Katso {x}', retkia: { yksi: '{n} pilkkiretki', monta: '{n} pilkkiretkeä' } },
+        murtaja: { nimi: 'Jäänmurtaja ja kellunta', lause: 'Pelastuspuvussa kellut jäiden keskellä kuivana.', lapset: 'Rovaniemellä ikäraja 14 v', vaaditaan: 'Risteilyllä kelluja yli 140 cm', nappi: 'Katso {x}', retkia: { yksi: '{n} retki jäiden keskelle', monta: '{n} retkeä jäiden keskelle' } },
+        putous: { nimi: 'Korouoman jääputoukset', lause: 'Kävelet rotkoon, jonka seinillä putoukset ovat jäässä.', lapset: 'Ikäraja 8 v', vaaditaan: 'Kävelyä noin 5 km', nappi: 'Katso {x}', retkia: { yksi: '{n} retki jääputouksille', monta: '{n} retkeä jääputouksille' } },
+        karting: { nimi: 'Jääkarting', lause: 'Ajat nastarenkailla jäisellä radalla.', lapset: 'Levillä yli 145, Rovaniemellä 150 cm', vaaditaan: 'Ajokorttia ei tarvita', nappi: 'Katso {x}', retkia: { yksi: '{n} jääkarting', monta: '{n} jääkartingretkeä' } },
+      },
+      whenToGo: '',
+      chooseTitle: 'Mitä retkelle puetaan?',
+      choosing: 'Haalarin saat järjestäjältä, mutta lämpö riippuu siitä, mitä puet sen alle.',
+      saatOtsikko: 'Saat järjestäjältä',
+      saat: ['Lämpöhaalari', 'Talvikengät', 'Kypärä kelkkaretkelle', 'Usein käsineet ja villasukat'],
+      otatOtsikko: 'Ota itse mukaan',
+      // Merinokerrasto, sukat ja lapaset ovat saman laatikon tuotteina, joten ne eivät ole luettelossa.
+      otat: ['Fleece tai villapaita', 'Ohut pipo, joka mahtuu kypärän alle', 'Ajokortti, jos ajat kelkkaa', 'Puhelin sisätaskuun, sillä akku tyhjenee pakkasessa'],
+      // Ota mukaan -tiedot ovat otat-listassa, joten kappaletta ei ole.
+      bring: '',
+      kysymykset: {
+        hinta: { q: 'Mitä moottorikelkkasafari maksaa Lapissa?', a: 'Halvin moottorikelkkasafari Lapissa maksaa {hinta} aikuiselta. Hintaan vaikuttavat retken pituus ja se, ajatko kelkkaa yksin vai kaksin.' },
+        kortti: { q: 'Tarvitseeko moottorikelkkaan ajokortin?', a: 'Tarvitsee. Ajajan pitää olla 18 vuotta täyttänyt, ja hänellä pitää olla voimassa oleva ajokortti. Henkilöauton B-kortti riittää.' },
+        lapset: { q: 'Pääsevätkö lapset moottorikelkkasafarille?', a: 'Pääsevät. 4–12-vuotiaat istuvat yleensä reessä oppaan kelkan perässä. Kelkan kyytiin pääsee, kun pituutta on vähintään 140 cm. Alle 4-vuotiaita ei oteta mukaan. Yrityksillä on eroja, joten tarkista ikäraja ennen varausta.' },
+        milloin: { q: 'Milloin Lapissa pääsee moottorikelkkailemaan?', a: 'Moottorikelkkailu Lapissa alkaa yleensä marraskuussa ja jatkuu huhtikuulle. Rovaniemellä kausi on joulukuusta maaliskuuhun.' },
+      },
     },
     animals: {
+      kortit: {
+        husky: { nimi: 'Huskyt', lause: 'Ohjaa itse tai istu kyydissä.', nappi: 'Katso {x}', retkia: { yksi: '{n} huskyretki', monta: '{n} huskyretkeä' } },
+        poro: { nimi: 'Porot', lause: 'Porotilat ja rekiajelut.', nappi: 'Katso {x}', retkia: { yksi: '{n} pororetki', monta: '{n} pororetkeä' } },
+        elainpuisto: { nimi: 'Ranuan eläinpuisto', lause: 'Jääkarhuja, ilveksiä ja ahmoja.', nappi: 'Katso {x}', retkia: { yksi: '{n} retki eläinpuistoon', monta: '{n} retkeä eläinpuistoon' } },
+      },
       coversTitle: 'Arktisten eläinten kohtaaminen',
       covers: 'Voit ajaa huskyilla, käydä koiratarhalla ja porotilalla tai katsella karhuja kojusta Kuusamossa. Ranuan eläinpuistossa näet jääkarhuja, ilveksiä ja ahmoja. Inarissa voit vierailla saamelaisen poroperheen luona.',
       whenToGo: "Reellä ajetaan marraskuusta huhtikuuhun, kun maassa on lunta. Koiratarhat ovat auki myös kesällä. Karhuja katsellaan keväästä alkusyksyyn.",
@@ -108,6 +132,12 @@ const guides: Guides = {
       bring: 'Saat haalarin rekiajeluun. Ota hanskat, joilla voit käyttää kameraa. Karhukojussa istut monta tuntia paikallasi, joten pue lämpimästi. Salamaa ei saa käyttää.',
     },
     'northern-lights': {
+      kortit: {
+        auto: { nimi: 'Autolla tai bussilla', lause: 'Opas etsii illan parhaan paikan.', nappi: 'Katso {x}', retkia: { yksi: '{n} retki autolla tai bussilla', monta: '{n} retkeä autolla tai bussilla' } },
+        kamera: { nimi: 'Kameran kanssa', lause: 'Valokuvausretki oppaan kanssa.', nappi: 'Katso {x}', retkia: { yksi: '{n} valokuvausretki', monta: '{n} valokuvausretkeä' } },
+        kelkka: { nimi: 'Moottorikelkalla', lause: 'Iltasafari metsässä ja tunturissa.', nappi: 'Katso {x}', retkia: { yksi: '{n} revontuliretki kelkalla', monta: '{n} revontuliretkeä kelkalla' } },
+        rauhassa: { nimi: 'Rauhassa', lause: 'Nuotiolla, saunassa, reessä tai lumikengillä.', nappi: 'Katso {x}', retkia: { yksi: '{n} rauhallinen revontuli-ilta', monta: '{n} rauhallista revontuli-iltaa' } },
+      },
       coversTitle: 'Näin revontuliretki toimii Lapissa',
       covers: "Opas katsoo ennustetta ja vie sinut paikkaan, jossa taivas on kirkas. Voit lähteä bussilla, moottorikelkalla tai lumikengillä. Valokuvausretkellä opas auttaa kameran kanssa.",
       whenToGo: "Revontulia voi nähdä syyskuusta huhtikuuhun. Taivaan pitää olla pimeä ja kirkas. Yhtenä iltana niitä ei aina näy, joten varaa matkaan kaksi tai kolme iltaa.",
@@ -116,6 +146,14 @@ const guides: Guides = {
       bring: "Seisot ulkona pitkään, joten pue enemmän kuin päivällä. Kysy, saatko haalarin. Ota villasukat, lämpimät hanskat ja vara-akku. Kamera tarvitsee jalustan. Älä käytä kirkasta lamppua, sillä se häiritsee muita.",
     },
     'winter-sports': {
+      kortit: {
+        rinteet: { nimi: 'Laskettelu', lause: 'Lapin hiihtokeskukset.', nappi: 'Katso {x}', retkia: { yksi: '{n} hiihtokeskus', monta: '{n} hiihtokeskusta' } },
+        lumikengat: { nimi: 'Lumikengät', lause: 'Oppaan kanssa metsään ja tunturiin.', nappi: 'Katso {x}', retkia: { yksi: '{n} lumikenkäretki', monta: '{n} lumikenkäretkeä' } },
+        hiihto: { nimi: 'Hiihto', lause: 'Alkeet tai päivä erämaassa.', nappi: 'Katso {x}', retkia: { yksi: '{n} hiihtoretki', monta: '{n} hiihtoretkeä' } },
+        pyora: { nimi: 'Läskipyöräily', lause: 'Leveillä renkailla lumisessa metsässä.', nappi: 'Katso {x}', retkia: { yksi: '{n} pyöräretki', monta: '{n} pyöräretkeä' } },
+      },
+      paikatOtsikko: 'Lapin hiihtokeskukset',
+      paikatJohdanto: 'Avoimet rinteet, hissiliput ja vuokravälineet löydät keskuksen omalta sivulta.',
       coversTitle: 'Laskettelu ja lumilajit Lapissa',
       covers: "Voit lasketella Levillä, Ylläksellä, Saariselällä, Rukalla, Pyhällä, Luostolla, Suomulla ja Rovaniemen Ounasvaaralla. Voit myös hiihtää, kävellä lumikengillä ja ajaa läskipyörällä.",
       whenToGo: 'Ruka ja Levi avaavat rinteitä jo lokakuussa. Useimmissa paikoissa voi lasketella marras- tai joulukuusta huhtikuuhun. Maaliskuussa ja huhtikuussa on paljon lunta ja valoisa päivä.',
@@ -124,6 +162,10 @@ const guides: Guides = {
       bring: "Sukset ja laudan voit vuokrata jokaisesta keskuksesta. Ota laskettelulasit ja kasvosuoja, sillä tunturissa tuulee. Katso latujen kunto ennen lähtöä.",
     },
     wellness: {
+      kortit: {
+        sauna: { nimi: 'Sauna ja avanto', lause: 'Savusauna, jääsauna tai oma sauna.', nappi: 'Katso {x}', retkia: { yksi: '{n} saunaretki', monta: '{n} saunaretkeä' } },
+        kellunta: { nimi: 'Jääkellunta', lause: 'Pelastuspuvussa jäiden keskellä.', nappi: 'Katso {x}', retkia: { yksi: '{n} kelluntaretki', monta: '{n} kelluntaretkeä' } },
+      },
       coversTitle: 'Sauna ja arktinen hyvinvointi',
       covers: 'Kiilopään savusaunaa lämmitetään tuntikausia, ja löyly on pehmeä. Saunan jälkeen voit käydä avannossa. Kellunnassa saat pelastuspuvun ja kellut jäiden keskellä kuivana.',
       whenToGo: "Saunaan pääset ympäri vuoden. Avanto ja kellunta ovat talvella. Savusauna on auki vain tiettyinä aikoina, joten tarkista ne ennen lähtöä.",
@@ -132,6 +174,14 @@ const guides: Guides = {
       bring: 'Ota uima-asu ja pyyhe. Usein ne voi myös vuokrata. Kysy, käytetäänkö saunassa uima-asua. Varaa aikaa, jotta ehdit jäähtyä rauhassa.',
     },
     culture: {
+      kortit: {
+        joulupukki: { nimi: 'Joulupukki', lause: 'Pajakylä oppaan, huskyjen tai porojen kanssa.', nappi: 'Katso {x}', retkia: { yksi: '{n} retki Joulupukin Pajakylään', monta: '{n} retkeä Joulupukin Pajakylään' } },
+        lumi: { nimi: 'Lumesta rakennettua', lause: 'Lumihotelli ja Snowman World.', nappi: 'Katso {x}', retkia: { yksi: '{n} lumikohde', monta: '{n} lumikohdetta' } },
+        museo: { nimi: 'Museot ja ametistit', lause: 'Arktikum, Korundi, Siida ja Luoston kaivos.', nappi: 'Katso {x}', retkia: { yksi: '{n} museo ja kierros', monta: '{n} museota ja kierrosta' } },
+        kohteet: { nimi: 'Omin päin', lause: 'Kohteet, joihin et tarvitse retkeä.', nappi: 'Katso {x}', retkia: { yksi: '{n} kohde', monta: '{n} kohdetta' } },
+      },
+      paikatOtsikko: 'Käy omin päin',
+      paikatJohdanto: 'Aukioloajat ja liput ovat paikan omalla sivulla.',
       coversTitle: 'Saamelaisperintö, joulupukki ja arktinen tarina',
       covers: "Inarissa voit käydä saamelaismuseo Siidassa ja Levillä Samilandissa. Rovaniemellä ovat Joulupukin pajakylä, SantaPark ja Arktikum. Talvella voit käydä lumikylässä.",
       whenToGo: 'Museot ovat auki ympäri vuoden, mutta Siida on loka–toukokuussa sunnuntaisin kiinni. SantaPark on auki 23.1.2027 asti ja taas 2.7.–14.8.2027. Lumikylät ovat auki joulukuusta huhtikuuhun. Tankavaarassa voit huuhtoa kultaa, ja Lampivaaran ametistikaivokselle pääset kesällä ja talvella.',
@@ -140,6 +190,13 @@ const guides: Guides = {
       bring: 'Varaa Siidaan vähintään puoli päivää. Lumikylässä on sisälläkin pakkasta, joten pidä ulkovaatteet päällä. Tankavaarassa saat pitää löytämäsi kullan. Lampivaarassa saat pitää yhden ametistin.',
     },
     summer: {
+      kortit: {
+        puistot: { nimi: 'Kansallispuistot', lause: 'Vaella, pyöräile tai pelaa golfia omin päin.', nappi: 'Katso {x}', retkia: { yksi: '{n} kohde', monta: '{n} kohdetta' } },
+        vesi: { nimi: 'Vesille', lause: 'Melo tai lähde veneellä rapujen perään.', nappi: 'Katso {x}', retkia: { yksi: '{n} vesiretki', monta: '{n} vesiretkeä' } },
+        patikka: { nimi: 'Patikointi', lause: 'Korouoma ja Auttiköngäs oppaan kanssa.', nappi: 'Katso {x}', retkia: { yksi: '{n} patikkaretki', monta: '{n} patikkaretkeä' } },
+      },
+      paikatOtsikko: 'Kesä ilman opasta',
+      paikatJohdanto: 'Kansallispuistoihin pääset maksutta. Golfkentän ja pyöräpuiston hinnat ovat paikan omalla sivulla.',
       coversTitle: 'Lappi valoisina kuukausina',
       covers: 'Voit vaeltaa kansallispuistoissa lyhyistä reiteistä 81 kilometrin Karhunkierrokseen. Voit meloa Inarijärvellä yöllä, ajaa maastopyörällä Levillä ja pelata golfia, kun aurinko ei laske.',
       whenToGo: 'Kesä on kesäkuusta elokuuhun. Juhannuksena aurinko ei laske. Hillat kypsyvät heinäkuun lopussa. Syyskuussa on ruska ja vähän hyttysiä, ja revontulia voi taas nähdä.',
@@ -148,6 +205,11 @@ const guides: Guides = {
       bring: 'Hyttysiä on eniten heinäkuussa. Ota karkotetta ja hyttysverkko. Ota unimaski, sillä yöllä on valoisaa. Kenkien pitää kestää vettä, sillä pitkospuut voivat olla märkiä.',
     },
     food: {
+      kortit: {
+        tuli: { nimi: 'Ruoka erämaassa', lause: 'Illallinen tai maistiaiset luonnon keskellä.', nappi: 'Katso {x}', retkia: { yksi: '{n} ruokaretki erämaahan', monta: '{n} ruokaretkeä erämaahan' } },
+        poyta: { nimi: 'Katettu pöytä', lause: 'Illallinen tai kierros ravintoloissa.', nappi: 'Katso {x}', retkia: { yksi: '{n} ruokaretki', monta: '{n} ruokaretkeä' } },
+        rapu: { nimi: 'Kuningasrapu', lause: 'Kirkkoniemessä Norjan puolella.', nappi: 'Katso {x}', retkia: { yksi: '{n} kuningasrapuretki', monta: '{n} kuningasrapuretkeä' } },
+      },
       coversTitle: 'Syöminen pohjoisessa',
       covers: "Kodassa ruoka tehdään avotulella. Usein tarjolla on poroa, kalaa ja leipää. Voit myös lähteä oppaan kanssa keräämään marjoja ja sieniä. Kukkolankoskella saat siikaa, joka on nostettu koskesta.",
       whenToGo: "Nuotiolla syödään ympäri vuoden. Marjoja on heinäkuusta ja sieniä elokuusta. Siikaa nostetaan Kukkolankoskella kesällä.",
@@ -156,6 +218,11 @@ const guides: Guides = {
       bring: "Kerro allergioista, kun varaat. Pue lämpimästi, sillä kodassa on kylmä, jos istut kaukana tulesta. Marjoja ja sieniä saat kerätä metsästä ilman lupaa.",
     },
     fishing: {
+      kortit: {
+        pilkki: { nimi: 'Pilkkiminen', lause: 'Opas tuo välineet järven jäälle.', nappi: 'Katso {x}', retkia: { yksi: '{n} pilkkiretki', monta: '{n} pilkkiretkeä' } },
+        kelkka: { nimi: 'Kelkalla pilkille', lause: 'Kelkkaretki, jolla pysähdytään pilkkimään.', nappi: 'Katso {x}', retkia: { yksi: '{n} retki kelkalla pilkille', monta: '{n} retkeä kelkalla pilkille' } },
+        rapu: { nimi: 'Kuningasrapu', lause: 'Kirkkoniemessä Norjan puolella.', nappi: 'Katso {x}', retkia: { yksi: '{n} kuningasrapuretki', monta: '{n} kuningasrapuretkeä' } },
+      },
       coversTitle: 'Kalastusta kolmenlaisessa vedessä',
       covers: "Talvella voit pilkkiä järven jäällä. Kesällä voit kalastaa lohta Tornionjoella, mutta tarvitset luvan. Norjan Kirkkoniemessä pääset pyytämään kuningasrapuja. Luvat ja säännöt ovat kalastusoppaassamme.",
       whenToGo: "Pilkkiä voi joulukuusta huhtikuuhun. Lohta saa kalastaa vain osan kesästä, ja päivät päätetään joka vuosi. Kuningasrapuretkiä on kesällä ja talvella.",

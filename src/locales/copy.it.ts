@@ -246,7 +246,7 @@ const it: SectionCopy = {
   },
   nav: {
     home: 'Home', destinations: 'Destinazioni', categories: 'Categorie', about: 'Chi siamo', fishing: 'Pesca',
-    bookCta: 'Sfogli i tour', bookCtaShort: 'Sfogli i tour', allDestinations: 'Tutte le destinazioni →', allCategories: 'Tutte le categorie →',
+    bookCta: 'Tutte le escursioni', bookCtaShort: 'Tutte le escursioni', allDestinations: 'Tutte le destinazioni →', allCategories: 'Tutte le categorie →',
   },
   hero: {
     h1: "Prenoti escursioni e attività in Lapponia.",
@@ -289,7 +289,7 @@ const it: SectionCopy = {
     h2: (n, place) => `${['', '', '', 'Tre', 'Quattro', 'Cinque', 'Sei'][n] || n} escursioni verificate a ${place}`,
     lede: (date) => `Il ${date} abbiamo aperto la pagina di ogni escursione per controllare che sia ancora in vendita. Prezzo e date libere sono sulla pagina del partner, perciò non li riportiamo qui.`,
     cta: "Vedi la disponibilità",
-    disclosure: "Riceviamo una commissione se prenota dal link. Per Lei il prezzo è lo stesso.",
+    disclosure: "Questa pagina contiene link pubblicitari.",
   },
   hotelsStrip: {
     kicker: 'Dove soggiornare', h2: "Alloggio in Lapponia",
@@ -311,9 +311,9 @@ const it: SectionCopy = {
     browseTours: 'Sfogli i tour',
     stayNearby: 'Alloggio vicino', stayNearbyDesc: "Iglù di vetro, baite e hotel.",
     compareHotels: "Confronta gli alloggi",
-    rentCar: 'Noleggi un\'auto', rentCarDesc: 'Dagli aeroporti di Rovaniemi, Kittilä, Ivalo e Kemi. Le gomme invernali sono incluse nel prezzo.',
+    rentCar: 'Noleggi un\'auto', rentCarDesc: 'Dagli aeroporti di Rovaniemi, Kittilä, Ivalo e Kemi.',
     findBestPrice: 'Confronta i prezzi',
-    disclaimer: 'In questa pagina ci sono link di partner. Riceviamo una commissione se prenota da questi link. Per Lei il prezzo è lo stesso.',
+    disclaimer: "Questa pagina contiene link pubblicitari.",
   },
   newsletter: {
     eyebrow: 'La newsletter #LaplandVibes', h2: 'Scopra quando prenotare le escursioni',
@@ -479,7 +479,7 @@ const it: SectionCopy = {
   },
   about: {
     metaTitle: "Chi sono e come scelgo le escursioni in Lapponia",
-    metaDescription: "Sono Vesa Pesola, di LaplandActivities. Spiego come le escursioni in Lapponia arrivano sul sito, come si prenotano e quando ricevo una commissione.",
+    metaDescription: "Sono Vesa Pesola, di LaplandActivities. Spiego come le escursioni in Lapponia arrivano sul sito, come si prenotano e che cosa controllo prima.",
     eyebrow: "Informazioni sul sito",
     h1: "Chi c'è dietro LaplandActivities",
     lead: "Su questo sito vede cosa si può fare in Lapponia e da chi prenotare ogni escursione.",
@@ -490,9 +490,6 @@ const it: SectionCopy = {
       "Ogni escursione ha un organizzatore indicato per nome e si può prenotare. Mostro anche luoghi pubblici gratuiti, come i parchi nazionali.",
       "Controllo stagione, durata e contenuto di ogni escursione sulla pagina dell'organizzatore o di GetYourGuide prima di aggiungerla qui.",
     ],
-    earnH2: "Come guadagno",
-    earnBody: "Quando prenota tramite il mio link su GetYourGuide, Sembo, Lomarengas, Trip.com o DiscoverCars, ricevo una commissione. Il prezzo per Lei è lo stesso che sul sito del partner. Un'azienda può anche acquistare uno spazio pubblicitario, e gli annunci sono segnalati. La commissione non decide l'ordine delle escursioni.",
-    earnLocal: "Quando prenota tramite il mio sito l'escursione di un'azienda locale, è l'azienda a pagarmi una commissione.",
     notH2: "Cosa non faccio",
     notItems: [
       "Non organizzo né vendo escursioni. Le condizioni di prenotazione e cancellazione sono quelle dell'organizzatore o del servizio di prenotazione.",
@@ -508,7 +505,7 @@ const it: SectionCopy = {
     ],
     contactH2: "Mi contatti",
     contactBody: "Che Lei viaggi, organizzi escursioni o voglia collaborare, scriva a info@laplandvibes.com. Rispondo in finlandese o in inglese.",
-    termsLead: "L'informativa completa sui link di affiliazione e i nostri criteri editoriali sono nei",
+    termsLead: "I nostri criteri editoriali e la spiegazione dei link pubblicitari sono nei",
     termsLink: "termini di utilizzo",
     termsAfter: ".",
     backHome: "Torna alla home",
@@ -631,18 +628,10 @@ const it: SectionCopy = {
         },
         {
           "q": "Come si decide l'ordine?",
-          "a": "Prima vengono le escursioni della stagione in corso. La commissione non influisce sull’ordine.",
+          "a": "Prima vengono le escursioni della stagione in corso.",
           "body": [
             "La redazione decide in quale ordine compaiono le escursioni.",
             "Una scheda a pagamento è contrassegnata come partner. Il suo posto è sempre dopo la prima escursione."
-          ]
-        },
-        {
-          "q": "Come guadagniamo?",
-          "a": "Riceviamo una commissione quando prenota dal nostro link.",
-          "body": [
-            "La commissione la paga GetYourGuide. Lei paga lo stesso prezzo di tutti gli altri.",
-            "La commissione non cambia i dati né quello che scriviamo."
           ]
         }
       ],

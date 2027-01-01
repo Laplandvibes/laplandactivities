@@ -4,14 +4,16 @@ import { Helmet } from 'react-helmet-async';
 import { Link, useLocation, useParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, Clock, MapPin, MessageCircle, UserRound, X } from 'lucide-react';
 import { useHtmlLang, useLang, useLocalePath } from '../i18n/useLang';
+import { MAINOSMERKINTA } from '../shared/mainosmerkinta';
 import { VARAA, fill } from '../locales/varaa';
 import {
   PORTAL_ORIGIN, bokunFunnelStep, bokunLoaderUrl, durationText, euroText, entryOf, fareharborCalendarReady, fareharborFrameUrl, fareharborTabUrl, isBookingPath,
-  openingUrl, parseBooking,
+  openingUrl, parseBooking, parsePortalBooking,
   type ExternalBooking, type PriceRow,
 } from '../lib/externalBooking';
 import { TRIP_CATEGORIES, type TripCategory } from '../lib/ownTrips';
 import { RETKET } from '../locales/retket';
+import PortaalinVaraus from '../components/PortaalinVaraus';
 import '../styles/varaus.css';
 
 /**
@@ -31,7 +33,7 @@ function track(event: string, data?: Record<string, unknown>) {
   } catch { /* ignore */ }
 }
 
-type Load = { kind: 'loading' } | { kind: 'ready'; booking: ExternalBooking } | { kind: 'missing' } | { kind: 'error' };
+type Load = { kind: 'loading' } | { kind: 'ready'; booking: ExternalBooking } | { kind: 'portal'; id: string; title: string; mode: string } | { kind: 'missing' } | { kind: 'error' };
 
 /** Bókun's loader keeps one channel per page: a second channel needs a page of its own (its own words: an alert). */
 const activeChannel = (): string | undefined =>
@@ -245,8 +247,10 @@ export default function ExternalBookingPage() {
       .then(async (res) => {
         if (res.status === 404) return done({ kind: 'missing' });
         if (!res.ok) return done({ kind: 'error' });
-        const booking = parseBooking(await res.json(), lang);
-        done(booking ? { kind: 'ready', booking } : { kind: 'missing' });
+        const body: unknown = await res.json();
+        const booking = parseBooking(body, lang);
+        const portal = booking ? null : parsePortalBooking(body, lang);
+        done(booking ? { kind: 'ready', booking } : portal ? { kind: 'portal', ...portal } : { kind: 'missing' });
       })
       .catch(() => done({ kind: 'error' }))
       .finally(() => window.clearTimeout(timer));
@@ -439,7 +443,7 @@ export default function ExternalBookingPage() {
           <dd>{fill(t.sellerBody, { system: booking.systemName })}</dd>
         </div>
       </dl>
-      <p className="vr-pieni">{t.notSeller} {t.commission}</p>
+      <p className="vr-pieni">{t.notSeller} {MAINOSMERKINTA[lang].sivulla}</p>
       <p className="vr-pieni">
         {fill(t.privacy, { system: booking.systemName })}{' '}
         <Link to={cookieHref}>{t.cookieLink}</Link>
@@ -455,7 +459,7 @@ export default function ExternalBookingPage() {
   return (
     <div className="vr-sivu min-h-screen" style={{ '--vr-kuva': `${photoHeight}px`, '--vr-peitto': `${cover}px` } as CSSProperties} data-external-booking>
       <Helmet>
-        <title>{booking ? fill(t.metaTitle, { title: booking.title }) : t.eyebrow}</title>
+        <title>{booking ? fill(t.metaTitle, { title: booking.title }) : load.kind === 'portal' ? fill(t.metaTitle, { title: load.title }) : t.eyebrow}</title>
         <meta name="robots" content="noindex, nofollow" />
       </Helmet>
 
@@ -468,6 +472,10 @@ export default function ExternalBookingPage() {
             <div className="mt-5 h-72 rounded-3xl border border-[#BFD0E5] bg-[#F3F7FC]" />
           </div>
         </>
+      )}
+
+      {load.kind === 'portal' && (
+        <PortaalinVaraus id={load.id} title={load.title} entry={entry} onDone={(status) => track('varaus_done', { surface: entry.src, ...(entry.site ? { site: entry.site } : {}), mode: load.mode, status })} />
       )}
 
       {(load.kind === 'missing' || load.kind === 'error') && (

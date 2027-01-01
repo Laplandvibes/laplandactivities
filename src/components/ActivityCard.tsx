@@ -8,17 +8,21 @@ import type { Activity } from '../data/activities';
 import { isBookable, gygTargetForActivity, PARTNER_PAGE, PARTNER_SITE, OFFICIAL_SITE, HOTEL_SEARCH } from '../data/activities';
 import { imageForActivity } from '../data/images';
 import AffiliateCTA from './AffiliateCTA';
+import SelaaRetkia from './SelaaRetkia';
+import { KAUPPA_PAIKAT } from '../data/kauppa';
+import { KATEGORIAN_RETKET } from '../lib/kauppa';
 import { useLang, useLocalePath } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
+import { kauppaCopy } from '../locales/kauppa';
 import { localizeActivity, localizeDestination } from '../locales/data';
 import { getDestinationBySlug } from '../data/destinations';
 import TrustFacts from './TrustFacts';
 import { luottamusTieto } from '../data/luottamus';
 import Retkikortti from '../shared/retkikortti/Retkikortti';
+import './kauppa/muutretket.css';
 import { KORTIN_PAIKKA } from '../data/kortinPaikka';
 import { kortinTeksti } from '../lib/virkkeet';
 import { sido } from '../shared/ruutu';
-import { tavuta } from '../lib/tavut';
 
 /** Kuvaus kokonaisina virkkeinä. Pitkän tekstin loput aukeavat kortista, ja koko teksti on aina sivulla. */
 function Kuvaus({ teksti, lisaa, nimi }: { teksti: string; lisaa: string; nimi: string }) {
@@ -33,10 +37,12 @@ function Kuvaus({ teksti, lisaa, nimi }: { teksti: string; lisaa: string; nimi: 
   );
 }
 
-export default function ActivityCard({ activity: rawActivity, image, levea, lyhyt }: {
+export default function ActivityCard({ activity: rawActivity, image, levea, lyhyt, rivi }: {
   activity: Activity; image?: string; levea?: { md: boolean; lg: boolean };
   /** Puhelimella tiivis kortti kahteen palstaan: kuva, laji, nimi, paikka ja nappi (pitkä lista etusivulla). */
   lyhyt?: boolean;
+  /** Kevyt listan rivi yritysten omien retkien alla (kaupan kielellä): kuva, nimi, paikka ja Katso. Kutsuja antaa listan. */
+  rivi?: boolean;
 }) {
   const lang = useLang();
   const to = useLocalePath();
@@ -74,60 +80,87 @@ export default function ActivityCard({ activity: rawActivity, image, levea, lyhy
   // Oma sid kummallekin GYG-nappityypille, jotta tuote- ja selausklikit erottuvat D1:ssä.
   const gygSid = `card_${gyg.kind === 'product' ? 'book' : 'browse'}_${rawActivity.id}`.slice(0, 50).replace(/-/g, '_');
 
+  const kauppa = kauppaCopy(lang);
+  const oikeaPaikka = KORTIN_PAIKKA[rawActivity.id]?.slug ?? rawActivity.destinationSlug;
+  const kaupanPaikka = KAUPPA_PAIKAT.find((p) => p === oikeaPaikka);
+  /** Kaupan kielellä napin takana ovat saman lajin retket tältä paikkakunnalta. Muilla kielillä SelaaRetkia kirjoittaa tekstin itse. */
+  const paikanRetket = kauppa ? kauppa.katsoRetket.replace('{missa}', kauppa.sijat[kaupanPaikka ?? 'lappi'].missa) : c.browseTours;
+
+  const katso = <>{kauppa?.katso}<span className="sr-only">, {activity.title}</span></>;
   const nappi = partnerPath ? (
     // Nappi vie OMALLE kumppanisivulle, ei varaukseen eikä hakuun: "Etsi ja varaa"
     // lupasi muuta kuin klikkaus tekee (Vesa 17.10.2026). PARTNER_PAGEssa on yksi
     // kumppani; toinen kumppani tarvitsee oman tekstinsä.
     <Link
       to={to(partnerPath)}
-      className="rk-nappi"
+      className={rivi ? undefined : 'rk-nappi'}
     >
-      {COPY[lang].bearKuusamo.activityCardCta} <ArrowRight aria-hidden="true" />
+      {rivi ? katso : <>{COPY[lang].bearKuusamo.activityCardCta} <ArrowRight aria-hidden="true" /></>}
     </Link>
   ) : partnerSite ? (
     <a
       href={`https://go.laplandvibes.com/go/${partnerSite.route}?sid=${sid}&dest=${encodeURIComponent(lang === 'fi' ? partnerSite.fi : partnerSite.other)}`}
       target="_blank"
       rel="sponsored nofollow noopener"
-      className="rk-nappi"
+      className={rivi ? undefined : 'rk-nappi'}
     >
-      {c.planVisit} <ExternalLink aria-hidden="true" />
+      {rivi ? katso : <>{c.planVisit} <ExternalLink aria-hidden="true" /></>}
     </a>
+  ) : bookable && gyg.kind === 'browse' ? (
+    // Ei omaa tuotetta: saman lajin ja paikkakunnan retket.
+    <SelaaRetkia
+      sid={gygSid} destination={gyg.path} className={rivi ? undefined : 'rk-nappi'}
+      valinnat={{ ...KATEGORIAN_RETKET[rawActivity.categorySlug], place: kaupanPaikka ?? null }}
+    >
+      {rivi ? katso : <>{paikanRetket} <ArrowRight aria-hidden="true" /></>}
+    </SelaaRetkia>
   ) : bookable ? (
     <AffiliateCTA
       partner="activities"
       sid={gygSid}
       destination={gyg.path}
-      className="rk-nappi"
+      className={rivi ? undefined : 'rk-nappi'}
     >
-      {gyg.kind === 'product' ? c.findBook : c.browseTours} <ExternalLink aria-hidden="true" />
+      {rivi ? katso : <>{c.findBook} <ExternalLink aria-hidden="true" /></>}
     </AffiliateCTA>
   ) : hotelSearch ? (
     <AffiliateCTA
       partner="hotels"
       sid={sid}
       query={{ ss: hotelSearch }}
-      className="rk-nappi"
+      className={rivi ? undefined : 'rk-nappi'}
     >
-      {c.findBook} <ExternalLink aria-hidden="true" />
+      {rivi ? katso : <>{c.findBook} <ExternalLink aria-hidden="true" /></>}
     </AffiliateCTA>
   ) : officialSite ? (
     <a
       href={withReferral(officialSite, 'laplandactivities_card')}
       target="_blank"
       rel="noopener noreferrer"
-      className="rk-nappi rk-nappi--toinen"
+      className={rivi ? undefined : 'rk-nappi rk-nappi--toinen'}
     >
-      {c.planVisit} <ExternalLink aria-hidden="true" />
+      {rivi ? katso : <>{c.planVisit} <ExternalLink aria-hidden="true" /></>}
     </a>
   ) : (
     <Link
       to={to(`/categories/${activity.categorySlug}`)}
-      className="rk-nappi rk-nappi--toinen"
+      className={rivi ? undefined : 'rk-nappi rk-nappi--toinen'}
     >
-      {c.planVisit} <ArrowRight aria-hidden="true" />
+      {rivi ? katso : <>{c.planVisit} <ArrowRight aria-hidden="true" /></>}
     </Link>
   );
+
+  if (rivi) {
+    /** Ulos vievä varauslinkki. Oma lista, kumppanin sivu täällä ja virallinen sivu eivät ole mainoksia. */
+    const mainos = Boolean(partnerSite) || (!partnerPath && ((bookable && gyg.kind === 'product') || (!bookable && Boolean(hotelSearch))));
+    return (
+      <li>
+        <div className="mr-kuva">{omaKuva && <><img src={img} {...respImg(img, 'card')} sizes="90px" alt="" width={120} height={80} loading="lazy" decoding="async" /><PhotoCredit src={img} /></>}</div>
+        <div className="mr-nimi"><b>{activity.title}</b><span>{paikanNimi}{mainos && `, ${kauppa?.kumppanilinkki.toLocaleLowerCase('fi')}`}</span></div>
+        {nappi}
+      </li>
+    );
+  }
 
   return (
     <Retkikortti
@@ -136,7 +169,7 @@ export default function ActivityCard({ activity: rawActivity, image, levea, lyhy
       kuva={omaKuva ? { src: img, ...respImg(img, levea ? 'half' : 'card'), alt: activity.title, height: 600 } : null}
       kuvanPaalla={omaKuva && <PhotoCredit src={img} />}
       laji={<Link to={to(`/categories/${activity.categorySlug}`)} className="rk-laji">{activity.category}</Link>}
-      nimi={lyhyt ? tavuta(activity.title, lang) : activity.title}
+      nimi={activity.title}
       kuka={paikanSivu ? <Link to={to(`/destinations/${paikanSivu}`)}>{paikanNimi}</Link> : paikanNimi}
       teksti={<Kuvaus teksti={activity.description} lisaa={COPY[lang].fishing.readMore} nimi={activity.title} />}
       // [LV-LUOTTAMUS] 5.12.2026: tarkistetulla kortilla ruutujen tilalla on faktapaneeli (järjestäjän omalta sivulta luetut

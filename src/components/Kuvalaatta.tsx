@@ -1,8 +1,7 @@
+import { pitkaSana } from '../lib/pitkaSana';
 import type { ReactNode } from 'react';
 import { focalFor } from '../data/images';
 import { respImg } from '../lib/respImg';
-import { tavuta } from '../lib/tavut';
-import { useLang } from '../i18n/useLang';
 import PhotoCredit from './PhotoCredit';
 
 /** Kortin kehys: sama reuna, kulma ja varjo kaikissa etusivun kuvakorteissa. */
@@ -20,7 +19,6 @@ export default function Kuvalaatta({ kuva, alt, nimi, taso = 'h3', rivi = false,
   children?: ReactNode;
 }) {
   const Nimi = taso;
-  const lang = useLang();
   return (
     <>
       <div className={`block shrink-0 overflow-hidden bg-[#DCE4EE] ${rivi ? 'max-sm:w-[118px] sm:aspect-[3/2] sm:w-full' : 'aspect-[3/2] w-full'}`}>
@@ -38,7 +36,7 @@ export default function Kuvalaatta({ kuva, alt, nimi, taso = 'h3', rivi = false,
       </div>
       {!oma && <PhotoCredit src={kuva} />}
       <div className={`flex min-w-0 flex-1 flex-col ${rivi ? 'px-3.5 py-3 max-sm:justify-center' : 'p-3.5 sm:p-4'}`}>
-        <Nimi className="font-body text-[17px] font-bold leading-snug text-[#0F172A] text-balance hyphens-auto [hyphenate-limit-chars:12_4_4] [overflow-wrap:break-word] max-sm:leading-[1.22]">{typeof nimi === 'string' ? tavuta(nimi, lang) : nimi}</Nimi>
+        <Nimi style={rivi ? undefined : pitkaSana(nimi)?.style} className={`${rivi ? '' : pitkaSana(nimi)?.className ?? ''} font-body text-[17px] font-bold leading-snug text-[#0F172A] text-balance [overflow-wrap:break-word] max-sm:leading-[1.22]`}>{nimi}</Nimi>
         {children}
       </div>
     </>

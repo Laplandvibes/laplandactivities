@@ -1,20 +1,24 @@
 import { respImg } from '../lib/respImg';
-import { tavuta } from '../lib/tavut';
 import { TAYSI_RUUDUKKO, taysiRivi } from '../lib/taysiRivi';
-import type { SoTuote } from '../shared/ads/KampanjaKortti'
 import { Fragment, useState, type ReactNode } from 'react';
 import { Helmet } from 'react-helmet-async';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { ArrowRight, ChevronDown } from 'lucide-react';
 import Hero from '../components/Hero';
+import KauppaEtusivu from '../components/kauppa/KauppaEtusivu';
+import { kauppaCopy } from '../locales/kauppa';
+import { lueValinnat } from '../lib/kauppa';
+import { currentSeason } from '../i18n/seasonWords';
 import ActivityCard from '../components/ActivityCard';
 import BookingCTA from '../components/BookingCTA';
 import Newsletter from '../components/Newsletter';
 import AffiliateCTA from '../components/AffiliateCTA';
+import { RETKET_KUMPPANILLA } from '../i18n/yhteistyossa';
 import { KAUSIKAISTAN_KUVAT } from '../data/kausikuvat';
-import HotelsStrip from '../components/HotelsStrip';
 import HomeAdSlots, { MainPartnerBanner } from '../shared/HomeAdSlots';
 import { AD_SLOTS } from '../data/adSlots';
+import { mainoksena } from '../components/mainospaikka';
+import type { KauppaLaji } from '../data/kauppa';
 import { categories } from '../data/categories';
 import { destinations } from '../data/destinations';
 import { activities, getFeaturedActivities, getActivitiesByCategory, getActivitiesByDestination } from '../data/activities';
@@ -39,47 +43,20 @@ import { RETKET } from '../locales/retket';
 // to COPY[lang].relatedSites.links. These are OUR OWN sites — plain in-content
 // links with rel="noopener" (NOT affiliate rel attributes).
 /** Jokainen on kuvakortti (Vesa 18.12.2026: "on jäänyt vähän mietintä kesken että mitä ja miksi"), ja linkki vie lukijan kieliselle sivulle. */
-const RELATED_SITES: { host: string; url: string; kuva: string }[] = [
+const RELATED_SITES: { host: string; url: string; kuva: string; /** Kun sivulla on retkikauppa, jonka kortissa sama kuva jo on. */ kaupanKuva?: string }[] = [
   { host: 'laplandhuskysafaris', url: 'https://laplandhuskysafaris.com', kuva: '/images/heroes/slider-01-husky-aurora.webp' },
-  { host: 'laplandsnowmobile', url: 'https://laplandsnowmobile.com', kuva: '/images/activities/winter/snowmobile-ruka-lake.webp' },
+  { host: 'laplandsnowmobile', url: 'https://laplandsnowmobile.com', kuva: '/images/activities/winter/snowmobile-ruka-lake.webp', kaupanKuva: '/images/activities/winter/snowmobile-river.webp' },
   { host: 'laplandskiresorts', url: 'https://laplandskiresorts.com', kuva: '/images/heroes/ski-resort-winter.webp' },
   { host: 'laplandnature', url: 'https://laplandnature.com', kuva: '/images/activities/northern-lights/aurora-enontekio-hetta.webp' },
   { host: 'laplandstays', url: 'https://laplandstays.com', kuva: '/images/hotels/winter-cabin.webp' },
 ];
+const KAUPAN_MUUT = ['laplandskiresorts', 'laplandnature', 'laplandstays'];
 /** Oppaan avaava nappi: sama teksti kuin hubin etusivulla (laplandvibes locales home.json browseLabel). */
 const AVAA_OPAS: Record<Lang, string> = {
   en: 'Explore the guide', fi: 'Avaa opas', de: 'Zum Guide', ja: 'ガイドを見る', es: 'Ver la guía', 'pt-BR': 'Ver o guia',
   'zh-CN': '查看指南', ko: '가이드 보기', fr: 'Voir le guide', it: 'Apri la guida', nl: 'Bekijk de gids', sv: 'Utforska guiden',
 };
 const isolla = (t: string): string => t.charAt(0).toUpperCase() + t.slice(1);
-
-/** Scandinavian Outdoorin talvituotteet. Hinnat ja saatavuus luettu kaupan sivuilta 23.12.2026. */
-const SCANDINAVIANOUTDOOR_TUOTTEET: readonly SoTuote[] = [
-  {
-    sku: '7028567100516',
-    title: 'Merinopoolo',
-    meta: 'Devold, naisten',
-    price: 119.0,
-    url: 'https://scandinavianoutdoor.fi/devold/vaatteet/alus-ja-valiasut/merinovilla-alusasut/expedition-poolo-lady/?currency=EUR&delivery_country=FI&select-color=black&select-size=l',
-    image: '/images/ads/so-merinopoolo-rajattu.webp',
-  },
-  {
-    sku: '7028567100165',
-    title: 'Merino\u00adhousut',
-    meta: 'Devold, naisten',
-    price: 99.9,
-    url: 'https://scandinavianoutdoor.fi/devold/vaatteet/alus-ja-valiasut/merinovilla-alusasut/expedition-housut-lady/?currency=EUR&delivery_country=FI&select-color=black&select-size=l',
-    image: '/images/ads/so-merinohousut-rajattu.webp',
-  },
-  {
-    sku: '7332540711997',
-    title: 'Villalapaset',
-    meta: 'Hestra Basic Wool',
-    price: 44.9,
-    url: 'https://scandinavianoutdoor.fi/hestra/vaatteet/kasineet/basic-wool-mitt/?currency=EUR&delivery_country=FI&select-color=white&select-size=6',
-    image: '/images/ads/so-villalapaset-rajattu.webp',
-  },
-];
 
 const BCP47: Record<Lang, string> = {
   en: 'en-US', fi: 'fi-FI', de: 'de-DE', ja: 'ja-JP', es: 'es-ES',
@@ -130,7 +107,10 @@ const FAQ_LINKS: { route: string; label: 'categories' | 'destinations' | 'about'
   [{ route: '/destinations', label: 'destinations' }, { route: '/categories', label: 'categories' }], // 5 booking ahead
 ];
 
-type Osa = 'kategoriat' | 'omat' | 'gyg' | 'varusteet' | 'varaus' | 'poiminnat' | 'kaudet' | 'kohteet' | 'kumppani' | 'appi' | 'hotellit' | 'muut' | 'faq';
+/** Retket, joille yritys antaa haalarin. */
+const TALVEN_LAJIT: readonly KauppaLaji[] = ['husky', 'reindeer', 'snowmobile', 'aurora', 'snowshoe', 'ice'];
+
+type Osa = 'kategoriat' | 'omat' | 'gyg' | 'varusteet' | 'varaus' | 'poiminnat' | 'kaudet' | 'kohteet' | 'kumppani' | 'appi' | 'muut' | 'faq';
 /**
  * Etusivun järjestys. Heti heron alla on aina se, mitä lukija tuli hakemaan (Vesa 18.9.2026, "heti action"), eikä mainosta.
  * - Ilman omia retkiä: kategoriat ja niiden perässä varattavat GetYourGuide-retket ja varusteet (Vesa 3.8. ja 21.9.2026).
@@ -139,8 +119,10 @@ type Osa = 'kategoriat' | 'omat' | 'gyg' | 'varusteet' | 'varaus' | 'poiminnat' 
  * Varusteet (Scandinavian Outdoor) ja majoitus ja auto ovat yläpuoliskolla (Vesa 21.9. ja 13.11.2026), myyty kumppanikortti heti
  * sisällön perässä ja sovellusmainos sen jälkeen, ei sivun lopussa (Vesa 18.10.2026). Vain yksi GetYourGuide-upotus sivulla.
  */
-const JARJESTYS: readonly Osa[] = ['kategoriat', 'gyg', 'varusteet', 'varaus', 'poiminnat', 'kaudet', 'kohteet', 'kumppani', 'appi', 'hotellit', 'muut', 'faq'];
-const JARJESTYS_OMAT: readonly Osa[] = ['omat', 'kategoriat', 'varaus', 'varusteet', 'kaudet', 'kohteet', 'kumppani', 'appi', 'poiminnat', 'gyg', 'hotellit', 'muut', 'faq'];
+const JARJESTYS: readonly Osa[] = ['kategoriat', 'gyg', 'varusteet', 'varaus', 'poiminnat', 'kaudet', 'kohteet', 'kumppani', 'appi', 'muut', 'faq'];
+/** Kun kielellä on retkikauppa, se on sivun alku: haku ja retket ensin, oppaat ja kohteet niiden alla, eikä retkiä listata toiseen kertaan. */
+const JARJESTYS_KAUPPA: readonly Osa[] = ['kategoriat', 'kohteet', 'varaus', 'varusteet', 'kumppani', 'appi', 'muut', 'faq'];
+const JARJESTYS_OMAT: readonly Osa[] = ['omat', 'kategoriat', 'varaus', 'varusteet', 'kaudet', 'kohteet', 'kumppani', 'appi', 'poiminnat', 'gyg', 'muut', 'faq'];
 
 export default function Home() {
   const lang = useLang();
@@ -149,6 +131,15 @@ export default function Home() {
   const rs = COPY[lang].relatedSites;
   const faq = COPY[lang].faq;
   const own = useOwnTrips(lang).trips;
+  const kauppa = kauppaCopy(lang);
+  const [haku] = useSearchParams();
+  /** Kaupan valinnat ovat osoitteessa, joten sivun muutkin osat seuraavat niitä. */
+  const valinnat = kauppa ? lueValinnat(haku) : null;
+  /** Haalari lainataan vain talven retkille. */
+  const talviretki = (valinnat?.month ? valinnat.month >= 11 || valinnat.month <= 4 : currentSeason() === 'winter')
+    && (!valinnat?.kind || TALVEN_LAJIT.includes(valinnat.kind));
+  /** Kategorioiden otsikko on yläosan kääreessä vain vanhassa etusivussa ilman omia retkiä. */
+  const otsikkoOsiossa = kauppa !== null || own.length > 0;
   const featured = getFeaturedActivities();
   const featuredImgs = assignActivityImages(featured, MUUALLA_SIVULLA);  // list-aware: alternates multi-image themes, no adjacent repeats
   const [kaikkiPoiminnat, setKaikkiPoiminnat] = useState(false);
@@ -158,7 +149,7 @@ export default function Home() {
 
   /** Kategorioiden otsikko. Isolla näytöllä yläosan kuva jatkuu sen taakse (components/ylaosa.css, yo-kaari). */
   const kategoriaotsikko = (
-    <OsionOtsikko id="categories-h2" otsikko={c.categoriesH2} johdanto={c.categoriesLead}>
+    <OsionOtsikko id="categories-h2" otsikko={kauppa?.oppaat.otsikko ?? c.categoriesH2} johdanto={kauppa?.oppaat.johdanto ?? c.categoriesLead}>
       <Link to={to('/categories')} className="ev-linkki">{c.viewAllCategories}<Nuoli /></Link>
     </OsionOtsikko>
   );
@@ -166,16 +157,17 @@ export default function Home() {
   /** Sivun osat nimettyinä. Järjestys on alla JARJESTYS-luetteloissa. */
   const osat: Record<Osa, ReactNode> = {
     kategoriat: (
-      <section id={own.length > 0 ? 'categories' : undefined} aria-labelledby="categories-h2" className={own.length > 0 ? 'ev-osio' : 'ev-osio ak-jatko'}>
+      <section id={otsikkoOsiossa ? 'categories' : undefined} aria-labelledby="categories-h2" className={otsikkoOsiossa ? 'ev-osio' : 'ev-osio ak-jatko'}>
         <div className="ev-sisus">
           {/* Kun kategoriat ovat sivun ensimmäinen osio, otsikko on yläosan kääreessä (yo-kaari) eikä täällä. */}
-          {own.length > 0 && kategoriaotsikko}
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
+          {otsikkoOsiossa && kategoriaotsikko}
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
             {categories.map((rawCat, i) => {
               const cat = localizeCategory(rawCat, lang);
               const isBig = i === 0 || i === 5;
               // 9 kategoriaa + 2 isoa korttia jätti ruudukkoon tyhjän paikan (lg: 15/16 ruutua,
               // puhelin 11/12). Viimeinen kortti kahden levyiseksi täyttää sen molemmissa.
+              // Tabletilla kaksi palstaa kuten puhelimella: kolmessa palstassa "Summer Adventures" jakautui kahdelle riville.
               const isWide = i === categories.length - 1;
               const count = getActivitiesByCategory(cat.slug).length;
               return (
@@ -185,7 +177,7 @@ export default function Home() {
                   className={`group relative rounded-2xl overflow-hidden hover:shadow-2xl hover:shadow-vibe-pink/10 transition-all border border-white/10 hover:border-vibe-pink/30 ${
                     // Pienet kortit 184 → 216 px (sm+): valokuvasta näkyi alle puolet tekstipohjan yläpuolella.
                     // Puhelimella kaikki laatat ovat yhtä matalia kahdessa palstassa (SAANNOT.md 49): nimi ja kuva, lukumäärä tabletista ylöspäin.
-                    isBig ? 'h-28 sm:h-[13.5rem] lg:col-span-2 lg:row-span-2 lg:h-[28rem]' : isWide ? 'col-span-2 h-28 sm:col-span-1 sm:h-[13.5rem] lg:col-span-2' : 'h-28 sm:h-[13.5rem]'
+                    isBig ? 'h-28 sm:h-44 lg:col-span-2 lg:row-span-2 lg:h-[28rem]' : isWide ? 'col-span-2 h-28 sm:h-44 lg:h-[13.5rem]' : 'h-28 sm:h-44 lg:h-[13.5rem]'
                   }`}
                 >
                   {/* 17.10.2026 (Vesa: "kuvat näyttää pixelöidyltä"): leveä kortti on puolet ruudukosta,
@@ -214,9 +206,9 @@ export default function Home() {
                       otsikon yläriville asti; häivytys vain yläpehmusteessa (pt-10 / sm:pt-12). */}
                   <div className="absolute inset-x-0 bottom-0 p-3 sm:p-6 pt-8 sm:pt-12 lv-scrim-kortti">
                     <h3 className={`font-heading text-snow tracking-wide group-hover:text-vibe-pink transition-colors ${
-                      isBig ? 'text-base leading-tight sm:text-2xl lg:text-4xl' : 'text-base leading-tight sm:text-2xl'
-                    }`}>{tavuta(cat.name, lang)}</h3>
-                    <p className="max-sm:hidden text-snow/80 text-[0.875rem] mt-1">{count} {c.activitiesLabel}</p>
+                      isBig ? 'text-base leading-tight sm:text-2xl lg:text-4xl' : 'text-base leading-tight max-sm:text-[clamp(13px,3.75vw,16px)] max-sm:tracking-[-.03em] sm:text-2xl'
+                    }`}>{cat.name}</h3>
+                    {!kauppa && <p className="max-sm:hidden text-snow/80 text-[0.875rem] mt-1">{count} {c.activitiesLabel}</p>}
                   </div>
                 </Link>
               );
@@ -232,13 +224,11 @@ export default function Home() {
       </section>
     ),
     gyg: <GygPicks />,
-    varusteet: lang === 'fi' && (
+    varusteet: lang === 'fi' && talviretki && (
       <section className="ev-osio">
         <div className="ev-sisus">
           <VarusteMainos
             sid="home_activities_gear"
-            fetchedAt="2026-12-23"
-            items={SCANDINAVIANOUTDOOR_TUOTTEET}
             onCtaClick={(specKey, sid, url) => trackEvent('affiliate_click', { event_category: 'monetisation', event_label: specKey, affiliate_type: `ad_unit:${sid}`, outbound_url: url })}
           />
         </div>
@@ -250,6 +240,7 @@ export default function Home() {
         destinationSlug="lapland"
         hotelsQuery={hotelsQueryForDestination('lapland')}
         pickupIata="RVN"
+        paikka={valinnat?.place}
       />
     ),
     poiminnat: (
@@ -257,7 +248,7 @@ export default function Home() {
         <div className="ev-sisus">
           <OsionOtsikko otsikko={c.featuredH2}>
             <AffiliateCTA partner="activities" sid="featured_browse_all" destination="lappi-suomi-l2652" className="ev-linkki">
-              {c.seeAllTours}<Nuoli />
+              {RETKET_KUMPPANILLA[lang]}<Nuoli suunta="ulos" />
             </AffiliateCTA>
           </OsionOtsikko>
 
@@ -319,7 +310,7 @@ export default function Home() {
       <section id="destinations" className="ev-osio">
         <div className="ev-sisus">
           <OsionOtsikko otsikko={`${totalDestinations} ${c.destinationsH2}`}>
-            <Link to={to('/destinations')} className="ev-linkki max-lg:hidden">{c.viewAll}<Nuoli /></Link>
+            <Link to={to('/destinations')} className="ev-linkki max-lg:!hidden">{c.viewAll}<Nuoli /></Link>
           </OsionOtsikko>
 
           {/* Puhelimella kaikki kohteet ovat samanlaisia pieniä laattoja alla, joten kahta isoa ei näytetä siellä. */}
@@ -330,7 +321,7 @@ export default function Home() {
               <HakemistoKortti
                 key={dest.slug} koko="half" taso="h3"
                 to={to(`/destinations/${dest.slug}`)} kuva={imageForDestination(dest.slug)} nimi={dest.name} lause={dest.tagline}
-                maara={`${getActivitiesByDestination(dest.slug).length} ${c.activitiesShort}`}
+                maara={kauppa ? undefined : `${getActivitiesByDestination(dest.slug).length} ${c.activitiesShort}`}
               />
               );
             })}
@@ -369,31 +360,31 @@ export default function Home() {
         </div>
       </section>
     ),
-    kumppani: <HomeAdSlots config={AD_SLOTS} locale={lang} surface="light" wide className="ev-osio ak-mainos" />,
+    kumppani: <HomeAdSlots config={{ ...AD_SLOTS, cards: AD_SLOTS.cards?.map((p) => mainoksena(p, lang)) as typeof AD_SLOTS.cards }} locale={lang} surface="light" wide className="ev-osio ak-mainos" />,
     appi: (
       <section className="ev-osio ev-sovellus">
         <div className="ev-sisus"><AppPromoHero /></div>
       </section>
     ),
-    // Majoitus ja auto ovat alle 1024 px:n näytöllä kerran (varaus). Vasta työpöydällä majoitus näkyy myös isoina kuvina (Hero 20.12.2026).
-    hotellit: <HotelsStrip className="max-lg:hidden" />,
     muut: (
       <section id="related-sites" className="ev-osio">
         <div className="ev-sisus">
           <OsionOtsikko otsikko={rs.h2} />
-          <ul className="grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-5">
+          <ul className={kauppa ? 'grid gap-3 sm:grid-cols-3 sm:gap-4' : 'grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-5'}>
             {rs.links.map((link, i) => {
               const site = RELATED_SITES[i];
+              // Kaupan sivulla husky- ja kelkkaretket ovat jo listassa, joten tilalla ovat vain ne oppaat, joita kaupassa ei ole (Hero 1.1.2027).
+              if (kauppa && !KAUPAN_MUUT.includes(site.host)) return null;
               return (
-                <li key={site.host} className="max-lg:last:col-span-2">
+                <li key={site.host} className={kauppa ? '' : 'max-lg:last:col-span-2'}>
                   <a
                     href={`${site.url}${to('/').replace(/\/?$/, '/')}`}
                     target="_blank"
                     rel="noopener"
                     onClick={() => trackEvent('hub_click', { destination: site.host, placement: 'home_related_sites' })}
-                    className={`${LAATTA} flex-col ${i === rs.links.length - 1 ? 'max-lg:[&>div:first-child]:aspect-[5/2]' : ''}`}
+                    className={`${LAATTA} flex-col ${i === rs.links.length - 1 && !kauppa ? 'max-lg:[&>div:first-child]:aspect-[5/2]' : ''}`}
                   >
-                    <Kuvalaatta kuva={site.kuva} alt="" nimi={isolla(link.anchor)}>
+                    <Kuvalaatta kuva={(kauppa && site.kaupanKuva) || site.kuva} alt="" nimi={isolla(link.anchor)}>
                       <span className="mt-auto pt-3"><span className="lvy-nappi lvy-nappi--sini w-full !min-h-[46px] !px-3 !py-2">{AVAA_OPAS[lang]}</span></span>
                     </Kuvalaatta>
                   </a>
@@ -490,7 +481,7 @@ export default function Home() {
         })}</script>
       </Helmet>
 
-      {own.length > 0 ? <Hero omiaRetkia /> : (
+      {kauppa ? <KauppaEtusivu t={kauppa} /> : own.length > 0 ? <Hero omiaRetkia /> : (
         <div className="yo-kaari">
           <Hero />
           <div id="categories" className="yo-jatko"><div className="ev-sisus">{kategoriaotsikko}</div></div>
@@ -499,7 +490,7 @@ export default function Home() {
 
       {/* Osiot ovat samassa säiliössä, jotta niiden taustat vuorottelevat (components/etusivu.css). */}
       <div className="ak-etusivu">
-        {(own.length > 0 ? JARJESTYS_OMAT : JARJESTYS).map((o) => <Fragment key={o}>{osat[o]}</Fragment>)}
+        {(kauppa ? JARJESTYS_KAUPPA : own.length > 0 ? JARJESTYS_OMAT : JARJESTYS).map((o) => <Fragment key={o}>{osat[o]}</Fragment>)}
 
         {/* Yksi myyntikyltti koko sivulla (verkostosääntö 4.9.2026), ja se on sivun lopussa, ei heron alla (Vesa 19.9.2026). */}
         <MainPartnerBanner config={AD_SLOTS} locale={lang} surface="light" houseAdTone="subtle" className="ev-osio ak-mainos" />

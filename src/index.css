@@ -206,8 +206,6 @@
     --lv-ink-pink: #EC4899;
   }
 
-  html {
-  }
 
   body {
     font-family: var(--font-body);
@@ -218,18 +216,10 @@
   }
 
   h1, h2, h3, h4, h5, h6 {
-    /* Pitkä yhdyssana katkeaa ennemmin kuin leikkautuu reunaan (auditti 4.8.:
-       "Tietosuojaseloste" 411 px 311 px:n laatikossa @375). hyphens tuottaa
-       tavurajan siellä missä selaimella on sanakirja, break-word on verkko. */
+    /* Otsikkoa ei tavuteta millään kielellä (Hero 1.1.2027 saksan "Schneemo-bilsafari"). Pitkä sana mahtuu riville, koska kirjain
+       pienenee tarvittaessa (scripts/otsikot.test.mjs). break-word on vain varaverkko, jotta teksti ei leikkaudu reunaan. */
     overflow-wrap: break-word;
-    hyphens: auto;
-    /* 🔴 Mitattu blogiarkki-portilla 19.9. (transport) ja 20.9. (hubi): selaimen
-       tavutussanakirja katkoi 375 px:lla LYHYITA sanoja otsikoissa — "Nacht-zug",
-       "Rei-sende", "Lap-pland", "ve-rano". Tavutus on pitkan yhdyssanan hatavara,
-       ei ladontakeino: vain >= 12-merkkinen sana saa katketa ja kummallekin
-       riville jaa >= 5 merkkia. Selaimet jotka eivat tue tata kayttaytyvat
-       kuten ennen — ei huonone. */
-    hyphenate-limit-chars: 12 5 5;
+    hyphens: none;
     font-family: var(--font-heading);
     /* Balance headings so no single word is ever orphaned on its own line. */
     text-wrap: balance;
@@ -806,3 +796,6 @@ html:lang(ja) .lv-light { word-break: auto-phrase; line-break: strict; overflow-
   .lvap .lvap-lockup { justify-content: flex-start; }
   .lvap .lvap-lead { margin-left: 0; margin-right: 0; }
 }
+
+/* Pitkä sana kahden palstan kortissa puhelimella (lib/pitkaSana.ts): palsta on 50vw - 52px ja lihavoitu merkki enintään 0,57 em. */
+@media (max-width: 639.98px) { h3.pitka-sana.pitka-sana.pitka-sana { font-size: min(17px, calc((50vw - 52px) / (var(--sana) * .57))); letter-spacing: -.03em; } }

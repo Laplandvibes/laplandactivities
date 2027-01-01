@@ -1,8 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import { Link, useSearchParams } from 'react-router-dom';
-import { ChevronDown } from 'lucide-react';
 import { OwnTripCard } from '../components/OwnTrips';
-import { listanSolu } from '../lib/taysiRivi';
 import { LIST_AD } from '../data/listAd';
 import { useHtmlLang, useLang, useLocalePath } from '../i18n/useLang';
 import { inPlace } from '../lib/finnishPlace';
@@ -11,6 +9,7 @@ import { respImg } from '../lib/respImg';
 import { useOwnTrips } from '../lib/useOwnTrips';
 import { RETKET } from '../locales/retket';
 import { adLocaleEnabled, adSlotsCopy, mediaSiteUrl } from '../shared/adSlotsCopy';
+import Valitsin from '../shared/valitsin/Valitsin';
 import '../styles/varaus.css';
 
 /**
@@ -47,14 +46,14 @@ export default function LocalToursPage() {
     setParams(next, { replace: true, preventScrollReset: true });
   };
 
-  const now = new Date().getMonth();
   const monthName = new Intl.DateTimeFormat(locale, { month: 'long' });
-  const months = Array.from({ length: 12 }, (_, i) => ((now + i) % 12) + 1).map((m) => {
+  const months = Array.from({ length: 12 }, (_, i) => i + 1).map((m) => {
     const name = monthName.format(new Date(2026, m - 1, 15));
     return { m, name: name.charAt(0).toLocaleUpperCase(locale) + name.slice(1) };
   });
   const title = place ? t.titleIn.replace('{place}', lang === 'fi' ? inPlace(place) : place) : t.title;
   const count = (new Intl.PluralRules(locale).select(shown.length) === 'one' ? t.countOne : t.countOther).replace('{n}', String(shown.length));
+  const panel = { sulje: t.close, nayta: t.show.replace('{x}', count) };
 
   return (
     <div className="vr-sivu vr-lista min-h-screen">
@@ -66,31 +65,19 @@ export default function LocalToursPage() {
         <aside>
           <div className="vr-valinnat" data-own-places>
             <div className="vr-palkki">
-              <div className="vr-kentta">
-                <label htmlFor="lv-missa">{t.where}</label>
-                <select id="lv-missa" value={place ?? ''} onChange={(e) => choose('place', e.target.value)}>
-                  <option value="">{t.allPlaces}</option>
-                  {places.map((p) => <option key={p} value={p}>{p}</option>)}
-                </select>
-                <ChevronDown aria-hidden="true" />
-              </div>
-              <div className="vr-kentta">
-                <label htmlFor="lv-milloin">{t.when}</label>
-                <select id="lv-milloin" value={month ?? ''} onChange={(e) => choose('month', e.target.value)}>
-                  <option value="">{t.anytime}</option>
-                  {months.map(({ m, name }) => <option key={m} value={m}>{name}</option>)}
-                </select>
-                <ChevronDown aria-hidden="true" />
-              </div>
+              <Valitsin
+                {...panel} nimi={t.where} otsikko={t.where} kaikki={t.allPlaces} palstat={2} arvo={place ?? ''} vaihda={(x) => choose('place', x)}
+                kohdat={places.map((p) => ({ arvo: p, nimi: p, tyhja: !trips.some((x) => x.dest === p && (!month || tripInSeason(x, month)) && (!kind || x.category === kind)) }))}
+              />
+              <Valitsin
+                {...panel} nimi={t.when} otsikko={t.when} kaikki={t.anytime} arvo={month ? String(month) : ''} vaihda={(x) => choose('month', x)}
+                kohdat={months.map(({ m, name }) => ({ arvo: String(m), nimi: name, tyhja: !trips.some((x) => tripInSeason(x, m) && (!place || x.dest === place) && (!kind || x.category === kind)) }))}
+              />
               {kinds.length > 1 && (
-                <div className="vr-kentta vr-mitakentta">
-                  <label htmlFor="lv-mita-kentta">{t.what}</label>
-                  <select id="lv-mita-kentta" value={kind ?? ''} onChange={(e) => choose('kind', e.target.value)}>
-                    <option value="">{`${t.allKinds} (${here.length})`}</option>
-                    {kinds.map((c) => <option key={c} value={c}>{`${t.cat[c]} (${here.filter((x) => x.category === c).length})`}</option>)}
-                  </select>
-                  <ChevronDown aria-hidden="true" />
-                </div>
+                <Valitsin
+                  {...panel} luokka="vr-mitakentta" nimi={t.what} otsikko={t.what} kaikki={t.allKinds} palstat={2} arvo={kind ?? ''} vaihda={(x) => choose('kind', x)}
+                  kohdat={kinds.map((c) => ({ arvo: c, nimi: t.cat[c], tyhja: !here.some((x) => x.category === c) }))}
+                />
               )}
             </div>
             {kinds.length > 1 && (
@@ -107,7 +94,7 @@ export default function LocalToursPage() {
           </div>
         </aside>
 
-        <div>
+        <div data-retkilista>
           <div className="vr-listaotsikko">
             <h1>{title}</h1>
             {shown.length > 0 && <p aria-live="polite">{count}</p>}
@@ -116,8 +103,8 @@ export default function LocalToursPage() {
             <>
               <div className="vr-kortit">
                 {shown.map((trip, i) => (
-                  <div key={trip.id} className={listanSolu(i, shown.length)}>
-                    <OwnTripCard trip={trip} placement="local_tours" showPlace={!place} wide={{ md: false, lg: false }} />
+                  <div key={trip.id} className={`vk-solu ${shown.length % 2 === 1 && i === shown.length - 1 ? 'md:col-span-6' : 'md:col-span-3'}`}>
+                    <OwnTripCard trip={trip} placement="local_tours" showPlace={!place} />
                   </div>
                 ))}
               </div>

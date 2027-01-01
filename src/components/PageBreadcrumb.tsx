@@ -1,6 +1,7 @@
 import Breadcrumbs from '../shared/Breadcrumbs';
 import { useLang, useLocalePath } from '../i18n/useLang';
 import { COPY } from '../locales/copy';
+import { kauppaCopy } from '../locales/kauppa';
 
 /**
  * Ecosystem murupolku, mounted BELOW the hero (or at the top of hero-less page
@@ -32,6 +33,7 @@ export default function PageBreadcrumb({ variant = 'band' }: { variant?: 'band' 
     '/fishing': c.fishing,
     '/bear-kuusamo': COPY[lang].bearKuusamo.breadcrumb,
     '/how-we-compare': COPY[lang].trust.page.breadcrumb,
+    ...(kauppaCopy(lang) && { '/tours': kauppaCopy(lang)!.lista.h1 }),
   };
   return (
     <Breadcrumbs

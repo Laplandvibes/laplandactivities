@@ -8,8 +8,8 @@ const sv: SectionCopy = {
     categories: 'Kategorier',
     about: 'Om oss',
     fishing: 'Fiske',
-    bookCta: 'Utforska turer',
-    bookCtaShort: 'Utforska turer',
+    bookCta: 'Alla turer',
+    bookCtaShort: 'Alla turer',
     allDestinations: 'Alla resmål →',
     allCategories: 'Alla kategorier →',
   },
@@ -62,7 +62,7 @@ const sv: SectionCopy = {
     h2: (n, place) => `${['', '', '', 'Tre', 'Fyra', 'Fem', 'Sex'][n] || n} kontrollerade utflykter i ${place}`,
     lede: (date) => `Den ${date} öppnade vi sidan för varje tur för att se att den fortfarande säljs. Pris och lediga tider finns på partnerns sida, så vi anger dem inte här.`,
     cta: "Se tillgänglighet",
-    disclosure: "Vi får provision om du bokar via länken. Priset är detsamma för dig.",
+    disclosure: "Sidan innehåller annonslänkar.",
   },
   hotelsStrip: {
     kicker: 'Var du kan bo',
@@ -89,9 +89,9 @@ const sv: SectionCopy = {
     stayNearbyDesc: "Glasigloer, stugor och hotell.",
     compareHotels: "Jämför boenden",
     rentCar: 'Hyr bil',
-    rentCarDesc: 'Från flygplatserna i Rovaniemi, Kittilä, Ivalo och Kemi. Vinterdäck ingår i priset.',
+    rentCarDesc: 'Från flygplatserna i Rovaniemi, Kittilä, Ivalo och Kemi.',
     findBestPrice: 'Jämför priser',
-    disclaimer: 'Den här sidan har partnerlänkar. Vi får provision om du bokar via dem. Priset är detsamma för dig.',
+    disclaimer: "Sidan innehåller annonslänkar.",
   },
   newsletter: {
     eyebrow: 'Nyhetsbrevet från #LaplandVibes',
@@ -299,7 +299,7 @@ const sv: SectionCopy = {
   },
   about: {
     metaTitle: "Vem jag är och hur jag väljer turer i Lappland",
-    metaDescription: "Jag heter Vesa Pesola och driver LaplandActivities. Här berättar jag hur Lapplandsturer hamnar på sajten, hur de bokas och när jag får provision.",
+    metaDescription: "Jag heter Vesa Pesola och driver LaplandActivities. Här berättar jag hur Lapplandsturer hamnar på sajten, hur de bokas och vad jag kontrollerar först.",
     eyebrow: "Om webbplatsen",
     h1: "Vem som ligger bakom LaplandActivities",
     lead: "Här ser du vad du kan göra i Lappland och hos vem du kan boka turen.",
@@ -310,9 +310,6 @@ const sv: SectionCopy = {
       "Varje tur har en namngiven arrangör och går att boka. Dessutom visar jag kostnadsfria platser som är öppna för alla, till exempel nationalparker.",
       "Jag kontrollerar varje turs säsong, längd och innehåll på arrangörens eller GetYourGuides sida innan jag lägger in den här.",
     ],
-    earnH2: "Så tjänar jag pengar",
-    earnBody: "När du bokar via min länk hos GetYourGuide, Sembo, Lomarengas, Trip.com eller DiscoverCars får jag provision. Priset är detsamma för dig som på partnerns egen sida. Företag kan också köpa annonsplats, och annonserna är märkta. Provisionen avgör inte i vilken ordning turerna visas.",
-    earnLocal: "När du bokar ett lokalt företags tur via min sajt betalar företaget provision till mig.",
     notH2: "Det här gör jag inte",
     notItems: [
       "Jag varken arrangerar eller säljer turer. Boknings- och avbokningsvillkoren kommer från arrangören eller bokningstjänsten.",
@@ -328,7 +325,7 @@ const sv: SectionCopy = {
     ],
     contactH2: "Kontakta mig",
     contactBody: "Oavsett om du är resenär, arrangör eller partner kan du skriva till info@laplandvibes.com. Jag svarar på finska eller engelska.",
-    termsLead: "Hela redovisningen av partnerlänkar och våra redaktionella principer finns i våra",
+    termsLead: "Våra redaktionella principer och förklaringen av annonslänkarna finns i våra",
     termsLink: "användarvillkor",
     termsAfter: ".",
     backHome: "Tillbaka till startsidan",
@@ -451,18 +448,10 @@ const sv: SectionCopy = {
         },
         {
           "q": "Hur bestäms ordningen?",
-          "a": "Först kommer turerna för den här säsongen. Provisionen påverkar inte ordningen.",
+          "a": "Först kommer turerna för den här säsongen.",
           "body": [
             "Redaktionen bestämmer i vilken ordning turerna visas.",
             "Ett betalt kort är märkt som partner. Det ligger alltid efter den första turen."
-          ]
-        },
-        {
-          "q": "Hur tjänar vi pengar?",
-          "a": "Vi får provision när du bokar via vår länk.",
-          "body": [
-            "GetYourGuide betalar provisionen. Du betalar samma pris som alla andra.",
-            "Provisionen ändrar varken siffrorna eller det vi skriver."
           ]
         }
       ],

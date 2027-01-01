@@ -1,6 +1,7 @@
 /** Luku ja sen yksikkö sekä tuhansien väli pysyvät samalla rivillä. */
 export const sidoLuvut = (t: string): string => t
   .replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u00a0')
+  .replace(/(\d)–(?=\d)/g, '$1\u2060–\u2060')
   .replace(/(\d) (?=(?:€|Std|Min|km|cm|mm|min|h|m²|%|°C)(?![\p{L}\d]))/gu, '$1\u00a0');
 
 /**

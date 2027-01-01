@@ -8,7 +8,7 @@
  *
  * Plain functions with one relative import, so `node --test scripts/own-trips.test.mjs` reads this file as it is.
  */
-import { PORTAL_LANG, PORTAL_ORIGIN, fromPrice, pricesOf } from "./externalBooking.ts";
+import { PORTAL_LANG, PORTAL_ORIGIN, childPrice, fromPrice, pricesOf, type ChildPrice } from "./externalBooking.ts";
 
 export const TRIPS_URL = `${PORTAL_ORIGIN}/api/public/activities`;
 
@@ -20,7 +20,7 @@ export type TripCategory = (typeof TRIP_CATEGORIES)[number];
 /** The portal's places that have a page of their own here. A trip elsewhere (Kilpisjärvi, Muonio…) is on the trips page. */
 const PLACE_PAGE: Record<string, string> = {
   Rovaniemi: "rovaniemi", Levi: "levi", "Ylläs": "yllas", "Saariselkä": "saariselka", Inari: "inari", Ruka: "ruka", Kuusamo: "ruka",
-  Posio: "posio", Tornio: "tornio", "Pyhä": "pyha-luosto", Luosto: "pyha-luosto", "Kemijärvi": "kemijarvi",
+  Posio: "posio", Tornio: "tornio", Kemi: "tornio", Keminmaa: "tornio", Ivalo: "inari", Kolari: "yllas", "Kittilä": "levi", "Pyhä": "pyha-luosto", Luosto: "pyha-luosto", "Kemijärvi": "kemijarvi",
 };
 
 /** The site's category page of a trip's kind; a kind without one (`other`) is on the trips page only. */
@@ -47,6 +47,8 @@ export interface OwnTrip {
   fromCents: number | null;
   /** Whose price it is; null when the company's label does not say it surely. */
   per: "person" | "group" | null;
+  /** The child's own price; null when the company has given none or the price is the group's. */
+  child: ChildPrice | null;
   image: string;
   company: string;
   booking: "instant" | "confirm" | "request" | "external";
@@ -81,7 +83,8 @@ export function parseTrips(body: unknown, siteLang: string, portal: string = POR
     const trLang = own === r.lang ? null : str(texts?.[own]?.title, 200) ? own : str(en?.title, 200) ? "en" : null;
     const tr = trLang ? texts?.[trLang] : undefined;
     const trTitle = str(tr?.title, 200);
-    const from = fromPrice(pricesOf(r.prices), r.pricing);
+    const rows = pricesOf(r.prices);
+    const from = fromPrice(rows, r.pricing);
     out.push({
       id, category, dest,
       title: trTitle ?? title,
@@ -93,6 +96,7 @@ export function parseTrips(body: unknown, siteLang: string, portal: string = POR
       seasonTo: int(r.seasonTo, 1, 12),
       fromCents: from?.cents ?? null,
       per: from?.per ?? null,
+      child: from?.per === "person" ? childPrice(rows) : null,
       image, company, booking,
     });
   }
@@ -115,12 +119,11 @@ export const tripsOfDestination = (trips: readonly OwnTrip[], slug: string): Own
 export const tripsOfCategory = (trips: readonly OwnTrip[], slug: string): OwnTrip[] => trips.filter((t) => CATEGORY_PAGE[t.category] === slug);
 
 /**
- * Where a card's button goes. A trip sold in the company's own system opens this site's booking page (a full page load: that page has
- * a security policy of its own); any other opens the portal's booking window. `src` is `hub`, the portal's word for a LaplandVibes
- * site, and `site` says which one, so the company's report tells where the booking came from.
+ * Where a card's button goes: this site's booking page, for every trip (Hero 1.1.2027, choice A). The page frames the company's own
+ * booking system or the portal's calendar. A full page load, because that page has a security policy of its own. `src` is `hub`, the
+ * portal's word for a LaplandVibes site, and `site` says which one, so the company's report tells where the booking came from.
  */
-export function tripHref(t: Pick<OwnTrip, "id" | "booking">, siteLang: string, localePath: (p: string) => string, placement: string): string {
+export function tripHref(t: Pick<OwnTrip, "id">, localePath: (p: string) => string, placement: string): string {
   const query = `src=hub&site=laplandactivities.fi&sid=${encodeURIComponent(`act_${placement}`.toLowerCase().replace(/[^a-z0-9_]/g, "_").slice(0, 60))}`;
-  if (t.booking === "external") return `${localePath(`/varaa/${t.id}`)}?${query}`;
-  return `${PORTAL_ORIGIN}/varaa/${encodeURIComponent(t.id)}?lang=${PORTAL_LANG[siteLang] ?? "en"}&${query}`;
+  return `${localePath(`/varaa/${encodeURIComponent(t.id)}`)}?${query}`;
 }
