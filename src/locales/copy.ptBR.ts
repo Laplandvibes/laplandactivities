@@ -51,7 +51,7 @@ const ptBR: SectionCopy = {
     },
     firstThings: {
       title: "Duas coisas a resolver primeiro",
-      body1: "Se você pesca com isca artificial e tem de 18 a 69 anos, precisa pagar a taxa nacional de pesca. Em 2026 e 2027, ela custa € 47 por ano, € 16 por semana ou € 6 por dia. Os outros não pagam. Com a taxa, você pode pescar com isca artificial e uma só vara. Para corredeiras, áreas especiais e várias varas, você também precisa de licença.",
+      body1: "Se você pesca com isca artificial, tem 18 anos ou mais e nasceu em 1959 ou depois, precisa pagar a taxa nacional de pesca. Em 2026 e 2027, ela custa € 47 por ano, € 16 por semana ou € 6 por dia. Os outros não pagam. Com a taxa, você pode pescar com isca artificial e uma só vara. Para corredeiras, áreas especiais e várias varas, você também precisa de licença.",
       body2: "É permitido pescar com vara e boia e pescar no gelo sem taxa e sem licença. Isso não vale para as corredeiras dos rios de salmão nem para os lugares proibidos. Os tamanhos mínimos são diferentes no sul e no norte da Lapônia. Confira o seu lugar no mapa.",
       feeLink: "Pagar a taxa nacional de pesca, eräluvat.fi",
       mapLink: "Ver as restrições no mapa, kalastusrajoitus.fi",
@@ -63,14 +63,14 @@ const ptBR: SectionCopy = {
         {
           name: "Tornio–Muonio–Könkämäeno",
           badge: "Regras de 2027 a definir",
-          body: "No verão de 2026, era permitido pescar salmão aqui, enquanto no Teno era proibido. O rio fica na fronteira entre a Finlândia e a Suécia. Há bons pontos em Pello, Kolari, Muonio e Enontekiö. No verão de 2026, era permitido pescar salmão de 8 de junho a 15 de agosto.",
+          body: "No verão de 2026, era permitido pescar salmão aqui, enquanto no Teno estava proibido. O rio fica na fronteira entre a Finlândia e a Suécia. Há bons pontos em Pello, Kolari, Muonio e Enontekiö. No verão de 2026, era permitido pescar salmão de 8 de junho a 25 de agosto, com regras mais rígidas a partir de 16 de agosto.",
           crNote: "Solte todas as trutas. Quando tiver pescado dois salmões, pare de pescar salmão.",
           officialLabel: "Comprar licença, eräluvat.fi área 2502",
         },
         {
           name: "Teno / Tana",
           badge: "Regras de 2027 a definir",
-          body: "As regras do verão de 2027 ainda não foram decididas. No verão de 2026, a pesca de salmão era proibida, mas era permitido pescar tímalo, coregono e truta com mosca. A licença custava € 20 por dia. Compre só no site tenonkalaluvat.fi.",
+          body: "As regras do verão de 2027 ainda não foram decididas. No verão de 2026, a pesca de salmão estava proibida, mas era permitido pescar tímalo, coregono e truta com mosca. A licença custava € 20 por dia. Compre só no site tenonkalaluvat.fi.",
           crNote: "Não é permitido ficar com salmão nem com truta-ártica. Se pescar um salmão por acidente, solte na hora.",
           officialLabel: "Comprar licença, tenonkalaluvat.fi",
         },
@@ -111,7 +111,7 @@ const ptBR: SectionCopy = {
     tornioBox: {
       title: "Salmão do Tornio, antes de lançar",
       facts: [
-        { value: "8/6–15/8", label: "Pesca de salmão no verão de 2026, início às 19h" },
+        { value: "8/6–25/8", label: "Pesca de salmão no verão de 2026, início às 19h" },
         { value: "1", label: "salmão por dia" },
         { value: "2", label: "salmões no verão inteiro" },
         { value: "50 cm", label: "tamanho mínimo do salmão" },
@@ -126,7 +126,7 @@ const ptBR: SectionCopy = {
         { label: "Declaração de captura", text: "Envie a declaração em até 14 dias. Inclua também os peixes que você soltou." },
         { label: "Licenças", text: "Você precisa da licença da área 2502 e de pagar a taxa nacional de pesca." },
       ],
-      verifyLine: "Estas regras foram feitas para o verão de 2026 e valem até 31 de maio de 2027. As regras do verão de 2027 são definidas na primavera. Confira no site eräluvat.fi antes da viagem.",
+      verifyLine: "Estas regras foram definidas para o verão de 2026 e valem até 31 de maio de 2027. As regras do verão de 2027 são definidas na primavera. Confira no site eräluvat.fi antes da viagem.",
       ctaStay: "Ver hospedagens em Pello",
     },
     iceFishing: {
@@ -138,7 +138,7 @@ const ptBR: SectionCopy = {
     },
     licenses: {
       title: "Licenças e permissões",
-      fee: "Em 2026 e 2027, a taxa nacional de pesca custa € 47 por ano, € 16 por semana ou € 6 por dia. Quem paga é a pessoa de 18 a 69 anos que pesca com isca artificial. A taxa não é necessária se você completou 65 anos até 31 de dezembro de 2023. Leve o recibo com você.",
+      fee: "Em 2026 e 2027, a taxa nacional de pesca custa € 47 por ano, € 16 por semana ou € 6 por dia. Quem tem 18 anos ou mais e pesca com isca artificial precisa pagar. Quem nasceu em 1958 ou antes não paga. Leve o recibo com você.",
       freeRights: "A pesca com vara e boia, a pesca no gelo e a pesca do arenque do Báltico com linha de vários anzóis são gratuitas para todos. Nas corredeiras e nos lugares proibidos, elas não são permitidas sem licença.",
       waterPermits: "Com a taxa nacional de pesca, você pode pescar com isca artificial e uma só vara. Para corredeiras, áreas especiais e várias varas, você precisa de uma licença à parte. As licenças para as águas do Estado estão no site eräluvat.fi. Nos outros lugares, quem vende a licença é a associação local de pesca. O Teno e o Tornio têm licença própria.",
       sizesTitle: "Que tamanho o peixe precisa ter",
@@ -199,7 +199,7 @@ const ptBR: SectionCopy = {
         },
         {
           q: "Posso pescar salmão no Teno em 2027?",
-          a: "Ainda não foi decidido. No verão de 2026, a pesca de salmão era proibida, e a Finlândia e a Noruega decidiram isso na primavera. Confira as regras de 2027 em tenonkalatalousalue.fi antes da viagem.",
+          a: "Ainda não foi decidido. No verão de 2026, a pesca de salmão estava proibida, e a Finlândia e a Noruega decidiram isso na primavera. Confira as regras de 2027 em tenonkalatalousalue.fi antes da viagem.",
         },
         {
           q: "Quantos salmões posso guardar no Tornio?",
@@ -215,11 +215,11 @@ const ptBR: SectionCopy = {
         },
         {
           q: "Quem paga a taxa nacional de pesca?",
-          a: "Quem tem de 18 a 69 anos e pesca com isca artificial. Em 2026 e 2027, a taxa custa € 47 por ano, € 16 por semana ou € 6 por dia. Você não precisa pagar se completou 65 anos até 31 de dezembro de 2023.",
+          a: "Quem tem 18 anos ou mais e pesca com isca artificial. Em 2026 e 2027, a taxa custa € 47 por ano, € 16 por semana ou € 6 por dia. Quem nasceu em 1958 ou antes não paga.",
         },
         {
           q: "Onde posso pescar salmão na Lapônia?",
-          a: "No Tornio e no Simojoki. No verão de 2026, era permitido pescar no Tornio de 8 de junho a 15 de agosto. O Teno estava então fechado para a pesca de salmão. Confira as novas regras antes da viagem.",
+          a: "No Tornio e no Simojoki. No verão de 2026, era permitido pescar salmão no Tornio de 8 de junho a 25 de agosto, com regras mais rígidas a partir de 16 de agosto. O Teno estava então fechado para a pesca de salmão. Confira as novas regras antes da viagem.",
         },
         {
           q: "Por que o tamanho mínimo muda de um lugar para outro?",

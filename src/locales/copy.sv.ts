@@ -525,7 +525,7 @@ const sv: SectionCopy = {
     },
     firstThings: {
       title: 'Två saker att reda ut först',
-      body1: 'Om du fiskar med drag och är 18–69 år betalar du fiskevårdsavgiften. Åren 2026 och 2027 är den 47 € per år, 16 € per vecka eller 6 € per dag. Andra betalar den inte. Med avgiften får du fiska med drag och ett spö. För forsar, specialvatten och flera spön behöver du dessutom tillstånd.',
+      body1: 'Om du fiskar med drag, har fyllt 18 år och är född 1959 eller senare betalar du fiskevårdsavgiften. Åren 2026 och 2027 är den 47 € per år, 16 € per vecka eller 6 € per dag. Andra betalar den inte. Med avgiften får du fiska med drag och ett spö. För forsar, specialvatten och flera spön behöver du dessutom tillstånd.',
       body2: 'Meta och pimpla får du utan avgift och tillstånd. Det gäller inte forsar i laxälvar eller förbjudna platser. Minimimåtten är olika i södra och norra Lappland. Kontrollera din plats på kartan.',
       feeLink: 'Betala fiskevårdsavgiften, eräluvat.fi',
       mapLink: 'Se begränsningarna på kartan, kalastusrajoitus.fi',
@@ -537,7 +537,7 @@ const sv: SectionCopy = {
         {
           name: 'Tornio–Muonio–Könkämäeno',
           badge: 'Reglerna för 2027 kommer',
-          body: 'Sommaren 2026 fick man fiska lax här när Teno var stängd för laxfiske. Älven går längs gränsen mellan Finland och Sverige. Bra platser finns i Pello, Kolari, Muonio och Enontekiö. Sommaren 2026 fick man fiska lax 8 juni–15 augusti.',
+          body: 'Sommaren 2026 fick man fiska lax här när Teno var stängd för laxfiske. Älven går längs gränsen mellan Finland och Sverige. Bra platser finns i Pello, Kolari, Muonio och Enontekiö. Sommaren 2026 fick man fiska lax 8 juni–25 augusti, med strängare regler från den 16 augusti.',
           crNote: 'Släpp tillbaka all öring. När du har fått två laxar slutar du fiska lax.',
           officialLabel: 'Köp tillstånd, eräluvat.fi område 2502',
         },
@@ -585,7 +585,7 @@ const sv: SectionCopy = {
     tornioBox: {
       title: 'Torneälvens lax, innan du kastar',
       facts: [
-        { value: "8/6–15/8", label: "Laxfisket sommaren 2026, start kl. 19" },
+        { value: "8/6–25/8", label: "Laxfisket sommaren 2026, start kl. 19" },
         { value: "1", label: "lax per dag" },
         { value: "2", label: "laxar under hela sommaren" },
         { value: "50 cm", label: "minimimått för lax" },
@@ -600,7 +600,7 @@ const sv: SectionCopy = {
         { label: "Fångstrapport", text: "Lämna rapporten inom 14 dagar. Ta också med de fiskar du har släppt tillbaka." },
         { label: "Tillstånd", text: "Du behöver tillstånd för område 2502 och måste betala fiskevårdsavgiften." },
       ],
-      verifyLine: 'De här reglerna gjordes för sommaren 2026 och gäller till och med den 31 maj 2027. Reglerna för sommaren 2027 bestäms på våren. Kontrollera dem på eräluvat.fi före resan.',
+      verifyLine: 'De här reglerna togs fram för sommaren 2026 och gäller till och med den 31 maj 2027. Reglerna för sommaren 2027 bestäms på våren. Kontrollera dem på eräluvat.fi före resan.',
       ctaStay: 'Se boenden i Pello',
     },
     iceFishing: {
@@ -612,7 +612,7 @@ const sv: SectionCopy = {
     },
     licenses: {
       title: 'Licenser och tillstånd',
-      fee: 'Åren 2026 och 2027 är fiskevårdsavgiften 47 € per år, 16 € per vecka eller 6 € per dag. Den betalas av alla mellan 18 och 69 år som fiskar med drag. Du behöver inte betala om du fyllde 65 år senast den 31 december 2023. Ha kvittot med dig.',
+      fee: 'Åren 2026 och 2027 är fiskevårdsavgiften 47 € per år, 16 € per vecka eller 6 € per dag. Den betalas av alla som har fyllt 18 år och fiskar med drag. Du som är född 1958 eller tidigare betalar inte. Ha kvittot med dig.',
       freeRights: 'Mete, pimpelfiske och fiske med strömmingshäckla är gratis för alla. I forsar och på förbjudna platser får du inte fiska så utan tillstånd.',
       waterPermits: 'Med fiskevårdsavgiften får du fiska med drag och ett spö. För forsar, specialvatten och flera spön behöver du ett eget tillstånd. Tillstånd för statens vatten finns på eräluvat.fi. På andra platser säljer det lokala delägarlaget tillstånd. Teno och Torneälven har egna tillstånd.',
       sizesTitle: 'Hur stor fisken måste vara',
@@ -673,7 +673,7 @@ const sv: SectionCopy = {
         },
         {
           q: 'Kan jag fiska lax i Teno 2027?',
-          a: 'Det är inte beslutat än. Sommaren 2026 var laxfisket förbjudet, och då fattade Finland och Norge beslutet på våren. Kontrollera reglerna för 2027 på tenonkalatalousalue.fi före resan.',
+          a: 'Det är inte beslutat än. Sommaren 2026 var laxfisket förbjudet, och det beslutet fattade Finland och Norge på våren. Kontrollera reglerna för 2027 på tenonkalatalousalue.fi före resan.',
         },
         {
           q: 'Hur många laxar får jag behålla i Torneälven?',
@@ -689,11 +689,11 @@ const sv: SectionCopy = {
         },
         {
           q: 'Vem betalar fiskevårdsavgiften?',
-          a: 'Alla mellan 18 och 69 år som fiskar med drag. Åren 2026 och 2027 är avgiften 47 € per år, 16 € per vecka eller 6 € per dag. Du behöver inte betala om du fyllde 65 år senast den 31 december 2023.',
+          a: 'Alla som har fyllt 18 år och fiskar med drag. Åren 2026 och 2027 är avgiften 47 € per år, 16 € per vecka eller 6 € per dag. Du som är född 1958 eller tidigare betalar inte.',
         },
         {
           q: 'Var kan jag fiska lax i Lappland?',
-          a: 'I Torneälven och Simojoki. Sommaren 2026 fick man fiska i Torneälven 8 juni–15 augusti. Teno var då stängd för laxfiske. Kontrollera de nya reglerna före resan.',
+          a: 'I Torneälven och Simojoki. Sommaren 2026 fick man fiska lax i Torneälven 8 juni–25 augusti, med strängare regler från den 16 augusti. Teno var då stängd för laxfiske. Kontrollera de nya reglerna före resan.',
         },
         {
           q: 'Varför är minimimåttet olika på olika platser?',

@@ -33,7 +33,7 @@ const fr: SectionCopy = {
       stories: [
         {
           title: 'Trop peu de saumons dans le Teno',
-          body: 'Le Teno était autrefois l’un des plus grands fleuves à saumon du monde. Le saumon a tellement diminué que la Finlande et la Norvège ont interdit sa pêche en 2021. L’interdiction a continué à l’été 2026. Les règles de l’été 2027 ne sont pas encore décidées. À l’été 2026, on pouvait pêcher l’ombre et le corégone avec un permis.',
+          body: 'Le Teno était autrefois l’un des plus grands fleuves à saumon du monde. Le saumon a tellement diminué que la Finlande et la Norvège ont interdit sa pêche en 2021. L’interdiction a été maintenue à l’été 2026. Les règles de l’été 2027 ne sont pas encore décidées. À l’été 2026, on pouvait pêcher l’ombre et le corégone avec un permis.',
         },
         {
           title: 'Le saumon rose n’a pas sa place ici',
@@ -51,7 +51,7 @@ const fr: SectionCopy = {
     },
     firstThings: {
       title: 'Deux choses à régler d\'abord',
-      body1: "Si vous pêchez au leurre et si vous avez de 18 à 69 ans, vous devez payer la redevance nationale de pêche. En 2026 et en 2027, elle coûte 47 € par an, 16 € par semaine ou 6 € par jour. Les autres ne la paient pas. La redevance vous permet de pêcher au leurre avec une seule canne. Pour les rapides, les sites spéciaux et plusieurs cannes, il vous faut en plus un permis.",
+      body1: "Toute personne de 18 ans ou plus, née en 1959 ou après, qui pêche au leurre doit payer la redevance nationale de pêche. En 2026 et en 2027, elle coûte 47 € par an, 16 € par semaine ou 6 € par jour. Les autres ne la paient pas. La redevance vous permet de pêcher au leurre avec une seule canne. Pour les rapides, les sites spéciaux et plusieurs cannes, il vous faut en plus un permis.",
       body2: 'La pêche au flotteur et la pêche blanche sont autorisées sans redevance ni permis. Cela ne vaut pas pour les rapides des rivières à saumon ni pour les endroits interdits. Les tailles minimales sont différentes dans le sud et dans le nord de la Laponie. Vérifiez votre lieu de pêche sur la carte.',
       feeLink: 'Payer la redevance nationale de pêche, eräluvat.fi',
       mapLink: 'Voir les restrictions sur la carte, kalastusrajoitus.fi',
@@ -63,7 +63,7 @@ const fr: SectionCopy = {
         {
           name: 'Tornio–Muonio–Könkämäeno',
           badge: 'Règles 2027 à venir',
-          body: 'À l’été 2026, on pouvait pêcher le saumon ici alors que c’était interdit sur le Teno. Le fleuve suit la frontière entre la Finlande et la Suède. Il y a de bons endroits à Pello, Kolari, Muonio et Enontekiö. À l’été 2026, on pouvait pêcher le saumon du 8 juin au 15 août.',
+          body: 'À l’été 2026, on pouvait pêcher le saumon ici alors que c’était interdit sur le Teno. Le fleuve suit la frontière entre la Finlande et la Suède. Il y a de bons endroits à Pello, Kolari, Muonio et Enontekiö. À l’été 2026, on pouvait pêcher le saumon du 8 juin au 25 août, avec des règles plus strictes à partir du 16 août.',
           crNote: 'Relâchez toutes les truites. Quand vous avez pris deux saumons, arrêtez de pêcher le saumon.',
           officialLabel: 'Acheter un permis, eräluvat.fi zone 2502',
         },
@@ -111,7 +111,7 @@ const fr: SectionCopy = {
     tornioBox: {
       title: 'Saumon du Tornio, avant de lancer',
       facts: [
-        { value: "8 juin–15 août", label: "Pêche au saumon à l’été 2026, début à 19 h" },
+        { value: "8 juin–25 août", label: "Pêche au saumon à l’été 2026, début à 19 h" },
         { value: "1", label: "saumon par jour" },
         { value: "2", label: "saumons sur tout l’été" },
         { value: "50 cm", label: "taille minimale du saumon" },
@@ -126,7 +126,7 @@ const fr: SectionCopy = {
         { label: "Déclaration de capture", text: "Faites la déclaration dans les 14 jours. Indiquez aussi les poissons que vous avez relâchés." },
         { label: "Permis", text: "Il vous faut le permis de la zone 2502 et la redevance nationale de pêche." },
       ],
-      verifyLine: 'Ces règles ont été faites pour l’été 2026 et sont en vigueur jusqu’au 31 mai 2027. Les règles de l’été 2027 sont fixées au printemps. Vérifiez-les sur eräluvat.fi avant le voyage.',
+      verifyLine: 'Ces règles ont été établies pour l’été 2026 et sont en vigueur jusqu’au 31 mai 2027. Les règles de l’été 2027 sont fixées au printemps. Vérifiez-les sur eräluvat.fi avant le voyage.',
       ctaStay: 'Voir les hébergements à Pello',
     },
     iceFishing: {
@@ -138,7 +138,7 @@ const fr: SectionCopy = {
     },
     licenses: {
       title: 'Licences et permis',
-      fee: "En 2026 et en 2027, la redevance nationale de pêche coûte 47 € par an, 16 € par semaine ou 6 € par jour. Elle est due par toute personne de 18 à 69 ans qui pêche au leurre. Vous n’avez pas à la payer si vous avez eu 65 ans au plus tard le 31 décembre 2023. Gardez le reçu sur vous.",
+      fee: "En 2026 et en 2027, la redevance nationale de pêche coûte 47 € par an, 16 € par semaine ou 6 € par jour. Elle est due par toute personne de 18 ans ou plus qui pêche au leurre. Les personnes nées en 1958 ou avant ne la paient pas. Gardez le reçu sur vous.",
       freeRights: 'La pêche au flotteur, la pêche blanche et la pêche du hareng à la dandinette sont gratuites pour tous. Dans les rapides et dans les endroits interdits, elles ne sont pas autorisées sans permis.',
       waterPermits: "Avec la redevance nationale de pêche, vous pouvez pêcher au leurre avec une seule canne. Pour les rapides, les sites spéciaux et plusieurs cannes, il vous faut un permis à part. Les permis pour les eaux de l’État sont sur eräluvat.fi. Ailleurs, c’est l’association de pêche locale qui vend le permis. Le Teno et le Tornio ont chacun leur permis.",
       sizesTitle: 'Taille minimale des poissons',
@@ -215,11 +215,11 @@ const fr: SectionCopy = {
         },
         {
           q: 'Qui paie la redevance nationale de pêche ?',
-          a: "Toute personne de 18 à 69 ans qui pêche au leurre. En 2026 et en 2027, la redevance coûte 47 € par an, 16 € par semaine ou 6 € par jour. Vous n’avez pas à la payer si vous avez eu 65 ans au plus tard le 31 décembre 2023.",
+          a: "Toute personne de 18 ans ou plus qui pêche au leurre. En 2026 et en 2027, la redevance coûte 47 € par an, 16 € par semaine ou 6 € par jour. Les personnes nées en 1958 ou avant ne la paient pas.",
         },
         {
           q: 'Où puis-je pêcher le saumon en Laponie ?',
-          a: 'Sur le Tornio et le Simojoki. À l’été 2026, la pêche était ouverte sur le Tornio du 8 juin au 15 août. Le Teno était alors fermé à la pêche au saumon. Vérifiez les nouvelles règles avant le voyage.',
+          a: 'Sur le Tornio et le Simojoki. À l’été 2026, la pêche au saumon était ouverte sur le Tornio du 8 juin au 25 août, avec des règles plus strictes à partir du 16 août. Le Teno était alors fermé à la pêche au saumon. Vérifiez les nouvelles règles avant le voyage.',
         },
         {
           q: 'Pourquoi la taille minimale change-t-elle selon l’endroit ?',

@@ -525,7 +525,7 @@ const en: SectionCopy = {
     },
     firstThings: {
       title: 'Two things to sort out first',
-      body1: 'If you fish with a lure and are aged 18–69, you pay the national fishing fee. In 2026 and 2027 it is €47 a year, €16 a week or €6 a day. Others do not pay it. The fee lets you fish with a lure and one rod. For rapids, special sites and several rods you also need a permit.',
+      body1: 'If you fish with a lure, are 18 or older and were born in 1959 or later, you pay the national fishing fee. In 2026 and 2027 it is €47 a year, €16 a week or €6 a day. Others do not pay it. The fee lets you fish with a lure and one rod. For rapids, special sites and several rods you also need a permit.',
       body2: 'You can angle and ice fish without a fee or a permit. This does not apply to rapids in salmon rivers or to closed areas. Minimum sizes differ between the south and the north of Lapland. Check your place on the map.',
       feeLink: 'Pay the fishing fee at eräluvat.fi',
       mapLink: 'See restrictions on the map at kalastusrajoitus.fi',
@@ -537,7 +537,7 @@ const en: SectionCopy = {
         {
           name: 'Tornio–Muonio–Könkämäeno',
           badge: 'Rules for 2027 to come',
-          body: 'In summer 2026 you could fish for salmon here while it was banned on the Teno. The river is on the border between Finland and Sweden. Pello, Kolari, Muonio and Enontekiö have good spots. In summer 2026 salmon fishing was open from 8 June to 15 August.',
+          body: 'In summer 2026 you could fish for salmon here while it was banned on the Teno. The river is on the border between Finland and Sweden. Pello, Kolari, Muonio and Enontekiö have good spots. In summer 2026 salmon fishing was open from 8 June to 25 August, with stricter rules from 16 August.',
           crNote: 'Release every trout. When you have caught two salmon, stop fishing for salmon.',
           officialLabel: 'Buy a permit, eräluvat.fi area 2502',
         },
@@ -585,7 +585,7 @@ const en: SectionCopy = {
     tornioBox: {
       title: 'Tornio salmon, before you cast',
       facts: [
-        { value: "8 Jun–15 Aug", label: "Salmon fishing in summer 2026, start at 19:00" },
+        { value: "8 Jun–25 Aug", label: "Salmon fishing in summer 2026, start at 19:00" },
         { value: "1", label: "salmon a day" },
         { value: "2", label: "salmon in the whole summer" },
         { value: "50 cm", label: "salmon minimum size" },
@@ -612,7 +612,7 @@ const en: SectionCopy = {
     },
     licenses: {
       title: 'Licences & permits',
-      fee: 'In 2026 and 2027 the national fee is €47 a year, €16 a week or €6 a day. It is paid by everyone aged 18–69 who fishes with a lure. You do not need it if you turned 65 by 31 December 2023. Keep the receipt with you.',
+      fee: 'In 2026 and 2027 the national fee is €47 a year, €16 a week or €6 a day. It is paid by everyone aged 18 or older who fishes with a lure. If you were born in 1958 or earlier, you do not pay. Keep the receipt with you.',
       freeRights: 'Angling, ice fishing and herring jigging are free for everyone. You may not do them in rapids or closed areas without a permit.',
       waterPermits: 'With the national fee you can fish with a lure and one rod. For rapids, special sites and several rods you need a separate permit. Permits for state waters are at eräluvat.fi. Elsewhere the local fishing association sells them. The Teno and the Tornionjoki have their own permits.',
       sizesTitle: 'How big the fish must be',
@@ -689,11 +689,11 @@ const en: SectionCopy = {
         },
         {
           q: 'Who pays the national fishing fee?',
-          a: 'Everyone aged 18–69 who fishes with a lure. In 2026 and 2027 it is €47 a year, €16 a week or €6 a day. You do not need it if you turned 65 by 31 December 2023.',
+          a: 'Everyone aged 18 or older who fishes with a lure. In 2026 and 2027 it is €47 a year, €16 a week or €6 a day. If you were born in 1958 or earlier, you do not pay.',
         },
         {
           q: 'Where can I fish for salmon in Lapland?',
-          a: 'On the Tornionjoki and the Simojoki. In summer 2026 the Tornionjoki was open from 8 June to 15 August. Salmon fishing was banned on the Teno then. Check the new rules before your trip.',
+          a: 'On the Tornionjoki and the Simojoki. In summer 2026 the Tornionjoki was open for salmon from 8 June to 25 August, with stricter rules from 16 August. Salmon fishing was banned on the Teno then. Check the new rules before your trip.',
         },
         {
           q: 'Why does the minimum size vary?',

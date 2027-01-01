@@ -51,7 +51,7 @@ const es: SectionCopy = {
     },
     firstThings: {
       title: 'Dos cosas que resolver primero',
-      body1: 'Si pesca con señuelo y tiene entre 18 y 69 años, debe pagar la tasa nacional de pesca. En 2026 y 2027 cuesta 47 € al año, 16 € a la semana o 6 € al día. Los demás no la pagan. Con la tasa puede pescar con señuelo y una sola caña. Para los rápidos, las zonas especiales y varias cañas necesita además un permiso.',
+      body1: 'Si pesca con señuelo, tiene 18 años o más y nació en 1959 o después, debe pagar la tasa nacional de pesca. En 2026 y 2027 cuesta 47 € al año, 16 € a la semana o 6 € al día. Los demás no la pagan. Con la tasa puede pescar con señuelo y una sola caña. Para los rápidos, las zonas especiales y varias cañas necesita además un permiso.',
       body2: 'Se puede pescar con caña y flotador y pescar en hielo sin tasa ni permiso. Esto no vale para los rápidos de los ríos salmoneros ni para los lugares prohibidos. Las tallas mínimas son distintas en el sur y en el norte de Laponia. Compruebe su lugar en el mapa.',
       feeLink: 'Pagar la tasa nacional de pesca, eräluvat.fi',
       mapLink: 'Ver las restricciones en el mapa, kalastusrajoitus.fi',
@@ -63,7 +63,7 @@ const es: SectionCopy = {
         {
           name: 'Tornio–Muonio–Könkämäeno',
           badge: 'Normas de 2027 pendientes',
-          body: 'En el verano de 2026 aquí se podía pescar salmón mientras en el Teno estaba prohibido. El río está en la frontera entre Finlandia y Suecia. Hay buenos sitios en Pello, Kolari, Muonio y Enontekiö. En el verano de 2026 se podía pescar salmón del 8 de junio al 15 de agosto.',
+          body: 'En el verano de 2026 aquí se podía pescar salmón mientras en el Teno estaba prohibido. El río está en la frontera entre Finlandia y Suecia. Hay buenos sitios en Pello, Kolari, Muonio y Enontekiö. En el verano de 2026 se podía pescar salmón del 8 de junio al 25 de agosto, con normas más estrictas desde el 16 de agosto.',
           crNote: 'Suelte todas las truchas. Cuando haya sacado dos salmones, deje de pescar salmón.',
           officialLabel: 'Comprar permiso, eräluvat.fi zona 2502',
         },
@@ -111,7 +111,7 @@ const es: SectionCopy = {
     tornioBox: {
       title: 'Salmón del Tornio, antes de lanzar',
       facts: [
-        { value: "8 jun–15 ago", label: "Pesca de salmón en verano de 2026, inicio a las 19:00" },
+        { value: "8 jun–25 ago", label: "Pesca de salmón en verano de 2026, inicio a las 19:00" },
         { value: "1", label: "salmón al día" },
         { value: "2", label: "salmones en todo el verano" },
         { value: "50 cm", label: "talla mínima del salmón" },
@@ -126,7 +126,7 @@ const es: SectionCopy = {
         { label: "Parte de capturas", text: "Presente el parte en un plazo de 14 días. Incluya también los peces que haya soltado." },
         { label: "Permisos", text: "Necesita el permiso de la zona 2502 y pagar la tasa nacional de pesca." },
       ],
-      verifyLine: 'Estas normas se hicieron para el verano de 2026 y siguen en vigor hasta el 31 de mayo de 2027. Las del verano de 2027 se fijan en primavera. Compruébelas en eräluvat.fi antes del viaje.',
+      verifyLine: 'Estas normas se aprobaron para el verano de 2026 y siguen en vigor hasta el 31 de mayo de 2027. Las del verano de 2027 se fijan en primavera. Compruébelas en eräluvat.fi antes del viaje.',
       ctaStay: 'Ver alojamientos en Pello',
     },
     iceFishing: {
@@ -138,7 +138,7 @@ const es: SectionCopy = {
     },
     licenses: {
       title: 'Licencias y permisos',
-      fee: 'En 2026 y 2027 la tasa nacional de pesca cuesta 47 € al año, 16 € a la semana o 6 € al día. La pagan las personas de 18 a 69 años que pescan con señuelo. No hace falta si cumplió 65 años como muy tarde el 31 de diciembre de 2023. Lleve el recibo consigo.',
+      fee: 'En 2026 y 2027 la tasa nacional de pesca cuesta 47 € al año, 16 € a la semana o 6 € al día. La pagan las personas de 18 años o más que pescan con señuelo. Quienes nacieron en 1958 o antes no la pagan. Lleve el recibo consigo.',
       freeRights: 'La pesca con caña y flotador, la pesca en hielo y la pesca del arenque del Báltico con aparejo de varios anzuelos son gratuitas para todos. En los rápidos y en los lugares prohibidos no se pueden practicar sin permiso.',
       waterPermits: 'Con la tasa nacional de pesca puede pescar con señuelo y una sola caña. Para los rápidos, las zonas especiales y varias cañas necesita un permiso aparte. Los permisos para las aguas del Estado están en eräluvat.fi. En los demás lugares el permiso lo vende la asociación local de pesca. El Teno y el Tornio tienen su propio permiso.',
       sizesTitle: 'Cuánto debe medir el pez',
@@ -215,11 +215,11 @@ const es: SectionCopy = {
         },
         {
           q: '¿Quién paga la tasa nacional de pesca?',
-          a: 'Todas las personas de 18 a 69 años que pescan con señuelo. En 2026 y 2027 la tasa cuesta 47 € al año, 16 € a la semana o 6 € al día. No tiene que pagarla si cumplió 65 años como muy tarde el 31 de diciembre de 2023.',
+          a: 'Todas las personas de 18 años o más que pescan con señuelo. En 2026 y 2027 la tasa cuesta 47 € al año, 16 € a la semana o 6 € al día. Quienes nacieron en 1958 o antes no la pagan.',
         },
         {
           q: '¿Dónde puedo pescar salmón en Laponia?',
-          a: 'En el Tornio y en el Simojoki. En el verano de 2026 se podía pescar en el Tornio del 8 de junio al 15 de agosto. El Teno estaba entonces cerrado a la pesca de salmón. Compruebe las nuevas normas antes del viaje.',
+          a: 'En el Tornio y en el Simojoki. En el verano de 2026 se podía pescar salmón en el Tornio del 8 de junio al 25 de agosto, con normas más estrictas desde el 16 de agosto. El Teno estaba entonces cerrado a la pesca de salmón. Compruebe las nuevas normas antes del viaje.',
         },
         {
           q: '¿Por qué la talla mínima cambia según el lugar?',
