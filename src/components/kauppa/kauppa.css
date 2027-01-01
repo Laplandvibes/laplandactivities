@@ -8,15 +8,18 @@
    kaaresta koirien alle, ja haku alkaa 8 px koirien alapuolelta. Alin viidennes (köysi ja reen nimi) jää aina piiloon.
    --kp-nakyy = montako pikseliä kuvasta näkyy haun yläpuolella. Kuva on aina koko ikkunan levyinen (Vesa 1.1.2027 kapeasta kaistasta:
    "heroo kuva ja yläosio ei ole paras tälläisenään, jotenkin navigaatiokin hukkuu"), ja valkoinen viiva erottaa sen yläpalkista. */
-.kp-yla { --kp-kuva-k: max(400px, 68vw); --kp-nakyy: calc(.625 * var(--kp-kuva-k)); --kp-peitto: 54px; position: relative; height: calc(79px + var(--kp-nakyy) + var(--kp-peitto)); color: #fff; }
+.kp-yla { --kp-kuva-k: max(430px, 68vw); --kp-nakyy: max(250px, .58 * var(--kp-kuva-k)); --kp-kasi: .31; --kp-h1: 29px; --kp-h1-pitka: 25px; --kp-peitto: 54px; position: relative; height: calc(79px + var(--kp-nakyy) + var(--kp-peitto)); color: #fff; }
 .kp-kuva { position: absolute; inset: 67px 0 0; overflow: hidden; border-top: 4px solid #fff; background: #C9D6E6; -webkit-mask-image: linear-gradient(#000 calc(100% - 46px), transparent); mask-image: linear-gradient(#000 calc(100% - 46px), transparent); }
 .kp-kuva img { position: absolute; top: calc(var(--kp-nakyy) - .645 * var(--kp-kuva-k)); left: calc(50% - .75 * var(--kp-kuva-k) - var(--kp-siirto, 0px)); width: calc(1.5 * var(--kp-kuva-k)); max-width: none; height: var(--kp-kuva-k); object-fit: cover; }
 /* Tummansininen sävy vain otsikon kohdalla, kaaren ja koirien välissä. */
 .kp-kuva::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(0 47 108 / 0) 0, rgb(0 47 108 / .12) 17%, rgb(0 47 108 / .36) 31%, rgb(0 47 108 / .5) 60%, rgb(0 47 108 / 0) 73%); }
-.kp-yla > .ev-sisus { position: absolute; z-index: 1; left: 0; right: 0; bottom: calc(var(--kp-peitto) + 8px + .125 * var(--kp-kuva-k) + 6px); }
-.kp-yla h1 { font-family: var(--font-body); max-width: 10.1em; font-size: clamp(31px, 8.9vw, 42px); font-weight: 780; line-height: 1.03; letter-spacing: -.036em; text-wrap: balance; text-shadow: 0 2px 14px rgb(4 20 48 / .5); }
+/* Otsikko on taivaalla hansikkaan ja metsän välissä (Vesa 1.1.2027 leveällä näytöllä: "miksi otsikko on noin ylhäällä"). Ala on sidottu kuvaan:
+   käsi loppuu 30,5 %:iin (--kp-kasi) ja metsä alkaa 48 %:sta, ja teksti keskittyy niiden väliin rivimäärästä riippumatta. Kirjaimen koko
+   seuraa kuvan korkeutta, jotta kaksi riviä ja alalause mahtuvat alaan joka kielellä. */
+.kp-yla > .ev-sisus { position: absolute; z-index: 1; left: 0; right: 0; top: calc(71px + var(--kp-nakyy) - (.645 - var(--kp-kasi)) * var(--kp-kuva-k)); height: calc((.478 - var(--kp-kasi)) * var(--kp-kuva-k)); display: grid; align-content: center; }
+.kp-yla h1 { font-family: var(--font-body); font-size: var(--kp-h1); font-weight: 780; line-height: 1.02; letter-spacing: -.036em; text-wrap: balance; text-shadow: 0 2px 14px rgb(4 20 48 / .5); }
 .kp-yla p { text-shadow: 0 1px 10px rgb(4 20 48 / .7); }
-.kp-rivi { margin-top: 5px; font-size: clamp(18px, 4.9vw, 22px); font-weight: 680; line-height: 1.2; letter-spacing: -.02em; }
+.kp-rivi { margin-top: 4px; font-size: clamp(16.5px, 4.5vw, 20px); font-weight: 680; line-height: 1.2; letter-spacing: -.02em; }
 
 /* Listasivulla ei ole kuvaa: otsikko ja haku ovat heti yläpalkin alla. */
 .kp--lista { padding-top: 67px; }
@@ -92,7 +95,7 @@
 .kp-muut { margin-top: 26px; font-family: var(--font-body); font-size: 22px; font-weight: 760; line-height: 1.15; letter-spacing: -.028em; color: #0F172A; }
 
 /* Puhelimen rajaus koiriin ja kaareen, ei tummaan käteen (Hero 1.1.2027). Siirto ei ylitä kuvan reunaa leveimmälläkään puhelimella. */
-@media (max-width: 639.98px) { .kp-yla { --kp-siirto: clamp(0px, (1.5 * var(--kp-kuva-k) - 100vw) / 2, 68px); } }
+@media (max-width: 639.98px) { .kp-yla { --kp-siirto: clamp(0px, (1.5 * var(--kp-kuva-k) - 100vw) / 2, 68px); --kp-kasi: .265; --kp-h1: clamp(25px, 8vw, 32px); --kp-h1-pitka: clamp(23px, 7.3vw, 29px); } }
 
 /* Puhelin: kaksi korttia rinnakkain, hinta ja nappi allekkain. Sama järjestys kuin isolla kortilla. */
 @media (max-width: 639.98px) {
@@ -104,21 +107,19 @@
 }
 @media (min-width: 768px) {
   .va-kentta.kp-kentta > svg { right: 11px; width: 32px; height: 32px; padding: 8px; border-radius: 10px; }
-  .kp-yla { --kp-kuva-k: max(540px, 68vw); --kp-peitto: 60px; }
-  .kp-yla h1 { max-width: none; font-size: 46px; }
-  .kp-rivi { font-size: 24px; }
+  .kp-yla { --kp-kuva-k: max(540px, 68vw); --kp-nakyy: calc(.625 * var(--kp-kuva-k)); --kp-peitto: 60px; --kp-h1: 36px; --kp-h1-pitka: 30px; }
+  .kp-rivi { font-size: 22px; }
   .kp-haku { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: -60px; padding: 14px; }
   .kp-lajit button { width: 116px; }
 }
 /* Tietokoneella kuva ulottuu reunasta reunaan ja otsikko on vasemmalla taivaalla. Näkyvä osa on 52 % kuvasta: käsi, kaari ja koirat. Matalalla
    näytöllä sitä on vähemmän, jotta haku ja lajit mahtuvat ensimmäiseen ruutuun (275 px = yläpalkki, haku ja lajit). */
 @media (min-width: 1024px) {
-  .kp-yla { --kp-kuva-k: 66.67vw; --kp-nakyy: max(400px, min(34.67vw, 100vh - 275px)); --kp-nakyy: max(400px, min(34.67vw, 100svh - 275px)); --kp-peitto: 48px; }
+  .kp-yla { --kp-kuva-k: 66.67vw; --kp-nakyy: max(400px, min(34.67vw, 100vh - 275px)); --kp-nakyy: max(400px, min(34.67vw, 100svh - 275px)); --kp-peitto: 48px; --kp-h1: min(.0565 * var(--kp-kuva-k), 104px); --kp-h1-pitka: min(.05 * var(--kp-kuva-k), 92px); }
   /* Sävy vain otsikon takana taivaalla. Lumi, koirat ja oikea puoli ovat kuvan omissa väreissä. */
-  .kp-kuva::after { bottom: auto; height: calc(var(--kp-nakyy) - .1 * var(--kp-kuva-k)); background: linear-gradient(90deg, rgb(3 30 74 / .46) 0, rgb(3 30 74 / .43) 36%, rgb(3 30 74 / 0) 60%); -webkit-mask-image: linear-gradient(#000 74%, transparent); mask-image: linear-gradient(#000 74%, transparent); }
-  .kp-yla > .ev-sisus { top: 71px; bottom: calc(var(--kp-peitto) + 8px + .15 * var(--kp-kuva-k)); display: grid; align-content: center; }
-  .kp-yla h1 { max-width: 10.1em; font-size: clamp(50px, .14 * var(--kp-nakyy), 104px); line-height: 1.01; }
-  .kp-rivi { margin-top: 12px; font-size: clamp(23px, .056 * var(--kp-nakyy), 42px); }
+  .kp-kuva::after { bottom: auto; height: calc(var(--kp-nakyy) - .15 * var(--kp-kuva-k)); background: linear-gradient(90deg, rgb(3 30 74 / .46) 0, rgb(3 30 74 / .43) 36%, rgb(3 30 74 / 0) 60%); -webkit-mask-image: linear-gradient(#000 84%, transparent); mask-image: linear-gradient(#000 84%, transparent); }
+  .kp-yla h1 { max-width: 11.2em; }
+  .kp-rivi { margin-top: calc(.01 * var(--kp-kuva-k)); font-size: min(.03 * var(--kp-kuva-k), 46px); line-height: 1.15; }
   .kp-haku { gap: 10px; margin-top: -48px; padding: 14px; }
   .va-kentta.kp-kentta { height: 60px; }
   .va-kentta.kp-kentta .va-nimi { top: 9px; left: 15px; }
@@ -177,10 +178,12 @@
 #tanaan .kp-lahin--tanaan { margin: 14px 0 16px; padding: 12px 16px; font-size: 16.5px; line-height: 1.45; }
 /* Kaksi tietoa: kesto on lyhyt, toinen tieto sanoja, joten toinen ruutu on leveämpi ja teksti pysyy yhdellä rivillä. */
 
-/* Otsikko, joka on kielellään paljon suomea pidempi: pienempi koko ja leveämpi palsta, jotta se pysyy enintään kolmella rivillä eikä osu yläpalkkiin. */
-.kp-yla h1:is(:lang(ja), :lang(ko), :lang(fr), :lang(es)) { max-width: 12.5em; font-size: clamp(26px, 7.3vw, 36px); line-height: 1.1; }
-@media (min-width: 640px) { .kp-yla h1:is(:lang(ja), :lang(ko), :lang(fr), :lang(es)) { max-width: none; font-size: 40px; } }
-@media (min-width: 1024px) { .kp-yla h1:is(:lang(ja), :lang(ko), :lang(fr), :lang(es)) { max-width: 12.5em; font-size: clamp(40px, .112 * var(--kp-nakyy), 84px); } }
+/* Otsikko, joka on kielellään paljon suomea pidempi: pienempi koko ja leveämpi palsta, jotta se pysyy kahdella rivillä taivaalla. */
+.kp-yla h1:is(:lang(ja), :lang(ko), :lang(fr), :lang(es)) { font-size: var(--kp-h1-pitka); }
+.kp-yla h1:is(:lang(ja), :lang(ko)) { line-height: 1.1; }
+@media (min-width: 1024px) { .kp-yla h1:is(:lang(fr), :lang(es)) { max-width: 12.5em; } .kp-yla h1:is(:lang(ja), :lang(ko)) { max-width: 15.5em; } }
+/* Japanin ja korean kaksi ilmausta ovat kumpikin noin 14 merkkiä, joten puhelimella ne mahtuvat omille riveilleen vasta pienempinä. */
+@media (max-width: 767.98px) { .kp-yla h1:is(:lang(ja), :lang(ko)) { font-size: clamp(18px, 5.7vw, 22.5px); } }
 
 /* Kapein puhelin (360 px): hakukenttien valinnat ja napin teksti mahtuvat kokonaan joka kielellä. */
 @media (max-width: 379.98px) {
