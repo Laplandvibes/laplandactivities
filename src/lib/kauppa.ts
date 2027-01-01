@@ -107,7 +107,7 @@ export const suodata = (kortit: readonly Kauppakortti[], v: Valinnat): Kauppakor
  *   time    = lyhin ensin, ilman kestoa olevat lopussa
  * Kun haettu laji on valittu, pelkät huskyretket ovat huskyhaussa ennen yhdistelmiä. Tasatilanteen ratkaisee suosio.
  */
-export function jarjesta(kortit: readonly Kauppakortti[], sort: Jarjestys, laji: KauppaLaji | null = null): Kauppakortti[] {
+export function jarjesta(kortit: readonly Kauppakortti[], sort: Jarjestys, laji: KauppaLaji | null = null, eturivi: readonly KauppaLaji[] = ETURIVI): Kauppakortti[] {
   const paa = (k: Kauppakortti) => (laji && k.lajit[0] !== laji ? 1 : 0);
   const luku = (n: number | null | undefined) => n ?? Number.POSITIVE_INFINITY;
   const ero = (a: number, b: number) => (a === b ? 0 : a < b ? -1 : 1);
@@ -117,19 +117,19 @@ export function jarjesta(kortit: readonly Kauppakortti[], sort: Jarjestys, laji:
     (sort === 'time' ? ero(luku(a.kesto?.[0]), luku(b.kesto?.[0])) : 0) ||
     (sort === 'best' ? paa(a) - paa(b) || Number(b.hinta !== null) - Number(a.hinta !== null) : 0) ||
     a.sija - b.sija);
-  return sort === 'best' && laji === null ? vuorottele(j) : j;
+  return sort === 'best' && laji === null ? vuorottele(j, eturivi) : j;
 }
 /** Listan ensimmäinen rivi: neljä lajia, joiden takia Lappiin tullaan. Kustakin nousee sen suosituin retki, jonka hinta tiedetään. */
 export const ETURIVI: readonly KauppaLaji[] = ['husky', 'reindeer', 'aurora', 'snowmobile'];
 /** Lajit vuorotellen: sama päälaji ei ole neljän peräkkäisen kortin joukossa kahdesti, jos muuta on jäljellä samassa ryhmässä. */
-function vuorottele(j: readonly Kauppakortti[]): Kauppakortti[] {
+function vuorottele(j: readonly Kauppakortti[], eturiviLajit: readonly KauppaLaji[]): Kauppakortti[] {
   const ryhma = (k: Kauppakortti) => `${k.oma !== null}${k.hinta !== null}`;
   const jaljella = [...j];
   const ulos: Kauppakortti[] = [];
   while (jaljella.length > 0) {
     const r = ryhma(jaljella[0]);
     const viimeiset = ulos.slice(-3).map((k) => k.lajit[0]);
-    const eturivi = jaljella[0].oma === null ? ETURIVI[ulos.filter((k) => k.oma === null).length] : undefined;
+    const eturivi = jaljella[0].oma === null ? eturiviLajit[ulos.filter((k) => k.oma === null).length] : undefined;
     const nosto = eturivi === undefined ? -1 : jaljella.findIndex((k) => ryhma(k) === r && k.lajit[0] === eturivi);
     const i = nosto >= 0 ? nosto : jaljella.findIndex((k) => ryhma(k) === r && !viimeiset.includes(k.lajit[0]));
     ulos.push(...jaljella.splice(Math.max(i, 0), 1));

@@ -1,4 +1,4 @@
-import { KAUPPA_RETKET, type KauppaRetki } from './kauppa';
+import { KAUPPA_RETKET, type KauppaLaji, type KauppaRetki } from './kauppa';
 
 /**
  * Kategoriasivu kaupan retkilistalla (components/LajiKauppa.tsx). Sivun yläosan valinta, opaskortti ja lista käyttävät samaa ryhmää, joten
@@ -25,5 +25,7 @@ export const LAJI_RYHMAT: Record<string, readonly LajiRyhma[]> = {
     { avain: 'karting', mukana: idt('311913', '495459'), kuva: '/images/retket/jaakarting.webp', at: '43% 62%', zoom: 2.4 },
   ],
 };
+/** Listan kärki kategorian omista lajeista: seikkailusivu ei ala huskyretkellä, jolla on myös kelkka-ajelu. */
+export const LAJIN_ETURIVI: Record<string, readonly KauppaLaji[]> = { adventure: ['snowmobile', 'ice', 'fishing', 'nature', 'snowmobile', 'snowmobile', 'ice', 'snowmobile'] };
 /** Sivun kaikki retket, kukin kerran. */
 export const lajinRetket = (slug: string): KauppaRetki[] => KAUPPA_RETKET.filter((r) => (LAJI_RYHMAT[slug] ?? []).some((g) => g.mukana(r)));

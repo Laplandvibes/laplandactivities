@@ -19,10 +19,12 @@ const PUHELIMELLA = 6;
  * Kohde- ja kategoriasivun retkilista: otsikko, rajaimet ja järjestys, yritysten omat retket ensin, muut niiden alla. Retki, joka ei ole
  * nyt kaudella, on omassa ryhmässään (Kesällä tai Talvella), ei kauden retkien seassa. Kutsuja antaa valmiiksi rajatut kortit.
  */
-export default function RetkiLista({ t, sid, otsikko, johdanto, kortit, laji = null, rajaus, tyhjenna, rajaimet, ruudut, paikka = true, sivu }: {
+export default function RetkiLista({ t, sid, otsikko, johdanto, kortit, laji = null, eturivi, rajaus, tyhjenna, rajaimet, ruudut, paikka = true, sivu }: {
   t: KauppaCopy; sid: string; otsikko: string; johdanto?: string;
   kortit: readonly Kauppakortti[];
   laji?: KauppaLaji | null;
+  /** Lajit, joista suositellun järjestyksen kärki tehdään. Oletus on koko kaupan kärki (lib/kauppa.ts). */
+  eturivi?: readonly KauppaLaji[];
   /** Rajaus sanana. Kun se vaihtuu, lista alkaa alusta. */
   rajaus: string;
   /** Rajauksen poisto, kun rajaus on päällä. */
@@ -43,8 +45,8 @@ export default function RetkiLista({ t, sid, otsikko, johdanto, kortit, laji = n
   const kuu = new Date(nyt).getMonth() + 1;
   const omat = jarjesta(kortit.filter((k) => k.oma), jarj, laji).map((k) => k.oma!);
   const muut = kortit.filter((k) => k.tuote);
-  const kaudenRetket = jarjesta(muut.filter((k) => kaudella(k.kk, kuu)), jarj, laji).map((k) => k.tuote!);
-  const muulloin = jarjesta(muut.filter((k) => !kaudella(k.kk, kuu)), jarj, laji).map((k) => k.tuote!);
+  const kaudenRetket = jarjesta(muut.filter((k) => kaudella(k.kk, kuu)), jarj, laji, eturivi).map((k) => k.tuote!);
+  const muulloin = jarjesta(muut.filter((k) => !kaudella(k.kk, kuu)), jarj, laji, eturivi).map((k) => k.tuote!);
   const auki = kaikki === rajaus;
   const nakyy = auki ? kaudenRetket : kaudenRetket.slice(0, ENSIN);
   const puhelin = auki || kaudenRetket.length <= PUHELIMELLA ? undefined : PUHELIMELLA;

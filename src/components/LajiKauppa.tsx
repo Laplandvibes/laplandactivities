@@ -7,7 +7,7 @@ import { categoryGuide } from '../data/guideI18n';
 import { focalFor, imageForCategory } from '../data/images';
 import { KAUPPA_PAIKAT, type KauppaPaikka } from '../data/kauppa';
 import { KAUPPA_SUOSIO } from '../data/kauppaSuosio';
-import { LAJI_RYHMAT, lajinRetket } from '../data/lajiKauppa';
+import { LAJI_RYHMAT, LAJIN_ETURIVI, lajinRetket } from '../data/lajiKauppa';
 import { useHtmlLang, useLang, useLocalePath } from '../i18n/useLang';
 import { trackEvent } from '../lib/analytics';
 import { omatKortit, tuoteKortti } from '../lib/kauppa';
@@ -109,7 +109,7 @@ export default function LajiKauppa({ slug }: { slug: string }) {
       <section id="retket" className="kp kk-retket">
         <div className="ev-sisus">
           <RetkiLista
-            t={t} sid={`cat_${slug}`} sivu={slug} otsikko={otsikko} kortit={kortit} rajaus={`${ryhma ?? ''}-${paikka ?? ''}`}
+            t={t} sid={`cat_${slug}`} sivu={slug} otsikko={otsikko} kortit={kortit} eturivi={ryhma ? [] : LAJIN_ETURIVI[slug]} rajaus={`${ryhma ?? ''}-${paikka ?? ''}`}
             tyhjenna={ryhma || paikka ? () => { setRyhma(null); setPaikka(null); } : undefined}
             rajaimet={
               <Valitsin

@@ -35,6 +35,6 @@
 @media (min-width: 1680px) { .vm--tiivis h2 { font-size: 36px; } }
 @media (min-width: 768px) { .vm:not(.vm--tiivis) h3 { display: inline-grid; grid-template-columns: 25px auto; align-self: center; } }
 @media (max-width: 379.98px) { .vm li { grid-template-columns: 78px minmax(0, 1fr); gap: 11px; padding: 11px; } .vm li > img { width: 78px; height: 100px; } .vm h3 { gap: 7px; font-size: 16.5px; } }
-.vm-lisaksi { display: grid; gap: 7px; margin: 16px 2px 0; padding: 0; list-style: none; font-size: 16.5px; line-height: 1.38; }
-.vm-lisaksi li { position: relative; padding-left: 24px; text-wrap: pretty; }
+.vm-lisaksi { display: grid; gap: 8px; margin: 16px 2px 0; padding: 0; list-style: none; font-size: 16.5px; line-height: 1.38; }
+.vm .vm-lisaksi li { position: relative; display: block; padding: 0 0 0 24px; border: 0; border-radius: 0; background: none; text-align: left; text-wrap: pretty; }
 .vm-lisaksi li::before { content: ""; position: absolute; left: 4px; top: .5em; width: 9px; height: 9px; border-radius: 50%; background: #DB2777; }
