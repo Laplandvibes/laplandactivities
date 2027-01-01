@@ -162,7 +162,7 @@ const t: KauppaTekstit = {
  },
  "muitaAktiviteetteja": "Browse other activities",
  "joistaValita": "{x} to choose from",
- "alaviite": "Prices were read on GetYourGuide on {pvm} and do not include special offers. You book there and see the final price and free times before you pay. The photo shows the type of tour, not always the same tour.",
+ "alaviite": "Prices were read on GetYourGuide on {pvm} and do not include special offers. You book there and see the final price and available times before you pay. The photo shows the type of tour, not always the same tour.",
  "laji": {
   "husky": "Husky",
   "reindeer": "Reindeer",
@@ -275,10 +275,10 @@ const t: KauppaTekstit = {
  "mitaHuomenna": "What's on tomorrow?",
  "seuraavatVapaat": "Next available tours",
  "vapaana": {
-  "yksi": "{n} free departure {paikka}, price {x}",
-  "monta": "{n} free departures {paikka} from {x}"
+  "yksi": "{n} available departure {paikka}, price {x}",
+  "monta": "{n} available departures {paikka} from {x}"
  },
- "eiLahtoja": "We cannot see free departures {missa}. The closest place where we can is {lahin}.",
+ "eiLahtoja": "We cannot see available departures {missa}. The closest place where we can is {lahin}.",
  "tuisku": {
   "teksti": "Compare husky tour prices and book right away.",
   "nappi": "See husky tours",
@@ -761,7 +761,7 @@ const t: KauppaTekstit = {
    "lapset": "With children",
    "ensin": "Leaves first"
   },
-  "halvin": "Cheapest free tour",
+  "halvin": "Cheapest available tour",
   "kaikenikaisille": "Suitable for all ages",
   "ikaraja": "Min. age {n}",
   "tyyni": "Calm and {x}",
@@ -792,7 +792,7 @@ const t: KauppaTekstit = {
   "huomenna": "Tomorrow",
   "klo": "at {x}",
   "kestoJaMatka": "Takes {x}, {matka}",
-  "vapaana": "Free",
+  "vapaana": "Available",
   "paikkaa": {
    "yksi": "{n} place",
    "monta": "{n} places"
@@ -802,15 +802,16 @@ const t: KauppaTekstit = {
   "lahtoKeskustasta": "departure from {x}",
   "matkaPaikasta": "about {matka} from {x}",
   "matkaSinusta": "about {matka} from you",
-  "tarjollaTanaan": "{n} free departures today.",
-  "tarjollaHuomenna": "No more free departures today, but {n} tomorrow.",
-  "tarjollaMyohemmin": "No free departures today or tomorrow. Here are the next ones.",
-  "eiMitaan": "No free departures here within a week.",
-  "virhe": "Free departures could not be read right now.",
+  "tarjollaTanaanYksi": "{n} available departure today.",
+  "tarjollaTanaan": "{n} available departures today.",
+  "tarjollaHuomenna": "No more available departures today, but {n} tomorrow.",
+  "tarjollaMyohemmin": "No available departures today or tomorrow. Here are the next ones.",
+  "eiMitaan": "No available departures here within a week.",
+  "virhe": "Available departures could not be read right now.",
   "listaan": "See all tours",
-  "luettu": "Free places were read from the organisers' calendars {x}. You book on GetYourGuide and see the final price and free times there before you pay. Weather forecast by the Finnish Meteorological Institute.",
+  "luettu": "Available places were read from the organisers' calendars {x}. You book on GetYourGuide and see the final price and available times there before you pay. Weather forecast by the Finnish Meteorological Institute.",
   "saannot": [
-   "We include tours whose calendar shows free places. The reading is at most 15 minutes old, and the departure is at least an hour and a half away.",
+   "We include tours whose calendar shows available places. The reading is at most 15 minutes old, and the departure is at least an hour and a half away.",
    "A price is shown when it is the same in the organiser's calendar and on the booking page. Best price is the cheapest of these.",
    "With children means a minimum age of 6 or under, at most 3 hours and a daytime departure.",
    "The best for the weather is chosen from the forecast for the time of the tour. In wind and hard frost, short tours in the forest come first. A northern lights tour is included only when the chance is at least 25 per cent.",
@@ -818,17 +819,17 @@ const t: KauppaTekstit = {
   ],
   "naotsikko": "How we choose",
   "hintaVaraussivulla": "The price is on the booking page.",
-  "nosto": "Three free tours for the weather, the price and children",
+  "nosto": "Three available tours for the weather, the price and children",
   "henkilo": "per person",
   "varaa": "Book",
   "varaaNimi": "Book on GetYourGuide, {nimi}",
   "nostoTanaan": {
-   "yksi": "{n} free departure {paikka}, price {x}",
-   "monta": "{n} free departures {paikka} from {x}"
+   "yksi": "{n} available departure {paikka}, price {x}",
+   "monta": "{n} available departures {paikka} from {x}"
   },
   "nostoHuomenna": {
-   "yksi": "{n} free departure {paikka}, price {x}",
-   "monta": "{n} free departures {paikka} from {x}"
+   "yksi": "{n} available departure {paikka}, price {x}",
+   "monta": "{n} available departures {paikka} from {x}"
   }
  },
  "rivit": {

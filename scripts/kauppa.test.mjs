@@ -205,7 +205,7 @@ test('kortin toinen tieto koskee oikeaa retkeä ja mahtuu puhelimen kapeaan kort
 test('jokaisella kielellä on sama rakenne kuin englannilla, jokaisen retken nimi ja samat täyttökohdat', async () => {
   const kielet = ['en', 'de', 'ja', 'es', 'ptBR', 'zhCN', 'ko', 'fr', 'it', 'nl', 'sv'];
   const lue = async (k) => (await import(`../src/locales/kauppa/${k}.ts`)).default;
-  const avaimet = (o, p = '') => (o !== null && typeof o === 'object' ? Object.entries(o).flatMap(([k, v]) => avaimet(v, `${p}/${k}`)) : [p]);
+  const avaimet = (o, p = '') => (o !== null && typeof o === 'object' ? Object.entries(o).filter(([k]) => k !== 'tarjollaTanaanYksi').flatMap(([k, v]) => avaimet(v, `${p}/${k}`)) : [p]);
   const en = await lue('en');
   for (const k of kielet) {
     const t = await lue(k);

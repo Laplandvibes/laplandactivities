@@ -802,6 +802,7 @@ const t: KauppaTekstit = {
   "lahtoKeskustasta": "avgång från {x}",
   "matkaPaikasta": "cirka {matka} från {x}",
   "matkaSinusta": "cirka {matka} från dig",
+  "tarjollaTanaanYksi": "I dag finns {n} ledig avgång.",
   "tarjollaTanaan": "I dag finns {n} lediga avgångar.",
   "tarjollaHuomenna": "Inga fler lediga avgångar i dag, men {n} i morgon.",
   "tarjollaMyohemmin": "Inga lediga avgångar i dag eller i morgon. Här är de nästa.",

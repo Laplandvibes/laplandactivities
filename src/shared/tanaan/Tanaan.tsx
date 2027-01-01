@@ -65,7 +65,7 @@ export default function Tanaan({ tieto, tila, nyt, t, locale, paikka: aloitus, k
   const saaLause = saa && saa.temp !== null
     ? (taivas ? t.nytTaivas : t.nyt).replace('{paikka}', t.paikat[paikka].missa).replace('{x}', lampotila(t, saa.temp, locale)).replace('{taivas}', taivas)
     : '';
-  const tarjolla = tulos.ehdotukset.length === 0 ? '' : tulos.tanaan > 0 ? t.tarjollaTanaan.replace('{n}', String(tulos.tanaan)) : tulos.huomenna > 0 ? t.tarjollaHuomenna.replace('{n}', String(tulos.huomenna)) : t.tarjollaMyohemmin;
+  const tarjolla = tulos.ehdotukset.length === 0 ? '' : tulos.tanaan > 0 ? ((tulos.tanaan === 1 && t.tarjollaTanaanYksi) || t.tarjollaTanaan).replace('{n}', String(tulos.tanaan)) : tulos.huomenna > 0 ? t.tarjollaHuomenna.replace('{n}', String(tulos.huomenna)) : t.tarjollaMyohemmin;
   const paiva = (e: Ehdotus) => (e.paivia === 0 ? t.tanaan : e.paivia === 1 ? t.huomenna : isolla(new Intl.DateTimeFormat(locale, { weekday: 'short', day: 'numeric', month: 'numeric', timeZone: 'UTC' }).format(new Date(`${e.lahto.pv}T12:00:00Z`)), locale));
   const matka = (e: Ehdotus) => (oma ? t.matkaSinusta.replace('{matka}', kilometrit(Math.max(1, e.km), locale)) : e.km <= 2 ? t.lahtoKeskustasta.replace('{x}', t.paikat[paikka].mista) : t.matkaPaikasta.replace('{matka}', kilometrit(e.km, locale)).replace('{x}', t.paikat[paikka].mista));
 

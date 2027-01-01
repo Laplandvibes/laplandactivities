@@ -113,10 +113,10 @@ const t: KauppaTekstit = {
   "juoma": "Bebida caliente",
   "grilli": "Comida a la brasa",
   "aamiainen": "Desayuno",
-  "maistiaiset": "Cuatro degustaciones",
+  "maistiaiset": "4 degustaciones",
   "ryhma8": "Máx. 8 personas",
-  "kuljetus": "Transporte incluido",
-  "alle7": "Gratis hasta 7 años",
+  "kuljetus": "Con transporte",
+  "alle7": "Gratis hasta 6 años",
   "paiva": "Todo el día"
  },
  "ikaraja": "Desde {n} años",
@@ -162,7 +162,7 @@ const t: KauppaTekstit = {
  },
  "muitaAktiviteetteja": "Ver otras actividades",
  "joistaValita": "{x} para elegir",
- "alaviite": "Los precios se leyeron en GetYourGuide el {pvm} y no incluyen ofertas. Allí reserva y ve el precio final y los horarios libres antes de pagar. La foto muestra el tipo de excursión, no siempre la misma excursión.",
+ "alaviite": "Los precios se leyeron en GetYourGuide el {pvm} y no incluyen ofertas. Allí reserva y ve el precio final y los horarios disponibles antes de pagar. La foto muestra el tipo de excursión, no siempre la misma excursión.",
  "laji": {
   "husky": "Huskies",
   "reindeer": "Renos",
@@ -273,12 +273,12 @@ const t: KauppaTekstit = {
   "johdanto": "Lea antes de reservar qué ocurre en la excursión y cuándo conviene ir."
  },
  "mitaHuomenna": "¿Qué hacer mañana?",
- "seuraavatVapaat": "Próximas excursiones libres",
+ "seuraavatVapaat": "Próximas excursiones disponibles",
  "vapaana": {
-  "yksi": "{n} salida libre {paikka}, precio {x}",
-  "monta": "{n} salidas libres {paikka} desde {x}"
+  "yksi": "{n} salida disponible {paikka}, precio {x}",
+  "monta": "{n} salidas disponibles {paikka} desde {x}"
  },
- "eiLahtoja": "No vemos salidas libres {missa}. El lugar más cercano donde sí las vemos es {lahin}.",
+ "eiLahtoja": "No vemos salidas disponibles {missa}. El lugar más cercano donde sí las vemos es {lahin}.",
  "tuisku": {
   "teksti": "Compare los precios de las excursiones con huskies y reserve enseguida.",
   "nappi": "Ver excursiones con huskies",
@@ -638,7 +638,7 @@ const t: KauppaTekstit = {
   "790865": "Safari en moto de nieve por los montes",
   "96006": "Safari en moto de nieve en Ylläs, día completo",
   "699161": "Safari en motos de nieve nuevas",
-  "330931": "Safari en moto de nieve salvaje, día completo",
+  "330931": "Safari en moto de nieve por la naturaleza, día completo",
   "54455": "Safari fácil en moto de nieve en Rovaniemi",
   "527869": "Aventura guiada en moto de nieve",
   "404705": "Safari en moto de nieve, pesca en hielo y almuerzo",
@@ -761,7 +761,7 @@ const t: KauppaTekstit = {
    "lapset": "Con niños",
    "ensin": "Sale primero"
   },
-  "halvin": "La excursión libre más barata",
+  "halvin": "La excursión disponible más barata",
   "kaikenikaisille": "Apta para todas las edades",
   "ikaraja": "Desde {n} años",
   "tyyni": "Calma y {x}",
@@ -792,7 +792,7 @@ const t: KauppaTekstit = {
   "huomenna": "Mañana",
   "klo": "a las {x}",
   "kestoJaMatka": "Dura {x}, {matka}",
-  "vapaana": "Libre",
+  "vapaana": "Disponible",
   "paikkaa": {
    "yksi": "{n} plaza",
    "monta": "{n} plazas"
@@ -800,17 +800,18 @@ const t: KauppaTekstit = {
   "paikkoja": "Plazas",
   "tilaa": "disponibles",
   "lahtoKeskustasta": "salida desde {x}",
-  "matkaPaikasta": "a unos {matka} de {x}",
+  "matkaPaikasta": "a unos {matka} desde {x}",
   "matkaSinusta": "a unos {matka} de usted",
-  "tarjollaTanaan": "Hoy hay {n} salidas libres.",
-  "tarjollaHuomenna": "Hoy ya no hay salidas libres, mañana hay {n}.",
-  "tarjollaMyohemmin": "No hay salidas libres ni hoy ni mañana. Estas son las siguientes.",
-  "eiMitaan": "No hay salidas libres aquí en una semana.",
-  "virhe": "Ahora mismo no se pudieron leer las salidas libres.",
+  "tarjollaTanaanYksi": "Hoy hay {n} salida disponible.",
+  "tarjollaTanaan": "Hoy hay {n} salidas disponibles.",
+  "tarjollaHuomenna": "Hoy ya no hay salidas disponibles, mañana hay {n}.",
+  "tarjollaMyohemmin": "No hay salidas disponibles ni hoy ni mañana. Estas son las siguientes.",
+  "eiMitaan": "No hay salidas disponibles aquí en una semana.",
+  "virhe": "Ahora mismo no se pudieron leer las salidas disponibles.",
   "listaan": "Ver todas las excursiones",
-  "luettu": "Las plazas libres se leyeron en los calendarios de los organizadores {x}. Reserva en GetYourGuide y allí ve el precio final y los horarios libres antes de pagar. Previsión del Instituto Meteorológico de Finlandia.",
+  "luettu": "Las plazas disponibles se leyeron en los calendarios de los organizadores {x}. Reserva en GetYourGuide y allí ve el precio final y los horarios disponibles antes de pagar. Previsión del Instituto Meteorológico de Finlandia.",
   "saannot": [
-   "Incluimos excursiones cuyo calendario muestra plazas libres. El dato tiene 15 minutos como máximo y faltan al menos una hora y media para la salida.",
+   "Incluimos excursiones cuyo calendario muestra plazas disponibles. El dato tiene 15 minutos como máximo y falta al menos una hora y media para la salida.",
    "El precio aparece cuando es el mismo en el calendario del organizador y en la página de reserva. El mejor precio es el más bajo de ellos.",
    "Con niños significa una edad mínima de 6 años o menos, 3 horas como máximo y salida de día.",
    "Lo que va con el tiempo se elige según la previsión a la hora de la excursión. Con viento o mucho frío van primero las excursiones cortas por el bosque. Una excursión de auroras solo aparece si la probabilidad es de al menos el 25 por ciento.",
@@ -818,17 +819,17 @@ const t: KauppaTekstit = {
   ],
   "naotsikko": "Cómo elegimos",
   "hintaVaraussivulla": "El precio está en la página de reserva.",
-  "nosto": "Tres excursiones libres para el tiempo, el precio y los niños",
+  "nosto": "Tres excursiones disponibles para el tiempo, el precio y los niños",
   "henkilo": "por persona",
   "varaa": "Reservar",
   "varaaNimi": "Reservar en GetYourGuide, {nimi}",
   "nostoTanaan": {
-   "yksi": "{n} salida libre {paikka}, precio {x}",
-   "monta": "{n} salidas libres {paikka} desde {x}"
+   "yksi": "{n} salida disponible {paikka}, precio {x}",
+   "monta": "{n} salidas disponibles {paikka} desde {x}"
   },
   "nostoHuomenna": {
-   "yksi": "{n} salida libre {paikka}, precio {x}",
-   "monta": "{n} salidas libres {paikka} desde {x}"
+   "yksi": "{n} salida disponible {paikka}, precio {x}",
+   "monta": "{n} salidas disponibles {paikka} desde {x}"
   }
  },
  "rivit": {

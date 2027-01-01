@@ -82,7 +82,7 @@ const t: KauppaTekstit = {
    "monta": "{n} escursioni nella natura"
   }
  },
- "kuussa": "a {kk}",
+ "kuussa": "in {kk}",
  "kestoRajana": "durata {x}",
  "hintaRajana": "prezzo fino a {x} €",
  "tyhjenna": "Cancella le scelte",
@@ -116,7 +116,7 @@ const t: KauppaTekstit = {
   "maistiaiset": "Quattro assaggi",
   "ryhma8": "Max 8 persone",
   "kuljetus": "Trasporto incluso",
-  "alle7": "Gratis sotto i 7 anni",
+  "alle7": "<7 anni gratis",
   "paiva": "Tutto il giorno"
  },
  "ikaraja": "Da {n} anni",
@@ -162,7 +162,7 @@ const t: KauppaTekstit = {
  },
  "muitaAktiviteetteja": "Vedi altre attività",
  "joistaValita": "{x} tra cui scegliere",
- "alaviite": "I prezzi sono stati letti su GetYourGuide il {pvm} e non comprendono offerte. Lì si prenota e si vedono il prezzo finale e gli orari liberi prima di pagare. La foto mostra il tipo di escursione, non sempre la stessa escursione.",
+ "alaviite": "I prezzi sono stati letti su GetYourGuide il {pvm} e non comprendono offerte. Lì si prenota e si vedono il prezzo finale e gli orari disponibili prima di pagare. La foto mostra il tipo di escursione, non sempre la stessa escursione.",
  "laji": {
   "husky": "Husky",
   "reindeer": "Renne",
@@ -273,12 +273,12 @@ const t: KauppaTekstit = {
   "johdanto": "Prima di prenotare legga cosa succede durante l’escursione e quando conviene andare."
  },
  "mitaHuomenna": "Cosa fare domani?",
- "seuraavatVapaat": "Prossime escursioni libere",
+ "seuraavatVapaat": "Prossime escursioni disponibili",
  "vapaana": {
-  "yksi": "{n} partenza libera {paikka}, prezzo {x}",
-  "monta": "{n} partenze libere {paikka} da {x}"
+  "yksi": "{n} partenza disponibile {paikka}, prezzo {x}",
+  "monta": "{n} partenze disponibili {paikka} da {x}"
  },
- "eiLahtoja": "Non vediamo partenze libere {missa}. Il luogo più vicino in cui le vediamo è {lahin}.",
+ "eiLahtoja": "Non vediamo partenze disponibili {missa}. Il luogo più vicino in cui le vediamo è {lahin}.",
  "tuisku": {
   "teksti": "Confronti i prezzi delle escursioni con gli husky e prenoti subito.",
   "nappi": "Vedi le escursioni con gli husky",
@@ -299,7 +299,7 @@ const t: KauppaTekstit = {
   "adventure": {
    "kelkka": {
     "nimi": "Motoslitte",
-    "lause": "Guida lei dietro alla guida, nei boschi o sui fjell.",
+    "lause": "È lei al manubrio, dietro la guida, nei boschi o sui fjell.",
     "nappi": "Mostra {x}",
     "retkia": {
      "yksi": "{n} escursione in motoslitta",
@@ -722,17 +722,17 @@ const t: KauppaTekstit = {
  },
  "tanaan": {
   "otsikko": "Cosa fare oggi?",
-  "johdanto": "Tre escursioni con posti liberi. Scelga un luogo o usi la sua posizione.",
+  "johdanto": "Tre escursioni con posti disponibili. Scelga un luogo o usi la sua posizione.",
   "paikat": {
    "rovaniemi": {
     "nimi": "Rovaniemi",
     "missa": "a Rovaniemi",
-    "mista": "centro di Rovaniemi"
+    "mista": "Rovaniemi centro"
    },
    "levi": {
     "nimi": "Levi",
     "missa": "a Levi",
-    "mista": "centro di Levi"
+    "mista": "Levi centro"
    },
    "yllas": {
     "nimi": "Ylläs",
@@ -742,7 +742,7 @@ const t: KauppaTekstit = {
    "ruka": {
     "nimi": "Ruka",
     "missa": "a Ruka",
-    "mista": "centro di Ruka"
+    "mista": "Ruka centro"
    },
    "pyha": {
     "nimi": "Pyhä",
@@ -761,7 +761,7 @@ const t: KauppaTekstit = {
    "lapset": "Con bambini",
    "ensin": "Parte per prima"
   },
-  "halvin": "L’escursione libera più economica",
+  "halvin": "L’escursione disponibile più economica",
   "kaikenikaisille": "Adatta a tutte le età",
   "ikaraja": "Da {n} anni",
   "tyyni": "Calma di vento e {x}",
@@ -786,13 +786,13 @@ const t: KauppaTekstit = {
    "puoli": "poco nuvoloso",
    "pilvi": "nuvoloso"
   },
-  "nyt": "Ora ci sono {x} {paikka}.",
-  "nytTaivas": "Ora ci sono {x} {paikka} ed è {taivas}.",
+  "nyt": "Ora la temperatura è di {x} {paikka}.",
+  "nytTaivas": "Ora la temperatura è di {x} {paikka}, cielo {taivas}.",
   "tanaan": "Oggi",
   "huomenna": "Domani",
   "klo": "ore {x}",
   "kestoJaMatka": "Dura {x}, {matka}",
-  "vapaana": "Libero",
+  "vapaana": "Disponibile",
   "paikkaa": {
    "yksi": "{n} posto",
    "monta": "{n} posti"
@@ -802,15 +802,16 @@ const t: KauppaTekstit = {
   "lahtoKeskustasta": "partenza da {x}",
   "matkaPaikasta": "a circa {matka} da {x}",
   "matkaSinusta": "a circa {matka} da lei",
-  "tarjollaTanaan": "Oggi ci sono {n} partenze libere.",
-  "tarjollaHuomenna": "Oggi non ci sono più partenze libere, domani {n}.",
-  "tarjollaMyohemmin": "Nessuna partenza libera oggi o domani. Ecco le prossime.",
-  "eiMitaan": "Qui non ci sono partenze libere entro una settimana.",
-  "virhe": "In questo momento non è stato possibile leggere le partenze libere.",
+  "tarjollaTanaanYksi": "Oggi c’è {n} partenza disponibile.",
+  "tarjollaTanaan": "Oggi ci sono {n} partenze disponibili.",
+  "tarjollaHuomenna": "Oggi non ci sono più partenze disponibili, domani {n}.",
+  "tarjollaMyohemmin": "Nessuna partenza disponibile oggi o domani. Ecco le prossime.",
+  "eiMitaan": "Qui non ci sono partenze disponibili entro una settimana.",
+  "virhe": "In questo momento non è stato possibile leggere le partenze disponibili.",
   "listaan": "Vedi tutte le escursioni",
-  "luettu": "I posti liberi sono stati letti nei calendari degli organizzatori, {x}. Si prenota su GetYourGuide, dove si vedono il prezzo finale e gli orari liberi prima di pagare. Previsioni dell’Istituto meteorologico finlandese.",
+  "luettu": "I posti disponibili sono stati letti nei calendari degli organizzatori, {x}. Si prenota su GetYourGuide, dove si vedono il prezzo finale e gli orari disponibili prima di pagare. Previsioni dell’Istituto meteorologico finlandese.",
   "saannot": [
-   "Includiamo le escursioni il cui calendario mostra posti liberi. Il dato ha al massimo 15 minuti e mancano almeno un’ora e mezza alla partenza.",
+   "Includiamo le escursioni il cui calendario mostra posti disponibili. Il dato ha al massimo 15 minuti e manca almeno un’ora e mezza alla partenza.",
    "Il prezzo compare quando è uguale nel calendario dell’organizzatore e nella pagina di prenotazione. Il prezzo migliore è il più basso tra questi.",
    "Con bambini significa età minima fino a 6 anni, durata massima di 3 ore e partenza di giorno.",
    "L’escursione adatta al meteo si sceglie in base alle previsioni per l’ora dell’escursione. Con vento e gelo vengono prima le escursioni brevi nel bosco. Un’escursione per l’aurora compare solo se la probabilità è almeno del 25 per cento.",
@@ -818,17 +819,17 @@ const t: KauppaTekstit = {
   ],
   "naotsikko": "Come scegliamo",
   "hintaVaraussivulla": "Il prezzo è nella pagina di prenotazione.",
-  "nosto": "Tre escursioni libere per il meteo, il prezzo e i bambini",
+  "nosto": "Tre escursioni disponibili per il meteo, il prezzo e i bambini",
   "henkilo": "a persona",
   "varaa": "Prenota",
   "varaaNimi": "Prenota su GetYourGuide, {nimi}",
   "nostoTanaan": {
-   "yksi": "{n} partenza libera {paikka}, prezzo {x}",
-   "monta": "{n} partenze libere {paikka} da {x}"
+   "yksi": "{n} partenza disponibile {paikka}, prezzo {x}",
+   "monta": "{n} partenze disponibili {paikka} da {x}"
   },
   "nostoHuomenna": {
-   "yksi": "{n} partenza libera {paikka}, prezzo {x}",
-   "monta": "{n} partenze libere {paikka} da {x}"
+   "yksi": "{n} partenza disponibile {paikka}, prezzo {x}",
+   "monta": "{n} partenze disponibili {paikka} da {x}"
   }
  },
  "rivit": {

@@ -114,7 +114,7 @@ const t: KauppaTekstit = {
   "grilli": "Van het vuur",
   "aamiainen": "Ontbijt",
   "maistiaiset": "Vier proeverijen",
-  "ryhma8": "Maximaal 8 personen",
+  "ryhma8": "Max. 8 personen",
   "kuljetus": "Met vervoer",
   "alle7": "Gratis tot 7 jaar",
   "paiva": "Hele dag"
@@ -802,6 +802,7 @@ const t: KauppaTekstit = {
   "lahtoKeskustasta": "vertrek vanuit {x}",
   "matkaPaikasta": "ongeveer {matka} van {x}",
   "matkaSinusta": "ongeveer {matka} van u",
+  "tarjollaTanaanYksi": "Vandaag is er {n} vrij vertrek.",
   "tarjollaTanaan": "Vandaag zijn er {n} vrije vertrekken.",
   "tarjollaHuomenna": "Vandaag zijn er geen vrije vertrekken meer, morgen {n}.",
   "tarjollaMyohemmin": "Vandaag en morgen zijn er geen vrije vertrekken. Dit zijn de eerstvolgende.",

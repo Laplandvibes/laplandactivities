@@ -114,7 +114,7 @@ const t: KauppaTekstit = {
   "grilli": "Gegrilltes",
   "aamiainen": "Frühstück",
   "maistiaiset": "Vier Kostproben",
-  "ryhma8": "Höchstens 8 Gäste",
+  "ryhma8": "Max. 8 Gäste",
   "kuljetus": "Mit Transfer",
   "alle7": "Unter 7 gratis",
   "paiva": "Ganzer Tag"
@@ -275,10 +275,10 @@ const t: KauppaTekstit = {
  "mitaHuomenna": "Was geht morgen?",
  "seuraavatVapaat": "Nächste freie Touren",
  "vapaana": {
-  "yksi": "{n} freie Abfahrt {paikka}, Preis {x}",
-  "monta": "{n} freie Abfahrten {paikka} ab {x}"
+  "yksi": "{n} freier Termin {paikka}, Preis {x}",
+  "monta": "{n} freie Termine {paikka} ab {x}"
  },
- "eiLahtoja": "Wir sehen keine freien Abfahrten {missa}. Der nächste Ort, für den wir sie sehen, ist {lahin}.",
+ "eiLahtoja": "Wir sehen keine freien Termine {missa}. Der nächste Ort, für den wir sie sehen, ist {lahin}.",
  "tuisku": {
   "teksti": "Vergleichen Sie die Preise für Huskytouren und buchen Sie gleich.",
   "nappi": "Huskytouren ansehen",
@@ -547,7 +547,7 @@ const t: KauppaTekstit = {
    },
    "vesi": {
     "nimi": "Auf dem Wasser",
-    "lause": "Paddeln oder mit dem Boot Krabben fangen.",
+    "lause": "Paddeln oder per Boot Königskrabben fangen.",
     "nappi": "{x} anzeigen",
     "retkia": {
      "yksi": "{n} Tour auf dem Wasser",
@@ -691,7 +691,7 @@ const t: KauppaTekstit = {
   "1101825": "Kulinarischer Rundgang in Rovaniemi, vier Kostproben",
   "834694": "Abendessen vom Küchenchef in der Wildnis",
   "823102": "Kostproben am Feuer in der Kota",
-  "1205230": "Drei-Gänge-Menü mit Wildem aus Kuusamo",
+  "1205230": "Drei-Gänge-Menü mit Zutaten aus Kuusamos Natur",
   "672688": "Abendessen im Glasiglu",
   "404948": "Snowman World, Eintrittskarte",
   "302863": "Besuch im Arctic SnowHotel",
@@ -799,14 +799,15 @@ const t: KauppaTekstit = {
   },
   "paikkoja": "Plätze",
   "tilaa": "verfügbar",
-  "lahtoKeskustasta": "Abfahrt {x}",
+  "lahtoKeskustasta": "Abfahrt ab {x}",
   "matkaPaikasta": "etwa {matka} von {x}",
   "matkaSinusta": "etwa {matka} von Ihnen",
-  "tarjollaTanaan": "Heute sind {n} Abfahrten frei.",
-  "tarjollaHuomenna": "Heute gibt es keine freien Abfahrten mehr, morgen {n}.",
-  "tarjollaMyohemmin": "Heute und morgen gibt es keine freien Abfahrten. Hier sind die nächsten.",
-  "eiMitaan": "Hier gibt es in den nächsten sieben Tagen keine freien Abfahrten.",
-  "virhe": "Die freien Abfahrten konnten gerade nicht gelesen werden.",
+  "tarjollaTanaanYksi": "Heute ist {n} Termin frei.",
+  "tarjollaTanaan": "Heute sind {n} Termine frei.",
+  "tarjollaHuomenna": "Heute gibt es keine freien Termine mehr, morgen {n}.",
+  "tarjollaMyohemmin": "Heute und morgen gibt es keine freien Termine. Hier sind die nächsten.",
+  "eiMitaan": "Hier gibt es in den nächsten sieben Tagen keine freien Termine.",
+  "virhe": "Die freien Termine konnten gerade nicht gelesen werden.",
   "listaan": "Alle Touren ansehen",
   "luettu": "Die freien Plätze wurden {x} in den Kalendern der Veranstalter gelesen. Sie buchen bei GetYourGuide und sehen dort den Endpreis und freie Termine, bevor Sie bezahlen. Wettervorhersage vom Finnischen Meteorologischen Institut.",
   "saannot": [
@@ -823,12 +824,12 @@ const t: KauppaTekstit = {
   "varaa": "Buchen",
   "varaaNimi": "Auf GetYourGuide buchen, {nimi}",
   "nostoTanaan": {
-   "yksi": "{n} freie Abfahrt {paikka}, Preis {x}",
-   "monta": "{n} freie Abfahrten {paikka} ab {x}"
+   "yksi": "{n} freier Termin {paikka}, Preis {x}",
+   "monta": "{n} freie Termine {paikka} ab {x}"
   },
   "nostoHuomenna": {
-   "yksi": "{n} freie Abfahrt {paikka}, Preis {x}",
-   "monta": "{n} freie Abfahrten {paikka} ab {x}"
+   "yksi": "{n} freier Termin {paikka}, Preis {x}",
+   "monta": "{n} freie Termine {paikka} ab {x}"
   }
  },
  "rivit": {

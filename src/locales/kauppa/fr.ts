@@ -97,7 +97,7 @@ const t: KauppaTekstit = {
  "sulje": "Fermer",
  "naytaX": "Voir {x}",
  "naytaLahimmat": "Voir les plus proches",
- "lahin": "Aucune excursion ne correspond à ces choix. Voici les plus proches sans tenir compte de {x}.",
+ "lahin": "Aucune excursion ne correspond à ces choix. Voici les plus proches, en ignorant {x}.",
  "luovuttu": {
   "max": "la limite de prix",
   "time": "la durée",
@@ -113,10 +113,10 @@ const t: KauppaTekstit = {
   "juoma": "Boisson chaude",
   "grilli": "Grillades",
   "aamiainen": "Petit-déjeuner",
-  "maistiaiset": "Quatre dégustations",
-  "ryhma8": "8 personnes max.",
+  "maistiaiset": "4 dégustations",
+  "ryhma8": "8 pers. max.",
   "kuljetus": "Transport inclus",
-  "alle7": "Gratuit avant 7 ans",
+  "alle7": "Gratuit < 7 ans",
   "paiva": "Toute la journée"
  },
  "ikaraja": "Dès {n} ans",
@@ -162,7 +162,7 @@ const t: KauppaTekstit = {
  },
  "muitaAktiviteetteja": "Voir d’autres activités",
  "joistaValita": "{x} au choix",
- "alaviite": "Les prix ont été lus sur GetYourGuide le {pvm}, hors promotions. Vous y réservez et voyez le prix final et les horaires libres avant de payer. La photo montre le type de sortie, pas toujours la sortie exacte.",
+ "alaviite": "Les prix ont été lus sur GetYourGuide le {pvm}, hors promotions. Vous y réservez et voyez le prix final et les horaires disponibles avant de payer. La photo montre le type de sortie, pas toujours la sortie exacte.",
  "laji": {
   "husky": "Huskies",
   "reindeer": "Rennes",
@@ -254,7 +254,7 @@ const t: KauppaTekstit = {
  },
  "otsikko": "{x} {missa}",
  "otsikkoKk": "{x} {missa} {kk}",
- "lahto": "départ de {p}",
+ "lahto": "départ {p}",
  "pilkku": ", ",
  "lista": {
   "title": "Excursions en Laponie. Comparez huskies, rennes et aurores",
@@ -275,10 +275,10 @@ const t: KauppaTekstit = {
  "mitaHuomenna": "Que faire demain ?",
  "seuraavatVapaat": "Prochaines sorties disponibles",
  "vapaana": {
-  "yksi": "{n} départ libre {paikka}, prix {x}",
-  "monta": "{n} départs libres {paikka} dès {x}"
+  "yksi": "{n} départ disponible {paikka}, prix {x}",
+  "monta": "{n} départs disponibles {paikka} dès {x}"
  },
- "eiLahtoja": "Nous ne voyons pas de départs libres {missa}. Le lieu le plus proche où nous en voyons est {lahin}.",
+ "eiLahtoja": "Nous ne voyons pas de départs disponibles {missa}. Le lieu le plus proche où nous en voyons est {lahin}.",
  "tuisku": {
   "teksti": "Comparez les prix des sorties husky et réservez tout de suite.",
   "nappi": "Voir les sorties husky",
@@ -727,12 +727,12 @@ const t: KauppaTekstit = {
    "rovaniemi": {
     "nimi": "Rovaniemi",
     "missa": "à Rovaniemi",
-    "mista": "centre de Rovaniemi"
+    "mista": "Rovaniemi centre"
    },
    "levi": {
     "nimi": "Levi",
     "missa": "à Levi",
-    "mista": "centre de Levi"
+    "mista": "Levi centre"
    },
    "yllas": {
     "nimi": "Ylläs",
@@ -742,7 +742,7 @@ const t: KauppaTekstit = {
    "ruka": {
     "nimi": "Ruka",
     "missa": "à Ruka",
-    "mista": "centre de Ruka"
+    "mista": "Ruka centre"
    },
    "pyha": {
     "nimi": "Pyhä",
@@ -761,7 +761,7 @@ const t: KauppaTekstit = {
    "lapset": "Avec des enfants",
    "ensin": "Part en premier"
   },
-  "halvin": "La sortie libre la moins chère",
+  "halvin": "La sortie disponible la moins chère",
   "kaikenikaisille": "Convient à tous les âges",
   "ikaraja": "Dès {n} ans",
   "tyyni": "Temps calme et {x}",
@@ -792,7 +792,7 @@ const t: KauppaTekstit = {
   "huomenna": "Demain",
   "klo": "à {x}",
   "kestoJaMatka": "Durée {x}, {matka}",
-  "vapaana": "Libre",
+  "vapaana": "Disponible",
   "paikkaa": {
    "yksi": "{n} place",
    "monta": "{n} places"
@@ -800,17 +800,18 @@ const t: KauppaTekstit = {
   "paikkoja": "Places",
   "tilaa": "disponibles",
   "lahtoKeskustasta": "départ {x}",
-  "matkaPaikasta": "à environ {matka} de {x}",
+  "matkaPaikasta": "à environ {matka} depuis {x}",
   "matkaSinusta": "à environ {matka} de vous",
-  "tarjollaTanaan": "{n} départs libres aujourd’hui.",
-  "tarjollaHuomenna": "Plus de départ libre aujourd’hui, mais {n} demain.",
-  "tarjollaMyohemmin": "Aucun départ libre aujourd’hui ni demain. Voici les suivants.",
-  "eiMitaan": "Aucun départ libre ici dans les sept jours.",
-  "virhe": "Les départs libres n’ont pas pu être lus pour le moment.",
+  "tarjollaTanaanYksi": "{n} départ disponible aujourd’hui.",
+  "tarjollaTanaan": "{n} départs disponibles aujourd’hui.",
+  "tarjollaHuomenna": "Plus de départ disponible aujourd’hui, mais {n} demain.",
+  "tarjollaMyohemmin": "Aucun départ disponible aujourd’hui ni demain. Voici les suivants.",
+  "eiMitaan": "Aucun départ disponible ici dans les sept jours.",
+  "virhe": "Les départs disponibles n’ont pas pu être lus pour le moment.",
   "listaan": "Voir toutes les excursions",
-  "luettu": "Les places libres ont été lues dans les calendriers des organisateurs {x}. Vous réservez sur GetYourGuide, où vous voyez le prix final et les horaires libres avant de payer. Prévisions de l’Institut météorologique finlandais.",
+  "luettu": "Les places disponibles ont été lues dans les calendriers des organisateurs {x}. Vous réservez sur GetYourGuide, où vous voyez le prix final et les horaires disponibles avant de payer. Prévisions de l’Institut météorologique finlandais.",
   "saannot": [
-   "Sont incluses les sorties dont le calendrier montre des places libres. L’information a 15 minutes au plus, et le départ est dans une heure et demie au moins.",
+   "Sont incluses les sorties dont le calendrier montre des places disponibles. L’information a 15 minutes au plus, et le départ est dans une heure et demie au moins.",
    "Le prix s’affiche quand il est le même dans le calendrier de l’organisateur et sur la page de réservation. Le meilleur prix est le plus bas de ceux-ci.",
    "Avec des enfants signifie un âge minimum de 6 ans au plus, 3 heures au plus et un départ en journée.",
    "La sortie adaptée à la météo est choisie selon les prévisions à l’heure de la sortie. Par vent ou grand froid, les sorties courtes en forêt passent d’abord. Une sortie aurores n’est incluse que si la probabilité atteint 25 pour cent.",
@@ -818,17 +819,17 @@ const t: KauppaTekstit = {
   ],
   "naotsikko": "Comment nous choisissons",
   "hintaVaraussivulla": "Le prix est sur la page de réservation.",
-  "nosto": "Trois sorties libres pour la météo, le prix et les enfants",
+  "nosto": "Trois sorties disponibles pour la météo, le prix et les enfants",
   "henkilo": "par personne",
   "varaa": "Réserver",
   "varaaNimi": "Réserver sur GetYourGuide, {nimi}",
   "nostoTanaan": {
-   "yksi": "{n} départ libre {paikka}, prix {x}",
-   "monta": "{n} départs libres {paikka} dès {x}"
+   "yksi": "{n} départ disponible {paikka}, prix {x}",
+   "monta": "{n} départs disponibles {paikka} dès {x}"
   },
   "nostoHuomenna": {
-   "yksi": "{n} départ libre {paikka}, prix {x}",
-   "monta": "{n} départs libres {paikka} dès {x}"
+   "yksi": "{n} départ disponible {paikka}, prix {x}",
+   "monta": "{n} départs disponibles {paikka} dès {x}"
   }
  },
  "rivit": {

@@ -24,7 +24,8 @@ export interface TanaanTekstit {
   kestoJaMatka: string;
   vapaana: string; paikkaa: { yksi: string; monta: string }; paikkoja: string; tilaa: string;
   lahtoKeskustasta: string; matkaPaikasta: string; matkaSinusta: string;
-  tarjollaTanaan: string; tarjollaHuomenna: string; tarjollaMyohemmin: string;
+  /** Kun lähtöjä on yksi. Puuttuu kieliltä, joilla lause on sama. */
+  tarjollaTanaanYksi?: string; tarjollaTanaan: string; tarjollaHuomenna: string; tarjollaMyohemmin: string;
   eiMitaan: string; virhe: string; listaan: string;
   luettu: string;
   naotsikko: string; saannot: readonly string[];
