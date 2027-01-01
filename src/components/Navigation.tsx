@@ -2,6 +2,7 @@ import { useState, useEffect, useRef } from 'react';
 import { Link, useLocation} from 'react-router-dom';
 import { Menu, X, ChevronDown} from 'lucide-react';
 import SelaaRetkia from './SelaaRetkia';
+import { kauppaCopy } from '../locales/kauppa';
 import { destinations } from '../data/destinations';
 import { categories } from '../data/categories';
 import { useLang, useLocalePath, pick } from '../i18n/useLang';
@@ -33,7 +34,7 @@ const HOME_LABEL: Record<string, string> = {
  * sivu lihavoituna ja pinkki viiva sen alla. Malli korjaukset-20261218/alasivut/ylapalkki-ja-alaosa-ehdotus.jpg, sama kuin hubissa.
  * Nykyinen sivu tunnistetaan myös, kun osoite päättyy kauttaviivaan (SAANNOT.md kohta 60).
  */
-const LINKKI = 'relative inline-flex min-h-11 items-center gap-1 whitespace-nowrap text-sm transition-colors xl:text-[15px]';
+const LINKKI = 'relative inline-flex min-h-11 items-center gap-1 whitespace-nowrap text-sm transition-colors xl:text-[15px] min-[1720px]:text-[18px]';
 const NYT = `${LINKKI} font-extrabold text-[#002F6C] before:absolute before:inset-x-0 before:bottom-1 before:h-[3px] before:rounded-full before:bg-[#DB2777]`;
 const MUU = `${LINKKI} font-semibold text-[#1E3557] hover:text-[#002F6C]`;
 const VALIKKO = 'absolute left-0 top-full mt-3 max-h-[calc(100vh-6rem)] w-72 overflow-y-auto rounded-2xl border border-[#B9CCE4] bg-white p-2 shadow-[0_30px_70px_-24px_rgb(0_47_108/0.5)]';
@@ -205,14 +206,17 @@ export default function Navigation() {
 
           <LanguageSwitcher tone="light" className={KIELET} />
 
-          <SelaaRetkia
-            sid="nav_browse"
-            lyhyt={c.bookCtaShort}
-            destination="lappi-suomi-l2652"
-            className="whitespace-nowrap rounded-full border-[1.5px] border-[#002F6C] bg-white px-4 py-2 text-sm font-bold text-[#002F6C] transition-colors hover:bg-[#E4EDF8] xl:px-5"
-          >
-            {c.bookCta}
-          </SelaaRetkia>
+          {/* Kaupan etusivulla koko haku on heti yläpalkin alla, joten nappi olisi siellä toinen samanlainen (Heron kuittaus 1.1.2027). */}
+          {!(nyt.home && kauppaCopy(lang)) && (
+            <SelaaRetkia
+              sid="nav_browse"
+              lyhyt={c.bookCtaShort}
+              destination="lappi-suomi-l2652"
+              className="whitespace-nowrap rounded-full border-[1.5px] border-[#002F6C] bg-white px-4 py-2 text-sm font-bold text-[#002F6C] transition-colors hover:bg-[#E4EDF8] xl:px-5 min-[1720px]:text-base"
+            >
+              {c.bookCta}
+            </SelaaRetkia>
+          )}
         </nav>
 
         <div className="lg:hidden flex items-center gap-2">
