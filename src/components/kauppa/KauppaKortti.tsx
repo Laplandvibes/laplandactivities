@@ -1,5 +1,6 @@
 import type { KauppaLaji, KauppaRetki } from '../../data/kauppa';
 import { KAUPPA_KUVAT } from '../../data/kauppaKuvat';
+import { LISATIETO_IKONI, RETKI_LISATIETO } from '../../data/retkiTiedot';
 import { focalFor } from '../../data/images';
 import { useHtmlLang, useLang } from '../../i18n/useLang';
 import { alinHinta, retkenHinta } from '../../lib/useKauppa';
@@ -39,6 +40,10 @@ export default function KauppaKortti({ retki, t, sid, laji, iso }: {
   const varaa = (kesto?: string) => t.varaaNimi.replace('{nimi}', kesto ? `${retki.nimi}, ${kesto}` : retki.nimi);
   const tiedot: RetkiTieto[] = [];
   if (!kestot && retki.kesto) tiedot.push({ ikoni: 'kello', arvo: kestoTeksti(retki.kesto, locale) });
+  const lisatieto = RETKI_LISATIETO[retki.id];
+  if (!kestot && lisatieto !== undefined) {
+    tiedot.push(typeof lisatieto === 'number' ? { ikoni: LISATIETO_IKONI.ika, arvo: t.ikaraja.replace('{n}', String(lisatieto)) } : { ikoni: LISATIETO_IKONI[lisatieto], arvo: t.lisatieto[lisatieto] });
+  }
   return (
     <Retkikortti
       data-kauppa={retki.id}

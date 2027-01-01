@@ -196,3 +196,13 @@ test('Mitä tänään seuraa haun paikkaa ja kuukautta, eikä väärän paikan l
   assert.equal(k.tanaan, 0);
   assert.equal(k.huomenna, 2);
 });
+
+test('kortin toinen tieto koskee oikeaa retkeä ja mahtuu puhelimen kapeaan korttiin', async () => {
+  const { RETKI_LISATIETO } = await import('../src/data/retkiTiedot.ts');
+  const { KAUPPA_RETKET } = await import('../src/data/kauppa.ts');
+  const tunnetut = new Set(KAUPPA_RETKET.map((r) => r.id));
+  for (const [id, tieto] of Object.entries(RETKI_LISATIETO)) {
+    assert.ok(tunnetut.has(id), id);
+    if (typeof tieto === 'number') assert.ok(tieto > 0 && tieto <= 18, id);
+  }
+});

@@ -98,7 +98,7 @@ export const KAUPPA_RETKET: readonly KauppaRetki[] = [
   { id: '1139451', nimi: 'Moottorikelkalla Inarijärvelle pilkille', lajit: ['snowmobile', 'fishing'], paikat: ['inari'], missa: 'Ivalo', kesto: h(4), kuka: 'Arctic Guides', kk: POHJOINEN },
   { id: '788580', nimi: 'Moottorikelkkasafari kolmen valtakunnan rajalle', lajit: ['snowmobile'], paikat: ['kilpisjarvi'], kesto: h(3), kk: POHJOINEN },
   { id: '606672', nimi: 'Maisemasafari moottorikelkalla', lajit: ['snowmobile'], paikat: ['ruka'], kesto: h(2.5), kuka: 'Ruka Adventures', kk: POHJOINEN },
-  { id: '1385664', nimi: 'Kahden päivän kelkkaretki ja yö tunturimajassa', lajit: ['snowmobile'], paikat: ['rovaniemi'], kesto: h(48), kuka: 'Arctic Attitude', kk: LUMI },
+  { id: '1385664', nimi: 'Kahden päivän kelkkaretki ja yö erämaassa', lajit: ['snowmobile'], paikat: ['rovaniemi'], kesto: h(48), kuka: 'Arctic Attitude', kk: LUMI },
 
   // ── Revontulet ──
   { id: '1120706', nimi: 'Revontulia etsimässä moottorikelkalla', lajit: ['aurora', 'snowmobile'], paikat: ['rovaniemi'], kesto: h(4), kuka: 'Arctic GM', kk: LUMI },

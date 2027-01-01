@@ -24,6 +24,8 @@ import { destinationTitle } from '../lib/pageTitles';
 import { destinationMetaDescription } from '../lib/pageMeta';
 import { COPY } from '../locales/copy';
 import { kauppaCopy } from '../locales/kauppa';
+import KohdeKauppa from '../components/KohdeKauppa';
+import { UUDET_KOHDESIVUT } from '../data/kohdeNahtavaa';
 import { localizeDestination, localizeCategory } from '../locales/data';
 import { destinationGuide } from '../data/guideI18n';
 import { SEASON_WORD, SEASON_SECTIONS, currentSeason, inSeason as isInSeason, counterpartSeason } from '../i18n/seasonWords';
@@ -31,7 +33,14 @@ import OwnTrips from '../components/OwnTrips';
 import { useOwnTrips } from '../lib/useOwnTrips';
 import { tripsOfDestination } from '../lib/ownTrips';
 
+/** Kohdesivu. Kaupan kielellä uusi sivu (components/KohdeKauppa.tsx) niille kohteille, jotka on jo uusittu. */
 export default function DestinationPage() {
+  const { slug } = useParams<{ slug: string }>();
+  const lang = useLang();
+  return slug && UUDET_KOHDESIVUT.has(slug) && kauppaCopy(lang) ? <KohdeKauppa slug={slug} /> : <YleinenKohdesivu />;
+}
+
+function YleinenKohdesivu() {
   const { slug } = useParams<{ slug: string }>();
   const lang = useLang();
   const to = useLocalePath();

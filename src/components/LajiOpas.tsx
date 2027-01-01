@@ -107,7 +107,7 @@ export default function LajiOpas({ slug, guide, valitse, maara }: { slug: string
       {guide.kysymykset && (
         <section className="ev-osio lo">
           <div className="ev-sisus">
-            <OsionOtsikko otsikko="Kysyttyä moottorikelkkasafareista" />
+            <OsionOtsikko otsikko="Kysyttyä kelkkasafareista" />
             <Kysymykset items={Object.values(guide.kysymykset).filter((k) => !k.a.includes('{hinta}') || halvin.length > 0).map((k) => ({ q: k.q, a: <p>{sidoLuvut(k.a.replace('{hinta}', halvin.length > 0 ? euroa(Math.min(...halvin), locale) : ''))}</p> }))} />
           </div>
         </section>

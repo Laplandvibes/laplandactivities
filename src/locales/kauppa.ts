@@ -1,5 +1,6 @@
 import type { Lang } from '../i18n/useLang';
 import type { KauppaLaji, KauppaPaikka } from '../data/kauppa';
+import type { Lisasana } from '../data/retkiTiedot';
 import type { Jarjestys, KestoValinta, Luovuttu } from '../lib/kauppa';
 import { TANAAN_FI, type TanaanTekstit } from '../shared/tanaan/tekstit';
 
@@ -21,12 +22,14 @@ export interface KauppaCopy {
   /** Kun tarkkoja osumia ei ole. */
   lahin: string; luovuttu: Record<Luovuttu, string>; ja: string;
   hintarajasta: string;
+  /** Kortin toinen tietoruutu (data/retkiTiedot.ts). Enintään noin 14 merkkiä, jotta se mahtuu puhelimen kapeaan korttiin. */
+  lisatieto: Record<Lisasana, string>; ikaraja: string;
   alkaen: string; henkilo: string; valitseKesto: string;
   varaa: string; katsoHinta: string; varaaNimi: string; kumppanilinkki: string;
   omatOtsikko: string; omatJohdanto: string; muutOtsikko: string;
   lisaa: string; kaikki: string;
   /** Napit muilta sivuilta kauppaan. Teksti sanoo, mitä avautuu. */
-  katsoRetket: string; muitaAktiviteetteja: string; joistaValita: string;
+  katsoRetket: string; katsoPaikanRetket: string; kohde: { johdanto: string; kesalla: string; talvella: string; naytaKaikki: string; nahtavaa: string; nahtavaaJohdanto: string; sivulle: string; ennenMatkaa: string; milloin: string; perille: string; yot: string; vinkit: string }; muitaAktiviteetteja: string; joistaValita: string;
   alaviite: string;
   laji: Record<KauppaLaji, string>;
   paikka: Record<KauppaPaikka, string>;
@@ -59,11 +62,17 @@ const fi: KauppaCopy = {
   lahin: 'Näillä valinnoilla ei löytynyt retkeä. Tässä ovat lähimmät, kun {x} jätetään pois.',
   luovuttu: { max: 'hintaraja', time: 'kesto', month: 'kuukausi', place: 'paikka', kind: 'laji' }, ja: 'ja',
   hintarajasta: 'Mukana ovat vain retket, joiden hinnan olemme lukeneet.',
+  lisatieto: { ajat: 'Ajat itse', lounas: 'Lounas mukana', juoma: 'Kuuma juoma', grilli: 'Grilliruoka', aamiainen: 'Aamiainen', haku: 'Nouto hotellilta', kuljetus: 'Kuljetus mukana', alle7: 'Alle 7 v ilmaiseksi', paiva: 'Koko päivän lippu' }, ikaraja: 'Ikäraja {n} v',
   alkaen: 'alkaen', henkilo: '/ henkilö', valitseKesto: 'Valitse kesto',
   varaa: 'Varaa', katsoHinta: 'Katso hinta ja\u00A0varaa', varaaNimi: 'Varaa GetYourGuidessa, {nimi}', kumppanilinkki: 'Mainoslinkki',
   omatOtsikko: 'Suoraan paikallisilta yrityksiltä', omatJohdanto: 'Varaat retken järjestävältä yritykseltä. LaplandVibes on tarkistanut jokaisen retken.', muutOtsikko: 'Kumppanien retket',
   lisaa: 'Näytä lisää retkiä', kaikki: 'Näytä kaikki {n} retkeä',
-  katsoRetket: 'Katso retket {missa}', muitaAktiviteetteja: 'Selaa muita aktiviteetteja', joistaValita: '{x}, joista valita',
+  katsoRetket: 'Katso retket {missa}', katsoPaikanRetket: 'Katso {kenen} retket',
+  kohde: {
+    johdanto: 'Kaikki {kenen} aktiviteetit ja hinnat samassa listassa. Valitse, mitä haluat tehdä.', kesalla: 'Kesällä', talvella: 'Talvella', naytaKaikki: 'Näytä kaikki {n} retkeä',
+    nahtavaa: 'Nähtävää {missa}', nahtavaaJohdanto: '{kenen} nähtävyydet, joihin pääset ilman retkeä.', sivulle: 'Avaa paikan oma sivu',
+    ennenMatkaa: 'Mitä tehdä {missa} ja milloin', milloin: 'Talvi ja kesä', perille: 'Perille ja liikkumaan', yot: 'Kuinka monta yötä', vinkit: 'Vinkit paikan päälle',
+  }, muitaAktiviteetteja: 'Selaa muita aktiviteetteja', joistaValita: '{x}, joista valita',
   alaviite: 'Hinnat on katsottu GetYourGuidesta {pvm}, eikä niissä ole mukana tarjouksia. Varaat retken siellä ja näet lopullisen hinnan ja vapaat ajat ennen maksua. Kuva näyttää retken lajin, ei aina samaa retkeä.',
   laji: {
     husky: 'Husky', reindeer: 'Porot', snowmobile: 'Moottorikelkka', aurora: 'Revontulet', snowshoe: 'Lumikengät', skiing: 'Hiihto', fishing: 'Kalastus',

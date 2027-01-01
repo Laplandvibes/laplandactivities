@@ -9,20 +9,22 @@ import PhotoCredit from './PhotoCredit';
  * fur). The photo has a frame of its own, so its subject shows whole at every width, and no text or shade lies on it: text on the
  * left, photo on the right; below 1024 px the photo comes first. Model: OpenBot Shared/korjaukset-20261218/malli/elaimet.html.
  */
-export default function SplitHero({ image, alt, video, title, above, children }: {
+export default function SplitHero({ image, alt, video, title, above, matala = false, children }: {
   image: string;
   alt: string;
   video?: HeroVideo;
   title: ReactNode;
   /** What stands above the heading: the way back, a small label. */
   above?: ReactNode;
+  /** Matalampi kuva, jotta sen alla olevat valinnat näkyvät ensimmäisessä ruudussa. */
+  matala?: boolean;
   children: ReactNode;
 }) {
   return (
     <section className="bg-deep-night px-4 pt-16 sm:px-6 xl:px-8">
-      <div className="mx-auto grid max-w-7xl gap-5 pb-8 pt-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.12fr)] lg:items-center lg:gap-11 lg:pb-10 lg:pt-8">
+      <div className={`mx-auto grid max-w-7xl gap-5 pt-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.12fr)] lg:items-center lg:gap-11 ${matala ? 'pb-2 lg:pb-3 lg:pt-6' : 'pb-8 lg:pb-10 lg:pt-8'}`}>
         <div className="min-w-0 lg:order-2">
-          <div className="relative h-[232px] overflow-hidden rounded-[22px] bg-[#C9D6E6] sm:h-[420px] lg:h-[520px] lg:rounded-[28px]" data-lv-tp-tausta="hero">
+          <div className={`relative overflow-hidden rounded-[22px] bg-[#C9D6E6] lg:rounded-[28px] ${matala ? 'h-[190px] sm:h-[320px] lg:h-[clamp(300px,44vh,440px)]' : 'h-[232px] sm:h-[420px] lg:h-[520px]'}`} data-lv-tp-tausta="hero">
             <img
               src={image}
               {...respImg(image, 'split')}
