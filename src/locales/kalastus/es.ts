@@ -13,10 +13,10 @@ const uusi: KalastusTekstit = {
       nimi: 'Permiso de pesca',
       kenelle: 'Lo necesita además en rápidos, en ríos salmoneros y para pescar con varias cañas.',
       hinnat: [['15 €', 'lago Inari'], ['20 €', 'Tornio'], ['25 €', 'Ivalojoki']],
-      nappi: 'Comprar permiso', hinta: 'desde 15 € al día',
+      nappi: 'Comprar permiso', hinta: 'precio según el lugar',
     },
     vapaaOtsikko: 'Quién no paga la tasa',
-    vapaa: ['Quien pesca con cebo o en hielo con una caña', 'Los menores de 18 años', 'Los nacidos en 1958 o antes'],
+    vapaa: ['Quien pesca con cebo o en hielo con una caña', 'Los menores de 18 años', 'Las personas nacidas en 1958 o antes'],
   },
   mitat: {
     otsikko: 'Tallas mínimas de los peces en Laponia',
@@ -29,7 +29,7 @@ const uusi: KalastusTekstit = {
       harjus: { nimi: 'Tímalo', mitat: [{ cm: 30, missa: 'en el norte' }, { cm: 35, missa: 'en el sur' }], rauhoitus: 'en el sur del 1/4 al 31/5', lisa: 'En todo el Tornio rigen 35 cm y la misma veda.' },
       nieria: { nimi: 'Salvelino', mitat: [{ cm: 45, missa: 'en el lago Inari' }], rauhoitus: '', lisa: 'En el resto de Laponia no hay una talla mínima general.' },
       kuha: { nimi: 'Lucioperca', mitat: [{ cm: 42, missa: 'en toda Finlandia' }], rauhoitus: '', lisa: 'La talla es la misma en lagos y en el mar.' },
-      siika: { nimi: 'Corégono', mitat: [], rauhoitus: 'del 1/9 al 30/11 en ríos que van al mar', lisa: 'El Tornio es uno de esos ríos.' },
+      siika: { nimi: 'Corégono', mitat: [], rauhoitus: 'del 1/9 al 30/11 en ríos que desembocan en el mar', lisa: 'El Tornio es uno de esos ríos.' },
       hauki: { nimi: 'Lucio', mitat: [], rauhoitus: '', lisa: 'Compruebe de todos modos el límite del lugar.' },
       ahven: { nimi: 'Perca', mitat: [], rauhoitus: '', lisa: 'Muy buscada en la pesca en hielo del lago Inari.' },
     },
@@ -48,8 +48,8 @@ const uusi: KalastusTekstit = {
       teksti: 'En el verano de 2026 se podía pescar salmón del 8 de junio al 25 de agosto. La venta de permisos para 2027 empieza hacia abril.',
       luvut: [['1', 'salmón al día'], ['2', 'salmones en todo el verano'], ['50 cm', 'talla mínima del salmón'], ['20 €', 'permiso de un día']],
       saannot: [
-        ['Cierre semanal', 'Sin pesca de salmón del domingo a las 19:00 al lunes a las 19:00.'],
-        ['16–25 ago', 'Solo anzuelo sin arponcillo. Se sueltan los salmones de más de 65 cm.'],
+        ['Cierre semanal', 'Prohibido pescar salmón del domingo a las 19:00 al lunes a las 19:00.'],
+        ['16–25 ago', 'Solo mosca o señuelo con anzuelo sin arponcillo. Se sueltan los salmones de más de 65 cm.'],
         ['Trucha', 'Se suelta toda trucha.'],
         ['Tímalo', 'Al menos 35 cm. Vedado del 1/4 al 31/5.'],
       ],
@@ -77,9 +77,9 @@ const uusi: KalastusTekstit = {
     pilkki: {
       otsikko: 'Pesca en hielo sin permiso',
       teksti: 'Solo necesita una barrena, una caña corta y algo donde sentarse. No se permite en rápidos ni en zonas cerradas.',
-      luvut: [['0 €', 'para todos'], ['1 caña', 'sin permiso'], ['4 meses', 'de mejor época']],
+      luvut: [['0 €', 'para todos'], ['1 caña', 'sin permiso'], ['4 meses', 'de buena temporada']],
       jaaOtsikko: '¿Aguanta el hielo?',
-      jaa: 'Mida usted mismo el grosor. Evite las desembocaduras, los rápidos y los embalses, y no salga solo al hielo.',
+      jaa: 'Mida el grosor personalmente. Evite las desembocaduras, los rápidos y los embalses, y no salga al hielo sin compañía.',
       nappi: 'Reservar una salida guiada',
     },
     jarvet: {
@@ -96,7 +96,7 @@ const uusi: KalastusTekstit = {
     rapuNappi: 'Ver la salida', veneNappi: 'Paseo en barco en verano',
     turska: { nimi: 'Bacalao', mitat: [{ cm: 44, missa: 'en alta mar' }, { cm: 55, missa: 'cerca de la costa' }], teksti: 'El límite está a cuatro millas náuticas de la costa.' },
     pallas: { nimi: 'Fletán', mitat: [{ cm: 84, missa: 'en todas partes' }], teksti: 'Se suelta el fletán de más de 2 metros.' },
-    koti: { otsikko: 'Llevarse pescado de Noruega', luku: '10 kg', selite: 'dos veces al año', johdanto: 'Puede llevarse pescado si', ehdot: ['pescó con una empresa registrada', 'tiene su certificado para la aduana', 'tiene al menos 12 años'] },
+    koti: { otsikko: 'Llevarse el pescado', luku: '10 kg', selite: 'dos veces al año', johdanto: 'Puede llevarse pescado si', ehdot: ['pescó con una empresa registrada', 'tiene el certificado de la empresa para la aduana', 'tiene al menos 12 años'] },
     meri: 'En el mar puede pescar gratis con caña y línea de mano. Manténgase a más de 100 metros de las piscifactorías y use chaleco salvavidas.',
   },
   matka: {

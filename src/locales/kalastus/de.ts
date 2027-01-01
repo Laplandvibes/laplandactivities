@@ -6,17 +6,17 @@ const uusi: KalastusTekstit = {
     maksu: {
       nimi: 'Fischereiabgabe',
       kenelle: 'Diese brauchen Sie, wenn Sie mit Kunstköder angeln, mindestens 18 Jahre alt sind und 1959 oder später geboren wurden.',
-      hinnat: [['6 €', 'pro Tag'], ['16 €', 'pro Woche'], ['47 €', 'im Jahr']],
+      hinnat: [['6 €', 'pro Tag'], ['16 €', 'pro Woche'], ['47 €', 'pro Jahr']],
       nappi: 'Abgabe zahlen', hinta: 'ab 6 €',
     },
     lupa: {
       nimi: 'Angelgenehmigung',
       kenelle: 'Diese brauchen Sie zusätzlich für Stromschnellen, Lachsflüsse und mehrere Ruten.',
       hinnat: [['15 €', 'Inarisee'], ['20 €', 'Tornio'], ['25 €', 'Ivalojoki']],
-      nappi: 'Genehmigung kaufen', hinta: 'ab 15 € pro Tag',
+      nappi: 'Genehmigung kaufen', hinta: 'Preis je nach Gewässer',
     },
     vapaaOtsikko: 'Wer keine Abgabe zahlt',
-    vapaa: ['Stippangler und Eisangler mit einer Rute', 'Alle unter 18 Jahren', 'Alle, die 1958 oder früher geboren sind'],
+    vapaa: ['Wer mit einer Rute stippt oder eisangelt', 'Alle unter 18 Jahren', 'Alle, die 1958 oder früher geboren sind'],
   },
   mitat: {
     otsikko: 'Mindestmaße der Fische in Lappland',
@@ -49,7 +49,7 @@ const uusi: KalastusTekstit = {
       luvut: [['1', 'Lachs pro Tag'], ['2', 'Lachse im ganzen Sommer'], ['50 cm', 'Mindestmaß Lachs'], ['20 €', 'Genehmigung pro Tag']],
       saannot: [
         ['Wöchentliche Sperre', 'Kein Lachs von Sonntag 19 Uhr bis Montag 19 Uhr.'],
-        ['16.–25.8.', 'Nur Haken ohne Widerhaken. Lachse über 65 cm werden zurückgesetzt.'],
+        ['16.–25.8.', 'Nur Fliege oder Kunstköder und Haken ohne Widerhaken. Lachse über 65 cm werden zurückgesetzt.'],
         ['Forelle', 'Jede Forelle wird zurückgesetzt.'],
         ['Äsche', 'Mindestens 35 cm. Geschützt 1.4.–31.5.'],
       ],
@@ -77,7 +77,7 @@ const uusi: KalastusTekstit = {
     pilkki: {
       otsikko: 'Eisangeln ohne Genehmigung',
       teksti: 'Sie brauchen nur einen Eisbohrer, eine kurze Rute und etwas zum Sitzen. In Stromschnellen und gesperrten Gebieten ist Eisangeln verboten.',
-      luvut: [['0 €', 'für alle'], ['1 Rute', 'ohne Genehmigung'], ['4 Monate', 'beste Zeit']],
+      luvut: [['0 €', 'für alle'], ['1 Rute', 'ist frei'], ['4 Monate', 'beste Zeit']],
       jaaOtsikko: 'Trägt das Eis?',
       jaa: 'Messen Sie die Dicke selbst. Meiden Sie Flussmündungen, Stromschnellen und Stauseen, und gehen Sie nicht allein aufs Eis.',
       nappi: 'Geführte Eisangeltour buchen',
@@ -96,8 +96,8 @@ const uusi: KalastusTekstit = {
     rapuNappi: 'Königskrabbentour ansehen', veneNappi: 'Bootstour im Sommer',
     turska: { nimi: 'Dorsch', mitat: [{ cm: 44, missa: 'auf offener See' }, { cm: 55, missa: 'an der Küste' }], teksti: 'Die Grenze verläuft vier Seemeilen vor der Küste.' },
     pallas: { nimi: 'Heilbutt', mitat: [{ cm: 84, missa: 'überall' }], teksti: 'Heilbutt über 2 Meter wird zurückgesetzt.' },
-    koti: { otsikko: 'Fisch aus Norwegen mitnehmen', luku: '10 kg', selite: 'zweimal im Jahr', johdanto: 'Sie dürfen Fisch mitnehmen, wenn Sie', ehdot: ['mit einer registrierten Firma geangelt haben', 'deren Bescheinigung für den Zoll haben', 'mindestens 12 Jahre alt sind'] },
-    meri: 'Auf dem Meer dürfen Sie mit Rute und Handleine kostenlos angeln. Halten Sie über 100 Meter Abstand zu Fischfarmen und tragen Sie eine Schwimmweste.',
+    koti: { otsikko: 'Fisch mitnehmen', luku: '10 kg', selite: 'zweimal im Jahr', johdanto: 'Sie dürfen Fisch mitnehmen, wenn Sie', ehdot: ['mit einer registrierten Firma geangelt haben', 'deren Bescheinigung für den Zoll haben', 'mindestens 12 Jahre alt sind'] },
+    meri: 'Auf dem Meer dürfen Sie mit Rute und Handleine kostenlos angeln. Halten Sie mehr als 100 Meter Abstand zu Fischfarmen und tragen Sie eine Schwimmweste.',
   },
   matka: {
     otsikko: 'Auto und Ausrüstung',

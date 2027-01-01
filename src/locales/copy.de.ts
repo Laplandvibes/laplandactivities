@@ -14,7 +14,7 @@ const de: SectionCopy = {
       title: 'Angeln in Lappland & im Nordmeer',
       sub: 'Eisangeln ist kostenlos und ohne Genehmigung erlaubt. Für Lachsflüsse brauchen Sie eine Genehmigung. Königskrabben fängt man in Norwegen mit Guide. Hier sehen Sie Flüsse, Gebühren und Regeln.',
       ctaBook: 'Geführte Eisangeltour buchen',
-      ctaRules: 'Lizenzen & Regeln →',
+      ctaRules: 'Genehmigungen & Regeln →',
       trustLine: 'Die Angaben stammen von eräluvat.fi und fiskeridir.no sowie vom finnischen Ministerium für Land- und Forstwirtschaft. Prüfen Sie die Regeln für Ihren Angelplatz, bevor Sie losfahren.',
     },
     eyebrows: {
@@ -196,7 +196,7 @@ const de: SectionCopy = {
       title: 'Häufige Fragen zum Angeln in Lappland',
       items: [
         {
-          q: 'Brauche ich eine Lizenz zum Eisangeln?',
+          q: 'Brauche ich eine Genehmigung zum Eisangeln?',
           a: 'Nein, wenn Sie mit einer Rute auf einem gewöhnlichen See eisangeln. In Stromschnellen und in Sperrgebieten dürfen Sie nicht eisangeln. Für Netze und mehrere Ruten brauchen Sie eine Genehmigung.',
         },
         {

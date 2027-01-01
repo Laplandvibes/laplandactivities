@@ -13,7 +13,7 @@ const uusi: KalastusTekstit = {
       nimi: 'Kalastuslupa',
       kenelle: 'Tarvitset tämän lisäksi, jos kalastat koskessa, lohijoella tai usealla vavalla.',
       hinnat: [['15 €', 'Inarijärvi'], ['20 €', 'Tornionjoki'], ['25 €', 'Ivalojoki']],
-      nappi: 'Osta kalastuslupa', hinta: 'alkaen 15 € vuorokausi',
+      nappi: 'Osta kalastuslupa', hinta: 'hinta riippuu paikasta',
     },
     vapaaOtsikko: 'Hoitomaksua eivät maksa',
     vapaa: ['Onkijat ja pilkkijät yhdellä vavalla', 'Alle 18-vuotiaat', 'Vuonna 1958 tai aiemmin syntyneet'],
@@ -81,7 +81,7 @@ const uusi: KalastusTekstit = {
       luvut: [['1', 'lohi päivässä'], ['2', 'lohta koko kesänä'], ['50 cm', 'lohen alamitta'], ['20 €', 'lupa vuorokaudeksi']],
       saannot: [
         ['Viikkorauhoitus', 'Ei lohta sunnuntaista klo 19 maanantaihin klo 19.'],
-        ['16.–25.8.', 'Vain väkäsetön koukku. Yli 65 cm:n lohi päästetään.'],
+        ['16.–25.8.', 'Vain perho tai viehe ja väkäsetön koukku. Yli 65 cm:n lohi päästetään.'],
         ['Taimen', 'Jokainen taimen päästetään takaisin.'],
         ['Harjus', 'Vähintään 35 cm. Rauhoitettu 1.4.–31.5.'],
       ],

@@ -5,7 +5,7 @@ const uusi: KalastusTekstit = {
     otsikko: 'D’abord la redevance et le permis',
     maksu: {
       nimi: 'Redevance de pêche',
-      kenelle: 'Elle est obligatoire à partir de 18 ans pour pêcher au leurre, si vous êtes né(e) en 1959 ou après.',
+      kenelle: 'Elle concerne les personnes de 18 ans ou plus, nées en 1959 ou après, qui pêchent au leurre.',
       hinnat: [['6 €', 'par jour'], ['16 €', 'par semaine'], ['47 €', 'par an']],
       nappi: 'Payer la redevance', hinta: 'à partir de 6 €',
     },
@@ -13,20 +13,20 @@ const uusi: KalastusTekstit = {
       nimi: 'Permis de pêche',
       kenelle: 'Il vous le faut en plus pour les rapides, les rivières à saumon et la pêche à plusieurs cannes.',
       hinnat: [['15 €', 'lac Inari'], ['20 €', 'Tornio'], ['25 €', 'Ivalojoki']],
-      nappi: 'Acheter un permis', hinta: 'à partir de 15 € par jour',
+      nappi: 'Acheter un permis', hinta: 'prix selon le lieu',
     },
     vapaaOtsikko: 'Qui ne paie pas la redevance',
-    vapaa: ['La pêche au coup ou sur glace avec une canne', 'Les moins de 18 ans', 'Les personnes nées en 1958 ou avant'],
+    vapaa: ['Les personnes qui pêchent au coup ou sur glace avec une canne', 'Les moins de 18 ans', 'Les personnes nées en 1958 ou avant'],
   },
   mitat: {
     otsikko: 'Taille minimale des poissons en Laponie',
     johdanto: 'En Laponie, on mesure le poisson du bout de la mâchoire au bout de la queue. S’il est trop petit, relâchez-le. La limite entre nord et sud est le 67e parallèle.',
     raja: [['Au nord', 'Inari, Utsjoki, Sodankylä, Kittilä et Kolari'], ['Au sud', 'Rovaniemi, Kemijärvi, Pello, Tornio et Ranua']],
-    eiMittaa: 'Pas de minimum', rauhoitettu: 'Pêche interdite', eiRauhoitusta: 'Ouvert toute l’année',
+    eiMittaa: 'Pas de minimum', rauhoitettu: 'Pêche interdite', eiRauhoitusta: 'Ouverte toute l’année',
     lajit: {
       lohi: { nimi: 'Saumon', mitat: [{ cm: 50, missa: 'Tornio et Simojoki' }, { cm: 60, missa: 'règle générale' }], rauhoitus: 'en rivière du 1/9 au 30/11', lisa: 'Sur le Teno, la pêche au saumon était interdite à l’été 2026.' },
       taimen: { nimi: 'Truite', mitat: [{ cm: 50, missa: 'au nord' }, { cm: 60, missa: 'au sud' }], rauhoitus: 'en rivière du 1/9 au 30/11', lisa: 'Si la nageoire adipeuse est coupée, 50 cm suffisent. Sur le Tornio, toute truite est relâchée.' },
-      harjus: { nimi: 'Ombre', mitat: [{ cm: 30, missa: 'au nord' }, { cm: 35, missa: 'au sud' }], rauhoitus: 'au sud du 1/4 au 31/5', lisa: 'Sur tout le Tornio, 35 cm et la même période d’interdiction.' },
+      harjus: { nimi: 'Ombre', mitat: [{ cm: 30, missa: 'au nord' }, { cm: 35, missa: 'au sud' }], rauhoitus: 'du 1/4 au 31/5 dans le sud', lisa: 'Sur tout le Tornio, 35 cm et la même période d’interdiction.' },
       nieria: { nimi: 'Omble chevalier', mitat: [{ cm: 45, missa: 'dans le lac Inari' }], rauhoitus: '', lisa: 'Ailleurs en Laponie, il n’y a pas de taille minimale générale.' },
       kuha: { nimi: 'Sandre', mitat: [{ cm: 42, missa: 'dans toute la Finlande' }], rauhoitus: '', lisa: 'La taille est la même en lac et en mer.' },
       siika: { nimi: 'Corégone', mitat: [], rauhoitus: 'du 1/9 au 30/11 dans les cours d’eau qui vont à la mer', lisa: 'Le Tornio en fait partie.' },
@@ -44,12 +44,12 @@ const uusi: KalastusTekstit = {
     otsikko: 'Rivières à saumon et à ombre',
     johdanto: 'Les règles d’été du Tornio et du Teno sont fixées chaque printemps. Sur les autres rivières, elles changent rarement.',
     tornio: {
-      nimi: 'Tornio', merkki: 'Règles de l’été 2027 au printemps',
+      nimi: 'Tornio', merkki: 'Règles 2027 attendues au printemps',
       teksti: 'À l’été 2026, on pouvait pêcher le saumon du 8 juin au 25 août. Les permis 2027 devraient être en vente en avril.',
       luvut: [['1', 'saumon par jour'], ['2', 'saumons pour tout l’été'], ['50 cm', 'taille minimale du saumon'], ['20 €', 'permis à la journée']],
       saannot: [
-        ['Fermeture hebdo', 'Pas de saumon du dimanche 19 h au lundi 19 h.'],
-        ['16–25 août', 'Hameçon sans ardillon uniquement. Un saumon de plus de 65 cm est relâché.'],
+        ['Fermeture hebdo', 'Pêche au saumon interdite du dimanche 19 h au lundi 19 h.'],
+        ['16–25 août', 'Uniquement une mouche ou un leurre avec hameçon sans ardillon. Un saumon de plus de 65 cm est relâché.'],
         ['Truite', 'Toute truite est relâchée.'],
         ['Ombre', 'Au moins 35 cm. Pêche interdite du 1er avril au 31 mai.'],
       ],
@@ -63,7 +63,7 @@ const uusi: KalastusTekstit = {
         ['Été 2026', 'On pouvait pêcher l’ombre, le corégone et la truite à la mouche depuis la rive du 10 juin au 10 août, et jusqu’au 20 août sur une partie du fleuve.'],
         ['Permis 2027', 'Pas encore en vente. Les permis finlandais sont vendus uniquement sur tenonkalaluvat.fi.'],
       ],
-      saannot: 'Voir les règles du Teno', kauppa: 'Acheter un permis pour le Teno',
+      saannot: 'Voir les règles du Teno', kauppa: 'Boutique des permis du Teno',
     },
     muut: {
       ounasjoki: { nimi: 'Ounasjoki', kalat: 'Ombre et truite', teksti: 'La rivière coule sur 300 kilomètres, d’Enontekiö à Rovaniemi. Le permis coûte 10 € par jour.', nappi: 'Voir les permis' },
@@ -76,10 +76,10 @@ const uusi: KalastusTekstit = {
   talviJaJarvet: {
     pilkki: {
       otsikko: 'Pêche sur glace sans permis',
-      teksti: 'Il vous suffit d’une tarière, d’une canne courte et de quoi vous asseoir. C’est interdit dans les rapides et les zones fermées.',
+      teksti: 'Il vous suffit d’une tarière, d’une canne courte et de quoi vous asseoir. La pêche sur glace est interdite dans les rapides et les zones fermées.',
       luvut: [['0 €', 'pour tous'], ['1 canne', 'sans permis'], ['4 mois', 'de pleine saison']],
       jaaOtsikko: 'La glace est-elle sûre ?',
-      jaa: 'Mesurez vous-même l’épaisseur. Évitez les embouchures, les rapides et les lacs de retenue, et n’allez pas seul sur la glace.',
+      jaa: 'Mesurez vous-même l’épaisseur. Évitez les embouchures, les rapides et les lacs de retenue, et n’allez pas sur la glace sans compagnie.',
       nappi: 'Réserver une sortie guidée',
     },
     jarvet: {
@@ -96,7 +96,7 @@ const uusi: KalastusTekstit = {
     rapuNappi: 'Voir la sortie crabe royal', veneNappi: 'Sortie en bateau en été',
     turska: { nimi: 'Cabillaud', mitat: [{ cm: 44, missa: 'au large' }, { cm: 55, missa: 'près de la côte' }], teksti: 'La limite est à quatre milles marins de la côte.' },
     pallas: { nimi: 'Flétan', mitat: [{ cm: 84, missa: 'partout' }], teksti: 'Un flétan de plus de 2 mètres est relâché.' },
-    koti: { otsikko: 'Rapporter du poisson de Norvège', luku: '10 kg', selite: 'deux fois par an', johdanto: 'Vous pouvez en rapporter si', ehdot: ['vous avez pêché avec une entreprise enregistrée', 'vous avez son attestation pour la douane', 'vous avez au moins 12 ans'] },
+    koti: { otsikko: 'Rapporter du poisson', luku: '10 kg', selite: 'deux fois par an', johdanto: 'Vous pouvez rapporter du poisson si', ehdot: ['vous avez pêché avec une entreprise enregistrée', 'vous avez son attestation pour la douane', 'vous avez au moins 12 ans'] },
     meri: 'En mer, la pêche à la canne et à la ligne à main est gratuite. Restez à plus de 100 mètres des élevages de poissons et portez un gilet de sauvetage.',
   },
   matka: {

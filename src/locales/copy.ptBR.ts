@@ -35,7 +35,7 @@ const ptBR: SectionCopy = {
       stories: [
         {
           title: "Falta salmão no Teno",
-          body: "O Teno já foi um dos maiores rios de salmão do mundo. O salmão diminuiu tanto que a Finlândia e a Noruega proibiram a pesca de salmão em 2021. A proibição continuou no verão de 2026. As regras do verão de 2027 ainda não foram decididas. No verão de 2026, era permitido pescar tímalo e coregono com licença.",
+          body: "O Teno já foi um dos maiores rios de salmão do mundo. O salmão diminuiu tanto que a Finlândia e a Noruega proibiram a pesca de salmão em 2021. A proibição continuou no verão de 2026. As regras do verão de 2027 ainda não foram decididas. No verão de 2026, era permitido pescar tímalo e corégono com licença.",
         },
         {
           title: "O salmão-rosa não é daqui",
@@ -72,7 +72,7 @@ const ptBR: SectionCopy = {
         {
           name: "Teno / Tana",
           badge: "Regras de 2027 a definir",
-          body: "As regras do verão de 2027 ainda não foram decididas. No verão de 2026, a pesca de salmão estava proibida, mas era permitido pescar tímalo, coregono e truta com mosca. A licença custava € 20 por dia. Compre só no site tenonkalaluvat.fi.",
+          body: "As regras do verão de 2027 ainda não foram decididas. No verão de 2026, a pesca de salmão estava proibida, mas era permitido pescar tímalo, corégono e truta com mosca. A licença custava € 20 por dia. Compre só no site tenonkalaluvat.fi.",
           crNote: "Não é permitido ficar com salmão nem com truta-ártica. Se pescar um salmão por acidente, solte na hora.",
           officialLabel: "Comprar licença, tenonkalaluvat.fi",
         },
@@ -108,7 +108,7 @@ const ptBR: SectionCopy = {
     },
     lakes: {
       title: "Os lagos",
-      body: "O lago Inari é o terceiro maior da Finlândia. Nele você pesca tímalo, perca e coregono. A truta-ártica precisa ter pelo menos 45 cm. O lago é grande e venta muito, então vá com um guia. O Ounasjärvi e os lagos de Levi são mais fáceis. Em todos eles é permitido pescar no gelo de graça.",
+      body: "O lago Inari é o terceiro maior da Finlândia. Nele você pesca tímalo, perca e corégono. A truta-ártica precisa ter pelo menos 45 cm. O lago é grande e venta muito, então vá com um guia. O Ounasjärvi e os lagos de Levi são mais fáceis. Em todos eles é permitido pescar no gelo de graça.",
     },
     tornioBox: {
       title: "Salmão do Tornio, antes de lançar",
@@ -133,7 +133,7 @@ const ptBR: SectionCopy = {
     },
     iceFishing: {
       title: "Pesca no gelo, o jeito mais fácil de começar",
-      body: "Pescar no gelo é fácil. Basta uma vara curta, e você não paga nada. Serve para todas as idades. Nas corredeiras e nas áreas proibidas, não é permitido pescar no gelo. Se usar várias varas ou rede, você precisa de licença. No lago Inari, no Ounasjärvi e nos lagos de Levi, você pesca perca, coregono e tímalo.",
+      body: "Pescar no gelo é fácil. Basta uma vara curta, e você não paga nada. Serve para todas as idades. Nas corredeiras e nas áreas proibidas, não é permitido pescar no gelo. Se usar várias varas ou rede, você precisa de licença. No lago Inari, no Ounasjärvi e nos lagos de Levi, você pesca perca, corégono e tímalo.",
       safetyTitle: "Como saber se o gelo é seguro",
       safetyBody: "O gelo é fraco na foz dos rios, perto das corredeiras e em represas. Meça a espessura do gelo antes de andar sobre ele. Em um lago grande, vá com um guia. Não vá para o gelo sem companhia.",
       cta: "Reserve uma pescaria no gelo com guia",
@@ -149,7 +149,7 @@ const ptBR: SectionCopy = {
         "Truta com nadadeira adiposa 50 cm ao norte do paralelo 67 e 60 cm ao sul. No mar, é totalmente protegida.",
         "Tímalo 30 cm ao norte do paralelo 67 e 35 cm ao sul. No sul, é protegido de 1º de abril a 31 de maio.",
         "Lucioperca 42 cm. Lúcio e perca não têm tamanho mínimo.",
-        "Truta-ártica 45 cm no lago Inari. O coregono não tem tamanho mínimo.",
+        "Truta-ártica 45 cm no lago Inari. O corégono não tem tamanho mínimo.",
         "A autoridade regional (elinvoimakeskus) pode definir um limite mais rigoroso para um rio ou lago. Nesse caso, é ele que vale.",
       ],
       alwaysCheck: "Veja todas as restrições e as decisões das autoridades regionais no mapa do site kalastusrajoitus.fi.",
@@ -157,7 +157,7 @@ const ptBR: SectionCopy = {
     teno: {
       title: "O Teno, em detalhe",
       body: "O Teno é a fronteira entre a Finlândia e a Noruega. A pesca de salmão está proibida desde 2021, e a decisão é tomada todo ano. Para o verão de 2027 ainda não há decisão. Confira em tenonkalatalousalue.fi antes da viagem.",
-      whatYouCan: "No verão de 2026, era permitido pescar tímalo, coregono e truta com mosca de 10 de junho a 10 de agosto, e até 20 de agosto em áreas indicadas à parte. A licença custava € 20 por dia para adultos e € 10 para menores de 18 anos. Além disso, era preciso pagar a taxa nacional de pesca.",
+      whatYouCan: "No verão de 2026, era permitido pescar tímalo, corégono e truta com mosca de 10 de junho a 10 de agosto, e até 20 de agosto em áreas indicadas à parte. A licença custava € 20 por dia para adultos e € 10 para menores de 18 anos. Além disso, era preciso pagar a taxa nacional de pesca.",
       warnThirdParty: "Compre a licença só no site tenonkalaluvat.fi. Licença comprada em outro lugar não vale.",
     },
     norway: {

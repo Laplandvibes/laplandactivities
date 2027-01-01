@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
-import { AlertTriangle, Anchor, ArrowDown, ArrowUp, Bug, Check, ChevronDown, ClipboardCheck, Clock, Coffee, Drill, Fish, FishingHook, FishingRod, Map as Kartta, MapPin, Ruler, Shirt, Snowflake, Sun, Waves, X } from 'lucide-react';
+import { AlertTriangle, Anchor, ArrowDown, ArrowUp, Bug, CalendarDays, Check, ChevronDown, ClipboardCheck, Clock, Coffee, Drill, Fish, FishingHook, FishingRod, Map as Kartta, MapPin, Ruler, Shirt, Snowflake, Sun, Users, Waves, X } from 'lucide-react';
 import AffiliateCTA from '../AffiliateCTA';
 import PhotoCredit from '../PhotoCredit';
 import { Kysymykset, Nuoli, OsionOtsikko } from '../osat/osat';
@@ -13,8 +13,9 @@ import { COPY } from '../../locales/copy';
 import type { KalastusTekstit, KausiId, LajiId, Mitta, RantaId } from './tekstit';
 import './kalastus.css';
 
-/** Luku ja yksikkö sekä päiväväli (8.6.–25.8.) ja kellonaika pysyvät yhdellä rivillä (sääntö 143). */
-const sidoLuvut = (t: string) => sidoYksikot(t).replace(/(\d\.?)–(?=\d)/g, '$1\u2060–\u2060').replace(/\bklo (?=\d)/g, 'klo\u00a0');
+/** Luku ja yksikkö, päiväväli (8.6.–25.8.), kellonaika ja itäaasialainen päivämäärä pysyvät yhdellä rivillä (sääntö 143). */
+const sidoLuvut = (t: string) => sidoYksikot(t).replace(/(\d\.?)–(?=\d)/g, '$1\u2060–\u2060').replace(/\bklo (?=\d)/g, 'klo\u00a0')
+  .replace(/(\d)月(?=\d)/g, '$1\u2060月\u2060').replace(/(\d)日/g, '$1\u2060日').replace(/월 (?=\d)/g, '월\u00a0').replace(/(\d) (?=[月日])/g, '$1\u00a0').replace(/月 (?=\d)/g, '月\u00a0');
 
 /**
  * Lajipiirrosten polku ja mitat. Polut ovat kokonaisina merkkijonoina, koska rakennus leimaa niihin version
@@ -325,7 +326,7 @@ function TalviJaJarvet({ t, k }: { t: KalastusTekstit['talviJaJarvet']; k: Kalas
           <Kuva src="/images/activities/fishing/ice-fishing-drill.webp" alt={k.pilkki} />
           <div>
             <h2>{t.pilkki.otsikko}</h2><p>{t.pilkki.teksti}</p>
-            <dl className="kl-luvut">{t.pilkki.luvut.map(([a, b]) => <div key={b}><dd className={a.length > 7 ? 'kl-pitka' : undefined}>{sidoLuvut(a)}</dd><dt>{b}</dt></div>)}</dl>
+            <dl className="kl-luvut">{t.pilkki.luvut.map(([a, b], i) => { const Ikoni = [Users, FishingRod, CalendarDays][i]; return <div key={b}><Ikoni aria-hidden="true" /><dd className={a.length > 7 ? 'kl-pitka' : undefined}>{sidoLuvut(a)}</dd><dt>{b}</dt></div>; })}</dl>
             <div className="kl-varoitus"><AlertTriangle aria-hidden="true" /><p><b>{t.pilkki.jaaOtsikko}</b>{t.pilkki.jaa}</p></div>
             <div className="kl-napit"><span>
               <AffiliateCTA partner="activities" sid="fishing_ice_rovaniemi" destination="rovaniemi-l2653/rovaniemi-ice-fishing-experience-t195392" className="ev-nappi ev-nappi--teko kl-iso">{t.pilkki.nappi}<Nuoli /></AffiliateCTA>
@@ -415,7 +416,7 @@ function Matka({ t }: { t: KalastusTekstit['matka'] }) {
         </ul>
         <div className="kl-pakkaa">
           {pakkaa(Sun, t.kesa, t.kesaLista, [Waves, Bug, FishingRod, Ruler], '/images/activities/fishing/fishing-river.webp', '75% 60%')}
-          {pakkaa(Snowflake, t.talvi, t.talviLista, [Drill, FishingHook, Shirt, Coffee], '/images/activities/fishing/ice-fishing-hole.webp', '45% 50%')}
+          {pakkaa(Snowflake, t.talvi, t.talviLista, [Drill, FishingHook, Shirt, Coffee], '/images/activities/fishing/ice-fishing-hole.webp', '45% 92%')}
         </div>
       </div>
     </section>

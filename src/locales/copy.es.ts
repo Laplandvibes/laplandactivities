@@ -14,7 +14,7 @@ const es: SectionCopy = {
       title: 'Pesca en Laponia y el océano Ártico',
       sub: 'Se puede pescar en hielo gratis y sin permiso. Para los ríos salmoneros necesita permiso. El cangrejo real se pesca en Noruega con guía. Aquí tiene los ríos, las tasas y las normas.',
       ctaBook: 'Reserve una salida guiada de pesca en hielo',
-      ctaRules: 'Licencias y normas →',
+      ctaRules: 'Permisos y normas →',
       trustLine: 'Los datos se han consultado en eräluvat.fi, en fiskeridir.no y en el Ministerio de Agricultura y Silvicultura de Finlandia. Compruebe las normas de su lugar de pesca antes de salir.',
     },
     eyebrows: {
@@ -196,7 +196,7 @@ const es: SectionCopy = {
       title: 'Preguntas frecuentes sobre la pesca en Laponia',
       items: [
         {
-          q: '¿Necesito licencia para pescar en hielo?',
+          q: '¿Necesito permiso para pescar en hielo?',
           a: 'No, si pesca con una sola caña en un lago normal. En los rápidos y en las zonas cerradas no se puede pescar en hielo. Para usar red o varias cañas necesita un permiso.',
         },
         {

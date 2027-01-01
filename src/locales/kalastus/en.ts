@@ -13,10 +13,10 @@ const uusi: KalastusTekstit = {
       nimi: 'Fishing permit',
       kenelle: 'You also need this for rapids, salmon rivers and fishing with several rods.',
       hinnat: [['€15', 'Lake Inari'], ['€20', 'Tornionjoki'], ['€25', 'Ivalojoki']],
-      nappi: 'Buy a permit', hinta: 'from €15 a day',
+      nappi: 'Buy a permit', hinta: 'price depends on the place',
     },
     vapaaOtsikko: 'Who does not pay the fee',
-    vapaa: ['Angling or ice fishing with one rod', 'Anyone under 18', 'Anyone born in 1958 or earlier'],
+    vapaa: ['Anyone float or ice fishing with one rod', 'Anyone under 18', 'Anyone born in 1958 or earlier'],
   },
   mitat: {
     otsikko: 'Minimum fish sizes in Lapland',
@@ -26,7 +26,7 @@ const uusi: KalastusTekstit = {
     lajit: {
       lohi: { nimi: 'Salmon', mitat: [{ cm: 50, missa: 'Tornionjoki and Simojoki' }, { cm: 60, missa: 'general limit' }], rauhoitus: 'in rivers 1 Sep–30 Nov', lisa: 'Salmon fishing was banned on the Teno in summer 2026.' },
       taimen: { nimi: 'Trout', mitat: [{ cm: 50, missa: 'in the north' }, { cm: 60, missa: 'in the south' }], rauhoitus: 'in rivers 1 Sep–30 Nov', lisa: 'If the adipose fin has been clipped, 50 cm is enough. On the Tornionjoki every trout is released.' },
-      harjus: { nimi: 'Grayling', mitat: [{ cm: 30, missa: 'in the north' }, { cm: 35, missa: 'in the south' }], rauhoitus: 'in the south 1 Apr–31 May', lisa: 'On the Tornionjoki 35 cm and the same closed season on the whole river.' },
+      harjus: { nimi: 'Grayling', mitat: [{ cm: 30, missa: 'in the north' }, { cm: 35, missa: 'in the south' }], rauhoitus: 'in the south 1 Apr–31 May', lisa: 'The whole Tornionjoki has a 35 cm minimum and the same closed season.' },
       nieria: { nimi: 'Arctic char', mitat: [{ cm: 45, missa: 'in Lake Inari' }], rauhoitus: '', lisa: 'There is no general minimum size elsewhere in Lapland.' },
       kuha: { nimi: 'Pikeperch', mitat: [{ cm: 42, missa: 'in all of Finland' }], rauhoitus: '', lisa: 'The size is the same in lakes and at sea.' },
       siika: { nimi: 'Whitefish', mitat: [], rauhoitus: 'in rivers that run to the sea 1 Sep–30 Nov', lisa: 'The Tornionjoki is one of these rivers.' },
@@ -37,7 +37,7 @@ const uusi: KalastusTekstit = {
     muista: [
       { otsikko: 'Your place may have a stricter limit', teksti: 'Check on the map what you may do in your own river or lake.', linkki: 'Open the restriction map' },
       { otsikko: 'Report salmon and trout', teksti: 'Report within 14 days. Include the fish you released.', linkki: 'Open Omakala' },
-      { otsikko: 'Do not release pink salmon', teksti: 'It is an alien species that comes up the Teno in odd years, so also in 2027.', linkki: 'Recognise pink salmon' },
+      { otsikko: 'Do not release pink salmon', teksti: 'It is an alien species that comes up the Teno in odd years, including 2027.', linkki: 'Recognise pink salmon' },
     ],
   },
   joet: {
@@ -49,7 +49,7 @@ const uusi: KalastusTekstit = {
       luvut: [['1', 'salmon a day'], ['2', 'salmon in the whole summer'], ['50 cm', 'salmon minimum size'], ['€20', 'permit for a day']],
       saannot: [
         ['Weekly closure', 'No salmon from Sunday 19:00 to Monday 19:00.'],
-        ['16–25 Aug', 'Barbless hooks only. Release salmon over 65 cm.'],
+        ['16–25 Aug', 'Only a fly or lure with a barbless hook. Release salmon over 65 cm.'],
         ['Trout', 'Release every trout.'],
         ['Grayling', 'At least 35 cm. Protected 1 April–31 May.'],
       ],
@@ -77,7 +77,7 @@ const uusi: KalastusTekstit = {
     pilkki: {
       otsikko: 'You need no permit to ice fish',
       teksti: 'All you need is a drill, a short rod and something to sit on. You may not ice fish in rapids or closed areas.',
-      luvut: [['€0', 'for everyone'], ['1 rod', 'without a permit'], ['4 months', 'of prime time']],
+      luvut: [['€0', 'for everyone'], ['1 rod', 'without a permit'], ['4 months', 'of peak season']],
       jaaOtsikko: 'Is the ice safe?',
       jaa: 'Measure the ice yourself. Keep away from river mouths, rapids and reservoirs, and do not go on the ice alone.',
       nappi: 'Book a guided ice-fishing trip',
@@ -95,8 +95,8 @@ const uusi: KalastusTekstit = {
     rapu: 'Visitors may not catch king crab on their own. Trips are run by companies with a licence. There is a trip to Kirkenes from Saariselkä.',
     rapuNappi: 'See the king crab trip', veneNappi: 'Boat trip in summer',
     turska: { nimi: 'Cod', mitat: [{ cm: 44, missa: 'out at sea' }, { cm: 55, missa: 'near the coast' }], teksti: 'The line is four nautical miles from the coast.' },
-    pallas: { nimi: 'Atlantic halibut', mitat: [{ cm: 84, missa: 'everywhere' }], teksti: 'Halibut over 2 metres are released.' },
-    koti: { otsikko: 'Taking fish home from Norway', luku: '10 kg', selite: 'twice a year', johdanto: 'You can take fish home if', ehdot: ['you fished with a registered company', 'you have the company’s document for customs', 'you are at least 12 years old'] },
+    pallas: { nimi: 'Atlantic halibut', mitat: [{ cm: 84, missa: 'everywhere' }], teksti: 'Release any halibut over 2 metres.' },
+    koti: { otsikko: 'Taking fish home', luku: '10 kg', selite: 'twice a year', johdanto: 'You can take fish home if', ehdot: ['you fished with a registered company', 'you have the company’s document for customs', 'you are at least 12 years old'] },
     meri: 'At sea you can fish with a rod or a hand line for free. Stay more than 100 metres from fish farms and wear a life jacket.',
   },
   matka: {

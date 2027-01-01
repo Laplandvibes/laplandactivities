@@ -488,7 +488,7 @@ const en: SectionCopy = {
       title: 'Fishing in Lapland & the Arctic Ocean',
       sub: 'Ice fishing is free and needs no permit. For salmon rivers you need a permit. King crab is caught in Norway with a guide. Here you see the rivers, fees and rules.',
       ctaBook: 'Book a guided ice-fishing trip',
-      ctaRules: 'Licences & rules →',
+      ctaRules: 'Permits & rules →',
       trustLine: 'The information is from eräluvat.fi, fiskeridir.no and the Finnish Ministry of Agriculture and Forestry. Check the rules for your own place before you go.',
     },
     eyebrows: {
@@ -670,7 +670,7 @@ const en: SectionCopy = {
       title: 'Fishing in Lapland FAQ',
       items: [
         {
-          q: 'Do I need a licence to ice fish?',
+          q: 'Do I need a permit to ice fish?',
           a: 'No, if you ice fish with one rod on an ordinary lake. You may not ice fish in rapids or closed areas. For a net or several rods you need a permit.',
         },
         {

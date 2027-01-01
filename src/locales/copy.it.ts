@@ -14,7 +14,7 @@ const it: SectionCopy = {
       title: 'Pesca in Lapponia e nell\'oceano Artico',
       sub: 'La pesca sul ghiaccio è gratuita e senza permesso. Per i fiumi da salmone serve un permesso. Il granchio reale si pesca in Norvegia con una guida. Qui trova i fiumi, i costi e le regole.',
       ctaBook: 'Prenota un\'uscita guidata di pesca sul ghiaccio',
-      ctaRules: 'Licenze e regole →',
+      ctaRules: 'Permessi e regole →',
       trustLine: 'I dati vengono da eräluvat.fi, da fiskeridir.no e dal ministero finlandese dell’Agricoltura e delle Foreste. Controlli le regole del Suo luogo di pesca prima di partire.',
     },
     eyebrows: {
@@ -196,7 +196,7 @@ const it: SectionCopy = {
       title: 'Domande frequenti sulla pesca in Lapponia',
       items: [
         {
-          q: 'Serve una licenza per la pesca sul ghiaccio?',
+          q: 'Serve un permesso per la pesca sul ghiaccio?',
           a: 'No, se pesca con una sola canna su un lago normale. Nelle rapide e nelle zone vietate non si può pescare sul ghiaccio. Per una rete o più canne serve un permesso.',
         },
         {
