@@ -175,3 +175,24 @@ test('Mitä tänään -osan kuvat eivät ole etusivun korteissa', () => {
   const kuvat = new Map(TANAAN_RETKET.map((r) => [r.sama ?? r.id, TOINEN_KUVA[r.id]]));
   assert.equal(new Set(kuvat.values()).size, kuvat.size);
 });
+
+// Hero 1.1.2027: osio näytti huomaamatta Rovaniemen lähdöt, kun haussa oli paikka, josta lähtöjä ei lueta.
+test('Mitä tänään seuraa haun paikkaa ja kuukautta, eikä väärän paikan lähtöjä näytetä sanomatta siitä', async () => {
+  const { tanaanNayta, kokoLappi } = await import('../src/lib/tanaanKauppa.ts');
+  const nyt = Date.parse('2027-01-01T14:00:00Z');
+  assert.deepEqual(tanaanNayta('levi', null, nyt), { tila: 'paikka', paikka: 'levi' });
+  assert.deepEqual(tanaanNayta('pyha-luosto', null, nyt), { tila: 'paikka', paikka: 'pyha' });
+  assert.equal(tanaanNayta(null, null, nyt).tila, 'kaikki');
+  assert.deepEqual(tanaanNayta('tornio', null, nyt), { tila: 'lahin', paikka: 'rovaniemi' });
+  assert.deepEqual(tanaanNayta('posio', null, nyt), { tila: 'lahin', paikka: 'ruka' });
+  for (const p of ['saariselka', 'inari', 'kilpisjarvi', 'kirkkoniemi']) assert.equal(tanaanNayta(p, null, nyt).tila, 'piilo', p);
+  assert.equal(tanaanNayta('levi', 1, nyt).tila, 'paikka');
+  assert.equal(tanaanNayta('levi', 3, nyt).tila, 'piilo');
+  // Viikko ulottuu seuraavaan kuukauteen.
+  assert.equal(tanaanNayta('levi', 2, Date.parse('2027-01-29T10:00:00Z')).tila, 'paikka');
+  const lahto = (id, pv, klo, paikkoja = 5) => ({ id, pv, klo, paikkoja, aikuinen: 100, lapsi: null });
+  const v = { luettu: '2027-01-01T13:55:00Z', saa: {}, revontulet: {}, lahdot: [lahto('300556', '2027-01-02', '10:00'), lahto('654057', '2027-01-02', '12:00'), lahto('1107156', '2027-01-02', '12:00', 0), lahto('300556', '2027-01-01', '17:00')] };
+  const k = kokoLappi(v, nyt);
+  assert.equal(k.tanaan, 0);
+  assert.equal(k.huomenna, 2);
+});

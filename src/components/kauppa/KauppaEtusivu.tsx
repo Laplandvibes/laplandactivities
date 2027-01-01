@@ -29,11 +29,11 @@ export default function KauppaEtusivu({ t }: { t: KauppaCopy }) {
       <div className="ev-sisus">
         <KauppaHaku kauppa={kauppa} t={t} sivu="etusivu" />
         <LajiLaatat kauppa={kauppa} t={t} />
-        <TanaanNosto t={t} haettu={kauppa.valinnat.place} />
+        <TanaanNosto t={t} haettu={kauppa.valinnat} />
         <KauppaTulokset kauppa={kauppa} t={t} sivu="etusivu" />
       </div>
     </section>
-    <TanaanOsa t={t} haettu={kauppa.valinnat.place} />
+    <TanaanOsa t={t} haettu={kauppa.valinnat} />
     </>
   );
 }

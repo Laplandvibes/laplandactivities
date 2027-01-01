@@ -19,10 +19,10 @@ export interface Choice {
 
 export const CATEGORY_CHOICES: Record<string, readonly Choice[]> = {
   adventure: [
-    { key: 'snowmobile', ids: ['rov-snowmobile-full', 'rov-ice-karting', 'lev-snowmobile', 'yll-snowmobile', 'saa-snowmobile', 'ruk-snowmobile'], trips: ['snowmobile'], img: '/images/activities/winter/snowmobile-saariselka-768.webp', at: '40% 50%', zoom: 1.5 },
+    { key: 'snowmobile', ids: ['rov-snowmobile-full', 'lev-snowmobile', 'yll-snowmobile', 'saa-snowmobile', 'ruk-snowmobile'], trips: ['snowmobile'], img: '/images/activities/winter/snowmobile-saariselka-768.webp', at: '40% 50%', zoom: 1.5 },
     { key: 'karting', ids: ['lev-ice-karting', 'rov-ice-karting'], img: '/images/heroes/inari-winter-lake-768.webp', at: '50% 50%' },
     { key: 'pilkki', ids: ['lev-ice-fishing', 'saa-ice-fishing'], img: '/images/activities/fishing/ice-fishing-drill-768.webp', at: '50% 10%' },
-    { key: 'ice', ids: ['tor-icebreaker', 'ruk-ice-climbing', 'pos-korouoma', 'rov-arctic-snow-hotel'], img: '/images/activities/winter/icebreaker-sampo-768.webp', at: '75% 70%', zoom: 1.1 },
+    { key: 'ice', ids: ['tor-icebreaker', 'ruk-ice-climbing', 'pos-korouoma', 'rov-arctic-snow-hotel', 'ruk-river-rafting'], img: '/images/activities/winter/icebreaker-sampo-768.webp', at: '75% 70%', zoom: 1.1 },
   ],
   animals: [
     { key: 'husky', ids: ['rov-husky-safari', 'rov-husky-summer', 'lev-husky-safari', 'yll-husky', 'ruk-husky', 'kem-husky-safari'], trips: ['husky'], img: '/images/heroes/slider-10-husky-team-768.webp', at: '41% 18%', zoom: 2.1 },

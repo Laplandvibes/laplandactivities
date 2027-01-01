@@ -1,13 +1,14 @@
 import { useState } from 'react';
-import { ArrowRight, ChevronDown, X } from 'lucide-react';
+import { ArrowRight, ChevronDown } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useHtmlLang, useLocalePath } from '../../i18n/useLang';
 import { trackEvent } from '../../lib/analytics';
-import { JARJESTYKSET, KESTOT, rajattu, type Jarjestys, type Kauppakortti, type Valinnat } from '../../lib/kauppa';
+import { JARJESTYKSET, rajattu, type Jarjestys, type Kauppakortti, type Valinnat } from '../../lib/kauppa';
 import type { Kauppa } from '../../lib/useKauppa';
 import type { KauppaCopy } from '../../locales/kauppa';
 import { OwnTripCard } from '../OwnTrips';
 import KauppaKortti from './KauppaKortti';
+import Yhteistyossa from '../Yhteistyossa';
 import { maaraTeksti } from './apu';
 import { solu } from './ruudukko';
 
@@ -32,7 +33,7 @@ function Ruudukko({ kortit, valinnat, t, sid, puhelin = kortit.length }: { korti
   );
 }
 
-/** Tulokset: määrä, valinnat, kesto ja järjestys samalla rivillä korttien yläpuolella, joten valinta ja tulos ovat samassa ruudussa. */
+/** Tulokset: tulos sanoina, valintojen tyhjennys ja järjestys samalla rivillä korttien yläpuolella. Valinnat tehdään vain haussa. */
 export default function KauppaTulokset({ kauppa, t, sivu }: { kauppa: Kauppa; t: KauppaCopy; sivu: 'etusivu' | 'lista' }) {
   const locale = useHtmlLang();
   const to = useLocalePath();
@@ -43,13 +44,10 @@ export default function KauppaTulokset({ kauppa, t, sivu }: { kauppa: Kauppa; t:
   const omat = osumat.filter((k) => k.oma);
   const muut = osumat.filter((k) => !k.oma).slice(0, Math.max(n - omat.length, 4));
   const naytetaan = omat.length + muut.length;
-  const kuukausi = v.month === null ? '' : new Intl.DateTimeFormat(locale, { month: 'long' }).format(new Date(2026, v.month - 1, 15));
-  const merkit: { avain: keyof Valinnat; nimi: string }[] = [];
-  if (v.kind) merkit.push({ avain: 'kind', nimi: t.laji[v.kind] });
-  if (v.place) merkit.push({ avain: 'place', nimi: t.paikka[v.place] });
-  if (v.month) merkit.push({ avain: 'month', nimi: kuukausi });
-  if (v.time) merkit.push({ avain: 'time', nimi: t.kestot[v.time] });
-  if (v.max) merkit.push({ avain: 'max', nimi: `${t.hinta.toLocaleLowerCase(locale)} ${v.max} €` });
+  // Otsikko sanoo tuloksen sanoina: "6 huskyretkeä Levillä helmikuussa". Kesto ja hinta ovat omalla rivillään sen alla.
+  const kuukausi = v.month === null ? '' : t.kuussa.replace('{kk}', new Intl.DateTimeFormat(locale, { month: 'long' }).format(new Date(2026, v.month - 1, 15)));
+  const otsikko = [maaraTeksti(v.kind ? t.lajinRetkia[v.kind] : t.retkia, lahin ? 0 : osumat.length, locale), t.sijat[v.place ?? 'lappi'].missa, kuukausi].filter(Boolean).join(' ');
+  const rajat = [v.time && t.kestoRajana.replace('{x}', t.kestot[v.time].toLocaleLowerCase(locale)), v.max && t.hintaRajana.replace('{x}', String(v.max))].filter(Boolean).join(', ');
   const puuttuu = luovuttu.map((l) => t.luovuttu[l]);
   const lahinTeksti = t.lahin.replace('{x}', puuttuu.length > 1 ? `${puuttuu.slice(0, -1).join(', ')} ${t.ja} ${puuttuu.at(-1)}` : puuttuu[0] ?? '');
   const sid = sivu === 'etusivu' ? 'shop_home' : 'shop_list';
@@ -58,12 +56,11 @@ export default function KauppaTulokset({ kauppa, t, sivu }: { kauppa: Kauppa; t:
   return (
     <div id="kp-tulokset" className="kp-tulokset">
       <div className="kp-palkki">
-        <h2 aria-live="polite">{maaraTeksti(t.retkia, lahin ? 0 : osumat.length, locale)}</h2>
-        <div className="kp-kestot" role="group" aria-label={t.kesto}>
-          {(['all', ...KESTOT] as const).map((k) => (
-            <button key={k} type="button" aria-pressed={(v.time ?? 'all') === k} onClick={() => aseta({ time: k === 'all' ? null : k })}>{t.kestot[k]}</button>
-          ))}
+        <div aria-live="polite">
+          <h2>{otsikko}</h2>
+          {rajat && <p>{rajat.charAt(0).toLocaleUpperCase(locale) + rajat.slice(1)}</p>}
         </div>
+        {rajattu(v) && <button type="button" className="kp-tyhjenna" onClick={() => aseta({ kind: null, place: null, month: null, time: null, max: null })}>{t.tyhjenna}</button>}
         <div className="kp-jarjestys">
           <label htmlFor="kp-jarjestys">{t.jarjestys}</label>
           <select id="kp-jarjestys" value={v.sort} onChange={(e) => { aseta({ sort: e.target.value as Jarjestys }); trackEvent('shop_sort', { sort: e.target.value }); }}>
@@ -72,14 +69,6 @@ export default function KauppaTulokset({ kauppa, t, sivu }: { kauppa: Kauppa; t:
           <ChevronDown aria-hidden="true" />
         </div>
       </div>
-      {merkit.length > 0 && (
-        <div className="kp-merkit" role="group" aria-label={t.valitut}>
-          {merkit.map((m) => (
-            <button key={m.avain} type="button" aria-label={t.poista.replace('{nimi}', m.nimi)} onClick={() => aseta({ [m.avain]: null })}>{m.nimi} <X aria-hidden="true" /></button>
-          ))}
-          <button type="button" className="kp-tyhjenna" onClick={() => aseta({ kind: null, place: null, month: null, time: null, max: null })}>{t.tyhjenna}</button>
-        </div>
-      )}
       {lahin && <p className="kp-lahin" role="status">{lahinTeksti}</p>}
       {v.max !== null && !lahin && <p className="kp-pieni">{t.hintarajasta}</p>}
 
@@ -102,6 +91,7 @@ export default function KauppaTulokset({ kauppa, t, sivu }: { kauppa: Kauppa; t:
           <button type="button" className="lvy-nappi lvy-nappi--sini" onClick={() => setLisaa({ kysely: kauppa.kysely, n })}>{t.lisaa} <ChevronDown aria-hidden="true" /></button>
         </p>
       )}
+      {muut.length > 0 && <Yhteistyossa kumppanit={['getyourguide']} />}
       {luettu && <p className="kp-pieni kp-alaviite">{t.alaviite.replace('{pvm}', luettu)}</p>}
     </div>
   );

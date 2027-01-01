@@ -11,13 +11,13 @@ import { getCategoryBySlug, categories } from '../data/categories';
 import { getActivitiesByCategory } from '../data/activities';
 import ActivityCard from '../components/ActivityCard';
 import SelaaRetkia from '../components/SelaaRetkia';
-import { KATEGORIAN_RETKET } from '../lib/kauppa';
+import LajiOpas from '../components/LajiOpas';
+import { kauppaCopy } from '../locales/kauppa';
 import AdUnit from '../shared/ads/AdUnit';
 import TuiskuMainos from '../components/HahmoMainos';
 import { AppPromoAurora } from '../components/AppPromo';
 import bearKuusamoAd from '../shared/ads/advertisers/bearkuusamo';
 import { trackAffiliateClick, trackPartnerClick } from '../lib/analytics';
-import { gygPathForCategory } from '../data/affiliate';
 import { imageForCategory, assignActivityImages } from '../data/images';
 import SplitHero from '../components/SplitHero';
 import { ChoiceBar, ChoiceList } from '../components/CategoryChoice';
@@ -85,8 +85,6 @@ export default function CategoryPage() {
     );
   }
 
-  // GYG-kategoriasivu (tai kulttuurille Rovaniemen sijaintisivu), ei hakusanaa: ks. affiliate.ts.
-  const gygPath = gygPathForCategory(slug || 'adventure');
   const heroImg = imageForCategory(slug || '');
   // Liikkuva hero vain niille kategorioille joille sellainen on; muut valokuva.
   const video = CATEGORY_VIDEO[slug || ''];
@@ -133,6 +131,10 @@ export default function CategoryPage() {
   const ownShown = chosen ? ownHere.filter((t) => chosen.choice.trips?.includes(t.category)) : ownHere;
   // A company's trip whose kind no choice names (an aurora trip says only "aurora") stays on the page, under the chosen cards.
   const ownBelow = chosen ? ownHere.filter((t) => !sorted.has(t.category)) : [];
+  /** Listan otsikko samalla sanalla kuin valintarivit, joten luvut ovat vertailtavissa (Hero 1.1.2027). */
+  const kauppa = kauppaCopy(lang);
+  const kaikkiaan = countWord(TOUR_CATEGORIES.has(slug || '') ? choiceCopy.tours : choiceCopy.options, acts.length + ownHere.length, lang);
+  const listanOtsikko = kauppa ? kauppa.joistaValita.replace('{x}', kaikkiaan) : kaikkiaan;
   const choose = (key: string | null, go: boolean) => {
     goToList.current = go;
     setPicked(key && slug ? { slug, key } : null);
@@ -194,16 +196,6 @@ export default function CategoryPage() {
       >
         <p className="mt-3 max-w-[34em] text-base leading-relaxed text-snow text-pretty sm:text-lg sm:leading-normal">{category.description}</p>
         {choices.length > 0 && <ChoiceList question={choiceCopy.q[slug || '']} items={choices} onPick={(key) => choose(key, true)} />}
-        {/* Selausnappi: avaa kategorian listan GYG:ssä, ei tuotetta ⇒ "Selaa retkiä", ei "Varaa"
-            (8.10.2026). Oma sid, koska nappityyppi vaihtui varauksesta selaukseen. */}
-        <SelaaRetkia
-          sid={`hero_cat_${slug}_browse`}
-          destination={gygPath}
-          valinnat={KATEGORIAN_RETKET[slug ?? '']}
-          className="mt-5 flex w-full items-center justify-center gap-2 rounded-full bg-[#DB2777] px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-vibe-pink/30 transition-all hover:bg-[#BE185D] sm:inline-flex sm:w-auto"
-        >
-          {COPY[lang].bookingCta.browseTours}
-        </SelaaRetkia>
       </SplitHero>
 
       <section ref={list} className="scroll-mt-16 pt-8 pb-12 sm:pt-12 sm:pb-16 px-4 sm:px-6 xl:px-8 bg-deep-night lg:border-t lg:border-white/5">
@@ -231,14 +223,14 @@ export default function CategoryPage() {
             </>
           ) : !splittable ? (
             <>
-              <h2 className="font-heading text-3xl sm:text-4xl lv-head tracking-wide mb-8 text-center lg:text-left text-balance">{c.activitiesCount(acts.length)}</h2>
+              <h2 className="font-heading text-3xl sm:text-4xl lv-head tracking-wide mb-8 text-center lg:text-left text-balance">{listanOtsikko}</h2>
               <div className={`${TAYSI_RUUDUKKO} gap-6 items-stretch`}>
                 {cards(ordered, true)}
               </div>
             </>
           ) : (
             <>
-              <h2 className="font-heading text-3xl sm:text-4xl lv-head tracking-wide mb-10 text-center lg:text-left text-balance">{c.activitiesCount(acts.length)}</h2>
+              <h2 className="font-heading text-3xl sm:text-4xl lv-head tracking-wide mb-10 text-center lg:text-left text-balance">{listanOtsikko}</h2>
               {inSeason.length > 0 && (
                 <div className="mb-12">
                   <div className="flex flex-col items-center text-center gap-2 mb-5 lg:flex-row lg:text-left lg:gap-2.5">
@@ -267,6 +259,10 @@ export default function CategoryPage() {
               )}
             </>
           )}
+          {/* Vesa 1.1.2027: "CTA pitäisi lukea vähintään selaa muita aktiviteetteja". Nappi on listan lopussa ja avaa kaiken. */}
+          <p className="mt-10 text-center">
+            <SelaaRetkia sid={`cat_${slug}_muut_retket`} destination="lappi-suomi-l2652" className="lvy-nappi lvy-nappi--sini">{kauppa?.muitaAktiviteetteja}</SelaaRetkia>
+          </p>
         </div>
       </section>
 
@@ -282,7 +278,8 @@ export default function CategoryPage() {
           harvests the same record via routes.json, so crawler and reader get the
           same text in the same language. Before this the page carried only a
           20-word category description and read as thin in all 12 locales. */}
-      {guide && (
+      {guide?.kortit && slug && <LajiOpas slug={slug} guide={guide} valitse={(key) => choose(key, true)} maara={(key) => choices.find((x) => x.key === key)?.n ?? 0} />}
+      {guide && !guide.kortit && (
         <section className="py-12 sm:py-16 px-4 sm:px-6 xl:px-8 bg-deep-night border-b border-white/5">
           <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-6">
             <div className="lv-surface rounded-3xl p-6 sm:p-8">
@@ -346,7 +343,7 @@ export default function CategoryPage() {
           pyöriä ja Jopoja, mutta mainos lupasi sähkömaastopyöriä ja fatbikeja, ja
           Vesa: "aivan helvetin ruma ja yrityksen logot ja mitkään ei näy". Bear Kuusamo
           (maksettu paikka) pysyy animals-sivulla, nyt ruudukon JÄLKEEN. */}
-      {topicRail && (
+      {topicRail && !guide?.kortit && (
         <section className="pt-10 sm:pt-14 px-4 sm:px-6 xl:px-8 bg-deep-night">
           <div className="max-w-7xl mx-auto">
             <ProductRail

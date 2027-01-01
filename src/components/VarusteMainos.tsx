@@ -24,8 +24,8 @@ const VAATTEET: readonly Vaate[] = [
     ],
   },
   {
-    nimi: 'Merinosukat', syy: 'Kaikki yritykset eivät anna villasukkia.', kuva: '/images/ads/so-merinosukat.webp', w: 315, h: 420,
-    linkit: [{ sku: 'merinofrotee', teksti: 'Froteesukat', hinta: 8.9, url: 'https://scandinavianoutdoor.fi/greengo/vaatteet/sukat/merinovillasukat/jar-x-merinofrotee/' }],
+    nimi: 'Merinofroteesukat', syy: 'Kaikki yritykset eivät anna villasukkia.', kuva: '/images/ads/so-merinosukat.webp', w: 315, h: 420,
+    linkit: [{ sku: 'merinofrotee', teksti: 'Merinofroteesukat', hinta: 8.9, url: 'https://scandinavianoutdoor.fi/greengo/vaatteet/sukat/merinovillasukat/jar-x-merinofrotee/' }],
   },
   {
     nimi: 'Villalapaset', syy: 'Hyvä varapari, jos hanskat kastuvat.', kuva: '/images/ads/so-villalapaset-rajattu.webp', w: 300, h: 300,
@@ -40,13 +40,13 @@ const VAATTEET: readonly Vaate[] = [
  * lahteet-d/LUE.md): kaikki antavat haalarin, kelkkaretkille kypärän, ja kaikilla oma kerrasto puetaan alle. Villasukissa ja
  * käsineissä on eroja. Ohjelma on Suomen kaupan, joten mainos näkyy vain suomeksi ja talviretkien yhteydessä (pages/Home.tsx).
  */
-export default function VarusteMainos({ sid, onCtaClick }: { sid: string; onCtaClick?: (kumppani: string, sid: string, href: string) => void }) {
+export default function VarusteMainos({ sid, onCtaClick, tiivis = false }: { sid: string; /** Kapeassa palstassa vaatteet ovat riveinä myös tietokoneella. */ tiivis?: boolean; onCtaClick?: (kumppani: string, sid: string, href: string) => void }) {
   const tuore = hintaTuore(LUETTU);
   const kaikki = `${sid}_all`;
   const kaikkiHref = linkki(kaikki, KERRASTOT);
   const klikki = (s: string, href: string) => () => onCtaClick?.('scandinavianoutdoor', s, href);
   return (
-    <aside className="vm" aria-labelledby="vm-otsikko">
+    <aside className={tiivis ? 'vm vm--tiivis' : 'vm'} aria-labelledby="vm-otsikko">
       <h2 id="vm-otsikko">Mitä haalarin alle puetaan?</h2>
       <p className="vm-vastaus">Haalarin saat retkeltä lainaksi, yleensä myös kengät. Nämä kolme tuot itse, jotta reessä istuessa ei tule kylmä. Kovalla pakkasella lisää väliin fleece tai villapaita.</p>
       <ol>
@@ -54,7 +54,7 @@ export default function VarusteMainos({ sid, onCtaClick }: { sid: string; onCtaC
           <li key={v.nimi}>
             <img src={v.kuva} alt="" width={v.w} height={v.h} loading="lazy" decoding="async" />
             <div>
-              <h3>{v.nimi}</h3>
+              <h3><span>{v.nimi}</span></h3>
               <p>{v.syy}</p>
               <p className="vm-linkit">
                 {v.linkit.map((l) => {
@@ -70,7 +70,7 @@ export default function VarusteMainos({ sid, onCtaClick }: { sid: string; onCtaC
       {tuore && <p className="vm-summa">Merinosetti ja sukat maksavat yhteensä <b>{euroa(VAATTEET[0].linkit[0].hinta + VAATTEET[1].linkit[0].hinta)}</b></p>}
       <a className="lvy-nappi vm-nappi" href={kaikkiHref} target="_blank" rel={REL} onClick={klikki(kaikki, kaikkiHref)}>Katso talven kerrastot</a>
       <Yhteistyossa kumppanit={['scandinavianoutdoor']} />
-      <p className="vm-pieni">{tuore ? `Hinnat on luettu kaupan sivuilta ${lukupaiva(LUETTU, 'fi')}. ` : ''}Toimitus kestää Suomessa 2⁠–⁠4 arkipäivää ja Pohjois-Suomeen noin viisi.</p>
+      <p className="vm-pieni">{tuore ? `Hinnat on luettu kaupan sivuilta ${lukupaiva(LUETTU, 'fi')}. ` : ''}{'Toimitus kestää Suomessa 2\u2060–\u20604\u00A0arkipäivää ja Pohjois-Suomeen noin viisi.'}</p>
     </aside>
   );
 }

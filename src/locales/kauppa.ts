@@ -15,7 +15,9 @@ export interface KauppaCopy {
   retkia: { yksi: string; monta: string };
   jarjestys: string; jarj: Record<Jarjestys, string>;
   kesto: string; kestot: Record<KestoValinta | 'all', string>;
-  tyhjenna: string; poista: string; valitut: string; lajit: string;
+  /** Tuloksen otsikko: laji sanana, kuukausi lauseessa ({kk}) sekä kesto ja hinta rajana ({x}). */
+  lajinRetkia: Record<KauppaLaji, { yksi: string; monta: string }>; kuussa: string; kestoRajana: string; hintaRajana: string;
+  tyhjenna: string; lajit: string;
   /** Kun tarkkoja osumia ei ole. */
   lahin: string; luovuttu: Record<Luovuttu, string>; ja: string;
   hintarajasta: string;
@@ -23,6 +25,8 @@ export interface KauppaCopy {
   varaa: string; katsoHinta: string; varaaNimi: string; kumppanilinkki: string;
   omatOtsikko: string; omatJohdanto: string; muutOtsikko: string;
   lisaa: string; kaikki: string;
+  /** Napit muilta sivuilta kauppaan. Teksti sanoo, mitä avautuu. */
+  katsoRetket: string; muitaAktiviteetteja: string; joistaValita: string;
   alaviite: string;
   laji: Record<KauppaLaji, string>;
   paikka: Record<KauppaPaikka, string>;
@@ -31,6 +35,8 @@ export interface KauppaCopy {
   lista: { title: string; description: string; h1: string; lead: string };
   oppaat: { otsikko: string; johdanto: string };
   tanaan: TanaanTekstit;
+  /** Mitä tänään -osion otsikko, kun vapaat lähdöt ovat huomenna tai myöhemmin, ja lause paikasta, josta lähtöjä ei lueta. */
+  mitaHuomenna: string; seuraavatVapaat: string; eiLahtoja: string;
   /** Tuisku eläinten sivulla: kehote omaan listaan. */
   tuisku: { teksti: string; nappi: string; huom: string };
 }
@@ -42,7 +48,14 @@ const fi: KauppaCopy = {
   retkia: { yksi: '{n} retki', monta: '{n} retkeä' },
   jarjestys: 'Järjestys', jarj: { best: 'Suositellut', popular: 'Suosituimmat', price: 'Halvin ensin', time: 'Lyhin ensin' },
   kesto: 'Kesto', kestot: { all: 'Kaikki kestot', short: 'Enintään 2 h', half: '2–5 h', day: 'Yli 5 h' },
-  tyhjenna: 'Tyhjennä valinnat', poista: 'Poista valinta {nimi}', valitut: 'Valinnat', lajit: 'Valitse retken laji',
+  lajinRetkia: {
+    husky: { yksi: '{n} huskyretki', monta: '{n} huskyretkeä' }, reindeer: { yksi: '{n} pororetki', monta: '{n} pororetkeä' }, snowmobile: { yksi: '{n} kelkkaretki', monta: '{n} kelkkaretkeä' },
+    aurora: { yksi: '{n} revontuliretki', monta: '{n} revontuliretkeä' }, snowshoe: { yksi: '{n} lumikenkäretki', monta: '{n} lumikenkäretkeä' }, skiing: { yksi: '{n} hiihtoretki', monta: '{n} hiihtoretkeä' },
+    fishing: { yksi: '{n} kalastusretki', monta: '{n} kalastusretkeä' }, sauna: { yksi: '{n} saunaretki', monta: '{n} saunaretkeä' }, food: { yksi: '{n} ruokaretki', monta: '{n} ruokaretkeä' },
+    culture: { yksi: '{n} kulttuuriretki', monta: '{n} kulttuuriretkeä' }, ice: { yksi: '{n} retki jäälle tai lumelle', monta: '{n} retkeä jäälle ja lumelle' }, nature: { yksi: '{n} luontoretki', monta: '{n} luontoretkeä' },
+  },
+  kuussa: '{kk}ssa', kestoRajana: 'kesto {x}', hintaRajana: 'hinta enintään {x}\u00A0€',
+  tyhjenna: 'Tyhjennä valinnat', lajit: 'Valitse retken laji',
   lahin: 'Näillä valinnoilla ei löytynyt retkeä. Tässä ovat lähimmät, kun {x} jätetään pois.',
   luovuttu: { max: 'hintaraja', time: 'kesto', month: 'kuukausi', place: 'paikka', kind: 'laji' }, ja: 'ja',
   hintarajasta: 'Mukana ovat vain retket, joiden hinnan olemme lukeneet.',
@@ -50,6 +63,7 @@ const fi: KauppaCopy = {
   varaa: 'Varaa', katsoHinta: 'Katso hinta ja\u00A0varaa', varaaNimi: 'Varaa GetYourGuidessa, {nimi}', kumppanilinkki: 'Mainoslinkki',
   omatOtsikko: 'Suoraan paikallisilta yrityksiltä', omatJohdanto: 'Varaat retken järjestävältä yritykseltä. LaplandVibes on tarkistanut jokaisen retken.', muutOtsikko: 'Kumppanien retket',
   lisaa: 'Näytä lisää retkiä', kaikki: 'Näytä kaikki {n} retkeä',
+  katsoRetket: 'Katso retket {missa}', muitaAktiviteetteja: 'Selaa muita aktiviteetteja', joistaValita: '{x}, joista valita',
   alaviite: 'Hinnat on katsottu GetYourGuidesta {pvm}, eikä niissä ole mukana tarjouksia. Varaat retken siellä ja näet lopullisen hinnan ja vapaat ajat ennen maksua. Kuva näyttää retken lajin, ei aina samaa retkeä.',
   laji: {
     husky: 'Husky', reindeer: 'Porot', snowmobile: 'Moottorikelkka', aurora: 'Revontulet', snowshoe: 'Lumikengät', skiing: 'Hiihto', fishing: 'Kalastus',
@@ -81,6 +95,8 @@ const fi: KauppaCopy = {
   },
   oppaat: { otsikko: 'Oppaat lajeittain', johdanto: 'Lue ennen varausta, mitä retkellä tapahtuu ja milloin sinne kannattaa lähteä.' },
   tanaan: TANAAN_FI,
+  mitaHuomenna: 'Mitä huomenna?', seuraavatVapaat: 'Seuraavat vapaat retket',
+  eiLahtoja: 'Emme näe vapaita lähtöjä {missa}. Lähin paikka, josta näemme ne, on {lahin}.',
   tuisku: { teksti: 'Vertaa huskyretkien hintoja ja varaa heti.', nappi: 'Katso huskyretket', huom: 'Tuisku on LaplandVibesin tekoälyhahmo.' },
 };
 

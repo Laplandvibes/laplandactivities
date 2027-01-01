@@ -1,0 +1,31 @@
+/* Apu valintaan kategoriasivulla (components/LajiOpas.tsx). Nimet alkavat lo-. */
+.lo { font-family: var(--font-body); color: #0F172A; }
+.lo h3 { font-family: var(--font-body); font-size: 21px; font-weight: 740; line-height: 1.18; letter-spacing: -.024em; color: #0F172A; }
+.lo-kortit { display: grid; gap: 16px; margin: 0; padding: 0; list-style: none; }
+.lo-kortit > li { display: flex; flex-direction: column; overflow: hidden; border: 1.5px solid #9DB4D2; border-radius: 22px; background: #fff; box-shadow: 0 2px 4px rgb(0 47 108 / .07), 0 24px 40px -26px rgb(0 47 108 / .55); }
+.lo-kortit img { display: block; width: 100%; height: 176px; object-fit: cover; background: #DCE4EE; }
+.lo-kortit > li > div { display: flex; flex: 1; flex-direction: column; padding: 15px 16px 17px; }
+.lo-kortit p { margin-top: 4px; font-size: 16px; line-height: 1.42; color: #1E293B; text-wrap: pretty; }
+.lo-kortit dl { margin: 12px 0 16px; border-top: 1px solid #C9D7E6; }
+.lo-kortit dl > div { display: grid; grid-template-columns: 98px minmax(0, 1fr); gap: 10px; padding: 7px 0; border-bottom: 1px solid #C9D7E6; font-size: 15.5px; line-height: 1.35; }
+.lo-kortit dt { color: #475569; }
+.lo-kortit dd { margin: 0; font-weight: 640; text-wrap: pretty; }
+.lo-kortit .lvy-nappi { width: 100%; margin-top: auto; }
+.lo-kortit small { margin-top: 7px; font-size: 14px; text-align: center; color: #475569; }
+.lo-lahde { margin-top: 15px; font-size: 15px; line-height: 1.5; color: #334155; text-wrap: pretty; }
+.lo-varusteet { display: grid; gap: 16px; }
+.lo-lista { display: flex; flex-direction: column; overflow: hidden; border: 1.5px solid #9DB4D2; border-radius: 22px; background: #fff; box-shadow: 0 2px 4px rgb(0 47 108 / .07), 0 24px 40px -26px rgb(0 47 108 / .55); }
+.lo-lista > img { display: block; width: 100%; height: 210px; object-fit: cover; object-position: 62% 30%; }
+.lo-lista > div { display: grid; gap: 20px; padding: 18px 16px 20px; }
+.lo-lista ul { display: grid; gap: 7px; margin: 10px 0 0; padding: 0; list-style: none; font-size: 16.5px; line-height: 1.38; }
+.lo-lista li { position: relative; padding-left: 27px; text-wrap: pretty; }
+.lo-saat li::before { content: ""; position: absolute; left: 4px; top: .36em; width: 12px; height: 6.5px; border: solid #0B7A51; border-width: 0 0 2.5px 2.5px; transform: rotate(-45deg); }
+.lo-otat li::before { content: ""; position: absolute; left: 5px; top: .52em; width: 9px; height: 9px; border-radius: 50%; background: #DB2777; }
+@media (min-width: 640px) { .lo-kortit { grid-template-columns: repeat(2, minmax(0, 1fr)); } .lo-lista > div { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 24px; } .lo-lista > img { height: 280px; } }
+@media (min-width: 1024px) {
+  .lo-kortit { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .lo-kortit img { height: 210px; }
+  .lo-varusteet { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .lo-lista > img { flex: 1 1 260px; min-height: 260px; height: 0; }
+}
+@media (min-width: 1680px) { .lo h3 { font-size: 25px; } .lo-kortit img { height: 270px; } .lo-kortit > li > div { padding: 20px 22px 22px; } .lo-kortit p { font-size: 17.5px; } .lo-kortit dl > div { grid-template-columns: 120px minmax(0, 1fr); font-size: 17px; } .lo-lista ul { font-size: 18px; } }

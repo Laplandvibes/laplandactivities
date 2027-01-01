@@ -21,7 +21,11 @@ test('every choice points at cards of its own category and at a photo that exist
 
 test('most cards of a category are behind a choice, the rest only behind "All"', () => {
   const outside = [...cards].filter(([id, slug]) => !CATEGORY_CHOICES[slug]?.some((c) => c.ids.includes(id))).map(([id]) => id);
-  assert.deepEqual(outside.sort(), ['ruk-river-rafting', 'tor-haparanda-shopping']);
+  assert.deepEqual(outside.sort(), ['tor-haparanda-shopping']);
+  // Hero 1.1.2027: rivien luvut ja otsikon luku täsmäävät, joten seikkailun kortti on tasan yhdessä rivissä.
+  const seikkailu = CATEGORY_CHOICES.adventure.flatMap((c) => c.ids);
+  assert.equal(new Set(seikkailu).size, seikkailu.length);
+  assert.equal(seikkailu.length, [...cards.values()].filter((s) => s === 'adventure').length);
 });
 
 test('twelve languages have the same choices, without a colon or a dash', () => {

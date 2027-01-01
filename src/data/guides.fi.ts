@@ -92,12 +92,30 @@ const guides: Guides = {
 
   categories: {
     adventure: {
-      coversTitle: 'Mitä arktinen seikkailu tässä tarkoittaa',
-      covers: "Voit ajaa moottorikelkalla parista tunnista koko päivään. Voit ajaa jääkartingia järven jäällä, kiivetä jäätyneellä putouksella Korouomassa tai nukkua lumihotellissa. Kemistä pääset jäänmurtajan kyytiin. Kesällä voit laskea koskea Kitkajoella.",
-      whenToGo: 'Useimmat retket ovat marraskuusta maaliskuuhun, kun lunta ja jäätä on tarpeeksi. Koskea lasketaan keväästä syksyyn. Lumihotellit ovat auki vain talvella.',
-      chooseTitle: 'Seikkailuretken valinta',
-      choosing: 'Valitse ensin pituus. Lyhyt retki sopii, jos et ole ajanut kelkkaa ennen. Pitkällä retkellä pääset kauemmas. Kelkan kuljettaja tarvitsee ajokortin. Lapset istuvat usein oppaan reessä. Jääkiipeilyssä opas on mukana ja varusteet kuuluvat hintaan, mutta tarvitset hyvän kunnon.',
-      bring: "Saat haalarin, saappaat, hanskat ja kypärän. Pue alle villainen tai tekninen aluskerrasto ja lämmin paita. Ota ohut pipo, joka mahtuu kypärän alle. Muista ajokortti, jos ajat itse. Pidä puhelin sisätaskussa, sillä akku loppuu kylmässä nopeasti.",
+      coversTitle: 'Mikä seikkailu sopii sinulle?',
+      covers: 'Vertaa kestoa, hintaa ja vaatimuksia, ja valitse omasi.',
+      kortit: {
+        kelkka: { nimi: 'Moottorikelkkasafari', lause: 'Ajat itse oppaan perässä metsään tai tunturiin.', lapset: '4–12-vuotiaat istuvat oppaan reessä', vaaditaan: 'Ajaja on täyttänyt 18 ja hänellä on B-ajokortti', nappi: 'Katso {n} kelkkaretkeä' },
+        karting: { nimi: 'Jääkarting', lause: 'Kilpailet nastarenkailla jäisellä radalla.', lapset: 'Yli 145-senttiset Levillä, yli 150-senttiset Rovaniemellä', vaaditaan: 'Ajokorttia ei tarvita', nappi: 'Katso {n} jääkartingretkeä' },
+        pilkki: { nimi: 'Pilkkiminen', lause: 'Opas kairaa avannon ja keittää kahvit nuotiolla.', lapset: 'Rovaniemellä vähintään 4-vuotiaat', vaaditaan: 'Kalastuslupaa ei tarvita', nappi: 'Katso {n} pilkkiretkeä' },
+        murtaja: { nimi: 'Jäänmurtaja', lause: 'Laiva rikkoo meren jäätä, ja pääset kellumaan avantoon.', lapset: 'Kellumaan pääsevät vähintään 140-senttiset', vaaditaan: 'Laivalla pitää päästä liikkumaan itse', nappi: 'Katso {n} jäänmurtajaretkeä' },
+        putous: { nimi: 'Korouoman jääputoukset', lause: 'Kävelet rotkoon, jonka seinillä putoukset ovat jäässä.', lapset: 'Vähintään 8-vuotiaat', vaaditaan: 'Kävelyä noin 5 kilometriä', nappi: 'Katso Posion talviretket' },
+        lumihotelli: { nimi: 'Yö lumihotellissa', lause: 'Nukut makuupussissa huoneessa, joka on tehty lumesta.', lapset: 'Ei suositella alle 5-vuotiaille', vaaditaan: 'Huoneessa on 0–5 astetta pakkasta', nappi: 'Katso vapaat yöt' },
+      },
+      whenToGo: 'Useimmat retket ovat marraskuusta huhtikuuhun, kun lunta ja jäätä on tarpeeksi. Koskea lasketaan kesällä Kitkajoella.',
+      chooseTitle: 'Mitä kelkan kyytiin puetaan?',
+      choosing: 'Haalari tulee retkeltä, lämpö sen alta.',
+      saatOtsikko: 'Saat järjestäjältä',
+      saat: ['Lämpöhaalari', 'Talvikengät', 'Kypärä kelkkaretkelle', 'Usein käsineet ja villasukat'],
+      otatOtsikko: 'Ota itse mukaan',
+      otat: ['Merinokerrasto', 'Fleece tai villapaita', 'Ohut pipo, joka mahtuu kypärän alle', 'Ajokortti, jos ajat kelkkaa', 'Puhelin sisätaskuun, sillä akku tyhjenee pakkasessa'],
+      bring: 'Saat haalarin järjestäjältä. Pue alle merinokerrasto ja lämmin paita, ja ota ajokortti, jos ajat itse.',
+      kysymykset: {
+        hinta: { q: 'Mitä moottorikelkkasafari maksaa Lapissa?', a: 'Halvin moottorikelkkasafari Lapissa maksaa {hinta} aikuiselta. Hintaan vaikuttavat retken pituus ja se, ajatko kelkkaa yksin vai kaksin.' },
+        kortti: { q: 'Tarvitseeko moottorikelkkaan ajokortin?', a: 'Tarvitsee. Ajajan pitää olla 18 vuotta täyttänyt, ja hänellä pitää olla voimassa oleva ajokortti. Henkilöauton B-kortti riittää.' },
+        lapset: { q: 'Pääsevätkö lapset moottorikelkkasafarille?', a: 'Pääsevät. 4–12-vuotiaat istuvat yleensä reessä oppaan kelkan perässä. Kelkan kyytiin pääsee, kun pituutta on vähintään 140 cm. Alle 4-vuotiaita ei oteta mukaan. Yrityksillä on eroja, joten tarkista ikäraja ennen varausta.' },
+        milloin: { q: 'Milloin Lapissa pääsee moottorikelkkailemaan?', a: 'Moottorikelkkailu Lapissa alkaa yleensä marraskuussa ja jatkuu huhtikuulle. Rovaniemellä kausi on joulukuusta maaliskuuhun.' },
+      },
     },
     animals: {
       coversTitle: 'Arktisten eläinten kohtaaminen',

@@ -207,11 +207,11 @@ export default function Navigation() {
 
           <SelaaRetkia
             sid="nav_browse"
+            lyhyt={c.bookCtaShort}
             destination="lappi-suomi-l2652"
             className="whitespace-nowrap rounded-full border-[1.5px] border-[#002F6C] bg-white px-4 py-2 text-sm font-bold text-[#002F6C] transition-colors hover:bg-[#E4EDF8] xl:px-5"
           >
-            <span className="xl:hidden">{c.bookCtaShort}</span>
-            <span className="hidden xl:inline">{c.bookCta}</span>
+            {c.bookCta}
           </SelaaRetkia>
         </nav>
 

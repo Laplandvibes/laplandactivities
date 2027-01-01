@@ -116,7 +116,8 @@ export default function BookingCTA({ destinationSlug = 'lapland', hotelsQuery = 
               {mokit === null ? valikoima.mokit.map((id) => <li key={id} className="mj-tyhja" aria-hidden="true" />) : mokit.map((m) => (
                 <li key={m.id}>
                   <AffiliateCTA partner="lomarengas" sid={`bookcta_cabin_${m.id}_${tag}`} destination={mokinSivu(m.slug, lang)}>
-                    <img src={m.img} alt={nimeksi(m.name)} width={600} height={400} loading="lazy" decoding="async" />
+                    {/* Lomarenkaan leima on syötteen kuvan alareunassa, ja logo on jo otsikkorivillä: kuvasta näkyy yläosa (Hero 1.1.2027). */}
+                    <span className="mj-rajaus"><img src={m.img} alt={nimeksi(m.name)} width={600} height={400} loading="lazy" decoding="async" /></span>
                     <span>
                       <b translate="no">{nimeksi(m.name)}, {m.place}</b>
                       {m.p && m.sqm ? <span>{sidoLuvut(t.mokki.replace('{n}', String(m.p + (m.pe ?? 0))).replace('{m}', String(m.sqm)))}</span> : null}

@@ -78,6 +78,11 @@ export default function ActivityCard({ activity: rawActivity, image, levea, lyhy
   // Oma sid kummallekin GYG-nappityypille, jotta tuote- ja selausklikit erottuvat D1:ssä.
   const gygSid = `card_${gyg.kind === 'product' ? 'book' : 'browse'}_${rawActivity.id}`.slice(0, 50).replace(/-/g, '_');
 
+  const kauppa = kauppaCopy(lang);
+  const kaupanPaikka = KAUPPA_PAIKAT.find((p) => p === rawActivity.destinationSlug);
+  /** Kaupan kielellä napin takana ovat saman lajin retket tältä paikkakunnalta. Muilla kielillä SelaaRetkia kirjoittaa tekstin itse. */
+  const paikanRetket = kauppa ? kauppa.katsoRetket.replace('{missa}', kauppa.sijat[kaupanPaikka ?? 'lappi'].missa) : c.browseTours;
+
   const nappi = partnerPath ? (
     // Nappi vie OMALLE kumppanisivulle, ei varaukseen eikä hakuun: "Etsi ja varaa"
     // lupasi muuta kuin klikkaus tekee (Vesa 17.10.2026). PARTNER_PAGEssa on yksi
@@ -101,9 +106,9 @@ export default function ActivityCard({ activity: rawActivity, image, levea, lyhy
     // Ei omaa tuotetta: saman lajin ja paikkakunnan retket.
     <SelaaRetkia
       sid={gygSid} destination={gyg.path} className="rk-nappi"
-      valinnat={{ ...KATEGORIAN_RETKET[rawActivity.categorySlug], place: KAUPPA_PAIKAT.find((p) => p === rawActivity.destinationSlug) ?? null }}
+      valinnat={{ ...KATEGORIAN_RETKET[rawActivity.categorySlug], place: kaupanPaikka ?? null }}
     >
-      {c.browseTours} {kauppaCopy(lang) ? <ArrowRight aria-hidden="true" /> : <ExternalLink aria-hidden="true" />}
+      {paikanRetket} <ArrowRight aria-hidden="true" />
     </SelaaRetkia>
   ) : bookable ? (
     <AffiliateCTA

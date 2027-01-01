@@ -23,6 +23,7 @@ import { useLang, useLocalePath } from '../i18n/useLang';
 import { destinationTitle } from '../lib/pageTitles';
 import { destinationMetaDescription } from '../lib/pageMeta';
 import { COPY } from '../locales/copy';
+import { kauppaCopy } from '../locales/kauppa';
 import { localizeDestination, localizeCategory } from '../locales/data';
 import { destinationGuide } from '../data/guideI18n';
 import { SEASON_WORD, SEASON_SECTIONS, currentSeason, inSeason as isInSeason, counterpartSeason } from '../i18n/seasonWords';
@@ -35,6 +36,8 @@ export default function DestinationPage() {
   const lang = useLang();
   const to = useLocalePath();
   const c = COPY[lang].destinationPage;
+  const kauppa = kauppaCopy(lang);
+  const kaupanPaikka = KAUPPA_PAIKAT.find((p) => p === slug);
   const sec = SEASON_SECTIONS[lang];
   const words = SEASON_WORD[lang];
   const rawDestination = getDestinationBySlug(slug || '');
@@ -157,10 +160,10 @@ export default function DestinationPage() {
           <SelaaRetkia
             sid={`hero_${slug}_browse`}
             destination={gygSlug}
-            valinnat={{ place: KAUPPA_PAIKAT.find((p) => p === slug) ?? null }}
+            valinnat={{ place: kaupanPaikka ?? null }}
             className="inline-flex items-center justify-center gap-2 bg-[#DB2777] hover:bg-[#BE185D] text-white px-6 py-3 rounded-full text-sm font-semibold transition-all shadow-lg shadow-vibe-pink/30"
           >
-            {c.bookActivitiesIn.replace('{dest}', destination.name)}
+            {kauppa ? kauppa.katsoRetket.replace('{missa}', kauppa.sijat[kaupanPaikka ?? 'lappi'].missa) : c.bookActivitiesIn.replace('{dest}', destination.name)}
           </SelaaRetkia>
           <AffiliateCTA
             partner="hotels"

@@ -1,10 +1,9 @@
 import type { ReactNode } from 'react';
-import { ArrowRight, ChevronDown } from 'lucide-react';
-import { Link } from 'react-router-dom';
+import { ArrowDown, ChevronDown } from 'lucide-react';
 import { KAUPPA_LAJIT, KAUPPA_PAIKAT, type KauppaLaji, type KauppaPaikka } from '../../data/kauppa';
-import { useHtmlLang, useLocalePath } from '../../i18n/useLang';
+import { useHtmlLang } from '../../i18n/useLang';
 import { trackEvent } from '../../lib/analytics';
-import { HINTARAJAT } from '../../lib/kauppa';
+import { HINTARAJAT, KESTOT, type KestoValinta } from '../../lib/kauppa';
 import type { Kauppa } from '../../lib/useKauppa';
 import type { KauppaCopy } from '../../locales/kauppa';
 import { maaraTeksti } from './apu';
@@ -21,12 +20,11 @@ function Kentta({ id, nimi, arvo, vaihda, children }: { id: string; nimi: string
 }
 
 /**
- * Retkikaupan haku. Valinta vaihtaa kortit heti samalla sivulla, ja napissa lukee, montako retkeä valinnoilla löytyy.
- * Etusivulla nappi avaa koko listan samoilla valinnoilla, listasivulla se vie tuloksiin.
+ * Retkikaupan haku: kaikki valinnat ovat täällä, eikä niitä toisteta listan yläpuolella (Vesa 1.1.2027: "menee vähän sekavaksi,
+ * 43 retkeä, kaikki kestot, alla on paikkakunta"). Valinta vaihtaa kortit heti, ja nappi vie alas listaan.
  */
 export default function KauppaHaku({ kauppa, t, sivu }: { kauppa: Kauppa; t: KauppaCopy; sivu: 'etusivu' | 'lista' }) {
   const locale = useHtmlLang();
-  const to = useLocalePath();
   const { valinnat: v, aseta, osumat, lahin, maara } = kauppa;
   const nyt = new Date().getMonth();
   const kuuNimi = new Intl.DateTimeFormat(locale, { month: 'long' });
@@ -52,15 +50,15 @@ export default function KauppaHaku({ kauppa, t, sivu }: { kauppa: Kauppa; t: Kau
         <option value="">{t.milloinVain}</option>
         {kuut.map(({ m, nimi }) => <option key={m} value={m}>{nimi}</option>)}
       </Kentta>
+      <Kentta id="kp-kesto" nimi={t.kesto} arvo={v.time ?? ''} vaihda={(x) => aseta({ time: (x || null) as KestoValinta | null })}>
+        <option value="">{t.kestot.all}</option>
+        {KESTOT.map((k) => <option key={k} value={k}>{t.kestot[k]}{maarat(maara({ time: k }), v.time === k)}</option>)}
+      </Kentta>
       <Kentta id="kp-hinta" nimi={t.hinta} arvo={v.max ? String(v.max) : ''} vaihda={(x) => aseta({ max: x ? Number(x) : null })}>
         <option value="">{t.eiRajaa}</option>
         {HINTARAJAT.map((h) => <option key={h} value={h}>{h} €</option>)}
       </Kentta>
-      {sivu === 'etusivu' ? (
-        <Link to={`${to('/tours')}/${kauppa.kysely}`} className="lvy-nappi kp-hae" onClick={mittaa}>{teksti} <ArrowRight aria-hidden="true" /></Link>
-      ) : (
-        <button type="button" className="lvy-nappi kp-hae" onClick={() => { mittaa(); document.getElementById('kp-tulokset')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }}>{teksti} <ArrowRight aria-hidden="true" /></button>
-      )}
+      <button type="button" className="lvy-nappi kp-hae" onClick={() => { mittaa(); document.getElementById('kp-tulokset')?.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' }); }}>{teksti} <ArrowDown aria-hidden="true" /></button>
     </div>
   );
 }

@@ -23,3 +23,9 @@ export const MAINOS: Record<Lang, string> = { en: 'Ad', fi: 'Mainos', sv: 'Annon
 
 /** Majoitushaun kumppani lukijan kielellä: Worker vie suomen, ruotsin, saksan ja englannin Semboon, muut kielet Trip.comiin. */
 export const majoitusKumppanit = (lang: Lang): KumppaniId[] => (lang === 'en' ? ['sembo', 'trip'] : ['fi', 'sv', 'de'].includes(lang) ? ['sembo'] : ['trip']);
+
+/** Napin teksti, kun napista avautuu kumppanin retkilista eikä oma kauppa (Hero 1.1.2027: teksti kertoo, mitä napin takaa avautuu). */
+export const RETKET_KUMPPANILLA: Record<Lang, string> = {
+  en: 'See tours on GetYourGuide', fi: 'Katso retket GetYourGuidessa', sv: 'Se turer på GetYourGuide', de: 'Touren auf GetYourGuide ansehen', nl: 'Bekijk tours op GetYourGuide', fr: 'Voir les excursions sur GetYourGuide',
+  it: 'Veda le escursioni su GetYourGuide', es: 'Ver excursiones en GetYourGuide', 'pt-BR': 'Ver passeios no GetYourGuide', ja: 'GetYourGuideでツアーを見る', ko: 'GetYourGuide에서 투어 보기', 'zh-CN': '在 GetYourGuide 查看行程',
+};

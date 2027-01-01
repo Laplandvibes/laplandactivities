@@ -32,7 +32,8 @@
 .kp-kentta label { position: absolute; left: 12px; top: 5px; font-size: 14px; font-weight: 600; line-height: 1.2; color: #334155; pointer-events: none; }
 .kp-kentta select { width: 100%; height: 100%; padding: 21px 37px 4px 12px; border: 0; border-radius: 12px; background: transparent; appearance: none; font: 700 16px/1.25 var(--font-body); letter-spacing: -.025em; color: #0F172A; text-overflow: ellipsis; cursor: pointer; }
 .kp-kentta svg, .kp-jarjestys svg { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); width: 28px; height: 28px; padding: 6px; border-radius: 9px; background: #DCE9F7; color: #002F6C; stroke-width: 2.4; pointer-events: none; }
-.kp-hae.kp-hae { grid-column: 1 / -1; min-height: 50px; padding: 8px 18px; border-radius: 13px; font-size: 17px; white-space: nowrap; }
+.kp-hae.kp-hae { min-height: 54px; padding: 6px 8px; border-radius: 13px; font-size: 16.5px; letter-spacing: -.02em; white-space: nowrap; }
+@media (max-width: 419.98px) { .kp-hae.kp-hae { gap: 5px; } .kp-hae.kp-hae svg { width: 15px; height: 15px; } }
 
 .kp--lista .kp-haku { margin-top: 14px; }
 
@@ -57,21 +58,16 @@
 
 /* ── Tulosrivi ── */
 .kp-tulokset { scroll-margin-top: 84px; }
-.kp-palkki { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 8px 14px; margin-top: 11px; }
-.kp-palkki > :is(h2, .kp-jarjestys) { grid-row: 1; }
-.kp-palkki h2 { font-family: var(--font-body); font-size: 24px; font-weight: 780; line-height: 1.1; letter-spacing: -.03em; color: #0F172A; }
+.kp-palkki { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 8px 14px; margin-top: 15px; }
+.kp-palkki > div:first-child { grid-column: 1 / -1; }
+.kp-palkki > .kp-jarjestys { grid-column: 2; }
+.kp-palkki h2 { font-family: var(--font-body); font-size: 24px; font-weight: 780; line-height: 1.12; letter-spacing: -.03em; color: #0F172A; text-wrap: balance; }
+.kp-palkki p { margin-top: 3px; font-size: 16px; line-height: 1.4; color: #334155; }
 .kp-jarjestys { position: relative; }
 .kp-jarjestys label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .kp-jarjestys select { height: 44px; padding: 0 46px 0 14px; border: 1.5px solid #9DB4D2; border-radius: 12px; background: #fff; appearance: none; font: 650 15.5px/1.2 var(--font-body); color: #0F172A; cursor: pointer; }
-.kp-kestot { grid-column: 1 / -1; display: flex; gap: 7px; margin-inline: calc(-1 * var(--ev-reuna)); padding: 2px var(--ev-reuna); overflow-x: auto; scrollbar-width: none; }
-.kp-kestot::-webkit-scrollbar { display: none; }
-.kp-kestot button, .kp-merkit button { display: inline-flex; flex: none; align-items: center; gap: 6px; min-height: 42px; padding: 0 14px; border: 1.5px solid #9DB4D2; border-radius: 999px; background: #fff; font: 650 15px/1.2 var(--font-body); white-space: nowrap; color: #0F172A; cursor: pointer; }
-.kp-kestot button:hover, .kp-merkit button:hover { border-color: #002F6C; }
-.kp-kestot button[aria-pressed="true"] { border-color: #002F6C; background: #002F6C; color: #fff; }
-.kp-merkit { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 10px; }
-.kp-merkit button { border-color: #6485AE; background: #DCE9F7; color: #002F6C; }
-.kp-merkit svg { width: 16px; height: 16px; }
-.kp-merkit .kp-tyhjenna { padding-inline: 6px; border-color: transparent; background: transparent; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: #9DB4D2; }
+.kp-tyhjenna { justify-self: start; min-height: 44px; padding: 0; border: 0; background: none; font: 650 16px/1.2 var(--font-body); color: #002F6C; text-decoration: underline; text-decoration-color: #9DB4D2; text-underline-offset: 4px; cursor: pointer; }
+.kp-tyhjenna:hover { text-decoration-color: #002F6C; }
 .kp-lahin { margin-top: 12px; padding: 12px 16px; border: 1.5px solid #9DB4D2; border-left: 5px solid #DB2777; border-radius: 12px; background: #fff; font-size: 16.5px; line-height: 1.45; text-wrap: pretty; }
 .kp-pieni { margin-top: 10px; font-size: 15px; line-height: 1.5; color: #334155; text-wrap: pretty; }
 .kp-alaviite { max-width: 92ch; margin-top: 18px; }
@@ -140,7 +136,7 @@
   .kp-yla { --kp-kuva-k: max(540px, 68vw); --kp-peitto: 60px; }
   .kp-yla h1 { max-width: none; font-size: 46px; }
   .kp-rivi { font-size: 24px; }
-  .kp-haku { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: -60px; padding: 14px; }
+  .kp-haku { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: -60px; padding: 14px; }
   .kp-lajit button { width: 116px; }
 }
 /* Tietokoneella kuva ulottuu reunasta reunaan ja otsikko on vasemmalla taivaalla. Näkyvä osa on 52 % kuvasta: käsi, kaari ja koirat. Matalalla
@@ -152,19 +148,19 @@
   .kp-yla > .ev-sisus { top: 71px; bottom: calc(var(--kp-peitto) + 8px + .15 * var(--kp-kuva-k)); display: grid; align-content: center; }
   .kp-yla h1 { max-width: 10.1em; font-size: clamp(50px, .14 * var(--kp-nakyy), 104px); line-height: 1.01; }
   .kp-rivi { margin-top: 12px; font-size: clamp(23px, .056 * var(--kp-nakyy), 42px); }
-  .kp-haku { grid-template-columns: minmax(0, 1.12fr) repeat(3, minmax(0, 1fr)) auto; gap: 10px; margin-top: -48px; padding: 14px; }
+  .kp-haku { gap: 10px; margin-top: -48px; padding: 14px; }
   .kp-kentta { height: 60px; }
   .kp-kentta label { top: 9px; left: 15px; }
   .kp-kentta select { padding: 24px 50px 6px 15px; font-size: 16.5px; }
-  .kp-hae.kp-hae { grid-column: auto; min-height: 60px; min-width: 218px; padding-inline: 24px; }
+  .kp-hae.kp-hae { min-height: 60px; padding-inline: 20px; font-size: 17px; }
   .kp-lajit { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); margin: 16px 0 0; padding: 0; overflow: visible; }
   .kp-lajit button { width: auto; }
   .kp-lajit span { font-size: 13.5px; letter-spacing: -.02em; }
   .kp-tanaan { gap: 12px; min-height: 48px; margin-top: 12px; padding: 6px 18px; border-radius: 15px; font-size: 17px; }
   .kp-lajit img { height: 62px; }
-  .kp-palkki { display: flex; margin-top: 18px; gap: 20px; }
+  .kp-palkki { display: flex; margin-top: 20px; gap: 22px; }
+  .kp-palkki > div:first-child { flex: 1; }
   .kp-palkki h2 { font-size: 29px; }
-  .kp-kestot { flex: 1; margin: 0; padding: 0; overflow: visible; }
   .kp-listaots { padding-top: 12px; }
   .kp-listaots nav { margin-bottom: 0; }
   .kp-listaots h1 { font-size: 50px; }
@@ -172,6 +168,8 @@
   .kp--lista .kp-haku { margin-top: 16px; }
   .kp-alaviite { margin-top: 22px; }
 }
+/* Viisi kenttää ja nappi yhdellä rivillä, kun leveintä arvoa (Moottorikelkka) ei tarvitse katkaista. */
+@media (min-width: 1240px) { .kp-haku { grid-template-columns: repeat(5, minmax(0, 1fr)) auto; } .kp-hae.kp-hae { min-width: 196px; } }
 /* Kaksi viimeistä lajia mahtuvat riville vasta leveämmällä. Hausta ne löytyvät kaikilla. */
 @media (min-width: 1024px) and (max-width: 1439.98px) { .kp-lajit button:nth-child(n + 11) { display: none; } }
 @media (min-width: 1440px) {
@@ -192,7 +190,7 @@
   .kp-kentta { height: 66px; }
   .kp-kentta label { top: 11px; font-size: 14px; }
   .kp-kentta select { padding-top: 27px; font-size: 18px; }
-  .kp-hae.kp-hae { min-height: 66px; min-width: 250px; font-size: 19px; }
+  .kp-hae.kp-hae { min-height: 66px; min-width: 236px; font-size: 19px; }
   .kp-lajit img { height: 78px; }
   .kp-lajit span { padding: 8px 1px 10px; font-size: 14.5px; letter-spacing: -.025em; }
   .kp-palkki h2 { font-size: 34px; }
@@ -206,3 +204,4 @@
 .kp-oppaat .ev-nuoli { color: #002F6C; }
 @media (min-width: 640px) { .kp-oppaat { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } .kp-oppaat li:last-child:nth-child(odd) { grid-column: 1 / -1; } }
 @media (min-width: 1024px) { .kp-oppaat { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; } .kp-oppaat li:last-child:nth-child(odd) { grid-column: auto; } .kp-oppaat a { grid-template-columns: 132px minmax(0, 1fr) auto; gap: 18px; padding-right: 20px; font-size: 19px; } .kp-oppaat img { width: 132px; height: 88px; } }
+.kp-lahin--tanaan { margin: 0 0 16px; }
