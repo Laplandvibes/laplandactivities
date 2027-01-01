@@ -137,6 +137,10 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
   '/images/activities/northern-lights/aurora-kemijarvi-arc.webp': { kind: 'own', author: 'LaplandVibes', license: '© LaPeso Oy', place: "Kemijärvi", date: '2026-10', title: "20261010_215128.jpg" },
   '/images/activities/northern-lights/aurora-kemijarvi-cabin.webp': { kind: 'own', author: 'LaplandVibes', license: '© LaPeso Oy', place: "Kemijärvi", date: '2026-10', title: "20261010_215139.jpg" },
   '/images/heroes/rovaniemi-santa-village-summer.webp': { kind: 'own', author: 'LaplandVibes', license: '© LaPeso Oy', place: "Joulupukin pajakylä, Rovaniemi", date: '2026-07', title: "20260720_114308.jpg" },
+  // 1.1.2027: hiihtokeskusten korteissa talvi kesän tilalle (Hero). Rajattu 3:2 ja pienennetty.
+  '/images/retket/rinne-pyha.webp': { kind: 'own', author: 'LaplandVibes', license: '© LaPeso Oy', place: "Pyhätunturi, Pelkosenniemi", date: '2026-12', title: "20261229_163458.jpg" },
+  '/images/retket/rinne-yllas.webp': { kind: 'commons', author: "Antti T. Nissinen", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0", pageUrl: "https://www.flickr.com/photos/veisto/414997180", title: "Flickr 414997180", place: "Yllästunturi, Kolari", date: "2007-03-03" },
+  '/images/retket/rinne-ruka.webp': { kind: 'commons', author: "Tatiana Bashinskaya", license: "CC BY 3.0", licenseUrl: "https://creativecommons.org/licenses/by/3.0", pageUrl: "https://commons.wikimedia.org/wiki/File:Kuusamo,_Finland_-_panoramio_(28).jpg", title: "Kuusamo, Finland - panoramio (28).jpg", place: "Ruka, Kuusamo", date: "2016-01-03" },
   '/images/heroes/yllas-slopes-summer.webp': { kind: 'own', author: 'LaplandVibes', license: '© LaPeso Oy', place: "Ylläs, Äkäslompolo", date: '2026-07', title: "20260721_120231.jpg" },
   '/images/heroes/kemijarvi-autumn.webp': { kind: 'own', author: 'LaplandVibes', license: '© LaPeso Oy', place: "Kemijärvi Perävaaralta", date: '2026-10', title: "20261009_162604.jpg" },
   // 17.10.2026: seitsemän tekoälykuvan vaihto. Commons + Pexels, ladattu ja tarkistettu 17.10.2026 (Commons sha1 = API).

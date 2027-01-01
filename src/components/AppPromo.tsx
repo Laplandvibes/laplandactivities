@@ -3,6 +3,7 @@
  * kopio, jota ei muokata täällä (gate:apppromo-kopiot vertaa tavuilleen; muutos kanoniseen ja `node scripts/rollout_apppromo.mjs`).
  * Sivustokohtainen valinta kuuluu tähän tiedostoon. Aihe on kirjattu lv-opsin scripts/sivustot.json:iin (appiAihe).
  */
+import { useRetkilistaOhi } from '../lib/retkilistaOhi';
 import { AppPromoHero as Hero, AppPromoNudge as Nudge } from '../shared/appPromo/AppPromo';
 
 const FOCUS = 'do';
@@ -11,7 +12,9 @@ export function AppPromoHero() {
   return <Hero focus={FOCUS} />;
 }
 
+/** Nurkkakortti peitti puhelimella lajivalinnat ja tietokoneella listan reunan (Hero 1.1.2027), joten se odottaa listan loppua. */
 export function AppPromoNudge() {
+  if (!useRetkilistaOhi()) return null;
   return <Nudge focus={FOCUS} />;
 }
 

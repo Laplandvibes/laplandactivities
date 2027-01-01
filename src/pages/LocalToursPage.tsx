@@ -94,7 +94,7 @@ export default function LocalToursPage() {
           </div>
         </aside>
 
-        <div>
+        <div data-retkilista>
           <div className="vr-listaotsikko">
             <h1>{title}</h1>
             {shown.length > 0 && <p aria-live="polite">{count}</p>}

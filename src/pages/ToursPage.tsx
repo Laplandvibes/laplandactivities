@@ -30,7 +30,7 @@ function Lista({ t }: { t: KauppaCopy }) {
         </header>
         <KauppaHaku kauppa={kauppa} t={t} sivu="lista" />
         <LajiLaatat kauppa={kauppa} t={t} />
-        <KauppaTulokset kauppa={kauppa} t={t} sivu="lista" />
+        <div data-retkilista><KauppaTulokset kauppa={kauppa} t={t} sivu="lista" /></div>
       </div>
     </div>
     <KauppaOppaat otsikko={t.oppaat.otsikko} johdanto={t.oppaat.johdanto} />

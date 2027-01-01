@@ -15,7 +15,7 @@ export const NAHTAVAA: Record<string, readonly { id: string; osoite: string; en?
     { id: 'lev-bike-park', osoite: 'https://www.levi.fi/pyoraily/bike-park/' },
   ],
   yllas: [
-    { id: 'yll-ski-resort', osoite: 'https://yllas.fi/', kuva: '/images/heroes/yllas-slopes-summer.webp' },
+    { id: 'yll-ski-resort', osoite: 'https://yllas.fi/', kuva: '/images/retket/rinne-yllas.webp' },
     { id: 'yll-pallas-hike', osoite: 'https://www.luontoon.fi/fi/kohteet/pallas-yllastunturin-kansallispuisto' },
   ],
   saariselka: [
@@ -27,7 +27,7 @@ export const NAHTAVAA: Record<string, readonly { id: string; osoite: string; en?
     { id: 'ina-pielpajärvi', osoite: 'https://www.luontoon.fi/fi/reitit/pielpajarvi-eramaakirkko-polku-inari-pielpajarvi-inari-10637', kuva: '/images/retket/pielpajarven-kirkko.webp' },
   ],
   ruka: [
-    { id: 'ruk-ski-resort', osoite: 'https://www.ruka.fi/fi', kuva: '/images/heroes/ruka-fell.webp' },
+    { id: 'ruk-ski-resort', osoite: 'https://www.ruka.fi/fi', kuva: '/images/retket/rinne-ruka.webp' },
     { id: 'ruk-karhunkierros', osoite: 'https://www.luontoon.fi/fi/reitit/karhunkierros-kuusamo-10791' },
   ],
   posio: [
@@ -43,7 +43,7 @@ export const NAHTAVAA: Record<string, readonly { id: string; osoite: string; en?
   'pyha-luosto': [
     { id: 'pyh-amethyst-mine', osoite: 'https://www.amethystmine.fi/', kuva: '/images/activities/culture/amethyst-2.webp' },
     { id: 'pyh-national-park', osoite: 'https://www.luontoon.fi/fi/kohteet/pyha-luoston-kansallispuisto' },
-    { id: 'pyh-ski-resort', osoite: 'https://www.pyha.fi/fi', kuva: '/images/heroes/pyha-luosto-fells.webp' },
+    { id: 'pyh-ski-resort', osoite: 'https://www.pyha.fi/fi', kuva: '/images/retket/rinne-pyha.webp' },
   ],
 };
 /** Kohteet, joiden sivu on kaupan mallia (Hero kuittasi Rovaniemen 1.1.2027). Kemijärvellä ei ole myynnissä retkiä, joten sen sivu on ennallaan. */
