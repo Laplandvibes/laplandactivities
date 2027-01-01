@@ -51,7 +51,7 @@ const it: SectionCopy = {
     },
     firstThings: {
       title: 'Due cose da sistemare prima',
-      body1: "Se pesca con esca artificiale e ha tra 18 e 69 anni, deve pagare la tassa nazionale di pesca. Nel 2026 e nel 2027 costa 47 € all’anno, 16 € a settimana o 6 € al giorno. Gli altri non la pagano. Con la tassa può pescare con esca artificiale e una sola canna. Per le rapide, i siti speciali e più canne Le serve anche un permesso.",
+      body1: "Chi pesca con esca artificiale, ha almeno 18 anni ed è nato nel 1959 o dopo deve pagare la tassa nazionale di pesca. Nel 2026 e nel 2027 costa 47 € all’anno, 16 € a settimana o 6 € al giorno. Gli altri non la pagano. Con la tassa può pescare con esca artificiale e una sola canna. Per le rapide, i siti speciali e più canne Le serve anche un permesso.",
       body2: 'La pesca con il galleggiante e la pesca sul ghiaccio si possono praticare senza tassa e senza permesso. Questo non vale per le rapide dei fiumi da salmone né per i luoghi vietati. Le misure minime sono diverse nel sud e nel nord della Lapponia. Controlli il Suo luogo di pesca sulla mappa.',
       feeLink: 'Paga la tassa nazionale di pesca, eräluvat.fi',
       mapLink: 'Vedi le limitazioni sulla mappa, kalastusrajoitus.fi',
@@ -63,7 +63,7 @@ const it: SectionCopy = {
         {
           name: 'Tornio–Muonio–Könkämäeno',
           badge: 'Regole 2027 in arrivo',
-          body: 'Nell’estate 2026 qui si poteva pescare il salmone, mentre sul Teno era vietato. Il fiume segna il confine tra Finlandia e Svezia. Ci sono buoni posti a Pello, Kolari, Muonio ed Enontekiö. Nell’estate 2026 si poteva pescare il salmone dall’8 giugno al 15 agosto.',
+          body: 'Nell’estate 2026 qui si poteva pescare il salmone, mentre sul Teno era vietato. Il fiume segna il confine tra Finlandia e Svezia. Ci sono buoni posti a Pello, Kolari, Muonio ed Enontekiö. Nell’estate 2026 si poteva pescare il salmone dall’8 giugno al 25 agosto, con regole più severe dal 16 agosto.',
           crNote: 'Rilasci tutte le trote. Quando ha preso due salmoni, smetta di pescare il salmone.',
           officialLabel: 'Compra il permesso, eräluvat.fi area 2502',
         },
@@ -111,7 +111,7 @@ const it: SectionCopy = {
     tornioBox: {
       title: 'Salmone del Tornio, prima di lanciare',
       facts: [
-        { value: "8 giu–15 ago", label: "Pesca al salmone nell’estate 2026, inizio alle 19:00" },
+        { value: "8 giu–25 ago", label: "Pesca al salmone nell’estate 2026, inizio alle 19:00" },
         { value: "1", label: "salmone al giorno" },
         { value: "2", label: "salmoni in tutta l’estate" },
         { value: "50 cm", label: "misura minima del salmone" },
@@ -138,7 +138,7 @@ const it: SectionCopy = {
     },
     licenses: {
       title: 'Licenze e permessi',
-      fee: "Nel 2026 e nel 2027 la tassa nazionale di pesca costa 47 € all’anno, 16 € a settimana o 6 € al giorno. La paga chi ha tra 18 e 69 anni e pesca con esca artificiale. Non deve pagarla se ha compiuto 65 anni entro il 31 dicembre 2023. Porti con sé la ricevuta.",
+      fee: "Nel 2026 e nel 2027 la tassa nazionale di pesca costa 47 € all’anno, 16 € a settimana o 6 € al giorno. La paga chi ha almeno 18 anni e pesca con esca artificiale. Chi è nato nel 1958 o prima non la paga. Porti con sé la ricevuta.",
       freeRights: 'La pesca con il galleggiante, la pesca sul ghiaccio e la pesca a jigging dell’aringa sono gratuite per tutti. Nelle rapide e nei luoghi vietati non si possono praticare senza permesso.',
       waterPermits: 'Con la tassa nazionale di pesca può pescare con esca artificiale e una sola canna. Per le rapide, i siti speciali e più canne Le serve un permesso a parte. I permessi per le acque dello Stato sono su eräluvat.fi. Altrove il permesso lo vende l’associazione di pesca locale. Il Teno e il Tornio hanno ciascuno il proprio permesso.',
       sizesTitle: 'Misura minima dei pesci',
@@ -215,11 +215,11 @@ const it: SectionCopy = {
         },
         {
           q: 'Chi paga la tassa nazionale di pesca?',
-          a: "Chi ha tra 18 e 69 anni e pesca con esca artificiale. Nel 2026 e nel 2027 la tassa costa 47 € all’anno, 16 € a settimana o 6 € al giorno. Non deve pagarla se ha compiuto 65 anni entro il 31 dicembre 2023.",
+          a: "Chi ha almeno 18 anni e pesca con esca artificiale. Nel 2026 e nel 2027 la tassa costa 47 € all’anno, 16 € a settimana o 6 € al giorno. Chi è nato nel 1958 o prima non la paga.",
         },
         {
           q: 'Dove posso pescare il salmone in Lapponia?',
-          a: 'Sul Tornio e sul Simojoki. Nell’estate 2026 si poteva pescare sul Tornio dall’8 giugno al 15 agosto. Il Teno era allora chiuso alla pesca al salmone. Controlli le nuove regole prima del viaggio.',
+          a: 'Sul Tornio e sul Simojoki. Nell’estate 2026 si poteva pescare il salmone sul Tornio dall’8 giugno al 25 agosto, con regole più severe dal 16 agosto. Il Teno era allora chiuso alla pesca al salmone. Controlli le nuove regole prima del viaggio.',
         },
         {
           q: 'Perché la misura minima cambia da un posto all’altro?',
