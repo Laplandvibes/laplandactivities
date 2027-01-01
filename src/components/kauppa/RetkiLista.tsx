@@ -49,8 +49,10 @@ export default function RetkiLista({ t, sid, otsikko, johdanto, kortit, laji = n
   const kaudenRetket = jarjesta(muut.filter((k) => kaudella(k.kk, kuu)), jarj, laji, eturivi).map((k) => k.tuote!);
   const muulloin = jarjesta(muut.filter((k) => !kaudella(k.kk, kuu)), jarj, laji, eturivi).map((k) => k.tuote!);
   const auki = kaikki === rajaus;
-  const nakyy = auki ? kaudenRetket : kaudenRetket.slice(0, ENSIN);
-  const puhelin = auki || kaudenRetket.length <= PUHELIMELLA ? undefined : PUHELIMELLA;
+  // Yhden tai kahden retken takia ei ole nappia.
+  const kaikkiNakyy = (raja: number) => kaudenRetket.length <= raja + 2;
+  const nakyy = auki || kaikkiNakyy(ENSIN) ? kaudenRetket : kaudenRetket.slice(0, ENSIN);
+  const puhelin = auki || kaikkiNakyy(PUHELIMELLA) ? undefined : PUHELIMELLA;
   const kesa = kuu >= 5 && kuu <= 10;
   const muulloinOtsikko = kesa ? t.kohde.talvella : t.kohde.kesalla;
   const loput = (nakyvissa: number) => maaraTeksti(kesa ? t.kohde.loputKesalla : t.kohde.loputTalvella, kaudenRetket.length - nakyvissa, locale);
@@ -74,9 +76,9 @@ export default function RetkiLista({ t, sid, otsikko, johdanto, kortit, laji = n
       {kaudenRetket.length > 0 && (omat.length > 0
         ? <MuutRetket retket={nakyy} t={t} sid={sid} kohde={kohde} puhelin={puhelin} />
         : <KauppaRuudukko retket={nakyy} t={t} sid={sid} kohde={kohde} puhelin={puhelin} />)}
-      {!auki && kaudenRetket.length > PUHELIMELLA && (
-        <p className={kaudenRetket.length > ENSIN ? 'kp-lisaa' : 'kp-lisaa sm:hidden'}>
-          <button type="button" className="lvy-nappi lvy-nappi--sini" onClick={() => setKaikki(rajaus)}><span className="sm:hidden">{loput(PUHELIMELLA)}</span>{kaudenRetket.length > ENSIN && <span className="max-sm:hidden">{loput(ENSIN)}</span>} <ChevronDown aria-hidden="true" /></button>
+      {!auki && !kaikkiNakyy(PUHELIMELLA) && (
+        <p className={kaikkiNakyy(ENSIN) ? 'kp-lisaa sm:hidden' : 'kp-lisaa'}>
+          <button type="button" className="lvy-nappi lvy-nappi--sini" onClick={() => setKaikki(rajaus)}><span className="sm:hidden">{loput(PUHELIMELLA)}</span>{!kaikkiNakyy(ENSIN) && <span className="max-sm:hidden">{loput(ENSIN)}</span>} <ChevronDown aria-hidden="true" /></button>
         </p>
       )}
       {muulloin.length > 0 && (omat.length > 0

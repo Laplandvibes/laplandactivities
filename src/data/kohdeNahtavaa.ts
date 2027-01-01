@@ -23,7 +23,7 @@ export const NAHTAVAA: Record<string, readonly { id: string; osoite: string; kuv
     { id: 'saa-uk-national-park', osoite: 'https://www.luontoon.fi/fi/kohteet/urho-kekkosen-kansallispuisto' },
   ],
   inari: [
-    { id: 'ina-siida-museum', osoite: 'https://siida.fi/' },
+    { id: 'ina-siida-museum', osoite: 'https://siida.fi/', kuva: '/images/activities/wellness/smoke-sauna-siida-inari.webp' },
     { id: 'ina-pielpajärvi', osoite: 'https://www.luontoon.fi/fi/reitit/pielpajarvi-eramaakirkko-polku-inari-pielpajarvi-inari-10637' },
   ],
   ruka: [
@@ -41,7 +41,7 @@ export const NAHTAVAA: Record<string, readonly { id: string; osoite: string; kuv
     { id: 'tor-green-zone', osoite: 'https://greenzonegolf.com/' },
   ],
   'pyha-luosto': [
-    { id: 'pyh-amethyst-mine', osoite: 'https://www.amethystmine.fi/' },
+    { id: 'pyh-amethyst-mine', osoite: 'https://www.amethystmine.fi/', kuva: '/images/activities/culture/amethyst-2.webp' },
     { id: 'pyh-national-park', osoite: 'https://www.luontoon.fi/fi/kohteet/pyha-luoston-kansallispuisto' },
     { id: 'pyh-ski-resort', osoite: 'https://www.pyha.fi/fi', kuva: '/images/heroes/pyha-luosto-fells.webp' },
   ],

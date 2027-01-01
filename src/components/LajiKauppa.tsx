@@ -78,7 +78,9 @@ export default function LajiKauppa({ slug }: { slug: string }) {
   const rajatut = kuuluu(ryhma);
   const kortit = paikka ? rajatut.filter((k) => k.paikat.includes(paikka)) : rajatut;
   const nimi = ryhma ? guide?.kortit?.[ryhma]?.retkia : undefined;
-  const otsikko = `${maaraTeksti(nimi ?? t.retkia, kortit.length, locale)} ${t.sijat[paikka ?? 'lappi'].missa}`;
+  // Rajattu laji sanoo jo paikkansa tai on Lapin ulkopuolella (kuningasravut Norjassa), joten Lapissa lukee vain koko listan otsikossa.
+  const maaraSana = maaraTeksti(nimi ?? t.retkia, kortit.length, locale);
+  const otsikko = nimi && !paikka ? maaraSana : `${maaraSana} ${t.sijat[paikka ?? 'lappi'].missa}`;
 
   const paikat = ryhmat.flatMap((g) => g.paikat ?? []);
   const valitse = (avain: string) => {
@@ -159,6 +161,7 @@ export default function LajiKauppa({ slug }: { slug: string }) {
         </section>
       )}
 
+      {slug === 'fishing' && <p className="kp-lisaa"><Link to={`${to('/fishing')}/`} className="lvy-nappi lvy-nappi--sini" data-umami-event="cat_fishing_opas">{t.opas.kalastus}</Link></p>}
       {!guide?.saat && <OppaanJalkeen slug={slug} />}
 
       <section className="ev-osio">
