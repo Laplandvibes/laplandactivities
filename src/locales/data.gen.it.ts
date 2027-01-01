@@ -6,7 +6,7 @@ const d: LangData = {
   "categories": {
     "adventure": {
       "name": "Avventura",
-      "description": "Safari in motoslitta, ice karting, arrampicata su ghiaccio, rafting fluviale e corsi di sopravvivenza. Per far salire l'adrenalina nella natura artica."
+      "description": "Guidi una motoslitta o un kart su ghiaccio, peschi su un lago gelato, galleggi tra i ghiacci o cammini fino alle cascate ghiacciate di Korouoma."
     },
     "animals": {
       "name": "Esperienze con gli animali",
@@ -18,7 +18,7 @@ const d: LangData = {
     },
     "winter-sports": {
       "name": "Sport invernali",
-      "description": "Sci alpino, sci di fondo, snowboard, fat bike, ciaspole e pattinaggio. Gli impianti sono a Ounasvaara, Levi, Ylläs, Ruka, Pyhä e Suomu."
+      "description": "Scii a Levi, Ylläs, Ruka, Pyhä, Ounasvaara o Suomu. Con una guida può fare sci di fondo, ciaspole o fatbike."
     },
     "wellness": {
       "name": "Benessere e sauna",
@@ -30,11 +30,11 @@ const d: LangData = {
     },
     "summer": {
       "name": "Avventure estive",
-      "description": "Escursioni al sole di mezzanotte, kayak, rafting, mountain bike, pesca, raccolta di bacche e golf sotto la luce artica senza fine."
+      "description": "Vada in canoa, cammini a Korouoma con una guida o peschi il granchio reale. Nei parchi nazionali si cammina gratis e per conto proprio."
     },
     "food": {
       "name": "Cibo e bevande",
-      "description": "Cena davanti al fuoco in una kota, raccolta guidata di bacche e funghi e coregone delle rapide di Kukkolankoski. Esperienze di cibo in Lapponia per stagione."
+      "description": "Cena o assaggi accanto al fuoco, cena di tre portate, giro dei ristoranti di Rovaniemi e granchio reale a Kirkenes."
     },
     "fishing": {
       "name": "Pesca e pesca sul ghiaccio",

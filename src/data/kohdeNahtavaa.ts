@@ -24,7 +24,7 @@ export const NAHTAVAA: Record<string, readonly { id: string; osoite: string; en?
   ],
   inari: [
     { id: 'ina-siida-museum', osoite: 'https://siida.fi/', kuva: '/images/activities/wellness/smoke-sauna-siida-inari.webp' },
-    { id: 'ina-pielpajärvi', osoite: 'https://www.luontoon.fi/fi/reitit/pielpajarvi-eramaakirkko-polku-inari-pielpajarvi-inari-10637' },
+    { id: 'ina-pielpajärvi', osoite: 'https://www.luontoon.fi/fi/reitit/pielpajarvi-eramaakirkko-polku-inari-pielpajarvi-inari-10637', kuva: '/images/retket/pielpajarven-kirkko.webp' },
   ],
   ruka: [
     { id: 'ruk-ski-resort', osoite: 'https://www.ruka.fi/fi', kuva: '/images/heroes/ruka-fell.webp' },
@@ -53,3 +53,14 @@ export const UUDET_KOHDESIVUT: ReadonlySet<string> = new Set(['rovaniemi', 'levi
  * koska lumilinnan kuva on saman sivun nähtävyyksissä.
  */
 export const TALVEN_YLAKUVA: Record<string, string> = { rovaniemi: '/images/heroes/rovaniemi-porot-pajakyla.webp', tornio: '/images/retket/sampo-jaissa.webp' };
+
+/**
+ * Aikuisen pääsymaksu paikan omalta sivulta, luettu 1.1.2027. 0 = vapaa pääsy. `alkaen`: halvin lippu, loppuhinta riippuu päivästä tai
+ * kierroksesta. Talvi ja kesä erikseen, kun hinta vaihtuu. Hinta, jota ei ole luettu, puuttuu. Hinnat eivät näy enää VOIMASSA-päivän jälkeen.
+ */
+export const LIPUT: Record<string, { euroa: number; kesalla?: number; alkaen?: boolean }> = {
+  'rov-arktikum': { euroa: 22 }, 'rov-santapark': { euroa: 65, alkaen: true }, 'rov-ounasvaara-ski': { euroa: 50 }, 'ina-siida-museum': { euroa: 18 },
+  'pyh-amethyst-mine': { euroa: 41, kesalla: 27 }, 'tor-green-zone': { euroa: 35, alkaen: true }, 'kem-suomu-ski': { euroa: 53, alkaen: true }, 'pos-pentik': { euroa: 0 },
+  'yll-pallas-hike': { euroa: 0 }, 'saa-uk-national-park': { euroa: 0 }, 'ruk-karhunkierros': { euroa: 0 }, 'pos-riisitunturi': { euroa: 0 }, 'pos-korouoma': { euroa: 0 }, 'pyh-national-park': { euroa: 0 },
+};
+export const LIPUT_VOIMASSA = '2027-06-30';

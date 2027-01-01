@@ -8,7 +8,7 @@
 // esimerkiksi kumppanin hero on 1600 px. Väärä leveysluku srcset-rivillä saisi
 // selaimen valitsemaan liian pienen tiedoston ja kuva näyttäisi sumealta.
 //
-// Kuvia joilla kopiot: 248
+// Kuvia joilla kopiot: 249
 export const RESPONSIVE_WIDTHS: Record<string, { full: number; small: number[] }> = {
   "/images/activities/adventure/ice-climbing.webp": { full: 1600, small: [768, 1280] },
   "/images/activities/adventure/kevo-river-frost.webp": { full: 1920, small: [768, 1280] },
@@ -181,7 +181,7 @@ export const RESPONSIVE_WIDTHS: Record<string, { full: number; small: number[] }
   "/images/retket/husky-tarha-ja-reki.webp": { full: 1280, small: [768] },
   "/images/retket/husky-valjaissa-lumella.webp": { full: 1280, small: [768] },
   "/images/retket/husky-valjakko-tunturimetsassa.webp": { full: 1280, small: [768] },
-  "/images/retket/jaakarting.webp": { full: 2560, small: [768, 1280, 1920] },
+  "/images/retket/jaakarting-radalla.webp": { full: 1140, small: [768] },
   "/images/retket/jaakellunta-joki.webp": { full: 1280, small: [768] },
   "/images/retket/jaakellunta-kaksi.webp": { full: 1280, small: [768] },
   "/images/retket/jaakellunta-ryhma.webp": { full: 1280, small: [768] },
@@ -222,6 +222,7 @@ export const RESPONSIVE_WIDTHS: Record<string, { full: number; small: number[] }
   "/images/retket/lumiukot-rovaniemi.webp": { full: 1280, small: [768] },
   "/images/retket/makkarat-nuotiolla.webp": { full: 1280, small: [768] },
   "/images/retket/nuotio-lumessa.webp": { full: 1280, small: [768] },
+  "/images/retket/pielpajarven-kirkko.webp": { full: 1920, small: [768, 1280] },
   "/images/retket/pilkkija-istuu.webp": { full: 1280, small: [768] },
   "/images/retket/pilkkija-jaalla.webp": { full: 1280, small: [768] },
   "/images/retket/pilkkija-jarvella.webp": { full: 1280, small: [768] },

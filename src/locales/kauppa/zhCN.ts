@@ -830,6 +830,165 @@ const t: KauppaTekstit = {
    "yksi": "{paikka}{n}个有空位的班次，价格{x}",
    "monta": "{paikka}{n}个有空位的班次，{x}起"
   }
- }
+ },
+ "rivit": {
+  "rovaniemi": [
+   "11月至3月有哈士奇、驯鹿、雪地摩托和极光。",
+   "夜晚明亮。9月有秋色，极光也重新出现。",
+   "从赫尔辛基飞行1小时20分钟。夜车早晨到达。",
+   "2–3晚足够游览圣诞老人村、参加一次长行程并看极光。"
+  ],
+  "levi": [
+   "44条雪道、哈士奇、雪地摩托和驯鹿农场。11月有回转世界杯。",
+   "缆车送骑行者和徒步者上山。夜里也能打高尔夫。",
+   "距基蒂莱机场15分钟。村里到哪儿都能步行。",
+   "想滑雪又想参加行程，请安排3–5晚。"
+  ],
+  "yllas": [
+   "63条雪道和约300公里越野雪道。村庄很暗，极光看得清楚。",
+   "在国家公园徒步。9月有秋色。",
+   "从基蒂莱机场到于拉斯湖村35分钟，到阿卡斯隆波洛50分钟。",
+   "至少3晚。3月雪多，白天也长。"
+  ],
+  "saariselka": [
+   "极光、荒野雪地摩托和Kiilopää的烟熏桑拿。",
+   "国家公园从村边开始。在Tankavaara可以淘金。",
+   "距伊瓦洛机场25公里。村里到哪儿都能步行。",
+   "3晚足够参加长行程、看极光和体验烟熏桑拿。"
+  ],
+  "inari": [
+   "天空黑暗，适合看极光。",
+   "6月至9月有伊纳里湖游船。",
+   "距伊瓦洛机场45分钟。有车更方便。",
+   "参观Siida博物馆需要半天。许多人同一趟旅行也去萨利色尔卡。"
+  ],
+  "ruka": [
+   "41条雪道，通常10月至次年5月开放。",
+   "可在观察屋里看熊，Karhunkierros步道长81公里。",
+   "距库萨莫机场27公里，开车半小时。",
+   "Karhunkierros的12公里环线需要一天。观熊屋请提前数月预订。"
+  ],
+  "posio": [
+   "里西山的树木1月至3月被积雪覆盖。",
+   "在科罗奥马徒步，或登上里西山看湖泊。",
+   "需要开车。距罗瓦涅米约2小时，距鲁卡约1小时。",
+   "一天就够。咖啡馆很少，请自带食物和水。"
+  ],
+  "tornio": [
+   "Sampo破冰船12月至次年4月航行。",
+   "在Kukkolankoski可看到用抄网捕鱼，还能在两个国家打高尔夫。",
+   "从凯米-托尔尼奥机场到凯米10分钟，到托尔尼奥25分钟。",
+   "1–2晚就够。从托尔尼奥可步行过境到瑞典。"
+  ],
+  "pyha-luosto": [
+   "皮哈有陡坡也有缓坡。洛斯托有雪上列车前往紫水晶矿。",
+   "走进约220米深的Isokuru峡谷。",
+   "距罗瓦涅米机场约1.5小时。两个村庄之间开车半小时。",
+   "2–3晚就够。滑雪选皮哈，徒步选洛斯托。"
+  ]
+ },
+ "nahtavat": {
+  "rov-santa-village": {
+   "nimi": "圣诞老人村",
+   "tieto": "与圣诞老人见面，并跨过北极圈。适合所有年龄。"
+  },
+  "rov-arktikum": {
+   "nimi": "Arktikum",
+   "tieto": "介绍拉普兰历史和北极自然的博物馆与科学中心。"
+  },
+  "rov-santapark": {
+   "nimi": "SantaPark",
+   "tieto": "位于地下洞穴的圣诞主题公园。适合家庭。"
+  },
+  "rov-ounasvaara-ski": {
+   "nimi": "Ounasvaara滑雪场",
+   "tieto": "紧邻罗瓦涅米市中心，有10条雪道。价格为一日缆车票。"
+  },
+  "lev-ski-resort": {
+   "nimi": "莱维滑雪场",
+   "tieto": "44条雪道和230公里越野雪道。部分雪道晚上开放。"
+  },
+  "lev-bike-park": {
+   "nimi": "莱维自行车公园",
+   "tieto": "缆车把自行车送上山。有适合新手和高手的线路。"
+  },
+  "yll-ski-resort": {
+   "nimi": "于拉斯滑雪场",
+   "tieto": "63条雪道，最长3公里。越野雪道约300公里。"
+  },
+  "yll-pallas-hike": {
+   "nimi": "Pallas-Yllästunturi国家公园",
+   "tieto": "有标识的步道穿过山丘、森林和沼泽。"
+  },
+  "saa-gold-panning": {
+   "nimi": "Tankavaara黄金博物馆",
+   "tieto": "亲手淘金，淘到的金子归您。"
+  },
+  "saa-uk-national-park": {
+   "nimi": "Urho Kekkonen国家公园",
+   "tieto": "可一日徒步或长途穿越。开放式木屋免费。"
+  },
+  "ina-siida-museum": {
+   "nimi": "萨米博物馆Siida",
+   "tieto": "介绍萨米人和北方自然。请预留半天。"
+  },
+  "ina-pielpajärvi": {
+   "nimi": "Pielpajärvi荒野教堂",
+   "tieto": "教堂建于1760年。步行或滑雪4.5公里穿过森林。"
+  },
+  "ruk-ski-resort": {
+   "nimi": "鲁卡滑雪场",
+   "tieto": "41条雪道和22条缆车。部分雪道晚上开放。"
+  },
+  "ruk-karhunkierros": {
+   "nimi": "Karhunkierros步道",
+   "tieto": "Oulanka国家公园内81公里的徒步路线。12公里环线需要一天。"
+  },
+  "pos-riisitunturi": {
+   "nimi": "里西山国家公园",
+   "tieto": "1月至3月的雪树最好看。"
+  },
+  "pos-korouoma": {
+   "nimi": "科罗奥马峡谷",
+   "tieto": "冬天岩壁上有高达40米的冰瀑。"
+  },
+  "pos-pentik": {
+   "nimi": "Pentik-mäki文化中心",
+   "tieto": "波西奥市中心的陶瓷、博物馆和咖啡馆。"
+  },
+  "tor-snowcastle": {
+   "nimi": "凯米冰雪厅",
+   "tieto": "室内有冰雕和冰滑梯。全年开放。"
+  },
+  "tor-whitefish-festival": {
+   "nimi": "Kukkolankoski急流",
+   "tieto": "夏天可看到人们用抄网从急流中捕鱼。"
+  },
+  "tor-green-zone": {
+   "nimi": "Green Zone Golf",
+   "tieto": "一轮球横跨芬兰和瑞典。"
+  },
+  "pyh-amethyst-mine": {
+   "nimi": "Lampivaara紫水晶矿",
+   "tieto": "亲手挖掘，可带走一块石头。价格为从矿区入口起。"
+  },
+  "pyh-national-park": {
+   "nimi": "Pyhä-Luosto国家公园",
+   "tieto": "Isokuru峡谷深约220米。步道有台阶和木栈道。"
+  },
+  "pyh-ski-resort": {
+   "nimi": "皮哈滑雪场",
+   "tieto": "落差280米。有适合孩子的缓坡，也有适合高手的雪包道。"
+  },
+  "kem-suomu-ski": {
+   "nimi": "Suomu滑雪场",
+   "tieto": "距凯米耶尔维约40分钟，10条雪道。价格为一日缆车票。"
+  },
+  "kem-santas-village": {
+   "nimi": "Santa’s Little Village",
+   "tieto": "凯米耶尔维湖畔的圣诞老人和小型原木酒店。"
+  }
+ },
+ "maksuton": "免费入场"
 };
 export default t;

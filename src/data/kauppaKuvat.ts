@@ -100,8 +100,8 @@ export const KAUPPA_KUVAT: Record<string, string> = {
   '1391922': '/images/activities/culture/sami-heritage.webp',
   '1073428': '/images/activities/culture/amethyst.webp',
   '486232': '/images/retket/jaakellunta-kaksi.webp',
-  '311913': '/images/retket/jaakarting.webp',
-  '495459': '/images/retket/jaakarting.webp',
+  '311913': '/images/retket/jaakarting-radalla.webp',
+  '495459': '/images/retket/jaakarting-radalla.webp',
   '97086': '/images/retket/jaakellunta-joki.webp',
   '504004': '/images/retket/sampo-ilta-aurinko.webp',
   '727868': '/images/activities/winter/icebreaker-sampo.webp',
@@ -123,7 +123,7 @@ export const KAUPPA_KUVAT: Record<string, string> = {
  * Jääkartingista on vain yksi luvallinen kuva, joten kumpikin kartingretki näyttää siitä eri kohdan.
  */
 export const KUVA_RAJAUS: Record<string, { at: string; zoom: number }> = {
-  '311913': { at: '42% 62%', zoom: 2.3 }, '495459': { at: '56% 62%', zoom: 3.4 },
+  '311913': { at: '20% 30%', zoom: 1.05 }, '495459': { at: '82% 32%', zoom: 1.6 },
   '486232': { at: '0% 92%', zoom: 1.7 }, '97086': { at: '58% 86%', zoom: 2.1 }, '727384': { at: '78% 70%', zoom: 1.7 },
   '830206': { at: '56% 60%', zoom: 1.8 }, '478499': { at: '78% 92%', zoom: 2.3 }, '404689': { at: '43% 62%', zoom: 2.3 },
   '699161': { at: '14% 62%', zoom: 1.45 }, '527869': { at: '10% 74%', zoom: 1.25 }, '1163689': { at: '56% 55%', zoom: 1.2 },

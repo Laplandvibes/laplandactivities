@@ -92,10 +92,10 @@ const guides: Guides = {
   categories: {
     adventure: {
       coversTitle: 'Che cosa significa qui avventura artica',
-      covers: "Le uscite in motoslitta durano da un paio d’ore a un giorno intero. Può guidare un kart su un lago ghiacciato, scalare una cascata ghiacciata a Korouoma o dormire in un hotel di neve. A Kemi può salire a bordo di un rompighiaccio. In estate può fare rafting sul fiume Kitkajoki.",
-      whenToGo: 'La maggior parte delle escursioni si fa da novembre a marzo, quando ci sono abbastanza neve e ghiaccio. Il rafting si fa dalla primavera all’autunno. Gli hotel di neve sono aperti solo in inverno.',
+      covers: "Le uscite in motoslitta durano da un paio d’ore a un giorno intero. Può guidare un kart su ghiaccio, pescare su un lago gelato e camminare fino alle cascate ghiacciate di Korouoma. A Kemi sale a bordo di un rompighiaccio e galleggia tra i ghiacci.",
+      whenToGo: "La maggior parte delle escursioni si fa da novembre a marzo, quando ci sono abbastanza neve e ghiaccio. Il rompighiaccio naviga da dicembre ad aprile.",
       chooseTitle: 'Scegliere l\'escursione di avventura',
-      choosing: 'Scelga prima la durata. Un’uscita breve va bene se non ha mai guidato una motoslitta. Un’uscita lunga La porta più lontano. Chi guida la motoslitta deve avere la patente. I bambini stanno spesso seduti nella slitta della guida. Per l’arrampicata su ghiaccio c’è una guida e l’attrezzatura è inclusa nel prezzo, ma serve una buona forma fisica.',
+      choosing: "Scelga prima la durata. Un’uscita breve va bene se non ha mai guidato una motoslitta. Un’uscita lunga La porta più lontano. Chi guida la motoslitta deve avere la patente. I bambini stanno spesso seduti nella slitta della guida.",
       bring: "Riceve una tuta, stivali, guanti e casco. Sotto indossi intimo di lana o tecnico e una maglia calda. Porti un berretto sottile che stia sotto il casco. Non dimentichi la patente se guida Lei. Tenga il telefono in una tasca interna, perché al freddo la batteria si scarica in fretta.",
     },
     animals: {

@@ -60,7 +60,7 @@ test('jokaisella retkellä ja lajilla on oma kuva, joka on olemassa', async () =
   const tiedostot = [...s.matchAll(/'([^']+\.webp)'/g)].map((m) => m[1]);
   for (const t of tiedostot) assert.ok(existsSync(polku(`public${t}`)), `puuttuu: ${t}`);
   // Jääkartingista on yksi luvallinen kuva, ja kumpikin kartingretki näyttää siitä eri kohdan (KUVA_RAJAUS).
-  const omat = tiedostot.filter((t) => t !== '/images/retket/jaakarting.webp');
+  const omat = tiedostot.filter((t) => t !== '/images/retket/jaakarting-radalla.webp');
   assert.equal(new Set(omat).size, omat.length, 'sama kuva kahdessa paikassa');
   assert.ok(tiedostot.length - omat.length === 2 && KUVA_RAJAUS['311913'].at !== KUVA_RAJAUS['495459'].at);
 });
@@ -241,4 +241,34 @@ test('retkilistalla on oma HTML jokaisella kielellä, samalla otsikolla kuin siv
     assert.equal(r.fallbackTitleByLang[l], t.lista.title, l);
     assert.equal(r.fallbackDescriptionByLang[l], t.lista.description, l);
   }
+});
+
+// Hero 1.1.2027: yksi asia rivillä ja yksi lyhyt lause nähtävyydestä, joka kielellä. Lippujen hinnat on luettu paikan omalta sivulta.
+test('kohdesivun rivit ja nähtävyydet ovat joka kielellä, lyhyinä ja ilman mainoskieltä', async () => {
+  const { NAHTAVAA, LIPUT, UUDET_KOHDESIVUT } = await import('../src/data/kohdeNahtavaa.ts');
+  const { LAJI_RYHMAT } = await import('../src/data/lajiKauppa.ts');
+  const idt = new Set([...Object.values(NAHTAVAA).flat().map((x) => x.id), ...Object.values(LAJI_RYHMAT).flat().flatMap((g) => g.paikat ?? [])]);
+  for (const id of Object.keys(LIPUT)) assert.ok(idt.has(id), id);
+  for (const f of ['paikatFi', 'en', 'de', 'ja', 'es', 'ptBR', 'zhCN', 'ko', 'fr', 'it', 'nl', 'sv']) {
+    const t = (await import(`../src/locales/kauppa/${f}.ts`)).default;
+    for (const k of UUDET_KOHDESIVUT) { assert.equal(t.rivit[k]?.length, 4, `${f} ${k}`); for (const r of t.rivit[k]) assert.ok(r.length <= 135, `${f} ${k} ${r.length}: ${r}`); }
+    for (const id of idt) assert.ok(t.nahtavat[id]?.nimi && t.nahtavat[id].tieto.length <= 125, `${f} ${id} ${t.nahtavat[id]?.tieto.length}`);
+    assert.ok(!/kiehtov|huipputaso|henkeäsalp|unohtumat|ainutlaatui|breathtaking|unforgettable|stunning/i.test(JSON.stringify(t.nahtavat)), f);
+  }
+});
+
+test('seikkailusivu ei lupaa lajia, jota ei myydä', () => {
+  const kielto = /ice climb|rafting|survival|jääkiip|koskenlasku|selviytymis|Eisklettern|isklättring|forsränning|överlevnadskurs|ijsklim|escalade|escalada|arrampicata|アイスクライミング|ラフティング|サバイバル講座|攀冰|漂流|빙벽|래프팅|서바이벌/i;
+  const lue = (f) => readFileSync(polku(f), 'utf8');
+  for (const l of ['en', 'fi', 'de', 'ja', 'es', 'ptBR', 'zhCN', 'ko', 'fr', 'it', 'nl', 'sv']) {
+    const opas = lue(`src/data/guides.${l}.ts`); const i = opas.search(/\n\s+adventure: \{/); assert.ok(!kielto.test(opas.slice(i, opas.indexOf('\n    },', i))), `opas ${l}`);
+    const d = l === 'en' ? /slug: 'adventure'[\s\S]*?description: (.*)/.exec(lue('src/data/categories.ts'))[1] : /"adventure": \{[^}]*\}/.exec(lue(`src/locales/data.gen.${l}.ts`))[0];
+    assert.ok(!kielto.test(d), `kuvaus ${l} ${d}`);
+  }
+});
+
+test('myyty kumppanipaikka on myös uudella kohdesivulla', () => {
+  const s = readFileSync(polku('src/components/KohdeKauppa.tsx'), 'utf8');
+  assert.match(s, /DESTINATION_PARTNERS\[slug\]/);
+  assert.match(s, /data-destination-partner/);
 });

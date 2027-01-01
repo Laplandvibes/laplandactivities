@@ -44,3 +44,28 @@
   .kk-nahtavaa:has(> :last-child:nth-child(2)) img { height: 100%; }
 }
 @media (min-width: 1680px) { .kk-opas p { font-size: 18px; } .kk-opas h3 { font-size: 25px; } .kk-nahtavaa b, .kk-muut b { font-size: 20px; } .kk-nahtavaa span > span, .kk-muut span > span { font-size: 16.5px; } }
+
+/* Kohteen neljä riviä kuvakkeineen: puhelimella allekkain, tietokoneella kaksi ja kaksi. */
+.kk-rivit { display: grid; margin: 0; padding: 0; overflow: hidden; list-style: none; border: 1.5px solid #9DB4D2; border-radius: 22px; background: #fff; box-shadow: 0 2px 4px rgb(0 47 108 / .07), 0 24px 40px -26px rgb(0 47 108 / .5); font-family: var(--font-body); color: #0F172A; }
+.kk-rivit li { display: grid; grid-template-columns: 46px minmax(0, 1fr); gap: 14px; align-items: start; padding: 16px 18px; border-top: 1px solid #DCE7F3; }
+.kk-rivit li:first-child { border-top: 0; }
+.kk-rivit i { display: grid; width: 46px; height: 46px; place-items: center; border-radius: 13px; background: #E4EDF8; color: #002F6C; }
+.kk-rivit svg { width: 24px; height: 24px; stroke-width: 1.9; }
+.kk-rivit h3 { font-family: var(--font-body); font-size: 18px; font-weight: 740; line-height: 1.25; letter-spacing: -.015em; }
+.kk-rivit p { margin-top: 2px; font-size: 16.5px; line-height: 1.45; color: #1E293B; text-wrap: pretty; }
+@media (min-width: 900px) {
+  .kk-rivit { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .kk-rivit li { padding: 22px 26px; gap: 18px; }
+  .kk-rivit li:nth-child(2) { border-top: 0; }
+  .kk-rivit li:nth-child(even) { border-left: 1px solid #DCE7F3; }
+}
+@media (min-width: 1680px) { .kk-rivit h3 { font-size: 20px; } .kk-rivit p { font-size: 18px; } }
+.kk-nahtavaa em { margin-top: 7px; font-size: 15.5px; font-style: normal; font-weight: 720; color: #002F6C; }
+.kk-kumppani { margin-top: 16px; }
+
+/* Muut kohteet ja kategoriat puhelimella: nimi on kuvan vieressä keskellä ja nuoli oikeassa reunassa. */
+@media (max-width: 1023.98px) {
+  .kk-muut a { position: relative; min-height: 84px; }
+  .kk-muut a > span { justify-content: center; padding-right: 46px; }
+  .kk-muut a::after { content: ""; position: absolute; right: 19px; top: 50%; width: 10px; height: 10px; border: solid #002F6C; border-width: 2.4px 2.4px 0 0; transform: translateY(-50%) rotate(45deg); }
+}

@@ -92,10 +92,10 @@ const guides: Guides = {
   categories: {
     adventure: {
       coversTitle: 'Vad arktiskt äventyr betyder här',
-      covers: "Du kan köra snöskoter i allt från ett par timmar till en hel dag. Du kan köra iskarting på en frusen sjö, klättra på ett fruset vattenfall i Korouoma eller sova på ett snöhotell. Från Kemi kan du åka med en isbrytare. På sommaren kan du åka forsränning på Kitkajoki.",
-      whenToGo: 'De flesta turer går från november till mars, när det finns tillräckligt med snö och is. Forsränning ordnas från våren till hösten. Snöhotellen är öppna bara på vintern.',
+      covers: "Du kan köra snöskoter i allt från ett par timmar till en hel dag. Du kan köra iskart, pimpla på en frusen sjö och gå till de frusna vattenfallen i Korouoma. Från Kemi kan du åka med en isbrytare och flyta bland isen.",
+      whenToGo: "De flesta turer går från november till mars, när det finns tillräckligt med snö och is. Isbrytaren går från december till april.",
       chooseTitle: 'Att välja äventyrstur',
-      choosing: 'Välj först längden. En kort tur passar om du inte har kört snöskoter förut. På en lång tur kommer du längre bort. Den som kör snöskotern måste ha körkort. Barn sitter ofta i guidens släde. Vid isklättring är en guide med och utrustningen ingår i priset, men du måste ha god kondition.',
+      choosing: "Välj först längden. En kort tur passar om du inte har kört snöskoter förut. På en lång tur kommer du längre bort. Den som kör snöskotern måste ha körkort. Barn sitter ofta i guidens släde.",
       bring: "Du får overall, stövlar, handskar och hjälm. Ta på dig ett underställ av ull eller tekniskt material och en varm tröja under. Ta med en tunn mössa som får plats under hjälmen. Kom ihåg körkortet om du kör själv. Ha telefonen i innerfickan, för batteriet tar snabbt slut i kylan.",
     },
     animals: {

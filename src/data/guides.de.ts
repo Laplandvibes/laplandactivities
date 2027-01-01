@@ -92,10 +92,10 @@ const guides: Guides = {
   categories: {
     adventure: {
       coversTitle: 'Was arktisches Abenteuer hier bedeutet',
-      covers: "Sie können ein paar Stunden oder auch einen ganzen Tag Schneemobil fahren. Sie können auf einem zugefrorenen See Eiskart fahren, in Korouoma an einem gefrorenen Wasserfall klettern oder in einem Schneehotel schlafen. In Kemi können Sie an Bord eines Eisbrechers gehen. Im Sommer können Sie auf dem Kitkajoki raften.",
-      whenToGo: 'Die meisten Touren gibt es von November bis März, wenn genug Schnee und Eis da ist. Rafting gibt es vom Frühjahr bis zum Herbst. Schneehotels sind nur im Winter geöffnet.',
+      covers: "Sie können ein paar Stunden oder auch einen ganzen Tag Schneemobil fahren. Sie können Eiskart fahren, auf einem zugefrorenen See angeln und zu den gefrorenen Wasserfällen von Korouoma gehen. In Kemi fahren Sie auf einem Eisbrecher mit und treiben zwischen den Eisschollen.",
+      whenToGo: "Die meisten Touren gibt es von November bis März, wenn genug Schnee und Eis da ist. Der Eisbrecher fährt von Dezember bis April.",
       chooseTitle: 'Die passende Abenteuertour wählen',
-      choosing: 'Wählen Sie zuerst die Länge. Eine kurze Tour passt, wenn Sie noch nie Schneemobil gefahren sind. Auf einer langen Tour kommen Sie weiter. Wer das Schneemobil fährt, braucht einen Führerschein. Kinder sitzen oft im Schlitten des Guides. Beim Eisklettern ist ein Guide dabei, und die Ausrüstung ist im Preis enthalten. Sie müssen aber gut in Form sein.',
+      choosing: "Wählen Sie zuerst die Länge. Eine kurze Tour passt, wenn Sie noch nie Schneemobil gefahren sind. Auf einer langen Tour kommen Sie weiter. Wer das Schneemobil fährt, braucht einen Führerschein. Kinder sitzen oft im Schlitten des Guides.",
       bring: "Sie bekommen Overall, Stiefel, Handschuhe und Helm. Tragen Sie darunter Thermounterwäsche aus Wolle oder Funktionsstoff und einen warmen Pullover. Nehmen Sie eine dünne Mütze mit, die unter den Helm passt. Denken Sie an den Führerschein, wenn Sie selbst fahren. Tragen Sie das Handy in der Innentasche, denn der Akku ist in der Kälte schnell leer.",
     },
     animals: {

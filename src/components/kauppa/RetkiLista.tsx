@@ -20,7 +20,7 @@ const PUHELIMELLA = 6;
  * Kohde- ja kategoriasivun retkilista: otsikko, rajaimet ja järjestys, yritysten omat retket ensin, muut niiden alla. Retki, joka ei ole
  * nyt kaudella, on omassa ryhmässään (Kesällä tai Talvella), ei kauden retkien seassa. Kutsuja antaa valmiiksi rajatut kortit.
  */
-export default function RetkiLista({ t, sid, otsikko, johdanto, kortit, laji = null, eturivi, rajaus, tyhjenna, rajaimet, ruudut, kohde, sivu }: {
+export default function RetkiLista({ t, sid, otsikko, johdanto, kortit, laji = null, eturivi, rajaus, tyhjenna, rajaimet, ruudut, kohde, sivu, alkuun }: {
   t: KauppaCopy; sid: string; otsikko: string; johdanto?: string;
   kortit: readonly Kauppakortti[];
   laji?: KauppaLaji | null;
@@ -38,6 +38,8 @@ export default function RetkiLista({ t, sid, otsikko, johdanto, kortit, laji = n
   kohde?: KauppaPaikka;
   /** Mittauksen nimi. */
   sivu: string;
+  /** Maksettu kumppanipaikka omien retkien jälkeen, ennen muita. */
+  alkuun?: ReactNode;
 }) {
   const locale = useHtmlLang();
   const [jarj, setJarj] = useState<Jarjestys>('best');
@@ -73,6 +75,7 @@ export default function RetkiLista({ t, sid, otsikko, johdanto, kortit, laji = n
       {ruudut}
       <p className="kp-pieni kp-peruste">{omat.length > 0 ? t.omatEnsin : t.muutJohdanto}</p>
       {omat.length > 0 && <OmatEnsin trips={omat} t={t} sid={sid} kohde={kohde} />}
+      {alkuun}
       {kaudenRetket.length > 0 && (omat.length > 0
         ? <MuutRetket retket={nakyy} t={t} sid={sid} kohde={kohde} puhelin={puhelin} />
         : <KauppaRuudukko retket={nakyy} t={t} sid={sid} kohde={kohde} puhelin={puhelin} />)}

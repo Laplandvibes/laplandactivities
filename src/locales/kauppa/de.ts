@@ -830,6 +830,165 @@ const t: KauppaTekstit = {
    "yksi": "{n} freie Abfahrt {paikka}, Preis {x}",
    "monta": "{n} freie Abfahrten {paikka} ab {x}"
   }
- }
+ },
+ "rivit": {
+  "rovaniemi": [
+   "Huskys, Rentiere, Schneemobile und Polarlichter von November bis März.",
+   "Die Nächte sind hell. Im September färbt sich der Herbst, und die Polarlichter kehren zurück.",
+   "Der Flug ab Helsinki dauert 1 h 20 min. Der Nachtzug kommt morgens an.",
+   "2–3 Nächte reichen für das Weihnachtsmanndorf, eine lange Tour und die Polarlichter."
+  ],
+  "levi": [
+   "44 Pisten, Huskys, Schneemobile und Rentierfarmen. Der Slalom-Weltcup ist im November.",
+   "Die Gondel bringt Radfahrer und Wanderer auf das Fjäll. Golf spielt man auch nachts.",
+   "15 min vom Flughafen Kittilä. Im Ort gehen Sie überall zu Fuß.",
+   "3–5 Nächte, wenn Sie Ski fahren und eine Tour machen möchten."
+  ],
+  "yllas": [
+   "63 Pisten und etwa 300 km Loipen. Die Orte sind dunkel, daher sieht man Polarlichter gut.",
+   "Wandern Sie im Nationalpark. Im September färbt sich der Herbst.",
+   "35 min vom Flughafen Kittilä nach Ylläsjärvi und 50 min nach Äkäslompolo.",
+   "Mindestens 3 Nächte. Im März gibt es viel Schnee und lange Tage."
+  ],
+  "saariselka": [
+   "Polarlichter, Schneemobiltouren in die Wildnis und eine Rauchsauna in Kiilopää.",
+   "Der Nationalpark beginnt am Ortsrand. In Tankavaara können Sie Gold waschen.",
+   "25 km vom Flughafen Ivalo. Im Ort gehen Sie überall zu Fuß.",
+   "3 Nächte reichen für eine lange Tour, die Polarlichter und die Rauchsauna."
+  ],
+  "inari": [
+   "Dunkler Himmel für Polarlichter.",
+   "Bootsfahrten auf dem Inarisee von Juni bis September.",
+   "45 min vom Flughafen Ivalo. Ein Auto ist nützlich.",
+   "Das Museum Siida dauert einen halben Tag. Viele besuchen auf derselben Reise auch Saariselkä."
+  ],
+  "ruka": [
+   "41 Pisten, meist von Oktober bis Mai geöffnet.",
+   "Bären beobachtet man aus der Hütte, und der Karhunkierros ist 81 km lang.",
+   "27 km vom Flughafen Kuusamo, mit dem Auto eine halbe Stunde.",
+   "Die 12-km-Runde des Karhunkierros dauert einen Tag. Bärenhütten Monate vorher buchen."
+  ],
+  "posio": [
+   "Die Bäume am Riisitunturi sind von Januar bis März voller Schnee.",
+   "Wandern Sie in Korouoma oder auf den Riisitunturi mit Blick auf die Seen.",
+   "Sie brauchen ein Auto. Etwa 2 h ab Rovaniemi und etwa 1 h ab Ruka.",
+   "Ein Tag reicht. Nehmen Sie Essen und Wasser mit, denn es gibt wenige Cafés."
+  ],
+  "tornio": [
+   "Der Eisbrecher Sampo fährt von Dezember bis April.",
+   "In Kukkolankoski wird Maräne mit dem Kescher gefischt, und Golf spielt man in zwei Ländern.",
+   "Vom Flughafen Kemi-Tornio sind es 10 min nach Kemi und 25 min nach Tornio.",
+   "1–2 Nächte reichen. Von Tornio gehen Sie zu Fuß über die Grenze nach Schweden."
+  ],
+  "pyha-luosto": [
+   "Pyhä hat steile und flache Pisten. In Luosto fährt ein Schneezug zur Amethystmine.",
+   "Gehen Sie in die Schlucht Isokuru, die etwa 220 m tief ist.",
+   "Etwa 1,5 h vom Flughafen Rovaniemi. Zwischen den Orten fährt man eine halbe Stunde.",
+   "2–3 Nächte reichen. Pyhä ist zum Skifahren da, Luosto zum Wandern."
+  ]
+ },
+ "nahtavat": {
+  "rov-santa-village": {
+   "nimi": "Weihnachtsmanndorf",
+   "tieto": "Sie treffen den Weihnachtsmann und überqueren den Polarkreis. Für jedes Alter."
+  },
+  "rov-arktikum": {
+   "nimi": "Arktikum",
+   "tieto": "Museum und Wissenschaftszentrum über Lapplands Geschichte und arktische Natur."
+  },
+  "rov-santapark": {
+   "nimi": "SantaPark",
+   "tieto": "Ein Weihnachtspark in einer Höhle unter der Erde. Gut für Familien."
+  },
+  "rov-ounasvaara-ski": {
+   "nimi": "Pisten am Ounasvaara",
+   "tieto": "10 Pisten und Loipen direkt neben dem Zentrum von Rovaniemi. Der Preis gilt für den Tagesskipass."
+  },
+  "lev-ski-resort": {
+   "nimi": "Pisten in Levi",
+   "tieto": "44 Pisten und 230 km Loipen. Einige Pisten sind abends geöffnet."
+  },
+  "lev-bike-park": {
+   "nimi": "Levi Bike Park",
+   "tieto": "Der Lift bringt das Rad nach oben. Es gibt Strecken für Anfänger und Geübte."
+  },
+  "yll-ski-resort": {
+   "nimi": "Pisten am Ylläs",
+   "tieto": "63 Pisten, die längste 3 km. Es gibt etwa 300 km Loipen."
+  },
+  "yll-pallas-hike": {
+   "nimi": "Nationalpark Pallas-Yllästunturi",
+   "tieto": "Markierte Wege führen über Fjäll, durch Wald und Moor."
+  },
+  "saa-gold-panning": {
+   "nimi": "Goldmuseum in Tankavaara",
+   "tieto": "Sie waschen Gold und behalten, was Sie finden."
+  },
+  "saa-uk-national-park": {
+   "nimi": "Urho-Kekkonen-Nationalpark",
+   "tieto": "Tagestouren und lange Wanderungen. Die offenen Hütten sind kostenlos."
+  },
+  "ina-siida-museum": {
+   "nimi": "Sámi-Museum Siida",
+   "tieto": "Das Museum erzählt von den Sámi und der Natur im Norden. Planen Sie einen halben Tag ein."
+  },
+  "ina-pielpajärvi": {
+   "nimi": "Wildniskirche Pielpajärvi",
+   "tieto": "Die Kirche ist von 1760. Man geht oder läuft auf Ski 4,5 km durch den Wald."
+  },
+  "ruk-ski-resort": {
+   "nimi": "Pisten in Ruka",
+   "tieto": "41 Pisten und 22 Lifte. Einige Pisten sind abends geöffnet."
+  },
+  "ruk-karhunkierros": {
+   "nimi": "Karhunkierros",
+   "tieto": "Eine Wanderung von 81 km im Nationalpark Oulanka. Die 12-km-Runde dauert einen Tag."
+  },
+  "pos-riisitunturi": {
+   "nimi": "Nationalpark Riisitunturi",
+   "tieto": "Die verschneiten Bäume sind von Januar bis März am schönsten."
+  },
+  "pos-korouoma": {
+   "nimi": "Schlucht von Korouoma",
+   "tieto": "Im Winter hängen bis zu 40 m hohe Eisfälle an den Wänden."
+  },
+  "pos-pentik": {
+   "nimi": "Kulturzentrum Pentik-mäki",
+   "tieto": "Keramik, Museen und ein Café im Zentrum von Posio."
+  },
+  "tor-snowcastle": {
+   "nimi": "Schneehalle in Kemi",
+   "tieto": "Eisskulpturen und eine Eisrutsche im Haus. Ganzjährig geöffnet."
+  },
+  "tor-whitefish-festival": {
+   "nimi": "Stromschnelle Kukkolankoski",
+   "tieto": "Im Sommer sehen Sie, wie Maränen mit dem Kescher gefangen werden."
+  },
+  "tor-green-zone": {
+   "nimi": "Green Zone Golf",
+   "tieto": "Auf einer Runde spielen Sie in Finnland und Schweden."
+  },
+  "pyh-amethyst-mine": {
+   "nimi": "Amethystmine Lampivaara",
+   "tieto": "Sie graben selbst und behalten einen Stein. Der Preis gilt ab dem Tor der Mine."
+  },
+  "pyh-national-park": {
+   "nimi": "Nationalpark Pyhä-Luosto",
+   "tieto": "Die Schlucht Isokuru ist etwa 220 m tief. Der Weg hat Treppen und Holzstege."
+  },
+  "pyh-ski-resort": {
+   "nimi": "Pisten in Pyhä",
+   "tieto": "Der Höhenunterschied beträgt 280 m. Flache Pisten für Kinder, Buckelpiste für Geübte."
+  },
+  "kem-suomu-ski": {
+   "nimi": "Pisten in Suomu",
+   "tieto": "10 Pisten etwa 40 Minuten von Kemijärvi. Der Preis gilt für den Tagesskipass."
+  },
+  "kem-santas-village": {
+   "nimi": "Santa’s Little Village",
+   "tieto": "Der Weihnachtsmann und ein kleines Blockhaushotel am See in Kemijärvi."
+  }
+ },
+ "maksuton": "Eintritt frei"
 };
 export default t;

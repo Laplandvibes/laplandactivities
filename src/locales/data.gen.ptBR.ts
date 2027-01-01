@@ -6,7 +6,7 @@ const d: LangData = {
   "categories": {
     "adventure": {
       "name": "Aventura",
-      "description": "Safáris de moto de neve, kart no gelo, escalada no gelo, rafting em rios e cursos de sobrevivência. Para subir a adrenalina na natureza ártica."
+      "description": "Dirija uma moto de neve ou um kart no gelo, pesque em um lago congelado, flutue entre o gelo ou caminhe até as cachoeiras congeladas de Korouoma."
     },
     "animals": {
       "name": "Experiências com animais",
@@ -18,7 +18,7 @@ const d: LangData = {
     },
     "winter-sports": {
       "name": "Esportes de inverno",
-      "description": "Esqui alpino, esqui cross-country, snowboard, fat bike, raquetes de neve e patinação. Há teleféricos em Ounasvaara, Levi, Ylläs, Ruka, Pyhä e Suomu."
+      "description": "Esquie em Levi, Ylläs, Ruka, Pyhä, Ounasvaara ou Suomu. Com guia, faça esqui cross-country, raquetes de neve ou fatbike."
     },
     "wellness": {
       "name": "Bem-estar e sauna",
@@ -30,11 +30,11 @@ const d: LangData = {
     },
     "summer": {
       "name": "Aventuras de verão",
-      "description": "Caminhadas sob o sol da meia-noite, caiaque, rafting, mountain bike, pesca, coleta de frutas silvestres e golfe sob a luz ártica sem fim."
+      "description": "Reme, caminhe em Korouoma com guia ou saia para pescar caranguejo-real. Nos parques nacionais você caminha de graça por conta própria."
     },
     "food": {
       "name": "Comida e bebida",
-      "description": "Jantar ao pé do fogo em uma kota, coleta guiada de frutas silvestres e cogumelos e coregono das corredeiras de Kukkolankoski. Comida da Lapônia por estação."
+      "description": "Jantar ou degustação junto ao fogo, jantar de três pratos, roteiro por restaurantes de Rovaniemi e caranguejo-real em Kirkenes."
     },
     "fishing": {
       "name": "Pesca e pesca no gelo",

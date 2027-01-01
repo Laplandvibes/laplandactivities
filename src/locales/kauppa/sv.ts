@@ -830,6 +830,165 @@ const t: KauppaTekstit = {
    "yksi": "{n} ledig avgång {paikka}, pris {x}",
    "monta": "{n} lediga avgångar {paikka} från {x}"
   }
- }
+ },
+ "rivit": {
+  "rovaniemi": [
+   "Huskyer, renar, snöskotrar och norrsken från november till mars.",
+   "Nätterna är ljusa. I september kommer höstfärgerna, och norrskenet återvänder.",
+   "Flyget från Helsingfors tar 1 h 20 min. Nattåget är framme på morgonen.",
+   "2–3 nätter räcker till Jultomtens by, en lång tur och norrskenet."
+  ],
+  "levi": [
+   "44 backar, huskyer, snöskotrar och rengårdar. Världscupen i slalom körs i november.",
+   "Gondolen tar cyklister och vandrare upp på fjället. Du kan spela golf på natten.",
+   "15 min från Kittilä flygplats. I byn går du till fots överallt.",
+   "3–5 nätter om du vill åka skidor och göra en tur."
+  ],
+  "yllas": [
+   "63 backar och cirka 300 km skidspår. Byarna är mörka, så norrskenet syns bra.",
+   "Vandra i nationalparken. I september kommer höstfärgerna.",
+   "35 min från Kittilä flygplats till Ylläsjärvi och 50 min till Äkäslompolo.",
+   "Minst 3 nätter. I mars är det mycket snö och ljusa dagar."
+  ],
+  "saariselka": [
+   "Norrsken, skoterturer i vildmarken och rökbastu i Kiilopää.",
+   "Nationalparken börjar vid byns kant. I Tankavaara kan du vaska guld.",
+   "25 km från Ivalo flygplats. I byn går du till fots överallt.",
+   "3 nätter räcker till en lång tur, norrskenet och rökbastun."
+  ],
+  "inari": [
+   "Mörk himmel för norrskenet.",
+   "Båtturer på Enare träsk från juni till september.",
+   "45 min från Ivalo flygplats. En bil är till nytta.",
+   "Museet Siida tar en halv dag. Många besöker Saariselkä på samma resa."
+  ],
+  "ruka": [
+   "41 backar, oftast öppna från oktober till maj.",
+   "Björnar ser man från gömsle, och leden Karhunkierros är 81 km.",
+   "27 km från Kuusamo flygplats, en halvtimme med bil.",
+   "Karhunkierros slinga på 12 km tar en dag. Boka björngömslet flera månader före."
+  ],
+  "posio": [
+   "Träden på Riisitunturi är täckta av snö från januari till mars.",
+   "Vandra i Korouoma eller gå upp på Riisitunturi och se sjöarna.",
+   "Du behöver bil. Cirka 2 h från Rovaniemi och cirka 1 h från Ruka.",
+   "En dag räcker. Ta med mat och vatten, för kaféerna är få."
+  ],
+  "tornio": [
+   "Isbrytaren Sampo går från december till april.",
+   "Vid Kukkolaforsen håvas sik, och golf spelas i två länder.",
+   "Från Kemi-Torneå flygplats är det 10 min till Kemi och 25 min till Torneå.",
+   "1–2 nätter räcker. Från Torneå går du över gränsen till Sverige."
+  ],
+  "pyha-luosto": [
+   "I Pyhä finns branta och flacka backar. I Luosto går ett snötåg till ametistgruvan.",
+   "Gå ner i ravinen Isokuru, som är cirka 220 m djup.",
+   "Cirka 1,5 h från Rovaniemi flygplats. Mellan byarna kör du på en halvtimme.",
+   "2–3 nätter räcker. Välj Pyhä för skidåkning och Luosto för promenader."
+  ]
+ },
+ "nahtavat": {
+  "rov-santa-village": {
+   "nimi": "Jultomtens by",
+   "tieto": "Träffa Jultomten och gå över polcirkeln. För alla åldrar."
+  },
+  "rov-arktikum": {
+   "nimi": "Arktikum",
+   "tieto": "Museum och vetenskapscentrum om Lapplands historia och arktisk natur."
+  },
+  "rov-santapark": {
+   "nimi": "SantaPark",
+   "tieto": "En julpark i en grotta under jorden. Passar barnfamiljer."
+  },
+  "rov-ounasvaara-ski": {
+   "nimi": "Ounasvaaras backar",
+   "tieto": "10 backar och skidspår intill centrala Rovaniemi. Priset gäller liftkort för en dag."
+  },
+  "lev-ski-resort": {
+   "nimi": "Levis backar",
+   "tieto": "44 backar och 230 km skidspår. En del backar är öppna på kvällen."
+  },
+  "lev-bike-park": {
+   "nimi": "Levi Bike Park",
+   "tieto": "Liften tar upp cykeln. Det finns leder för nybörjare och vana."
+  },
+  "yll-ski-resort": {
+   "nimi": "Ylläs backar",
+   "tieto": "63 backar, den längsta 3 km. Det finns cirka 300 km skidspår."
+  },
+  "yll-pallas-hike": {
+   "nimi": "Pallas-Yllästunturi nationalpark",
+   "tieto": "Märkta leder går över fjäll, skog och myr."
+  },
+  "saa-gold-panning": {
+   "nimi": "Guldmuseet i Tankavaara",
+   "tieto": "Du vaskar guld och får behålla det du hittar."
+  },
+  "saa-uk-national-park": {
+   "nimi": "Urho Kekkonens nationalpark",
+   "tieto": "Dagsturer och långa vandringar. Ödestugorna är gratis."
+  },
+  "ina-siida-museum": {
+   "nimi": "Samiska museet Siida",
+   "tieto": "Museet handlar om samerna och naturen i norr. Räkna med en halv dag."
+  },
+  "ina-pielpajärvi": {
+   "nimi": "Pielpajärvi ödemarkskyrka",
+   "tieto": "Kyrkan är från 1760. Du går eller skidar 4,5 km genom skogen."
+  },
+  "ruk-ski-resort": {
+   "nimi": "Rukas backar",
+   "tieto": "41 backar och 22 liftar. En del backar är öppna på kvällen."
+  },
+  "ruk-karhunkierros": {
+   "nimi": "Karhunkierros",
+   "tieto": "En vandring på 81 km i Oulanka nationalpark. Slingan på 12 km tar en dag."
+  },
+  "pos-riisitunturi": {
+   "nimi": "Riisitunturi nationalpark",
+   "tieto": "De snötäckta träden är finast från januari till mars."
+  },
+  "pos-korouoma": {
+   "nimi": "Korouomas ravin",
+   "tieto": "På vintern hänger upp till 40 m höga isfall på väggarna."
+  },
+  "pos-pentik": {
+   "nimi": "Kulturcentret Pentik-mäki",
+   "tieto": "Keramik, museer och kafé i centrala Posio."
+  },
+  "tor-snowcastle": {
+   "nimi": "Snöhallen i Kemi",
+   "tieto": "Isskulpturer och isrutschbana inomhus. Öppet året runt."
+  },
+  "tor-whitefish-festival": {
+   "nimi": "Kukkolaforsen",
+   "tieto": "På sommaren ser du hur sik håvas ur forsen."
+  },
+  "tor-green-zone": {
+   "nimi": "Green Zone Golf",
+   "tieto": "Under samma runda spelar du i Finland och Sverige."
+  },
+  "pyh-amethyst-mine": {
+   "nimi": "Ametistgruvan i Lampivaara",
+   "tieto": "Du gräver själv och får behålla en sten. Priset gäller från gruvans port."
+  },
+  "pyh-national-park": {
+   "nimi": "Pyhä-Luosto nationalpark",
+   "tieto": "Ravinen Isokuru är cirka 220 m djup. Leden har trappor och spångar."
+  },
+  "pyh-ski-resort": {
+   "nimi": "Pyhäs backar",
+   "tieto": "Fallhöjden är 280 m. Flacka backar för barn, puckelpist för vana."
+  },
+  "kem-suomu-ski": {
+   "nimi": "Suomus backar",
+   "tieto": "10 backar cirka 40 minuter från Kemijärvi. Priset gäller liftkort för en dag."
+  },
+  "kem-santas-village": {
+   "nimi": "Santa’s Little Village",
+   "tieto": "Jultomten och ett litet timmerhotell vid sjön i Kemijärvi."
+  }
+ },
+ "maksuton": "Fri entré"
 };
 export default t;

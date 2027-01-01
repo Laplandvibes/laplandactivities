@@ -830,6 +830,165 @@ const t: KauppaTekstit = {
    "yksi": "{n} free departure {paikka}, price {x}",
    "monta": "{n} free departures {paikka} from {x}"
   }
- }
+ },
+ "rivit": {
+  "rovaniemi": [
+   "Huskies, reindeer, snowmobiles and northern lights from November to March.",
+   "The nights are light. September brings autumn colours, and the northern lights return.",
+   "The flight from Helsinki takes 1 h 20 min. The night train arrives in the morning.",
+   "2–3 nights cover Santa Claus Village, one long tour and the northern lights."
+  ],
+  "levi": [
+   "44 slopes, huskies, snowmobiles and reindeer farms. The slalom World Cup is in November.",
+   "The gondola takes cyclists and hikers up the fell. You can play golf at night.",
+   "15 min from Kittilä airport. You can walk everywhere in the village.",
+   "3–5 nights if you want to ski and take a tour."
+  ],
+  "yllas": [
+   "63 slopes and about 300 km of ski trails. The villages are dark, so the northern lights show well.",
+   "Hike in the national park. September brings autumn colours.",
+   "35 min from Kittilä airport to Ylläsjärvi and 50 min to Äkäslompolo.",
+   "At least 3 nights. March has plenty of snow and long days."
+  ],
+  "saariselka": [
+   "Northern lights, snowmobile tours into the wilderness and a smoke sauna at Kiilopää.",
+   "The national park starts at the edge of the village. You can pan for gold in Tankavaara.",
+   "25 km from Ivalo airport. You can walk everywhere in the village.",
+   "3 nights cover a long tour, the northern lights and the smoke sauna."
+  ],
+  "inari": [
+   "Dark skies for the northern lights.",
+   "Boat trips on Lake Inari from June to September.",
+   "45 min from Ivalo airport. A car is useful.",
+   "The Siida museum takes half a day. Many people visit Saariselkä on the same trip."
+  ],
+  "ruka": [
+   "41 slopes, usually open from October to May.",
+   "Bears are watched from a hide, and the Karhunkierros trail is 81 km.",
+   "27 km from Kuusamo airport, half an hour by car.",
+   "The 12 km Karhunkierros loop takes a day. Book a bear hide months ahead."
+  ],
+  "posio": [
+   "The trees of Riisitunturi are covered in snow from January to March.",
+   "Hike in Korouoma or walk up Riisitunturi to see the lakes.",
+   "You need a car. About 2 h from Rovaniemi and about 1 h from Ruka.",
+   "A day is enough. Bring food and water, as there are few cafés."
+  ],
+  "tornio": [
+   "The icebreaker Sampo sails from December to April.",
+   "At Kukkolankoski whitefish is lifted with a net, and golf is played in two countries.",
+   "From Kemi-Tornio airport it is 10 min to Kemi and 25 min to Tornio.",
+   "1–2 nights are enough. From Tornio you can walk across the border to Sweden."
+  ],
+  "pyha-luosto": [
+   "Pyhä has steep and gentle slopes. In Luosto a snow train goes to the amethyst mine.",
+   "Walk into the Isokuru gorge, about 220 m deep.",
+   "About 1.5 h from Rovaniemi airport. Driving between the villages takes half an hour.",
+   "2–3 nights are enough. Choose Pyhä for skiing and Luosto for walking."
+  ]
+ },
+ "nahtavat": {
+  "rov-santa-village": {
+   "nimi": "Santa Claus Village",
+   "tieto": "Meet Santa Claus and cross the Arctic Circle. For all ages."
+  },
+  "rov-arktikum": {
+   "nimi": "Arktikum",
+   "tieto": "A museum and science centre about Lapland's history and Arctic nature."
+  },
+  "rov-santapark": {
+   "nimi": "SantaPark",
+   "tieto": "A Christmas theme park in an underground cave. Good for families."
+  },
+  "rov-ounasvaara-ski": {
+   "nimi": "Ounasvaara slopes",
+   "tieto": "10 slopes and ski trails next to central Rovaniemi. The price is for a day lift ticket."
+  },
+  "lev-ski-resort": {
+   "nimi": "Levi slopes",
+   "tieto": "44 slopes and 230 km of ski trails. Some slopes are open in the evening."
+  },
+  "lev-bike-park": {
+   "nimi": "Levi Bike Park",
+   "tieto": "A lift takes your bike up. There are trails for beginners and experts."
+  },
+  "yll-ski-resort": {
+   "nimi": "Ylläs slopes",
+   "tieto": "63 slopes, the longest 3 km. There are about 300 km of ski trails."
+  },
+  "yll-pallas-hike": {
+   "nimi": "Pallas-Yllästunturi National Park",
+   "tieto": "Marked trails cross fells, forest and bog."
+  },
+  "saa-gold-panning": {
+   "nimi": "Gold Museum in Tankavaara",
+   "tieto": "You pan for gold and keep the flakes you find."
+  },
+  "saa-uk-national-park": {
+   "nimi": "Urho Kekkonen National Park",
+   "tieto": "Day hikes and long treks. The open wilderness huts are free."
+  },
+  "ina-siida-museum": {
+   "nimi": "Sámi Museum Siida",
+   "tieto": "The museum is about the Sámi and northern nature. Allow half a day."
+  },
+  "ina-pielpajärvi": {
+   "nimi": "Pielpajärvi Wilderness Church",
+   "tieto": "The church dates from 1760. You walk or ski 4.5 km through the forest."
+  },
+  "ruk-ski-resort": {
+   "nimi": "Ruka slopes",
+   "tieto": "41 slopes and 22 lifts. Some slopes are open in the evening."
+  },
+  "ruk-karhunkierros": {
+   "nimi": "Karhunkierros trail",
+   "tieto": "An 81 km hike in Oulanka National Park. The 12 km loop takes a day."
+  },
+  "pos-riisitunturi": {
+   "nimi": "Riisitunturi National Park",
+   "tieto": "The snow-covered trees are at their best from January to March."
+  },
+  "pos-korouoma": {
+   "nimi": "Korouoma gorge",
+   "tieto": "In winter the walls carry icefalls up to 40 m high."
+  },
+  "pos-pentik": {
+   "nimi": "Pentik-mäki culture centre",
+   "tieto": "Ceramics, museums and a café in central Posio."
+  },
+  "tor-snowcastle": {
+   "nimi": "Kemi snow hall",
+   "tieto": "Ice sculptures and an ice slide indoors. Open all year."
+  },
+  "tor-whitefish-festival": {
+   "nimi": "Kukkolankoski rapids",
+   "tieto": "In summer you see whitefish lifted from the rapids with a net."
+  },
+  "tor-green-zone": {
+   "nimi": "Green Zone Golf",
+   "tieto": "One round takes you through Finland and Sweden."
+  },
+  "pyh-amethyst-mine": {
+   "nimi": "Lampivaara amethyst mine",
+   "tieto": "You dig yourself and keep one stone. The price is from the mine gate."
+  },
+  "pyh-national-park": {
+   "nimi": "Pyhä-Luosto National Park",
+   "tieto": "The Isokuru gorge is about 220 m deep. The trail has stairs and boardwalks."
+  },
+  "pyh-ski-resort": {
+   "nimi": "Pyhä slopes",
+   "tieto": "The vertical drop is 280 m. Gentle slopes for children, moguls for experts."
+  },
+  "kem-suomu-ski": {
+   "nimi": "Suomu slopes",
+   "tieto": "10 slopes about 40 minutes from Kemijärvi. The price is for a day lift ticket."
+  },
+  "kem-santas-village": {
+   "nimi": "Santa’s Little Village",
+   "tieto": "Santa Claus and a small log hotel on the lake in Kemijärvi."
+  }
+ },
+ "maksuton": "Free entry"
 };
 export default t;

@@ -386,9 +386,8 @@ const CATEGORY_HERO: Record<string, string> = {
   // 4.10.2026: syksyllä (syys–loka) sama saunan sisäkuva kuin talvella: vuodenajaton, ei kesän rantasaunaa lokakuussa.
   // 18.12.2026: sama Tornion sauna vaalennettuna alkuperäisestä. Levin sauna (20261014_181834) on sovelluksen Ilta-kortissa, ja yksi kuva on yhdellä sivustolla.
   wellness:         seasonal(local('activities/wellness/sauna-tornio.webp'), local('activities/wellness/wilderness-sauna-morgamoja.webp'), local('activities/wellness/sauna-tornio.webp')),
-  // 18.12.2026: oma kuva Nellimin Sámi Villagesta (20261014_113559), lupa Teija Tammiselta. 🔴 Rajaus on Teijan toive 22.10.:
-  // kengät, tuolit ja kaide eivät näy. Ennen kuvassa oli esine, jota matkailija ei tunnistanut.
-  culture:          local('activities/culture/sami-village-drum.webp'),
+  // Hero 1.1.2027: paikka eikä ihminen saamenpuvussa, kun hänen retkeään ei myydä tällä sivulla. Pielpajärven erämaakirkko, Inari.
+  culture:          local('retket/pielpajarven-kirkko.webp'),
   // SummerBand kayttaa categories/summer.webp:ia, joten kategoriakortti tarvitsee oman.
   summer:           local('activities/summer/lapland-river.webp'),
   // Oma kuva: savukala-annos Kuusamon Portissa 16.7.2026

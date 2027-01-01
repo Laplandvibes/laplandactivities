@@ -6,7 +6,7 @@ const d: LangData = {
   "categories": {
     "adventure": {
       "name": "Aventure",
-      "description": "Safaris en motoneige, karting sur glace, escalade sur glace, rafting en eaux vives et stages de survie. Pour faire monter l'adrénaline en pleine nature arctique."
+      "description": "Conduisez une motoneige ou un kart sur glace, pêchez sur un lac gelé, flottez entre les glaces ou marchez jusqu’aux cascades gelées de Korouoma."
     },
     "animals": {
       "name": "Rencontres animales",
@@ -18,7 +18,7 @@ const d: LangData = {
     },
     "winter-sports": {
       "name": "Sports d'hiver",
-      "description": "Ski alpin, ski de fond, snowboard, fatbike, raquettes et patinage. Des remontées fonctionnent à Ounasvaara, Levi, Ylläs, Ruka, Pyhä et Suomu."
+      "description": "Skiez à Levi, Ylläs, Ruka, Pyhä, Ounasvaara ou Suomu. Avec un guide, faites du ski de fond, des raquettes ou du fatbike."
     },
     "wellness": {
       "name": "Bien-être et sauna",
@@ -30,11 +30,11 @@ const d: LangData = {
     },
     "summer": {
       "name": "Aventures d'été",
-      "description": "Randonnée au soleil de minuit, kayak, rafting, VTT, pêche, cueillette de baies et golf sous le jour arctique sans fin."
+      "description": "Pagayez, marchez à Korouoma avec un guide ou partez pêcher le crabe royal. Dans les parcs nationaux, la randonnée est libre et gratuite."
     },
     "food": {
       "name": "Gastronomie",
-      "description": "Dîner au coin du feu dans une kota, cueillette guidée de baies et de champignons, et corégone des rapides de Kukkolankoski. Saveurs de Laponie par saison."
+      "description": "Dîner ou dégustations au coin du feu, dîner en trois plats, balade dans les restaurants de Rovaniemi et crabe royal à Kirkenes."
     },
     "fishing": {
       "name": "Pêche et pêche blanche",

@@ -10,7 +10,7 @@ const d: LangData = {
     },
     "adventure": {
       "name": "Abenteuer",
-      "description": "Schneemobil-Safaris, Ice-Karting, Eisklettern, Wildwasser-Rafting und Survival-Kurse. Für den Adrenalinkick in der arktischen Natur."
+      "description": "Fahren Sie Schneemobil oder Eiskart, angeln Sie auf dem Eis, treiben Sie zwischen Eisschollen oder gehen Sie zu den Eisfällen von Korouoma."
     },
     "animals": {
       "name": "Tiererlebnisse",
@@ -22,7 +22,7 @@ const d: LangData = {
     },
     "winter-sports": {
       "name": "Wintersport",
-      "description": "Alpinski, Langlauf, Snowboard, Fatbike, Schneeschuhwandern und Eislaufen. Lifte gibt es am Ounasvaara, in Levi, Ylläs, Ruka, Pyhä und Suomu."
+      "description": "Ski fahren in Levi, Ylläs, Ruka, Pyhä, Ounasvaara oder Suomu. Mit Guide auf Langlaufski, Schneeschuhen oder dem Fatbike."
     },
     "wellness": {
       "name": "Wellness und Sauna",
@@ -34,11 +34,11 @@ const d: LangData = {
     },
     "summer": {
       "name": "Sommerabenteuer",
-      "description": "Wanderungen unter der Mitternachtssonne, Kajakfahren, Rafting, Mountainbiken, Angeln, Beerenpflücken und Golf im endlosen arktischen Tageslicht."
+      "description": "Paddeln, mit Guide in Korouoma wandern oder Königskrabben fangen. In den Nationalparks wandern Sie kostenlos auf eigene Faust."
     },
     "food": {
       "name": "Essen und Trinken",
-      "description": "Abendessen am offenen Feuer in der Kota, Beeren und Pilze sammeln mit Guide und Felchen von den Stromschnellen Kukkolankoski. Essen in Lappland nach Saison."
+      "description": "Abendessen oder Kostproben am Feuer, ein Drei-Gänge-Menü, ein Rundgang durch Rovaniemis Restaurants und Königskrabbe in Kirkenes."
     }
   },
   "destinations": {

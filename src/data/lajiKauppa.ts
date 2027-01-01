@@ -1,4 +1,4 @@
-import { KAUPPA_RETKET, type KauppaLaji, type KauppaRetki } from './kauppa';
+import { KAUPPA_RETKET, type KauppaLaji, type KauppaRetki } from './kauppa.ts';
 
 /**
  * Kategoriasivu kaupan retkilistalla (components/LajiKauppa.tsx). Sivun yläosan valinta, opaskortti ja lista käyttävät samaa ryhmää, joten
@@ -27,7 +27,7 @@ export const LAJI_RYHMAT: Record<string, readonly LajiRyhma[]> = {
     { avain: 'pilkki', omat: ['fishing'], mukana: (r) => r.lajit.includes('fishing') && !r.lajit.includes('food'), kuva: '/images/retket/pilkkijat.webp', at: '80% 55%', zoom: 1.5 },
     { avain: 'murtaja', mukana: idt('504004', '727868', '727384', '486232', '97086'), kuva: '/images/retket/jaakellunta-kaksi.webp', at: '100% 74%', zoom: 2.1 },
     { avain: 'putous', mukana: idt('349531', '495118', '462678', '830206'), kuva: '/images/retket/korouoma-retkeilija.webp', at: '62% 62%', zoom: 1.7 },
-    { avain: 'karting', mukana: idt('311913', '495459'), kuva: '/images/retket/jaakarting.webp', at: '43% 62%', zoom: 2.4 },
+    { avain: 'karting', mukana: idt('311913', '495459'), kuva: '/images/retket/jaakarting-radalla.webp', at: '45% 25%', zoom: 1.1 },
   ],
   animals: [
     { avain: 'husky', omat: ['husky'], mukana: on('husky'), kuva: '/images/heroes/slider-10-husky-team-768.webp', at: '41% 18%', zoom: 2.1 },

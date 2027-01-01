@@ -92,10 +92,10 @@ const guides: Guides = {
   categories: {
     adventure: {
       coversTitle: 'Qué significa aquí la aventura ártica',
-      covers: "Puede ir en moto de nieve desde un par de horas hasta un día entero. Puede conducir un kart sobre un lago helado, escalar una cascada helada en Korouoma o dormir en un hotel de nieve. En Kemi puede subir a bordo de un rompehielos. En verano puede hacer rafting en el río Kitkajoki.",
-      whenToGo: 'La mayoría de las excursiones son de noviembre a marzo, cuando hay suficiente nieve y hielo. El rafting se hace de primavera a otoño. Los hoteles de nieve solo abren en invierno.',
+      covers: "Puede ir en moto de nieve desde un par de horas hasta un día entero. Puede conducir un kart sobre hielo, pescar en un lago helado y caminar hasta las cascadas heladas de Korouoma. En Kemi sube a bordo de un rompehielos y flota entre el hielo.",
+      whenToGo: "La mayoría de las excursiones son de noviembre a marzo, cuando hay suficiente nieve y hielo. El rompehielos navega de diciembre a abril.",
       chooseTitle: 'Elegir una excursión de aventura',
-      choosing: 'Elija primero la duración. Una excursión corta es buena opción si no ha conducido antes una moto de nieve. Con una larga llega más lejos. Quien conduce la moto de nieve necesita carnet de conducir. Los niños suelen ir en el trineo del guía. En la escalada en hielo hay guía y el equipo está incluido en el precio, pero necesita estar en buena forma.',
+      choosing: "Elija primero la duración. Una excursión corta es buena opción si no ha conducido antes una moto de nieve. Con una larga llega más lejos. Quien conduce la moto de nieve necesita carnet de conducir. Los niños suelen ir en el trineo del guía.",
       bring: "Le dan mono, botas, guantes y casco. Debajo lleve ropa interior térmica de lana o técnica y una capa de abrigo. Lleve un gorro fino que quepa debajo del casco. No olvide el carnet de conducir si va a conducir. Guarde el teléfono en un bolsillo interior, porque con el frío la batería se agota pronto.",
     },
     animals: {

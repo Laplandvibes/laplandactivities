@@ -4,6 +4,7 @@ import type { KauppaLaji, KauppaPaikka } from '../data/kauppa';
 import type { Lisasana } from '../data/retkiTiedot';
 import type { Jarjestys, KestoValinta, Luovuttu } from '../lib/kauppa';
 import { KUMPPANILINKKI } from '../i18n/kumppanilinkki';
+import PAIKAT_FI from './kauppa/paikatFi';
 import { TANAAN_FI, type TanaanTekstit } from '../shared/tanaan/tekstit';
 
 /**
@@ -48,6 +49,10 @@ export interface KauppaCopy {
   nimet?: Record<string, string>; missat?: Record<string, string>;
   /** Muut kuin suomi: kategoriasivun ryhmät (data/lajiKauppa.ts) ja paikkaosion otsikko. Suomenkieliset ovat data/guides.fi.ts:ssä. */
   ryhmat?: Record<string, NonNullable<CategoryGuide['kortit']>>; paikatTeksti?: Record<string, { otsikko: string; johdanto: string }>;
+  /** Kohdesivun neljä riviä: talvi, kesä, perille ja kesto. Tiedot ovat data/guides-oppaista. */
+  rivit: Record<string, readonly [string, string, string, string]>;
+  /** Nähtävyyden nimi ja yksi lause: mitä ja kenelle (data/kohdeNahtavaa.ts). */
+  nahtavat: Record<string, { nimi: string; tieto: string }>; maksuton: string;
   lista: { title: string; description: string; h1: string; lead: string };
   oppaat: { otsikko: string; johdanto: string };
   /** Kategoriasivun oppaan kolme kohtaa. */
@@ -115,6 +120,7 @@ const fi: KauppaCopy = {
     kirkkoniemi: { missa: 'Kirkkoniemessä', minne: 'Kirkkoniemeen', kenen: 'Kirkkoniemen' },
   },
   otsikko: '{x} {missa}', otsikkoKk: '{x} {missa} {kk}', lahto: 'lähtö {p}', pilkku: ', ',
+  ...PAIKAT_FI,
   lista: {
     title: 'Retket Lapissa. Vertaa husky-, poro- ja revontuliretkiä',
     description: 'Selaa Lapin retkiä ja rajaa ne lajin, paikan, kuukauden ja hinnan mukaan. Huskyt, porot, moottorikelkat, revontulet ja kalastus samassa listassa.',

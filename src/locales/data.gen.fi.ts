@@ -22,7 +22,7 @@ const d: LangData = {
     },
     "winter-sports": {
       "name": "Talviurheilu",
-      "description": "Laskettelua, maastohiihtoa, lumilautailua, läskipyöräilyä, lumikenkäilyä ja luistelua. Rinteet Ounasvaaralla, Levillä, Ylläksellä, Rukalla, Pyhällä ja Suomulla."
+      "description": "Laskettele Levillä, Ylläksellä, Rukalla, Pyhällä, Ounasvaaralla tai Suomulla. Oppaan kanssa hiihdät, kävelet lumikengillä tai ajat läskipyörää."
     },
     "wellness": {
       "name": "Hyvinvointi ja sauna",
@@ -34,11 +34,11 @@ const d: LangData = {
     },
     "summer": {
       "name": "Kesäseikkailut",
-      "description": "Vaelluksia keskiyön auringossa, melontaa, koskenlaskua, maastopyöräilyä, kalastusta, marjastusta ja golfia loputtoman arktisen valon alla."
+      "description": "Melo, patikoi Korouomassa oppaan kanssa tai lähde kuningasrapuja pyytämään. Kansallispuistoissa vaellat omin päin maksutta."
     },
     "food": {
       "name": "Ruoka ja juoma",
-      "description": "Illallinen kodassa avotulen ääressä, marjojen ja sienten keruuta oppaan kanssa ja Kukkolankosken siikaa. Ruokaelämykset Lapissa vuodenajan mukaan."
+      "description": "Illallinen tai maistiaiset tulen äärellä, kolmen ruokalajin illallinen, kierros Rovaniemen ravintoloissa ja kuningasrapua Kirkkoniemessä."
     }
   },
   "destinations": {
