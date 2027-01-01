@@ -230,3 +230,5 @@ html:lang(ko) .vr-sivu, html:lang(ko) .vr-ikkuna { word-break: keep-all; }
 .vr-portaali { max-width: 1180px; margin: 0 auto; }
 .vr-portaali iframe { display: block; scroll-margin-top: 64px; width: 100%; height: calc(100svh - 64px); min-height: 480px; border: 0; background: #E4EDF8; }
 .vr-portaali-muut { margin: 26px 16px 0; text-align: center; }
+/* Verkostovalikon ensikäynnin vihje peittäisi varauksen otsikon. Valikko ei näe kehyksen sisään, joten se ei osaa väistää sitä itse. */
+body:has(.vr-portaali) .lv-eco-hint { display: none; }

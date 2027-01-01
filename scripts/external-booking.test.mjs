@@ -447,3 +447,8 @@ test('a trip of the portal\'s own calendar: framed in this site\'s address, and 
   assert.equal(csp.length, 2);
   for (const c of csp) assert.ok(c.includes(PORTAL_ORIGIN));
 });
+
+test('the first-visit hint of the network menu does not cover the title of a booking in the frame', () => {
+  assert.match(readFileSync(`${root}src/styles/varaus.css`, 'utf8'), /body:has\(\.vr-portaali\) \.lv-eco-hint \{ display: none; \}/);
+  assert.match(readFileSync(`${root}src/shared/EcosystemMenu.tsx`, 'utf8'), /className=.*lv-eco-hint/, 'the hint still has this class');
+});
