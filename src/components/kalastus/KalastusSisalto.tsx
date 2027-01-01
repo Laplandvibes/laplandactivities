@@ -17,12 +17,21 @@ import './kalastus.css';
 /** Luku ja yksikkö sekä päiväväli (8.6.–25.8.) ja kellonaika pysyvät yhdellä rivillä (sääntö 143). */
 const sidoLuvut = (t: string) => sidoYksikot(t).replace(/(\d\.?)–(?=\d)/g, '$1\u2060–\u2060').replace(/\bklo (?=\d)/g, 'klo\u00a0');
 
-const K = '/images/activities/fishing/';
-const KALA = (id: string) => `${K}kalat/${id}.webp`;
-/** Piirrosten mitat (leveys, korkeus), jotta kuva ei siirrä sivua latautuessaan. */
-const KOKO: Record<string, [number, number]> = {
-  lohi: [1031, 344], taimen: [1077, 362], harjus: [873, 354], nieria: [1060, 396], kuha: [880, 341],
-  siika: [907, 363], hauki: [742, 238], ahven: [679, 321], turska: [907, 303], pallas: [1022, 448],
+/**
+ * Lajipiirrosten polku ja mitat. Polut ovat kokonaisina merkkijonoina, koska rakennus leimaa niihin version
+ * (version-images.mjs) ja kuvan kohdistus haetaan samalla polulla.
+ */
+const KALAT: Record<string, { src: string; w: number; h: number }> = {
+  lohi: { src: '/images/activities/fishing/kalat/lohi.webp', w: 1031, h: 344 },
+  taimen: { src: '/images/activities/fishing/kalat/taimen.webp', w: 1077, h: 362 },
+  harjus: { src: '/images/activities/fishing/kalat/harjus.webp', w: 873, h: 354 },
+  nieria: { src: '/images/activities/fishing/kalat/nieria.webp', w: 1060, h: 396 },
+  kuha: { src: '/images/activities/fishing/kalat/kuha.webp', w: 880, h: 341 },
+  siika: { src: '/images/activities/fishing/kalat/siika.webp', w: 907, h: 363 },
+  hauki: { src: '/images/activities/fishing/kalat/hauki.webp', w: 742, h: 238 },
+  ahven: { src: '/images/activities/fishing/kalat/ahven.webp', w: 679, h: 321 },
+  turska: { src: '/images/activities/fishing/kalat/turska.webp', w: 907, h: 303 },
+  pallas: { src: '/images/activities/fishing/kalat/pallas.webp', w: 1022, h: 448 },
 };
 const LINKIT = {
   maksu: 'https://www.eraluvat.fi/kalastus/kalastonhoitomaksu',
@@ -40,19 +49,19 @@ const LINKIT = {
 const LAJIT: LajiId[] = ['lohi', 'taimen', 'harjus', 'nieria', 'kuha', 'siika', 'hauki', 'ahven'];
 /** Kortin kuva, lupalinkki ja lähin majoituspaikka. Seurannan tunnukset ovat samat kuin ennen. */
 const JOET: { id: RantaId; kuva: string; linkki: string; paikka: string; sid: string }[] = [
-  { id: 'ounasjoki', kuva: `${K}ounasjoki.webp`, linkki: LINKIT.ounasjoki, paikka: 'Rovaniemi', sid: 'fishing_river_ounasjoki' },
-  { id: 'ivalojoki', kuva: `${K}ivalojoki.webp`, linkki: LINKIT.ivalojoki, paikka: 'Inari', sid: 'fishing_river_ivalojoki' },
-  { id: 'simojoki', kuva: `${K}simojoki.webp`, linkki: LINKIT.simojoki, paikka: 'Kemi', sid: 'fishing_river_simojoki' },
-  { id: 'eramaa', kuva: `${K}luttojoki.webp`, linkki: LINKIT.luvat, paikka: 'Saariselkä', sid: 'fishing_river_wilderness' },
+  { id: 'ounasjoki', kuva: '/images/activities/fishing/ounasjoki.webp', linkki: LINKIT.ounasjoki, paikka: 'Rovaniemi', sid: 'fishing_river_ounasjoki' },
+  { id: 'ivalojoki', kuva: '/images/activities/fishing/ivalojoki.webp', linkki: LINKIT.ivalojoki, paikka: 'Inari', sid: 'fishing_river_ivalojoki' },
+  { id: 'simojoki', kuva: '/images/activities/fishing/simojoki.webp', linkki: LINKIT.simojoki, paikka: 'Kemi', sid: 'fishing_river_simojoki' },
+  { id: 'eramaa', kuva: '/images/activities/fishing/luttojoki.webp', linkki: LINKIT.luvat, paikka: 'Saariselkä', sid: 'fishing_river_wilderness' },
 ];
 
 /** Linkki viranomaisen tai luvanmyyjän sivulle. Ei kumppanilinkki. */
 function Ulos({ href, className, children }: { href: string; className: string; children: ReactNode }) {
   return <a href={withReferral(href, 'laplandactivities_fishing')} target="_blank" rel="noopener noreferrer" className={className}>{children}</a>;
 }
-function Piirros({ id, nimi, className = '' }: { id: string; nimi: string; className?: string }) {
-  const [w, h] = KOKO[id];
-  return <><img src={KALA(id)} alt={nimi} width={w} height={h} loading="lazy" decoding="async" className={`kl-piirros ${className}`} /><PhotoCredit src={KALA(id)} /></>;
+function Piirros({ id, nimi }: { id: string; nimi: string }) {
+  const { src, w, h } = KALAT[id];
+  return <><img src={src} alt={nimi} width={w} height={h} loading="lazy" decoding="async" className="kl-piirros" /><PhotoCredit src={src} /></>;
 }
 function Kuva({ src, alt, koko = 'half', kohta }: { src: string; alt: string; koko?: 'half' | 'card'; kohta?: string }) {
   return <div className="kl-kuva"><img src={src} {...respImg(src, koko)} alt={alt} loading="lazy" decoding="async" width="1600" height="1067" style={{ objectPosition: kohta ?? focalFor(src) }} /><PhotoCredit src={src} /></div>;
@@ -194,7 +203,7 @@ function Kausi({ t }: { t: KalastusTekstit['kausi'] }) {
                 return (
                   <li key={r.id}>
                     <div className="kl-rivi-nimi">
-                      {r.kala ? <img src={KALA(r.kala)} alt="" width={KOKO[r.kala][0]} height={KOKO[r.kala][1]} loading="lazy" decoding="async" /> : r.id === 'pilkki' ? <i><Snowflake aria-hidden="true" /></i> : <i><MapPin aria-hidden="true" /></i>}
+                      {r.kala ? <img src={KALAT[r.kala].src} alt="" width={KALAT[r.kala].w} height={KALAT[r.kala].h} loading="lazy" decoding="async" /> : r.id === 'pilkki' ? <i><Snowflake aria-hidden="true" /></i> : <i><MapPin aria-hidden="true" /></i>}
                       <p><b>{o.nimi}</b><span>{sidoLuvut(o.selite)}</span></p>
                     </div>
                     <div className="kl-rata" aria-hidden="true">
@@ -224,7 +233,7 @@ function Joet({ t, k }: { t: KalastusTekstit['joet']; k: KalastusTekstit['kuvat'
         <OsionOtsikko otsikko={t.otsikko} johdanto={t.johdanto} />
         <div className="kl-isot">
           <article className="ev-paneeli kl-joki">
-            <Kuva src={`${K}kukkolankoski.webp`} alt={k.tornio} kohta="12% 60%" />
+            <Kuva src="/images/activities/fishing/kukkolankoski.webp" alt={k.tornio} kohta="12% 60%" />
             <div className="kl-joki-teksti">
               <p className="kl-merkki"><Clock aria-hidden="true" />{t.tornio.merkki}</p>
               <h3>{t.tornio.nimi}</h3>
@@ -238,7 +247,7 @@ function Joet({ t, k }: { t: KalastusTekstit['joet']; k: KalastusTekstit['kuvat'
             </div>
           </article>
           <article className="ev-paneeli kl-joki">
-            <Kuva src={`${K}teno-valley.webp`} alt={k.teno} />
+            <Kuva src="/images/activities/fishing/teno-valley.webp" alt={k.teno} />
             <div className="kl-joki-teksti">
               <p className="kl-merkki"><Clock aria-hidden="true" />{t.teno.merkki}</p>
               <h3>{t.teno.nimi}</h3>
@@ -279,7 +288,7 @@ function TalviJaJarvet({ t, k }: { t: KalastusTekstit['talviJaJarvet']; k: Kalas
     <section id="ice" className="ev-osio kl-osio" data-osa="pilkki">
       <div className="ev-sisus kl-pari">
         <article className="ev-paneeli kl-pilkki">
-          <Kuva src={`${K}ice-fishing-drill.webp`} alt={k.pilkki} />
+          <Kuva src="/images/activities/fishing/ice-fishing-drill.webp" alt={k.pilkki} />
           <div>
             <h2>{t.pilkki.otsikko}</h2><p>{t.pilkki.teksti}</p>
             <dl className="kl-luvut">{t.pilkki.luvut.map(([a, b]) => <div key={b}><dd className={a.length > 7 ? 'kl-pitka' : undefined}>{sidoLuvut(a)}</dd><dt>{b}</dt></div>)}</dl>
@@ -310,7 +319,7 @@ function Norja({ t, k }: { t: KalastusTekstit['norja']; k: KalastusTekstit['kuva
       <div className="ev-sisus">
         <OsionOtsikko otsikko={t.otsikko} johdanto={t.meri} />
         <article className="ev-paneeli kl-joki kl-rapu">
-          <Kuva src={`${K}fishing-kingcrab.webp`} alt={k.rapu} />
+          <Kuva src="/images/activities/fishing/fishing-kingcrab.webp" alt={k.rapu} />
           <div className="kl-joki-teksti">
             <h3>{t.rapuOtsikko}</h3><p>{t.rapu}</p>
             <div className="kl-napit">
