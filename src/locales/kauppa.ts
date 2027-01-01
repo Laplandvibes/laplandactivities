@@ -69,7 +69,7 @@ const fi: KauppaCopy = {
   lisaa: 'Näytä lisää retkiä', kaikki: 'Näytä kaikki {n} retkeä',
   katsoRetket: 'Katso retket {missa}', katsoPaikanRetket: 'Katso {kenen} retket',
   kohde: {
-    johdanto: 'Kaikki {kenen} aktiviteetit ja hinnat samassa listassa. Valitse, mitä haluat tehdä.', kesalla: 'Kesällä', talvella: 'Talvella', naytaKaikki: 'Näytä kaikki {n} retkeä',
+    johdanto: 'Tekemistä {missa} joka päivälle. Kaikki {kenen} aktiviteetit ja hinnat ovat samassa listassa.', kesalla: 'Kesällä', talvella: 'Talvella', naytaKaikki: 'Näytä kaikki {n} retkeä',
     nahtavaa: 'Nähtävää {missa}', nahtavaaJohdanto: '{kenen} nähtävyydet, joihin pääset ilman retkeä.', sivulle: 'Avaa paikan oma sivu',
     ennenMatkaa: 'Mitä tehdä {missa} ja milloin', milloin: 'Talvi ja kesä', perille: 'Perille ja liikkumaan', yot: 'Kuinka monta yötä', vinkit: 'Vinkit paikan päälle',
   }, muitaAktiviteetteja: 'Selaa muita aktiviteetteja', joistaValita: '{x}, joista valita',
