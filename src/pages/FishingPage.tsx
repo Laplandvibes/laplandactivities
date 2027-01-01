@@ -18,6 +18,8 @@ import { TAYSI_RUUDUKKO_SM, taysiRivi } from '../lib/taysiRivi';
 import PhotoCredit from '../components/PhotoCredit';
 import { withReferral } from '../lib/referral';
 import { Erotinrivi, erotinOsat } from '../shared/Erotin';
+import KalastusSisalto from '../components/kalastus/KalastusSisalto';
+import { KALASTUS } from '../components/kalastus/tekstit';
 
 // Direct official licence/regulation links — plain <a>, never affiliate.
 const OFFICIAL = {
@@ -89,8 +91,8 @@ const FISHING_IMG = {
 // osioilla, joihin ne vievät (pilkki, ensimmäinen jokikortti, kuningasrapu), joten sama kuva näkyi
 // sivulla kahdesti. Laatoilla on nyt omat kuvat, joita ei käytetä muualla tällä sivulla.
 const CHOOSER_IMG = {
-  ice: '/images/activities/fishing/fishing-ice.webp',
-  rivers: '/images/activities/fishing/kukkolankoski.webp',
+  ice: '/images/activities/fishing/pilkkija-jaalla.webp',
+  rivers: '/images/activities/fishing/perhokalastaja-akasjoki.webp',
   norway: '/images/activities/fishing/fishing-kingcrab-2.webp',
 };
 
@@ -184,6 +186,8 @@ export default function FishingPage() {
   const lang = useLang();
   const to = useLocalePath();
   const c = COPY[lang].fishing;
+  /** Uusi asettelu (1.1.2027) kielillä, joilla sen tekstit ovat valmiit. Muut kielet näkevät entisen. */
+  const uusi = KALASTUS[lang];
   const compareHotels = COPY[lang].bookingCta.compareHotels;
   const pageUrl = `https://laplandactivities.fi${to('/fishing')}`.replace(/\/?$/, '/');
   // Dedicated guide hero (the iconic fly-fisher). The /categories/fishing grid uses
@@ -274,7 +278,7 @@ export default function FishingPage() {
             {c.hero.ctaRules}
           </a>
         </div>
-        <p className="mt-5 max-w-[38em] text-base leading-relaxed text-snow/90">{c.hero.trustLine}</p>
+        {!uusi && <p className="mt-5 max-w-[38em] text-base leading-relaxed text-snow/90">{c.hero.trustLine}</p>}
       </SplitHero>
 
       {/* 2.0 — VALITSE TAPASI: kolme paperilaattaa heti heron alla (Vesa 19.9.2026: sivun alku
@@ -308,6 +312,7 @@ export default function FishingPage() {
       </section>
 
 
+      {uusi ? <KalastusSisalto t={uusi} /> : <>
       {/* VERIFY BANNER */}
       <div className="bg-amber-500/10 border-y border-amber-400/30">
         <div className="max-w-screen-2xl mx-auto px-4 sm:px-6 xl:px-8 py-3 flex items-start justify-center lg:justify-start gap-2.5">
@@ -765,6 +770,7 @@ export default function FishingPage() {
           </div>
         </section>
       </main>
+      </>}
     </>
   );
 }
