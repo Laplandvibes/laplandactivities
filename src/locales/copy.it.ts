@@ -126,7 +126,7 @@ const it: SectionCopy = {
         { label: "Segnalazione di cattura", text: "Invii la segnalazione entro 14 giorni. Indichi anche i pesci che ha rilasciato." },
         { label: "Permessi", text: "Le servono il permesso dell’area 2502 e la tassa nazionale di pesca." },
       ],
-      verifyLine: 'Queste regole sono state fatte per l’estate 2026 e valgono fino al 31 maggio 2027. Le regole per l’estate 2027 vengono decise in primavera. Le controlli su eräluvat.fi prima del viaggio.',
+      verifyLine: 'Queste regole sono state stabilite per l’estate 2026 e valgono fino al 31 maggio 2027. Le regole per l’estate 2027 vengono decise in primavera. Le controlli su eräluvat.fi prima del viaggio.',
       ctaStay: 'Vedi gli alloggi a Pello',
     },
     iceFishing: {

@@ -126,7 +126,7 @@ const de: SectionCopy = {
         { label: "Fangmeldung", text: "Melden Sie den Fang innerhalb von 14 Tagen. Geben Sie auch die Fische an, die Sie zurückgesetzt haben." },
         { label: "Genehmigungen", text: "Sie brauchen die Genehmigung für Gebiet 2502 und müssen die staatliche Fischereiabgabe zahlen." },
       ],
-      verifyLine: 'Diese Regeln wurden für den Sommer 2026 gemacht und gelten bis zum 31. Mai 2027. Die Regeln für den Sommer 2027 werden im Frühjahr festgelegt. Prüfen Sie sie vor der Reise auf eräluvat.fi.',
+      verifyLine: 'Diese Regeln wurden für den Sommer 2026 erlassen und gelten bis zum 31. Mai 2027. Die Regeln für den Sommer 2027 werden im Frühjahr festgelegt. Prüfen Sie sie vor der Reise auf eräluvat.fi.',
       ctaStay: 'Unterkünfte in Pello ansehen',
     },
     iceFishing: {

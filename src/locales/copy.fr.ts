@@ -33,7 +33,7 @@ const fr: SectionCopy = {
       stories: [
         {
           title: 'Trop peu de saumons dans le Teno',
-          body: 'Le Teno était autrefois l’un des plus grands fleuves à saumon du monde. Le saumon a tellement diminué que la Finlande et la Norvège ont interdit sa pêche en 2021. L’interdiction a continué à l’été 2026. Les règles de l’été 2027 ne sont pas encore décidées. À l’été 2026, on pouvait pêcher l’ombre et le corégone avec un permis.',
+          body: 'Le Teno était autrefois l’un des plus grands fleuves à saumon du monde. Le saumon a tellement diminué que la Finlande et la Norvège ont interdit sa pêche en 2021. L’interdiction a été maintenue à l’été 2026. Les règles de l’été 2027 ne sont pas encore décidées. À l’été 2026, on pouvait pêcher l’ombre et le corégone avec un permis.',
         },
         {
           title: 'Le saumon rose n’a pas sa place ici',
@@ -126,7 +126,7 @@ const fr: SectionCopy = {
         { label: "Déclaration de capture", text: "Faites la déclaration dans les 14 jours. Indiquez aussi les poissons que vous avez relâchés." },
         { label: "Permis", text: "Il vous faut le permis de la zone 2502 et la redevance nationale de pêche." },
       ],
-      verifyLine: 'Ces règles ont été faites pour l’été 2026 et sont en vigueur jusqu’au 31 mai 2027. Les règles de l’été 2027 sont fixées au printemps. Vérifiez-les sur eräluvat.fi avant le voyage.',
+      verifyLine: 'Ces règles ont été établies pour l’été 2026 et sont en vigueur jusqu’au 31 mai 2027. Les règles de l’été 2027 sont fixées au printemps. Vérifiez-les sur eräluvat.fi avant le voyage.',
       ctaStay: 'Voir les hébergements à Pello',
     },
     iceFishing: {

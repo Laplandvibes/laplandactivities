@@ -600,7 +600,7 @@ const sv: SectionCopy = {
         { label: "Fångstrapport", text: "Lämna rapporten inom 14 dagar. Ta också med de fiskar du har släppt tillbaka." },
         { label: "Tillstånd", text: "Du behöver tillstånd för område 2502 och måste betala fiskevårdsavgiften." },
       ],
-      verifyLine: 'De här reglerna gjordes för sommaren 2026 och gäller till och med den 31 maj 2027. Reglerna för sommaren 2027 bestäms på våren. Kontrollera dem på eräluvat.fi före resan.',
+      verifyLine: 'De här reglerna togs fram för sommaren 2026 och gäller till och med den 31 maj 2027. Reglerna för sommaren 2027 bestäms på våren. Kontrollera dem på eräluvat.fi före resan.',
       ctaStay: 'Se boenden i Pello',
     },
     iceFishing: {
@@ -673,7 +673,7 @@ const sv: SectionCopy = {
         },
         {
           q: 'Kan jag fiska lax i Teno 2027?',
-          a: 'Det är inte beslutat än. Sommaren 2026 var laxfisket förbjudet, och då fattade Finland och Norge beslutet på våren. Kontrollera reglerna för 2027 på tenonkalatalousalue.fi före resan.',
+          a: 'Det är inte beslutat än. Sommaren 2026 var laxfisket förbjudet, och det beslutet fattade Finland och Norge på våren. Kontrollera reglerna för 2027 på tenonkalatalousalue.fi före resan.',
         },
         {
           q: 'Hur många laxar får jag behålla i Torneälven?',

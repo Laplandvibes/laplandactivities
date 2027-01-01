@@ -126,7 +126,7 @@ const es: SectionCopy = {
         { label: "Parte de capturas", text: "Presente el parte en un plazo de 14 días. Incluya también los peces que haya soltado." },
         { label: "Permisos", text: "Necesita el permiso de la zona 2502 y pagar la tasa nacional de pesca." },
       ],
-      verifyLine: 'Estas normas se hicieron para el verano de 2026 y siguen en vigor hasta el 31 de mayo de 2027. Las del verano de 2027 se fijan en primavera. Compruébelas en eräluvat.fi antes del viaje.',
+      verifyLine: 'Estas normas se aprobaron para el verano de 2026 y siguen en vigor hasta el 31 de mayo de 2027. Las del verano de 2027 se fijan en primavera. Compruébelas en eräluvat.fi antes del viaje.',
       ctaStay: 'Ver alojamientos en Pello',
     },
     iceFishing: {
