@@ -34,4 +34,11 @@
   .kk-opas { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
   .kk-opas > section { padding: 26px; }
 }
+/* Kaksi tai kolme nähtävyyttä täyttää rivin. Kaksi ovat leveitä, joten kuva on tekstin vieressä. */
+@media (min-width: 1024px) {
+  .kk-nahtavaa:has(> :last-child:nth-child(3)) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .kk-nahtavaa:has(> :last-child:nth-child(2)) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .kk-nahtavaa:has(> :last-child:nth-child(2)) a { grid-template: minmax(200px, auto) / 42% minmax(0, 1fr); }
+  .kk-nahtavaa:has(> :last-child:nth-child(2)) img { height: 100%; }
+}
 @media (min-width: 1680px) { .kk-opas p { font-size: 18px; } .kk-opas h3 { font-size: 25px; } .kk-nahtavaa b, .kk-muut b { font-size: 20px; } .kk-nahtavaa span > span, .kk-muut span > span { font-size: 16.5px; } }
