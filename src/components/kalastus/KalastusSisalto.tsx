@@ -54,8 +54,8 @@ function Piirros({ id, nimi, className = '' }: { id: string; nimi: string; class
   const [w, h] = KOKO[id];
   return <><img src={KALA(id)} alt={nimi} width={w} height={h} loading="lazy" decoding="async" className={`kl-piirros ${className}`} /><PhotoCredit src={KALA(id)} /></>;
 }
-function Kuva({ src, alt, koko = 'half', className = '' }: { src: string; alt: string; koko?: 'half' | 'card'; className?: string }) {
-  return <div className={`kl-kuva ${className}`}><img src={src} {...respImg(src, koko)} alt={alt} loading="lazy" decoding="async" width="1600" height="1067" style={{ objectPosition: focalFor(src) }} /><PhotoCredit src={src} /></div>;
+function Kuva({ src, alt, koko = 'half', kohta }: { src: string; alt: string; koko?: 'half' | 'card'; kohta?: string }) {
+  return <div className="kl-kuva"><img src={src} {...respImg(src, koko)} alt={alt} loading="lazy" decoding="async" width="1600" height="1067" style={{ objectPosition: kohta ?? focalFor(src) }} /><PhotoCredit src={src} /></div>;
 }
 function Kumppani() {
   return <small className="kl-kumppani">{KUMPPANILINKKI[useLang()]}</small>;
@@ -224,7 +224,7 @@ function Joet({ t, k }: { t: KalastusTekstit['joet']; k: KalastusTekstit['kuvat'
         <OsionOtsikko otsikko={t.otsikko} johdanto={t.johdanto} />
         <div className="kl-isot">
           <article className="ev-paneeli kl-joki">
-            <Kuva src={`${K}kukkolankoski.webp`} alt={k.tornio} />
+            <Kuva src={`${K}kukkolankoski.webp`} alt={k.tornio} kohta="12% 60%" />
             <div className="kl-joki-teksti">
               <p className="kl-merkki"><Clock aria-hidden="true" />{t.tornio.merkki}</p>
               <h3>{t.tornio.nimi}</h3>
@@ -384,7 +384,7 @@ export default function KalastusSisalto({ t }: { t: KalastusTekstit }) {
       <section className="ev-osio kl-osio" data-osa="kysymykset">
         <div className="ev-sisus">
           <OsionOtsikko otsikko={ukk.title} />
-          <Kysymykset items={ukk.items} />
+          <Kysymykset items={ukk.items.map((i) => ({ q: i.q, a: sidoLuvut(i.a) }))} />
           <nav className="kl-lisaa" aria-label={t.lisaa.otsikko}>
             <Link to={to('/categories/fishing')} className="ev-nappi ev-nappi--toinen">{t.lisaa.retket}<Nuoli /></Link>
             <a href="https://laplandnature.com/freshwater/" target="_blank" rel="noopener noreferrer" className="ev-nappi ev-nappi--toinen">{t.lisaa.vedet}<Nuoli suunta="ulos" /></a>

@@ -463,6 +463,8 @@ const FOCAL: Record<string, string> = {
   '/images/activities/fishing/fishing-kingcrab-2.webp': 'center 43%',
   '/images/activities/fishing/fishing-kingcrab.webp': 'center 42%',
   '/images/activities/fishing/kukkolankoski.webp': 'center 41%',
+  '/images/activities/fishing/pilkkija-jaalla.webp': '88% 78%',
+  '/images/activities/fishing/perhokalastaja-akasjoki.webp': '90% 68%',
   '/images/activities/fishing/luttojoki.webp': 'center 43%',
   '/images/activities/food/campfire-salmon.webp': 'center 44%',
   '/images/activities/summer/kayak-inari.webp': 'center 43%',

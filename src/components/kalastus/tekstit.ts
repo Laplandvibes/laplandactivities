@@ -78,7 +78,7 @@ const fi: KalastusTekstit = {
   },
   mitat: {
     otsikko: 'Kalojen alamitat Lapissa',
-    johdanto: 'Mittaa kala leuan kärjestä pyrstön kärkeen. Jos se on lyhyempi kuin mitta, päästä se takaisin veteen.',
+    johdanto: 'Mittaa kala leuan kärjestä pyrstön kärkeen. Jos se on lyhyempi kuin mitta, päästä se takaisin veteen. Pohjoisen ja etelän raja on 67. leveyspiiri.',
     raja: [['Pohjoisessa', 'Inari, Utsjoki, Sodankylä, Kittilä ja Kolari'], ['Etelässä', 'Rovaniemi, Kemijärvi, Pello, Tornio ja Ranua']],
     eiMittaa: 'Ei alamittaa', rauhoitettu: 'Rauhoitettu', eiRauhoitusta: 'Auki koko vuoden',
     lajit: {
@@ -106,7 +106,7 @@ const fi: KalastusTekstit = {
     kirjaimet: ['T', 'H', 'M', 'H', 'T', 'K', 'H', 'E', 'S', 'L', 'M', 'J'],
     nyt: 'nyt', auki: 'Saat kalastaa', kiinni: 'Et saa kalastaa', odottaa: 'Ei vielä päätetty',
     rivit: {
-      pilkki: { nimi: 'Pilkkiminen', selite: 'Paras aika tammi–huhti.', auki: 'Pilkillä järven jäältä', kiinni: '', osittain: '' },
+      pilkki: { nimi: 'Pilkkiminen', selite: 'Paras aika tammikuusta huhtikuuhun.', auki: 'Pilkillä järven jäältä', kiinni: '', osittain: '' },
       muut: { nimi: 'Hauki, ahven ja kuha', selite: 'Auki koko vuoden.', auki: 'Haukea, ahventa ja kuhaa', kiinni: '', osittain: '' },
       harjus: { nimi: 'Harjus', selite: 'Etelässä ja Tornionjoella kiinni 1.4.–31.5.', auki: 'Harjusta', kiinni: 'Harjusta etelässä ja Tornionjoella', osittain: 'Harjusta pohjoisessa' },
       taimen: { nimi: 'Taimen', selite: 'Joissa kiinni 1.9.–30.11.', auki: 'Taimenta', kiinni: 'Taimenta joissa ja puroissa', osittain: 'Taimenta järvillä' },
@@ -124,7 +124,7 @@ const fi: KalastusTekstit = {
       teksti: 'Lohta sai kalastaa kesällä 2026 8.6.–25.8. Lupien myynti vuodelle 2027 alkaa arviolta huhtikuussa.',
       luvut: [['1', 'lohi päivässä'], ['2', 'lohta koko kesänä'], ['50 cm', 'lohen alamitta'], ['20 €', 'lupa vuorokaudeksi']],
       saannot: [
-        ['Viikkorauha', 'Lohta ei saa kalastaa sunnuntaista klo 19 maanantaihin klo 19.'],
+        ['Viikkorauha', 'Ei lohta sunnuntaista klo 19 maanantaihin klo 19.'],
         ['16.–25.8.', 'Vain väkäsetön koukku. Yli 65 cm:n lohi päästetään.'],
         ['Taimen', 'Jokainen taimen päästetään takaisin.'],
         ['Harjus', 'Vähintään 35 cm. Rauhoitettu 1.4.–31.5.'],
@@ -153,7 +153,7 @@ const fi: KalastusTekstit = {
     pilkki: {
       otsikko: 'Pilkkimiseen ei tarvita lupaa',
       teksti: 'Tarvitset vain kairan, lyhyen vavan ja jotain, millä istua. Koskissa ja kielletyillä alueilla ei saa pilkkiä.',
-      luvut: [['0 €', 'kaikenikäisille'], ['1 vapa', 'ilman lupaa'], ['tammi–huhti', 'paras aika']],
+      luvut: [['0 €', 'kaikille'], ['1 vapa', 'ilman lupaa'], ['4 kuukautta', 'parasta aikaa']],
       jaaOtsikko: 'Kestääkö jää?',
       jaa: 'Mittaa jään paksuus itse. Vältä jokien suita, koskia ja tekojärviä, äläkä mene jäälle yksin.',
       nappi: 'Varaa opastettu pilkkiretki',
@@ -167,7 +167,7 @@ const fi: KalastusTekstit = {
   },
   norja: {
     otsikko: 'Kuningasrapu ja merikalastus Norjassa',
-    rapuOtsikko: 'Kuningasrapua pyydetään oppaan kanssa',
+    rapuOtsikko: 'Kuningasrapua oppaan kanssa',
     rapu: 'Matkailija ei saa pyytää kuningasrapua itse. Retkiä tekevät yritykset, joilla on lupa. Saariselältä pääsee retkelle Kirkkoniemeen.',
     rapuNappi: 'Katso kuningasrapuretki', veneNappi: 'Veneretki kesällä',
     turska: { nimi: 'Turska', mitat: [{ cm: 44, missa: 'avomerellä' }, { cm: 55, missa: 'rannikolla' }], teksti: 'Raja kulkee neljän meripeninkulman päässä rannikosta.' },
