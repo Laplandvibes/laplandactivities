@@ -511,7 +511,7 @@ const sv: SectionCopy = {
         },
         {
           title: 'Puckellaxen hör inte hemma här',
-          body: 'Puckellaxen är en fisk från Stilla havet. Den fördes till Ryssland på 1950-talet och stiger nu upp i Teno och Näätämö under udda år. I Finland är den en skadlig främmande art. Om du får en puckellax får du inte släppa tillbaka den. Rapportera fångsten.',
+          body: 'Puckellaxen är en fisk från Stilla havet. Den fördes till Ryssland på 1950-talet och stiger nu upp i Teno och Näätämö under udda år. I Finland är den en främmande art. Om du får en puckellax får du inte släppa tillbaka den. Rapportera fångsten.',
         },
         {
           title: 'Kungskrabban spred sig till Norge',
@@ -595,7 +595,7 @@ const sv: SectionCopy = {
         { label: "Veckostopp", text: "Från söndag kl. 19 till måndag kl. 19." },
         { label: "16–25/8", text: "Använd bara fluga eller drag och en krok utan hullingar. Släpp genast tillbaka lax över 65 cm." },
         { label: "Öring", text: "Släpp tillbaka all öring, levande eller död." },
-        { label: "Harr", text: "I norr minst 30 cm och söder om 67:e breddgraden 35 cm. Fredad 1 april–31 maj." },
+        { label: "Harr", text: "Minst 35 cm i hela älven. Fredad 1 april–31 maj." },
         { label: "Från båt", text: "Högst fyra spön. Huggkrok är förbjuden." },
         { label: "Fångstrapport", text: "Lämna rapporten inom 14 dagar. Ta också med de fiskar du har släppt tillbaka." },
         { label: "Tillstånd", text: "Du behöver tillstånd för område 2502 och måste betala fiskevårdsavgiften." },

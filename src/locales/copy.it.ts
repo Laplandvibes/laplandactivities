@@ -37,7 +37,7 @@ const it: SectionCopy = {
         },
         {
           title: 'Il salmone rosa non appartiene a queste acque',
-          body: 'Il salmone rosa è un pesce del Pacifico. Fu portato in Russia negli anni 1950 e ora risale il Teno e il Näätämö negli anni dispari. In Finlandia è una specie aliena dannosa. Se prende un salmone rosa, non lo rilasci. Segnali la cattura.',
+          body: 'Il salmone rosa è un pesce del Pacifico. Fu portato in Russia negli anni 1950 e ora risale il Teno e il Näätämö negli anni dispari. In Finlandia è una specie aliena. Se prende un salmone rosa, non lo rilasci. Segnali la cattura.',
         },
         {
           title: 'Il granchio reale si è diffuso in Norvegia',
@@ -121,7 +121,7 @@ const it: SectionCopy = {
         { label: "Chiusura settimanale", text: "Dalle 19:00 della domenica alle 19:00 del lunedì." },
         { label: "16–25 ago", text: "Usi solo mosca o esca artificiale e un amo senza ardiglione. Rilasci subito i salmoni oltre i 65 cm." },
         { label: "Trota", text: "Rilasci tutte le trote, vive o morte." },
-        { label: "Temolo", text: "Almeno 30 cm al nord e 35 cm a sud del 67º parallelo. Pesca vietata dal 1º aprile al 31 maggio." },
+        { label: "Temolo", text: "Almeno 35 cm in tutto il fiume. Pesca vietata dal 1º aprile al 31 maggio." },
         { label: "Dalla barca", text: "Al massimo quattro canne. Il raffio è vietato." },
         { label: "Segnalazione di cattura", text: "Invii la segnalazione entro 14 giorni. Indichi anche i pesci che ha rilasciato." },
         { label: "Permessi", text: "Le servono il permesso dell’area 2502 e la tassa nazionale di pesca." },
