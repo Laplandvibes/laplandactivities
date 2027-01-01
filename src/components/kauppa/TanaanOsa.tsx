@@ -44,7 +44,7 @@ export default function TanaanOsa({ t, haettu }: { t: KauppaCopy; haettu: Valinn
       nimi: tavuta(sido(r.nimi), lang), kuka: r.kuka ? `${paikka}, ${r.kuka}` : paikka,
       kuva: rajattuKuva(kuva, TOINEN_KUVA[id] ? undefined : KUVA_RAJAUS[id], 440, '330px'),
       kuvanPaalla: <PhotoCredit src={kuva} />,
-      nappi: <AffiliateCTA partner="activities" sid={`shop_today_t${id}`} destination={`-t${id}`} query={{ date_from: pv, date_to: pv }} className="vk-nappi" aria-label={t.varaaNimi.replace('{nimi}', r.nimi)}>{hinta ? t.valitsePaiva : t.katsoHinta}</AffiliateCTA>,
+      nappi: <AffiliateCTA partner="activities" sid={`shop_today_t${id}`} destination={`-t${id}`} query={{ date_from: pv, date_to: pv }} className="vk-nappi" aria-label={t.varaaNimi.replace('{nimi}', r.nimi)}>{hinta ? t.varaa : t.katsoHinta}</AffiliateCTA>,
       myyja: <Myyja t={t} />,
     };
   };

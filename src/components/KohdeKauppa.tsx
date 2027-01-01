@@ -108,7 +108,7 @@ export default function KohdeKauppa({ slug }: { slug: string }) {
       <section id="retket" className="kp kk-retket">
         <div className="ev-sisus">
           <RetkiLista
-            t={t} sid={`dest_${slug}`} sivu={slug} paikka={false} otsikko={otsikko} johdanto={lause(t.kohde.johdanto)} kortit={osumat} laji={laji} rajaus={laji ?? ''}
+            t={t} sid={`dest_${slug}`} sivu={slug} kohde={paikka} otsikko={otsikko} johdanto={t.kohde.johdanto} kortit={osumat} laji={laji} rajaus={laji ?? ''}
             tyhjenna={laji ? () => setLaji(null) : undefined}
             ruudut={
               <div className="kp-lajit" role="group" aria-label={t.lajit} style={{ '--n': lajit.length } as CSSProperties}>

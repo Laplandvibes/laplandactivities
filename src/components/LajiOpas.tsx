@@ -58,7 +58,7 @@ export default function LajiOpas({ slug, guide, valitse, maara }: {
               const t = guide.kortit?.[g.avain];
               if (!t) return null;
               const { kesto, hinta, kausi } = tiedot(g, locale, kuu);
-              const hinnat: VarauskortinHinta[] = [...(hinta ? [{ ennen: 'alkaen', arvo: hinta, alla: 'aikuinen' }] : []), ...(kesto ? [{ arvo: kesto, alla: 'kesto' }] : [])];
+              const hinnat: VarauskortinHinta[] = [...(hinta ? [{ ennen: 'alkaen', arvo: hinta, alla: 'henkilö' }] : []), ...(kesto ? [{ arvo: kesto, alla: 'kesto' }] : [])];
               return (
                 <div key={g.avain} className="vk-solu">
                   <Varauskortti

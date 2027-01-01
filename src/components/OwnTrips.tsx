@@ -17,7 +17,9 @@ import './omatretket.css';
  * Vesa 1.1.2027: these always come first and everything else is visibly second ("nostaa arvoa olla meidän mukana").
  */
 export function OwnTripCard({ trip, placement, showPlace = true, heading = 'h3' }: {
-  trip: OwnTrip; placement: string; showPlace?: boolean;
+  trip: OwnTrip; placement: string;
+  /** The name of the page's own place: the card then names a place only when it is another one. */
+  showPlace?: boolean | string;
   /** The level of the card's heading, one below the heading of its section. */
   heading?: 'h3' | 'h4';
 }) {
@@ -49,7 +51,7 @@ export function OwnTripCard({ trip, placement, showPlace = true, heading = 'h3' 
       data-own-trip={trip.id}
       kuva={kuva ? { src: kuva, onError: eiLataudu ? undefined : () => setEiLataudu(true) } : null}
       merkki={t.direct} nimi={trip.title} nimenKieli={trip.textLang} otsikko={heading}
-      kuka={<><span data-own-trip-company>{company}</span>{showPlace && `, ${trip.dest}`}</>}
+      kuka={<><span data-own-trip-company>{company}</span>{showPlace && showPlace !== trip.dest && `, ${trip.dest}`}</>}
       tiedot={facts} hinnat={prices}
       nappi={
         <a
@@ -68,7 +70,7 @@ export function OwnTripCard({ trip, placement, showPlace = true, heading = 'h3' 
 
 /** The framed section: heading, one line and the cards. Nothing at all while there are none. */
 export function OwnTripSection({ trips, placement, showPlace, lead, heading: Otsikko = 'h2', phone, className = '', children }: {
-  trips: readonly OwnTrip[]; placement: string; showPlace?: boolean;
+  trips: readonly OwnTrip[]; placement: string; showPlace?: boolean | string;
   /** Another line after the lead, when it is true of every trip shown. */
   lead?: string;
   heading?: 'h2' | 'h3';

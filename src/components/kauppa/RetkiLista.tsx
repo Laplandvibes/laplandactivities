@@ -1,6 +1,6 @@
 import { useState, type ReactNode } from 'react';
 import { ChevronDown } from 'lucide-react';
-import type { KauppaLaji } from '../../data/kauppa';
+import type { KauppaLaji, KauppaPaikka } from '../../data/kauppa';
 import { useHtmlLang } from '../../i18n/useLang';
 import { trackEvent } from '../../lib/analytics';
 import { JARJESTYKSET, jarjesta, kaudella, type Jarjestys, type Kauppakortti } from '../../lib/kauppa';
@@ -8,6 +8,7 @@ import type { KauppaCopy } from '../../locales/kauppa';
 import { GYG_TARKISTETTU } from '../../shared/tanaan/gygHinnat';
 import Valitsin from '../../shared/valitsin/Valitsin';
 import Yhteistyossa from '../Yhteistyossa';
+import { maaraTeksti } from './apu';
 import KauppaRuudukko from './KauppaRuudukko';
 import { MuutRetket, OmatEnsin, TuoRetkesi } from './MuutRetket';
 
@@ -19,7 +20,7 @@ const PUHELIMELLA = 6;
  * Kohde- ja kategoriasivun retkilista: otsikko, rajaimet ja järjestys, yritysten omat retket ensin, muut niiden alla. Retki, joka ei ole
  * nyt kaudella, on omassa ryhmässään (Kesällä tai Talvella), ei kauden retkien seassa. Kutsuja antaa valmiiksi rajatut kortit.
  */
-export default function RetkiLista({ t, sid, otsikko, johdanto, kortit, laji = null, eturivi, rajaus, tyhjenna, rajaimet, ruudut, paikka = true, sivu }: {
+export default function RetkiLista({ t, sid, otsikko, johdanto, kortit, laji = null, eturivi, rajaus, tyhjenna, rajaimet, ruudut, kohde, sivu }: {
   t: KauppaCopy; sid: string; otsikko: string; johdanto?: string;
   kortit: readonly Kauppakortti[];
   laji?: KauppaLaji | null;
@@ -33,8 +34,8 @@ export default function RetkiLista({ t, sid, otsikko, johdanto, kortit, laji = n
   rajaimet?: ReactNode;
   /** Lajit kuvina otsikon alle. */
   ruudut?: ReactNode;
-  /** Lukeeko listassa paikkakunta. Kohdesivulla se on jo otsikossa. */
-  paikka?: boolean;
+  /** Kohdesivun oma paikka. Se on jo otsikossa, joten listan kortit eivät toista sitä. */
+  kohde?: KauppaPaikka;
   /** Mittauksen nimi. */
   sivu: string;
 }) {
@@ -50,7 +51,9 @@ export default function RetkiLista({ t, sid, otsikko, johdanto, kortit, laji = n
   const auki = kaikki === rajaus;
   const nakyy = auki ? kaudenRetket : kaudenRetket.slice(0, ENSIN);
   const puhelin = auki || kaudenRetket.length <= PUHELIMELLA ? undefined : PUHELIMELLA;
-  const muulloinOtsikko = kuu >= 5 && kuu <= 10 ? t.kohde.talvella : t.kohde.kesalla;
+  const kesa = kuu >= 5 && kuu <= 10;
+  const muulloinOtsikko = kesa ? t.kohde.talvella : t.kohde.kesalla;
+  const loput = (nakyvissa: number) => maaraTeksti(kesa ? t.kohde.loputKesalla : t.kohde.loputTalvella, kaudenRetket.length - nakyvissa, locale);
   const luettu = new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'numeric' }).format(new Date(`${GYG_TARKISTETTU}T12:00:00Z`));
   return (
     <>
@@ -67,18 +70,18 @@ export default function RetkiLista({ t, sid, otsikko, johdanto, kortit, laji = n
       </div>
       {ruudut}
       <p className="kp-pieni kp-peruste">{omat.length > 0 ? t.omatEnsin : t.muutJohdanto}</p>
-      {omat.length > 0 && <OmatEnsin trips={omat} t={t} sid={sid} paikka={paikka} />}
+      {omat.length > 0 && <OmatEnsin trips={omat} t={t} sid={sid} kohde={kohde} />}
       {kaudenRetket.length > 0 && (omat.length > 0
-        ? <MuutRetket retket={nakyy} t={t} sid={sid} paikka={paikka} puhelin={puhelin} />
-        : <KauppaRuudukko retket={nakyy} t={t} sid={sid} puhelin={puhelin} />)}
+        ? <MuutRetket retket={nakyy} t={t} sid={sid} kohde={kohde} puhelin={puhelin} />
+        : <KauppaRuudukko retket={nakyy} t={t} sid={sid} kohde={kohde} puhelin={puhelin} />)}
       {!auki && kaudenRetket.length > PUHELIMELLA && (
         <p className={kaudenRetket.length > ENSIN ? 'kp-lisaa' : 'kp-lisaa sm:hidden'}>
-          <button type="button" className="lvy-nappi lvy-nappi--sini" onClick={() => setKaikki(rajaus)}>{t.kohde.naytaKaikki.replace('{n}', String(kaudenRetket.length))} <ChevronDown aria-hidden="true" /></button>
+          <button type="button" className="lvy-nappi lvy-nappi--sini" onClick={() => setKaikki(rajaus)}><span className="sm:hidden">{loput(PUHELIMELLA)}</span>{kaudenRetket.length > ENSIN && <span className="max-sm:hidden">{loput(ENSIN)}</span>} <ChevronDown aria-hidden="true" /></button>
         </p>
       )}
       {muulloin.length > 0 && (omat.length > 0
-        ? <MuutRetket retket={muulloin} t={t} sid={sid} paikka={paikka} otsikko={muulloinOtsikko} />
-        : <><h3 className="kp-muut">{muulloinOtsikko}</h3><KauppaRuudukko retket={muulloin} t={t} sid={sid} /></>)}
+        ? <MuutRetket retket={muulloin} t={t} sid={sid} kohde={kohde} otsikko={muulloinOtsikko} />
+        : <><h3 className="kp-muut">{muulloinOtsikko}</h3><KauppaRuudukko retket={muulloin} t={t} sid={sid} kohde={kohde} /></>)}
       {omat.length === 0 && muut.length > 0 && <Yhteistyossa kumppanit={['getyourguide']} />}
       {muut.length > 0 && <p className="kp-pieni kp-alaviite">{t.alaviite.replace('{pvm}', luettu)}</p>}
       <TuoRetkesi t={t} />

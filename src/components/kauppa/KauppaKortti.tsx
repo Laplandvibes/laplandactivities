@@ -1,4 +1,4 @@
-import type { KauppaRetki } from '../../data/kauppa';
+import type { KauppaPaikka, KauppaRetki } from '../../data/kauppa';
 import { KAUPPA_KUVAT, KUVA_RAJAUS } from '../../data/kauppaKuvat';
 import { LISATIETO_IKONI, RETKI_LISATIETO } from '../../data/retkiTiedot';
 import { useHtmlLang, useLang } from '../../i18n/useLang';
@@ -11,7 +11,7 @@ import Varauskortti, { type VarauskortinTieto } from '../../shared/varauskortti/
 import AffiliateCTA from '../AffiliateCTA';
 import PhotoCredit from '../PhotoCredit';
 import { sido } from '../osat/apu';
-import { kestoTeksti, kestotTeksti } from './apu';
+import { kestoTeksti, kestotTeksti, paikkaTeksti } from './apu';
 import Myyja from './Myyja';
 
 /**
@@ -19,17 +19,19 @@ import Myyja from './Myyja';
  * jolle nappi vie, ja se näkyy vain, kun se on katsottu viimeisten kahdeksan päivän aikana (shared/tanaan/gygHinnat.ts).
  * Kun sama retki on eri mittaisina, jokainen kesto on linkki omaan varaukseensa ja kortin nappi vie halvimpaan.
  */
-export default function KauppaKortti({ retki, t, sid }: {
+export default function KauppaKortti({ retki, t, sid, kohde }: {
   retki: KauppaRetki; t: KauppaCopy;
   /** Paikka, jossa kortti on: klikkaukset erotetaan sen mukaan. */
   sid: string;
+  /** Kohdesivun oma paikka, jota kortti ei toista. */
+  kohde?: KauppaPaikka;
 }) {
   const lang = useLang();
   const locale = useHtmlLang();
   const euro = (n: number) => euroa(n, locale);
   const hinta = alinHinta(retki);
   const kuva = KAUPPA_KUVAT[retki.id];
-  const paikka = retki.missa ?? t.paikka[retki.paikat[0]];
+  const paikka = paikkaTeksti(retki, t.paikka, kohde);
   const nimet = retki.kestot && kestotTeksti(retki.kestot.map((k) => k.min), locale);
   const kestot = retki.kestot?.map((k, i) => ({ id: k.id, kesto: nimet![i], hinta: retkenHinta(k.id) }));
   const paa = kestot?.find((k) => hinta && k.hinta?.euroa === hinta.euroa) ?? kestot?.[0];
@@ -46,7 +48,7 @@ export default function KauppaKortti({ retki, t, sid }: {
       kuva={rajattuKuva(kuva, KUVA_RAJAUS[retki.id], 330)}
       kuvanPaalla={<PhotoCredit src={kuva} />}
       nimi={tavuta(sido(retki.nimi), lang)}
-      kuka={retki.kuka ? `${retki.kuka}, ${paikka}` : paikka}
+      kuka={[retki.kuka, paikka].filter(Boolean).join(', ') || undefined}
       tiedot={tiedot}
       lisa={kestot && (
         <div className="kp-mitat" role="group" aria-label={t.valitseKesto}>
@@ -57,12 +59,12 @@ export default function KauppaKortti({ retki, t, sid }: {
           ))}
         </div>
       )}
-      hinnat={hinta ? [{ ennen: hinta.alkaen ? t.alkaen : undefined, arvo: euro(hinta.euroa), alla: t.aikuinen }] : []}
+      hinnat={hinta ? [{ ennen: hinta.alkaen ? t.alkaen : undefined, arvo: euro(hinta.euroa), alla: t.henkilo }] : []}
       // Lapsen hinnan paikalla lukee, kenen kautta varataan, ja mainoksen merkintä on sen vieressä (sääntö 144).
       myyja={<Myyja t={t} />}
       nappi={
         <AffiliateCTA partner="activities" sid={`${sid}_t${paa?.id ?? retki.id}`} destination={`-t${paa?.id ?? retki.id}`} className="vk-nappi" aria-label={varaa(paa?.kesto)}>
-          {hinta ? t.valitsePaiva : t.katsoHinta}
+          {hinta ? t.varaa : t.katsoHinta}
         </AffiliateCTA>
       }
     />
