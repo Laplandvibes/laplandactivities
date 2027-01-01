@@ -181,3 +181,11 @@
 .kp-yla h1:is(:lang(ja), :lang(ko), :lang(fr), :lang(es)) { max-width: 12.5em; font-size: clamp(26px, 7.3vw, 36px); line-height: 1.1; }
 @media (min-width: 640px) { .kp-yla h1:is(:lang(ja), :lang(ko), :lang(fr), :lang(es)) { max-width: none; font-size: 40px; } }
 @media (min-width: 1024px) { .kp-yla h1:is(:lang(ja), :lang(ko), :lang(fr), :lang(es)) { max-width: 12.5em; font-size: clamp(40px, .112 * var(--kp-nakyy), 84px); } }
+
+/* Kapein puhelin (360 px): hakukenttien valinnat ja napin teksti mahtuvat kokonaan joka kielellä. */
+@media (max-width: 379.98px) {
+  .kp-haku .va-kentta .va-arvo { padding: 22px 29px 4px 10px; font-size: 14.5px; letter-spacing: -.035em; }
+  .kp-haku .va-kentta .va-nimi { left: 10px; }
+  .kp-haku .va-kentta > svg { right: 5px; width: 22px; height: 22px; padding: 4px; }
+  .kp-haku .kp-hae { gap: 4px; padding-inline: 8px; font-size: 14.5px; letter-spacing: -.02em; }
+}

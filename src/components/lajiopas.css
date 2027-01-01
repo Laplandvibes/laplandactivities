@@ -29,3 +29,4 @@
   .lo-kortit::-webkit-scrollbar { display: none; }
   .lo-kortit > * { flex: none; width: 86%; scroll-snap-align: start; }
 }
+@media (max-width: 379.98px) { .lo-kortti .vk-tiedot li { white-space: normal; } }
