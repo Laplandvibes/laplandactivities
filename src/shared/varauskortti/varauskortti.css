@@ -12,24 +12,27 @@
 .vk-levy .vk-tiedot { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 10px; list-style: none; font-size: 15px; font-weight: 600; line-height: 1.3; color: #002F6C; }
 .vk-tiedot li { display: flex; align-items: center; gap: 6px; white-space: nowrap; }
 .vk-tiedot svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
-.vk-hinnat { display: grid; grid-template-columns: 1fr 1fr; margin: 14px 0; padding-top: 12px; border-top: 1px solid #DCE7F3; }
+/* Hinta on aina heti napin yläpuolella: kun kortti venyy rivin korkeimman mukaan, tyhjä tila jää hinnan yläpuolelle. */
+.vk-levy > :has(+ .vk-hinnat) { margin-bottom: 14px; }
+.vk-hinnat { display: grid; grid-template-columns: 1fr 1fr; margin: auto 0 14px; padding-top: 12px; border-top: 1px solid #DCE7F3; }
 .vk-hinnat p:only-child { grid-column: 1 / -1; }
 .vk-hinnat p + p { padding-left: 18px; border-left: 1px solid #DCE7F3; }
 .vk-hinnat b { display: block; font-size: 28px; font-weight: 780; line-height: 1.05; letter-spacing: -.02em; color: #002F6C; white-space: nowrap; }
 .vk-hinnat small { font-size: 16px; font-weight: 600; letter-spacing: 0; }
 .vk-hinnat span { display: block; margin-top: 2px; font-size: 15px; line-height: 1.35; color: #3F5068; }
-.vk-nappi { display: flex; align-items: center; justify-content: center; min-height: 50px; margin-top: auto; padding: 0 20px; border-radius: 999px; background: #DB2777; color: #fff; font-size: 17px; font-weight: 700; line-height: 1.2; text-align: center; }
+.vk-nappi { display: flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 20px; border-radius: 999px; background: #DB2777; color: #fff; font-size: 17px; font-weight: 700; line-height: 1.2; text-align: center; }
 .vk-nappi:hover { background: #BE185D; color: #fff; }
 .vk-nappi::after { content: ""; position: absolute; inset: 0; }
 .vk-nappi:focus-visible { outline: 3px solid #002F6C; outline-offset: 2px; }
-.vk-levy:not(:has(.vk-hinnat)) .vk-nappi { margin-top: 16px; }
+.vk-levy:not(:has(.vk-hinnat)) .vk-nappi { margin-top: auto; }
+.vk-levy > :has(+ .vk-nappi):not(.vk-hinnat) { margin-bottom: 16px; }
 /* Kuva tekstin viereen, kun solu on tarpeeksi leveä. Kaksi korttia rinnakkain 900 px:stä, ja yksinäinen täyttää rivin. */
 @container vk-solu (min-width: 500px) {
   .vk { flex-direction: row; }
   .vk-kuva { flex: none; width: 40%; aspect-ratio: auto; min-height: 272px; }
   .vk-levy { padding: 20px 22px; }
 }
-@container vk-solu (min-width: 760px) { .vk-kuva { width: 48%; min-height: 320px; } .vk-levy { justify-content: center; padding: 26px 30px; } .vk-levy :is(h3, h4) { font-size: 26px; } .vk-nappi { flex: none; margin-top: 0; } }
+@container vk-solu (min-width: 760px) { .vk-kuva { width: 48%; min-height: 320px; } .vk-levy { justify-content: center; padding: 26px 30px; } .vk-levy :is(h3, h4) { font-size: 26px; } .vk-nappi { flex: none; } .vk-levy .vk-hinnat, .vk-levy:not(:has(.vk-hinnat)) .vk-nappi { margin-top: 0; } }
 .vk-paalla { position: absolute; inset: 0; z-index: 2; pointer-events: none; }
 .vk-paalla > * { pointer-events: auto; }
 .vk-piilo { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
