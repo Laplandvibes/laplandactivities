@@ -4,11 +4,12 @@ import { Link } from 'react-router-dom';
 import { useHtmlLang, useLang, useLocalePath } from '../i18n/useLang';
 import { trackEvent } from '../lib/analytics';
 import { LAJIKUVAT } from '../data/kauppaKuvat';
-import { durationText, euroText } from '../lib/externalBooking';
+import { durationText } from '../lib/externalBooking';
 import { tripHref, type OwnTrip } from '../lib/ownTrips';
 import { kauppaCopy } from '../locales/kauppa';
 import { RETKET } from '../locales/retket';
 import { VARAA } from '../locales/varaa';
+import { euroa } from '../shared/tanaan/muotoilut';
 import Varauskortti, { type VarauskortinHinta, type VarauskortinTieto } from '../shared/varauskortti/Varauskortti';
 import './omatretket.css';
 
@@ -43,9 +44,10 @@ export function OwnTripCard({ trip, placement, showPlace = true, heading = 'h3' 
   const company = trip.company.replace(/ (Oy|Ab|Ltd|Tmi|Ky)$/, '');
   const prices: VarauskortinHinta[] = [];
   if (trip.fromCents !== null) {
-    const euro = euroText(trip.fromCents, locale);
+    // Sama muoto kuin saman sivun muissa korteissa: "125 €" jokaisella kielellä.
+    const euro = euroa(trip.fromCents / 100, locale);
     prices.push(trip.per === null ? { arvo: v.fromOnly.replace('{price}', euro) } : { arvo: euro, alla: trip.per === 'group' ? t.group : t.adult });
-    if (trip.child) prices.push({ arvo: euroText(trip.child.cents, locale), alla: trip.child.ages ? t.childAges.replace('{ages}', trip.child.ages) : t.child });
+    if (trip.child) prices.push({ arvo: euroa(trip.child.cents / 100, locale), alla: trip.child.ages ? t.childAges.replace('{ages}', trip.child.ages) : t.child });
   }
   return (
     <Varauskortti

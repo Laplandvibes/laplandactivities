@@ -275,8 +275,8 @@ const t: KauppaTekstit = {
  "mitaHuomenna": "What's on tomorrow?",
  "seuraavatVapaat": "Next available tours",
  "vapaana": {
-  "yksi": "{paikka} {n} free departure, price {x}",
-  "monta": "{paikka} {n} free departures from {x}"
+  "yksi": "{n} free departure {paikka}, price {x}",
+  "monta": "{n} free departures {paikka} from {x}"
  },
  "eiLahtoja": "We cannot see free departures {missa}. The closest place where we can is {lahin}.",
  "tuisku": {
@@ -823,12 +823,12 @@ const t: KauppaTekstit = {
   "varaa": "Book",
   "varaaNimi": "Book on GetYourGuide, {nimi}",
   "nostoTanaan": {
-   "yksi": "{paikka} {n} free departure, price {x}",
-   "monta": "{paikka} {n} free departures from {x}"
+   "yksi": "{n} free departure {paikka}, price {x}",
+   "monta": "{n} free departures {paikka} from {x}"
   },
   "nostoHuomenna": {
-   "yksi": "{paikka} {n} free departure, price {x}",
-   "monta": "{paikka} {n} free departures from {x}"
+   "yksi": "{n} free departure {paikka}, price {x}",
+   "monta": "{n} free departures {paikka} from {x}"
   }
  }
 };

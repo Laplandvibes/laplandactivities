@@ -11,8 +11,8 @@ const t: KauppaTekstit = {
  "milloinVain": "いつでも",
  "eiRajaa": "上限なし",
  "nayta": {
-  "yksi": "{n}件のツアーを見る",
-  "monta": "{n}件のツアーを見る"
+  "yksi": "{n}件を見る",
+  "monta": "{n}件を見る"
  },
  "retkia": {
   "yksi": "ツアー{n}件",

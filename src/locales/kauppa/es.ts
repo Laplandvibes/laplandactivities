@@ -11,8 +11,8 @@ const t: KauppaTekstit = {
  "milloinVain": "Cualquiera",
  "eiRajaa": "Sin límite",
  "nayta": {
-  "yksi": "Ver {n} excursión",
-  "monta": "Ver {n} excursiones"
+  "yksi": "{n} excursión",
+  "monta": "{n} excursiones"
  },
  "retkia": {
   "yksi": "{n} excursión",
@@ -275,8 +275,8 @@ const t: KauppaTekstit = {
  "mitaHuomenna": "¿Qué hacer mañana?",
  "seuraavatVapaat": "Próximas excursiones libres",
  "vapaana": {
-  "yksi": "{paikka} {n} salida libre, precio {x}",
-  "monta": "{paikka} {n} salidas libres desde {x}"
+  "yksi": "{n} salida libre {paikka}, precio {x}",
+  "monta": "{n} salidas libres {paikka} desde {x}"
  },
  "eiLahtoja": "No vemos salidas libres {missa}. El lugar más cercano donde sí las vemos es {lahin}.",
  "tuisku": {
@@ -823,12 +823,12 @@ const t: KauppaTekstit = {
   "varaa": "Reservar",
   "varaaNimi": "Reservar en GetYourGuide, {nimi}",
   "nostoTanaan": {
-   "yksi": "{paikka} {n} salida libre, precio {x}",
-   "monta": "{paikka} {n} salidas libres desde {x}"
+   "yksi": "{n} salida libre {paikka}, precio {x}",
+   "monta": "{n} salidas libres {paikka} desde {x}"
   },
   "nostoHuomenna": {
-   "yksi": "{paikka} {n} salida libre, precio {x}",
-   "monta": "{paikka} {n} salidas libres desde {x}"
+   "yksi": "{n} salida libre {paikka}, precio {x}",
+   "monta": "{n} salidas libres {paikka} desde {x}"
   }
  }
 };

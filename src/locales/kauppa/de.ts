@@ -11,8 +11,8 @@ const t: KauppaTekstit = {
  "milloinVain": "Jederzeit",
  "eiRajaa": "Keine Grenze",
  "nayta": {
-  "yksi": "{n} Tour anzeigen",
-  "monta": "{n} Touren anzeigen"
+  "yksi": "{n} Tour",
+  "monta": "{n} Touren"
  },
  "retkia": {
   "yksi": "{n} Tour",
@@ -275,8 +275,8 @@ const t: KauppaTekstit = {
  "mitaHuomenna": "Was geht morgen?",
  "seuraavatVapaat": "Nächste freie Touren",
  "vapaana": {
-  "yksi": "{paikka} {n} freie Abfahrt, Preis {x}",
-  "monta": "{paikka} {n} freie Abfahrten ab {x}"
+  "yksi": "{n} freie Abfahrt {paikka}, Preis {x}",
+  "monta": "{n} freie Abfahrten {paikka} ab {x}"
  },
  "eiLahtoja": "Wir sehen keine freien Abfahrten {missa}. Der nächste Ort, für den wir sie sehen, ist {lahin}.",
  "tuisku": {
@@ -823,12 +823,12 @@ const t: KauppaTekstit = {
   "varaa": "Buchen",
   "varaaNimi": "Auf GetYourGuide buchen, {nimi}",
   "nostoTanaan": {
-   "yksi": "{paikka} {n} freie Abfahrt, Preis {x}",
-   "monta": "{paikka} {n} freie Abfahrten ab {x}"
+   "yksi": "{n} freie Abfahrt {paikka}, Preis {x}",
+   "monta": "{n} freie Abfahrten {paikka} ab {x}"
   },
   "nostoHuomenna": {
-   "yksi": "{paikka} {n} freie Abfahrt, Preis {x}",
-   "monta": "{paikka} {n} freie Abfahrten ab {x}"
+   "yksi": "{n} freie Abfahrt {paikka}, Preis {x}",
+   "monta": "{n} freie Abfahrten {paikka} ab {x}"
   }
  }
 };

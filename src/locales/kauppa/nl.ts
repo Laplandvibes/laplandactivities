@@ -275,8 +275,8 @@ const t: KauppaTekstit = {
  "mitaHuomenna": "Wat te doen morgen?",
  "seuraavatVapaat": "Eerstvolgende vrije tochten",
  "vapaana": {
-  "yksi": "{paikka} {n} vrij vertrek, prijs {x}",
-  "monta": "{paikka} {n} vrije vertrekken vanaf {x}"
+  "yksi": "{n} vrij vertrek {paikka}, prijs {x}",
+  "monta": "{n} vrije vertrekken {paikka} vanaf {x}"
  },
  "eiLahtoja": "Wij zien geen vrije vertrekken {missa}. De dichtstbijzijnde plaats waar wij ze zien is {lahin}.",
  "tuisku": {
@@ -823,12 +823,12 @@ const t: KauppaTekstit = {
   "varaa": "Boeken",
   "varaaNimi": "Boek op GetYourGuide, {nimi}",
   "nostoTanaan": {
-   "yksi": "{paikka} {n} vrij vertrek, prijs {x}",
-   "monta": "{paikka} {n} vrije vertrekken vanaf {x}"
+   "yksi": "{n} vrij vertrek {paikka}, prijs {x}",
+   "monta": "{n} vrije vertrekken {paikka} vanaf {x}"
   },
   "nostoHuomenna": {
-   "yksi": "{paikka} {n} vrij vertrek, prijs {x}",
-   "monta": "{paikka} {n} vrije vertrekken vanaf {x}"
+   "yksi": "{n} vrij vertrek {paikka}, prijs {x}",
+   "monta": "{n} vrije vertrekken {paikka} vanaf {x}"
   }
  }
 };
