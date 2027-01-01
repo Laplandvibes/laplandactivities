@@ -143,9 +143,14 @@ const loaders: Record<Exclude<Lang, 'fi'>, () => Promise<{ default: KauppaTeksti
   en: () => import('./kauppa/en'), de: () => import('./kauppa/de'), ja: () => import('./kauppa/ja'), es: () => import('./kauppa/es'), 'pt-BR': () => import('./kauppa/ptBR'), 'zh-CN': () => import('./kauppa/zhCN'),
   ko: () => import('./kauppa/ko'), fr: () => import('./kauppa/fr'), it: () => import('./kauppa/it'), nl: () => import('./kauppa/nl'), sv: () => import('./kauppa/sv'),
 };
-export const isKauppaLoaded = (lang: Lang): boolean => KAUPPA[lang] !== undefined;
+/**
+ * Kielet, joilla kauppa on julki. Vesa 1.1.2027 "kauppa kyllä": ensin suomeksi, muut 11 kieltä perässä. Muilla kielillä sivut ovat
+ * entiset. Kieli avataan lisäämällä se tähän ja reitin /tours riville `locales` (scripts/routes.json).
+ */
+export const KAUPAN_KIELET: readonly Lang[] = ['fi'];
+export const isKauppaLoaded = (lang: Lang): boolean => KAUPPA[lang] !== undefined || !KAUPAN_KIELET.includes(lang);
 export async function loadKauppa(lang: Lang): Promise<void> {
-  if (lang === 'fi' || KAUPPA[lang]) return;
+  if (lang === 'fi' || KAUPPA[lang] || !KAUPAN_KIELET.includes(lang)) return;
   const t = (await loaders[lang]()).default;
   KAUPPA[lang] = { ...t, kumppanilinkki: KUMPPANILINKKI[lang], tanaan: { ...t.tanaan, kumppanilinkki: KUMPPANILINKKI[lang] } };
 }

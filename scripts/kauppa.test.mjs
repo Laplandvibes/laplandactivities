@@ -235,7 +235,9 @@ test('retkilistalla on oma HTML jokaisella kielellä, samalla otsikolla kuin siv
   const { readFileSync } = await import('node:fs');
   const d = JSON.parse(readFileSync(new URL('../scripts/routes.json', import.meta.url), 'utf8'));
   const r = (Array.isArray(d) ? d : d.routes).find((x) => x.path === '/tours');
-  assert.equal(r.locales, undefined);
+  // Reitti rakennetaan vain kielille, joilla kauppa on julki (locales/kauppa.ts KAUPAN_KIELET).
+  const julki = readFileSync(new URL('../src/locales/kauppa.ts', import.meta.url), 'utf8').match(/KAUPAN_KIELET: readonly Lang\[\] = \[([^\]]*)\]/)[1].match(/[\w-]+/g);
+  assert.deepEqual(r.locales, julki);
   for (const [l, f] of Object.entries({ en: 'en', de: 'de', ja: 'ja', es: 'es', 'pt-BR': 'ptBR', 'zh-CN': 'zhCN', ko: 'ko', fr: 'fr', it: 'it', nl: 'nl', sv: 'sv' })) {
     const t = (await import(`../src/locales/kauppa/${f}.ts`)).default;
     assert.equal(r.fallbackTitleByLang[l], t.lista.title, l);
