@@ -51,7 +51,7 @@ const fi: SectionCopy = {
     },
     firstThings: {
       title: 'Hoida ensin nämä kaksi asiaa',
-      body1: 'Jos kalastat vieheellä ja olet 18–69-vuotias, maksat kalastonhoitomaksun. Vuosina 2026 ja 2027 se on 47 € vuodessa, 16 € viikossa tai 6 € päivässä. Muut eivät maksa sitä. Maksulla saat kalastaa vieheellä yhdellä vavalla. Koskiin, erityiskohteisiin ja usealle vavalle tarvitset lisäksi luvan.',
+      body1: 'Jos kalastat vieheellä, olet täyttänyt 18 vuotta ja syntynyt vuonna 1959 tai myöhemmin, maksat kalastonhoitomaksun. Vuosina 2026 ja 2027 se on 47 € vuodessa, 16 € viikossa tai 6 € päivässä. Muut eivät maksa sitä. Maksulla saat kalastaa vieheellä yhdellä vavalla. Koskiin, erityiskohteisiin ja usealle vavalle tarvitset lisäksi luvan.',
       body2: 'Onkia ja pilkkiä saa ilman maksua ja lupaa. Tämä ei koske lohijokien koskia eikä kiellettyjä paikkoja. Alamitat ovat erilaiset Lapin eteläosassa ja pohjoisosassa. Tarkista oma paikkasi kartalta.',
       feeLink: 'Maksa kalastonhoitomaksu, eräluvat.fi',
       mapLink: 'Katso rajoitukset kartalta, kalastusrajoitus.fi',
@@ -63,7 +63,7 @@ const fi: SectionCopy = {
         {
           name: 'Tornio–Muonio–Könkämäeno',
           badge: 'Vuoden 2027 säännöt tulossa',
-          body: 'Täällä sai kesällä 2026 kalastaa lohta, kun Tenolla se oli kielletty. Joki on Suomen ja Ruotsin rajalla. Hyviä paikkoja on Pellossa, Kolarissa, Muoniossa ja Enontekiöllä. Kesällä 2026 lohta sai kalastaa 8.6.–15.8.',
+          body: 'Täällä sai kesällä 2026 kalastaa lohta, kun Tenolla se oli kielletty. Joki on Suomen ja Ruotsin rajalla. Hyviä paikkoja on Pellossa, Kolarissa, Muoniossa ja Enontekiöllä. Kesällä 2026 lohta sai kalastaa 8.6.–25.8. Säännöt olivat tiukemmat 16.–25.8.',
           crNote: 'Päästä jokainen taimen takaisin. Kun olet saanut kaksi lohta, lopeta lohen kalastus.',
           officialLabel: 'Osta lupa, eräluvat.fi alue 2502',
         },
@@ -111,7 +111,7 @@ const fi: SectionCopy = {
     tornioBox: {
       title: 'Tornionjoen lohi, ennen ensimmäistä heittoa',
       facts: [
-        { value: "8.6.–15.8.", label: "Lohta sai kalastaa kesällä 2026, alku klo 19" },
+        { value: "8.6.–25.8.", label: "Lohta sai kalastaa kesällä 2026, alku klo 19" },
         { value: "1", label: "lohi päivässä" },
         { value: "2", label: "lohta koko kesänä" },
         { value: "50 cm", label: "lohen alamitta" },
@@ -138,7 +138,7 @@ const fi: SectionCopy = {
     },
     licenses: {
       title: 'Luvat ja maksut',
-      fee: 'Vuosina 2026 ja 2027 kalastonhoitomaksu on 47 € vuodessa, 16 € viikossa tai 6 € päivässä. Sen maksaa 18–69-vuotias, joka kalastaa vieheellä. Maksua ei tarvita, jos täytit 65 vuotta viimeistään 31.12.2023. Pidä kuitti mukana.',
+      fee: 'Vuosina 2026 ja 2027 kalastonhoitomaksu on 47 € vuodessa, 16 € viikossa tai 6 € päivässä. Sen maksaa 18 vuotta täyttänyt, joka kalastaa vieheellä. Vuonna 1958 tai aiemmin syntyneet eivät maksa. Pidä kuitti mukana.',
       freeRights: 'Onkiminen, pilkkiminen ja silakan litkaaminen ovat maksuttomia kaikille. Koskissa ja kielletyissä paikoissa niitä ei saa tehdä ilman lupaa.',
       waterPermits: 'Kalastonhoitomaksulla saat kalastaa vieheellä yhdellä vavalla. Koskiin, erityiskohteisiin ja usealle vavalle tarvitset oman luvan. Valtion vesien luvat ovat sivulla eräluvat.fi. Muualla luvan myy paikallinen osakaskunta. Tenolla ja Tornionjoella on oma lupa.',
       sizesTitle: 'Kuinka iso kalan pitää olla',
@@ -215,11 +215,11 @@ const fi: SectionCopy = {
         },
         {
           q: 'Kuka maksaa kalastonhoitomaksun?',
-          a: '18–69-vuotias, joka kalastaa vieheellä. Vuosina 2026 ja 2027 maksu on 47 € vuodessa, 16 € viikossa tai 6 € päivässä. Maksua ei tarvita, jos täytit 65 vuotta viimeistään 31.12.2023.',
+          a: '18 vuotta täyttänyt, joka kalastaa vieheellä. Vuosina 2026 ja 2027 maksu on 47 € vuodessa, 16 € viikossa tai 6 € päivässä. Vuonna 1958 tai aiemmin syntyneet eivät maksa.',
         },
         {
           q: 'Missä voin kalastaa lohta Lapissa?',
-          a: 'Tornionjoella ja Simojoella. Kesällä 2026 Tornionjoella sai kalastaa 8.6.–15.8. Tenolla lohen kalastus oli silloin kielletty. Tarkista uudet säännöt ennen matkaa.',
+          a: 'Tornionjoella ja Simojoella. Kesällä 2026 Tornionjoella sai kalastaa lohta 8.6.–25.8. Säännöt olivat tiukemmat 16.–25.8. Tenolla lohen kalastus oli silloin kielletty. Tarkista uudet säännöt ennen matkaa.',
         },
         {
           q: 'Miksi alamitta on eri paikoissa eri?',

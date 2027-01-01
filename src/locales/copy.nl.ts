@@ -51,7 +51,7 @@ const nl: SectionCopy = {
     },
     firstThings: {
       title: "Twee dingen om eerst te regelen",
-      body1: "Als u met kunstaas vist en 18 tot en met 69 jaar oud bent, betaalt u de nationale visheffing. In 2026 en 2027 kost die € 47 per jaar, € 16 per week of € 6 per dag. Anderen hoeven die niet te betalen. Met de heffing mag u met kunstaas en één hengel vissen. Voor stroomversnellingen, speciale locaties en meerdere hengels hebt u daarnaast een vergunning nodig.",
+      body1: "Als u met kunstaas vist, 18 jaar of ouder bent en in 1959 of later bent geboren, betaalt u de nationale visheffing. In 2026 en 2027 kost die € 47 per jaar, € 16 per week of € 6 per dag. Anderen hoeven die niet te betalen. Met de heffing mag u met kunstaas en één hengel vissen. Voor stroomversnellingen, speciale locaties en meerdere hengels hebt u daarnaast een vergunning nodig.",
       body2: "Vissen met een dobber en ijsvissen mag u zonder heffing en zonder vergunning. Dit geldt niet in stroomversnellingen van zalmrivieren en op verboden plekken. De minimummaten zijn in het zuiden van Lapland anders dan in het noorden. Controleer uw eigen plek op de kaart.",
       feeLink: "Nationale visheffing betalen, eräluvat.fi",
       mapLink: "Beperkingen op de kaart bekijken, kalastusrajoitus.fi",
@@ -63,7 +63,7 @@ const nl: SectionCopy = {
         {
           name: "Tornio–Muonio–Könkämäeno",
           badge: "Regels voor 2027 volgen",
-          body: "In de zomer van 2026 mocht u hier op zalm vissen, terwijl dat in de Teno verboden was. De rivier ligt op de grens tussen Finland en Zweden. Goede plekken vindt u in Pello, Kolari, Muonio en Enontekiö. In de zomer van 2026 mocht u van 8 juni tot en met 15 augustus op zalm vissen.",
+          body: "In de zomer van 2026 mocht u hier op zalm vissen, terwijl dat in de Teno verboden was. De rivier ligt op de grens tussen Finland en Zweden. Goede plekken vindt u in Pello, Kolari, Muonio en Enontekiö. In de zomer van 2026 mocht u van 8 juni tot en met 25 augustus op zalm vissen, met strengere regels vanaf 16 augustus.",
           crNote: "Zet elke forel terug. Hebt u twee zalmen gevangen, stop dan met vissen op zalm.",
           officialLabel: "Vergunning kopen, eräluvat.fi gebied 2502",
         },
@@ -111,7 +111,7 @@ const nl: SectionCopy = {
     tornioBox: {
       title: "Tornio-zalm, voordat u uitwerpt",
       facts: [
-        { value: "8 jun–15 aug", label: "Zalmvissen in de zomer van 2026, start 19.00 uur" },
+        { value: "8 jun–25 aug", label: "Zalmvissen in de zomer van 2026, start 19.00 uur" },
         { value: "1", label: "zalm per dag" },
         { value: "2", label: "zalmen in de hele zomer" },
         { value: "50 cm", label: "minimummaat zalm" },
@@ -138,7 +138,7 @@ const nl: SectionCopy = {
     },
     licenses: {
       title: "Vergunningen en heffingen",
-      fee: "In 2026 en 2027 kost de nationale visheffing € 47 per jaar, € 16 per week of € 6 per dag. Iedereen van 18 tot en met 69 jaar die met kunstaas vist, moet die betalen. De heffing is niet nodig als u uiterlijk op 31 december 2023 de leeftijd van 65 jaar had bereikt. Houd het betaalbewijs bij u.",
+      fee: "In 2026 en 2027 kost de nationale visheffing € 47 per jaar, € 16 per week of € 6 per dag. Iedereen van 18 jaar of ouder die met kunstaas vist, moet die betalen. Bent u in 1958 of eerder geboren, dan betaalt u niet. Houd het betaalbewijs bij u.",
       freeRights: "Vissen met een dobber, ijsvissen en haring vangen met een haringtuig zijn voor iedereen gratis. In stroomversnellingen en op verboden plekken mag dit niet zonder vergunning.",
       waterPermits: "Met de nationale visheffing mag u met kunstaas en één hengel vissen. Voor stroomversnellingen, speciale locaties en meerdere hengels hebt u een aparte vergunning nodig. Vergunningen voor staatswateren vindt u op eräluvat.fi. Op andere plekken verkoopt de plaatselijke visvereniging de vergunning. De Teno en de Tornio hebben elk een eigen vergunning.",
       sizesTitle: "Hoe groot de vis moet zijn",
@@ -215,11 +215,11 @@ const nl: SectionCopy = {
         },
         {
           q: "Wie betaalt de nationale visheffing?",
-          a: "Iedereen van 18 tot en met 69 jaar die met kunstaas vist. In 2026 en 2027 kost de heffing € 47 per jaar, € 16 per week of € 6 per dag. U hoeft niet te betalen als u uiterlijk op 31 december 2023 65 jaar bent geworden.",
+          a: "Iedereen van 18 jaar of ouder die met kunstaas vist. In 2026 en 2027 kost de heffing € 47 per jaar, € 16 per week of € 6 per dag. Bent u in 1958 of eerder geboren, dan betaalt u niet.",
         },
         {
           q: "Waar kan ik in Lapland op zalm vissen?",
-          a: "Op de Tornio en de Simojoki. In de zomer van 2026 mocht u op de Tornio vissen van 8 juni tot en met 15 augustus. De Teno was toen gesloten voor zalmvissers. Controleer de nieuwe regels voor uw reis.",
+          a: "Op de Tornio en de Simojoki. In de zomer van 2026 mocht u op de Tornio op zalm vissen van 8 juni tot en met 25 augustus, met strengere regels vanaf 16 augustus. De Teno was toen gesloten voor zalmvissers. Controleer de nieuwe regels voor uw reis.",
         },
         {
           q: "Waarom is de minimummaat niet overal gelijk?",

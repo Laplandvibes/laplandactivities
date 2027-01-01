@@ -51,7 +51,7 @@ const de: SectionCopy = {
     },
     firstThings: {
       title: 'Zwei Dinge, die zuerst zu klären sind',
-      body1: 'Wenn Sie mit Kunstköder angeln und 18–69 Jahre alt sind, zahlen Sie die staatliche Fischereiabgabe. In den Jahren 2026 und 2027 kostet sie 47 € im Jahr, 16 € pro Woche oder 6 € pro Tag. Andere zahlen sie nicht. Mit der Abgabe dürfen Sie mit einer Rute und Kunstköder angeln. Für Stromschnellen, Spezialgewässer und mehrere Ruten brauchen Sie zusätzlich eine Genehmigung.',
+      body1: 'Wenn Sie mit Kunstköder angeln, mindestens 18 Jahre alt sind und 1959 oder später geboren wurden, zahlen Sie die staatliche Fischereiabgabe. In den Jahren 2026 und 2027 kostet sie 47 € im Jahr, 16 € pro Woche oder 6 € pro Tag. Andere zahlen sie nicht. Mit der Abgabe dürfen Sie mit einer Rute und Kunstköder angeln. Für Stromschnellen, Spezialgewässer und mehrere Ruten brauchen Sie zusätzlich eine Genehmigung.',
       body2: 'Stippangeln und Eisangeln sind ohne Abgabe und ohne Genehmigung erlaubt. Das gilt nicht für Stromschnellen in Lachsflüssen und nicht für gesperrte Stellen. Im Süden und im Norden Lapplands gelten unterschiedliche Mindestmaße. Prüfen Sie Ihren Angelplatz auf der Karte.',
       feeLink: 'Fischereiabgabe zahlen, eräluvat.fi',
       mapLink: 'Beschränkungen auf der Karte ansehen, kalastusrajoitus.fi',
@@ -63,7 +63,7 @@ const de: SectionCopy = {
         {
           name: 'Tornio–Muonio–Könkämäeno',
           badge: 'Regeln für 2027 folgen',
-          body: 'Im Sommer 2026 durfte man hier auf Lachs angeln, während der Teno für Lachs gesperrt war. Der Fluss liegt an der Grenze zwischen Finnland und Schweden. Gute Stellen gibt es in Pello, Kolari, Muonio und Enontekiö. Im Sommer 2026 durfte man vom 8. Juni bis 15. August auf Lachs angeln.',
+          body: 'Im Sommer 2026 durfte man hier auf Lachs angeln, während der Teno für Lachs gesperrt war. Der Fluss liegt an der Grenze zwischen Finnland und Schweden. Gute Stellen gibt es in Pello, Kolari, Muonio und Enontekiö. Im Sommer 2026 durfte man vom 8. Juni bis 25. August auf Lachs angeln, ab dem 16. August nach strengeren Regeln.',
           crNote: 'Setzen Sie jede Forelle zurück. Wenn Sie zwei Lachse gefangen haben, beenden Sie das Lachsangeln.',
           officialLabel: 'Genehmigung kaufen, eräluvat.fi Gebiet 2502',
         },
@@ -111,7 +111,7 @@ const de: SectionCopy = {
     tornioBox: {
       title: 'Tornio-Lachs, vor dem ersten Wurf',
       facts: [
-        { value: "8.6.–15.8.", label: "Lachsangeln im Sommer 2026, Beginn 19 Uhr" },
+        { value: "8.6.–25.8.", label: "Lachsangeln im Sommer 2026, Beginn 19 Uhr" },
         { value: "1", label: "Lachs pro Tag" },
         { value: "2", label: "Lachse im ganzen Sommer" },
         { value: "50 cm", label: "Mindestmaß Lachs" },
@@ -138,7 +138,7 @@ const de: SectionCopy = {
     },
     licenses: {
       title: 'Lizenzen & Genehmigungen',
-      fee: 'In den Jahren 2026 und 2027 kostet die staatliche Fischereiabgabe 47 € im Jahr, 16 € pro Woche oder 6 € pro Tag. Alle von 18 bis 69 Jahren, die mit Kunstköder angeln, müssen sie zahlen. Sie entfällt, wenn Sie spätestens am 31. Dezember 2023 Ihren 65. Geburtstag hatten. Tragen Sie die Quittung bei sich.',
+      fee: 'In den Jahren 2026 und 2027 kostet die staatliche Fischereiabgabe 47 € im Jahr, 16 € pro Woche oder 6 € pro Tag. Alle ab 18 Jahren, die mit Kunstköder angeln, müssen sie zahlen. Wer 1958 oder früher geboren ist, zahlt nicht. Tragen Sie die Quittung bei sich.',
       freeRights: 'Stippangeln, Eisangeln und das Angeln mit dem Heringsvorfach sind für alle kostenlos. In Stromschnellen und an gesperrten Stellen ist das alles ohne Genehmigung verboten.',
       waterPermits: 'Mit der staatlichen Fischereiabgabe dürfen Sie mit einer Rute und Kunstköder angeln. Für Stromschnellen, Spezialgewässer und mehrere Ruten brauchen Sie eine eigene Genehmigung. Genehmigungen für staatliche Gewässer gibt es auf eräluvat.fi. Anderswo verkauft sie die örtliche Fischereigenossenschaft. Für den Teno und den Tornio gibt es jeweils eine eigene Genehmigung.',
       sizesTitle: 'Wie groß der Fisch sein muss',
@@ -215,11 +215,11 @@ const de: SectionCopy = {
         },
         {
           q: 'Wer zahlt die Fischereiabgabe?',
-          a: 'Alle von 18 bis 69 Jahren, die mit Kunstköder angeln. In den Jahren 2026 und 2027 kostet die Abgabe 47 € im Jahr, 16 € pro Woche oder 6 € pro Tag. Sie entfällt, wenn Sie spätestens am 31. Dezember 2023 Ihren 65. Geburtstag hatten.',
+          a: 'Alle ab 18 Jahren, die mit Kunstköder angeln. In den Jahren 2026 und 2027 kostet die Abgabe 47 € im Jahr, 16 € pro Woche oder 6 € pro Tag. Wer 1958 oder früher geboren ist, zahlt nicht.',
         },
         {
           q: 'Wo kann ich in Lappland auf Lachs angeln?',
-          a: 'Am Tornio und am Simojoki. Im Sommer 2026 durfte man am Tornio vom 8. Juni bis 15. August angeln. Der Teno war damals für Lachs gesperrt. Prüfen Sie die neuen Regeln vor der Reise.',
+          a: 'Am Tornio und am Simojoki. Im Sommer 2026 durfte man am Tornio vom 8. Juni bis 25. August auf Lachs angeln, ab dem 16. August nach strengeren Regeln. Der Teno war damals für Lachs gesperrt. Prüfen Sie die neuen Regeln vor der Reise.',
         },
         {
           q: 'Warum ist das Mindestmaß nicht überall gleich?',
