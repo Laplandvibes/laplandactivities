@@ -30,7 +30,7 @@ const d: LangData = {
     },
     "culture": {
       "name": "Kultur und Erbe",
-      "description": "Sámi-Museum Siida, Weihnachtsmanndorf, Schneehotel, Arktikum, Goldwaschen und die Amethystmine in Luosto."
+      "description": "Sámi-Museum Siida, Weihnachtsmanndorf, Arktikum, Goldwaschen und die Amethystmine in Luosto."
     },
     "summer": {
       "name": "Sommerabenteuer",

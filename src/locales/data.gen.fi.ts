@@ -30,7 +30,7 @@ const d: LangData = {
     },
     "culture": {
       "name": "Kulttuuri ja perintö",
-      "description": "Saamelaismuseo Siida, Joulupukin Pajakylä, lumihotelli, Arktikum, kullanhuuhdonta ja Luoston ametistikaivos."
+      "description": "Saamelaismuseo Siida, Joulupukin Pajakylä, Arktikum, kullanhuuhdonta ja Luoston ametistikaivos."
     },
     "summer": {
       "name": "Kesäseikkailut",
