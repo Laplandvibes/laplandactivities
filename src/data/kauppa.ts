@@ -141,7 +141,6 @@ export const KAUPPA_RETKET: readonly KauppaRetki[] = [
   { id: '540471', nimi: 'Perinteinen sauna ja avanto', lajit: ['sauna'], paikat: ['rovaniemi'], kesto: h(1.5), kuka: 'Pajasauna' },
   { id: '1167518', nimi: 'Savusauna ja jääsauna', lajit: ['sauna'], paikat: ['ruka'], kesto: h(2), kuka: 'Salonki Travels', kk: LUMI },
   { id: '675809', nimi: 'Oma sauna, avanto ja illallinen erämaassa', lajit: ['sauna', 'food'], paikat: ['levi'], kesto: h(4), kuka: 'Soma Adventures', kk: POHJOINEN },
-  { id: '454802', nimi: 'Arctic SnowHotel ja lumisauna', lajit: ['sauna', 'culture'], paikat: ['rovaniemi'], kesto: h(5, 6), kuka: 'Arctic SnowHotel', kk: LUMI },
 
   // ── Ruoka ──
   { id: '1101825', nimi: 'Rovaniemen ruokakierros, neljä maistiaista', lajit: ['food'], paikat: ['rovaniemi'], kesto: h(3.5), kuka: 'Rovaniemi Insider' },
@@ -152,10 +151,8 @@ export const KAUPPA_RETKET: readonly KauppaRetki[] = [
 
   // ── Kulttuuri ──
   { id: '404948', nimi: 'Snowman World, pääsylippu', lajit: ['culture'], paikat: ['rovaniemi'], kuka: 'Snowman World', kk: LUMI },
-  { id: '302863', nimi: 'Vierailu Arctic SnowHotelissa', lajit: ['culture'], paikat: ['rovaniemi'], kesto: h(3.5), kuka: 'Arctic SnowHotel', kk: LUMI },
   { id: '833435', nimi: 'Arktikumin pääsylippu', lajit: ['culture'], paikat: ['rovaniemi'], kuka: 'Arktikum' },
   { id: '434430', nimi: 'Joulupukin Pajakylä oppaan kanssa ja lounas', lajit: ['culture'], paikat: ['rovaniemi'], kesto: h(3), kuka: 'Wonderlapland' },
-  { id: '1074394', nimi: 'Yö Arctic SnowHotelissa', lajit: ['culture'], paikat: ['rovaniemi'], kesto: h(16), kuka: 'Arctic SnowHotel', kk: LUMI },
   { id: '833481', nimi: 'Korundin taidemuseon pääsylippu', lajit: ['culture'], paikat: ['rovaniemi'], kuka: 'Korundi' },
   { id: '1205565', nimi: 'Alvar Aallon Rovaniemi oppaan kanssa', lajit: ['culture'], paikat: ['rovaniemi'], kesto: h(2.5), kuka: 'Arctic Lapland Tours' },
   { id: '1391922', nimi: 'Saamelaismuseo Siida ja Inarin kylä', lajit: ['culture'], paikat: ['saariselka', 'inari'], missa: 'Inari, lähtö Saariselältä', kesto: h(6), kuka: 'Lapland Welcome' },

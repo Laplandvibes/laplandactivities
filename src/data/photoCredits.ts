@@ -177,7 +177,7 @@ export const PHOTO_CREDITS: Record<string, PhotoCredit> = {
   '/images/activities/adventure/kevo-river-frost.webp': { kind: 'own', author: 'LaplandVibes', license: '© LaPeso Oy', place: "Joki tie 4:n varrella Inarin ja Kevon välillä, Inari", date: '2026-10', title: "20261013_103038.jpg" },
   '/images/activities/bear-kuusamo/bear-tree.webp': { kind: 'partner', author: 'Piritta Paija', license: 'Bear Kuusamo', pageUrl: 'https://bearkuusamo.com/' },
   '/images/sembo/arcticTreeHouse-1.webp': { kind: 'partner', author: "Arctic TreeHouse Hotel", license: 'Sembo', pageUrl: "https://arctictreehousehotel.com/", place: "Rovaniemi", date: '2026-09' },
-  '/images/sembo/arcticSnowHotel-1.webp': { kind: 'partner', author: "Arctic SnowHotel & Glass Igloos", license: 'Sembo', pageUrl: "https://arcticsnowhotel.fi/", place: "Rovaniemi", date: '2026-09' },
+  '/images/sembo/apukka-1.webp': { kind: 'partner', author: "Apukka Resort", license: 'Sembo', pageUrl: "https://apukkaresort.fi/", place: "Rovaniemi", date: '2027-01' },
   '/images/sembo/leviHotelSpa-1.webp': { kind: 'partner', author: "Levi Hotel Spa", license: 'Sembo', pageUrl: "https://www.levihotelspa.fi/en/", place: "Levi, Kittilä", date: '2026-09' },
   '/images/sembo/yllaskaltio-2.webp': { kind: 'partner', author: "Lapland Hotels Ylläskaltio", license: 'Sembo', pageUrl: "https://www.laplandhotels.com/", place: "Äkäslompolo, Kolari", date: '2026-09' },
   '/images/sembo/kakslauttanen-4.webp': { kind: 'partner', author: "Kakslauttanen Arctic Resort", license: 'Sembo', pageUrl: "https://www.kakslauttanen.fi/", place: "Saariselkä, Inari", date: '2026-09' },

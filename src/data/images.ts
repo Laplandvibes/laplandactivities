@@ -148,7 +148,7 @@ export const MKT = {
 //   2. Paikkasääntö (Pallas, Kiilopää, Ounasvaara) oli ennen lajia: hiihtokortti sai
 //      kesätunturin, savusaunakortti maisemakuvan.
 //   3. Nimetyllä kohteella oli yksi kuva kahdelle kortille (SantaPark = joulukylä,
-//      Arctic Snow Hotel = Ounasvaaran maisema, kaksi Lainio-korttia, kaksi ametistikorttia).
+//      kaksi Lainio-korttia, kaksi ametistikorttia).
 // Nyt: säännöt ensin OTSIKKOON (vasta jos otsikko ei osu mihinkään, kuvaukseen), sanarajat,
 // järjestys nimetty kohde → laji → paikkamaisema → yleinen, ja nimetyille kohteille omat
 // kuvat. Ruudukko ottaa toisen osuneen säännön kuvan ennen kuin toistaa saman kuvan.
@@ -171,8 +171,6 @@ const KEYWORD_IMAGE: Array<{ match: RegExp; img?: string; imgs?: string[]; vara?
   { match: /arktikum/i,                                                 img: local('activities/culture/arctic-city.webp') },
   { match: /pentik/i,                                                   img: local('activities/culture/ceramics.webp') },
   { match: /\bmuseum\b|museo/i,                                         img: local('activities/culture/arctic-city.webp') },
-  // Arctic SnowHotelista ei ole vapaata kuvaa ⇒ paikaton jäähotellin sisäkuva (Pexels 10937086), ei toisen hotellin nimettyä kuvaa.
-  { match: /arctic snow ?hotel/i,                                       img: local('activities/culture/ice-hotel.webp') },
   // SnowVillage ja Lainio Snow Village ovat SAMA kohde Levin ja Ylläksen listoilla ⇒ kaksi eri kuvaa paikasta (Estormiz, CC0).
   { match: /snow ?village|lainio/i,
         imgs: [local('activities/culture/snow-village.webp'), local('activities/culture/snow-village-2.webp')] },

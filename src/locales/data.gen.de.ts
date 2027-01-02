@@ -321,18 +321,6 @@ const d: LangData = {
       "difficulty": "Einfach",
       "category": "Kultur und Erbe"
     },
-    "rov-arctic-snow-hotel": {
-      "title": "Übernachtung im Arctic Snow Hotel",
-      "description": "Schlafen Sie in einem komplett aus Eis und Schnee gebauten Zimmer bei -5 °C in einem Thermo-Schlafsack. Sauna, Abendessen und Nordlicht-Weckruf inklusive.",
-      "highlights": [
-        "Übernachtung im Eiszimmer",
-        "Nordlicht-Weckruf",
-        "Sauna und Abendessen inklusive"
-      ],
-      "duration": "Übernachtung",
-      "difficulty": "Mittel",
-      "category": "Abenteuer"
-    },
     "rov-ounasvaara-ski": {
       "title": "Ski und Snowboard am Ounasvaara",
       "description": "Fahren Sie Ski auf den Stadtpisten von Rovaniemi. 10 Pisten und Langlaufloipen im Zentrum, ideal für eine schnelle Session zwischen anderen Aktivitäten.",

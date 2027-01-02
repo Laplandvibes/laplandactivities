@@ -261,18 +261,6 @@ const d: LangData = {
       "difficulty": "Lätt",
       "category": "Kultur och kulturarv"
     },
-    "rov-arctic-snow-hotel": {
-      "title": "Övernattning på Arctic Snow Hotel",
-      "description": "Sov i en varm sovsäck i ett rum av is och snö där det är −5 °C. Bastu, middag och norrskensväckning ingår.",
-      "highlights": [
-        "Övernattning i isrum",
-        "Norrskensväckning",
-        "Bastu och middag ingår"
-      ],
-      "duration": "Övernattning",
-      "difficulty": "Medel",
-      "category": "Äventyr"
-    },
     "rov-ounasvaara-ski": {
       "title": "Skidåkning och snowboard på Ounasvaara",
       "description": "Åk skidor i Rovaniemis stadsbackar. 10 pister och längdskidspår mitt i centrum, bra för en snabb åktur mellan andra aktiviteter.",

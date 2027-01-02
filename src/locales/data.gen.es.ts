@@ -261,18 +261,6 @@ const d: LangData = {
       "difficulty": "Fácil",
       "category": "Cultura y patrimonio"
     },
-    "rov-arctic-snow-hotel": {
-      "title": "Noche en el Arctic Snow Hotel",
-      "description": "Duerma en una habitación hecha enteramente de hielo y nieve a -5 °C dentro de un saco de dormir térmico. Incluye sauna, cena y aviso nocturno de aurora boreal.",
-      "highlights": [
-        "Noche en habitación de hielo",
-        "Aviso nocturno de aurora boreal",
-        "Sauna y cena incluidas"
-      ],
-      "duration": "Pernoctación",
-      "difficulty": "Moderado",
-      "category": "Aventura"
-    },
     "rov-ounasvaara-ski": {
       "title": "Esquí y snowboard en Ounasvaara",
       "description": "Esquíe en las pistas urbanas de Rovaniemi. 10 pistas y recorridos de fondo en el centro, cómodos para una sesión rápida entre otras actividades.",

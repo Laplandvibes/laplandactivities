@@ -176,7 +176,7 @@ const guides: Guides = {
     culture: {
       kortit: {
         joulupukki: { nimi: 'Joulupukki', lause: 'Pajakylä oppaan, huskyjen tai porojen kanssa.', nappi: 'Katso {x}', retkia: { yksi: '{n} retki Joulupukin Pajakylään', monta: '{n} retkeä Joulupukin Pajakylään' } },
-        lumi: { nimi: 'Lumesta rakennettua', lause: 'Lumihotelli ja Snowman World.', nappi: 'Katso {x}', retkia: { yksi: '{n} lumikohde', monta: '{n} lumikohdetta' } },
+        lumi: { nimi: 'Lumesta rakennettua', lause: 'Snowman World Rovaniemellä.', nappi: 'Katso {x}', retkia: { yksi: '{n} lumikohde', monta: '{n} lumikohdetta' } },
         museo: { nimi: 'Museot ja ametistit', lause: 'Arktikum, Korundi, Siida ja Luoston kaivos.', nappi: 'Katso {x}', retkia: { yksi: '{n} museo ja kierros', monta: '{n} museota ja kierrosta' } },
         kohteet: { nimi: 'Omin päin', lause: 'Kohteet, joihin et tarvitse retkeä.', nappi: 'Katso {x}', retkia: { yksi: '{n} kohde', monta: '{n} kohdetta' } },
       },

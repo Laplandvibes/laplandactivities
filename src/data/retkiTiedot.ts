@@ -18,7 +18,7 @@ export type Lisatieto = Lisasana | number;
 export const RETKI_LISATIETO: Record<string, Lisatieto> = {
   '462526': 'juoma', '462648': 'juoma', '437502': 'ajat', '331216': 'ajat', '320613': 'ajat', '300556': 'juoma', '301148': 'lounas', '301248': 'ajat',
   '509765': 'lounas', '527869': 18, '195392': 4, '349531': 'lounas', '439000': 8, '388479': 10, '699161': 'ajat', '1120706': 'ajat', '492901': 'juoma', '495118': 'ryhma8',
-  '330931': 'lounas', '54455': 4, '1385664': 18, '192594': 'grilli', '183797': 'grilli', '539112': 'grilli', '540471': 5, '454802': 'kuljetus', '302863': 'kuljetus', '1074394': 'aamiainen',
+  '330931': 'lounas', '54455': 4, '1385664': 18, '192594': 'grilli', '183797': 'grilli', '539112': 'grilli', '540471': 5,
   '1101825': 'maistiaiset', '404948': 'paiva', '833435': 'alle7', '833481': 'alle7', '434430': 'lounas', '486232': 14, '311913': 10, '462678': 'lounas', '1231030': 'kuljetus', '1391700': 'kuljetus',
 };
 export const LISATIETO_IKONI: Record<Lisasana | 'ika', NonNullable<RetkiTieto['ikoni']>> = { ajat: 'ohjaa', lounas: 'ruoka', juoma: 'juoma', grilli: 'ruoka', aamiainen: 'ruoka', maistiaiset: 'ruoka', ryhma8: 'ika', kuljetus: 'haku', alle7: 'ika', paiva: 'kausi', ika: 'ika' };

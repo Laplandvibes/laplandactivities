@@ -321,18 +321,6 @@ const d: LangData = {
       "difficulty": "Helppo",
       "category": "Kulttuuri ja perintö"
     },
-    "rov-arctic-snow-hotel": {
-      "title": "Yöpyminen Arctic Snow Hotelissa",
-      "description": "Nuku kokonaan jäästä ja lumesta tehdyssä -5 °C:n huoneessa lämpimässä makuupussissa. Sauna, illallinen ja revontuliherätys sisältyvät.",
-      "highlights": [
-        "Yöpyminen jäähuoneessa",
-        "Revontuliherätys",
-        "Sauna ja illallinen sisältyvät"
-      ],
-      "duration": "Yöpyminen",
-      "difficulty": "Keskitaso",
-      "category": "Seikkailu"
-    },
     "rov-ounasvaara-ski": {
       "title": "Laskettelu ja lumilautailu Ounasvaaralla",
       "description": "Laske Rovaniemen kaupunkirinteissä. 10 rinnettä ja hiihtolatuja keskustassa, sopii nopeaan käyntiin muiden aktiviteettien lomassa.",

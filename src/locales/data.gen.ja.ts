@@ -321,18 +321,6 @@ const d: LangData = {
       "difficulty": "初級",
       "category": "文化と伝統"
     },
-    "rov-arctic-snow-hotel": {
-      "title": "Arctic Snow Hotelでの宿泊",
-      "description": "-5℃の氷と雪でできた部屋で、保温シュラフにくるまって眠ります。サウナ、ディナー、オーロラのモーニングコール付き。",
-      "highlights": [
-        "氷の部屋での宿泊",
-        "オーロラのモーニングコール",
-        "サウナとディナー付き"
-      ],
-      "duration": "1泊",
-      "difficulty": "中級",
-      "category": "アドベンチャー"
-    },
     "rov-ounasvaara-ski": {
       "title": "オウナスヴァーラでのスキーとスノーボード",
       "description": "ロヴァニエミ市街のゲレンデで滑りましょう。中心部に10本のゲレンデとクロスカントリーコースがあり、他のアクティビティの合間にさっと滑るのに最適です。",

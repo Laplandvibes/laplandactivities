@@ -1,101 +1,101 @@
 {
-  "_ohje": "Sembo-hotellien omat kuvat hoteldealsin fetch-sembo-media.mjs-ajosta 11.9.2026 (Vesan kuvalupa 10.9.: kumppanin oma kuva sille hotellille, johon kortti vie; jos Sembo/Adtraction vastustaa, poista kansio). Eri ruutu kuin hoteldealsin kortissa.",
-  "/images/sembo/levinIglut.webp": {
-    "hotelli": "Golden Crown Levin Iglut",
-    "semboSivu": "sembo.fi hotel-details/2512109",
-    "ehdokas": 4,
-    "alkupera": "hoteldeals public/images/sembo/levinIglut-4.webp",
-    "haettu": "2026-09-11",
-    "lisatty": "2026-09-19"
-  },
-  "/images/sembo/leviHotelSpa.webp": {
-    "hotelli": "Levi Hotel Spa",
-    "semboSivu": "sembo.fi hotel-details/24638",
-    "ehdokas": 2,
-    "alkupera": "hoteldeals public/images/sembo/leviHotelSpa-2.webp",
-    "haettu": "2026-09-11",
-    "lisatty": "2026-09-19"
-  },
-  "/images/sembo/arcticTreeHouse.webp": {
-    "hotelli": "Arctic TreeHouse Hotel",
-    "semboSivu": "sembo.fi hotel-details/922953",
-    "ehdokas": 2,
-    "alkupera": "hoteldeals public/images/sembo/arcticTreeHouse-2.webp",
-    "haettu": "2026-09-11",
-    "lisatty": "2026-09-19"
-  },
-  "/images/sembo/kakslauttanen.webp": {
-    "hotelli": "Kakslauttanen Arctic Resort",
-    "semboSivu": "sembo.fi hotel-details/1679682",
-    "ehdokas": 2,
-    "alkupera": "hoteldeals public/images/sembo/kakslauttanen-2.webp",
-    "haettu": "2026-09-11",
-    "lisatty": "2026-09-19"
-  },
-  "/images/sembo/arcticTreeHouse-1.webp": {
-    "hotelli": "Arctic TreeHouse Hotel",
-    "alkupera": "hoteldeals public/images/sembo/arcticTreeHouse-1.webp",
-    "haettu": "2026-09-11",
-    "lisatty": "2027-01-01"
-  },
-  "/images/sembo/arcticSnowHotel-1.webp": {
-    "hotelli": "Arctic SnowHotel & Glass Igloos",
-    "alkupera": "hoteldeals public/images/sembo/arcticSnowHotel-1.webp",
-    "haettu": "2026-09-11",
-    "lisatty": "2027-01-01"
-  },
-  "/images/sembo/leviHotelSpa-1.webp": {
-    "hotelli": "Levi Hotel Spa",
-    "alkupera": "hoteldeals public/images/sembo/leviHotelSpa-1.webp",
-    "haettu": "2026-09-11",
-    "lisatty": "2027-01-01"
-  },
-  "/images/sembo/yllaskaltio-2.webp": {
-    "hotelli": "Lapland Hotels Ylläskaltio",
-    "alkupera": "hoteldeals public/images/sembo/yllaskaltio-2.webp",
-    "haettu": "2026-12-09",
-    "lisatty": "2027-01-01"
-  },
-  "/images/sembo/breakSokosLevi-1.webp": {
-    "hotelli": "Break Sokos Hotel Levi",
-    "alkupera": "hoteldeals public/images/sembo/breakSokosLevi-1.webp",
-    "haettu": "2026-12-09",
-    "lisatty": "2027-01-01"
-  },
-  "/images/sembo/kakslauttanen-4.webp": {
-    "hotelli": "Kakslauttanen Arctic Resort",
-    "alkupera": "hoteldeals public/images/sembo/kakslauttanen-4.webp",
-    "haettu": "2026-09-11",
-    "lisatty": "2027-01-01"
-  },
-  "/images/sembo/northernLightsVillage-4.webp": {
-    "hotelli": "Northern Lights Village Saariselkä",
-    "alkupera": "hoteldeals public/images/sembo/northernLightsVillage-4.webp",
-    "haettu": "2026-09-11",
-    "lisatty": "2027-01-01"
-  },
-  "/images/sembo/wildernessInari-1.webp": {
-    "hotelli": "Wilderness Hotel Inari & Igloos",
-    "alkupera": "hoteldeals public/images/sembo/wildernessInari-1.webp",
-    "haettu": "2026-12-09",
-    "lisatty": "2027-01-01"
-  },
-  "/images/sembo/hotelInari-2.webp": {
-    "hotelli": "Hotel Inari",
-    "alkupera": "hoteldeals public/images/sembo/hotelInari-2.webp",
-    "haettu": "2026-09-11",
-    "lisatty": "2027-01-01"
-  },
-  "/images/sembo/santasAurora-4.webp": {
-    "hotelli": "Santa's Hotel Aurora & Igloos",
-    "alkupera": "hoteldeals public/images/sembo/santasAurora-4.webp",
-    "haettu": "2026-09-11",
-    "lisatty": "2027-01-01"
-  },
-  "/images/sembo/hotelPyhatunturi-3.webp": {
-    "hotelli": "Hotel Pyhätunturi",
-    "alkupera": "hoteldeals public/images/sembo/hotelPyhatunturi-3.webp",
-    "haettu": "2026-12-09",
-    "lisatty": "2027-01-01"
-  }
+ "_ohje": "Sembo-hotellien omat kuvat hoteldealsin fetch-sembo-media.mjs-ajosta 11.9.2026 (Vesan kuvalupa 10.9.: kumppanin oma kuva sille hotellille, johon kortti vie; jos Sembo/Adtraction vastustaa, poista kansio). Eri ruutu kuin hoteldealsin kortissa.",
+ "/images/sembo/levinIglut.webp": {
+  "hotelli": "Golden Crown Levin Iglut",
+  "semboSivu": "sembo.fi hotel-details/2512109",
+  "ehdokas": 4,
+  "alkupera": "hoteldeals public/images/sembo/levinIglut-4.webp",
+  "haettu": "2026-09-11",
+  "lisatty": "2026-09-19"
+ },
+ "/images/sembo/leviHotelSpa.webp": {
+  "hotelli": "Levi Hotel Spa",
+  "semboSivu": "sembo.fi hotel-details/24638",
+  "ehdokas": 2,
+  "alkupera": "hoteldeals public/images/sembo/leviHotelSpa-2.webp",
+  "haettu": "2026-09-11",
+  "lisatty": "2026-09-19"
+ },
+ "/images/sembo/arcticTreeHouse.webp": {
+  "hotelli": "Arctic TreeHouse Hotel",
+  "semboSivu": "sembo.fi hotel-details/922953",
+  "ehdokas": 2,
+  "alkupera": "hoteldeals public/images/sembo/arcticTreeHouse-2.webp",
+  "haettu": "2026-09-11",
+  "lisatty": "2026-09-19"
+ },
+ "/images/sembo/kakslauttanen.webp": {
+  "hotelli": "Kakslauttanen Arctic Resort",
+  "semboSivu": "sembo.fi hotel-details/1679682",
+  "ehdokas": 2,
+  "alkupera": "hoteldeals public/images/sembo/kakslauttanen-2.webp",
+  "haettu": "2026-09-11",
+  "lisatty": "2026-09-19"
+ },
+ "/images/sembo/arcticTreeHouse-1.webp": {
+  "hotelli": "Arctic TreeHouse Hotel",
+  "alkupera": "hoteldeals public/images/sembo/arcticTreeHouse-1.webp",
+  "haettu": "2026-09-11",
+  "lisatty": "2027-01-01"
+ },
+ "/images/sembo/leviHotelSpa-1.webp": {
+  "hotelli": "Levi Hotel Spa",
+  "alkupera": "hoteldeals public/images/sembo/leviHotelSpa-1.webp",
+  "haettu": "2026-09-11",
+  "lisatty": "2027-01-01"
+ },
+ "/images/sembo/yllaskaltio-2.webp": {
+  "hotelli": "Lapland Hotels Ylläskaltio",
+  "alkupera": "hoteldeals public/images/sembo/yllaskaltio-2.webp",
+  "haettu": "2026-12-09",
+  "lisatty": "2027-01-01"
+ },
+ "/images/sembo/breakSokosLevi-1.webp": {
+  "hotelli": "Break Sokos Hotel Levi",
+  "alkupera": "hoteldeals public/images/sembo/breakSokosLevi-1.webp",
+  "haettu": "2026-12-09",
+  "lisatty": "2027-01-01"
+ },
+ "/images/sembo/kakslauttanen-4.webp": {
+  "hotelli": "Kakslauttanen Arctic Resort",
+  "alkupera": "hoteldeals public/images/sembo/kakslauttanen-4.webp",
+  "haettu": "2026-09-11",
+  "lisatty": "2027-01-01"
+ },
+ "/images/sembo/northernLightsVillage-4.webp": {
+  "hotelli": "Northern Lights Village Saariselkä",
+  "alkupera": "hoteldeals public/images/sembo/northernLightsVillage-4.webp",
+  "haettu": "2026-09-11",
+  "lisatty": "2027-01-01"
+ },
+ "/images/sembo/wildernessInari-1.webp": {
+  "hotelli": "Wilderness Hotel Inari & Igloos",
+  "alkupera": "hoteldeals public/images/sembo/wildernessInari-1.webp",
+  "haettu": "2026-12-09",
+  "lisatty": "2027-01-01"
+ },
+ "/images/sembo/hotelInari-2.webp": {
+  "hotelli": "Hotel Inari",
+  "alkupera": "hoteldeals public/images/sembo/hotelInari-2.webp",
+  "haettu": "2026-09-11",
+  "lisatty": "2027-01-01"
+ },
+ "/images/sembo/santasAurora-4.webp": {
+  "hotelli": "Santa's Hotel Aurora & Igloos",
+  "alkupera": "hoteldeals public/images/sembo/santasAurora-4.webp",
+  "haettu": "2026-09-11",
+  "lisatty": "2027-01-01"
+ },
+ "/images/sembo/hotelPyhatunturi-3.webp": {
+  "hotelli": "Hotel Pyhätunturi",
+  "alkupera": "hoteldeals public/images/sembo/hotelPyhatunturi-3.webp",
+  "haettu": "2026-12-09",
+  "lisatty": "2027-01-01"
+ },
+ "/images/sembo/apukka-1.webp": {
+  "hotelli": "Apukka Resort",
+  "alkupera": "content-hc.sembo.com hotel-code 656849, i.travelapi.com 21000000/20060000/20059200/20059117, kuva 2/100",
+  "haettu": "2027-01-02",
+  "lisatty": "2027-01-02"
+ }
 }

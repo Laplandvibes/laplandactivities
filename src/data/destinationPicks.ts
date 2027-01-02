@@ -92,22 +92,6 @@ export const picksChecked = (slug: string): string => UUDEMPI_TARKISTUS[slug] ??
 export const DESTINATION_PICKS: Record<string, GygPick[]> = {
   rovaniemi: [
     {
-      path: 'rovaniemi-l2653/rovaniemi-arctic-snowhotel-tour-and-snow-sauna-experience-t454802', title: 'Arctic SnowHotel and Snow Sauna Experience', place: 'Rovaniemi', duration: '5–6 h', sid: 'dest_rovaniemi_snowhotel',
-      titles: {
-        fi: "Arctic Snow Hotel - ja lumisaunaelämykset",
-        sv: "Upplevelse med det arktiska snöhotellet och snöbastu",
-        de: "Arctic Snow Hotel und Schneesauna-Erlebnis",
-        es: "Arctic SnowHotel y experiencia en una sauna de nieve",
-        fr: "Arctic SnowHotel et sauna de neige",
-        it: "Arctic SnowHotel e sauna finlandese nella neve",
-        nl: "Arctic SnowHotel en sneeuwsauna",
-        "pt-BR": "Arctic SnowHotel e Sauna de Neve",
-        ja: "アークティック スノー ホテルとスノー サウナ体験",
-        ko: "북극 스노우호텔 & 스노우 사우나 체험",
-        "zh-CN": "北极雪地酒店和雪地桑拿体验",
-      },
-    },
-    {
       path: 'rovaniemi-l2653/rovaniemi-ice-karting-open-race-t311913', title: 'Arctic Ice Karting Tour', place: 'Rovaniemi', duration: '1,5 h', sid: 'dest_rovaniemi_ice_karting',
       titles: {
         fi: "Arctic Ice Karting Tour",

@@ -208,22 +208,6 @@ export const activities: Activity[] = [
     highlights: ['Underground cave', 'Elf school', 'Ice gallery'],
   },
   {
-    id: 'rov-arctic-snow-hotel',
-    title: 'Arctic Snow Hotel Overnight',
-    operator: 'Arctic SnowHotel',
-    destination: 'Rovaniemi',
-    destinationSlug: 'rovaniemi',
-    category: 'Adventure',
-    categorySlug: 'adventure',
-    price: 0,
-    duration: 'Overnight',
-    difficulty: 'Moderate',
-    season: ['winter'],
-    description: 'Sleep in a room made entirely of ice and snow at -5°C in a cosy thermal sleeping bag. Includes sauna, dinner, and aurora wake-up service.',
-    groupSize: '2',
-    highlights: ['Ice room overnight', 'Aurora wake-up call', 'Sauna & dinner included'],
-  },
-  {
     id: 'rov-ounasvaara-ski',
     title: 'Ounasvaara Skiing & Snowboarding',
     operator: 'Ounasvaara Outdoor Resort',
@@ -1467,7 +1451,6 @@ export const GYG_PRODUCT: Record<string, string> = {
   'rov-ice-karting':       'rovaniemi-l2653/rovaniemi-ice-karting-open-race-t311913',                            // [dest] Arctic Ice Karting Tour (ei minikelkkoja)
   'rov-ranua-zoo':         'rovaniemi-l2653/rovaniemi-ranua-s-wildlife-park-ticket-with-transportation-t786889', // [picks] TOURS_PICKS
   'rov-ice-floating':      'rovaniemi-l2653/daytime-ice-floating-rovaniemi-frozen-lake-experience-t486232',      // [catalog] Daytime Ice Floating
-  'rov-arctic-snow-hotel': 'rovaniemi-l2653/rovaniemi-overnight-snowhotel-adventure-t1074394',                   // [catalog] Overnight SnowHotel Adventure
   // Levi
   'lev-ice-karting':       'sirkka-l139331/icekarting-levi-experience-t495459',                                  // [catalog] Levi Ice-Karting Experience
   'lev-samiland':          'kittila-l165074/levi-fell-summit-tour-and-samiland-visit-t988932',                   // [catalog] Fell Summit Tour & Samiland Cultural Visit

@@ -11,7 +11,6 @@
   "rov-ranua-zoo": { "jarjestaja": "SV Travel Rovaniemi", "tapa": "gyg-tuote", "gygTuote": "t786889", "gygTarjoaja": "SV Travel Rovaniemi", "lahde": null, "luettu": "2026-12-08", "huom": "Omaa sivustoa ei löytynyt; yritysrekisterissä toiminimi SV Travel Rovaniemi Tmi (matkatoimisto, Rovaniemi). Tuote on kuljetus ja pääsylippu Ranuan eläinpuistoon." },
   "rov-ice-floating": { "jarjestaja": "Nordic Adventures", "tapa": "gyg-tuote", "gygTuote": "t486232", "gygTarjoaja": "Nordic Adventures", "lahde": "https://www.nordicadventures.fi/adventures/daytime-ice-floating", "luettu": "2026-12-08" },
   "rov-santapark": { "jarjestaja": "SantaPark", "tapa": "virallinen", "lahde": "https://santapark.fi/", "luettu": "2026-12-08" },
-  "rov-arctic-snow-hotel": { "jarjestaja": "Arctic SnowHotel", "tapa": "gyg-tuote", "gygTuote": "t1074394", "gygTarjoaja": "Snowhotel Family", "lahde": "https://arcticsnowhotel.fi/en/", "luettu": "2026-12-08" },
   "rov-ounasvaara-ski": { "jarjestaja": "Ounasvaara Outdoor Resort", "tapa": "virallinen", "lahde": "https://ounasvaara.fi/en/", "luettu": "2026-12-08" },
   "rov-campfire-dinner": { "jarjestaja": "", "tapa": "selaus", "luettu": "2026-12-08" },
   "lev-ski-resort": { "jarjestaja": "Levi Ski Resort", "tapa": "virallinen", "lahde": "https://www.levi.fi/", "luettu": "2026-12-08" },

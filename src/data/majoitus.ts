@@ -35,7 +35,7 @@ const H = {
       ja: 'ロヴァニエミの森に面した大きな窓。サンタクロース村まで車で4分です。', ko: '로바니에미의 숲이 보이는 창. 산타클로스 마을까지 차로 4분입니다.', 'zh-CN': '罗瓦涅米的林景大窗，开车4分钟到圣诞老人村。',
     },
   },
-  arcticSnowHotel: { avain: 'arctic_snowhotel', nimi: 'Arctic SnowHotel & Glass Igloos', kuva: '/images/sembo/arcticSnowHotel-1.webp', haku: 'Arctic SnowHotel, Rovaniemi, Finland', trip: ['1794', '8197351'], sembo: ['FI-1040', '360732'], syy: { fi: 'Lasi-iglu ja sauna 27\u00A0kilometriä Rovaniemen keskustasta.' } },
+  apukka: { avain: 'apukka', nimi: 'Apukka Resort', kuva: '/images/sembo/apukka-1.webp', haku: 'Apukka Resort, Rovaniemi, Finland', trip: ['1794', '9940210'], sembo: ['656849', '360462'], syy: { fi: 'Mökki, jossa sänky on lasikaton alla. Taivas näkyy sängystä.' } },
   leviHotelSpa: { avain: 'levi_hotel_spa', nimi: 'Levi Hotel Spa', kuva: '/images/sembo/leviHotelSpa-1.webp', haku: 'Levi Hotel Spa, Levi, Finland', trip: ['38182', '2164910'], sembo: ['24638', '360006'], syy: { fi: 'Kylpylä ja lastenallas. Gondolihissille kävelet 400\u00A0metriä.' } },
   yllaskaltio: { avain: 'yllaskaltio', nimi: 'Lapland Hotels Ylläskaltio', kuva: '/images/sembo/yllaskaltio-2.webp', haku: 'Lapland Hotels Ylläskaltio, Äkäslompolo, Finland', trip: ['9274', '2150123'], sembo: ['34815', '360523'], syy: { fi: 'Äkäslompolossa. Kansallispuistoon on 3\u00A0kilometriä.' } },
   kakslauttanen: { avain: 'kakslauttanen', nimi: 'Kakslauttanen Arctic Resort', kuva: '/images/sembo/kakslauttanen-4.webp', haku: 'Kakslauttanen Arctic Resort, Saariselkä, Finland', trip: ['56309', '8669535'], sembo: ['1679682', '360014'], syy: { fi: 'Huskytarhalle ja kansallispuistoon kävelet 5\u00A0minuutissa.' } },
@@ -52,7 +52,7 @@ export interface Valikoima { hotellit: readonly Hotelli[]; /** Lomarenkaan mökk
 export const YLEISET: Valikoima = { hotellit: [H.levinIglut, H.arcticTreeHouse], mokit: ['17439'] };
 /** Paikkakunnan omat. Paikka, jota täällä ei ole, näyttää yleiset, ja alin nappi hakee silti sen paikan majoitukset. */
 export const PAIKAN_MAJOITUKSET: Partial<Record<KauppaPaikka, Valikoima>> = {
-  rovaniemi: { hotellit: [H.arcticTreeHouse, H.arcticSnowHotel], mokit: ['17439'] },
+  rovaniemi: { hotellit: [H.arcticTreeHouse, H.apukka], mokit: ['17439'] },
   levi: { hotellit: [H.levinIglut, H.leviHotelSpa], mokit: ['17156'] },
   yllas: { hotellit: [H.yllaskaltio], mokit: ['15152', '15375'] },
   saariselka: { hotellit: [H.kakslauttanen, H.northernLightsVillage], mokit: ['16388'] },

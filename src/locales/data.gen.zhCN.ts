@@ -261,18 +261,6 @@ const d: LangData = {
       "difficulty": "简单",
       "category": "文化与遗产"
     },
-    "rov-arctic-snow-hotel": {
-      "title": "入住 Arctic Snow Hotel",
-      "description": "在 -5°C、完全由冰雪打造的房间里钻进保暖睡袋入眠。含桑拿、晚餐与极光唤醒服务。",
-      "highlights": [
-        "入住冰雪客房",
-        "极光唤醒",
-        "含桑拿与晚餐"
-      ],
-      "duration": "过夜",
-      "difficulty": "中等",
-      "category": "探险"
-    },
     "rov-ounasvaara-ski": {
       "title": "Ounasvaara 滑雪与单板滑雪",
       "description": "在罗瓦涅米市区的雪道上滑雪。市中心有 10 条雪道和越野滑雪路线，非常适合在其他活动之间快速体验一场。",

@@ -261,18 +261,6 @@ const d: LangData = {
       "difficulty": "쉬움",
       "category": "문화와 유산"
     },
-    "rov-arctic-snow-hotel": {
-      "title": "Arctic Snow Hotel 1박",
-      "description": "-5°C의 얼음과 눈으로 만든 방에서 보온 침낭에 들어가 잠을 청하세요. 사우나, 디너, 오로라 모닝콜 서비스 포함.",
-      "highlights": [
-        "얼음 방 1박",
-        "오로라 모닝콜",
-        "사우나와 디너 포함"
-      ],
-      "duration": "1박",
-      "difficulty": "중간",
-      "category": "어드벤처"
-    },
     "rov-ounasvaara-ski": {
       "title": "오우나스바라 스키와 스노보드",
       "description": "로바니에미 시내의 슬로프에서 스키를 즐기세요. 10개의 슬로프와 크로스컨트리 코스가 시내 중심부에 있어 다른 액티비티 사이에 잠시 다녀오기에 좋습니다.",

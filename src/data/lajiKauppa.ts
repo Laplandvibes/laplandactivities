@@ -52,7 +52,7 @@ export const LAJI_RYHMAT: Record<string, readonly LajiRyhma[]> = {
   ],
   culture: [
     { avain: 'joulupukki', mukana: idt('434430', '828814', '301148', '462526'), kuva: '/images/activities/culture/santa-village-winter-768.webp', at: '50% 50%' },
-    { avain: 'lumi', mukana: idt('404948', '302863', '1074394', '454802'), kuva: '/images/activities/culture/snow-village-768.webp', at: '50% 50%' },
+    { avain: 'lumi', mukana: idt('404948'), kuva: '/images/retket/lumiukot-rovaniemi-768.webp', at: '50% 50%' },
     { avain: 'museo', omat: ['culture'], mukana: idt('833435', '833481', '1205565', '1391922', '1073428'), kuva: '/images/activities/culture/amethyst-768.webp', at: '50% 50%', zoom: 1.2 },
     { avain: 'kohteet', paikat: ['rov-santa-village', 'rov-santapark', 'kem-santas-village', 'tor-snowcastle', 'ina-siida-museum', 'pos-pentik', 'saa-gold-panning', 'pyh-amethyst-mine'], kuva: '/images/activities/culture/ceramics-768.webp', at: '50% 50%' },
   ],

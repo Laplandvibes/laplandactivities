@@ -261,18 +261,6 @@ const d: LangData = {
       "difficulty": "Makkelijk",
       "category": "Cultuur en erfgoed"
     },
-    "rov-arctic-snow-hotel": {
-      "title": "Overnachting in Arctic Snow Hotel",
-      "description": "Slaap in een kamer geheel van ijs en sneeuw bij -5 °C in een knusse thermische slaapzak. Inclusief sauna, diner en noorderlichtwekservice.",
-      "highlights": [
-        "Overnachting in ijskamer",
-        "Noorderlichtwekservice",
-        "Sauna en diner inbegrepen"
-      ],
-      "duration": "Overnachting",
-      "difficulty": "Gemiddeld",
-      "category": "Avontuur"
-    },
     "rov-ounasvaara-ski": {
       "title": "Skiën en snowboarden op Ounasvaara",
       "description": "Ski op de stadspistes van Rovaniemi. 10 pistes en langlaufloipes in het centrum, handig voor een korte sessie tussen andere activiteiten.",
