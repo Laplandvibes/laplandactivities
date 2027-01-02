@@ -85,7 +85,6 @@
     "appendSiteName": false,
     "copyKey": "fishing",
     "ogImage": "/og/fishing.jpg",
-    "ogImageByLang": { "fi": "/og/fishing-fi.jpg", "sv": "/og/fishing-sv.jpg", "de": "/og/fishing-de.jpg", "fr": "/og/fishing-fr.jpg", "es": "/og/fishing-es.jpg", "it": "/og/fishing-it.jpg", "nl": "/og/fishing-nl.jpg", "pt-BR": "/og/fishing-pt-br.jpg", "ja": "/og/fishing-ja.jpg", "ko": "/og/fishing-ko.jpg", "zh-CN": "/og/fishing-zh-cn.jpg" },
     "ogCard": {
       "hero": "/images/activities/summer/perhokalastaja-kaylankoski.webp",
       "line": "Ice holes, salmon rivers, king crab",
