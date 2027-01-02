@@ -198,7 +198,7 @@ const kohta = (kk: number, pv: number) => ((kk - 1 + pv / PV[kk - 1]) / 12) * 10
 const tilat = (id: KausiId, kk: number) => VUOSI.find((v) => v.id === id)!.jaksot.filter((j) => j[0] <= kk && j[2] >= kk).map((j) => j[4]);
 /** Joulu–maaliskuu, huhti–toukokuu, kesä–elokuu ja syys–marraskuu. Näitä kuvia ei käytetä muualla sivulla. */
 const KAUSIKUVA = {
-  talvi: { kuva: '/images/activities/fishing/pilkkija-avannolla.webp', kohta: '62% 100%' },
+  talvi: { kuva: '/images/activities/fishing/juuso-kairaa-kemijarvi.webp', kohta: '20% 62%' },
   kevat: { kuva: '/images/activities/fishing/pilkkijat-kemijoki.webp', kohta: '0% 50%' },
   kesa: { kuva: '/images/activities/adventure/kitkajoki-rapids.webp', kohta: '50% 42%' },
   syksy: { kuva: '/images/activities/adventure/kevo-river-frost.webp', kohta: '86% 50%' },
