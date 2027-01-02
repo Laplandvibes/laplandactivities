@@ -8,6 +8,7 @@
 //   2. scripts/og-cards.json (sivustot, joiden prerenderöijä ei lue routes.jsonin ogImagea): reitin kortti
 //      kaikille kielille.
 // Osoitteeseen tulee kortin sisällön tiiviste (?v=), jotta somepalvelut hakevat vaihtuneen kuvan.
+// scripts/og-sarja.txt (vapaaehtoinen) on tiivisteen alussa: sen muutos vaihtaa kaikkien korttien osoitteen.
 import { createHash } from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -30,12 +31,14 @@ if (fs.existsSync(kortitPolku)) {
   }
 }
 
+const sarjaPolku = path.join(CWD, 'scripts', 'og-sarja.txt');
+const SARJA = fs.existsSync(sarjaPolku) ? fs.readFileSync(sarjaPolku, 'utf8').trim() : '';
 const versiot = new Map();
 function versio(slug) {
   if (!versiot.has(slug)) {
     const pari = ['summer', 'winter'].map((k) => path.join(DIST, 'og', `${slug}-${k}.jpg`)).filter((f) => fs.existsSync(f));
     const vajaaSallittu = KIELIPAATE.test(slug);
-    versiot.set(slug, pari.length === 2 || (pari.length === 1 && vajaaSallittu) ? pari.reduce((h, f) => h.update(fs.readFileSync(f)), createHash('sha256')).digest('hex').slice(0, 8) : null);
+    versiot.set(slug, pari.length === 2 || (pari.length === 1 && vajaaSallittu) ? pari.reduce((h, f) => h.update(fs.readFileSync(f)), createHash('sha256').update(SARJA)).digest('hex').slice(0, 8) : null);
   }
   return versiot.get(slug);
 }

@@ -15,6 +15,9 @@
 //
 // Mikä tahansa virhe putoaa talvikorttiin ja sitten sivustokorttiin, joten pahin tapaus on vanha
 // käytös, ei koskaan 500.
+//
+// Välimuisti 10 min (2.1.2027): kun joku avaa uuden ?v=-osoitteen ennen julkaisua (esikatselun og:image osoittaa elävään
+// osoitteeseen), vastaus on vanha kuva. 24 tunnin välimuisti jätti sen WhatsAppiin vuorokaudeksi (laplandactivities, 30 korttia 312:sta).
 export async function onRequest({ request, params, env }) {
   const url = new URL(request.url);
   const slug = String(params.card || '').replace(/\.jpg$/i, '').replace(/[^a-z0-9-]/gi, '');
@@ -29,7 +32,7 @@ export async function onRequest({ request, params, env }) {
     if (!res.ok) return new Response('Share card not found', { status: 404 });
     const headers = new Headers(res.headers);
     headers.set('Content-Type', 'image/jpeg');
-    headers.set('Cache-Control', 'public, max-age=86400');
+    headers.set('Cache-Control', 'public, max-age=600');
     headers.set('X-LV-OG-Season', suora[1]);
     return new Response(res.body, { status: 200, headers });
   }
@@ -42,7 +45,7 @@ export async function onRequest({ request, params, env }) {
       if (!res.ok) continue;
       const headers = new Headers(res.headers);
       headers.set('Content-Type', 'image/jpeg');
-      headers.set('Cache-Control', 'public, max-age=86400');
+      headers.set('Cache-Control', 'public, max-age=600');
       headers.set('X-LV-OG-Season', name === '/og-default.jpg' ? 'fallback' : name.endsWith(`-${season}.jpg`) ? season : `${toinen}-only`);
       return new Response(res.body, { status: 200, headers });
     } catch (_) { /* seuraava ehdokas */ }
