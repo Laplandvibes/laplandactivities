@@ -82,8 +82,7 @@ export default function BookingCTA({ destinationSlug = 'lapland', hotelsQuery = 
   const mokit = useMokit(valikoima.mokit);
   const kentta = (paikka && p ? PAIKAN_KENTTA[paikka] ?? 'RVN' : pickupIata) as Iata;
   const hotellit: readonly Hotelli[] = valikoima.hotellit;
-  const maara = hotellit.length + (mokit?.length ?? valikoima.mokit.length);
-  const kumppanit = majoitusKumppanit(lang, valikoima.mokit.length > 0, hotellit.length > 0 || maara === 0);
+  const kumppanit = majoitusKumppanit(lang, valikoima.mokit.length > 0);
   const otsikko = p && sijat ? p.otsikko.replace('{minne}', sijat.minne) : t.otsikko;
 
   const linkki = (osat: Parameters<typeof buildAffiliateHref>[0]) => buildAffiliateHref({ ...osat, lang });

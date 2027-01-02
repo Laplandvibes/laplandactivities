@@ -8,8 +8,8 @@ const LOGO: Record<MajoitusKumppani, MainosLogo> = {
   trip: { nimi: 'Trip.com', w: 1, h: 1, k: 22 },
   lomarengas: { src: '/images/partners/lomarengas.png', nimi: 'Lomarengas', w: 472, h: 150, k: 34 },
 };
-export const majoitusKumppanit = (lang: Kieli, mokkeja: boolean, hotelleja = true): MajoitusKumppani[] => [
-  ...(hotelleja ? ((lang === 'en' ? ['sembo', 'trip'] : ['fi', 'sv', 'de'].includes(lang) ? ['sembo'] : ['trip']) as MajoitusKumppani[]) : []), ...(mokkeja ? (['lomarengas'] as const) : []),
+export const majoitusKumppanit = (lang: Kieli, mokkeja: boolean): MajoitusKumppani[] => [
+  ...((lang === 'en' ? ['sembo', 'trip'] : ['fi', 'sv', 'de'].includes(lang) ? ['sembo'] : ['trip']) as MajoitusKumppani[]), ...(mokkeja ? (['lomarengas'] as const) : []),
 ];
 
 interface Teksti { otsikko: string; lause: string; ja: string; alue: string; tyypit: readonly [string, string]; varaus: readonly [string, string]; alt: string }
@@ -38,7 +38,7 @@ export interface MajoitusOsat {
   otsikko?: string;
 }
 export function majoitus({ lang, kumppanit, nappi, kohteet, alue, otsikko }: MajoitusOsat): MainosTiedot {
-  const t = TEKSTI[lang], k: MainosKuva = { src: MAJOITUSKUVA.src, srcSet: MAJOITUSKUVA.srcSet, w: MAJOITUSKUVA.w, h: MAJOITUSKUVA.h, alt: t.alt, kohta: '40% 50%' };
+  const t = TEKSTI[lang], k: MainosKuva = { src: MAJOITUSKUVA.src, srcSet: MAJOITUSKUVA.srcSet, w: MAJOITUSKUVA.w, h: MAJOITUSKUVA.h, alt: t.alt, kohta: '40% 30%' };
   const nimet = kumppanit.map((x) => LOGO[x].nimi);
   const asia = lang === 'ja' || lang === 'zh-CN';
   return {
