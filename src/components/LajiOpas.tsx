@@ -11,7 +11,8 @@ import { euroa } from '../shared/tanaan/muotoilut';
 import Varauskortti, { type VarauskortinHinta } from '../shared/varauskortti/Varauskortti';
 import { kestoTeksti, maaraTeksti } from './kauppa/apu';
 import PhotoCredit from './PhotoCredit';
-import VarusteMainos from './VarusteMainos';
+import Mainos from '../shared/mainos/Mainos';
+import { scandinavianOutdoor } from '../shared/mainos/kumppanit/scandinavianOutdoor';
 import { Kysymykset, OsionOtsikko } from './osat/osat';
 import { sidoLuvut } from './osat/apu';
 import './lajiopas.css';
@@ -38,6 +39,8 @@ function tiedot(g: LajiRyhma, locale: string, kuu: number) {
  * 1.1.2027 viisirivisistä taulukoista: "Vesa on tänään hylännyt sellaiset kolme kertaa"). Nappi rajaa saman sivun listan. Sen alla mitä
  * järjestäjältä saa ja mitä tuodaan itse, ja lopuksi kysymykset, joilla sivulle tullaan hausta.
  */
+/** Ennen mainoksen sisällä olleet kolme vaatetta. Opas kertoo nyt itse, mitä otetaan mukaan, ja mainos on sen alla omana korttinaan. */
+const OTA_ENSIN = ['Merinovillainen paita ja alushousut', 'Villasukat, sillä kaikki yritykset eivät anna niitä', 'Villalapaset varapariksi'] as const;
 export default function LajiOpas({ slug, guide, valitse, maara }: {
   slug: string; guide: CategoryGuide;
   /** Rajaa sivun listan ja vie siihen. */
@@ -85,7 +88,12 @@ export default function LajiOpas({ slug, guide, valitse, maara }: {
               <PhotoCredit src="/images/retket/husky-ajaja-oranssi.webp" />
               <div><h3>{guide.saatOtsikko}</h3><ul>{guide.saat?.map((x) => <li key={x}>{x}</li>)}</ul></div>
             </div>
-            <VarusteMainos tiivis otsikko={guide.otatOtsikko} lisaksi={guide.otat} sid={`category_${slug}_gear`} onCtaClick={(k, s, url) => trackAffiliateClick(k, `ad_unit:${s}`, url)} />
+            <div className="lo-oikea">
+              <div className="lo-lista lo-lista--ota">
+                <div><h3>{guide.otatOtsikko}</h3><ul>{[...OTA_ENSIN, ...(guide.otat ?? [])].map((x) => <li key={x}>{x}</li>)}</ul></div>
+              </div>
+              <Mainos koko="kortti" taso="h3" lang="fi" {...scandinavianOutdoor(`category_${slug}_gear`, 'fi')} klikki={(k, s, url) => trackAffiliateClick(k, `ad_unit:${s}`, url)} />
+            </div>
           </div>
         </div>
       </section>

@@ -32,9 +32,9 @@ import KohdeRivit from './kauppa/KohdeRivit';
 import Nahtavaa from './kauppa/Nahtavaa';
 import RetkiLista from './kauppa/RetkiLista';
 import { OsionOtsikko } from './osat/osat';
-import { mainoksena } from './mainospaikka';
 import { DESTINATION_PARTNERS } from '../data/adSlots';
-import PartnerSlot from '../shared/PartnerSlot';
+import Mainos from '../shared/mainos/Mainos';
+import { samiVillage } from '../shared/mainos/kumppanit/samiVillage';
 import './kauppa/kauppa.css';
 import './kohdekauppa.css';
 
@@ -109,7 +109,7 @@ export default function KohdeKauppa({ slug }: { slug: string }) {
             t={t} sid={`dest_${slug}`} sivu={slug} kohde={paikka} otsikko={otsikko} johdanto={t.kohde.johdanto} kortit={osumat} laji={laji} rajaus={laji ?? ''}
             tyhjenna={laji ? () => setLaji(null) : undefined}
             // Myyty kumppanipaikka (Sámi Village Inarissa 26.10.2026) on listan alussa, ennen kumppaniverkoston retkiä.
-            alkuun={kumppani && <div className="kk-kumppani" data-destination-partner><PartnerSlot partner={mainoksena(kumppani, lang)} variant="card" layout="wide" surface="light" locale={lang} /></div>}
+            alkuun={kumppani && <div className="kk-kumppani" data-destination-partner><Mainos koko="levea" lang={lang} {...samiVillage(`activities_destination_${slug}`, lang)} /></div>}
             ruudut={
               <div className="kp-lajit" role="group" aria-label={t.lajit} style={{ '--n': lajit.length } as CSSProperties}>
                 {lajit.map(({ l, n }) => (

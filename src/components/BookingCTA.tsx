@@ -1,13 +1,13 @@
 import { useEffect, useState } from 'react';
-import AffiliateCTA from './AffiliateCTA';
+import { buildAffiliateHref } from './AffiliateCTA';
 import PhotoCredit from './PhotoCredit';
-import Yhteistyossa from './Yhteistyossa';
-import { majoitusKumppanit } from '../i18n/yhteistyossa';
+import Mainos from '../shared/mainos/Mainos';
+import { majoitus, majoitusKumppanit, MAJOITUSKUVA } from '../shared/mainos/kumppanit/majoitus';
+import { discoverCars } from '../shared/mainos/kumppanit/discoverCars';
 import { OsionOtsikko } from './osat/osat';
 import { sido, sidoLuvut } from './osat/apu';
 import type { KauppaPaikka } from '../data/kauppa';
 import { PAIKAN_HAKU, PAIKAN_KENTTA, PAIKAN_MAJOITUKSET, YLEISET, type Hotelli } from '../data/majoitus';
-import { respImg } from '../lib/respImg';
 import { useLang, type Lang } from '../i18n/useLang';
 import { MAJOITUS } from '../locales/majoitus';
 import { kauppaCopy } from '../locales/kauppa';
@@ -19,7 +19,7 @@ import './majoitus.css';
  * visuaalisempi, tekstit paremmin". Korvaa myös entisen toisen majoitusosion (HotelsStrip).
  *   - Jokainen kuva on siitä kohteesta, johon linkki vie. Hotelli avautuu omalle sivulleen, mökki omalle sivulleen Lomarenkaalla.
  *   - `paikka` on kaupan haussa valittu paikkakunta: otsikko, yöpaikat, napit ja lentoasema vaihtuvat sen mukaan.
- *   - Kumppanin merkintä on majoituskortissa otsikon vieressä, koska Sembon ehdoissa se on ylimpänä.
+ *   - Kaksi korttia verkoston yhteisestä mainoksesta (shared/mainos). Merkintä on kuvan päällä ylimpänä, kuten Sembon ehdot vaativat.
  *   - Klikkien tunnisteet ovat samat kuin ennen (bookcta_*, hotels_strip_*), jotta lukuja voi verrata vanhaan.
  *   - Mökin tiedot luetaan Workerin /_cabins-osoitteesta. Mökki, jota syötteessä ei enää ole, jää pois.
  */
@@ -31,7 +31,6 @@ const KENTAN_NIMI: Partial<Record<Lang, Record<Iata, string>>> = {
   'zh-CN': { RVN: '罗瓦涅米', KTT: '基蒂莱', IVL: '伊瓦洛', KAO: '库萨莫', KEM: '凯米' },
 };
 const LATIN: Record<Iata, string> = { RVN: 'Rovaniemi', KTT: 'Kittilä', IVL: 'Ivalo', KAO: 'Kuusamo', KEM: 'Kemi' };
-const AUTOKUVA = '/images/cars/winter-suv.webp';
 
 interface Mokki { id: string; name: string; img: string; slug: string; place: string; p?: number; pe?: number; sqm?: number | null }
 
@@ -84,72 +83,52 @@ export default function BookingCTA({ destinationSlug = 'lapland', hotelsQuery = 
   const kentta = (paikka && p ? PAIKAN_KENTTA[paikka] ?? 'RVN' : pickupIata) as Iata;
   const hotellit: readonly Hotelli[] = valikoima.hotellit;
   const maara = hotellit.length + (mokit?.length ?? valikoima.mokit.length);
-  const kumppanit = [...(hotellit.length > 0 || maara === 0 ? majoitusKumppanit(lang) : []), ...(valikoima.mokit.length > 0 ? (['lomarengas'] as const) : [])];
+  const kumppanit = majoitusKumppanit(lang, valikoima.mokit.length > 0, hotellit.length > 0 || maara === 0);
   const otsikko = p && sijat ? p.otsikko.replace('{minne}', sijat.minne) : t.otsikko;
+
+  const linkki = (osat: Parameters<typeof buildAffiliateHref>[0]) => buildAffiliateHref({ ...osat, lang });
+  const kohteet = [
+    ...hotellit.map((h) => {
+      const sid = `${VANHA_SID[h.avain] ?? `hotels_strip_${h.avain}`}${tag === 'home' ? '' : `_${tag}`}`;
+      return {
+        teksti: h.nimi, arvo: sidoLuvut(h.syy[lang] ?? h.syy.fi), kuva: { src: h.kuva, w: 640, h: 427 },
+        href: linkki({ partner: 'hotels', sid, query: { sembo_hotel: h.sembo[0], sembo_poly: h.sembo[1], ...(h.trip ? { trip_city: h.trip[0], trip_hotel: h.trip[1] } : { ss: h.haku }) } }),
+      };
+    }),
+    ...(mokit === null ? valikoima.mokit.map(() => null) : mokit.map((m) => ({
+      teksti: `${nimeksi(m.name)}, ${m.place}`, kuva: { src: m.img, w: 600, h: 400 },
+      arvo: m.p && m.sqm ? sidoLuvut(t.mokki.replace('{n}', String(m.p + (m.pe ?? 0))).replace('{m}', String(m.sqm))) : undefined,
+      href: linkki({ partner: 'lomarengas', sid: `bookcta_cabin_${m.id}_${tag}`, destination: mokinSivu(m.slug, lang) }),
+    }))),
+  ];
+  const auto = (sid: string, asema: string) => linkki({ partner: 'discovercars', sid, destination: asema });
 
   return (
     <section className="ev-osio" id="yopaikka-ja-auto">
       <div className="ev-sisus">
         <OsionOtsikko otsikko={otsikko} johdanto={t.johdanto} />
-        <div className="mj">
-          <div className="mj-kortti mj-yo">
-            <div className="mj-ots">
-              <h3>{t.kysymys}</h3>
-              <Yhteistyossa kumppanit={kumppanit} malli="otsikko" />
-            </div>
-            <ul className="mj-paikat" data-maara={maara}>
-              {hotellit.map((h) => (
-                <li key={h.avain}>
-                  <AffiliateCTA
-                    partner="hotels" sid={`${VANHA_SID[h.avain] ?? `hotels_strip_${h.avain}`}${tag === 'home' ? '' : `_${tag}`}`}
-                    query={{ sembo_hotel: h.sembo[0], sembo_poly: h.sembo[1], ...(h.trip ? { trip_city: h.trip[0], trip_hotel: h.trip[1] } : { ss: h.haku }) }}
-                  >
-                    <img src={h.kuva} alt={h.nimi} width={640} height={427} loading="lazy" decoding="async" />
-                    <PhotoCredit src={h.kuva} />
-                    <span>
-                      <b translate="no">{h.nimi}</b>
-                      <span>{sidoLuvut(h.syy[lang] ?? h.syy.fi)}</span>
-                    </span>
-                  </AffiliateCTA>
-                </li>
-              ))}
-              {mokit === null ? valikoima.mokit.map((id) => <li key={id} className="mj-tyhja" aria-hidden="true" />) : mokit.map((m) => (
-                <li key={m.id}>
-                  <AffiliateCTA partner="lomarengas" sid={`bookcta_cabin_${m.id}_${tag}`} destination={mokinSivu(m.slug, lang)}>
-                    {/* Lomarenkaan leima on syötteen kuvan alareunassa, ja logo on jo otsikkorivillä: kuvasta näkyy yläosa (Hero 1.1.2027). */}
-                    <span className="mj-rajaus"><img src={m.img} alt={nimeksi(m.name)} width={600} height={400} loading="lazy" decoding="async" /></span>
-                    <span>
-                      <b translate="no">{nimeksi(m.name)}, {m.place}</b>
-                      {m.p && m.sqm ? <span>{sidoLuvut(t.mokki.replace('{n}', String(m.p + (m.pe ?? 0))).replace('{m}', String(m.sqm)))}</span> : null}
-                    </span>
-                  </AffiliateCTA>
-                </li>
-              ))}
-            </ul>
-            <AffiliateCTA partner="hotels" sid={`bookcta_hotels_${tag}`} destination={paikka && p ? PAIKAN_HAKU[paikka] : hotelsQuery} className="lvy-nappi mj-nappi">
-              {p && sijat ? p.kaikki.replace('{kenen}', sijat.kenen) : t.kaikki}
-            </AffiliateCTA>
-          </div>
-
-          <div className="mj-kortti mj-auto">
-            <img src={AUTOKUVA} {...respImg(AUTOKUVA, 'card')} alt="" width={600} height={400} loading="lazy" decoding="async" />
-            <PhotoCredit src={AUTOKUVA} />
-            <div>
-              <h3>{sido(p ? p.auto.replace('{kentta}', p.kentat[kentta]) : t.auto)}</h3>
-              <ul>{t.autoEdut.map((e) => <li key={e}>{e}</li>)}</ul>
-              {!p && (
-                <p className="mj-kentat">
-                  <span>{t.kentat}</span>
-                  {KENTAT.map((k) => (
-                    <AffiliateCTA key={k} partner="discovercars" sid={`bookcta_cars_${k.toLowerCase()}_${tag}`} destination={k}>{(KENTAN_NIMI[lang] ?? LATIN)[k]}</AffiliateCTA>
-                  ))}
-                </p>
-              )}
-              <AffiliateCTA partner="discovercars" sid={`bookcta_cars_${tag}`} destination={kentta} className="lvy-nappi lvy-nappi--sini mj-nappi">{t.autoNappi}</AffiliateCTA>
-              <Yhteistyossa kumppanit={['discovercars']} />
-            </div>
-          </div>
+        <div className="mo-pari mj-kortti">
+          <Mainos
+            koko="kortti" taso="h3" lang={lang}
+            {...majoitus({
+              lang, kumppanit, kohteet: kohteet.length > 0 ? kohteet : undefined,
+              nappi: {
+                teksti: p && sijat ? p.kaikki.replace('{kenen}', sijat.kenen) : t.kaikki, sid: `bookcta_hotels_${tag}`,
+                href: linkki({ partner: 'hotels', sid: `bookcta_hotels_${tag}`, destination: paikka && p ? PAIKAN_HAKU[paikka] : hotelsQuery }),
+              },
+            })}
+          />
+          <Mainos
+            koko="kortti" taso="h3" lang={lang}
+            {...discoverCars({
+              lang, otsikko: sido(p ? p.auto.replace('{kentta}', p.kentat[kentta]) : t.auto),
+              nappi: { teksti: t.autoNappi, sid: `bookcta_cars_${tag}`, href: auto(`bookcta_cars_${tag}`, kentta) },
+              asemat: p ? undefined : KENTAT.map((k) => ({ teksti: (KENTAN_NIMI[lang] ?? LATIN)[k], href: auto(`bookcta_cars_${k.toLowerCase()}_${tag}`, k) })),
+              asemienAlku: t.kentat,
+            })}
+          />
         </div>
+        <PhotoCredit src={MAJOITUSKUVA.avain} />
         <p className="mj-ehto">{t.ehto}</p>
       </div>
     </section>

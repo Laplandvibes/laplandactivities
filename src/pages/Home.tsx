@@ -15,9 +15,11 @@ import Newsletter from '../components/Newsletter';
 import AffiliateCTA from '../components/AffiliateCTA';
 import { RETKET_KUMPPANILLA } from '../i18n/yhteistyossa';
 import { KAUSIKAISTAN_KUVAT } from '../data/kausikuvat';
-import HomeAdSlots, { MainPartnerBanner } from '../shared/HomeAdSlots';
+import { MainPartnerBanner } from '../shared/HomeAdSlots';
 import { AD_SLOTS } from '../data/adSlots';
-import { mainoksena } from '../components/mainospaikka';
+import Mainos from '../shared/mainos/Mainos';
+import { bearKuusamo } from '../shared/mainos/kumppanit/bearKuusamo';
+import { scandinavianOutdoor, SCANDINAVIAN_OUTDOOR_KIELET } from '../shared/mainos/kumppanit/scandinavianOutdoor';
 import type { KauppaLaji } from '../data/kauppa';
 import { categories } from '../data/categories';
 import { destinations } from '../data/destinations';
@@ -34,7 +36,6 @@ import { trackEvent } from '../lib/analytics';
 import GygPicks from '../components/GygPicks';
 import { AppPromoHero } from '../components/AppPromo';
 import OwnTrips from '../components/OwnTrips';
-import VarusteMainos from '../components/VarusteMainos';
 import { Kysymykset, Nuoli, OsionOtsikko } from '../components/osat/osat';
 import { useOwnTrips } from '../lib/useOwnTrips';
 import { RETKET } from '../locales/retket';
@@ -224,12 +225,12 @@ export default function Home() {
       </section>
     ),
     gyg: <GygPicks />,
-    varusteet: lang === 'fi' && talviretki && (
+    varusteet: SCANDINAVIAN_OUTDOOR_KIELET.includes(lang) && talviretki && (
       <section className="ev-osio">
         <div className="ev-sisus">
-          <VarusteMainos
-            sid="home_activities_gear"
-            onCtaClick={(specKey, sid, url) => trackEvent('affiliate_click', { event_category: 'monetisation', event_label: specKey, affiliate_type: `ad_unit:${sid}`, outbound_url: url })}
+          <Mainos
+            koko="levea" lang={lang} {...scandinavianOutdoor('home_activities_gear', lang)}
+            klikki={(avain, sid, href) => trackEvent('affiliate_click', { event_category: 'monetisation', event_label: avain, affiliate_type: `ad_unit:${sid}`, outbound_url: href })}
           />
         </div>
       </section>
@@ -360,7 +361,12 @@ export default function Home() {
         </div>
       </section>
     ),
-    kumppani: <HomeAdSlots config={{ ...AD_SLOTS, cards: AD_SLOTS.cards?.map((p) => mainoksena(p, lang)) as typeof AD_SLOTS.cards }} locale={lang} surface="light" wide className="ev-osio ak-mainos" />,
+    /* Bear Kuusamo näkyy kaikilla kielillä. Kuva on oma linkkinsä kuten ennen, jotta näyttöjen luvut jatkuvat samoina. */
+    kumppani: (
+      <section className="ev-osio ak-mainos" data-lv-ad-slots>
+        <div className="ev-sisus"><Mainos koko="levea" lang={lang} {...bearKuusamo('home_card_a', lang, { kuvaLinkkina: true })} /></div>
+      </section>
+    ),
     appi: (
       <section className="ev-osio ev-sovellus">
         <div className="ev-sisus"><AppPromoHero /></div>

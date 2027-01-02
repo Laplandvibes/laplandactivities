@@ -4,7 +4,7 @@ import { useLocation } from 'react-router-dom';
 /** Retkilista kaupan sivuilla (#retket, data-retkilista) ja sen jälkeen Yöpaikka ja auto -osio, jossa on kumppanien mainokset. */
 const ODOTA = '#retket, [data-retkilista], #yopaikka-ja-auto';
 /** Mainoskortit ja mainoslinkit, joita sovelluksen kortti ei saa peittää (Hero 2.1.2027). */
-const MAINOKSET = 'a[rel~="sponsored"], .mj-kortti, .vm, .vr-mainos, [data-hahmo-ad], [data-destination-partner]';
+const MAINOKSET = 'a[rel~="sponsored"], .mo, .mj-kortti, .vm, .vr-mainos, [data-hahmo-ad], [data-destination-partner]';
 
 export interface Alue { left: number; top: number; right: number; bottom: number }
 /** Kohta on ohi, kun sen loppu on noussut ruudun keskikohdan yläpuolelle. Sivulla, jolla kohtia ei ole, ei odoteta mitään. */

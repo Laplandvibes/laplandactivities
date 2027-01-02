@@ -8,7 +8,7 @@ import { getDestinationBySlug, destinations } from '../data/destinations';
 import { getActivitiesByDestination } from '../data/activities';
 import { categories } from '../data/categories';
 import ActivityCard from '../components/ActivityCard';
-import AffiliateCTA from '../components/AffiliateCTA';
+import AffiliateCTA, { buildAffiliateHref } from '../components/AffiliateCTA';
 import SelaaRetkia from '../components/SelaaRetkia';
 import { KAUPPA_PAIKAT } from '../data/kauppa';
 import { gygSlugForDestination, hotelsQueryForDestination, carsIataForDestination } from '../data/affiliate';
@@ -17,9 +17,11 @@ import SplitHero from '../components/SplitHero';
 import PhotoCredit from '../components/PhotoCredit';
 import { LAATTA } from '../components/Kuvalaatta';
 import DestinationPicks from '../components/DestinationPicks';
-import PartnerSlot from '../shared/PartnerSlot';
+import Mainos from '../shared/mainos/Mainos';
+import { discoverCars } from '../shared/mainos/kumppanit/discoverCars';
+import { majoitus, majoitusKumppanit, MAJOITUSKUVA } from '../shared/mainos/kumppanit/majoitus';
+import { samiVillage } from '../shared/mainos/kumppanit/samiVillage';
 import { DESTINATION_PARTNERS } from '../data/adSlots';
-import { mainoksena } from '../components/mainospaikka';
 import { useLang, useLocalePath } from '../i18n/useLang';
 import { destinationTitle } from '../lib/pageTitles';
 import { destinationMetaDescription } from '../lib/pageMeta';
@@ -251,7 +253,7 @@ function YleinenKohdesivu() {
                       <div className="col-span-full" data-destination-partner>
                         {/* Vaalea kortti tummalla sivulla: maksettu paikka erottuu, eikä tumma paneeli tee siitä
                             raskasta (Vesa 23.10. Visit Inarin korteista: "liian tummaa … tunkkasen näköinen"). */}
-                        <PartnerSlot partner={mainoksena(soldPartner, lang)} variant="card" layout="wide" surface="light" locale={lang} />
+                        <Mainos koko="levea" lang={lang} {...samiVillage(`activities_destination_${slug}`, lang)} />
                       </div>
                     )}
                   </Fragment>
@@ -300,24 +302,22 @@ function YleinenKohdesivu() {
           takana. Sivun lopun BookingCTA poistettu kohdesivulta: sen aktiviteettikortti toisti sivun pääsisällön ja majoitus- ja
           autokortit tätä osiota, mutta yleisellä tekstillä ("Majoitu lähellä") tämän kohteen nimen sijaan. */}
       <section className="py-12 sm:py-16 px-4 sm:px-6 xl:px-8 bg-deep-night border-t border-white/5">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-4">
-          {([
-            { partner: 'hotels', sid: `crossell_${slug}_hotels`, dest: hotelsQ, kuva: '/images/hotels/winter-cabin.webp', nimi: `${c.sleepInPrefix} ${destIn}`, teksti: c.sleepInBlurb, nappi: c.compareHotels },
-            { partner: 'discovercars', sid: `crossell_${slug}_cars`, dest: carsIata, kuva: '/images/cars/winter-suv.webp', nimi: c.driveYourself, teksti: c.driveYourselfBlurb, nappi: c.findBestPrice },
-          ] as const).map((k) => (
-            <AffiliateCTA key={k.partner} partner={k.partner} sid={k.sid} destination={k.dest} className={`${LAATTA} flex-col lg:flex-row`}>
-              <div className="aspect-[16/9] shrink-0 overflow-hidden bg-[#DCE4EE] lg:aspect-auto lg:w-[42%]">
-                <img src={k.kuva} {...respImg(k.kuva, 'card')} alt="" width={600} height={400} loading="lazy" decoding="async" className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
-              </div>
-              <PhotoCredit src={k.kuva} />
-              <div className="flex flex-1 flex-col p-4 sm:p-6">
-                <p className="font-heading text-2xl leading-tight">{k.nimi}</p>
-                <p className="mb-4 mt-2 text-base leading-relaxed text-pretty">{k.teksti}</p>
-                <span className="lvy-nappi mt-auto w-full">{k.nappi}</span>
-              </div>
-            </AffiliateCTA>
-          ))}
+        <div className="mo-pari max-w-7xl mx-auto">
+          <Mainos
+            koko="kortti" lang={lang}
+            {...majoitus({
+              lang, kumppanit: majoitusKumppanit(lang, false), alue: destination.name, otsikko: `${c.sleepInPrefix} ${destIn}`,
+              nappi: { teksti: c.compareHotels, sid: `crossell_${slug}_hotels`, href: buildAffiliateHref({ partner: 'hotels', sid: `crossell_${slug}_hotels`, destination: hotelsQ, lang }) },
+            })}
+          />
+          <Mainos
+            koko="kortti" lang={lang}
+            {...discoverCars({
+              lang, nappi: { teksti: c.findBestPrice, sid: `crossell_${slug}_cars`, href: buildAffiliateHref({ partner: 'discovercars', sid: `crossell_${slug}_cars`, destination: carsIata, lang }) },
+            })}
+          />
         </div>
+        <PhotoCredit src={MAJOITUSKUVA.avain} />
       </section>
 
       {/* WHY VISIT + GOOD TO KNOW — premium combined intro panel (no flat void) */}
