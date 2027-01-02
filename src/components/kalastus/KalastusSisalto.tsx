@@ -14,7 +14,7 @@ import type { KalastusTekstit, KausiId, LajiId, Mitta, RantaId } from './tekstit
 import './kalastus.css';
 
 /** Luku ja yksikkö, päiväväli (8.6.–25.8.), kellonaika ja itäaasialainen päivämäärä pysyvät yhdellä rivillä (sääntö 143). */
-const sidoLuvut = (t: string) => sidoYksikot(t).replace(/(\d\.?)–(?=\d)/g, '$1\u2060–\u2060').replace(/\bklo (?=\d)/g, 'klo\u00a0').replace(/(\d) (?=(?:Apr|May|Aug|Sep|Nov|apr|mei|aug|sep|nov|ago)\b)/g, '$1\u00a0').replace(/([A-Za-z]{3})–(?=\d)/g, '$1\u2060–\u2060')
+const sidoLuvut = (t: string) => sidoYksikot(t).replace(/(\d\.?)–(?=\d)/g, '$1\u2060–\u2060').replace(/\bklo (?=\d)/g, 'klo\u00a0').replace(/(\d) (?=(?:April|June|August|September|November|Apr|May|Aug|Sep|Nov|apr|mei|aug|sep|nov|ago)\b)/g, '$1\u00a0').replace(/([A-Za-z]{3})–(?=\d)/g, '$1\u2060–\u2060')
   .replace(/(\d)月(?=\d)/g, '$1\u2060月\u2060').replace(/(\d)日/g, '$1\u2060日').replace(/월 (?=\d)/g, '월\u00a0').replace(/(\d) (?=[月日])/g, '$1\u00a0').replace(/月 (?=\d)/g, '月\u00a0');
 
 /**

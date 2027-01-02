@@ -151,6 +151,7 @@
 .kl-luvalliset i { display: grid; flex: 1; place-items: center; min-height: 82px; padding: 8px; background: linear-gradient(180deg, #D6E6F6, #EEF5FC); }
 .kl-luvalliset img { width: auto; max-width: min(92%, 250px); height: auto; max-height: 64px; filter: drop-shadow(0 5px 5px rgb(0 32 74 / .2)); }
 .kl-luvalliset b { margin-top: 9px; padding-inline: 4px; font-size: 18px; font-weight: 800; line-height: 1.25; color: var(--ev-muste); }
+@media (max-width: 639.98px) { .kl-luvalliset b:lang(ja) { font-size: 15px; line-height: 1.5; white-space: nowrap; } }
 .kl-luvalliset span { padding: 1px 4px 11px; font-size: 14.5px; line-height: 1.35; color: #334155; }
 .kl-ryhma:not(.kl-r-auki) ul { display: grid; gap: 10px; }
 .kl-ryhma:not(.kl-r-auki) li { display: grid; grid-template-columns: 92px minmax(0, 1fr); align-items: center; gap: 14px; padding: 12px; border: 1px solid #C3D4E8; border-radius: 16px; background: #F1F6FC; }
