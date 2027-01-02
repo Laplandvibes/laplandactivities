@@ -1,6 +1,6 @@
 // Verkoston yhteinen mainos. Kopio: muokkaa alkuperäistä, ei tätä tiedostoa.
 import type { MainosLinkki, MainosTiedot } from '../Mainos';
-import { HUBIN_ALKU, LUE_JUTTU, kuva, type Kieli, type Kielilla } from '../sanat';
+import { HUBIN_ALKU, LUE_JUTTU, type Kieli, type Kielilla } from '../sanat';
 
 const KIELIVERSIOT: readonly Kieli[] = ['fi', 'de', 'fr', 'es', 'it', 'nl'];
 export const bearLinkki = (sid: string, lang: Kieli): string => `https://go.laplandvibes.com/go/bearkuusamo?sid=${encodeURIComponent(sid)}${KIELIVERSIOT.includes(lang) ? `&dest=${encodeURIComponent(`https://bearkuusamo.com/${lang}/`)}` : ''}`;
