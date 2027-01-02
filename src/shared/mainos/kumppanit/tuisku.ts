@@ -21,6 +21,6 @@ export function tuisku({ lang, lause, nappi, huomautus, retkia, hinta, paikkoja 
   return {
     nimi: 'LaplandVibes', merkki: 'LaplandVibes', kuva: kuva('tuisku', 892, t.alt, '42% 60%'), otsikko: t.otsikko, lause,
     tiedot: [tieto(t.retkia, retkia), tieto(t.alkaen, hinta), tieto(t.paikkoja, paikkoja)], nappi: { ...nappi, oma: true },
-    logot: [{ src: '/images/mainos/laplandvibes.svg', nimi: 'LaplandVibes', w: 1179, h: 147, k: 17 }], pieni: huomautus,
+    logot: [{ src: '/images/mainos/laplandvibes.svg', nimi: 'LaplandVibes', w: 1179, h: 147, k: 14 }], pieni: huomautus,
   };
 }

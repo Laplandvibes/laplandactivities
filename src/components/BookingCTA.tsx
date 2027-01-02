@@ -97,7 +97,7 @@ export default function BookingCTA({ destinationSlug = 'lapland', hotelsQuery = 
     }),
     ...(mokit === null ? valikoima.mokit.map(() => null) : mokit.map((m) => ({
       teksti: `${nimeksi(m.name)}, ${m.place}`, kuva: { src: m.img, w: 600, h: 400 },
-      arvo: m.p && m.sqm ? sidoLuvut(t.mokki.replace('{n}', String(m.p + (m.pe ?? 0))).replace('{m}', String(m.sqm))) : undefined,
+      rajaa: true, arvo: m.p && m.sqm ? sidoLuvut(t.mokki.replace('{n}', String(m.p + (m.pe ?? 0))).replace('{m}', String(m.sqm))) : undefined,
       href: linkki({ partner: 'lomarengas', sid: `bookcta_cabin_${m.id}_${tag}`, destination: mokinSivu(m.slug, lang) }),
     }))),
   ];

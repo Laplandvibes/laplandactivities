@@ -26,11 +26,11 @@ export function bearKuusamo(sid: string, lang: Kieli, { juttu = bearJuttu(lang),
   const t = TEKSTI[lang];
   return {
     nimi: 'Bear Kuusamo', premium: true, kuvaLinkkina,
-    kuva: { src: '/images/activities/bear-kuusamo/bear-hero-768.webp', srcSet: '/images/activities/bear-kuusamo/bear-hero-768.webp 768w, /images/activities/bear-kuusamo/bear-hero-1280.webp 1280w, /images/activities/bear-kuusamo/bear-hero.webp 1600w', w: 1600, h: 1068, alt: t.alt },
+    kuva: { src: '/images/activities/bear-kuusamo/bear-hero-768.webp', srcSet: '/images/activities/bear-kuusamo/bear-hero-768.webp 768w, /images/activities/bear-kuusamo/bear-hero-1280.webp 1280w, /images/activities/bear-kuusamo/bear-hero.webp 1600w', w: 1600, h: 1068, alt: t.alt, kohta: '50% 100%' },
     otsikko: t.otsikko, lause: t.lause,
     tiedot: [t.kokemus, [t.kojut, '7'], t.retket],
     nappi: { teksti: t.nappi, href: bearLinkki(sid, lang), avain: 'bearkuusamo', sid },
-    logot: [{ src: '/images/partners/bearkuusamo.png', nimi: 'Bear Kuusamo', w: 520, h: 229, k: 46 }],
+    logot: [{ src: '/images/partners/bearkuusamo.png', nimi: 'Bear Kuusamo', w: 520, h: 229, k: 66, reuna: [45, 55, 60, 43] }],
     pienetLinkit: [juttu],
   };
 }
