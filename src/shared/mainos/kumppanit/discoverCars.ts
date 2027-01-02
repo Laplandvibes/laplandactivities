@@ -13,7 +13,7 @@ const TEKSTI: Kielilla<Teksti> = {
   it: { otsikko: 'Un’auto dall’aeroporto', lause: 'Con una sola ricerca confronta i prezzi di molti autonoleggi.', tiedot: [['Ritiro', 'Aeroporto'], ['Cancellazione', 'Spesso 0 €'], ['Prezzi', 'A confronto']], alt: 'Una strada innevata lungo il Teno nel sole invernale' },
   es: { otsikko: 'Un coche desde el aeropuerto', lause: 'Con una búsqueda compara precios de muchas empresas de alquiler.', tiedot: [['Recogida', 'Aeropuerto'], ['Cancelación', 'A menudo 0 €'], ['Precios', 'Comparados']], alt: 'Una carretera nevada junto al río Teno al sol de invierno' },
   'pt-BR': { otsikko: 'Um carro no aeroporto', lause: 'Com uma busca você compara os preços de várias locadoras.', tiedot: [['Retirada', 'Aeroporto'], ['Cancelamento', 'Em geral 0 €'], ['Preços', 'Lado a lado']], alt: 'Uma estrada com neve às margens do rio Teno no sol de inverno' },
-  ja: { otsikko: '空港で借りる車', lause: '一度の検索で多くのレンタカー会社の料金を比べられます。', tiedot: [['受け取り', '空港'], ['キャンセル', 'ほぼ無料'], ['料金', '一覧で比較']], alt: '冬の日差しの中、テノ川沿いの雪道' },
+  ja: { otsikko: '空港で借りる車', lause: '一度の検索で多くのレンタカー会社の料金を比べられます。', tiedot: [['受け取り', '空港'], ['キャンセル', '多くが無料'], ['料金', '一覧で比較']], alt: '冬の日差しの中、テノ川沿いの雪道' },
   ko: { otsikko: '공항에서 받는 차', lause: '한 번의 검색으로 여러 렌터카 업체의 가격을 비교합니다.', tiedot: [['인수', '공항'], ['취소', '대부분 무료'], ['가격', '한눈에 비교']], alt: '겨울 햇살 속 테노강 옆의 눈길' },
   'zh-CN': { otsikko: '机场取车', lause: '一次搜索即可比较多家租车公司的价格。', tiedot: [['取车', '机场'], ['取消', '大多免费'], ['价格', '并列比较']], alt: '冬日阳光下特诺河边的雪路' },
 };
