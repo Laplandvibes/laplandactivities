@@ -157,10 +157,14 @@ const DIST = resolve(CWD, 'dist');
 // funktiota, joten tiiviste lasketaan siitä. Kysely jo mukana, absoluuttinen URL, /images/…
 // ja sivustokortti /og.jpg?v=… jäävät ennalleen.
 //
+// scripts/og-sarja.txt (2.1.2027, vapaaehtoinen): teksti tiivisteen alkuun. Sen muutos vaihtaa kaikkien korttien osoitteen,
+// kun välimuistiin on jäänyt väärä kuva oikealla tiivisteellä. Ilman tiedostoa tiiviste on ennallaan.
+//
 // Portti: scripts/og/audit.mjs kaataa sivuston, jolla on ogCard-reittejä ja jonka
 // prerenderöijä ei kutsu sivukorttiVersio(ogImage):a. Testi:
 // scripts/prerender_og_sivukortti.test.mjs. Livetodiste: scripts/og/verify_live.mjs.
 const SIVUKORTTI_VERSIOT = new Map();
+const OG_SARJA = existsSync(resolve(CWD, 'scripts/og-sarja.txt')) ? readFileSync(resolve(CWD, 'scripts/og-sarja.txt'), 'utf8').trim() : '';
 function sivukorttiVersio(img) {
   const m = /^\/og\/([a-z0-9-]+)\.jpg$/i.exec(img || '');
   if (!m) return img;
@@ -171,7 +175,7 @@ function sivukorttiVersio(img) {
     const tiedostot = existsSync(staattinen) ? [staattinen] : pari.every((f) => existsSync(f)) ? pari : null;
     let out = img;
     if (tiedostot) {
-      const h = createHash('sha256');
+      const h = createHash('sha256').update(OG_SARJA);
       for (const f of tiedostot) h.update(readFileSync(f));
       out = `${img}?v=${h.digest('hex').slice(0, 8)}`;
     } else {

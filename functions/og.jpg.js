@@ -10,6 +10,9 @@
 // scraped before 2026-09-06 still point at the static /og-default.jpg, which stays in place.
 //
 // Any failure falls through to that static file, so the worst case is the previous behaviour, never a 500.
+//
+// Välimuisti 10 min (2.1.2027): kun joku avaa uuden ?v=-osoitteen ennen julkaisua (esikatselun og:image osoittaa elävään
+// osoitteeseen), vastaus on vanha kuva. 24 tunnin välimuisti jätti sen WhatsAppiin vuorokaudeksi (laplandactivities, 30 korttia 312:sta).
 export async function onRequest({ request, env }) {
   const url = new URL(request.url);
   const month = new Date().getUTCMonth() + 1;
@@ -20,7 +23,7 @@ export async function onRequest({ request, env }) {
       if (!res.ok) continue;
       const headers = new Headers(res.headers);
       headers.set('Content-Type', 'image/jpeg');
-      headers.set('Cache-Control', 'public, max-age=86400');
+      headers.set('Cache-Control', 'public, max-age=600');
       headers.set('X-LV-OG-Season', name === '/og-default.jpg' ? 'fallback' : season);
       return new Response(res.body, { status: 200, headers });
     } catch (_) { /* try the next candidate */ }
