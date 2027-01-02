@@ -1,2 +1,3 @@
 /* Yöpaikka ja auto (components/BookingCTA.tsx). Kortit ovat verkoston yhteinen mainos (shared/mainos). */
 .mj-ehto { margin-top: 14px; font-size: 15px; line-height: 1.5; color: #334155; text-align: center; text-wrap: balance; }
+@media (min-width: 1024px) { .mj-ehto { text-align: left; } }
